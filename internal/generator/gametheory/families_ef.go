@@ -3,7 +3,7 @@ package gametheory
 var extensiveFormConcepts = []concept{
 	{
 		id:    "games.ef.game_trees",
-		label: "Extensive-form games and information sets",
+		label: "Jogos na forma extensiva e conjuntos de informação",
 		families: [3]family{
 			{
 				kind:   "ef_tree_terminals",
@@ -11,8 +11,8 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return ipow(p["b"], p["d"])
 				},
-				question:    "A full extensive-form game tree branches into {b} successors at every decision node and has depth {d}, with the root at depth 0 and terminal histories at depth {d}. Find the number of terminal histories.",
-				explanation: "Each of the {d} plies multiplies the number of histories by {b}, so the tree has {b} to the power d = {answer} terminal histories.",
+				question:    "Uma árvore de jogo na forma extensiva completa ramifica-se em {b} sucessores em cada nó de decisão e tem profundidade {d}, com a raiz na profundidade 0 e histórias terminais na profundidade {d}. Encontre o número de histórias terminais.",
+				explanation: "Cada uma das {d} jogadas multiplica o número de histórias por {b}, então a árvore tem {b} elevado a d = {answer} histórias terminais.",
 			},
 			{
 				kind:   "ef_tree_strategies",
@@ -20,8 +20,8 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return ipow(p["a"], p["h"])
 				},
-				question:    "A player with perfect recall acts at {h} information sets, and at each information set the player has {a} available actions. Find the number of pure strategies of that player.",
-				explanation: "A pure strategy specifies one action at every information set independently, so there are {a} to the power h = {answer} pure strategies.",
+				question:    "Um jogador com memória perfeita age em {h} conjuntos de informação, e em cada conjunto de informação o jogador tem {a} ações disponíveis. Encontre o número de estratégias puras desse jogador.",
+				explanation: "Uma estratégia pura especifica uma ação em cada conjunto de informação de forma independente, então há {a} elevado a h = {answer} estratégias puras.",
 			},
 			{
 				kind:   "ef_tree_edges",
@@ -29,14 +29,14 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["b"] * (ipow(p["b"], p["d"]) - 1) / (p["b"] - 1)
 				},
-				question:    "A complete {b}-ary game tree has depth {d}, with the root at depth 0 and leaves at depth {d}. Find the total number of edges in the tree.",
-				explanation: "The tree contains 1+{b}+...+{b} to the power d nodes, so its edge count is the sum of the edges leaving depths 0 through {d}-1. This evaluates to {answer}.",
+				question:    "Uma árvore de jogo {b}-ária completa tem profundidade {d}, com a raiz na profundidade 0 e folhas na profundidade {d}. Encontre o número total de arestas na árvore.",
+				explanation: "A árvore contém 1+{b}+...+{b} elevado a d nós, então seu número de arestas é a soma das arestas que saem das profundidades 0 até {d}-1. Isso resulta em {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.ef.backward_induction",
-		label: "Backward induction in perfect-information games",
+		label: "Indução retroativa em jogos de informação perfeita",
 		families: [3]family{
 			{
 				kind:   "ef_bi_last_mover",
@@ -44,8 +44,8 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return maxInt(p["u"], p["v"])
 				},
-				question:    "At the final decision node of a perfect-information game the mover can end the game with payoff {u} or with payoff {v}. Find the payoff selected by backward induction.",
-				explanation: "The last mover compares {u} and {v} and chooses the larger payoff, so backward induction selects {answer}.",
+				question:    "No nó de decisão final de um jogo de informação perfeita, o jogador pode encerrar o jogo com pagamento {u} ou com pagamento {v}. Encontre o pagamento selecionado pela indução retroativa.",
+				explanation: "O último jogador compara {u} e {v} e escolhe o maior pagamento, então a indução retroativa seleciona {answer}.",
 			},
 			{
 				kind:   "ef_bi_rollback",
@@ -53,8 +53,8 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return maxInt(p["u1"], minInt(p["u2"], p["u3"]))
 				},
-				question:    "Player 1 moves first and can either end with payoff {u1} or pass to player 2. If player 2 moves, player 2 chooses between terminal payoffs {u2} and {u3} for player 1 while minimizing player 1's payoff. Find player 1's payoff under backward induction.",
-				explanation: "At player 2's node the continuation value is min({u2},{u3}). Player 1 then chooses the better of that continuation value and {u1}, giving {answer}.",
+				question:    "O jogador 1 move primeiro e pode encerrar com pagamento {u1} ou passar para o jogador 2. Se o jogador 2 mover, o jogador 2 escolhe entre os pagamentos terminais {u2} e {u3} para o jogador 1, minimizando o pagamento do jogador 1. Encontre o pagamento do jogador 1 sob indução retroativa.",
+				explanation: "No nó do jogador 2, o valor de continuação é min({u2},{u3}). O jogador 1 então escolhe o melhor entre esse valor de continuação e {u1}, resultando em {answer}.",
 			},
 			{
 				kind:   "ef_bi_takeaway",
@@ -66,14 +66,14 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["n"] % 3
 				},
-				question:    "Players alternate removing 1 or 2 tokens from a pile, and the player who takes the last token wins. There are {n} tokens at the start. Find the number of tokens the first player must remove on the first move to force a win.",
-				explanation: "Backward induction shows that multiples of 3 are losing positions. Since {n} leaves remainder {answer} modulo 3, removing {answer} token or tokens leaves a multiple of 3 for the opponent.",
+				question:    "Os jogadores alternam removendo 1 ou 2 fichas de uma pilha, e o jogador que pega a última ficha vence. Há {n} fichas no início. Encontre o número de fichas que o primeiro jogador deve remover na primeira jogada para forçar uma vitória.",
+				explanation: "A indução retroativa mostra que múltiplos de 3 são posições perdedoras. Como {n} deixa resto {answer} módulo 3, remover {answer} ficha ou fichas deixa um múltiplo de 3 para o oponente.",
 			},
 		},
 	},
 	{
 		id:    "games.ef.subgame_perfect",
-		label: "Subgame-perfect Nash equilibrium",
+		label: "Equilíbrio de Nash perfeito em subjogos",
 		families: [3]family{
 			{
 				kind:   "ef_spne_proper_subgames",
@@ -81,8 +81,8 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return (ipow(p["b"], p["d"])-1)/(p["b"]-1) - 1
 				},
-				question:    "A complete {b}-ary game tree of depth {d} has perfect information, with a decision node at every nonterminal node. Find the number of proper subgames.",
-				explanation: "The tree has (b to the power d-1)/(b-1) decision nodes, and every decision node except the root roots a proper subgame. Thus the count is {answer}.",
+				question:    "Uma árvore de jogo {b}-ária completa de profundidade {d} tem informação perfeita, com um nó de decisão em cada nó não terminal. Encontre o número de subjogos próprios.",
+				explanation: "A árvore tem (b elevado a d-1)/(b-1) nós de decisão, e todo nó de decisão exceto a raiz é raiz de um subjogo próprio. Assim, a contagem é {answer}.",
 			},
 			{
 				kind:   "ef_spne_tree_value",
@@ -90,8 +90,8 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return maxInt(minInt(p["a"], p["b"]), minInt(p["c"], p["d"]))
 				},
-				question:    "Player 1 at the root chooses between branch A and branch B. On branch A, player 2 chooses between payoffs {a} and {b} for player 1; on branch B, player 2 chooses between payoffs {c} and {d}. Find player 1's payoff in the subgame-perfect equilibrium.",
-				explanation: "Solving each subgame by backward induction gives min({a},{b}) on branch A and min({c},{d}) on branch B. Player 1 selects the larger branch value, which is {answer}.",
+				question:    "O jogador 1 na raiz escolhe entre o ramo A e o ramo B. No ramo A, o jogador 2 escolhe entre os pagamentos {a} e {b} para o jogador 1; no ramo B, o jogador 2 escolhe entre os pagamentos {c} e {d}. Encontre o pagamento do jogador 1 no equilíbrio perfeito em subjogos.",
+				explanation: "Resolver cada subjogo por indução retroativa dá min({a},{b}) no ramo A e min({c},{d}) no ramo B. O jogador 1 seleciona o maior valor de ramo, que é {answer}.",
 			},
 			{
 				kind:   "ef_spne_entry",
@@ -106,14 +106,14 @@ var extensiveFormConcepts = []concept{
 					}
 					return p["e"]
 				},
-				question:    "An incumbent earns {f} by fighting entry and {a} by accommodating it. A potential entrant earns {o} by staying out, {e} by entering if accommodated and loses {d} by entering if fought. Find the entrant's payoff in the subgame-perfect equilibrium.",
-				explanation: "If {f} is at least {a} the incumbent credibly fights, so the entrant stays out and earns {o}. Otherwise the incumbent accommodates and the entrant enters for {e}. The subgame-perfect payoff is {answer}.",
+				question:    "Um incumbente ganha {f} ao lutar contra a entrada e {a} ao acomodá-la. Um potencial entrante ganha {o} ao ficar de fora, {e} ao entrar se acomodado e perde {d} ao entrar se houver luta. Encontre o pagamento do entrante no equilíbrio perfeito em subjogos.",
+				explanation: "Se {f} é pelo menos {a}, o incumbente luta de forma crível, então o entrante fica de fora e ganha {o}. Caso contrário, o incumbente acomoda e o entrante entra para ganhar {e}. O pagamento perfeito em subjogos é {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.ef.credible_threats",
-		label: "Commitment, credible threats and Stackelberg leadership",
+		label: "Compromisso, ameaças críveis e liderança de Stackelberg",
 		families: [3]family{
 			{
 				kind:   "ef_cred_stackelberg",
@@ -125,8 +125,8 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return (p["A"] - p["c"]) / 4
 				},
-				question:    "A Stackelberg leader and a follower face inverse demand P = {A} - Q and each has marginal cost {c}. The leader commits first and the follower best responds. Find the follower's equilibrium quantity.",
-				explanation: "The follower chooses q2 = ({A}-{c}-q1)/2. The leader chooses q1 = ({A}-{c})/2, so the follower supplies ({A}-{c})/4 = {answer}.",
+				question:    "Um líder de Stackelberg e um seguidor enfrentam demanda inversa P = {A} - Q e cada um tem custo marginal {c}. O líder se compromete primeiro e o seguidor responde da melhor forma. Encontre a quantidade de equilíbrio do seguidor.",
+				explanation: "O seguidor escolhe q2 = ({A}-{c}-q1)/2. O líder escolhe q1 = ({A}-{c})/2, então o seguidor oferta ({A}-{c})/4 = {answer}.",
 			},
 			{
 				kind:   "ef_cred_threat_gain",
@@ -134,8 +134,8 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["f"] - p["a"]
 				},
-				question:    "An incumbent's payoff from fighting entry is {f} and its payoff from accommodating entry is {a}. Find the incumbent's payoff advantage from fighting rather than accommodating; a nonnegative value makes the fight threat credible.",
-				explanation: "The advantage is {f}-{a} = {answer}. The threat is credible precisely when this difference is nonnegative.",
+				question:    "O pagamento de um incumbente ao lutar contra a entrada é {f} e seu pagamento ao acomodar a entrada é {a}. Encontre a vantagem de pagamento do incumbente ao lutar em vez de acomodar; um valor não negativo torna a ameaça de luta crível.",
+				explanation: "A vantagem é {f}-{a} = {answer}. A ameaça é crível precisamente quando essa diferença é não negativa.",
 			},
 			{
 				kind:   "ef_cred_deterrence",
@@ -143,14 +143,14 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["M"] - p["D"] - p["C"]
 				},
-				question:    "An incumbent earns monopoly profit {M} if it deters entry and duopoly profit {D} if entry occurs. Deterrence requires a commitment cost {C}. Find the net gain from deterring entry.",
-				explanation: "Deterrence replaces {D} with {M} but costs {C}, so the net gain is {M}-{D}-{C} = {answer}. Deterrence is worthwhile only when this value is nonnegative.",
+				question:    "Um incumbente ganha lucro de monopólio {M} se impedir a entrada e lucro de duopólio {D} se a entrada ocorrer. A dissuasão exige um custo de compromisso {C}. Encontre o ganho líquido de impedir a entrada.",
+				explanation: "A dissuasão substitui {D} por {M}, mas custa {C}, então o ganho líquido é {M}-{D}-{C} = {answer}. A dissuasão vale a pena apenas quando esse valor é não negativo.",
 			},
 		},
 	},
 	{
 		id:    "games.ef.finitely_repeated",
-		label: "Finitely repeated games and unraveling",
+		label: "Jogos repetidos finitamente e desintegração",
 		families: [3]family{
 			{
 				kind:   "ef_finrep_total",
@@ -158,8 +158,8 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["T"] * p["u"]
 				},
-				question:    "A stage game is repeated for {T} periods and the stage payoff is {u} in every period. Find the total undiscounted payoff over all periods.",
-				explanation: "Total payoff is the per-period payoff times the number of periods, so {T}·{u} = {answer}.",
+				question:    "Um jogo de etapa é repetido por {T} períodos e o pagamento da etapa é {u} em todos os períodos. Encontre o pagamento total sem desconto ao longo de todos os períodos.",
+				explanation: "O pagamento total é o pagamento por período vezes o número de períodos, então {T}·{u} = {answer}.",
 			},
 			{
 				kind:   "ef_finrep_unravel",
@@ -167,8 +167,8 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["T"] * p["d"]
 				},
-				question:    "A finitely repeated game lasts {T} periods. Mutual cooperation would pay {c} per period, but the stage-game Nash equilibrium pays {d} per period. Find total payoff in the unique subgame-perfect equilibrium.",
-				explanation: "Backward induction unravels cooperation from the final period, so the stage Nash outcome {d} is played every period. Over {T} periods total payoff is {T}·{d} = {answer}.",
+				question:    "Um jogo repetido finitamente dura {T} períodos. A cooperação mútua pagaria {c} por período, mas o equilíbrio de Nash do jogo de etapa paga {d} por período. Encontre o pagamento total no único equilíbrio perfeito em subjogos.",
+				explanation: "A indução retroativa desintegra a cooperação a partir do período final, então o resultado de Nash da etapa {d} é jogado em todos os períodos. Ao longo de {T} períodos, o pagamento total é {T}·{d} = {answer}.",
 			},
 			{
 				kind:   "ef_finrep_last_gain",
@@ -180,14 +180,14 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["t"] - p["c"]
 				},
-				question:    "In the final period of a finitely repeated game cooperation pays {c} and deviating pays {t}. Find the one-period gain from deviating.",
-				explanation: "The final period has no continuation value, so the deviation gain is {t}-{c} = {answer}.",
+				question:    "No período final de um jogo repetido finitamente, cooperar paga {c} e desviar paga {t}. Encontre o ganho de um período ao desviar.",
+				explanation: "O período final não tem valor de continuação, então o ganho do desvio é {t}-{c} = {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.ef.infinitely_repeated",
-		label: "Infinitely repeated games and discounted payoffs",
+		label: "Jogos repetidos infinitamente e pagamentos descontados",
 		families: [3]family{
 			{
 				kind:   "ef_infrep_pv_const",
@@ -200,8 +200,8 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["u"] * p["b"] / (p["b"] - p["a"])
 				},
-				question:    "An infinitely repeated game has discount factor {a}/{b} and pays a constant stage payoff {u} every period starting now. Find the present value of the infinite payoff stream.",
-				explanation: "The geometric series sums to u/(1-delta) = {u}/(1-{a}/{b}) = {u}·{b}/({b}-{a}) = {answer}.",
+				question:    "Um jogo repetido infinitamente tem fator de desconto {a}/{b} e paga um pagamento de etapa constante {u} a cada período a partir de agora. Encontre o valor presente do fluxo infinito de pagamentos.",
+				explanation: "A série geométrica soma u/(1-delta) = {u}/(1-{a}/{b}) = {u}·{b}/({b}-{a}) = {answer}.",
 			},
 			{
 				kind:   "ef_infrep_continuation",
@@ -214,8 +214,8 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["a"] * p["u"] / (p["b"] - p["a"])
 				},
-				question:    "An infinitely repeated game has discount factor {a}/{b} and a constant stage payoff {u}. The stream starts one period from now rather than today. Find its present value.",
-				explanation: "Delaying the stream one period multiplies the usual value by delta, giving delta·u/(1-delta) = ({a}/{b})·{u}/(1-{a}/{b}) = {answer}.",
+				question:    "Um jogo repetido infinitamente tem fator de desconto {a}/{b} e um pagamento de etapa constante {u}. O fluxo começa um período a partir de agora, em vez de hoje. Encontre seu valor presente.",
+				explanation: "Atrasar o fluxo em um período multiplica o valor usual por delta, resultando em delta·u/(1-delta) = ({a}/{b})·{u}/(1-{a}/{b}) = {answer}.",
 			},
 			{
 				kind:   "ef_infrep_alternating",
@@ -228,14 +228,14 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return (4*p["a"] + 2*p["b"]) / 3
 				},
-				question:    "An infinitely repeated game has discount factor 1/2. Payoffs alternate between {a} in odd periods and {b} in even periods, starting with {a} in period 0. Find the present value of the payoff stream.",
-				explanation: "Pairing periods gives (a + delta·b)/(1-delta squared) = ({a}+{b}/2)/(3/4) = (4·{a}+2·{b})/3 = {answer}.",
+				question:    "Um jogo repetido infinitamente tem fator de desconto 1/2. Os pagamentos alternam entre {a} em períodos ímpares e {b} em períodos pares, começando com {a} no período 0. Encontre o valor presente do fluxo de pagamentos.",
+				explanation: "Agrupar os períodos dá (a + delta·b)/(1-delta ao quadrado) = ({a}+{b}/2)/(3/4) = (4·{a}+2·{b})/3 = {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.ef.grim_trigger",
-		label: "Trigger strategies and patience thresholds",
+		label: "Estratégias de gatilho e limiares de paciência",
 		families: [3]family{
 			{
 				kind:   "ef_grim_threshold",
@@ -250,8 +250,8 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return 100 * (p["d"] - p["c"]) / (p["d"] - p["p"])
 				},
-				question:    "In a repeated game cooperation pays {c} per period, a one-period deviation pays {d} and perpetual punishment pays {p} per period. Find the minimum discount factor, expressed as an integer percentage, that sustains cooperation under grim trigger.",
-				explanation: "Cooperation is sustainable when c/(1-delta) is at least d + delta·p/(1-delta), equivalently delta is at least (d-c)/(d-p). Here that percentage is 100·({d}-{c})/({d}-{p}) = {answer} percent.",
+				question:    "Em um jogo repetido, cooperar paga {c} por período, um desvio de um período paga {d} e a punição perpétua paga {p} por período. Encontre o fator de desconto mínimo, expresso como uma porcentagem inteira, que sustenta a cooperação sob gatilho implacável.",
+				explanation: "A cooperação é sustentável quando c/(1-delta) é pelo menos d + delta·p/(1-delta), equivalentemente delta é pelo menos (d-c)/(d-p). Aqui essa porcentagem é 100·({d}-{c})/({d}-{p}) = {answer} por cento.",
 			},
 			{
 				kind:   "ef_grim_deviation_value",
@@ -264,8 +264,8 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["d"] + p["a"]*p["p"]/(p["b"]-p["a"])
 				},
-				question:    "A repeated game has discount factor {a}/{b}. A player deviates today for payoff {d} and then receives punishment payoff {p} in every later period. Find the present value of this deviation plan.",
-				explanation: "The value is d + delta·p/(1-delta) = {d} + ({a}/{b})·{p}/(1-{a}/{b}), which simplifies to {answer}.",
+				question:    "Um jogo repetido tem fator de desconto {a}/{b}. Um jogador desvia hoje para obter pagamento {d} e então recebe pagamento de punição {p} em todos os períodos posteriores. Encontre o valor presente deste plano de desvio.",
+				explanation: "O valor é d + delta·p/(1-delta) = {d} + ({a}/{b})·{p}/(1-{a}/{b}), que simplifica para {answer}.",
 			},
 			{
 				kind:   "ef_grim_net_gain",
@@ -279,14 +279,14 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["d"] - 5*p["c"] + 4*p["p"]
 				},
-				question:    "In a grim trigger game with discount factor 4/5, cooperation pays {c} per period, deviating today pays {d} and punishment pays {p} forever after. Find the net present-value gain of deviating today relative to cooperating forever.",
-				explanation: "Cooperating forever is worth 5·{c} and deviating today is worth {d}+4·{p}. Subtracting gives {answer}.",
+				question:    "Em um jogo de gatilho implacável com fator de desconto 4/5, cooperar paga {c} por período, desviar hoje paga {d} e a punição paga {p} para sempre depois. Encontre o ganho líquido em valor presente de desviar hoje em relação a cooperar para sempre.",
+				explanation: "Cooperar para sempre vale 5·{c} e desviar hoje vale {d}+4·{p}. Subtraindo dá {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.ef.folk_theorem",
-		label: "Folk theorem for repeated games",
+		label: "Teorema popular para jogos repetidos",
 		families: [3]family{
 			{
 				kind:   "ef_folk_convex_combo",
@@ -300,8 +300,8 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return (p["p"]*p["a"] + (100-p["p"])*p["b"]) / 100
 				},
-				question:    "A feasible payoff for a repeated game is a convex combination that puts weight {p} percent on stage payoff {a} and the remaining weight on {b}. Find the feasible payoff.",
-				explanation: "The convex combination is ({p}·{a}+(100-{p})·{b})/100 = {answer}.",
+				question:    "Um pagamento factível para um jogo repetido é uma combinação convexa que atribui peso {p} por cento ao pagamento de etapa {a} e o peso restante a {b}. Encontre o pagamento factível.",
+				explanation: "A combinação convexa é ({p}·{a}+(100-{p})·{b})/100 = {answer}.",
 			},
 			{
 				kind:   "ef_folk_cycle_average",
@@ -315,8 +315,8 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return (p["a"] + p["b"] + p["c"]) / 3
 				},
-				question:    "A repeated game cycles through three stage payoffs {a}, {b} and {c}, spending one third of the time in each. Find the long-run average payoff.",
-				explanation: "The long-run average is the equal average of the three payoffs, ({a}+{b}+{c})/3 = {answer}.",
+				question:    "Um jogo repetido alterna entre três pagamentos de etapa {a}, {b} e {c}, passando um terço do tempo em cada um. Encontre o pagamento médio de longo prazo.",
+				explanation: "A média de longo prazo é a média igual dos três pagamentos, ({a}+{b}+{c})/3 = {answer}.",
 			},
 			{
 				kind:   "ef_folk_minmax",
@@ -324,14 +324,14 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return maxInt(minInt(p["a"], p["b"]), minInt(p["c"], p["d"]))
 				},
-				question:    "A repeated game has the zero-sum stage matrix with row payoffs {a}, {b} in the top row and {c}, {d} in the bottom row. Find player 1's maximin value, the individually rational lower bound in the folk theorem.",
-				explanation: "Player 1 guarantees min({a},{b}) in the top row and min({c},{d}) in the bottom row. The maximin value is the larger guarantee, {answer}.",
+				question:    "Um jogo repetido tem a matriz de etapa de soma zero com pagamentos da linha {a}, {b} na linha superior e {c}, {d} na linha inferior. Encontre o valor maximin do jogador 1, o limite inferior individualmente racional no teorema popular.",
+				explanation: "O jogador 1 garante min({a},{b}) na linha superior e min({c},{d}) na linha inferior. O valor maximin é a maior garantia, {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.ef.rubinstein_bargaining",
-		label: "Alternating-offer Rubinstein bargaining",
+		label: "Barganha de Rubinstein com ofertas alternadas",
 		families: [3]family{
 			{
 				kind:   "ef_rub_pie_payoff",
@@ -347,8 +347,8 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["P"] * p["q"] / (p["p"] + p["q"])
 				},
-				question:    "In alternating-offer Rubinstein bargaining both players have discount factor {p}/{q} and bargain over a pie of size {P}. Find the first proposer's equilibrium payoff.",
-				explanation: "With equal discount factors the first proposer receives 1/(1+delta) of the pie, which is {q}/({p}+{q}) of {P} and equals {answer}.",
+				question:    "Na barganha de Rubinstein com ofertas alternadas, ambos os jogadores têm fator de desconto {p}/{q} e barganham sobre um bolo de tamanho {P}. Encontre o pagamento de equilíbrio do primeiro proponente.",
+				explanation: "Com fatores de desconto iguais, o primeiro proponente recebe 1/(1+delta) do bolo, que é {q}/({p}+{q}) de {P} e é igual a {answer}.",
 			},
 			{
 				kind:   "ef_rub_delayed_agreement",
@@ -360,8 +360,8 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["S"] / ipow(2, p["k"])
 				},
-				question:    "Bargaining over surplus {S} reaches agreement after {k} periods, and both players discount future payoffs by 1/2 per period. Find the present value of the agreement.",
-				explanation: "Discounting {S} by (1/2) to the power k gives {S}/2 to the power k = {answer}.",
+				question:    "A barganha sobre o excedente {S} chega a um acordo após {k} períodos, e ambos os jogadores descontam pagamentos futuros por 1/2 por período. Encontre o valor presente do acordo.",
+				explanation: "Descontar {S} por (1/2) elevado a k dá {S}/2 elevado a k = {answer}.",
 			},
 			{
 				kind:   "ef_rub_breakdown",
@@ -373,14 +373,14 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return 100 * p["u"] / p["q"]
 				},
-				question:    "Bargaining starts with a payoff {u} received today. After each round the process ends with probability {q} percent and otherwise continues to another round with the same undiscounted payoff {u}. Find the expected present value of the payoff stream.",
-				explanation: "After each paid round the process survives with probability 1-{q}/100, which acts like a discount factor. The geometric stream is worth u/(q/100) = 100·{u}/{q} = {answer}.",
+				question:    "A barganha começa com um pagamento {u} recebido hoje. Após cada rodada, o processo termina com probabilidade {q} por cento e, caso contrário, continua para outra rodada com o mesmo pagamento não descontado {u}. Encontre o valor presente esperado do fluxo de pagamentos.",
+				explanation: "Após cada rodada paga, o processo sobrevive com probabilidade 1-{q}/100, que age como um fator de desconto. O fluxo geométrico vale u/(q/100) = 100·{u}/{q} = {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.ef.behavioral_kuhn",
-		label: "Perfect recall and Kuhn's equivalence theorem",
+		label: "Memória perfeita e teorema de equivalência de Kuhn",
 		families: [3]family{
 			{
 				kind:   "ef_kuhn_pure_count",
@@ -388,8 +388,8 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return ipow(p["a"], p["h"])
 				},
-				question:    "A player with perfect recall has {h} information sets and {a} available actions at each. Find the number of pure strategies that Kuhn's equivalence theorem relates to behavior strategies.",
-				explanation: "A pure strategy assigns one action to each of the {h} information sets, giving {a} to the power h = {answer} pure strategies.",
+				question:    "Um jogador com memória perfeita tem {h} conjuntos de informação e {a} ações disponíveis em cada um. Encontre o número de estratégias puras que o teorema de equivalência de Kuhn relaciona com estratégias comportamentais.",
+				explanation: "Uma estratégia pura atribui uma ação a cada um dos {h} conjuntos de informação, dando {a} elevado a h = {answer} estratégias puras.",
 			},
 			{
 				kind:   "ef_kuhn_path_prob",
@@ -403,8 +403,8 @@ var extensiveFormConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["p"] * p["q"] * p["r"] / 1000
 				},
-				question:    "A behavioral strategy chooses a particular action at three successive information sets with probabilities {p}, {q} and {r} percent. In 1000 independent playthroughs, find the expected number of playthroughs that follow this exact path.",
-				explanation: "The path probability is ({p}/100)·({q}/100)·({r}/100). Multiplying by 1000 gives {answer} expected playthroughs.",
+				question:    "Uma estratégia comportamental escolhe uma ação particular em três conjuntos de informação sucessivos com probabilidades {p}, {q} e {r} por cento. Em 1000 execuções independentes, encontre o número esperado de execuções que seguem exatamente este caminho.",
+				explanation: "A probabilidade do caminho é ({p}/100)·({q}/100)·({r}/100). Multiplicando por 1000 dá {answer} execuções esperadas.",
 			},
 			{
 				kind:   "ef_kuhn_behavior_payoff",
@@ -421,8 +421,8 @@ var extensiveFormConcepts = []concept{
 					cont := (p["q"]*p["u2"] + (100-p["q"])*p["u3"]) / 100
 					return (p["p"]*p["u1"] + (100-p["p"])*cont) / 100
 				},
-				question:    "At the root a player randomizes between an immediate payoff {u1} and a continuation node, choosing the immediate action with probability {p} percent. At the continuation node the player receives {u2} or {u3}, choosing {u2} with probability {q} percent. Find the expected payoff of this behavior strategy.",
-				explanation: "The continuation value is ({q}·{u2}+(100-{q})·{u3})/100. Weighting it against {u1} by the root probability {p} gives {answer}.",
+				question:    "Na raiz, um jogador randomiza entre um pagamento imediato {u1} e um nó de continuação, escolhendo a ação imediata com probabilidade {p} por cento. No nó de continuação, o jogador recebe {u2} ou {u3}, escolhendo {u2} com probabilidade {q} por cento. Encontre o pagamento esperado dessa estratégia de comportamento.",
+				explanation: "O valor de continuação é ({q}·{u2}+(100-{q})·{u3})/100. Ponderando-o em relação a {u1} pela probabilidade da raiz {p}, obtém-se {answer}.",
 			},
 		},
 	},

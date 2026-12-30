@@ -24,7 +24,7 @@ func calcDistinct(correct string, candidates ...string) []string {
 		seen[c] = true
 		out = append(out, c)
 	}
-	for _, c := range []string{"0", "1", "-1", "none of these"} {
+	for _, c := range []string{"0", "1", "-1", "nenhuma destas"} {
 		if len(out) == 3 {
 			break
 		}
@@ -59,22 +59,22 @@ func iteratedLimitClaims() []calcMCClaim {
 	product := fmt.Sprintf("%d", a*b)
 	return []calcMCClaim{
 		{
-			q:           fmt.Sprintf("What is the limit of f(x,y) = x^%d + y^%d as (x,y) tends to (%d, %d)?", p, q, a, b),
+			q:           fmt.Sprintf("Qual é o limite de f(x,y) = x^%d + y^%d quando (x,y) tende a (%d, %d)?", p, q, a, b),
 			correct:     sum,
 			distractors: calcDistinct(sum, fmt.Sprintf("%d", a+b), fmt.Sprintf("%d", a*p+b*q), fmt.Sprintf("%d", a*b)),
-			reason:      fmt.Sprintf("A sum of powers is continuous, so substituting gives %d^%d + %d^%d = %s.", a, p, b, q, sum),
+			reason:      fmt.Sprintf("Uma soma de potências é contínua, então a substituição dá %d^%d + %d^%d = %s.", a, p, b, q, sum),
 		},
 		{
-			q:           fmt.Sprintf("What is the limit of (x^2 - y^2)/(x - y) as (x,y) tends to (%d, %d)?", a, b),
+			q:           fmt.Sprintf("Qual é o limite de (x^2 - y^2)/(x - y) quando (x,y) tende a (%d, %d)?", a, b),
 			correct:     linear,
 			distractors: calcDistinct(linear, fmt.Sprintf("%d", a-b), "0", fmt.Sprintf("%d", a*b)),
-			reason:      fmt.Sprintf("The numerator factors as (x - y)(x + y), so along the punctured domain the function is x + y, which tends to %s.", linear),
+			reason:      fmt.Sprintf("O numerador fatora como (x - y)(x + y), então no domínio perfurado a função é x + y, que tende a %s.", linear),
 		},
 		{
-			q:           fmt.Sprintf("What is the limit of f(x,y) = x y as (x,y) tends to (%d, %d)?", a, b),
+			q:           fmt.Sprintf("Qual é o limite de f(x,y) = x y quando (x,y) tende a (%d, %d)?", a, b),
 			correct:     product,
 			distractors: calcDistinct(product, fmt.Sprintf("%d", a+b), fmt.Sprintf("%d", a-1), fmt.Sprintf("%d", 2*a*b)),
-			reason:      fmt.Sprintf("The product is continuous, so the limit is %d * %d = %s.", a, b, product),
+			reason:      fmt.Sprintf("O produto é contínuo, então o limite é %d * %d = %s.", a, b, product),
 		},
 	}
 }
@@ -92,22 +92,22 @@ func vectorIdentityClaims() []calcMCClaim {
 	scaled := fmt.Sprintf("%d", k*dotValue)
 	return []calcMCClaim{
 		{
-			q:           fmt.Sprintf("For the vector v = (%d, %d), what is |v|^2?", p, q),
+			q:           fmt.Sprintf("Para o vetor v = (%d, %d), qual é |v|^2?", p, q),
 			correct:     normSquared,
 			distractors: calcDistinct(normSquared, fmt.Sprintf("%d", p+q), fmt.Sprintf("%d", (p+q)*(p+q)), fmt.Sprintf("%d", p*q)),
-			reason:      fmt.Sprintf("The squared norm is the sum of squared components: %d + %d = %s.", p*p, q*q, normSquared),
+			reason:      fmt.Sprintf("A norma ao quadrado é a soma dos quadrados das componentes: %d + %d = %s.", p*p, q*q, normSquared),
 		},
 		{
-			q:           fmt.Sprintf("For u = (%d, %d) and v = (%d, %d), what is u · v?", p, q, r, s),
+			q:           fmt.Sprintf("Para u = (%d, %d) e v = (%d, %d), qual é u · v?", p, q, r, s),
 			correct:     dot,
 			distractors: calcDistinct(dot, fmt.Sprintf("%d", p*s+q*r), fmt.Sprintf("%d", p*r-q*s), fmt.Sprintf("%d", (p+r)*(q+s))),
-			reason:      fmt.Sprintf("The dot product multiplies matching components and adds: %d*%d + %d*%d = %s.", p, r, q, s, dot),
+			reason:      fmt.Sprintf("O produto escalar multiplica as componentes correspondentes e soma: %d*%d + %d*%d = %s.", p, r, q, s, dot),
 		},
 		{
-			q:           fmt.Sprintf("If u · v = %d, what is (%du) · v?", dotValue, k),
+			q:           fmt.Sprintf("Se u · v = %d, qual é (%du) · v?", dotValue, k),
 			correct:     scaled,
 			distractors: calcDistinct(scaled, fmt.Sprintf("%d", dotValue), fmt.Sprintf("%d", dotValue+k), fmt.Sprintf("%d", dotValue*dotValue)),
-			reason:      fmt.Sprintf("The dot product is linear in each argument, so the factor %d multiplies the result: %s.", k, scaled),
+			reason:      fmt.Sprintf("O produto escalar é linear em cada argumento, então o fator %d multiplica o resultado: %s.", k, scaled),
 		},
 	}
 }

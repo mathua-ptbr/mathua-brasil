@@ -68,11 +68,11 @@ func (g *metricGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			y2 := y1 + dy
 			dist := dx + dy
 			ansStr := strconv.Itoa(dist)
-			q := fmt.Sprintf("Under the taxicab metric \\(d_1(P, Q) = |x_1 - x_2| + |y_1 - y_2|\\) on \\(\\mathbb{R}^2\\), compute the distance between the points \\((%d, %d)\\) and \\((%d, %d)\\).", x1, y1, x2, y2)
+			q := fmt.Sprintf("Sob a métrica do táxi \\(d_1(P, Q) = |x_1 - x_2| + |y_1 - y_2|\\) em \\(\\mathbb{R}^2\\), calcule a distância entre os pontos \\((%d, %d)\\) e \\((%d, %d)\\).", x1, y1, x2, y2)
 			if strings.Contains(q, ansStr) {
 				continue
 			}
-			ex := fmt.Sprintf("The coordinate differences are \\(|%d - %d| = %d\\) and \\(|%d - %d| = %d\\). Summing them yields \\(d_1 = %d + %d = %d\\).",
+			ex := fmt.Sprintf("As diferenças das coordenadas são \\(|%d - %d| = %d\\) e \\(|%d - %d| = %d\\). Somando-as, obtém-se \\(d_1 = %d + %d = %d\\).",
 				x1, x2, dx, y1, y2, dy, dx, dy, dist)
 			return generator.Problem{
 				Question:    q,
@@ -90,11 +90,11 @@ func (g *metricGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			// Discrete metric ball cardinality for radius > 1
 			n := rand.Intn(15) + 6 // 6 to 20
 			ansStr := strconv.Itoa(n)
-			q := fmt.Sprintf("Let \\(X\\) be a finite set with %d distinct elements equipped with the discrete metric. How many points are contained in the open ball \\(B_2(x_0) = \\{y \\in X : d(x_0, y) < 2\\}\\)?", n)
+			q := fmt.Sprintf("Seja \\(X\\) um conjunto finito com %d elementos distintos munido da métrica discreta. Quantos pontos estão contidos na bola aberta \\(B_2(x_0) = \\{y \\in X : d(x_0, y) < 2\\}\\)?", n)
 			if strings.Contains(q, ansStr) {
 				continue
 			}
-			ex := fmt.Sprintf("In the discrete metric, any two distinct elements have distance 1, and every element has distance 0 from itself. Because radius 2 exceeds 1, every point in \\(X\\) satisfies \\(d(x_0, y) < 2\\). Thus the ball equals the entire set \\(X\\), containing %d elements.", n)
+			ex := fmt.Sprintf("Na métrica discreta, quaisquer dois elementos distintos têm distância 1, e todo elemento tem distância 0 de si mesmo. Como o raio 2 excede 1, todo ponto de \\(X\\) satisfaz \\(d(x_0, y) < 2\\). Assim, a bola é igual ao conjunto inteiro \\(X\\), contendo %d elementos.", n)
 			return generator.Problem{
 				Question:    q,
 				Answer:      ansStr,
@@ -113,11 +113,11 @@ func (g *metricGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			}
 			maxBound := dXY + dYZ
 			ansStr := strconv.Itoa(maxBound)
-			q := fmt.Sprintf("In a metric space \\((X, d)\\), three points satisfy \\(d(x, y) = %d\\) and \\(d(y, z) = %d\\). What is the maximum possible value of the distance \\(d(x, z)\\)?", dXY, dYZ)
+			q := fmt.Sprintf("Em um espaço métrico \\((X, d)\\), três pontos satisfazem \\(d(x, y) = %d\\) e \\(d(y, z) = %d\\). Qual é o valor máximo possível da distância \\(d(x, z)\\)?", dXY, dYZ)
 			if strings.Contains(q, ansStr) {
 				continue
 			}
-			ex := fmt.Sprintf("By the triangle inequality, \\(d(x, z) \\le d(x, y) + d(y, z)\\). Substituting gives \\(d(x, z) \\le %d + %d = %d\\).", dXY, dYZ, maxBound)
+			ex := fmt.Sprintf("Pela desigualdade triangular, \\(d(x, z) \\le d(x, y) + d(y, z)\\). Substituindo, obtém-se \\(d(x, z) \\le %d + %d = %d\\).", dXY, dYZ, maxBound)
 			return generator.Problem{
 				Question:    q,
 				Answer:      ansStr,
@@ -131,9 +131,9 @@ func (g *metricGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		}
 	}
 	return generator.Problem{
-		Question:    "Under the taxicab metric on \\(\\mathbb{R}^2\\), compute the distance between \\((1, 1)\\) and \\((4, 5)\\).",
+		Question:    "Sob a métrica do táxi em \\(\\mathbb{R}^2\\), calcule a distância entre \\((1, 1)\\) e \\((4, 5)\\).",
 		Answer:      "7",
-		Explanation: "The sum of absolute differences is 3 + 4 = 7.",
+		Explanation: "A soma das diferenças absolutas é 3 + 4 = 7.",
 	}
 }
 
@@ -180,9 +180,9 @@ func (g *fundamentalGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	case 0:
 		// n-torus T^n = (S^1)^n, pi_1(T^n) = Z^n (rank n).
 		n := rand.Intn(5) + 2
-		q := fmt.Sprintf("What is the rank (number of independent \\(\\mathbb{Z}\\) factors) of the fundamental group \\(\\pi_1(T^{%d})\\) of the %d-dimensional torus \\(T^{%d} = (S^1)^{%d}\\)?",
+		q := fmt.Sprintf("Qual é o posto (número de fatores \\(\\mathbb{Z}\\) independentes) do grupo fundamental \\(\\pi_1(T^{%d})\\) do toro %d-dimensional \\(T^{%d} = (S^1)^{%d}\\)?",
 			n, n, n, n)
-		exp := fmt.Sprintf("The %d-torus is the product of %d circles, so \\(\\pi_1(T^{%d}) \\cong \\pi_1(S^1)^{%d} \\cong \\mathbb{Z}^{%d}\\). The rank of \\(\\mathbb{Z}^{%d}\\) is %d.",
+		exp := fmt.Sprintf("O toro %d-dimensional é o produto de %d círculos, então \\(\\pi_1(T^{%d}) \\cong \\pi_1(S^1)^{%d} \\cong \\mathbb{Z}^{%d}\\). O posto de \\(\\mathbb{Z}^{%d}\\) é %d.",
 			n, n, n, n, n, n, n)
 		return generator.Problem{
 			Question:    q,
@@ -198,9 +198,9 @@ func (g *fundamentalGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	case 1:
 		// Wedge of k circles, pi_1 = F_k (free group of rank k).
 		k := rand.Intn(6) + 2
-		q := fmt.Sprintf("By the Seifert-van Kampen theorem, the fundamental group of a wedge sum of %d circles \\(\\bigvee_{i=1}^{%d} S^1\\) is the free group \\(F_{%d}\\). What is the rank (number of free generators) of \\(\\pi_1\\left(\\bigvee_{i=1}^{%d} S^1\\right)\\)?",
+		q := fmt.Sprintf("Pelo teorema de Seifert-van Kampen, o grupo fundamental de uma soma wedge de %d círculos \\(\\bigvee_{i=1}^{%d} S^1\\) é o grupo livre \\(F_{%d}\\). Qual é o posto (número de geradores livres) de \\(\\pi_1\\left(\\bigvee_{i=1}^{%d} S^1\\right)\\)?",
 			k, k, k, k)
-		exp := fmt.Sprintf("A wedge of %d circles at a common basepoint has fundamental group isomorphic to the free product of %d copies of \\(\\pi_1(S^1) \\cong \\mathbb{Z}\\), which is the free group on %d generators. The rank is %d.",
+		exp := fmt.Sprintf("Uma wedge de %d círculos em um ponto base comum tem grupo fundamental isomorfo ao produto livre de %d cópias de \\(\\pi_1(S^1) \\cong \\mathbb{Z}\\), que é o grupo livre em %d geradores. O posto é %d.",
 			k, k, k, k)
 		return generator.Problem{
 			Question:    q,
@@ -216,9 +216,9 @@ func (g *fundamentalGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	case 2:
 		// Punctured plane R^2 \ {p_1, ..., p_k}, deformation retracts to wedge of k circles.
 		k := rand.Intn(6) + 2
-		q := fmt.Sprintf("The Euclidean plane minus %d distinct points, \\(\\mathbb{R}^2 \\setminus \\{p_1, \\dots, p_{%d}\\}\\), deformation retracts onto a wedge sum of circles. What is the rank of its fundamental group?",
+		q := fmt.Sprintf("O plano euclidiano menos %d pontos distintos, \\(\\mathbb{R}^2 \\setminus \\{p_1, \\dots, p_{%d}\\}\\), retrai por deformação sobre uma soma wedge de círculos. Qual é o posto de seu grupo fundamental?",
 			k, k)
-		exp := fmt.Sprintf("Removing %d points from \\(\\mathbb{R}^2\\) leaves a space homotopy equivalent to a bouquet of %d circles. Its fundamental group is the free group on %d generators, so the rank is %d.",
+		exp := fmt.Sprintf("Remover %d pontos de \\(\\mathbb{R}^2\\) deixa um espaço homotopicamente equivalente a um buquê de %d círculos. Seu grupo fundamental é o grupo livre em %d geradores, então o posto é %d.",
 			k, k, k, k)
 		return generator.Problem{
 			Question:    q,
@@ -246,9 +246,9 @@ func (g *fundamentalGen) Generate(ctx generator.GeneratorContext) generator.Prob
 				break
 			}
 		}
-		q := fmt.Sprintf("The 3-dimensional lens space \\(L(%d, %d)\\) has fundamental group isomorphic to the cyclic group \\(\\mathbb{Z}/%d\\mathbb{Z}\\). What is the order of \\(\\pi_1(L(%d, %d))\\)?",
+		q := fmt.Sprintf("O espaço lenticular tridimensional \\(L(%d, %d)\\) tem grupo fundamental isomorfo ao grupo cíclico \\(\\mathbb{Z}/%d\\mathbb{Z}\\). Qual é a ordem de \\(\\pi_1(L(%d, %d))\\)?",
 			p, qVal, p, p, qVal)
-		exp := fmt.Sprintf("By definition, the lens space \\(L(%d, %d)\\) is the quotient of \\(S^3\\) by a free action of \\(\\mathbb{Z}/%d\\mathbb{Z}\\). Since \\(S^3\\) is simply connected, \\(\\pi_1(L(%d, %d)) \\cong \\mathbb{Z}/%d\\mathbb{Z}\\), which has order %d.",
+		exp := fmt.Sprintf("Por definição, o espaço lenticular \\(L(%d, %d)\\) é o quociente de \\(S^3\\) por uma ação livre de \\(\\mathbb{Z}/%d\\mathbb{Z}\\). Como \\(S^3\\) é simplesmente conexo, \\(\\pi_1(L(%d, %d)) \\cong \\mathbb{Z}/%d\\mathbb{Z}\\), que tem ordem %d.",
 			p, qVal, p, p, qVal, p, p)
 		return generator.Problem{
 			Question:    q,
@@ -266,9 +266,9 @@ func (g *fundamentalGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		// Surface of genus g, rank of abelianized fundamental group is 2g.
 		gVal := rand.Intn(5) + 1
 		rank := 2 * gVal
-		q := fmt.Sprintf("For a closed connected orientable surface \\(\\Sigma_{%d}\\) of genus %d, what is the rank of the abelianized fundamental group \\(\\pi_1(\\Sigma_{%d})^{ab} \\cong H_1(\\Sigma_{%d}, \\mathbb{Z})\\)?",
+		q := fmt.Sprintf("Para uma superfície fechada, conexa e orientável \\(\\Sigma_{%d}\\) de gênero %d, qual é o posto do grupo fundamental abelianizado \\(\\pi_1(\\Sigma_{%d})^{ab} \\cong H_1(\\Sigma_{%d}, \\mathbb{Z})\\)?",
 			gVal, gVal, gVal, gVal)
-		exp := fmt.Sprintf("The fundamental group of a surface of genus %d has %d generator pairs \\(a_i, b_i\\) subject to a single relation \\(\\prod [a_i, b_i] = 1\\). In the abelianization, all commutators become trivial, leaving \\(\\mathbb{Z}^{2g} = \\mathbb{Z}^{%d}\\) of rank %d.",
+		exp := fmt.Sprintf("O grupo fundamental de uma superfície de gênero %d tem %d pares de geradores \\(a_i, b_i\\) sujeitos a uma única relação \\(\\prod [a_i, b_i] = 1\\). Na abelianização, todos os comutadores se tornam triviais, restando \\(\\mathbb{Z}^{2g} = \\mathbb{Z}^{%d}\\) de posto %d.",
 			gVal, gVal, rank, rank)
 		return generator.Problem{
 			Question:    q,
@@ -284,9 +284,9 @@ func (g *fundamentalGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	default:
 		// Sphere S^n for n >= 2, simply connected, order of pi_1 is 1.
 		n := rand.Intn(5) + 2
-		q := fmt.Sprintf("For the %d-dimensional sphere \\(S^{%d}\\), what is the order of the fundamental group \\(\\pi_1(S^{%d})\\)?",
+		q := fmt.Sprintf("Para a esfera %d-dimensional \\(S^{%d}\\), qual é a ordem do grupo fundamental \\(\\pi_1(S^{%d})\\)?",
 			n, n, n)
-		exp := fmt.Sprintf("Every sphere \\(S^n\\) with \\(n \\ge 2\\) is simply connected: every loop can be homotoped away from a point and contracted to the basepoint. The fundamental group is trivial (order 1).")
+		exp := fmt.Sprintf("Toda esfera \\(S^n\\) com \\(n \\ge 2\\) é simplesmente conexa: todo laço pode ser homotopado para longe de um ponto e contraído até o ponto base. O grupo fundamental é trivial (ordem 1).")
 		return generator.Problem{
 			Question:    q,
 			Answer:      "1",
@@ -355,20 +355,20 @@ func (g *dimensionGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	}
 	families := []family{
 		{fmt.Sprintf(`\mathbb{R}^{%d}`, n), n,
-			fmt.Sprintf(`Euclidean n-space has covering dimension n, and here n is %d`, n)},
+			fmt.Sprintf(`O espaço euclidiano n-dimensional tem dimensão de recobrimento n, e aqui n é %d`, n)},
 		{fmt.Sprintf(`S^{%d}`, n), n,
-			fmt.Sprintf(`an n-sphere is an n-dimensional manifold, and here n is %d`, n)},
+			fmt.Sprintf(`uma n-esfera é uma variedade n-dimensional, e aqui n é %d`, n)},
 		{fmt.Sprintf(`T^{%d}`, n), n,
-			fmt.Sprintf(`an n-torus has n independent circular directions, and here n is %d`, n)},
-		{`\text{the Cantor set}`, 0,
-			`the Cantor set is totally disconnected, and a totally disconnected compact metric space has covering dimension 0`},
+			fmt.Sprintf(`um n-toro tem n direções circulares independentes, e aqui n é %d`, n)},
+		{`\text{o conjunto de Cantor}`, 0,
+			`o conjunto de Cantor é totalmente desconexo, e um espaço métrico compacto totalmente desconexo tem dimensão de recobrimento 0`},
 	}
 	f := families[rand.Intn(len(families))]
 
 	return generator.Problem{
-		Question:    fmt.Sprintf(`What is the Lebesgue covering dimension of \(%s\)? (enter a number)`, f.space),
+		Question:    fmt.Sprintf(`Qual é a dimensão de recobrimento de Lebesgue de \(%s\)? (digite um número)`, f.space),
 		Answer:      strconv.Itoa(f.dim),
-		Explanation: fmt.Sprintf(`The covering dimension of \(%s\) is %d: %s.`, f.space, f.dim, f.rule),
+		Explanation: fmt.Sprintf(`A dimensão de recobrimento de \(%s\) é %d: %s.`, f.space, f.dim, f.rule),
 		Facts: map[string]string{
 			"space": f.space,
 			"dim":   strconv.Itoa(f.dim),
@@ -406,11 +406,11 @@ func (g *cellularHomologyGen) Generate(ctx generator.GeneratorContext) generator
 			gVal := rand.Intn(6) + 2 // 2 to 7
 			b1 := 2 * gVal
 			ansStr := strconv.Itoa(b1)
-			q := fmt.Sprintf("What is the first Betti number \\(b_1 = \\operatorname{rank} H_1(\\Sigma_{%d}; \\mathbb{Z})\\) of a closed orientable surface of genus %d?", gVal, gVal)
+			q := fmt.Sprintf("Qual é o primeiro número de Betti \\(b_1 = \\operatorname{rank} H_1(\\Sigma_{%d}; \\mathbb{Z})\\) de uma superfície fechada orientável de gênero %d?", gVal, gVal)
 			if strings.Contains(q, ansStr) {
 				continue
 			}
-			ex := fmt.Sprintf("A closed orientable surface of genus \\(g\\) has CW decomposition with 1 0-cell, \\(2g\\) 1-cells and 1 2-cell. The 2-cell boundary word is a product of commutators \\(\\prod [a_i, b_i]\\), which abelianizes to 0 in \\(H_1\\). Thus \\(H_1(\\Sigma_g) \\cong \\mathbb{Z}^{2g}\\), and \\(b_1 = 2 \\times %d = %d\\).", gVal, b1)
+			ex := fmt.Sprintf("Uma superfície fechada orientável de gênero \\(g\\) tem decomposição CW com 1 0-célula, \\(2g\\) 1-células e 1 2-célula. A palavra de fronteira da 2-célula é um produto de comutadores \\(\\prod [a_i, b_i]\\), que se abelianiza para 0 em \\(H_1\\). Assim, \\(H_1(\\Sigma_g) \\cong \\mathbb{Z}^{2g}\\), e \\(b_1 = 2 \\times %d = %d\\).", gVal, b1)
 			return generator.Problem{
 				Question:    q,
 				Answer:      ansStr,
@@ -426,11 +426,11 @@ func (g *cellularHomologyGen) Generate(ctx generator.GeneratorContext) generator
 			pVal := rand.Intn(3) + 1 // 1 to 3
 			b1 := 2*gVal + pVal - 1
 			ansStr := strconv.Itoa(b1)
-			q := fmt.Sprintf("Consider an orientable surface of genus %d with %d puncture(s). What is its first Betti number \\(b_1 = \\operatorname{rank} H_1(S; \\mathbb{Z})\\)?", gVal, pVal)
+			q := fmt.Sprintf("Considere uma superfície orientável de gênero %d com %d punctura(s). Qual é o seu primeiro número de Betti \\(b_1 = \\operatorname{rank} H_1(S; \\mathbb{Z})\\)?", gVal, pVal)
 			if strings.Contains(q, ansStr) {
 				continue
 			}
-			ex := fmt.Sprintf("An orientable surface of genus \\(g\\) with \\(p \\ge 1\\) punctures deformation retracts onto a 1-dimensional CW complex (a wedge of circles). Its Euler characteristic is \\(\\chi = 2 - 2g - p\\). Since \\(H_2(S) = 0\\) and \\(H_0(S) \\cong \\mathbb{Z}\\), we have \\(1 - b_1 = 2 - 2g - p\\), giving \\(b_1 = 2g + p - 1 = 2(%d) + %d - 1 = %d\\).", gVal, pVal, b1)
+			ex := fmt.Sprintf("Uma superfície orientável de gênero \\(g\\) com \\(p \\ge 1\\) puncturas se retrai por deformação a um complexo CW 1-dimensional (um buquê de círculos). Sua característica de Euler é \\(\\chi = 2 - 2g - p\\). Como \\(H_2(S) = 0\\) e \\(H_0(S) \\cong \\mathbb{Z}\\), temos \\(1 - b_1 = 2 - 2g - p\\), o que dá \\(b_1 = 2g + p - 1 = 2(%d) + %d - 1 = %d\\).", gVal, pVal, b1)
 			return generator.Problem{
 				Question:    q,
 				Answer:      ansStr,
@@ -446,11 +446,11 @@ func (g *cellularHomologyGen) Generate(ctx generator.GeneratorContext) generator
 			kVal := rand.Intn(5) + 2 // 2 to 6
 			b1 := kVal - 1
 			ansStr := strconv.Itoa(b1)
-			q := fmt.Sprintf("What is the free rank (first Betti number \\(b_1\\)) of the integral homology group \\(H_1(N_{%d}; \\mathbb{Z})\\) for the connected sum of %d real projective planes?", kVal, kVal)
+			q := fmt.Sprintf("Qual é o posto livre (primeiro número de Betti \\(b_1\\)) do grupo de homologia integral \\(H_1(N_{%d}; \\mathbb{Z})\\) para a soma conexa de %d planos projetivos reais?", kVal, kVal)
 			if strings.Contains(q, ansStr) {
 				continue
 			}
-			ex := fmt.Sprintf("The first homology of the non-orientable surface \\(N_k = k \\mathbb{RP}^2\\) is \\(H_1(N_k; \\mathbb{Z}) \\cong \\mathbb{Z}^{k-1} \\oplus \\mathbb{Z}_2\\). The torsion-free rank is the Betti number \\(b_1 = k - 1 = %d - 1 = %d\\).", kVal, b1)
+			ex := fmt.Sprintf("A primeira homologia da superfície não orientável \\(N_k = k \\mathbb{RP}^2\\) é \\(H_1(N_k; \\mathbb{Z}) \\cong \\mathbb{Z}^{k-1} \\oplus \\mathbb{Z}_2\\). O posto livre de torção é o número de Betti \\(b_1 = k - 1 = %d - 1 = %d\\).", kVal, b1)
 			return generator.Problem{
 				Question:    q,
 				Answer:      ansStr,
@@ -479,11 +479,11 @@ func (g *cellularHomologyGen) Generate(ctx generator.GeneratorContext) generator
 			d2.Data[3][1] = -1
 			_, b1, _ := mathutil.CellularBettiNumbers(c0, c1, c2, d1, d2)
 			ansStr := strconv.Itoa(b1)
-			q := fmt.Sprintf("A CW complex has %d 0-cells, %d 1-cells and %d 2-cells. Smith normal form reduction on the boundary matrices yields \\(\\operatorname{rank}(d_1) = 1\\) and \\(\\operatorname{rank}(d_2) = 2\\). What is the first Betti number \\(b_1 = \\operatorname{rank} H_1(X; \\mathbb{Z})\\)?", c0, c1, c2)
+			q := fmt.Sprintf("Um complexo CW tem %d 0-células, %d 1-células e %d 2-células. A redução à forma normal de Smith nas matrizes de bordo fornece \\(\\operatorname{rank}(d_1) = 1\\) e \\(\\operatorname{rank}(d_2) = 2\\). Qual é o primeiro número de Betti \\(b_1 = \\operatorname{rank} H_1(X; \\mathbb{Z})\\)?", c0, c1, c2)
 			if strings.Contains(q, ansStr) {
 				continue
 			}
-			ex := fmt.Sprintf("Smith normal form over \\(\\mathbb{Z}\\) computes \\(\\dim \\ker(d_1) = c_1 - \\operatorname{rank}(d_1) = %d - 1 = 3\\). Subtracting \\(\\operatorname{rank}(d_2) = 2\\) yields the first Betti number \\(b_1 = 3 - 2 = %d\\).",
+			ex := fmt.Sprintf("A forma normal de Smith sobre \\(\\mathbb{Z}\\) calcula \\(\\dim \\ker(d_1) = c_1 - \\operatorname{rank}(d_1) = %d - 1 = 3\\). Subtraindo \\(\\operatorname{rank}(d_2) = 2\\), obtém-se o primeiro número de Betti \\(b_1 = 3 - 2 = %d\\).",
 				c1, b1)
 			return generator.Problem{
 				Question:    q,
@@ -501,9 +501,9 @@ func (g *cellularHomologyGen) Generate(ctx generator.GeneratorContext) generator
 		}
 	}
 	return generator.Problem{
-		Question:    "What is the first Betti number \\(b_1\\) of a closed orientable surface of genus 3?",
+		Question:    "Qual é o primeiro número de Betti \\(b_1\\) de uma superfície fechada orientável de gênero 3?",
 		Answer:      "6",
-		Explanation: "The first Betti number of a closed surface of genus g is 2g = 6.",
+		Explanation: "O primeiro número de Betti de uma superfície fechada de gênero g é 2g = 6.",
 	}
 }
 
@@ -517,8 +517,8 @@ func (g *deRhamGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		k := rand.Intn(3) + 2 // 2 to 4
 		n := k + rand.Intn(3) + 1
 		ansStr := "0"
-		q := fmt.Sprintf("By the Poincaré lemma, what is the dimension of the de Rham cohomology group \\(H^{%d}_{\\mathrm{dR}}(\\mathbb{R}^{%d})\\)?", k, n)
-		ex := fmt.Sprintf("Since \\(\\mathbb{R}^{%d}\\) is contractible, the Poincaré lemma implies that every closed %d-form on \\(\\mathbb{R}^{%d}\\) is exact for %d \\ge 1, so \\(H^{%d}_{\\mathrm{dR}}(\\mathbb{R}^{%d}) = 0\\).", n, k, n, k, k, n)
+		q := fmt.Sprintf("Pelo lema de Poincaré, qual é a dimensão do grupo de cohomologia de de Rham \\(H^{%d}_{\\mathrm{dR}}(\\mathbb{R}^{%d})\\)?", k, n)
+		ex := fmt.Sprintf("Como \\(\\mathbb{R}^{%d}\\) é contrátil, o lema de Poincaré implica que toda %d-forma fechada em \\(\\mathbb{R}^{%d}\\) é exata para %d \\ge 1, logo \\(H^{%d}_{\\mathrm{dR}}(\\mathbb{R}^{%d}) = 0\\).", n, k, n, k, k, n)
 		return generator.Problem{
 			Question:    q,
 			Answer:      ansStr,
@@ -542,8 +542,8 @@ func (g *deRhamGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		}
 		c := cases[rand.Intn(len(cases))]
 		ansStr := strconv.Itoa(c.b2)
-		q := fmt.Sprintf("Let \\(M\\) be a connected, compact, orientable 4-dimensional smooth manifold with Euler characteristic \\(\\chi(M) = %d\\) and \\(\\dim H^1_{\\mathrm{dR}}(M) = 0\\). What is the second Betti number \\(b_2 = \\dim H^2_{\\mathrm{dR}}(M)\\)?", c.chi)
-		ex := fmt.Sprintf("By Poincaré duality, \\(b_0 = b_4 = 1\\) and \\(b_3 = b_1 = 0\\). The Euler characteristic is \\(\\chi(M) = b_0 - b_1 + b_2 - b_3 + b_4 = 1 - 0 + b_2 - 0 + 1 = b_2 + 2\\). Therefore \\(b_2 = %d - 2 = %d\\).", c.chi, c.b2)
+		q := fmt.Sprintf("Seja \\(M\\) uma variedade suave 4-dimensional conexa, compacta e orientável com característica de Euler \\(\\chi(M) = %d\\) e \\(\\dim H^1_{\\mathrm{dR}}(M) = 0\\). Qual é o segundo número de Betti \\(b_2 = \\dim H^2_{\\mathrm{dR}}(M)\\)?", c.chi)
+		ex := fmt.Sprintf("Pela dualidade de Poincaré, \\(b_0 = b_4 = 1\\) e \\(b_3 = b_1 = 0\\). A característica de Euler é \\(\\chi(M) = b_0 - b_1 + b_2 - b_3 + b_4 = 1 - 0 + b_2 - 0 + 1 = b_2 + 2\\). Portanto \\(b_2 = %d - 2 = %d\\).", c.chi, c.b2)
 		return generator.Problem{
 			Question:    q,
 			Answer:      ansStr,
@@ -556,8 +556,8 @@ func (g *deRhamGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	case 2:
 		// Sum of Betti numbers of 2-torus: b0=1, b1=2, b2=1 => sum = 4
 		ansStr := "4"
-		q := "What is the total sum of all de Rham cohomology dimensions \\(\\sum_{k=0}^2 \\dim H^k_{\\mathrm{dR}}(T^2)\\) for the 2-dimensional torus \\(T^2\\)?"
-		ex := "The Betti numbers of the 2-torus are \\(b_0 = 1\\), \\(b_1 = 2\\) and \\(b_2 = 1\\). Their sum is \\(1 + 2 + 1 = 4\\)."
+		q := "Qual é a soma total de todas as dimensões da cohomologia de de Rham \\(\\sum_{k=0}^2 \\dim H^k_{\\mathrm{dR}}(T^2)\\) para o toro 2-dimensional \\(T^2\\)?"
+		ex := "Os números de Betti do toro 2-dimensional são \\(b_0 = 1\\), \\(b_1 = 2\\) e \\(b_2 = 1\\). A soma deles é \\(1 + 2 + 1 = 4\\)."
 		return generator.Problem{
 			Question:    q,
 			Answer:      ansStr,
@@ -578,8 +578,8 @@ func (g *deRhamGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			{4, "1"},
 		}
 		c := cases[rand.Intn(len(cases))]
-		q := fmt.Sprintf("What is the dimension of the top de Rham cohomology group \\(H^{%d}_{\\mathrm{dR}}(S^{%d})\\) of the smooth %d-sphere?", c.dim, c.dim, c.dim)
-		ex := fmt.Sprintf("The %d-sphere is a connected, compact, orientable %d-dimensional manifold, so by Poincaré duality \\(H^{%d}_{\\mathrm{dR}}(S^{%d}) \\cong \\mathbb{R}\\), which has dimension 1.", c.dim, c.dim, c.dim, c.dim)
+		q := fmt.Sprintf("Qual é a dimensão do grupo de cohomologia de de Rham de dimensão máxima \\(H^{%d}_{\\mathrm{dR}}(S^{%d})\\) da esfera suave %d-dimensional?", c.dim, c.dim, c.dim)
+		ex := fmt.Sprintf("A esfera %d-dimensional é uma variedade %d-dimensional conexa, compacta e orientável, então pela dualidade de Poincaré \\(H^{%d}_{\\mathrm{dR}}(S^{%d}) \\cong \\mathbb{R}\\), que tem dimensão 1.", c.dim, c.dim, c.dim, c.dim)
 		return generator.Problem{
 			Question:    q,
 			Answer:      c.ans,

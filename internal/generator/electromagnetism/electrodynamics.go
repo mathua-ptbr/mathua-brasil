@@ -10,16 +10,16 @@ import (
 
 func electrodynamicsConcepts() []emGen {
 	return []emGen{
-		{id: "em.edyn.faraday_law", label: "Faraday's law of electromagnetic induction", gen: genFaradayLaw},
-		{id: "em.edyn.lenz_motional", label: "Lenz's law and motional EMF", gen: genLenzMotional},
-		{id: "em.edyn.self_inductance", label: "Self-inductance and magnetic field energy", gen: genSelfInductance},
-		{id: "em.edyn.mutual_inductance", label: "Mutual inductance and coupled transformers", gen: genMutualInductance},
-		{id: "em.edyn.displacement_current", label: "Maxwell's displacement current", gen: genDisplacementCurrent},
-		{id: "em.edyn.maxwell_differential", label: "Maxwell equations in differential form", gen: genMaxwellDifferential},
-		{id: "em.edyn.maxwell_integral", label: "Maxwell equations in integral form and media", gen: genMaxwellIntegral},
-		{id: "em.edyn.poynting_theorem", label: "Poynting vector and electromagnetic energy balance", gen: genPoyntingTheorem},
-		{id: "em.edyn.em_momentum", label: "Electromagnetic momentum and Maxwell stress tensor", gen: genEmMomentum},
-		{id: "em.edyn.gauge_potentials", label: "Electrodynamic potentials and Lorenz gauge", gen: genGaugePotentials},
+		{id: "em.edyn.faraday_law", label: "lei de Faraday da indução eletromagnética", gen: genFaradayLaw},
+		{id: "em.edyn.lenz_motional", label: "lei de Lenz e fem de movimento", gen: genLenzMotional},
+		{id: "em.edyn.self_inductance", label: "autoindutância e energia do campo magnético", gen: genSelfInductance},
+		{id: "em.edyn.mutual_inductance", label: "indutância mútua e transformadores acoplados", gen: genMutualInductance},
+		{id: "em.edyn.displacement_current", label: "corrente de deslocamento de Maxwell", gen: genDisplacementCurrent},
+		{id: "em.edyn.maxwell_differential", label: "equações de Maxwell na forma diferencial", gen: genMaxwellDifferential},
+		{id: "em.edyn.maxwell_integral", label: "equações de Maxwell na forma integral e meios materiais", gen: genMaxwellIntegral},
+		{id: "em.edyn.poynting_theorem", label: "vetor de Poynting e balanço de energia eletromagnética", gen: genPoyntingTheorem},
+		{id: "em.edyn.em_momentum", label: "momento eletromagnético e tensor de tensões de Maxwell", gen: genEmMomentum},
+		{id: "em.edyn.gauge_potentials", label: "Potenciais eletrodinâmicos e calibre de Lorenz", gen: genGaugePotentials},
 	}
 }
 
@@ -34,15 +34,15 @@ func genFaradayLaw(kp int) generator.Problem {
 		linkage := float64(turns*bMt*areaCm2) * 1e-4 * math.Cos(deg2rad(float64(theta)))
 		ansStr := fmt2(linkage)
 		return makeProblem("edyn_faraday_flux", kp,
-			fmt.Sprintf(`A flat coil of %d tightly wound turns and area %d $\text{cm}^2$ sits in a uniform %d mT magnetic field with its area normal tilted %d degrees from $\mathbf{B}$. Compute the total magnetic flux linkage $N\Phi_B$ in milliwebers (mWb). Round to 2 decimal places.`, turns, areaCm2, bMt, theta),
+			fmt.Sprintf(`Uma bobina plana de %d espiras firmemente enroladas e área de %d $\text{cm}^2$ está imersa em um campo magnético uniforme de %d mT com a normal à sua área inclinada %d graus em relação a $\mathbf{B}$. Calcule o enlace de fluxo magnético total $N\Phi_B$ em miliwebers (mWb). Arredonde para 2 casas decimais.`, turns, areaCm2, bMt, theta),
 			ansStr,
-			fmt.Sprintf(`Magnetic flux linkage is $N\Phi_B = N B A \cos\theta = (%d)(%d \times 10^{-3}\text{ T})(%d \times 10^{-4}\text{ m}^2)\cos(%d^\circ) = %s$ mWb.`, turns, bMt, areaCm2, theta, ansStr),
+			fmt.Sprintf(`O enlace de fluxo magnético é $N\Phi_B = N B A \cos\theta = (%d)(%d \times 10^{-3}\text{ T})(%d \times 10^{-4}\text{ m}^2)\cos(%d^\circ) = %s$ mWb.`, turns, bMt, areaCm2, theta, ansStr),
 			physicsMeta{
 				unit: "mWb", dimension: "M L^2 T^-2 I^-1",
-				signConvention: "positive flux when B aligns within 90 degrees of right-hand loop normal",
-				coordinates:    "angle theta between uniform B and flat coil normal",
-				modelValidity:  "uniform magnetic field over a planar multi-turn coil",
-				limitingCase:   "flux vanishes at theta = 90 degrees and peaks at theta = 0",
+				signConvention: "fluxo positivo quando B está alinhado dentro de 90 graus da normal da espira pela regra da mão direita",
+				coordinates:    "ângulo teta entre B uniforme e a normal da bobina plana",
+				modelValidity:  "campo magnético uniforme sobre uma bobina planar de múltiplas espiras",
+				limitingCase:   "o fluxo se anula em teta = 90 graus e é máximo em teta = 0",
 			},
 			map[string]string{"N": strconv.Itoa(turns), "A_cm2": strconv.Itoa(areaCm2), "B_mT": strconv.Itoa(bMt), "theta_deg": strconv.Itoa(theta)},
 		)
@@ -55,15 +55,15 @@ func genFaradayLaw(kp int) generator.Problem {
 		emf := float64(turns) * (float64(areaCm2) * 1e-4) * dbDt
 		ansStr := fmt2(emf)
 		return makeProblem("edyn_faraday_emf", kp,
-			fmt.Sprintf(`A stationary planar coil of %d turns and area %d $\text{cm}^2$ lies perpendicular to a uniform magnetic field ramping steadily at %s T/s. Compute the magnitude of the induced EMF in volts. Round to 2 decimal places.`, turns, areaCm2, fmt1(dbDt)),
+			fmt.Sprintf(`Uma bobina planar estacionária de %d espiras e área de %d $\text{cm}^2$ está perpendicular a um campo magnético uniforme que varia linearmente a %s T/s. Calcule o módulo da fem induzida em volts. Arredonde para 2 casas decimais.`, turns, areaCm2, fmt1(dbDt)),
 			ansStr,
-			fmt.Sprintf(`Faraday's law gives $|\mathcal{E}| = N A |dB/dt| = (%d)(%d \times 10^{-4}\text{ m}^2)(%s\text{ T/s}) = %s$ V.`, turns, areaCm2, fmt1(dbDt), ansStr),
+			fmt.Sprintf(`A lei de Faraday dá $|\mathcal{E}| = N A |dB/dt| = (%d)(%d \times 10^{-4}\text{ m}^2)(%s\text{ T/s}) = %s$ V.`, turns, areaCm2, fmt1(dbDt), ansStr),
 			physicsMeta{
 				unit: "V", dimension: "M L^2 T^-3 I^-1",
-				signConvention: "magnitude of induced EMF (sign opposes flux change by Lenz's law)",
-				coordinates:    "coil normal parallel to ramping uniform field B(t)",
-				modelValidity:  "quasistatic Faraday induction with negligible self-inductance reaction",
-				limitingCase:   "EMF = 0 whenever dB/dt = 0 regardless of how large static B is",
+				signConvention: "módulo da fem induzida (o sinal se opõe à variação do fluxo pela lei de Lenz)",
+				coordinates:    "normal da bobina paralela ao campo uniforme variável B(t)",
+				modelValidity:  "indução de Faraday quase-estática com reação de autoindutância desprezível",
+				limitingCase:   "fem = 0 sempre que dB/dt = 0, independentemente de quão grande seja o B estático",
 			},
 			map[string]string{"N": strconv.Itoa(turns), "A_cm2": strconv.Itoa(areaCm2), "dBdt_Ts": fmt1(dbDt)},
 		)
@@ -76,15 +76,15 @@ func genFaradayLaw(kp int) generator.Problem {
 		eMvm := (float64(rSolCm*rSolCm) * 1e-4 / (2.0 * float64(rObsCm) * 1e-2)) * dbDt * 1e3
 		ansStr := fmt2(eMvm)
 		return makeProblem("edyn_faraday_solenoid_e", kp,
-			fmt.Sprintf(`A long cylindrical solenoid of radius $R = %d\text{ cm}$ has an axial magnetic field ramping at %s T/s. Compute the magnitude of the induced azimuthal electric field outside the solenoid at radial distance $r = %d\text{ cm}$ in mV/m. Round to 2 decimal places.`, rSolCm, fmt1(dbDt), rObsCm),
+			fmt.Sprintf(`Um solenoide cilíndrico longo de raio $R = %d\text{ cm}$ tem um campo magnético axial variando a %s T/s. Calcule o módulo do campo elétrico azimutal induzido fora do solenoide a uma distância radial $r = %d\text{ cm}$ em mV/m. Arredonde para 2 casas decimais.`, rSolCm, fmt1(dbDt), rObsCm),
 			ansStr,
-			fmt.Sprintf(`Applying $\oint \mathbf{E}\cdot d\mathbf{l} = -d\Phi_B/dt$ to radius $r > R$ gives $E(2\pi r) = \pi R^2 |dB/dt|$, so $E = R^2 |dB/dt| / (2r) = %s$ mV/m.`, ansStr),
+			fmt.Sprintf(`Aplicando $\oint \mathbf{E}\cdot d\mathbf{l} = -d\Phi_B/dt$ ao raio $r > R$ obtém-se $E(2\pi r) = \pi R^2 |dB/dt|$, logo $E = R^2 |dB/dt| / (2r) = %s$ mV/m.`, ansStr),
 			physicsMeta{
 				unit: "mV/m", dimension: "M L T^-3 I^-1",
-				signConvention: "azimuthal non-conservative electric field opposing flux increase",
-				coordinates:    "cylindrical radius r > R outside long solenoid",
-				modelValidity:  "quasistatic long solenoid with negligible exterior magnetic field",
-				limitingCase:   "decays as 1/r outside R despite B = 0 locally",
+				signConvention: "campo elétrico azimutal não conservativo que se opõe ao aumento do fluxo",
+				coordinates:    "raio cilíndrico r > R fora do solenoide longo",
+				modelValidity:  "solenoide longo quase-estático com campo magnético exterior desprezível",
+				limitingCase:   "decai como 1/r fora de R apesar de B = 0 localmente",
 			},
 			map[string]string{"R_cm": strconv.Itoa(rSolCm), "dBdt_Ts": fmt1(dbDt), "r_cm": strconv.Itoa(rObsCm)},
 		)
@@ -101,15 +101,15 @@ func genLenzMotional(kp int) generator.Problem {
 		emf := (float64(bMt) * 1e-3) * (float64(lenCm) * 1e-2) * speed
 		ansStr := fmt2(emf)
 		return makeProblem("edyn_lenz_motional_emf", kp,
-			fmt.Sprintf(`A straight metal rod of length %d cm slides at constant speed %s m/s perpendicular to both its length and a uniform %d mT magnetic field. Compute the motional EMF developed between its ends in volts. Round to 2 decimal places.`, lenCm, fmt1(speed), bMt),
+			fmt.Sprintf(`Uma barra metálica reta de comprimento %d cm desliza a velocidade constante %s m/s perpendicularmente tanto ao seu comprimento quanto a um campo magnético uniforme de %d mT. Calcule a fem motriz desenvolvida entre suas extremidades em volts. Arredonde para 2 casas decimais.`, lenCm, fmt1(speed), bMt),
 			ansStr,
-			fmt.Sprintf(`Motional EMF is $\mathcal{E} = B L v = (%d \times 10^{-3}\text{ T})(%s\text{ m})(%s\text{ m/s}) = %s$ V.`, bMt, fmt2(float64(lenCm)/100.0), fmt1(speed), ansStr),
+			fmt.Sprintf(`A fem motriz é $\mathcal{E} = B L v = (%d \times 10^{-3}\text{ T})(%s\text{ m})(%s\text{ m/s}) = %s$ V.`, bMt, fmt2(float64(lenCm)/100.0), fmt1(speed), ansStr),
 			physicsMeta{
 				unit: "V", dimension: "M L^2 T^-3 I^-1",
-				signConvention: "positive terminal lies at the v x B end of the sliding rod",
-				coordinates:    "mutually perpendicular rod axis L, velocity v and field B",
-				modelValidity:  "non-relativistic rigid conductor moving through uniform static B",
-				limitingCase:   "EMF = 0 when v = 0 or when rod moves parallel to B",
+				signConvention: "o terminal positivo fica na extremidade v x B da barra deslizante",
+				coordinates:    "eixo da barra L, velocidade v e campo B mutuamente perpendiculares",
+				modelValidity:  "condutor rígido não relativístico movendo-se através de B estático uniforme",
+				limitingCase:   "fem = 0 quando v = 0 ou quando a barra se move paralelamente a B",
 			},
 			map[string]string{"L_cm": strconv.Itoa(lenCm), "v_ms": fmt1(speed), "B_mT": strconv.Itoa(bMt)},
 		)
@@ -125,15 +125,15 @@ func genLenzMotional(kp int) generator.Problem {
 		fMn := (bT * bT * lM * lM * speed / float64(res)) * 1e3
 		ansStr := fmt2(fMn)
 		return makeProblem("edyn_lenz_braking", kp,
-			fmt.Sprintf(`A conducting rod of length %d cm slides at constant speed %s m/s along frictionless parallel rails connected by a %d $\Omega$ resistor inside a perpendicular %d mT magnetic field. Compute the magnitude of the Lenz magnetic braking force opposing its motion in millinewtons (mN). Round to 2 decimal places.`, lenCm, fmt1(speed), res, bMt),
+			fmt.Sprintf(`Uma barra condutora de comprimento %d cm desliza a velocidade constante %s m/s ao longo de trilhos paralelos sem atrito conectados por um resistor de %d $\Omega$ dentro de um campo magnético perpendicular de %d mT. Calcule o módulo da força de frenagem magnética de Lenz que se opõe ao seu movimento em milinewtons (mN). Arredonde para 2 casas decimais.`, lenCm, fmt1(speed), res, bMt),
 			ansStr,
-			fmt.Sprintf(`Induced current is $I = B L v / R$, producing magnetic braking force $F_{\text{brake}} = I L B = B^2 L^2 v / R = %s$ mN.`, ansStr),
+			fmt.Sprintf(`A corrente induzida é $I = B L v / R$, produzindo a força de frenagem magnética $F_{\text{brake}} = I L B = B^2 L^2 v / R = %s$ mN.`, ansStr),
 			physicsMeta{
 				unit: "mN", dimension: "M L T^-2",
-				signConvention: "braking force strictly opposes rod velocity v by Lenz's law",
-				coordinates:    "1D rail motion perpendicular to uniform B",
-				modelValidity:  "zero-inductance rail loop with total resistance R",
-				limitingCase:   "F_brake -> 0 as R -> infinity (open circuit); mechanical power F v = I^2 R",
+				signConvention: "a força de frenagem se opõe estritamente à velocidade v da barra pela lei de Lenz",
+				coordinates:    "movimento unidimensional sobre trilhos perpendicular a B uniforme",
+				modelValidity:  "circuito de trilhos com indutância zero e resistência total R",
+				limitingCase:   "F_brake -> 0 quando R -> infinito (circuito aberto); potência mecânica F v = I^2 R",
 			},
 			map[string]string{"L_cm": strconv.Itoa(lenCm), "v_ms": fmt1(speed), "R_ohm": strconv.Itoa(res), "B_mT": strconv.Itoa(bMt)},
 		)
@@ -145,15 +145,15 @@ func genLenzMotional(kp int) generator.Problem {
 		emfMax := float64(turns) * (float64(bMt) * 1e-3) * (float64(areaCm2) * 1e-4) * float64(omega)
 		ansStr := fmt2(emfMax)
 		return makeProblem("edyn_lenz_generator", kp,
-			fmt.Sprintf(`An AC generator coil with %d turns and area %d $\text{cm}^2$ rotates at angular speed %d rad/s about an axis perpendicular to a uniform %d mT magnetic field. Compute the peak induced EMF $\mathcal{E}_{\max}$ in volts. Round to 2 decimal places.`, turns, areaCm2, omega, bMt),
+			fmt.Sprintf(`Uma bobina de gerador CA com %d espiras e área de %d $\text{cm}^2$ gira a velocidade angular %d rad/s em torno de um eixo perpendicular a um campo magnético uniforme de %d mT. Calcule a fem induzida de pico $\mathcal{E}_{\max}$ em volts. Arredonde para 2 casas decimais.`, turns, areaCm2, omega, bMt),
 			ansStr,
-			fmt.Sprintf(`Differentiating $\Phi_B(t) = B A \cos(\omega t)$ yields peak EMF $\mathcal{E}_{\max} = N B A \omega = (%d)(%d \times 10^{-3})(%d \times 10^{-4})(%d) = %s$ V.`, turns, bMt, areaCm2, omega, ansStr),
+			fmt.Sprintf(`Derivar $\Phi_B(t) = B A \cos(\omega t)$ resulta em uma fem de pico $\mathcal{E}_{\max} = N B A \omega = (%d)(%d \times 10^{-3})(%d \times 10^{-4})(%d) = %s$ V.`, turns, bMt, areaCm2, omega, ansStr),
 			physicsMeta{
 				unit: "V", dimension: "M L^2 T^-3 I^-1",
-				signConvention: "peak amplitude of alternating sinusoidal EMF",
-				coordinates:    "rotation axis perpendicular to uniform magnetic field B",
-				modelValidity:  "ideal unloaded rotating generator coil",
-				limitingCase:   "EMF_max scales linearly with omega and vanishes when rotation stops",
+				signConvention: "amplitude de pico da fem senoidal alternada",
+				coordinates:    "eixo de rotação perpendicular ao campo magnético uniforme B",
+				modelValidity:  "bobina geradora rotativa ideal sem carga",
+				limitingCase:   "EMF_max escala linearmente com ômega e se anula quando a rotação para",
 			},
 			map[string]string{"N": strconv.Itoa(turns), "A_cm2": strconv.Itoa(areaCm2), "omega_rads": strconv.Itoa(omega), "B_mT": strconv.Itoa(bMt)},
 		)
@@ -170,15 +170,15 @@ func genSelfInductance(kp int) generator.Problem {
 		lMh := constMu0 * float64(turns*turns) * (float64(areaCm2) * 1e-4) / (float64(lenCm) * 1e-2) * 1e3
 		ansStr := fmt2(lMh)
 		return makeProblem("edyn_self_solenoid_l", kp,
-			fmt.Sprintf(`A long air-core solenoid of length %d cm and cross-sectional area %d $\text{cm}^2$ has %d uniformly wound turns. Using $\mu_0 = 4\pi \times 10^{-7}\text{ H/m}$, compute its self-inductance $L$ in millihenries (mH). Round to 2 decimal places.`, lenCm, areaCm2, turns),
+			fmt.Sprintf(`Um longo solenoide de núcleo de ar de comprimento %d cm e área de seção transversal %d $\text{cm}^2$ tem %d espiras uniformemente enroladas. Usando $\mu_0 = 4\pi \times 10^{-7}\text{ H/m}$, calcule sua autoindutância $L$ em milihenries (mH). Arredonde para 2 casas decimais.`, lenCm, areaCm2, turns),
 			ansStr,
-			fmt.Sprintf(`Solenoid self-inductance is $L = \mu_0 N^2 A / \ell = (4\pi \times 10^{-7})(%d)^2(%d \times 10^{-4}) / (%s\text{ m}) = %s$ mH.`, turns, areaCm2, fmt2(float64(lenCm)/100.0), ansStr),
+			fmt.Sprintf(`A autoindutância do solenoide é $L = \mu_0 N^2 A / \ell = (4\pi \times 10^{-7})(%d)^2(%d \times 10^{-4}) / (%s\text{ m}) = %s$ mH.`, turns, areaCm2, fmt2(float64(lenCm)/100.0), ansStr),
 			physicsMeta{
 				unit: "mH", dimension: "M L^2 T^-2 I^-2",
-				signConvention: "inductance L > 0 depends purely on geometry and core permeability",
-				coordinates:    "long cylindrical solenoid of length l and area A",
-				modelValidity:  "long air-core solenoid with negligible end fringing",
-				limitingCase:   "L scales quadratically with turn count N^2",
+				signConvention: "indutância L > 0 depende puramente da geometria e da permeabilidade do núcleo",
+				coordinates:    "solenoide cilíndrico longo de comprimento l e área A",
+				modelValidity:  "solenoide longo de núcleo de ar com franjamento de extremidade desprezível",
+				limitingCase:   "L escala quadraticamente com o número de espiras N^2",
 			},
 			map[string]string{"l_cm": strconv.Itoa(lenCm), "A_cm2": strconv.Itoa(areaCm2), "N": strconv.Itoa(turns)},
 		)
@@ -190,15 +190,15 @@ func genSelfInductance(kp int) generator.Problem {
 		uMj := 0.5 * float64(lMh) * curr * curr
 		ansStr := fmt2(uMj)
 		return makeProblem("edyn_self_energy", kp,
-			fmt.Sprintf(`An inductor of self-inductance $L = %d\text{ mH}$ carries a steady current of %s A. Compute the magnetic energy $U_B$ stored in the inductor in millijoules (mJ). Round to 2 decimal places.`, lMh, fmt1(curr)),
+			fmt.Sprintf(`Um indutor de autoindutância $L = %d\text{ mH}$ conduz uma corrente estacionária de %s A. Calcule a energia magnética $U_B$ armazenada no indutor em milijoules (mJ). Arredonde para 2 casas decimais.`, lMh, fmt1(curr)),
 			ansStr,
-			fmt.Sprintf(`Stored magnetic energy is $U_B = \frac{1}{2} L I^2 = 0.5(%d\text{ mH})(%s\text{ A})^2 = %s$ mJ.`, lMh, fmt1(curr), ansStr),
+			fmt.Sprintf(`A energia magnética armazenada é $U_B = \frac{1}{2} L I^2 = 0.5(%d\text{ mH})(%s\text{ A})^2 = %s$ mJ.`, lMh, fmt1(curr), ansStr),
 			physicsMeta{
 				unit: "mJ", dimension: "M L^2 T^-2",
-				signConvention: "magnetic stored energy U_B >= 0",
-				coordinates:    "lumped linear inductor carrying steady current I",
-				modelValidity:  "linear constant-inductance coil below core saturation",
-				limitingCase:   "U_B scales quadratically with I and vanishes at I = 0",
+				signConvention: "energia magnética armazenada U_B >= 0",
+				coordinates:    "indutor linear concentrado conduzindo corrente estacionária I",
+				modelValidity:  "bobina linear de indutância constante abaixo da saturação do núcleo",
+				limitingCase:   "U_B escala quadraticamente com I e se anula em I = 0",
 			},
 			map[string]string{"L_mH": strconv.Itoa(lMh), "I_A": fmt1(curr)},
 		)
@@ -210,15 +210,15 @@ func genSelfInductance(kp int) generator.Problem {
 		uJ := (bT * bT / (2.0 * constMu0)) * (float64(volL) * 1e-3)
 		ansStr := fmt2(uJ)
 		return makeProblem("edyn_self_field_energy", kp,
-			fmt.Sprintf(`A uniform magnetic field of magnitude %d mT fills an evacuated superconducting magnet bore of volume %d L ($%d \times 10^{-3}\text{ m}^3$). Using $\mu_0 = 4\pi \times 10^{-7}\text{ H/m}$, compute the total magnetic field energy stored in that volume in joules. Round to 2 decimal places.`, bMt, volL, volL),
+			fmt.Sprintf(`Um campo magnético uniforme de magnitude %d mT preenche o furo evacuado de um ímã supercondutor de volume %d L ($%d \times 10^{-3}\text{ m}^3$). Usando $\mu_0 = 4\pi \times 10^{-7}\text{ H/m}$, calcule a energia total do campo magnético armazenada nesse volume em joules. Arredonde para 2 casas decimais.`, bMt, volL, volL),
 			ansStr,
-			fmt.Sprintf(`Vacuum magnetic energy density is $u_B = B^2 / (2\mu_0)$. Multiplying by volume $\mathcal{V} = %d \times 10^{-3}$ $\text{m}^3$ gives $U_B = %s$ J.`, volL, ansStr),
+			fmt.Sprintf(`A densidade de energia magnética no vácuo é $u_B = B^2 / (2\mu_0)$. Multiplicando pelo volume $\mathcal{V} = %d \times 10^{-3}$ $\text{m}^3$ obtém-se $U_B = %s$ J.`, volL, ansStr),
 			physicsMeta{
 				unit: "J", dimension: "M L^2 T^-2",
-				signConvention: "positive volumetric magnetic field energy",
-				coordinates:    "uniform magnetic field region of volume V in vacuum",
-				modelValidity:  "vacuum magnetostatics",
-				limitingCase:   "u_B scales as B^2 and vanishes when B = 0",
+				signConvention: "energia volumétrica positiva do campo magnético",
+				coordinates:    "região de campo magnético uniforme de volume V no vácuo",
+				modelValidity:  "magnetostática no vácuo",
+				limitingCase:   "u_B escala como B^2 e se anula quando B = 0",
 			},
 			map[string]string{"B_mT": strconv.Itoa(bMt), "V_L": strconv.Itoa(volL)},
 		)
@@ -235,15 +235,15 @@ func genMutualInductance(kp int) generator.Problem {
 		mMh := k * math.Sqrt(float64(l1*l2))
 		ansStr := fmt2(mMh)
 		return makeProblem("edyn_mut_coupling", kp,
-			fmt.Sprintf(`Two coupled coils have self-inductances $L_1 = %d\text{ mH}$ and $L_2 = %d\text{ mH}$ with coupling coefficient $k = %s$. Compute their mutual inductance $M$ in millihenries (mH). Round to 2 decimal places.`, l1, l2, fmt2(k)),
+			fmt.Sprintf(`Duas bobinas acopladas têm autoindutâncias $L_1 = %d\text{ mH}$ e $L_2 = %d\text{ mH}$ com coeficiente de acoplamento $k = %s$. Calcule sua indutância mútua $M$ em milihenries (mH). Arredonde para 2 casas decimais.`, l1, l2, fmt2(k)),
 			ansStr,
-			fmt.Sprintf(`Applying $M = k\sqrt{L_1 L_2} = (%s)\sqrt{(%d)(%d)}$ gives $M = %s$ mH.`, fmt2(k), l1, l2, ansStr),
+			fmt.Sprintf(`Aplicando $M = k\sqrt{L_1 L_2} = (%s)\sqrt{(%d)(%d)}$ obtém-se $M = %s$ mH.`, fmt2(k), l1, l2, ansStr),
 			physicsMeta{
 				unit: "mH", dimension: "M L^2 T^-2 I^-2",
-				signConvention: "mutual inductance magnitude M_12 = M_21 <= sqrt(L_1 L_2)",
-				coordinates:    "pair of magnetically coupled coils",
-				modelValidity:  "linear lossless magnetic coupling with 0 <= k <= 1",
-				limitingCase:   "M = 0 for uncoupled coils (k = 0); M = sqrt(L_1 L_2) for perfect coupling",
+				signConvention: "magnitude da indutância mútua M_12 = M_21 <= sqrt(L_1 L_2)",
+				coordinates:    "par de bobinas magneticamente acopladas",
+				modelValidity:  "acoplamento magnético linear sem perdas com 0 <= k <= 1",
+				limitingCase:   "M = 0 para bobinas desacopladas (k = 0); M = sqrt(L_1 L_2) para acoplamento perfeito",
 			},
 			map[string]string{"L1_mH": strconv.Itoa(l1), "L2_mH": strconv.Itoa(l2), "k": fmt2(k)},
 		)
@@ -254,15 +254,15 @@ func genMutualInductance(kp int) generator.Problem {
 		v2 := float64(v1*n2) / float64(n1)
 		ansStr := fmt2(v2)
 		return makeProblem("edyn_mut_transformer_v", kp,
-			fmt.Sprintf(`An ideal AC transformer has %d primary turns and %d secondary turns. If the primary winding is driven at %d V (RMS), compute the secondary open-circuit RMS voltage $V_2$ in volts. Round to 2 decimal places.`, n1, n2, v1),
+			fmt.Sprintf(`Um transformador CA ideal tem %d espiras no primário e %d espiras no secundário. Se o enrolamento primário é alimentado com %d V (RMS), calcule a tensão RMS de circuito aberto no secundário $V_2$ em volts. Arredonde para 2 casas decimais.`, n1, n2, v1),
 			ansStr,
-			fmt.Sprintf(`Equal flux per turn gives $V_2 = V_1(N_2 / N_1) = %d(%d / %d) = %s$ V.`, v1, n2, n1, ansStr),
+			fmt.Sprintf(`Fluxo igual por espira dá $V_2 = V_1(N_2 / N_1) = %d(%d / %d) = %s$ V.`, v1, n2, n1, ansStr),
 			physicsMeta{
 				unit: "V", dimension: "M L^2 T^-3 I^-1",
-				signConvention: "RMS voltage magnitude ratio matching turns ratio",
-				coordinates:    "ideal lossless two-winding AC transformer",
-				modelValidity:  "ideal transformer (k = 1, negligible resistance and core loss, AC drive)",
-				limitingCase:   "V_2 = V_1 for 1:1 isolation transformer; fails at DC (f = 0)",
+				signConvention: "magnitude da tensão RMS correspondendo à razão de espiras",
+				coordinates:    "transformador CA ideal de dois enrolamentos sem perdas",
+				modelValidity:  "transformador ideal (k = 1, resistência e perdas no núcleo desprezíveis, alimentação CA)",
+				limitingCase:   "V_2 = V_1 para transformador de isolação 1:1; falha em CC (f = 0)",
 			},
 			map[string]string{"N1": strconv.Itoa(n1), "N2": strconv.Itoa(n2), "V1_V": strconv.Itoa(v1)},
 		)
@@ -274,15 +274,15 @@ func genMutualInductance(kp int) generator.Problem {
 		rIn := ratio * ratio * float64(rLoad)
 		ansStr := fmt2(rIn)
 		return makeProblem("edyn_mut_impedance", kp,
-			fmt.Sprintf(`An ideal AC transformer with %d primary turns and %d secondary turns feeds a purely resistive load $R_L = %d\,\Omega$ connected across its secondary terminals. Compute the reflected input resistance $R_{\text{in}}$ seen at the primary terminals in ohms ($\Omega$). Round to 2 decimal places.`, n1, n2, rLoad),
+			fmt.Sprintf(`Um transformador CA ideal com %d espiras no primário e %d espiras no secundário alimenta uma carga puramente resistiva $R_L = %d\,\Omega$ conectada aos terminais do secundário. Calcule a resistência de entrada refletida $R_{\text{in}}$ vista nos terminais do primário em ohms ($\Omega$). Arredonde para 2 casas decimais.`, n1, n2, rLoad),
 			ansStr,
-			fmt.Sprintf(`Impedance reflects quadratically with the turns ratio: $R_{\text{in}} = (N_1 / N_2)^2 R_L = (%d/%d)^2 (%d) = %s$ $\Omega$.`, n1, n2, rLoad, ansStr),
+			fmt.Sprintf(`A impedância reflete quadraticamente com a razão de espiras: $R_{\text{in}} = (N_1 / N_2)^2 R_L = (%d/%d)^2 (%d) = %s$ $\Omega$.`, n1, n2, rLoad, ansStr),
 			physicsMeta{
 				unit: "ohm", dimension: "M L^2 T^-3 I^-2",
-				signConvention: "positive reflected resistive impedance",
-				coordinates:    "ideal coupled primary-secondary transformer ports",
-				modelValidity:  "ideal lossless AC transformer",
-				limitingCase:   "R_in = R_L when N_1 = N_2",
+				signConvention: "impedância resistiva refletida positiva",
+				coordinates:    "portas primária-secundária de transformador ideal acoplado",
+				modelValidity:  "transformador CA ideal sem perdas",
+				limitingCase:   "R_in = R_L quando N_1 = N_2",
 			},
 			map[string]string{"N1": strconv.Itoa(n1), "N2": strconv.Itoa(n2), "RL_ohm": strconv.Itoa(rLoad)},
 		)
@@ -299,15 +299,15 @@ func genDisplacementCurrent(kp int) generator.Problem {
 		jd := kappa * constEps0 * (float64(dEdt) * 1e12)
 		ansStr := fmt2(jd)
 		return makeProblem("edyn_disp_jd", kp,
-			fmt.Sprintf(`Inside a linear dielectric of dielectric constant $\kappa = %s$, a uniform electric field increases at rate $%d \times 10^{12}\text{ V/(m}\cdot\text{s)}$. Using $\varepsilon_0 = 8.854 \times 10^{-12}\text{ F/m}$, compute the displacement current density $J_d = \kappa \varepsilon_0\,dE/dt$ in $\text{A/m}^2$. Round to 2 decimal places.`, fmt1(kappa), dEdt),
+			fmt.Sprintf(`Dentro de um dielétrico linear de constante dielétrica $\kappa = %s$, um campo elétrico uniforme aumenta a uma taxa de $%d \times 10^{12}\text{ V/(m}\cdot\text{s)}$. Usando $\varepsilon_0 = 8.854 \times 10^{-12}\text{ F/m}$, calcule a densidade de corrente de deslocamento $J_d = \kappa \varepsilon_0\,dE/dt$ em $\text{A/m}^2$. Arredonde para 2 casas decimais.`, fmt1(kappa), dEdt),
 			ansStr,
-			fmt.Sprintf(`Multiplying $\kappa \varepsilon_0 (dE/dt) = (%s)(8.854 \times 10^{-12})(%d \times 10^{12})$ gives $J_d = %s$ $\text{A/m}^2$.`, fmt1(kappa), dEdt, ansStr),
+			fmt.Sprintf(`Multiplicando $\kappa \varepsilon_0 (dE/dt) = (%s)(8.854 \times 10^{-12})(%d \times 10^{12})$ obtém-se $J_d = %s$ $\text{A/m}^2$.`, fmt1(kappa), dEdt, ansStr),
 			physicsMeta{
 				unit: "A/m^2", dimension: "I L^-2",
-				signConvention: "J_d points in the direction of dE/dt",
-				coordinates:    "uniform time-varying electric field inside dielectric",
-				modelValidity:  "linear isotropic dielectric with negligible dispersion",
-				limitingCase:   "J_d = 0 in static limit dE/dt = 0",
+				signConvention: "J_d aponta na direção de dE/dt",
+				coordinates:    "campo elétrico uniforme variável no tempo dentro do dielétrico",
+				modelValidity:  "dielétrico linear isotrópico com dispersão desprezível",
+				limitingCase:   "J_d = 0 no limite estático dE/dt = 0",
 			},
 			map[string]string{"kappa": fmt1(kappa), "dEdt_1e12": strconv.Itoa(dEdt)},
 		)
@@ -318,15 +318,15 @@ func genDisplacementCurrent(kp int) generator.Problem {
 		idUa := float64(cPf*dvDt) * 1e-3
 		ansStr := fmt2(idUa)
 		return makeProblem("edyn_disp_cap_id", kp,
-			fmt.Sprintf(`The voltage across a %d pF parallel-plate capacitor ramps steadily at %d kV/s. Compute the total displacement current $I_d$ crossing the gap between the plates in microamperes ($\mu\text{A}$). Round to 2 decimal places.`, cPf, dvDt),
+			fmt.Sprintf(`A tensão através de um capacitor de placas paralelas de %d pF aumenta linearmente a %d kV/s. Calcule a corrente de deslocamento total $I_d$ que atravessa o espaço entre as placas em microampères ($\mu\text{A}$). Arredonde para 2 casas decimais.`, cPf, dvDt),
 			ansStr,
-			fmt.Sprintf(`In a capacitor gap, $I_d = \varepsilon_0 d\Phi_E/dt = C\,dV/dt = (%d \times 10^{-12}\text{ F})(%d \times 10^3\text{ V/s}) = %s$ $\mu\text{A}$.`, cPf, dvDt, ansStr),
+			fmt.Sprintf(`No espaço de um capacitor, $I_d = \varepsilon_0 d\Phi_E/dt = C\,dV/dt = (%d \times 10^{-12}\text{ F})(%d \times 10^3\text{ V/s}) = %s$ $\mu\text{A}$.`, cPf, dvDt, ansStr),
 			physicsMeta{
 				unit: "uA", dimension: "I",
-				signConvention: "positive displacement current matches charging wire current",
-				coordinates:    "parallel-plate capacitor gap",
-				modelValidity:  "ideal capacitor with negligible fringe leakage",
-				limitingCase:   "I_d equals conduction wire current I = dQ/dt identically",
+				signConvention: "corrente de deslocamento positiva iguala a corrente do fio de carga",
+				coordinates:    "espaço entre placas de capacitor de placas paralelas",
+				modelValidity:  "capacitor ideal com fuga de borda desprezível",
+				limitingCase:   "I_d é identicamente igual à corrente de condução no fio I = dQ/dt",
 			},
 			map[string]string{"C_pF": strconv.Itoa(cPf), "dVdt_kVs": strconv.Itoa(dvDt)},
 		)
@@ -339,15 +339,15 @@ func genDisplacementCurrent(kp int) generator.Problem {
 		bUt := 20.0 * curr * float64(rObsCm) / float64(rPlateCm*rPlateCm)
 		ansStr := fmt2(bUt)
 		return makeProblem("edyn_disp_cap_b", kp,
-			fmt.Sprintf(`A circular parallel-plate vacuum capacitor of plate radius $R = %d\text{ cm}$ charges with steady wire current %s A. Neglecting fringing and using $\mu_0/(2\pi) = 2 \times 10^{-7}\text{ T}\cdot\text{m/A}$, compute the induced magnetic field magnitude inside the gap at radius $r = %d\text{ cm}$ in $\mu\text{T}$. Round to 2 decimal places.`, rPlateCm, fmt1(curr), rObsCm),
+			fmt.Sprintf(`Um capacitor de placas paralelas circulares no vácuo com raio das placas $R = %d\text{ cm}$ carrega-se com corrente de fio constante %s A. Desprezando o efeito de borda e usando $\mu_0/(2\pi) = 2 \times 10^{-7}\text{ T}\cdot\text{m/A}$, calcule o módulo do campo magnético induzido dentro do espaço entre as placas no raio $r = %d\text{ cm}$ em $\mu\text{T}$. Arredonde para 2 casas decimais.`, rPlateCm, fmt1(curr), rObsCm),
 			ansStr,
-			fmt.Sprintf(`Enclosed displacement current is $I(r^2/R^2)$, so Ampere-Maxwell gives $B(r) = \mu_0 I r / (2\pi R^2) = %s$ $\mu\text{T}$.`, ansStr),
+			fmt.Sprintf(`A corrente de deslocamento envolvida é $I(r^2/R^2)$, então Ampère-Maxwell dá $B(r) = \mu_0 I r / (2\pi R^2) = %s$ $\mu\text{T}$.`, ansStr),
 			physicsMeta{
 				unit: "uT", dimension: "M T^-2 I^-1",
-				signConvention: "azimuthal induced B following right-hand rule with displacement current",
-				coordinates:    "cylindrical radius r < R inside circular capacitor gap",
-				modelValidity:  "uniform electric field inside circular plates (negligible fringing)",
-				limitingCase:   "B(0) = 0 on center axis; matches wire field at r = R",
+				signConvention: "B induzido azimutal seguindo a regra da mão direita com a corrente de deslocamento",
+				coordinates:    "raio cilíndrico r < R dentro do espaço do capacitor circular",
+				modelValidity:  "campo elétrico uniforme dentro das placas circulares (efeito de borda desprezível)",
+				limitingCase:   "B(0) = 0 no eixo central; iguala o campo do fio em r = R",
 			},
 			map[string]string{"R_cm": strconv.Itoa(rPlateCm), "I_A": fmt1(curr), "r_cm": strconv.Itoa(rObsCm)},
 		)
@@ -363,15 +363,15 @@ func genMaxwellDifferential(kp int) generator.Problem {
 		ax := -(by + cz)
 		ansStr := strconv.Itoa(ax)
 		return makeProblem("edyn_maxwell_divb", kp,
-			fmt.Sprintf(`A candidate magnetic field in milliteslas is $\mathbf{B}(x, y, z) = a x\,\hat{\mathbf{x}} + (%d y + %d z)\,\hat{\mathbf{y}} + (%d z)\,\hat{\mathbf{z}}$ (coordinates in meters). What value of the coefficient $a$ (in mT/m) is required by Gauss's law for magnetism $\nabla \cdot \mathbf{B} = 0$? (enter an exact number)`, by, d, cz),
+			fmt.Sprintf(`Um campo magnético candidato em militeslas é $\mathbf{B}(x, y, z) = a x\,\hat{\mathbf{x}} + (%d y + %d z)\,\hat{\mathbf{y}} + (%d z)\,\hat{\mathbf{z}}$ (coordenadas em metros). Qual valor do coeficiente $a$ (em mT/m) é exigido pela lei de Gauss para o magnetismo $\nabla \cdot \mathbf{B} = 0$? (insira um número exato)`, by, d, cz),
 			ansStr,
-			fmt.Sprintf(`Taking the divergence gives $\nabla \cdot \mathbf{B} = a + (%d) + (%d) = 0$, so $a = -(%d + (%d)) = %s$ mT/m.`, by, cz, by, cz, ansStr),
+			fmt.Sprintf(`Tomando o divergente obtém-se $\nabla \cdot \mathbf{B} = a + (%d) + (%d) = 0$, então $a = -(%d + (%d)) = %s$ mT/m.`, by, cz, by, cz, ansStr),
 			physicsMeta{
 				unit: "mT/m", dimension: "M L^-1 T^-2 I^-1",
-				signConvention: "exact zero divergence requires diagonal spatial derivatives to sum to zero",
-				coordinates:    "3D Cartesian coordinates (x, y, z)",
-				modelValidity:  "universal Maxwell divergence law (no magnetic monopoles)",
-				limitingCase:   "preserved automatically for all time by Faraday's law",
+				signConvention: "divergente exatamente nulo exige que as derivadas espaciais diagonais somem zero",
+				coordinates:    "coordenadas cartesianas 3D (x, y, z)",
+				modelValidity:  "lei universal de divergência de Maxwell (sem monopolos magnéticos)",
+				limitingCase:   "preservado automaticamente para todo tempo pela lei de Faraday",
 			},
 			map[string]string{"by": strconv.Itoa(by), "d": strconv.Itoa(d), "cz": strconv.Itoa(cz)},
 		)
@@ -386,15 +386,15 @@ func genMaxwellDifferential(kp int) generator.Problem {
 		dbzDt := -(k1 - k2) * tVal
 		ansStr := strconv.Itoa(dbzDt)
 		return makeProblem("edyn_maxwell_faraday_curl", kp,
-			fmt.Sprintf(`In a region of space, the electric field in V/m is $\mathbf{E}(x, y, t) = (%d y t)\,\hat{\mathbf{x}} + (%d x t)\,\hat{\mathbf{y}}$ (with $x, y$ in meters and $t$ in seconds). Using differential Faraday's law $\nabla \times \mathbf{E} = -\partial\mathbf{B}/\partial t$, compute $\partial B_z/\partial t$ at $t = %d\text{ s}$ in T/s. (enter an exact number)`, k2, k1, tVal),
+			fmt.Sprintf(`Em uma região do espaço, o campo elétrico em V/m é $\mathbf{E}(x, y, t) = (%d y t)\,\hat{\mathbf{x}} + (%d x t)\,\hat{\mathbf{y}}$ (com $x, y$ em metros e $t$ em segundos). Usando a lei de Faraday diferencial $\nabla \times \mathbf{E} = -\partial\mathbf{B}/\partial t$, calcule $\partial B_z/\partial t$ em $t = %d\text{ s}$ em T/s. (insira um número exato)`, k2, k1, tVal),
 			ansStr,
-			fmt.Sprintf(`The $z$-component of curl is $(\nabla\times\mathbf{E})_z = \partial E_y/\partial x - \partial E_x/\partial y = (%d - (%d))t$. By Faraday's law, $\partial B_z/\partial t = -(%d - (%d))(%d) = %s$ T/s.`, k1, k2, k1, k2, tVal, ansStr),
+			fmt.Sprintf(`A componente $z$ do rotacional é $(\nabla\times\mathbf{E})_z = \partial E_y/\partial x - \partial E_x/\partial y = (%d - (%d))t$. Pela lei de Faraday, $\partial B_z/\partial t = -(%d - (%d))(%d) = %s$ T/s.`, k1, k2, k1, k2, tVal, ansStr),
 			physicsMeta{
 				unit: "T/s", dimension: "M T^-3 I^-1",
-				signConvention: "dB/dt = -curl E in right-handed Cartesian coordinates",
-				coordinates:    "2D spatial xy-plane and time t",
-				modelValidity:  "exact local differential Faraday law",
-				limitingCase:   "dB_z/dt = 0 at t = 0 or when curl E vanishes",
+				signConvention: "dB/dt = -rot E em coordenadas cartesianas destras",
+				coordinates:    "plano espacial xy 2D e tempo t",
+				modelValidity:  "lei de Faraday diferencial local exata",
+				limitingCase:   "dB_z/dt = 0 em t = 0 ou quando o rotacional de E se anula",
 			},
 			map[string]string{"k2": strconv.Itoa(k2), "k1": strconv.Itoa(k1), "t_s": strconv.Itoa(tVal)},
 		)
@@ -405,15 +405,15 @@ func genMaxwellDifferential(kp int) generator.Problem {
 		jz := (float64(slopeMt)*1e-3)/constMu0 - constEps0*(float64(rate12)*1e12)
 		ansStr := fmt2(jz)
 		return makeProblem("edyn_maxwell_ampere_curl", kp,
-			fmt.Sprintf(`At a point in vacuum, $(\nabla \times \mathbf{B})_z = %d\text{ mT/m}$ while the axial electric field ramps at $\partial E_z/\partial t = %d \times 10^{12}\text{ V/(m}\cdot\text{s)}$. Using $\mu_0 = 4\pi \times 10^{-7}\text{ H/m}$ and $\varepsilon_0 = 8.854 \times 10^{-12}\text{ F/m}$, compute the conduction current density $J_z$ from the differential Ampere-Maxwell law in $\text{A/m}^2$. Round to 2 decimal places.`, slopeMt, rate12),
+			fmt.Sprintf(`Em um ponto no vácuo, $(\nabla \times \mathbf{B})_z = %d\text{ mT/m}$ enquanto o campo elétrico axial varia a uma taxa de $\partial E_z/\partial t = %d \times 10^{12}\text{ V/(m}\cdot\text{s)}$. Usando $\mu_0 = 4\pi \times 10^{-7}\text{ H/m}$ e $\varepsilon_0 = 8.854 \times 10^{-12}\text{ F/m}$, calcule a densidade de corrente de condução $J_z$ a partir da lei de Ampère-Maxwell diferencial em $\text{A/m}^2$. Arredonde para 2 casas decimais.`, slopeMt, rate12),
 			ansStr,
-			fmt.Sprintf(`Solving $\nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\,\partial\mathbf{E}/\partial t$ for $J_z = (\nabla\times\mathbf{B})_z/\mu_0 - \varepsilon_0\,\partial E_z/\partial t$ gives $J_z = %s$ $\text{A/m}^2$.`, ansStr),
+			fmt.Sprintf(`Resolvendo $\nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\,\partial\mathbf{E}/\partial t$ para $J_z = (\nabla\times\mathbf{B})_z/\mu_0 - \varepsilon_0\,\partial E_z/\partial t$ obtém-se $J_z = %s$ $\text{A/m}^2$.`, ansStr),
 			physicsMeta{
 				unit: "A/m^2", dimension: "I L^-2",
-				signConvention: "positive J_z along +z after subtracting vacuum displacement current",
-				coordinates:    "local point in 3D Cartesian coordinates",
-				modelValidity:  "exact differential Ampere-Maxwell law in vacuum",
-				limitingCase:   "reduces to J_z = (curl B)_z / mu_0 when dE_z/dt = 0",
+				signConvention: "J_z positivo ao longo de +z após subtrair a corrente de deslocamento do vácuo",
+				coordinates:    "ponto local em coordenadas cartesianas 3D",
+				modelValidity:  "lei de Ampère-Maxwell diferencial exata no vácuo",
+				limitingCase:   "reduz-se a J_z = (rot B)_z / mu_0 quando dE_z/dt = 0",
 			},
 			map[string]string{"curlBz_mTm": strconv.Itoa(slopeMt), "dEzdt_1e12": strconv.Itoa(rate12)},
 		)
@@ -432,15 +432,15 @@ func genMaxwellIntegral(kp int) generator.Problem {
 		phiD := qf1 + qf2
 		ansStr := strconv.Itoa(phiD)
 		return makeProblem("edyn_maxint_gauss_d", kp,
-			fmt.Sprintf(`A closed surface inside a polarized dielectric encloses free charges $q_{f1} = %d\text{ nC}$ and $q_{f2} = %d\text{ nC}$ alongside a net bound charge $q_b = %d\text{ nC}$. Using the macroscopic integral Maxwell equation $\oint \mathbf{D}\cdot d\mathbf{A} = Q_{f,\text{enc}}$, compute the net outward electric displacement flux $\Phi_D$ in nanocoulombs (nC). (enter an exact number)`, qf1, qf2, qb),
+			fmt.Sprintf(`Uma superfície fechada dentro de um dielétrico polarizado envolve cargas livres $q_{f1} = %d\text{ nC}$ e $q_{f2} = %d\text{ nC}$ juntamente com uma carga ligada líquida $q_b = %d\text{ nC}$. Usando a equação de Maxwell integral macroscópica $\oint \mathbf{D}\cdot d\mathbf{A} = Q_{f,\text{enc}}$, calcule o fluxo de deslocamento elétrico líquido para fora $\Phi_D$ em nanocoulombs (nC). (insira um número exato)`, qf1, qf2, qb),
 			ansStr,
-			fmt.Sprintf(`Bound charge is already absorbed into $\mathbf{D} = \varepsilon_0\mathbf{E} + \mathbf{P}$, so $\Phi_D = q_{f1} + q_{f2} = %d + (%d) = %s$ nC.`, qf1, qf2, ansStr),
+			fmt.Sprintf(`A carga ligada já está absorvida em $\mathbf{D} = \varepsilon_0\mathbf{E} + \mathbf{P}$, então $\Phi_D = q_{f1} + q_{f2} = %d + (%d) = %s$ nC.`, qf1, qf2, ansStr),
 			physicsMeta{
 				unit: "nC", dimension: "I T",
-				signConvention: "outward displacement flux equals signed enclosed free charge",
-				coordinates:    "closed surface embedded in dielectric medium",
-				modelValidity:  "exact macroscopic Gauss law for D in any medium",
-				limitingCase:   "independent of bound charge q_b and dielectric nonlinearity",
+				signConvention: "fluxo de deslocamento para fora é igual à carga livre envolvida com sinal",
+				coordinates:    "superfície fechada imersa em meio dielétrico",
+				modelValidity:  "lei de Gauss macroscópica exata para D em qualquer meio",
+				limitingCase:   "independente da carga ligada q_b e da não linearidade do dielétrico",
 			},
 			map[string]string{"qf1_nC": strconv.Itoa(qf1), "qf2_nC": strconv.Itoa(qf2), "qb_nC": strconv.Itoa(qb)},
 		)
@@ -452,15 +452,15 @@ func genMaxwellIntegral(kp int) generator.Problem {
 		circE := constMu0 * float64(mur) * (float64(areaCm2) * 1e-4) * (float64(dhDt) * 1e3)
 		ansStr := fmt2(circE)
 		return makeProblem("edyn_maxint_faraday_media", kp,
-			fmt.Sprintf(`A stationary closed loop enclosing area %d $\text{cm}^2$ wraps a linear magnetic core ($\mu_r = %d$) in which the perpendicular auxiliary field $H$ ramps at %d $\text{kA/(m}\cdot\text{s)}$. Using $\mu_0 = 4\pi \times 10^{-7}\text{ H/m}$, compute the magnitude of the electric field circulation $|\oint \mathbf{E}\cdot d\mathbf{l}|$ around the loop in volts. Round to 2 decimal places.`, areaCm2, mur, dhDt),
+			fmt.Sprintf(`Uma espira fechada estacionária que envolve uma área de %d $\text{cm}^2$ envolve um núcleo magnético linear ($\mu_r = %d$) no qual o campo auxiliar perpendicular $H$ varia a uma taxa de %d $\text{kA/(m}\cdot\text{s)}$. Usando $\mu_0 = 4\pi \times 10^{-7}\text{ H/m}$, calcule o módulo da circulação do campo elétrico $|\oint \mathbf{E}\cdot d\mathbf{l}|$ ao longo da espira em volts. Arredonde para 2 casas decimais.`, areaCm2, mur, dhDt),
 			ansStr,
-			fmt.Sprintf(`With $B = \mu_0 \mu_r H$, Faraday's integral law gives $|\oint \mathbf{E}\cdot d\mathbf{l}| = A\mu_0\mu_r |dH/dt| = %s$ V.`, ansStr),
+			fmt.Sprintf(`Com $B = \mu_0 \mu_r H$, a lei integral de Faraday dá $|\oint \mathbf{E}\cdot d\mathbf{l}| = A\mu_0\mu_r |dH/dt| = %s$ V.`, ansStr),
 			physicsMeta{
 				unit: "V", dimension: "M L^2 T^-3 I^-1",
-				signConvention: "magnitude of electric field loop circulation",
-				coordinates:    "stationary loop bounding uniform core cross section A",
-				modelValidity:  "macroscopic Faraday integral law in linear magnetic core",
-				limitingCase:   "reduces to vacuum induction when mu_r = 1",
+				signConvention: "módulo da circulação do campo elétrico ao longo da espira",
+				coordinates:    "espira estacionária delimitando a seção transversal uniforme A do núcleo",
+				modelValidity:  "lei integral macroscópica de Faraday em núcleo magnético linear",
+				limitingCase:   "reduz-se à indução no vácuo quando mu_r = 1",
 			},
 			map[string]string{"A_cm2": strconv.Itoa(areaCm2), "mu_r": strconv.Itoa(mur), "dHdt_kAms": strconv.Itoa(dhDt)},
 		)
@@ -477,15 +477,15 @@ func genMaxwellIntegral(kp int) generator.Problem {
 		hVal := (iFree + iDisp) / (2.0 * math.Pi * rM)
 		ansStr := fmt2(hVal)
 		return makeProblem("edyn_maxint_ampere_h", kp,
-			fmt.Sprintf(`A circular Amperian loop of radius %d cm lies in a uniform linear dielectric ($\kappa = %s$) carrying uniform perpendicular free current density $J_f = %d\text{ A/m}^2$ and a parallel electric field ramping at $%d \times 10^{12}\text{ V/(m}\cdot\text{s)}$. Using $\varepsilon_0 = 8.854 \times 10^{-12}\text{ F/m}$, compute the azimuthal auxiliary field $H$ on the loop in A/m. Round to 2 decimal places.`, rCm, fmt1(kappa), jf, dEdt),
+			fmt.Sprintf(`Uma espira amperiana circular de raio %d cm está em um dielétrico linear uniforme ($\kappa = %s$) percorrido por uma densidade de corrente livre perpendicular uniforme $J_f = %d\text{ A/m}^2$ e um campo elétrico paralelo variando a uma taxa de $%d \times 10^{12}\text{ V/(m}\cdot\text{s)}$. Usando $\varepsilon_0 = 8.854 \times 10^{-12}\text{ F/m}$, calcule o campo auxiliar azimutal $H$ sobre a espira em A/m. Arredonde para 2 casas decimais.`, rCm, fmt1(kappa), jf, dEdt),
 			ansStr,
-			fmt.Sprintf(`Total enclosed current density is $J_f + \kappa\varepsilon_0\,dE/dt$. Dividing total enclosed flux $\pi r^2(J_f + \kappa\varepsilon_0\,dE/dt)$ by circumference $2\pi r$ gives $H = \frac{r}{2}(J_f + \kappa\varepsilon_0\,dE/dt) = %s$ A/m.`, ansStr),
+			fmt.Sprintf(`A densidade de corrente total envolvida é $J_f + \kappa\varepsilon_0\,dE/dt$. Dividindo o fluxo total envolvido $\pi r^2(J_f + \kappa\varepsilon_0\,dE/dt)$ pelo comprimento da circunferência $2\pi r$ obtém-se $H = \frac{r}{2}(J_f + \kappa\varepsilon_0\,dE/dt) = %s$ A/m.`, ansStr),
 			physicsMeta{
 				unit: "A/m", dimension: "I L^-1",
-				signConvention: "azimuthal H follows right-hand rule with total free plus displacement current",
-				coordinates:    "circular Amperian loop of radius r in uniform medium",
-				modelValidity:  "macroscopic Ampere-Maxwell integral law in linear dielectric",
-				limitingCase:   "reduces to magnetostatic H = J_f r / 2 when dE/dt = 0",
+				signConvention: "H azimutal segue a regra da mão direita com a corrente livre total mais a corrente de deslocamento",
+				coordinates:    "espira amperiana circular de raio r em meio uniforme",
+				modelValidity:  "lei integral macroscópica de Ampère-Maxwell em dielétrico linear",
+				limitingCase:   "reduz-se a H = J_f r / 2 magnetostático quando dE/dt = 0",
 			},
 			map[string]string{"r_cm": strconv.Itoa(rCm), "kappa": fmt1(kappa), "Jf_Am2": strconv.Itoa(jf), "dEdt_1e12": strconv.Itoa(dEdt)},
 		)
@@ -501,15 +501,15 @@ func genPoyntingTheorem(kp int) generator.Problem {
 		sWm2 := float64(eVm) * (float64(bUt) * 1e-6) / constMu0
 		ansStr := fmt2(sWm2)
 		return makeProblem("edyn_poynting_flux", kp,
-			fmt.Sprintf(`At an instant in vacuum, perpendicular electric and magnetic fields have magnitudes $E = %d\text{ V/m}$ and $B = %d\,\mu\text{T}$. Using $\mu_0 = 4\pi \times 10^{-7}\text{ H/m}$, compute the instantaneous Poynting energy flux magnitude $S$ in $\text{W/m}^2$. Round to 2 decimal places.`, eVm, bUt),
+			fmt.Sprintf(`Em um instante no vácuo, campos elétrico e magnético perpendiculares têm módulos $E = %d\text{ V/m}$ e $B = %d\,\mu\text{T}$. Usando $\mu_0 = 4\pi \times 10^{-7}\text{ H/m}$, calcule o módulo do fluxo instantâneo de energia de Poynting $S$ em $\text{W/m}^2$. Arredonde para 2 casas decimais.`, eVm, bUt),
 			ansStr,
-			fmt.Sprintf(`For orthogonal fields, $S = E B / \mu_0 = (%d\text{ V/m})(%d \times 10^{-6}\text{ T}) / (4\pi \times 10^{-7}) = %s$ $\text{W/m}^2$.`, eVm, bUt, ansStr),
+			fmt.Sprintf(`Para campos ortogonais, $S = E B / \mu_0 = (%d\text{ V/m})(%d \times 10^{-6}\text{ T}) / (4\pi \times 10^{-7}) = %s$ $\text{W/m}^2$.`, eVm, bUt, ansStr),
 			physicsMeta{
 				unit: "W/m^2", dimension: "M T^-3",
-				signConvention: "energy flow direction follows right-hand rule E x B",
-				coordinates:    "orthogonal E and B vectors at a point in vacuum",
-				modelValidity:  "instantaneous vacuum Poynting vector S = (E x B)/mu_0",
-				limitingCase:   "S = 0 when E and B are parallel",
+				signConvention: "a direção do fluxo de energia segue a regra da mão direita E x B",
+				coordinates:    "vetores E e B ortogonais em um ponto no vácuo",
+				modelValidity:  "vetor de Poynting instantâneo no vácuo S = (E x B)/mu_0",
+				limitingCase:   "S = 0 quando E e B são paralelos",
 			},
 			map[string]string{"E_Vm": strconv.Itoa(eVm), "B_uT": strconv.Itoa(bUt)},
 		)
@@ -520,15 +520,15 @@ func genPoyntingTheorem(kp int) generator.Problem {
 		pMw := (float64(e0*e0) / (2.0 * constZ0)) * (float64(areaMm2) * 1e-3)
 		ansStr := fmt2(pMw)
 		return makeProblem("edyn_poynting_laser", kp,
-			fmt.Sprintf(`A monochromatic laser beam in vacuum has peak electric field amplitude $E_0 = %d\text{ V/m}$ uniformly across a beam cross section of area %d $\text{mm}^2$. Using vacuum wave impedance $Z_0 = 377\,\Omega$, compute the time-averaged beam power in milliwatts (mW). Round to 2 decimal places.`, e0, areaMm2),
+			fmt.Sprintf(`Um feixe de laser monocromático no vácuo tem amplitude de campo elétrico de pico $E_0 = %d\text{ V/m}$ uniformemente ao longo de uma seção transversal do feixe de área %d $\text{mm}^2$. Usando a impedância de onda do vácuo $Z_0 = 377\,\Omega$, calcule a potência média temporal do feixe em miliwatts (mW). Arredonde para 2 casas decimais.`, e0, areaMm2),
 			ansStr,
-			fmt.Sprintf(`Average irradiance is $I = E_0^2 / (2 Z_0) = %d^2 / 754$ $\text{W/m}^2$. Multiplying by area %d $\times 10^{-6}$ $\text{m}^2$ gives $P = %s$ mW.`, e0, areaMm2, ansStr),
+			fmt.Sprintf(`A irradiância média é $I = E_0^2 / (2 Z_0) = %d^2 / 754$ $\text{W/m}^2$. Multiplicando pela área %d $\times 10^{-6}$ $\text{m}^2$ obtém-se $P = %s$ mW.`, e0, areaMm2, ansStr),
 			physicsMeta{
 				unit: "mW", dimension: "M L^2 T^-3",
-				signConvention: "positive average power flowing along beam propagation axis",
-				coordinates:    "beam cross section perpendicular to propagation wavevector",
-				modelValidity:  "plane monochromatic wave in vacuum (Z_0 = mu_0 c approx 377 ohm)",
-				limitingCase:   "power scales quadratically with field amplitude E_0^2",
+				signConvention: "potência média positiva fluindo ao longo do eixo de propagação do feixe",
+				coordinates:    "seção transversal do feixe perpendicular ao vetor de onda de propagação",
+				modelValidity:  "onda plana monocromática no vácuo (Z_0 = mu_0 c aprox. 377 ohm)",
+				limitingCase:   "a potência escala quadraticamente com a amplitude do campo E_0^2",
 			},
 			map[string]string{"E0_Vm": strconv.Itoa(e0), "A_mm2": strconv.Itoa(areaMm2)},
 		)
@@ -544,15 +544,15 @@ func genPoyntingTheorem(kp int) generator.Problem {
 		sInKw := (float64(volt) * curr / (2.0 * math.Pi * aM * lM)) / 1000.0
 		ansStr := fmt2(sInKw)
 		return makeProblem("edyn_poynting_resistor", kp,
-			fmt.Sprintf(`A uniform cylindrical resistor of radius %d mm and length %d cm carries steady current %s A under a potential drop of %d V. Compute the magnitude of the radially inward Poynting flux $S$ at the cylindrical outer surface in $\text{kW/m}^2$. Round to 2 decimal places.`, aMm, lenCm, fmt1(curr), volt),
+			fmt.Sprintf(`Um resistor cilíndrico uniforme de raio %d mm e comprimento %d cm conduz corrente estacionária de %s A sob uma queda de potencial de %d V. Calcule o módulo do fluxo de Poynting radialmente para dentro $S$ na superfície cilíndrica externa em $\text{kW/m}^2$. Arredonde para 2 casas decimais.`, aMm, lenCm, fmt1(curr), volt),
 			ansStr,
-			fmt.Sprintf(`By Poynting's theorem, total Joule power $P = V I = %s$ W enters radially through lateral area $2\pi a L$, giving $S = V I / (2\pi a L) = %s$ $\text{kW/m}^2$.`, fmt2(float64(volt)*curr), ansStr),
+			fmt.Sprintf(`Pelo teorema de Poynting, a potência Joule total $P = V I = %s$ W entra radialmente através da área lateral $2\pi a L$, resultando em $S = V I / (2\pi a L) = %s$ $\text{kW/m}^2$.`, fmt2(float64(volt)*curr), ansStr),
 			physicsMeta{
 				unit: "kW/m^2", dimension: "M T^-3",
-				signConvention: "radially inward Poynting flux into the ohmic wire",
-				coordinates:    "outer cylindrical surface at radius a along resistor of length L",
-				modelValidity:  "steady DC ohmic cylinder with uniform axial E and azimuthal B",
-				limitingCase:   "integrating S over 2 pi a L recovers Joule heating V I exactly",
+				signConvention: "fluxo de Poynting radialmente para dentro do fio ôhmico",
+				coordinates:    "superfície cilíndrica externa de raio a ao longo do resistor de comprimento L",
+				modelValidity:  "cilindro ôhmico de corrente contínua estacionária com E axial e B azimutal uniformes",
+				limitingCase:   "integrar S sobre 2 pi a L recupera exatamente o aquecimento Joule V I",
 			},
 			map[string]string{"a_mm": strconv.Itoa(aMm), "L_cm": strconv.Itoa(lenCm), "I_A": fmt1(curr), "V_V": strconv.Itoa(volt)},
 		)
@@ -568,15 +568,15 @@ func genEmMomentum(kp int) generator.Problem {
 		gNano := constEps0 * (float64(eKvm) * 1e3) * (float64(bMt) * 1e-3) * 1e9
 		ansStr := fmt2(gNano)
 		return makeProblem("edyn_mom_density", kp,
-			fmt.Sprintf(`In a vacuum region, orthogonal electric and magnetic fields have magnitudes $E = %d\text{ kV/m}$ and $B = %d\text{ mT}$. Using $\varepsilon_0 = 8.854 \times 10^{-12}\text{ F/m}$, compute the electromagnetic linear momentum density magnitude $g = \varepsilon_0 E B$ in $\text{nN}\cdot\text{s/m}^3$. Round to 2 decimal places.`, eKvm, bMt),
+			fmt.Sprintf(`Em uma região de vácuo, campos elétrico e magnético ortogonais têm módulos $E = %d\text{ kV/m}$ e $B = %d\text{ mT}$. Usando $\varepsilon_0 = 8.854 \times 10^{-12}\text{ F/m}$, calcule o módulo da densidade de momento linear eletromagnética $g = \varepsilon_0 E B$ em $\text{nN}\cdot\text{s/m}^3$. Arredonde para 2 casas decimais.`, eKvm, bMt),
 			ansStr,
-			fmt.Sprintf(`Momentum density is $g = \varepsilon_0 E B = (8.854 \times 10^{-12})(%d \times 10^3)(%d \times 10^{-3}) = %s$ $\text{nN}\cdot\text{s/m}^3$.`, eKvm, bMt, ansStr),
+			fmt.Sprintf(`A densidade de momento é $g = \varepsilon_0 E B = (8.854 \times 10^{-12})(%d \times 10^3)(%d \times 10^{-3}) = %s$ $\text{nN}\cdot\text{s/m}^3$.`, eKvm, bMt, ansStr),
 			physicsMeta{
 				unit: "nN s/m^3", dimension: "M L^-2 T^-1",
-				signConvention: "momentum density g points along E x B",
-				coordinates:    "orthogonal E and B vectors in vacuum",
-				modelValidity:  "exact vacuum electromagnetic momentum density g = S / c^2",
-				limitingCase:   "g vanishes when E and B are parallel",
+				signConvention: "a densidade de momento g aponta ao longo de E x B",
+				coordinates:    "vetores E e B ortogonais no vácuo",
+				modelValidity:  "densidade de momento eletromagnética exata no vácuo g = S / c^2",
+				limitingCase:   "g se anula quando E e B são paralelos",
 			},
 			map[string]string{"E_kVm": strconv.Itoa(eKvm), "B_mT": strconv.Itoa(bMt)},
 		)
@@ -589,15 +589,15 @@ func genEmMomentum(kp int) generator.Problem {
 		fMn := (1.0 + refl) * float64(iWm2*areaM2) / constC * 1e3
 		ansStr := fmt2(fMn)
 		return makeProblem("edyn_mom_rad_pressure", kp,
-			fmt.Sprintf(`A collimated light beam of average intensity %d $\text{W/m}^2$ strikes a flat solar sail of area %d $\text{m}^2$ and normal reflectance $R = %s$ at normal incidence. Using $c = 3 \times 10^8\text{ m/s}$, compute the total radiation thrust force on the sail in millinewtons (mN). Round to 2 decimal places.`, iWm2, areaM2, fmt2(refl)),
+			fmt.Sprintf(`Um feixe de luz colimado de intensidade média %d $\text{W/m}^2$ incide sobre uma vela solar plana de área %d $\text{m}^2$ e refletância normal $R = %s$ em incidência normal. Usando $c = 3 \times 10^8\text{ m/s}$, calcule a força de impulso de radiação total sobre a vela em milinewtons (mN). Arredonde para 2 casas decimais.`, iWm2, areaM2, fmt2(refl)),
 			ansStr,
-			fmt.Sprintf(`Radiation pressure for reflectance $R$ is $P_{\text{rad}} = (1 + R) I / c$, giving thrust $F = (1 + %s)(%d)(%d) / (3 \times 10^8) = %s$ mN.`, fmt2(refl), iWm2, areaM2, ansStr),
+			fmt.Sprintf(`A pressão de radiação para refletância $R$ é $P_{\text{rad}} = (1 + R) I / c$, resultando em impulso $F = (1 + %s)(%d)(%d) / (3 \times 10^8) = %s$ mN.`, fmt2(refl), iWm2, areaM2, ansStr),
 			physicsMeta{
 				unit: "mN", dimension: "M L T^-2",
-				signConvention: "thrust force directed along incident beam propagation direction",
-				coordinates:    "normal incidence onto flat sail of area A",
-				modelValidity:  "collimated plane wave in vacuum with partial reflectance R in [0, 1]",
-				limitingCase:   "F = I A/c for perfect absorber (R = 0); F = 2 I A/c for perfect mirror (R = 1)",
+				signConvention: "força de impulso dirigida ao longo da direção de propagação do feixe incidente",
+				coordinates:    "incidência normal sobre vela plana de área A",
+				modelValidity:  "onda plana colimada no vácuo com refletância parcial R em [0, 1]",
+				limitingCase:   "F = I A/c para absorvedor perfeito (R = 0); F = 2 I A/c para espelho perfeito (R = 1)",
 			},
 			map[string]string{"I_Wm2": strconv.Itoa(iWm2), "A_m2": strconv.Itoa(areaM2), "R": fmt2(refl)},
 		)
@@ -609,15 +609,15 @@ func genEmMomentum(kp int) generator.Problem {
 		fKn := (bT * bT / (2.0 * constMu0)) * (float64(areaCm2) * 1e-4) / 1000.0
 		ansStr := fmt2(fKn)
 		return makeProblem("edyn_mom_stress_tensor", kp,
-			fmt.Sprintf(`A strong uniform magnetic field of magnitude %s T runs parallel to the flat inner wall of a superconducting magnet coil of area %d $\text{cm}^2$ (with negligible field outside the wall). Using the Maxwell stress tensor magnetic pressure $P_B = B^2 / (2\mu_0)$ and $\mu_0 = 4\pi \times 10^{-7}\text{ H/m}$, compute the outward magnetic force on that wall patch in kilonewtons (kN). Round to 2 decimal places.`, fmt1(bT), areaCm2),
+			fmt.Sprintf(`Um campo magnético uniforme intenso de módulo %s T corre paralelo à parede interna plana de uma bobina de ímã supercondutor de área %d $\text{cm}^2$ (com campo desprezível fora da parede). Usando a pressão magnética do tensor de tensões de Maxwell $P_B = B^2 / (2\mu_0)$ e $\mu_0 = 4\pi \times 10^{-7}\text{ H/m}$, calcule a força magnética para fora sobre esse trecho de parede em quilonewtons (kN). Arredonde para 2 casas decimais.`, fmt1(bT), areaCm2),
 			ansStr,
-			fmt.Sprintf(`Magnetic pressure is $P_B = (%s\text{ T})^2 / (2\mu_0)$, so multiplying by area %d $\times 10^{-4}$ $\text{m}^2$ yields outward force $F = %s$ kN.`, fmt1(bT), areaCm2, ansStr),
+			fmt.Sprintf(`A pressão magnética é $P_B = (%s\text{ T})^2 / (2\mu_0)$, então multiplicando pela área %d $\times 10^{-4}$ $\text{m}^2$ obtém-se a força para fora $F = %s$ kN.`, fmt1(bT), areaCm2, ansStr),
 			physicsMeta{
 				unit: "kN", dimension: "M L T^-2",
-				signConvention: "outward normal pressure pushing perpendicular to magnetic field lines",
-				coordinates:    "flat wall parallel to uniform field B",
-				modelValidity:  "Maxwell stress tensor in vacuum with negligible external field",
-				limitingCase:   "pressure scales quadratically as B^2",
+				signConvention: "pressão normal para fora empurrando perpendicularmente às linhas de campo magnético",
+				coordinates:    "parede plana paralela ao campo uniforme B",
+				modelValidity:  "tensor de tensões de Maxwell no vácuo com campo externo desprezível",
+				limitingCase:   "a pressão escala quadraticamente como B^2",
 			},
 			map[string]string{"B_T": fmt1(bT), "A_cm2": strconv.Itoa(areaCm2)},
 		)
@@ -638,15 +638,15 @@ func genGaugePotentials(kp int) generator.Problem {
 		ex := -(a + d)
 		ansStr := strconv.Itoa(ex)
 		return makeProblem("edyn_gauge_efield", kp,
-			fmt.Sprintf(`Electrodynamic potentials in one dimension are $V(x, t) = (%d) x + (%d) t$ (volts) and $\mathbf{A}(x, t) = \bigl((%d) x + (%d) t\bigr)\,\hat{\mathbf{x}}\text{ V}\cdot\text{s/m}$ (with $x$ in meters and $t$ in seconds). Compute the physical electric field component $E_x$ in V/m. (enter an exact number)`, a, b, c, d),
+			fmt.Sprintf(`Os potenciais eletrodinâmicos em uma dimensão são $V(x, t) = (%d) x + (%d) t$ (volts) e $\mathbf{A}(x, t) = \bigl((%d) x + (%d) t\bigr)\,\hat{\mathbf{x}}\text{ V}\cdot\text{s/m}$ (com $x$ em metros e $t$ em segundos). Calcule a componente física do campo elétrico $E_x$ em V/m. (insira um número exato)`, a, b, c, d),
 			ansStr,
-			fmt.Sprintf(`Using $\mathbf{E} = -\nabla V - \partial\mathbf{A}/\partial t$ gives $E_x = -(%d) - (%d) = %s$ V/m.`, a, d, ansStr),
+			fmt.Sprintf(`Usando $\mathbf{E} = -\nabla V - \partial\mathbf{A}/\partial t$ obtém-se $E_x = -(%d) - (%d) = %s$ V/m.`, a, d, ansStr),
 			physicsMeta{
 				unit: "V/m", dimension: "M L T^-3 I^-1",
 				signConvention: "E = -grad V - dA/dt",
-				coordinates:    "1D space-time (x, t) in SI units",
-				modelValidity:  "exact electrodynamic potential representation",
-				limitingCase:   "reduces to E = -grad V when A is static (d = 0)",
+				coordinates:    "espaço-tempo 1D (x, t) em unidades do SI",
+				modelValidity:  "representação exata do potencial eletrodinâmico",
+				limitingCase:   "reduz-se a E = -grad V quando A é estático (d = 0)",
 			},
 			map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "d": strconv.Itoa(d)},
 		)
@@ -661,15 +661,15 @@ func genGaugePotentials(kp int) generator.Problem {
 		vPrime := (vCoeff - lamCoeff) * x0
 		ansStr := strconv.Itoa(vPrime)
 		return makeProblem("edyn_gauge_transform", kp,
-			fmt.Sprintf(`Starting from scalar potential $V(x, t) = %d x$ (volts, $x$ in meters), apply a gauge transformation with gauge function $\Lambda(x, t) = (%d) x t$ ($\text{V}\cdot\text{s}$). Compute the transformed scalar potential $V'(x, t)$ at $x = %d\text{ m}$ in volts. (enter an exact number)`, vCoeff, lamCoeff, x0),
+			fmt.Sprintf(`Partindo do potencial escalar $V(x, t) = %d x$ (volts, $x$ em metros), aplique uma transformação de gauge com função de gauge $\Lambda(x, t) = (%d) x t$ ($\text{V}\cdot\text{s}$). Calcule o potencial escalar transformado $V'(x, t)$ em $x = %d\text{ m}$ em volts. (insira um número exato)`, vCoeff, lamCoeff, x0),
 			ansStr,
-			fmt.Sprintf(`Under a gauge transformation, $V' = V - \partial\Lambda/\partial t = %d x - (%d) x = %d x$. At $x = %d$ m, $V' = %s$ V.`, vCoeff, lamCoeff, vCoeff-lamCoeff, x0, ansStr),
+			fmt.Sprintf(`Sob uma transformação de gauge, $V' = V - \partial\Lambda/\partial t = %d x - (%d) x = %d x$. Em $x = %d$ m, $V' = %s$ V.`, vCoeff, lamCoeff, vCoeff-lamCoeff, x0, ansStr),
 			physicsMeta{
 				unit: "V", dimension: "M L^2 T^-3 I^-1",
-				signConvention: "V' = V - dLambda/dt paired with A' = A + grad Lambda",
-				coordinates:    "1D coordinate x and time t",
-				modelValidity:  "exact U(1) electromagnetic gauge invariance",
-				limitingCase:   "physical E and B fields remain strictly unchanged for any smooth Lambda",
+				signConvention: "V' = V - dLambda/dt acompanhado de A' = A + grad Lambda",
+				coordinates:    "coordenada 1D x e tempo t",
+				modelValidity:  "invariância de gauge eletromagnética U(1) exata",
+				limitingCase:   "os campos físicos E e B permanecem estritamente inalterados para qualquer Lambda suave",
 			},
 			map[string]string{"vCoeff": strconv.Itoa(vCoeff), "lamCoeff": strconv.Itoa(lamCoeff), "x0": strconv.Itoa(x0)},
 		)
@@ -681,15 +681,15 @@ func genGaugePotentials(kp int) generator.Problem {
 		alphaUt := -float64(betaUt) - (float64(rate12)*1e12)/(constC*constC)*1e6
 		ansStr := fmt2(alphaUt)
 		return makeProblem("edyn_gauge_lorenz", kp,
-			fmt.Sprintf(`In a region where $\partial V/\partial t = %d \times 10^{12}\text{ V/s}$ ($c = 3 \times 10^8\text{ m/s}$), a vector potential has the form $\mathbf{A}(x, y) = (\alpha x\,\hat{\mathbf{x}} + (%d) y\,\hat{\mathbf{y}})\,\mu\text{V}\cdot\text{s/m}$ ($x, y$ in meters). Find the coefficient $\alpha$ (in $\mu\text{T}$) required to satisfy the Lorenz gauge condition $\nabla\cdot\mathbf{A} + c^{-2}\partial V/\partial t = 0$. Round to 2 decimal places.`, rate12, betaUt),
+			fmt.Sprintf(`Em uma região onde $\partial V/\partial t = %d \times 10^{12}\text{ V/s}$ ($c = 3 \times 10^8\text{ m/s}$), um potencial vetorial tem a forma $\mathbf{A}(x, y) = (\alpha x\,\hat{\mathbf{x}} + (%d) y\,\hat{\mathbf{y}})\,\mu\text{V}\cdot\text{s/m}$ ($x, y$ em metros). Encontre o coeficiente $\alpha$ (em $\mu\text{T}$) necessário para satisfazer a condição de gauge de Lorenz $\nabla\cdot\mathbf{A} + c^{-2}\partial V/\partial t = 0$. Arredonde para 2 casas decimais.`, rate12, betaUt),
 			ansStr,
-			fmt.Sprintf(`Converting $c^{-2}\partial V/\partial t = (%d \times 10^{12}) / (9 \times 10^{16}) = %s$ $\mu\text{T}$ and solving $\alpha + (%d) + %s = 0$ gives $\alpha = %s$ $\mu\text{T}$.`, rate12, fmt2((float64(rate12)*1e12)/(constC*constC)*1e6), betaUt, fmt2((float64(rate12)*1e12)/(constC*constC)*1e6), ansStr),
+			fmt.Sprintf(`Convertendo $c^{-2}\partial V/\partial t = (%d \times 10^{12}) / (9 \times 10^{16}) = %s$ $\mu\text{T}$ e resolvendo $\alpha + (%d) + %s = 0$ obtém-se $\alpha = %s$ $\mu\text{T}$.`, rate12, fmt2((float64(rate12)*1e12)/(constC*constC)*1e6), betaUt, fmt2((float64(rate12)*1e12)/(constC*constC)*1e6), ansStr),
 			physicsMeta{
 				unit: "uT", dimension: "M T^-2 I^-1",
-				signConvention: "Lorenz gauge div A + (1/c^2) dV/dt = 0",
-				coordinates:    "2D Cartesian (x, y) and time t",
-				modelValidity:  "relativistically covariant Lorenz gauge in vacuum",
-				limitingCase:   "reduces to Coulomb gauge alpha + beta = 0 when dV/dt = 0",
+				signConvention: "gauge de Lorenz div A + (1/c^2) dV/dt = 0",
+				coordinates:    "cartesiano 2D (x, y) e tempo t",
+				modelValidity:  "gauge de Lorenz relativisticamente covariante no vácuo",
+				limitingCase:   "reduz-se ao gauge de Coulomb alpha + beta = 0 quando dV/dt = 0",
 			},
 			map[string]string{"dVdt_1e12": strconv.Itoa(rate12), "beta_uT": strconv.Itoa(betaUt)},
 		)

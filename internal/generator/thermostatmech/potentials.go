@@ -24,20 +24,20 @@ func genHelmholtzKP1(cid string, kp int) generator.Problem {
 	dF := dU - tK*dS
 	ans := strconv.Itoa(dF)
 	q := fmt.Sprintf(
-		"At constant temperature %d K, a process in a rigid vessel has $\\Delta U = %d$ J and $\\Delta S = %d$ J/K. Compute the Helmholtz free energy change $\\Delta F = \\Delta U - T\\Delta S$ in J.",
+		"A temperatura constante %d K, um processo em um recipiente rígido tem $\\Delta U = %d$ J e $\\Delta S = %d$ J/K. Calcule a variação da energia livre de Helmholtz $\\Delta F = \\Delta U - T\\Delta S$ em J.",
 		tK, dU, dS,
 	)
 	ex := fmt.Sprintf(
-		"Substituting gives $\\Delta F = %d - (%d)(%d) = %s$ J.",
+		"Substituindo, obtém-se $\\Delta F = %d - (%d)(%d) = %s$ J.",
 		dU, tK, dS, ans,
 	)
 	return mkProblem(cid, "helmholtz_delta_f", kp, q, ans, ex, physMeta{
 		unit:           "J",
 		dimension:      "M L^2 T^-2",
-		signConvention: "Delta F < 0 indicates spontaneous evolution at constant T and V",
+		signConvention: "Delta F < 0 indica evolução espontânea a T e V constantes",
 		coordinates:    "(T, V, N)",
-		modelValidity:  "closed system at constant temperature",
-		limitingCase:   "T -> 0 gives Delta F -> Delta U",
+		modelValidity:  "sistema fechado a temperatura constante",
+		limitingCase:   "T -> 0 dá Delta F -> Delta U",
 	}, map[string]string{
 		"T":  strconv.Itoa(tK),
 		"dU": strconv.Itoa(dU),
@@ -54,20 +54,20 @@ func genHelmholtzKP2(cid string, kp int) generator.Problem {
 	wMax := float64(n) * gasR * float64(tK) * math.Log(float64(v2)/float64(v1))
 	ans := fmtFloat2(wMax)
 	q := fmt.Sprintf(
-		"A sample of %d mol of ideal gas at %d K expands isothermally from %d L to %d L. Using $W_{\\max} = -\\Delta F = nRT\\ln(V_2/V_1)$ with $R = 8.314$ J/(mol·K), find the maximum extractable work in J. Round to 2 decimal places.",
+		"Uma amostra de %d mol de gás ideal a %d K se expande isotermicamente de %d L para %d L. Usando $W_{\\max} = -\\Delta F = nRT\\ln(V_2/V_1)$ com $R = 8.314$ J/(mol·K), encontre o trabalho máximo extraível em J. Arredonde para 2 casas decimais.",
 		n, tK, v1, v2,
 	)
 	ex := fmt.Sprintf(
-		"Because $\\Delta U = 0$ for an ideal gas isotherm, $W_{\\max} = -\\Delta F = %d(8.314)(%d)\\ln(%d/%d) = %s$ J.",
+		"Como $\\Delta U = 0$ para um gás ideal em isoterma, $W_{\\max} = -\\Delta F = %d(8.314)(%d)\\ln(%d/%d) = %s$ J.",
 		n, tK, v2, v1, ans,
 	)
 	return mkProblem(cid, "helmholtz_max_work", kp, q, ans, ex, physMeta{
 		unit:           "J",
 		dimension:      "M L^2 T^-2",
-		signConvention: "W_max = -Delta F > 0 for isothermal expansion",
+		signConvention: "W_max = -Delta F > 0 para expansão isotérmica",
 		coordinates:    "(n, T, V_1, V_2)",
-		modelValidity:  "isothermal ideal gas coupled to a single reservoir at T",
-		limitingCase:   "V2 -> V1 yields W_max -> 0",
+		modelValidity:  "gás ideal isotérmico acoplado a um único reservatório a T",
+		limitingCase:   "V2 -> V1 resulta em W_max -> 0",
 	}, map[string]string{
 		"n":  strconv.Itoa(n),
 		"T":  strconv.Itoa(tK),
@@ -86,11 +86,11 @@ func genHelmholtzKP3(cid string, kp int) generator.Problem {
 	pKPa := float64(c1*tK)/float64(vL) + float64(c2)/float64(vL*vL)
 	ans := fmtFloat2(pKPa)
 	q := fmt.Sprintf(
-		"A fluid has Helmholtz free energy $F(T, V) = -%d T \\ln(V/V_0) + %d/V$ (in J with $T$ in K and $V$ in L). Using $P = -(\\partial F/\\partial V)_T$ (where 1 J/L = 1 kPa), find the pressure in kPa at $T = %d$ K and $V = %d$ L. Round to 2 decimal places.",
+		"Um fluido tem energia livre de Helmholtz $F(T, V) = -%d T \\ln(V/V_0) + %d/V$ (em J com $T$ em K e $V$ em L). Usando $P = -(\\partial F/\\partial V)_T$ (onde 1 J/L = 1 kPa), encontre a pressão em kPa em $T = %d$ K e $V = %d$ L. Arredonde para 2 casas decimais.",
 		c1, c2, tK, vL,
 	)
 	ex := fmt.Sprintf(
-		"Differentiating gives $P = \\frac{%d T}{V} + \\frac{%d}{V^2} = \\frac{%d(%d)}{%d} + \\frac{%d}{%d^2} = %s$ kPa.",
+		"Derivando, obtém-se $P = \\frac{%d T}{V} + \\frac{%d}{V^2} = \\frac{%d(%d)}{%d} + \\frac{%d}{%d^2} = %s$ kPa.",
 		c1, c2, c1, tK, vL, c2, vL, ans,
 	)
 	return mkProblem(cid, "helmholtz_pressure_deriv", kp, q, ans, ex, physMeta{
@@ -98,8 +98,8 @@ func genHelmholtzKP3(cid string, kp int) generator.Problem {
 		dimension:      "M L^-1 T^-2",
 		signConvention: "P = -(dF/dV)_T > 0",
 		coordinates:    "(T, V)",
-		modelValidity:  "differentiable Helmholtz potential F(T, V)",
-		limitingCase:   "c2 = 0 recovers ideal-gas scaling P proportional to T/V",
+		modelValidity:  "potencial de Helmholtz diferenciável F(T, V)",
+		limitingCase:   "c2 = 0 recupera a escala de gás ideal P proporcional a T/V",
 	}, map[string]string{
 		"c1": strconv.Itoa(c1),
 		"c2": strconv.Itoa(c2),
@@ -124,20 +124,20 @@ func genGibbsKP1(cid string, kp int) generator.Problem {
 	dgKJ := float64(dhKJ) - float64(tK*dS)/1000.0
 	ans := fmtFloat2(dgKJ)
 	q := fmt.Sprintf(
-		"A constant-pressure process at %d K has $\\Delta H = %d$ kJ and $\\Delta S = %d$ J/K. Calculate the Gibbs free energy change $\\Delta G = \\Delta H - T\\Delta S$ in kJ. Round to 2 decimal places.",
+		"Um processo a pressão constante a %d K tem $\\Delta H = %d$ kJ e $\\Delta S = %d$ J/K. Calcule a variação da energia livre de Gibbs $\\Delta G = \\Delta H - T\\Delta S$ em kJ. Arredonde para 2 casas decimais.",
 		tK, dhKJ, dS,
 	)
 	ex := fmt.Sprintf(
-		"Converting $T\\Delta S = %d(%d)/1000 = %s$ kJ gives $\\Delta G = %d - (%s) = %s$ kJ.",
+		"Convertendo $T\\Delta S = %d(%d)/1000 = %s$ kJ, obtém-se $\\Delta G = %d - (%s) = %s$ kJ.",
 		tK, dS, fmtFloat2(float64(tK*dS)/1000.0), dhKJ, fmtFloat2(float64(tK*dS)/1000.0), ans,
 	)
 	return mkProblem(cid, "gibbs_delta_g", kp, q, ans, ex, physMeta{
 		unit:           "kJ",
 		dimension:      "M L^2 T^-2",
-		signConvention: "Delta G < 0 spontaneous at constant T and P",
+		signConvention: "Delta G < 0 espontâneo a T e P constantes",
 		coordinates:    "(T, P, N)",
-		modelValidity:  "constant-T, constant-P transformation",
-		limitingCase:   "T -> 0 gives Delta G -> Delta H",
+		modelValidity:  "transformação a T e P constantes",
+		limitingCase:   "T -> 0 dá Delta G -> Delta H",
 	}, map[string]string{
 		"T":    strconv.Itoa(tK),
 		"dHkJ": strconv.Itoa(dhKJ),
@@ -152,20 +152,20 @@ func genGibbsKP2(cid string, kp int) generator.Problem {
 	tEq := float64(dhKJ) * 1000.0 / float64(dS)
 	ans := fmtFloat2(tEq)
 	q := fmt.Sprintf(
-		"A chemical reaction at constant pressure has $\\Delta H = %d$ kJ and $\\Delta S = %d$ J/K (assumed temperature independent). Find the equilibrium crossover temperature $T_{\\text{eq}}$ in K where $\\Delta G = 0$. Round to 2 decimal places.",
+		"Uma reação química a pressão constante tem $\\Delta H = %d$ kJ e $\\Delta S = %d$ J/K (supostos independentes da temperatura). Encontre a temperatura de cruzamento de equilíbrio $T_{\\text{eq}}$ em K onde $\\Delta G = 0$. Arredonde para 2 casas decimais.",
 		dhKJ, dS,
 	)
 	ex := fmt.Sprintf(
-		"Setting $\\Delta G = \\Delta H - T_{\\text{eq}}\\Delta S = 0$ gives $T_{\\text{eq}} = \\frac{%d \\times 10^3}{%d} = %s$ K.",
+		"Fazendo $\\Delta G = \\Delta H - T_{\\text{eq}}\\Delta S = 0$ obtém-se $T_{\\text{eq}} = \\frac{%d \\times 10^3}{%d} = %s$ K.",
 		dhKJ, dS, ans,
 	)
 	return mkProblem(cid, "gibbs_crossover_temp", kp, q, ans, ex, physMeta{
 		unit:           "K",
 		dimension:      "Theta",
-		signConvention: "positive Kelvin crossover temperature when Delta H and Delta S share sign",
+		signConvention: "temperatura de cruzamento em Kelvin positiva quando Delta H e Delta S têm o mesmo sinal",
 		coordinates:    "(Delta H, Delta S)",
-		modelValidity:  "constant enthalpy and entropy changes over temperature",
-		limitingCase:   "T > T_eq gives Delta G < 0 when Delta H > 0 and Delta S > 0",
+		modelValidity:  "variações de entalpia e entropia constantes ao longo da temperatura",
+		limitingCase:   "T > T_eq dá Delta G < 0 quando Delta H > 0 e Delta S > 0",
 	}, map[string]string{
 		"dHkJ": strconv.Itoa(dhKJ),
 		"dS":   strconv.Itoa(dS),
@@ -184,20 +184,20 @@ func genGibbsKP3(cid string, kp int) generator.Problem {
 	dG := float64(n) * gasR * float64(tK) * math.Log(float64(p2)/float64(p1))
 	ans := fmtFloat2(dG)
 	q := fmt.Sprintf(
-		"A sample of %d mol of an ideal gas at constant temperature %d K changes pressure from %d kPa to %d kPa. Using $\\Delta G = nRT\\ln(P_2/P_1)$ with $R = 8.314$ J/(mol·K), find $\\Delta G$ in J. Round to 2 decimal places.",
+		"Uma amostra de %d mol de um gás ideal a temperatura constante %d K muda a pressão de %d kPa para %d kPa. Usando $\\Delta G = nRT\\ln(P_2/P_1)$ com $R = 8.314$ J/(mol·K), encontre $\\Delta G$ em J. Arredonde para 2 casas decimais.",
 		n, tK, p1, p2,
 	)
 	ex := fmt.Sprintf(
-		"Integrating $dG = V\\,dP = (nRT/P)\\,dP$ gives $\\Delta G = %d(8.314)(%d)\\ln(%d/%d) = %s$ J.",
+		"Integrando $dG = V\\,dP = (nRT/P)\\,dP$ obtém-se $\\Delta G = %d(8.314)(%d)\\ln(%d/%d) = %s$ J.",
 		n, tK, p2, p1, ans,
 	)
 	return mkProblem(cid, "gibbs_pressure_shift", kp, q, ans, ex, physMeta{
 		unit:           "J",
 		dimension:      "M L^2 T^-2",
-		signConvention: "Delta G > 0 upon isothermal compression (P2 > P1)",
+		signConvention: "Delta G > 0 na compressão isotérmica (P2 > P1)",
 		coordinates:    "(T, P, n)",
-		modelValidity:  "isothermal ideal gas with dG = V dP",
-		limitingCase:   "P2 -> P1 gives Delta G -> 0",
+		modelValidity:  "gás ideal isotérmico com dG = V dP",
+		limitingCase:   "P2 -> P1 dá Delta G -> 0",
 	}, map[string]string{
 		"n":  strconv.Itoa(n),
 		"T":  strconv.Itoa(tK),
@@ -219,11 +219,11 @@ func genMaxwellKP1(cid string, kp int) generator.Problem {
 	dS := -(float64(alpha5) * 1e-5) * (vL * 1e-3) * (float64(dPMPa) * 1e6)
 	ans := fmtFloat2(dS)
 	q := fmt.Sprintf(
-		"A metal block of volume %s L has isobaric volume expansivity $\\alpha = %d \\times 10^{-5}$ K⁻¹. Its pressure is increased isothermally by %d MPa. Using the Maxwell relation $(\\partial S/\\partial P)_T = -\\alpha V$, estimate $\\Delta S$ in J/K. Round to 2 decimal places.",
+		"Um bloco de metal de volume %s L tem expansividade volumétrica isobárica $\\alpha = %d \\times 10^{-5}$ K⁻¹. Sua pressão é aumentada isotermicamente em %d MPa. Usando a relação de Maxwell $(\\partial S/\\partial P)_T = -\\alpha V$, estime $\\Delta S$ em J/K. Arredonde para 2 casas decimais.",
 		fmtClean(vL), alpha5, dPMPa,
 	)
 	ex := fmt.Sprintf(
-		"With $V = %s \\times 10^{-3}$ m³, $\\Delta S \\approx -(%d \\times 10^{-5})(%s \\times 10^{-3})(%d \\times 10^6) = %s$ J/K.",
+		"Com $V = %s \\times 10^{-3}$ m³, $\\Delta S \\approx -(%d \\times 10^{-5})(%s \\times 10^{-3})(%d \\times 10^6) = %s$ J/K.",
 		fmtClean(vL), alpha5, fmtClean(vL), dPMPa, ans,
 	)
 	return mkProblem(cid, "maxwell_solid_ds", kp, q, ans, ex, physMeta{
@@ -231,8 +231,8 @@ func genMaxwellKP1(cid string, kp int) generator.Problem {
 		dimension:      "M L^2 T^-2 Theta^-1",
 		signConvention: "(dS/dP)_T = -(dV/dT)_P = -alpha V",
 		coordinates:    "(T, P)",
-		modelValidity:  "weakly compressible condensed phase with constant alpha and V",
-		limitingCase:   "alpha = 0 (water at 4 degC) yields Delta S = 0",
+		modelValidity:  "fase condensada fracamente compressível com alpha e V constantes",
+		limitingCase:   "alpha = 0 (água a 4 °C) resulta em Delta S = 0",
 	}, map[string]string{
 		"alpha5": strconv.Itoa(alpha5),
 		"vL":     fmtClean(vL),
@@ -251,20 +251,20 @@ func genMaxwellKP2(cid string, kp int) generator.Problem {
 	dU := 1000.0 * aVal * float64(n*n) * float64(v2L-v1L) / float64(v1L*v2L)
 	ans := fmtFloat2(dU)
 	q := fmt.Sprintf(
-		"Using $(\\partial U/\\partial V)_T = T(\\partial P/\\partial T)_V - P = a n^2/V^2$ for a van der Waals gas, find $\\Delta U$ in J when %d mol ($a = %s$ Pa·m⁶/mol²) expands isothermally from %d L to %d L. Round to 2 decimal places.",
+		"Usando $(\\partial U/\\partial V)_T = T(\\partial P/\\partial T)_V - P = a n^2/V^2$ para um gás de van der Waals, encontre $\\Delta U$ em J quando %d mol ($a = %s$ Pa·m⁶/mol²) se expande isotermicamente de %d L para %d L. Arredonde para 2 casas decimais.",
 		n, fmtFloat2(aVal), v1L, v2L,
 	)
 	ex := fmt.Sprintf(
-		"Integrating $a n^2 / V^2$ from $V_1 = %d \\times 10^{-3}$ m³ to $V_2 = %d \\times 10^{-3}$ m³ yields $\\Delta U = a n^2(1/V_1 - 1/V_2) = %s$ J.",
+		"Integrando $a n^2 / V^2$ de $V_1 = %d \\times 10^{-3}$ m³ a $V_2 = %d \\times 10^{-3}$ m³ obtém-se $\\Delta U = a n^2(1/V_1 - 1/V_2) = %s$ J.",
 		v1L, v2L, ans,
 	)
 	return mkProblem(cid, "maxwell_vdw_du", kp, q, ans, ex, physMeta{
 		unit:           "J",
 		dimension:      "M L^2 T^-2",
-		signConvention: "Delta U > 0 during isothermal expansion against attractive forces",
+		signConvention: "Delta U > 0 durante a expansão isotérmica contra forças atrativas",
 		coordinates:    "(T, V)",
-		modelValidity:  "van der Waals gas obeying (dU/dV)_T = a n^2 / V^2",
-		limitingCase:   "a -> 0 recovers ideal gas Delta U = 0",
+		modelValidity:  "gás de van der Waals obedecendo (dU/dV)_T = a n^2 / V^2",
+		limitingCase:   "a -> 0 recupera o gás ideal Delta U = 0",
 	}, map[string]string{
 		"n":   strconv.Itoa(n),
 		"a":   fmtFloat2(aVal),
@@ -283,20 +283,20 @@ func genMaxwellKP3(cid string, kp int) generator.Problem {
 	qJ := -float64(tK) * (float64(alpha5) * 1e-5) * (vL * 1e-3) * (float64(dPMPa) * 1e6)
 	ans := fmtFloat2(qJ)
 	q := fmt.Sprintf(
-		"A solid sample of volume %s L and thermal expansivity $\\alpha = %d \\times 10^{-5}$ K⁻¹ is compressed reversibly and isothermally at %d K by $\\Delta P = %d$ MPa. Using $Q = T\\Delta S \\approx -T\\alpha V\\Delta P$, find the heat $Q$ absorbed by the solid in J. Round to 2 decimal places.",
+		"Uma amostra sólida de volume %s L e expansividade térmica $\\alpha = %d \\times 10^{-5}$ K⁻¹ é comprimida reversível e isotermicamente a %d K por $\\Delta P = %d$ MPa. Usando $Q = T\\Delta S \\approx -T\\alpha V\\Delta P$, encontre o calor $Q$ absorvido pelo sólido em J. Arredonde para 2 casas decimais.",
 		fmtClean(vL), alpha5, tK, dPMPa,
 	)
 	ex := fmt.Sprintf(
-		"Evaluating $Q = -(%d)(%d \\times 10^{-5})(%s \\times 10^{-3})(%d \\times 10^6) = %s$ J (negative means heat is rejected).",
+		"Calculando $Q = -(%d)(%d \\times 10^{-5})(%s \\times 10^{-3})(%d \\times 10^6) = %s$ J (negativo significa que o calor é rejeitado).",
 		tK, alpha5, fmtClean(vL), dPMPa, ans,
 	)
 	return mkProblem(cid, "maxwell_isothermal_q", kp, q, ans, ex, physMeta{
 		unit:           "J",
 		dimension:      "M L^2 T^-2",
-		signConvention: "Q > 0 absorbed by system, Q < 0 rejected to bath",
+		signConvention: "Q > 0 absorvido pelo sistema, Q < 0 rejeitado para o banho",
 		coordinates:    "(T, P)",
-		modelValidity:  "reversible isothermal compression of condensed matter with constant alpha",
-		limitingCase:   "dP -> 0 yields Q -> 0",
+		modelValidity:  "compressão isotérmica reversível de matéria condensada com alpha constante",
+		limitingCase:   "dP -> 0 resulta em Q -> 0",
 	}, map[string]string{
 		"T":      strconv.Itoa(tK),
 		"alpha5": strconv.Itoa(alpha5),
@@ -318,20 +318,20 @@ func genThermoIdentKP1(cid string, kp int) generator.Problem {
 	diff := float64(tK*v4*alpha5*alpha5) * 1e-3 / float64(kap11)
 	ans := fmtFloat2(diff)
 	q := fmt.Sprintf(
-		"A crystal of volume $%d \\times 10^{-4}$ m³ at %d K has thermal expansivity $\\alpha = %d \\times 10^{-5}$ K⁻¹ and isothermal compressibility $\\kappa_T = %d \\times 10^{-11}$ Pa⁻¹. Compute $C_P - C_V = T V \\alpha^2 / \\kappa_T$ in J/K. Round to 2 decimal places.",
+		"Um cristal de volume $%d \\times 10^{-4}$ m³ a %d K tem expansividade térmica $\\alpha = %d \\times 10^{-5}$ K⁻¹ e compressibilidade isotérmica $\\kappa_T = %d \\times 10^{-11}$ Pa⁻¹. Calcule $C_P - C_V = T V \\alpha^2 / \\kappa_T$ em J/K. Arredonde para 2 casas decimais.",
 		v4, tK, alpha5, kap11,
 	)
 	ex := fmt.Sprintf(
-		"Substituting gives $C_P - C_V = \\frac{(%d)(%d \\times 10^{-4})(%d \\times 10^{-5})^2}{%d \\times 10^{-11}} = %s$ J/K.",
+		"Substituindo obtém-se $C_P - C_V = \\frac{(%d)(%d \\times 10^{-4})(%d \\times 10^{-5})^2}{%d \\times 10^{-11}} = %s$ J/K.",
 		tK, v4, alpha5, kap11, ans,
 	)
 	return mkProblem(cid, "ident_cp_minus_cv", kp, q, ans, ex, physMeta{
 		unit:           "J/K",
 		dimension:      "M L^2 T^-2 Theta^-1",
-		signConvention: "C_P - C_V >= 0 since kappa_T > 0",
+		signConvention: "C_P - C_V >= 0 pois kappa_T > 0",
 		coordinates:    "(T, V, alpha, kappa_T)",
-		modelValidity:  "exact thermodynamic identity for any homogeneous isotropic phase",
-		limitingCase:   "alpha -> 0 gives C_P = C_V",
+		modelValidity:  "identidade termodinâmica exata para qualquer fase isotrópica homogênea",
+		limitingCase:   "alpha -> 0 dá C_P = C_V",
 	}, map[string]string{
 		"T":      strconv.Itoa(tK),
 		"V4":     strconv.Itoa(v4),
@@ -348,20 +348,20 @@ func genThermoIdentKP2(cid string, kp int) generator.Problem {
 	kapS := kapT * float64(cV) / float64(cP)
 	ans := fmtFloat2(kapS)
 	q := fmt.Sprintf(
-		"A liquid has isothermal compressibility $\\kappa_T = %s \\times 10^{-11}$ Pa⁻¹, $C_V = %d$ J/K and $C_P = %d$ J/K. Using $\\kappa_T / \\kappa_S = C_P / C_V$, find its adiabatic compressibility $\\kappa_S$ in units of $10^{-11}$ Pa⁻¹. Round to 2 decimal places.",
+		"Um líquido tem compressibilidade isotérmica $\\kappa_T = %s \\times 10^{-11}$ Pa⁻¹, $C_V = %d$ J/K e $C_P = %d$ J/K. Usando $\\kappa_T / \\kappa_S = C_P / C_V$, encontre sua compressibilidade adiabática $\\kappa_S$ em unidades de $10^{-11}$ Pa⁻¹. Arredonde para 2 casas decimais.",
 		fmtClean(kapT), cV, cP,
 	)
 	ex := fmt.Sprintf(
-		"From $\\kappa_S = \\kappa_T \\frac{C_V}{C_P} = (%s)\\frac{%d}{%d} = %s$ (in units of $10^{-11}$ Pa⁻¹).",
+		"De $\\kappa_S = \\kappa_T \\frac{C_V}{C_P} = (%s)\\frac{%d}{%d} = %s$ (em unidades de $10^{-11}$ Pa⁻¹).",
 		fmtClean(kapT), cV, cP, ans,
 	)
 	return mkProblem(cid, "ident_kappa_s", kp, q, ans, ex, physMeta{
 		unit:           "1e-11 Pa^-1",
 		dimension:      "M^-1 L T^2",
-		signConvention: "0 < kappa_S <= kappa_T because C_P >= C_V",
+		signConvention: "0 < kappa_S <= kappa_T porque C_P >= C_V",
 		coordinates:    "(kappa_T, C_V, C_P)",
-		modelValidity:  "exact Jacobian identity for any equilibrium fluid or solid",
-		limitingCase:   "C_P -> C_V gives kappa_S -> kappa_T",
+		modelValidity:  "identidade jacobiana exata para qualquer fluido ou sólido em equilíbrio",
+		limitingCase:   "C_P -> C_V dá kappa_S -> kappa_T",
 	}, map[string]string{
 		"kapT": fmtClean(kapT),
 		"CV":   strconv.Itoa(cV),
@@ -379,20 +379,20 @@ func genThermoIdentKP3(cid string, kp int) generator.Problem {
 	dPMPa := float64(alpha5*dT) / float64(kap11)
 	ans := fmtFloat2(dPMPa)
 	q := fmt.Sprintf(
-		"A confined solid with $\\alpha = %d \\times 10^{-5}$ K⁻¹ and $\\kappa_T = %d \\times 10^{-11}$ Pa⁻¹ is heated at strictly constant volume by $\\Delta T = %d$ K. Using $(\\partial P/\\partial T)_V = \\alpha / \\kappa_T$, estimate the pressure rise $\\Delta P$ in MPa. Round to 2 decimal places.",
+		"Um sólido confinado com $\\alpha = %d \\times 10^{-5}$ K⁻¹ e $\\kappa_T = %d \\times 10^{-11}$ Pa⁻¹ é aquecido a volume estritamente constante por $\\Delta T = %d$ K. Usando $(\\partial P/\\partial T)_V = \\alpha / \\kappa_T$, estime o aumento de pressão $\\Delta P$ em MPa. Arredonde para 2 casas decimais.",
 		alpha5, kap11, dT,
 	)
 	ex := fmt.Sprintf(
-		"Evaluating $\\Delta P = \\frac{\\alpha}{\\kappa_T}\\Delta T = \\frac{%d \\times 10^{-5}}{%d \\times 10^{-11}}(%d) = %s$ MPa.",
+		"Calculando $\\Delta P = \\frac{\\alpha}{\\kappa_T}\\Delta T = \\frac{%d \\times 10^{-5}}{%d \\times 10^{-11}}(%d) = %s$ MPa.",
 		alpha5, kap11, dT, ans,
 	)
 	return mkProblem(cid, "ident_thermal_stress", kp, q, ans, ex, physMeta{
 		unit:           "MPa",
 		dimension:      "M L^-1 T^-2",
-		signConvention: "positive thermal pressure rise for alpha > 0 and Delta T > 0",
+		signConvention: "aumento de pressão térmica positivo para alpha > 0 e Delta T > 0",
 		coordinates:    "(alpha, kappa_T, Delta T)",
-		modelValidity:  "small constant-volume heating of a condensed phase",
-		limitingCase:   "Delta T -> 0 gives Delta P -> 0",
+		modelValidity:  "pequeno aquecimento a volume constante de uma fase condensada",
+		limitingCase:   "Delta T -> 0 dá Delta P -> 0",
 	}, map[string]string{
 		"alpha5": strconv.Itoa(alpha5),
 		"kap11":  strconv.Itoa(kap11),
@@ -413,20 +413,20 @@ func genChemPotKP1(cid string, kp int) generator.Problem {
 	dMu := gasR * float64(tK) * math.Log(float64(p2)/float64(p1))
 	ans := fmtFloat2(dMu)
 	q := fmt.Sprintf(
-		"An ideal gas at %d K changes pressure isothermally from %d kPa to %d kPa. Using $\\Delta \\mu = RT\\ln(P_2/P_1)$ with $R = 8.314$ J/(mol·K), calculate the molar chemical potential shift $\\Delta \\mu$ in J/mol. Round to 2 decimal places.",
+		"Um gás ideal a %d K muda de pressão isotermicamente de %d kPa para %d kPa. Usando $\\Delta \\mu = RT\\ln(P_2/P_1)$ com $R = 8.314$ J/(mol·K), calcule a variação do potencial químico molar $\\Delta \\mu$ em J/mol. Arredonde para 2 casas decimais.",
 		tK, p1, p2,
 	)
 	ex := fmt.Sprintf(
-		"Substituting gives $\\Delta \\mu = (8.314)(%d)\\ln(%d/%d) = %s$ J/mol.",
+		"Substituindo, obtém-se $\\Delta \\mu = (8.314)(%d)\\ln(%d/%d) = %s$ J/mol.",
 		tK, p2, p1, ans,
 	)
 	return mkProblem(cid, "chempot_ideal_shift", kp, q, ans, ex, physMeta{
 		unit:           "J/mol",
 		dimension:      "M L^2 T^-2 N^-1",
-		signConvention: "Delta mu > 0 when pressure increases at fixed T",
+		signConvention: "Delta mu > 0 quando a pressão aumenta a T fixa",
 		coordinates:    "(T, P)",
-		modelValidity:  "ideal gas at constant temperature",
-		limitingCase:   "P2 = P1 gives Delta mu = 0",
+		modelValidity:  "gás ideal a temperatura constante",
+		limitingCase:   "P2 = P1 dá Delta mu = 0",
 	}, map[string]string{
 		"T":  strconv.Itoa(tK),
 		"P1": strconv.Itoa(p1),
@@ -443,20 +443,20 @@ func genChemPotKP2(cid string, kp int) generator.Problem {
 	dS := float64(mu1-mu2) * dn / float64(tK)
 	ans := fmtFloat2(dS)
 	q := fmt.Sprintf(
-		"Two large chambers at %d K have molar chemical potentials $\\mu_1 = %d$ J/mol and $\\mu_2 = %d$ J/mol. If %s mol diffuses spontaneously from chamber 1 to chamber 2, find the total entropy produced $\\Delta S = (\\mu_1 - \\mu_2)\\Delta n / T$ in J/K. Round to 2 decimal places.",
+		"Duas grandes câmaras a %d K têm potenciais químicos molares $\\mu_1 = %d$ J/mol e $\\mu_2 = %d$ J/mol. Se %s mol difunde espontaneamente da câmara 1 para a câmara 2, encontre a entropia total produzida $\\Delta S = (\\mu_1 - \\mu_2)\\Delta n / T$ em J/K. Arredonde para 2 casas decimais.",
 		tK, mu1, mu2, fmtClean(dn),
 	)
 	ex := fmt.Sprintf(
-		"Evaluating $\\Delta S = \\frac{(%d - (%d))(%s)}{%d} = %s$ J/K (positive, confirming flow from higher to lower chemical potential).",
+		"Calculando $\\Delta S = \\frac{(%d - (%d))(%s)}{%d} = %s$ J/K (positivo, confirmando o fluxo do potencial químico maior para o menor).",
 		mu1, mu2, fmtClean(dn), tK, ans,
 	)
 	return mkProblem(cid, "chempot_diffusive_ds", kp, q, ans, ex, physMeta{
 		unit:           "J/K",
 		dimension:      "M L^2 T^-2 Theta^-1",
-		signConvention: "Delta S > 0 when particles move from higher mu_1 to lower mu_2",
+		signConvention: "Delta S > 0 quando as partículas se movem de mu_1 maior para mu_2 menor",
 		coordinates:    "(mu_1, mu_2, T, Delta n)",
-		modelValidity:  "small particle transfer between reservoirs at constant T",
-		limitingCase:   "mu_1 = mu_2 gives diffusive equilibrium with Delta S = 0",
+		modelValidity:  "pequena transferência de partículas entre reservatórios a T constante",
+		limitingCase:   "mu_1 = mu_2 dá equilíbrio difusivo com Delta S = 0",
 	}, map[string]string{
 		"T":   strconv.Itoa(tK),
 		"mu1": strconv.Itoa(mu1),
@@ -475,20 +475,20 @@ func genChemPotKP3(cid string, kp int) generator.Problem {
 	pZ := float64(p0) * math.Exp(-(float64(mG)*9.8*zKm)/(gasR*float64(tK)))
 	ans := fmtFloat2(pZ)
 	q := fmt.Sprintf(
-		"An isothermal ideal gas of molar mass %d g/mol sits in uniform gravity ($g = 9.8$ m/s²) at %d K with base pressure %d kPa at $z = 0$. Using $P(z) = P_0 e^{-Mgz/(RT)}$ and $R = 8.314$ J/(mol·K), find the equilibrium pressure in kPa at altitude %s km. Round to 2 decimal places.",
+		"Um gás ideal isotérmico de massa molar %d g/mol está em gravidade uniforme ($g = 9.8$ m/s²) a %d K com pressão na base %d kPa em $z = 0$. Usando $P(z) = P_0 e^{-Mgz/(RT)}$ e $R = 8.314$ J/(mol·K), encontre a pressão de equilíbrio em kPa na altitude %s km. Arredonde para 2 casas decimais.",
 		mG, tK, p0, fmtClean(zKm),
 	)
 	ex := fmt.Sprintf(
-		"The exponent is $-\\frac{(%d \\times 10^{-3})(9.8)(%s \\times 10^3)}{8.314 \\times %d}$, yielding $P(z) = %s$ kPa.",
+		"O expoente é $-\\frac{(%d \\times 10^{-3})(9.8)(%s \\times 10^3)}{8.314 \\times %d}$, resultando em $P(z) = %s$ kPa.",
 		mG, fmtClean(zKm), tK, ans,
 	)
 	return mkProblem(cid, "chempot_barometric", kp, q, ans, ex, physMeta{
 		unit:           "kPa",
 		dimension:      "M L^-1 T^-2",
-		signConvention: "total potential mu_int(z) + M g z = const",
+		signConvention: "potencial total mu_int(z) + M g z = const",
 		coordinates:    "(z, P, T)",
-		modelValidity:  "isothermal ideal gas in uniform gravitational field",
-		limitingCase:   "z -> 0 gives P -> P0; z -> infinity gives P -> 0",
+		modelValidity:  "gás ideal isotérmico em campo gravitacional uniforme",
+		limitingCase:   "z -> 0 dá P -> P0; z -> infinito dá P -> 0",
 	}, map[string]string{
 		"mG":  strconv.Itoa(mG),
 		"T":   strconv.Itoa(tK),
@@ -513,20 +513,20 @@ func genGibbsDuhemKP1(cid string, kp int) generator.Problem {
 	uJ := tK*sJK - pKPa*vL + mu*n
 	ans := strconv.Itoa(uJ)
 	q := fmt.Sprintf(
-		"A homogeneous extensive fluid of %d mol has $T = %d$ K, $S = %d$ J/K, $P = %d$ kPa, $V = %d$ L and molar chemical potential $\\mu = %d$ J/mol. Using Euler's relation $U = TS - PV + \\mu n$, compute its internal energy $U$ in J.",
+		"Um fluido extensivo homogêneo de %d mol tem $T = %d$ K, $S = %d$ J/K, $P = %d$ kPa, $V = %d$ L e potencial químico molar $\\mu = %d$ J/mol. Usando a relação de Euler $U = TS - PV + \\mu n$, calcule sua energia interna $U$ em J.",
 		n, tK, sJK, pKPa, vL, mu,
 	)
 	ex := fmt.Sprintf(
-		"With $1\\text{ kPa}\\cdot\\text{L} = 1\\text{ J}$, $U = (%d)(%d) - (%d)(%d) + (%d)(%d) = %s$ J.",
+		"Com $1\\text{ kPa}\\cdot\\text{L} = 1\\text{ J}$, $U = (%d)(%d) - (%d)(%d) + (%d)(%d) = %s$ J.",
 		tK, sJK, pKPa, vL, mu, n, ans,
 	)
 	return mkProblem(cid, "gibbs_duhem_euler", kp, q, ans, ex, physMeta{
 		unit:           "J",
 		dimension:      "M L^2 T^-2",
-		signConvention: "Euler extensivity U = TS - PV + mu n",
+		signConvention: "extensividade de Euler U = TS - PV + mu n",
 		coordinates:    "(S, V, n)",
-		modelValidity:  "first-order homogeneous extensive thermodynamic system",
-		limitingCase:   "scaling (S, V, n) by lambda scales U by lambda",
+		modelValidity:  "sistema termodinâmico extensivo homogêneo de primeira ordem",
+		limitingCase:   "escalar (S, V, n) por lambda escala U por lambda",
 	}, map[string]string{
 		"n":  strconv.Itoa(n),
 		"T":  strconv.Itoa(tK),
@@ -552,11 +552,11 @@ func genGibbsDuhemKP2(cid string, kp int) generator.Problem {
 	dMu := -float64(sM*dT) + vL*float64(dPKPa)
 	ans := fmtFloat2(dMu)
 	q := fmt.Sprintf(
-		"A pure substance has molar entropy $s = %d$ J/(mol·K) and molar volume $v = %s$ L/mol. Using the Gibbs-Duhem equation $\\Delta \\mu \\approx -s\\Delta T + v\\Delta P$ (where 1 L·kPa = 1 J), find $\\Delta \\mu$ in J/mol for $\\Delta T = %d$ K and $\\Delta P = %d$ kPa. Round to 2 decimal places.",
+		"Uma substância pura tem entropia molar $s = %d$ J/(mol·K) e volume molar $v = %s$ L/mol. Usando a equação de Gibbs-Duhem $\\Delta \\mu \\approx -s\\Delta T + v\\Delta P$ (onde 1 L·kPa = 1 J), encontre $\\Delta \\mu$ em J/mol para $\\Delta T = %d$ K e $\\Delta P = %d$ kPa. Arredonde para 2 casas decimais.",
 		sM, fmtClean(vL), dT, dPKPa,
 	)
 	ex := fmt.Sprintf(
-		"Substituting gives $\\Delta \\mu = -(%d)(%d) + (%s)(%d) = %s$ J/mol.",
+		"Substituindo, obtém-se $\\Delta \\mu = -(%d)(%d) + (%s)(%d) = %s$ J/mol.",
 		sM, dT, fmtClean(vL), dPKPa, ans,
 	)
 	return mkProblem(cid, "gibbs_duhem_pure", kp, q, ans, ex, physMeta{
@@ -564,8 +564,8 @@ func genGibbsDuhemKP2(cid string, kp int) generator.Problem {
 		dimension:      "M L^2 T^-2 N^-1",
 		signConvention: "d mu = -s dT + v dP",
 		coordinates:    "(T, P)",
-		modelValidity:  "small shift within a single phase of a pure substance",
-		limitingCase:   "dP = 0 gives d mu / dT = -s < 0",
+		modelValidity:  "pequena variação dentro de uma única fase de uma substância pura",
+		limitingCase:   "dP = 0 dá d mu / dT = -s < 0",
 	}, map[string]string{
 		"s":  strconv.Itoa(sM),
 		"vL": fmtClean(vL),
@@ -586,20 +586,20 @@ func genGibbsDuhemKP3(cid string, kp int) generator.Problem {
 	dMu2 := -(x1 / x2) * float64(dMu1)
 	ans := fmtFloat2(dMu2)
 	q := fmt.Sprintf(
-		"In a binary solution at constant $T$ and $P$, component 1 has mole fraction $x_1 = %s$ (and $x_2 = %s$). If a composition change shifts $\\mu_1$ by $\\Delta \\mu_1 = %d$ J/mol, use the Gibbs-Duhem relation $x_1\\Delta\\mu_1 + x_2\\Delta\\mu_2 = 0$ to find $\\Delta \\mu_2$ in J/mol. Round to 2 decimal places.",
+		"Em uma solução binária a $T$ e $P$ constantes, o componente 1 tem fração molar $x_1 = %s$ (e $x_2 = %s$). Se uma mudança de composição desloca $\\mu_1$ em $\\Delta \\mu_1 = %d$ J/mol, use a relação de Gibbs-Duhem $x_1\\Delta\\mu_1 + x_2\\Delta\\mu_2 = 0$ para encontrar $\\Delta \\mu_2$ em J/mol. Arredonde para 2 casas decimais.",
 		fmtFloat2(x1), fmtFloat2(x2), dMu1,
 	)
 	ex := fmt.Sprintf(
-		"Solving gives $\\Delta \\mu_2 = -\\frac{%s}{%s}(%d) = %s$ J/mol.",
+		"Resolvendo, obtém-se $\\Delta \\mu_2 = -\\frac{%s}{%s}(%d) = %s$ J/mol.",
 		fmtFloat2(x1), fmtFloat2(x2), dMu1, ans,
 	)
 	return mkProblem(cid, "gibbs_duhem_binary", kp, q, ans, ex, physMeta{
 		unit:           "J/mol",
 		dimension:      "M L^2 T^-2 N^-1",
-		signConvention: "x_1 d mu_1 + x_2 d mu_2 = 0 so shifts have opposite sign",
-		coordinates:    "(x_1, mu_1, mu_2) at fixed T, P",
-		modelValidity:  "homogeneous binary mixture at constant temperature and pressure",
-		limitingCase:   "x_1 -> 0 gives d mu_2 -> 0 (pure solvent limit)",
+		signConvention: "x_1 d mu_1 + x_2 d mu_2 = 0, então os deslocamentos têm sinais opostos",
+		coordinates:    "(x_1, mu_1, mu_2) a T, P fixos",
+		modelValidity:  "mistura binária homogênea a temperatura e pressão constantes",
+		limitingCase:   "x_1 -> 0 dá d mu_2 -> 0 (limite do solvente puro)",
 	}, map[string]string{
 		"x1":   fmtFloat2(x1),
 		"dMu1": strconv.Itoa(dMu1),
@@ -622,20 +622,20 @@ func genPhaseCoexKP1(cid string, kp int) generator.Problem {
 	f := cEff - phi + 2
 	ans := strconv.Itoa(f)
 	q := fmt.Sprintf(
-		"A thermodynamic equilibrium system contains %d chemical species subject to %d independent chemical reaction equilibrium constraint(s), coexisting across %d homogeneous phase(s). Using the Gibbs phase rule $F = (S - R) - \\Phi + 2$, how many independent intensive degrees of freedom $F$ does the system possess?",
+		"Um sistema em equilíbrio termodinâmico contém %d espécies químicas sujeitas a %d restrição(ões) independente(s) de equilíbrio de reação química, coexistindo em %d fase(s) homogênea(s). Usando a regra das fases de Gibbs $F = (S - R) - \\Phi + 2$, quantos graus de liberdade intensivos independentes $F$ o sistema possui?",
 		cSpecies, rxn, phi,
 	)
 	ex := fmt.Sprintf(
-		"The effective component count is $C = %d - %d = %d$, so $F = %d - %d + 2 = %s$.",
+		"A contagem efetiva de componentes é $C = %d - %d = %d$, então $F = %d - %d + 2 = %s$.",
 		cSpecies, rxn, cEff, cEff, phi, ans,
 	)
 	return mkProblem(cid, "phase_gibbs_rule", kp, q, ans, ex, physMeta{
 		unit:           "1",
 		dimension:      "1",
-		signConvention: "non-negative integer variance F = C - Phi + 2 >= 0",
+		signConvention: "variância inteira não negativa F = C - Phi + 2 >= 0",
 		coordinates:    "(S, R, Phi)",
-		modelValidity:  "bulk phases in thermal, mechanical and diffusive equilibrium without extra fields",
-		limitingCase:   "pure triple point (C = 1, Phi = 3) gives F = 0",
+		modelValidity:  "fases macroscópicas em equilíbrio térmico, mecânico e difusivo sem campos externos",
+		limitingCase:   "ponto triplo puro (C = 1, Phi = 3) dá F = 0",
 	}, map[string]string{
 		"S":   strconv.Itoa(cSpecies),
 		"R":   strconv.Itoa(rxn),
@@ -652,20 +652,20 @@ func genPhaseCoexKP2(cid string, kp int) generator.Problem {
 	tCoex := float64(hB-hA) / float64(sB-sA)
 	ans := fmtFloat2(tCoex)
 	q := fmt.Sprintf(
-		"At fixed pressure, phase $\\alpha$ has molar Gibbs energy $\\mu_\\alpha(T) = %d - %d T$ and phase $\\beta$ has $\\mu_\\beta(T) = %d - %d T$ (in J/mol with $T$ in K). Find their equilibrium coexistence temperature in K where $\\mu_\\alpha = \\mu_\\beta$. Round to 2 decimal places.",
+		"A pressão fixa, a fase $\\alpha$ tem energia de Gibbs molar $\\mu_\\alpha(T) = %d - %d T$ e a fase $\\beta$ tem $\\mu_\\beta(T) = %d - %d T$ (em J/mol com $T$ em K). Encontre a temperatura de coexistência de equilíbrio em K onde $\\mu_\\alpha = \\mu_\\beta$. Arredonde para 2 casas decimais.",
 		hA, sA, hB, sB,
 	)
 	ex := fmt.Sprintf(
-		"Equating $\\mu_\\alpha(T) = \\mu_\\beta(T)$ gives $T = \\frac{%d - (%d)}{%d - %d} = %s$ K.",
+		"Igualando $\\mu_\\alpha(T) = \\mu_\\beta(T)$, obtém-se $T = \\frac{%d - (%d)}{%d - %d} = %s$ K.",
 		hB, hA, sB, sA, ans,
 	)
 	return mkProblem(cid, "phase_mu_intersect", kp, q, ans, ex, physMeta{
 		unit:           "K",
 		dimension:      "Theta",
-		signConvention: "lowest mu(T, P) is the stable phase; coexistence occurs at equality",
+		signConvention: "o menor mu(T, P) é a fase estável; a coexistência ocorre na igualdade",
 		coordinates:    "(T, mu)",
-		modelValidity:  "constant molar enthalpies and entropies near transition temperature",
-		limitingCase:   "T < T_coex favors low-enthalpy phase alpha; T > T_coex favors phase beta",
+		modelValidity:  "entalpias e entropias molares constantes próximas à temperatura de transição",
+		limitingCase:   "T < T_coex favorece a fase alfa de baixa entalpia; T > T_coex favorece a fase beta",
 	}, map[string]string{
 		"hA": strconv.Itoa(hA),
 		"sA": strconv.Itoa(sA),
@@ -692,20 +692,20 @@ func genPhaseCoexKP3(cid string, kp int) generator.Problem {
 	fV := (v - vL) / (vV - vL)
 	ans := fmtFloat2(fV)
 	q := fmt.Sprintf(
-		"Inside a liquid-vapor coexistence dome, saturated liquid has specific volume $v_L = %s$ m³/kg and saturated vapor has $v_V = %s$ m³/kg. If the two-phase mixture has overall specific volume $v = %s$ m³/kg, use the lever rule to find the vapor mass fraction $f_V$. Round to 2 decimal places.",
+		"Dentro de uma cúpula de coexistência líquido-vapor, o líquido saturado tem volume específico $v_L = %s$ m³/kg e o vapor saturado tem $v_V = %s$ m³/kg. Se a mistura bifásica tem volume específico global $v = %s$ m³/kg, use a regra da alavanca para encontrar a fração mássica de vapor $f_V$. Arredonde para 2 casas decimais.",
 		fmtClean(vL), fmtFloat2(vV), fmtFloat2(v),
 	)
 	ex := fmt.Sprintf(
-		"By the lever rule, $f_V = \\frac{v - v_L}{v_V - v_L} = \\frac{%s - %s}{%s - %s} = %s$.",
+		"Pela regra da alavanca, $f_V = \\frac{v - v_L}{v_V - v_L} = \\frac{%s - %s}{%s - %s} = %s$.",
 		fmtFloat2(v), fmtClean(vL), fmtFloat2(vV), fmtClean(vL), ans,
 	)
 	return mkProblem(cid, "phase_lever_rule", kp, q, ans, ex, physMeta{
 		unit:           "1",
 		dimension:      "1",
-		signConvention: "0 <= f_V <= 1 with f_L + f_V = 1",
+		signConvention: "0 <= f_V <= 1 com f_L + f_V = 1",
 		coordinates:    "(v_L, v_V, v)",
-		modelValidity:  "two-phase equilibrium mixture at fixed T and P",
-		limitingCase:   "v -> v_L gives f_V -> 0; v -> v_V gives f_V -> 1",
+		modelValidity:  "mistura bifásica em equilíbrio a T e P fixos",
+		limitingCase:   "v -> v_L dá f_V -> 0; v -> v_V dá f_V -> 1",
 	}, map[string]string{
 		"vL": fmtClean(vL),
 		"vV": fmtFloat2(vV),
@@ -728,20 +728,20 @@ func genClausiusClapeyronKP1(cid string, kp int) generator.Problem {
 	slopeMPaK := 100.0 * float64(lKJ) / (float64(tK) * float64(dv5))
 	ans := fmtFloat2(slopeMPaK)
 	q := fmt.Sprintf(
-		"A substance melts at %d K with specific latent heat %d kJ/kg and specific volume jump $\\Delta v = %d \\times 10^{-5}$ m³/kg. Using the Clapeyron equation $dP/dT = L/(T\\Delta v)$, compute the coexistence slope in MPa/K. Round to 2 decimal places.",
+		"Uma substância funde a %d K com calor latente específico %d kJ/kg e salto de volume específico $\\Delta v = %d \\times 10^{-5}$ m³/kg. Usando a equação de Clapeyron $dP/dT = L/(T\\Delta v)$, calcule a inclinação de coexistência em MPa/K. Arredonde para 2 casas decimais.",
 		tK, lKJ, dv5,
 	)
 	ex := fmt.Sprintf(
-		"Evaluating $\\frac{dP}{dT} = \\frac{%d \\times 10^3}{(%d)(%d \\times 10^{-5})} = %s$ MPa/K.",
+		"Calculando $\\frac{dP}{dT} = \\frac{%d \\times 10^3}{(%d)(%d \\times 10^{-5})} = %s$ MPa/K.",
 		lKJ, tK, dv5, ans,
 	)
 	return mkProblem(cid, "cc_clapeyron_slope", kp, q, ans, ex, physMeta{
 		unit:           "MPa/K",
 		dimension:      "M L^-1 T^-2 Theta^-1",
-		signConvention: "dP/dT has the same sign as Delta v since L > 0 and T > 0",
+		signConvention: "dP/dT tem o mesmo sinal de Delta v, pois L > 0 e T > 0",
 		coordinates:    "(P, T)",
-		modelValidity:  "exact first-order phase coexistence slope",
-		limitingCase:   "Delta s -> 0 as T -> 0 forces dP/dT -> 0",
+		modelValidity:  "inclinação exata de coexistência de fase de primeira ordem",
+		limitingCase:   "Delta s -> 0 quando T -> 0 força dP/dT -> 0",
 	}, map[string]string{
 		"LkJ": strconv.Itoa(lKJ),
 		"T":   strconv.Itoa(tK),
@@ -758,20 +758,20 @@ func genClausiusClapeyronKP2(cid string, kp int) generator.Problem {
 	p2 := float64(p1) * math.Exp(-(float64(lmKJ)*1000.0/gasR)*(1.0/float64(t2)-1.0/float64(t1)))
 	ans := fmtFloat2(p2)
 	q := fmt.Sprintf(
-		"A liquid with constant molar enthalpy of vaporization $L_m = %d$ kJ/mol has vapor pressure %d kPa at %d K. Using the Clausius-Clapeyron equation $\\ln(P_2/P_1) = -(L_m/R)(1/T_2 - 1/T_1)$ with $R = 8.314$ J/(mol·K), find its vapor pressure in kPa at %d K. Round to 2 decimal places.",
+		"Um líquido com entalpia molar de vaporização constante $L_m = %d$ kJ/mol tem pressão de vapor %d kPa a %d K. Usando a equação de Clausius-Clapeyron $\\ln(P_2/P_1) = -(L_m/R)(1/T_2 - 1/T_1)$ com $R = 8.314$ J/(mol·K), encontre sua pressão de vapor em kPa a %d K. Arredonde para 2 casas decimais.",
 		lmKJ, p1, t1, t2,
 	)
 	ex := fmt.Sprintf(
-		"Computing $P_2 = %d \\exp\\left[-\\frac{%d \\times 10^3}{8.314}\\left(\\frac{1}{%d} - \\frac{1}{%d}\\right)\\right] = %s$ kPa.",
+		"Calculando $P_2 = %d \\exp\\left[-\\frac{%d \\times 10^3}{8.314}\\left(\\frac{1}{%d} - \\frac{1}{%d}\\right)\\right] = %s$ kPa.",
 		p1, lmKJ, t2, t1, ans,
 	)
 	return mkProblem(cid, "cc_vapor_pressure", kp, q, ans, ex, physMeta{
 		unit:           "kPa",
 		dimension:      "M L^-1 T^-2",
-		signConvention: "P2 > P1 when T2 > T1 since L_m > 0",
+		signConvention: "P2 > P1 quando T2 > T1, pois L_m > 0",
 		coordinates:    "(P, T)",
-		modelValidity:  "ideal vapor far below critical point with constant L_m and v_vap >> v_liq",
-		limitingCase:   "T2 -> T1 recovers P2 -> P1",
+		modelValidity:  "vapor ideal muito abaixo do ponto crítico com L_m constante e v_vap >> v_liq",
+		limitingCase:   "T2 -> T1 recupera P2 -> P1",
 	}, map[string]string{
 		"LmkJ": strconv.Itoa(lmKJ),
 		"P1":   strconv.Itoa(p1),
@@ -793,20 +793,20 @@ func genClausiusClapeyronKP3(cid string, kp int) generator.Problem {
 	dT := float64(tM*dv5*dPMPa) / (100.0 * float64(lKJ))
 	ans := fmtFloat2(dT)
 	q := fmt.Sprintf(
-		"A crystal melts at %d K with latent heat %d kJ/kg and specific volume change $\\Delta v = %d \\times 10^{-5}$ m³/kg. Estimate the melting-point shift $\\Delta T_m \\approx (T_m \\Delta v / L)\\Delta P$ in K when pressure rises by %d MPa. Round to 2 decimal places.",
+		"Um cristal funde a %d K com calor latente %d kJ/kg e variação de volume específico $\\Delta v = %d \\times 10^{-5}$ m³/kg. Estime o deslocamento do ponto de fusão $\\Delta T_m \\approx (T_m \\Delta v / L)\\Delta P$ em K quando a pressão aumenta em %d MPa. Arredonde para 2 casas decimais.",
 		tM, lKJ, dv5, dPMPa,
 	)
 	ex := fmt.Sprintf(
-		"Substituting gives $\\Delta T_m = \\frac{(%d)(%d \\times 10^{-5})(%d \\times 10^6)}{%d \\times 10^3} = %s$ K.",
+		"Substituindo, obtém-se $\\Delta T_m = \\frac{(%d)(%d \\times 10^{-5})(%d \\times 10^6)}{%d \\times 10^3} = %s$ K.",
 		tM, dv5, dPMPa, lKJ, ans,
 	)
 	return mkProblem(cid, "cc_melt_shift", kp, q, ans, ex, physMeta{
 		unit:           "K",
 		dimension:      "Theta",
-		signConvention: "Delta T_m < 0 for anomalous melting (Delta v < 0), > 0 for normal melting",
+		signConvention: "Delta T_m < 0 para fusão anômala (Delta v < 0), > 0 para fusão normal",
 		coordinates:    "(T_m, P)",
-		modelValidity:  "linear Clapeyron approximation for moderate pressure changes on solid-liquid equilibrium",
-		limitingCase:   "Delta P -> 0 gives Delta T_m -> 0",
+		modelValidity:  "aproximação linear de Clapeyron para variações moderadas de pressão no equilíbrio sólido-líquido",
+		limitingCase:   "Delta P -> 0 resulta em Delta T_m -> 0",
 	}, map[string]string{
 		"Tm":    strconv.Itoa(tM),
 		"LkJ":   strconv.Itoa(lKJ),
@@ -826,20 +826,20 @@ func genCriticalPtsKP1(cid string, kp int) generator.Problem {
 	tC := 8.0 * aVal / (27.0 * gasR * bL * 1e-3)
 	ans := fmtFloat2(tC)
 	q := fmt.Sprintf(
-		"A van der Waals fluid has constants $a = %s$ Pa·m⁶/mol² and $b = %s$ L/mol. Using $R = 8.314$ J/(mol·K), calculate its critical temperature $T_c = \\frac{8a}{27Rb}$ in K. Round to 2 decimal places.",
+		"Um fluido de van der Waals tem constantes $a = %s$ Pa·m⁶/mol² e $b = %s$ L/mol. Usando $R = 8.314$ J/(mol·K), calcule sua temperatura crítica $T_c = \\frac{8a}{27Rb}$ em K. Arredonde para 2 casas decimais.",
 		fmtFloat2(aVal), fmtClean(bL),
 	)
 	ex := fmt.Sprintf(
-		"With $b = %s \\times 10^{-3}$ m³/mol, $T_c = \\frac{8(%s)}{27(8.314)(%s \\times 10^{-3})} = %s$ K.",
+		"Com $b = %s \\times 10^{-3}$ m³/mol, $T_c = \\frac{8(%s)}{27(8.314)(%s \\times 10^{-3})} = %s$ K.",
 		fmtClean(bL), fmtFloat2(aVal), fmtClean(bL), ans,
 	)
 	return mkProblem(cid, "crit_vdw_tc", kp, q, ans, ex, physMeta{
 		unit:           "K",
 		dimension:      "Theta",
-		signConvention: "positive critical Kelvin temperature T_c > 0",
+		signConvention: "temperatura crítica Kelvin positiva T_c > 0",
 		coordinates:    "(a, b)",
-		modelValidity:  "van der Waals critical inflection point (dP/dv)_T = (d^2 P/dv^2)_T = 0",
-		limitingCase:   "a -> 0 sends T_c -> 0 (no liquefaction without attraction)",
+		modelValidity:  "ponto de inflexão crítico de van der Waals (dP/dv)_T = (d^2 P/dv^2)_T = 0",
+		limitingCase:   "a -> 0 leva T_c -> 0 (sem liquefação sem atração)",
 	}, map[string]string{
 		"a":  fmtFloat2(aVal),
 		"bL": fmtClean(bL),
@@ -853,20 +853,20 @@ func genCriticalPtsKP2(cid string, kp int) generator.Problem {
 	pR := 8.0*tR/(3.0*vR-1.0) - 3.0/(vR*vR)
 	ans := fmtFloat2(pR)
 	q := fmt.Sprintf(
-		"According to the van der Waals law of corresponding states, $(P_r + 3/v_r^2)(3v_r - 1) = 8T_r$. Find the reduced pressure $P_r$ at reduced temperature $T_r = %s$ and reduced molar volume $v_r = %s$. Round to 2 decimal places.",
+		"De acordo com a lei dos estados correspondentes de van der Waals, $(P_r + 3/v_r^2)(3v_r - 1) = 8T_r$. Encontre a pressão reduzida $P_r$ na temperatura reduzida $T_r = %s$ e volume molar reduzido $v_r = %s$. Arredonde para 2 casas decimais.",
 		fmtFloat2(tR), fmtFloat2(vR),
 	)
 	ex := fmt.Sprintf(
-		"Solving for $P_r$ gives $P_r = \\frac{8(%s)}{3(%s) - 1} - \\frac{3}{(%s)^2} = %s$.",
+		"Resolvendo para $P_r$, obtém-se $P_r = \\frac{8(%s)}{3(%s) - 1} - \\frac{3}{(%s)^2} = %s$.",
 		fmtFloat2(tR), fmtFloat2(vR), fmtFloat2(vR), ans,
 	)
 	return mkProblem(cid, "crit_reduced_pr", kp, q, ans, ex, physMeta{
 		unit:           "1",
 		dimension:      "1",
-		signConvention: "dimensionless reduced coordinates P_r = P/P_c, T_r = T/T_c, v_r = v/v_c",
+		signConvention: "coordenadas reduzidas adimensionais P_r = P/P_c, T_r = T/T_c, v_r = v/v_c",
 		coordinates:    "(P_r, v_r, T_r)",
-		modelValidity:  "supercritical van der Waals fluid T_r > 1, v_r > 1/3",
-		limitingCase:   "T_r = 1, v_r = 1 gives P_r = 1 exactly",
+		modelValidity:  "fluido supercrítico de van der Waals T_r > 1, v_r > 1/3",
+		limitingCase:   "T_r = 1, v_r = 1 resulta em P_r = 1 exatamente",
 	}, map[string]string{
 		"Tr": fmtFloat2(tR),
 		"vr": fmtFloat2(vR),
@@ -883,20 +883,20 @@ func genCriticalPtsKP3(cid string, kp int) generator.Problem {
 	pCMPa := (aVal / (27.0 * bM3 * bM3)) / 1e6
 	ans := fmtFloat2(pCMPa)
 	q := fmt.Sprintf(
-		"A real gas has van der Waals constants $a = %s$ Pa·m⁶/mol² and $b = %s$ L/mol. Compute its critical pressure $P_c = \\frac{a}{27b^2}$ in MPa. Round to 2 decimal places.",
+		"Um gás real tem constantes de van der Waals $a = %s$ Pa·m⁶/mol² e $b = %s$ L/mol. Calcule sua pressão crítica $P_c = \\frac{a}{27b^2}$ em MPa. Arredonde para 2 casas decimais.",
 		fmtFloat2(aVal), fmtClean(bL),
 	)
 	ex := fmt.Sprintf(
-		"With $b = %s \\times 10^{-3}$ m³/mol, $P_c = \\frac{%s}{27(%s \\times 10^{-3})^2} = %s$ MPa.",
+		"Com $b = %s \\times 10^{-3}$ m³/mol, $P_c = \\frac{%s}{27(%s \\times 10^{-3})^2} = %s$ MPa.",
 		fmtClean(bL), fmtFloat2(aVal), fmtClean(bL), ans,
 	)
 	return mkProblem(cid, "crit_vdw_pc", kp, q, ans, ex, physMeta{
 		unit:           "MPa",
 		dimension:      "M L^-1 T^-2",
-		signConvention: "positive critical pressure P_c > 0",
+		signConvention: "pressão crítica positiva P_c > 0",
 		coordinates:    "(a, b)",
-		modelValidity:  "van der Waals critical point with v_c = 3b and Z_c = 3/8",
-		limitingCase:   "smaller excluded volume b raises P_c as 1/b^2",
+		modelValidity:  "ponto crítico de van der Waals com v_c = 3b e Z_c = 3/8",
+		limitingCase:   "volume excluído b menor eleva P_c como 1/b^2",
 	}, map[string]string{
 		"a":  fmtFloat2(aVal),
 		"bL": fmtClean(bL),
@@ -916,20 +916,20 @@ func genChemEqKP1(cid string, kp int) generator.Problem {
 	dg0KJ := -gasR * float64(tK) * math.Log(kVal) / 1000.0
 	ans := fmtFloat2(dg0KJ)
 	q := fmt.Sprintf(
-		"A gas-phase reaction at %d K has equilibrium constant $K = %s$. Using $\\Delta_r G^0 = -RT\\ln K$ with $R = 8.314$ J/(mol·K), calculate $\\Delta_r G^0$ in kJ/mol. Round to 2 decimal places.",
+		"Uma reação em fase gasosa a %d K tem constante de equilíbrio $K = %s$. Usando $\\Delta_r G^0 = -RT\\ln K$ com $R = 8.314$ J/(mol·K), calcule $\\Delta_r G^0$ em kJ/mol. Arredonde para 2 casas decimais.",
 		tK, fmtClean(kVal),
 	)
 	ex := fmt.Sprintf(
-		"Evaluating $\\Delta_r G^0 = -(8.314)(%d)\\ln(%s)/1000 = %s$ kJ/mol.",
+		"Calculando $\\Delta_r G^0 = -(8.314)(%d)\\ln(%s)/1000 = %s$ kJ/mol.",
 		tK, fmtClean(kVal), ans,
 	)
 	return mkProblem(cid, "chemeq_dg0", kp, q, ans, ex, physMeta{
 		unit:           "kJ/mol",
 		dimension:      "M L^2 T^-2 N^-1",
-		signConvention: "K > 1 corresponds to Delta_r G^0 < 0",
+		signConvention: "K > 1 corresponde a Delta_r G^0 < 0",
 		coordinates:    "(T, K)",
-		modelValidity:  "ideal-gas chemical equilibrium referenced to standard pressure P^0",
-		limitingCase:   "K = 1 gives Delta_r G^0 = 0",
+		modelValidity:  "equilíbrio químico de gás ideal referenciado à pressão padrão P^0",
+		limitingCase:   "K = 1 resulta em Delta_r G^0 = 0",
 	}, map[string]string{
 		"T": strconv.Itoa(tK),
 		"K": fmtClean(kVal),
@@ -943,20 +943,20 @@ func genChemEqKP2(cid string, kp int) generator.Problem {
 	pA := math.Sqrt(kpVal * pA2)
 	ans := fmtFloat2(pA)
 	q := fmt.Sprintf(
-		"For the dissociation equilibrium $\\text{A}_2(g) \\rightleftharpoons 2\\text{A}(g)$ referenced to $P^0 = 1$ bar, the equilibrium constant is $K_p = %s$. If the equilibrium partial pressure of $\\text{A}_2$ is %s bar, find the equilibrium partial pressure of A in bar. Round to 2 decimal places.",
+		"Para o equilíbrio de dissociação $\\text{A}_2(g) \\rightleftharpoons 2\\text{A}(g)$ referenciado a $P^0 = 1$ bar, a constante de equilíbrio é $K_p = %s$. Se a pressão parcial de equilíbrio de $\\text{A}_2$ é %s bar, encontre a pressão parcial de equilíbrio de A em bar. Arredonde para 2 casas decimais.",
 		fmtClean(kpVal), fmtClean(pA2),
 	)
 	ex := fmt.Sprintf(
-		"From $K_p = P_{\\text{A}}^2 / P_{\\text{A}_2}$, we obtain $P_{\\text{A}} = \\sqrt{%s \\times %s} = %s$ bar.",
+		"De $K_p = P_{\\text{A}}^2 / P_{\\text{A}_2}$, obtemos $P_{\\text{A}} = \\sqrt{%s \\times %s} = %s$ bar.",
 		fmtClean(kpVal), fmtClean(pA2), ans,
 	)
 	return mkProblem(cid, "chemeq_mass_action", kp, q, ans, ex, physMeta{
 		unit:           "bar",
 		dimension:      "M L^-1 T^-2",
-		signConvention: "positive equilibrium partial pressures referenced to P^0 = 1 bar",
+		signConvention: "pressões parciais de equilíbrio positivas referenciadas a P^0 = 1 bar",
 		coordinates:    "(K_p, P_A2)",
-		modelValidity:  "ideal-gas law of mass action at fixed temperature",
-		limitingCase:   "K_p -> 0 gives zero dissociation P_A -> 0",
+		modelValidity:  "lei de ação das massas para gás ideal a temperatura fixa",
+		limitingCase:   "K_p -> 0 resulta em dissociação nula P_A -> 0",
 	}, map[string]string{
 		"Kp":  fmtClean(kpVal),
 		"PA2": fmtClean(pA2),
@@ -975,20 +975,20 @@ func genChemEqKP3(cid string, kp int) generator.Problem {
 	k2 := k1 * math.Exp(-(float64(dhKJ)*1000.0/gasR)*(1.0/float64(t2)-1.0/float64(t1)))
 	ans := fmtFloat2(k2)
 	q := fmt.Sprintf(
-		"A reaction with constant standard enthalpy $\\Delta_r H^0 = %d$ kJ/mol has equilibrium constant $K_1 = %s$ at %d K. Using the van 't Hoff equation $\\ln(K_2/K_1) = -(\\Delta_r H^0/R)(1/T_2 - 1/T_1)$ with $R = 8.314$ J/(mol·K), find $K_2$ at %d K. Round to 2 decimal places.",
+		"Uma reação com entalpia padrão constante $\\Delta_r H^0 = %d$ kJ/mol tem constante de equilíbrio $K_1 = %s$ a %d K. Usando a equação de van 't Hoff $\\ln(K_2/K_1) = -(\\Delta_r H^0/R)(1/T_2 - 1/T_1)$ com $R = 8.314$ J/(mol·K), encontre $K_2$ a %d K. Arredonde para 2 casas decimais.",
 		dhKJ, fmtClean(k1), t1, t2,
 	)
 	ex := fmt.Sprintf(
-		"Evaluating $K_2 = %s \\exp\\left[-\\frac{%d \\times 10^3}{8.314}\\left(\\frac{1}{%d} - \\frac{1}{%d}\\right)\\right] = %s$.",
+		"Avaliando $K_2 = %s \\exp\\left[-\\frac{%d \\times 10^3}{8.314}\\left(\\frac{1}{%d} - \\frac{1}{%d}\\right)\\right] = %s$.",
 		fmtClean(k1), dhKJ, t2, t1, ans,
 	)
 	return mkProblem(cid, "chemeq_vant_hoff", kp, q, ans, ex, physMeta{
 		unit:           "1",
 		dimension:      "1",
-		signConvention: "raising T increases K if Delta H^0 > 0, decreases K if Delta H^0 < 0",
+		signConvention: "aumentar T aumenta K se Delta H^0 > 0, diminui K se Delta H^0 < 0",
 		coordinates:    "(K_1, T_1, T_2, Delta H^0)",
-		modelValidity:  "constant standard reaction enthalpy over [T_1, T_2]",
-		limitingCase:   "Delta H^0 = 0 leaves K independent of temperature",
+		modelValidity:  "entalpia padrão de reação constante em [T_1, T_2]",
+		limitingCase:   "Delta H^0 = 0 deixa K independente da temperatura",
 	}, map[string]string{
 		"dHkJ": strconv.Itoa(dhKJ),
 		"K1":   fmtClean(k1),

@@ -188,8 +188,8 @@ func (g *w3CauchyCondensationGen) Generate(ctx generator.GeneratorContext) gener
 	switch kp {
 	case 1:
 		exponent := 1 - p
-		question := fmt.Sprintf("For \\(a_n=1/n^{%d}\\), Cauchy condensation gives the term \\(b_n=2^n a_{2^n}=2^{k n}\\). What is \\(k\\)?", p)
-		explanation := fmt.Sprintf("Substitute \\(a_{2^n}=1/(2^n)^{%d}=2^{-%d n}\\). Then \\(b_n=2^n\\cdot2^{-%d n}=2^{%d n}\\), so \\(k=%d\\).", p, p, p, 1-p, 1-p)
+		question := fmt.Sprintf("Para \\(a_n=1/n^{%d}\\), a condensação de Cauchy dá o termo \\(b_n=2^n a_{2^n}=2^{k n}\\). Qual é \\(k\\)?", p)
+		explanation := fmt.Sprintf("Substitua \\(a_{2^n}=1/(2^n)^{%d}=2^{-%d n}\\). Então \\(b_n=2^n\\cdot2^{-%d n}=2^{%d n}\\), logo \\(k=%d\\).", p, p, p, 1-p, 1-p)
 		return generator.Problem{
 			Question:    question,
 			Answer:      strconv.Itoa(exponent),
@@ -199,8 +199,8 @@ func (g *w3CauchyCondensationGen) Generate(ctx generator.GeneratorContext) gener
 		}
 	case 2:
 		m := mathutil.IntPow(2, p-1)
-		question := fmt.Sprintf("For \\(a_n=1/n^{%d}\\), the condensed series is geometric with ratio \\(1/m\\). What is \\(m\\)?", p)
-		explanation := fmt.Sprintf("The condensed term is \\(2^n a_{2^n}=2^n/2^{%d n}=2^{%d n}\\), whose ratio is \\(2^{%d}=1/%d\\). Hence \\(m=%d\\).", p, 1-p, 1-p, m, m)
+		question := fmt.Sprintf("Para \\(a_n=1/n^{%d}\\), a série condensada é geométrica com razão \\(1/m\\). Qual é \\(m\\)?", p)
+		explanation := fmt.Sprintf("O termo condensado é \\(2^n a_{2^n}=2^n/2^{%d n}=2^{%d n}\\), cuja razão é \\(2^{%d}=1/%d\\). Portanto \\(m=%d\\).", p, 1-p, 1-p, m, m)
 		return generator.Problem{
 			Question:    question,
 			Answer:      strconv.Itoa(m),
@@ -212,8 +212,8 @@ func (g *w3CauchyCondensationGen) Generate(ctx generator.GeneratorContext) gener
 		num := mathutil.IntPow(2, p-1)
 		den := num - 1
 		sum := w3MakeFrac(num, den)
-		question := fmt.Sprintf("For \\(a_n=1/n^{%d}\\), the condensed series is geometric. What is its sum \\(S\\)? (enter a fraction or an integer)", p)
-		explanation := fmt.Sprintf("The first condensed term is \\(b_0=a_1=1\\) and the ratio is \\(r=2^{%d}=1/%d\\). The geometric sum is \\(1/(1-r)=%s\\).", 1-p, num, sum.String())
+		question := fmt.Sprintf("Para \\(a_n=1/n^{%d}\\), a série condensada é geométrica. Qual é a sua soma \\(S\\)? (informe uma fração ou um inteiro)", p)
+		explanation := fmt.Sprintf("O primeiro termo condensado é \\(b_0=a_1=1\\) e a razão é \\(r=2^{%d}=1/%d\\). A soma geométrica é \\(1/(1-r)=%s\\).", 1-p, num, sum.String())
 		return generator.Problem{
 			Question:    question,
 			Answer:      sum.String(),
@@ -235,8 +235,8 @@ func (g *w3RaabeGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	switch kp {
 	case 1:
 		p := rand.Intn(20) + 1
-		question := fmt.Sprintf("Apply Raabe's test to the positive-term series with \\(a_n=1/n^{%d}\\), and compute the limit \\(L=\\lim_{n\\to\\infty} n(1-a_{n+1}/a_n)\\).", p)
-		explanation := fmt.Sprintf("\\(a_{n+1}/a_n=(n/(n+1))^{%d}=(1+1/n)^{-%d}=1-%d/n+O(1/n^2)\\). Thus \\(n(1-a_{n+1}/a_n)\\to %d\\), so \\(L=%d\\).", p, p, p, p, p)
+		question := fmt.Sprintf("Aplique o teste de Raabe à série de termos positivos com \\(a_n=1/n^{%d}\\) e calcule o limite \\(L=\\lim_{n\\to\\infty} n(1-a_{n+1}/a_n)\\).", p)
+		explanation := fmt.Sprintf("\\(a_{n+1}/a_n=(n/(n+1))^{%d}=(1+1/n)^{-%d}=1-%d/n+O(1/n^2)\\). Assim \\(n(1-a_{n+1}/a_n)\\to %d\\), logo \\(L=%d\\).", p, p, p, p, p)
 		return generator.Problem{
 			Question:    question,
 			Answer:      strconv.Itoa(p),
@@ -252,10 +252,10 @@ func (g *w3RaabeGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		if q == 1 {
 			term = fmt.Sprintf("(n+1)/n^{%d}", p)
 		}
-		question := fmt.Sprintf("For the positive-term series with \\(a_n=%s\\), compute Raabe's limit \\(L=\\lim_{n\\to\\infty} n(1-a_{n+1}/a_n)\\).", term)
-		explanation := fmt.Sprintf("\\(a_{n+1}/a_n=(1+1/n)^{-%d}\\), so \\(n(1-a_{n+1}/a_n)\\to %d\\). Therefore \\(L=%d\\).", p, p, limit)
+		question := fmt.Sprintf("Para a série de termos positivos com \\(a_n=%s\\), calcule o limite de Raabe \\(L=\\lim_{n\\to\\infty} n(1-a_{n+1}/a_n)\\).", term)
+		explanation := fmt.Sprintf("\\(a_{n+1}/a_n=(1+1/n)^{-%d}\\), então \\(n(1-a_{n+1}/a_n)\\to %d\\). Portanto \\(L=%d\\).", p, p, limit)
 		if q == 1 {
-			explanation = fmt.Sprintf("Write \\(a_n=(n+1)/n^{%d}\\). Then \\(a_{n+1}/a_n=\\frac{n+2}{n+1}(1+1/n)^{-%d}=1-%d/n+O(1/n^2)\\), so \\(n(1-a_{n+1}/a_n)\\to %d\\). Therefore \\(L=%d\\).", p, p, p-1, limit, limit)
+			explanation = fmt.Sprintf("Escreva \\(a_n=(n+1)/n^{%d}\\). Então \\(a_{n+1}/a_n=\\frac{n+2}{n+1}(1+1/n)^{-%d}=1-%d/n+O(1/n^2)\\), logo \\(n(1-a_{n+1}/a_n)\\to %d\\). Portanto \\(L=%d\\).", p, p, p-1, limit, limit)
 		}
 		return generator.Problem{
 			Question:    question,
@@ -267,8 +267,8 @@ func (g *w3RaabeGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	default:
 		p := rand.Intn(20)
 		limit := p + 1
-		question := fmt.Sprintf("For the positive-term series with \\(a_n=1/(n^{%d}(n+1))\\), compute Raabe's limit \\(L=\\lim_{n\\to\\infty} n(1-a_{n+1}/a_n)\\).", p)
-		explanation := fmt.Sprintf("\\(a_{n+1}/a_n=(1+1/n)^{%d}(n+1)/(n+2)\\). The first factor contributes \\(%d/n\\) and the second contributes \\(1/n\\), so \\(L=%d+1=%d\\).", p, p, p, limit)
+		question := fmt.Sprintf("Para a série de termos positivos com \\(a_n=1/(n^{%d}(n+1))\\), calcule o limite de Raabe \\(L=\\lim_{n\\to\\infty} n(1-a_{n+1}/a_n)\\).", p)
+		explanation := fmt.Sprintf("\\(a_{n+1}/a_n=(1+1/n)^{%d}(n+1)/(n+2)\\). O primeiro fator contribui com \\(%d/n\\) e o segundo com \\(1/n\\), então \\(L=%d+1=%d\\).", p, p, p, limit)
 		return generator.Problem{
 			Question:    question,
 			Answer:      strconv.Itoa(limit),
@@ -290,8 +290,8 @@ func (g *w3BertrandGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	switch kp {
 	case 1:
 		p := rand.Intn(20) + 1
-		question := fmt.Sprintf("For \\(a_n=1/(n(\\ln n)^{%d})\\) and \\(n\\ge2\\), compute Bertrand's limit \\(L=\\lim_{n\\to\\infty}\\ln n\\,[n(1-a_{n+1}/a_n)-1]\\).", p)
-		explanation := fmt.Sprintf("Expanding \\(a_{n+1}/a_n\\) gives \\(n(1-a_{n+1}/a_n)=1+%d/\\ln n+O(1/n)\\). Subtracting 1 and multiplying by \\(\\ln n\\) leaves %d, so \\(L=%d\\).", p, p, p)
+		question := fmt.Sprintf("Para \\(a_n=1/(n(\\ln n)^{%d})\\) e \\(n\\ge2\\), calcule o limite de Bertrand \\(L=\\lim_{n\\to\\infty}\\ln n\\,[n(1-a_{n+1}/a_n)-1]\\).", p)
+		explanation := fmt.Sprintf("Expandir \\(a_{n+1}/a_n\\) dá \\(n(1-a_{n+1}/a_n)=1+%d/\\ln n+O(1/n)\\). Subtrair 1 e multiplicar por \\(\\ln n\\) deixa %d, logo \\(L=%d\\).", p, p, p)
 		return generator.Problem{
 			Question:    question,
 			Answer:      strconv.Itoa(p),
@@ -302,8 +302,8 @@ func (g *w3BertrandGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	case 2:
 		p := rand.Intn(20) + 1
 		limit := -p
-		question := fmt.Sprintf("For \\(a_n=(\\ln n)^{%d}/n\\) and \\(n\\ge2\\), compute Bertrand's limit \\(L=\\lim_{n\\to\\infty}\\ln n\\,[n(1-a_{n+1}/a_n)-1]\\).", p)
-		explanation := fmt.Sprintf("Here \\(n(1-a_{n+1}/a_n)=1-%d/\\ln n+O(1/n)\\). Subtracting 1 and multiplying by \\(\\ln n\\) gives \\(-%d\\), so \\(L=%d\\).", p, p, limit)
+		question := fmt.Sprintf("Para \\(a_n=(\\ln n)^{%d}/n\\) e \\(n\\ge2\\), calcule o limite de Bertrand \\(L=\\lim_{n\\to\\infty}\\ln n\\,[n(1-a_{n+1}/a_n)-1]\\).", p)
+		explanation := fmt.Sprintf("Aqui \\(n(1-a_{n+1}/a_n)=1-%d/\\ln n+O(1/n)\\). Subtrair 1 e multiplicar por \\(\\ln n\\) dá \\(-%d\\), logo \\(L=%d\\).", p, p, limit)
 		return generator.Problem{
 			Question:    question,
 			Answer:      strconv.Itoa(limit),
@@ -314,8 +314,8 @@ func (g *w3BertrandGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	default:
 		p := rand.Intn(5) + 1
 		c := rand.Intn(3) + 2
-		question := fmt.Sprintf("For \\(a_n=%d/(n(\\ln n)^{%d})\\) and \\(n\\ge2\\), compute Bertrand's limit \\(L=\\lim_{n\\to\\infty}\\ln n\\,[n(1-a_{n+1}/a_n)-1]\\).", c, p)
-		explanation := fmt.Sprintf("The constant factor %d cancels in \\(a_{n+1}/a_n\\). The logarithmic denominator contributes \\(%d/\\ln n\\) to \\(n(1-a_{n+1}/a_n)\\), so after subtracting 1 and multiplying by \\(\\ln n\\) the limit is %d.", c, p, p)
+		question := fmt.Sprintf("Para \\(a_n=%d/(n(\\ln n)^{%d})\\) e \\(n\\ge2\\), calcule o limite de Bertrand \\(L=\\lim_{n\\to\\infty}\\ln n\\,[n(1-a_{n+1}/a_n)-1]\\).", c, p)
+		explanation := fmt.Sprintf("O fator constante %d se cancela em \\(a_{n+1}/a_n\\). O denominador logarítmico contribui com \\(%d/\\ln n\\) em \\(n(1-a_{n+1}/a_n)\\), então após subtrair 1 e multiplicar por \\(\\ln n\\) o limite é %d.", c, p, p)
 		return generator.Problem{
 			Question:    question,
 			Answer:      strconv.Itoa(p),
@@ -343,8 +343,8 @@ func (g *w3KummerGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		if c == 1 {
 			bn = "n"
 		}
-		question := fmt.Sprintf("Kummer's test uses \\(b_n=%s\\) and \\(a_n=1/n^{%d}\\). Compute \\(L=\\lim_{n\\to\\infty}(b_n a_n/a_{n+1}-b_{n+1})\\).", bn, p)
-		explanation := fmt.Sprintf("\\(b_n a_n/a_{n+1}=%s(1+1/n)^{%d}=%s+%d+O(1/n)\\), while \\(b_{n+1}=%s+%d\\). The difference tends to \\(%d(%d-1)=%d\\).", bn, p, bn, c*p, bn, c, c, p, limit)
+		question := fmt.Sprintf("O teste de Kummer usa \\(b_n=%s\\) e \\(a_n=1/n^{%d}\\). Calcule \\(L=\\lim_{n\\to\\infty}(b_n a_n/a_{n+1}-b_{n+1})\\).", bn, p)
+		explanation := fmt.Sprintf("\\(b_n a_n/a_{n+1}=%s(1+1/n)^{%d}=%s+%d+O(1/n)\\), enquanto \\(b_{n+1}=%s+%d\\). A diferença tende a \\(%d(%d-1)=%d\\).", bn, p, bn, c*p, bn, c, c, p, limit)
 		return generator.Problem{
 			Question:    question,
 			Answer:      strconv.Itoa(limit),
@@ -356,8 +356,8 @@ func (g *w3KummerGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		p := rand.Intn(5) + 2
 		c := rand.Intn(3) + 2
 		limit := c * (p - 1)
-		question := fmt.Sprintf("Kummer's test uses \\(b_n=%dn\\ln n\\) and \\(a_n=1/(n(\\ln n)^{%d})\\). Compute \\(L=\\lim_{n\\to\\infty}(b_n a_n/a_{n+1}-b_{n+1})\\).", c, p)
-		explanation := fmt.Sprintf("\\(a_n/a_{n+1}=(1+1/n)(\\ln(n+1)/\\ln n)^{%d}=1+1/n+%d/(n\\ln n)+O(1/n^2)\\). Multiplying by \\(%dn\\ln n\\) and subtracting \\(%d(n+1)\\ln(n+1)\\) leaves \\(%d(%d-1)=%d\\).", p, p, c, c, c, p, limit)
+		question := fmt.Sprintf("O teste de Kummer usa \\(b_n=%dn\\ln n\\) e \\(a_n=1/(n(\\ln n)^{%d})\\). Calcule \\(L=\\lim_{n\\to\\infty}(b_n a_n/a_{n+1}-b_{n+1})\\).", c, p)
+		explanation := fmt.Sprintf("\\(a_n/a_{n+1}=(1+1/n)(\\ln(n+1)/\\ln n)^{%d}=1+1/n+%d/(n\\ln n)+O(1/n^2)\\). Multiplicar por \\(%dn\\ln n\\) e subtrair \\(%d(n+1)\\ln(n+1)\\) deixa \\(%d(%d-1)=%d\\).", p, p, c, c, c, p, limit)
 		return generator.Problem{
 			Question:    question,
 			Answer:      strconv.Itoa(limit),
@@ -369,8 +369,8 @@ func (g *w3KummerGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		p := rand.Intn(5) + 2
 		c := rand.Intn(3) + 2
 		limit := c * p
-		question := fmt.Sprintf("Kummer's test uses \\(b_n=%dn\\) and \\(a_n=1/(n^{%d}(n+1))\\). Compute \\(L=\\lim_{n\\to\\infty}(b_n a_n/a_{n+1}-b_{n+1})\\).", c, p)
-		explanation := fmt.Sprintf("\\(a_n/a_{n+1}=\\frac{n+2}{n}(1+1/n)^{%d-1}=1+%d/n+O(1/n^2)\\). Multiplying by \\(%dn\\) and subtracting \\(%d(n+1)\\) leaves \\(%d\\cdot%d=%d\\).", p, p+1, c, c, c, p, limit)
+		question := fmt.Sprintf("O teste de Kummer usa \\(b_n=%dn\\) e \\(a_n=1/(n^{%d}(n+1))\\). Calcule \\(L=\\lim_{n\\to\\infty}(b_n a_n/a_{n+1}-b_{n+1})\\).", c, p)
+		explanation := fmt.Sprintf("\\(a_n/a_{n+1}=\\frac{n+2}{n}(1+1/n)^{%d-1}=1+%d/n+O(1/n^2)\\). Multiplicando por \\(%dn\\) e subtraindo \\(%d(n+1)\\), resta \\(%d\\cdot%d=%d\\).", p, p+1, c, c, c, p, limit)
 		return generator.Problem{
 			Question:    question,
 			Answer:      strconv.Itoa(limit),
@@ -392,8 +392,8 @@ func (g *w3GaussGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	switch kp {
 	case 1:
 		p := rand.Intn(30) + 1
-		question := fmt.Sprintf("Gauss's test writes \\(a_n/a_{n+1}=1+h/n+O(1/n^2)\\). For \\(a_n=1/n^{%d}\\), what is \\(h\\)?", p)
-		explanation := fmt.Sprintf("\\(a_n/a_{n+1}=(1+1/n)^{%d}=1+%d/n+O(1/n^2)\\), so \\(h=%d\\).", p, p, p)
+		question := fmt.Sprintf("O teste de Gauss escreve \\(a_n/a_{n+1}=1+h/n+O(1/n^2)\\). Para \\(a_n=1/n^{%d}\\), qual é \\(h\\)?", p)
+		explanation := fmt.Sprintf("\\(a_n/a_{n+1}=(1+1/n)^{%d}=1+%d/n+O(1/n^2)\\), logo \\(h=%d\\).", p, p, p)
 		return generator.Problem{
 			Question:    question,
 			Answer:      strconv.Itoa(p),
@@ -405,8 +405,8 @@ func (g *w3GaussGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		alpha := rand.Intn(5) + 1
 		h := rand.Intn(5) + 1
 		beta := alpha + h
-		question := fmt.Sprintf("For \\(a_n=\\Gamma(n+%d)/\\Gamma(n+%d)\\), Gauss's test writes \\(a_n/a_{n+1}=1+h/n+O(1/n^2)\\). What is \\(h\\)?", alpha, beta)
-		explanation := fmt.Sprintf("\\(a_n/a_{n+1}=(n+%d)/(n+%d)=1+%d/(n+%d)=1+%d/n+O(1/n^2)\\), so \\(h=%d\\).", beta, alpha, beta-alpha, alpha, h, h)
+		question := fmt.Sprintf("Para \\(a_n=\\Gamma(n+%d)/\\Gamma(n+%d)\\), o teste de Gauss escreve \\(a_n/a_{n+1}=1+h/n+O(1/n^2)\\). Qual é \\(h\\)?", alpha, beta)
+		explanation := fmt.Sprintf("\\(a_n/a_{n+1}=(n+%d)/(n+%d)=1+%d/(n+%d)=1+%d/n+O(1/n^2)\\), logo \\(h=%d\\).", beta, alpha, beta-alpha, alpha, h, h)
 		return generator.Problem{
 			Question:    question,
 			Answer:      strconv.Itoa(h),
@@ -418,8 +418,8 @@ func (g *w3GaussGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		d := rand.Intn(5) + 2
 		alpha := rand.Intn(5) + 1
 		h := d - 1
-		question := fmt.Sprintf("For \\(a_n=(n+%d)/(n+1)^{%d}\\), Gauss's test writes \\(a_n/a_{n+1}=1+h/n+O(1/n^2)\\). What is \\(h\\)?", alpha, d)
-		explanation := fmt.Sprintf("The numerator contributes \\(-1/n\\) to the logarithm of the ratio and the denominator contributes \\(%d/n\\), so the coefficient of \\(1/n\\) is \\(%d-1=%d\\).", d, d, h)
+		question := fmt.Sprintf("Para \\(a_n=(n+%d)/(n+1)^{%d}\\), o teste de Gauss escreve \\(a_n/a_{n+1}=1+h/n+O(1/n^2)\\). Qual é \\(h\\)?", alpha, d)
+		explanation := fmt.Sprintf("O numerador contribui com \\(-1/n\\) para o logaritmo da razão e o denominador contribui com \\(%d/n\\), então o coeficiente de \\(1/n\\) é \\(%d-1=%d\\).", d, d, h)
 		return generator.Problem{
 			Question:    question,
 			Answer:      strconv.Itoa(h),
@@ -444,8 +444,8 @@ func (g *w3AbelGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			"1/n", "1/\\sqrt{n}", "1/(n+1)", "e^{-n}", "1/(n^2+1)", "2^{-n}", "1/(n+3)",
 		}
 		b := factors[rand.Intn(len(factors))]
-		question := fmt.Sprintf("Suppose \\(\\sum a_n\\) converges and \\(b_n=%s\\), which is bounded and monotone. What can you conclude about \\(\\sum a_n b_n\\)?", b)
-		explanation := "Abel's test applies: a convergent series multiplied term by term by a bounded monotone factor still converges."
+		question := fmt.Sprintf("Suponha que \\(\\sum a_n\\) converge e \\(b_n=%s\\), que é limitada e monótona. O que você pode concluir sobre \\(\\sum a_n b_n\\)?", b)
+		explanation := "O teste de Abel se aplica: uma série convergente multiplicada termo a termo por um fator limitado e monótono ainda converge."
 		return w3Choice(kp, question, "converges", "diverges", explanation, map[string]string{
 			"a_converges": "1", "b_bounded": "1", "b_monotone": "1", "b_form": b,
 		})
@@ -455,8 +455,8 @@ func (g *w3AbelGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			"6-1/n^3", "2-1/(n+1)", "7-3/n",
 		}
 		b := factors[rand.Intn(len(factors))]
-		question := fmt.Sprintf("Suppose \\(\\sum a_n\\) converges and \\(b_n=%s\\), which is bounded and monotone. What can you conclude about \\(\\sum a_n b_n\\)?", b)
-		explanation := "A bounded monotone factor need not tend to zero. Abel's test still applies, because only boundedness and monotonicity are required, so the product series converges."
+		question := fmt.Sprintf("Suponha que \\(\\sum a_n\\) converge e \\(b_n=%s\\), que é limitada e monótona. O que você pode concluir sobre \\(\\sum a_n b_n\\)?", b)
+		explanation := "Um fator limitado e monótono não precisa tender a zero. O teste de Abel ainda se aplica, pois apenas a limitação e a monotonicidade são exigidas, então a série produto converge."
 		return w3Choice(kp, question, "converges", "diverges", explanation, map[string]string{
 			"a_converges": "1", "b_bounded": "1", "b_monotone": "1", "b_form": b,
 		})
@@ -479,14 +479,14 @@ func (g *w3AbelGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			{"(-1)^n n", false, false},
 		}
 		f := factors[rand.Intn(len(factors))]
-		correct := "no"
+		correct := "não"
 		if f.bounded && f.monotone {
-			correct = "yes"
+			correct = "sim"
 		}
-		question := fmt.Sprintf("Is \\(b_n=%s\\) bounded and monotone for \\(n\\ge1\\)?", f.text)
-		explanation := "Abel's test needs both properties. A factor that is unbounded, or one that changes direction, does not satisfy the hypothesis."
+		question := fmt.Sprintf("\\(b_n=%s\\) é limitada e monótona para \\(n\\ge1\\)?", f.text)
+		explanation := "O teste de Abel precisa das duas propriedades. Um fator que é ilimitado, ou que muda de direção, não satisfaz a hipótese."
 		if correct == "yes" {
-			explanation = "The sequence stays inside a finite range and moves in one direction, so it is bounded and monotone and Abel's test applies."
+			explanation = "A sequência permanece dentro de um intervalo finito e se move em uma única direção, então é limitada e monótona e o teste de Abel se aplica."
 		}
 		bounded := "0"
 		if f.bounded {
@@ -496,7 +496,7 @@ func (g *w3AbelGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		if f.monotone {
 			monotone = "1"
 		}
-		return w3Choice(kp, question, correct, map[string]string{"yes": "no", "no": "yes"}[correct], explanation, map[string]string{
+		return w3Choice(kp, question, correct, map[string]string{"yes": "não", "no": "sim"}[correct], explanation, map[string]string{
 			"b_form": f.text, "bounded": bounded, "monotone": monotone,
 		})
 	}
@@ -531,13 +531,13 @@ func (g *w3UniformConvergenceGen) Generate(ctx generator.GeneratorContext) gener
 			{"1/(1+nx)", "(0,1]", "1"},
 		}
 		c := cases[rand.Intn(len(cases))]
-		correct := "no"
+		correct := "não"
 		if c.sup == "0" {
-			correct = "yes"
+			correct = "sim"
 		}
-		question := fmt.Sprintf("Does \\(f_n(x)=%s\\) converge uniformly on \\(%s\\)? Enter yes or no.", c.fn, c.interval)
-		explanation := fmt.Sprintf("The supremum of \\(|f_n(x)-f(x)|\\) on the interval behaves as %s. Uniform convergence requires that supremum to tend to 0, so the answer is %s.", c.sup, correct)
-		return w3Choice(kp, question, correct, map[string]string{"yes": "no", "no": "yes"}[correct], explanation, map[string]string{
+		question := fmt.Sprintf("\\(f_n(x)=%s\\) converge uniformemente em \\(%s\\)? Digite sim ou não.", c.fn, c.interval)
+		explanation := fmt.Sprintf("O supremo de \\(|f_n(x)-f(x)|\\) no intervalo se comporta como %s. A convergência uniforme exige que esse supremo tenda a 0, então a resposta é %s.", c.sup, correct)
+		return w3Choice(kp, question, correct, map[string]string{"yes": "não", "no": "sim"}[correct], explanation, map[string]string{
 			"sup_limit": c.sup, "fn": c.fn, "interval": c.interval,
 		})
 	case 2:
@@ -558,34 +558,34 @@ func (g *w3UniformConvergenceGen) Generate(ctx generator.GeneratorContext) gener
 			{"p4", "\\sum_{n=1}^{\\infty} x^n/n^4", "[0,1]", "1"},
 		}
 		c := cases[rand.Intn(len(cases))]
-		correct := "no"
+		correct := "não"
 		if c.uniform == "1" {
-			correct = "yes"
+			correct = "sim"
 		}
-		question := fmt.Sprintf("Does \\(%s\\) converge uniformly on \\(%s\\)? Enter yes or no.", c.series, c.interval)
+		question := fmt.Sprintf("\\(%s\\) converge uniformemente em \\(%s\\)? Digite sim ou não.", c.series, c.interval)
 		explanation := ""
 		switch c.id {
 		case "power_half", "power_third":
-			explanation = "On this interval \\(|x|\\) is bounded below 1, so the geometric remainder is bounded by a constant times the corresponding power of the endpoint. The bound is independent of \\(x\\) and tends to 0."
+			explanation = "Neste intervalo \\(|x|\\) é limitado abaixo de 1, então o resto geométrico é limitado por uma constante vezes a potência correspondente do extremo. A cota é independente de \\(x\\) e tende a 0."
 		case "power_unit":
-			explanation = "On \\([0,1)\\) the geometric sum is \\(1/(1-x)\\), which is unbounded as \\(x\\) approaches 1. Uniform convergence would force a bounded sum, so the convergence is not uniform."
+			explanation = "Em \\([0,1)\\) a soma geométrica é \\(1/(1-x)\\), que é ilimitada quando \\(x\\) se aproxima de 1. A convergência uniforme forçaria uma soma limitada, então a convergência não é uniforme."
 		case "harmonic_open":
-			explanation = "The sum behaves like \\(-\\ln(1-x)\\), which is unbounded as \\(x\\) approaches 1. Uniform convergence would keep the sum bounded, so the convergence is not uniform."
+			explanation = "A soma se comporta como \\(-\\ln(1-x)\\), que é ilimitada quando \\(x\\) se aproxima de 1. A convergência uniforme manteria a soma limitada, então a convergência não é uniforme."
 		case "alt_harmonic":
-			explanation = "For each \\(x\\in[0,1]\\) the alternating series has decreasing terms. Its remainder is at most the first omitted term, \\(x^{n+1}/(n+1)\\le 1/(n+1)\\), a bound independent of \\(x\\) that tends to 0."
+			explanation = "Para cada \\(x\\in[0,1]\\) a série alternada tem termos decrescentes. Seu resto é no máximo o primeiro termo omitido, \\(x^{n+1}/(n+1)\\le 1/(n+1)\\), uma cota independente de \\(x\\) que tende a 0."
 		default:
-			explanation = "For every \\(x\\in[0,1]\\) the terms satisfy \\(|x^n/n^p|\\le 1/n^p\\), and \\(\\sum 1/n^p\\) converges. The Weierstrass M-test therefore applies."
+			explanation = "Para todo \\(x\\in[0,1]\\) os termos satisfazem \\(|x^n/n^p|\\le 1/n^p\\), e \\(\\sum 1/n^p\\) converge. O teste M de Weierstrass, portanto, se aplica."
 		}
-		explanation += fmt.Sprintf(" The answer is %s.", correct)
-		return w3Choice(kp, question, correct, map[string]string{"yes": "no", "no": "yes"}[correct], explanation, map[string]string{
+		explanation += fmt.Sprintf(" A resposta é %s.", correct)
+		return w3Choice(kp, question, correct, map[string]string{"yes": "não", "no": "sim"}[correct], explanation, map[string]string{
 			"kind": c.id, "interval": c.interval,
 		})
 	default:
 		bounds := []string{"1/n^2", "1/2^n", "1/n^3", "1/(n^2+1)", "1/n!", "1/3^n", "1/n^4", "1/4^n", "1/(n^2+n)"}
 		m := bounds[rand.Intn(len(bounds))]
-		question := fmt.Sprintf("A series \\(\\sum f_n\\) on a set satisfies \\(|f_n(x)|\\le M_n=%s\\) for every \\(n\\) and \\(x\\). Does the series converge uniformly on the set? Enter yes or no.", m)
-		explanation := "The bounding series is convergent, so the Weierstrass M-test applies and the series converges uniformly."
-		return w3Choice(kp, question, "yes", "no", explanation, map[string]string{
+		question := fmt.Sprintf("Uma série \\(\\sum f_n\\) em um conjunto satisfaz \\(|f_n(x)|\\le M_n=%s\\) para todo \\(n\\) e \\(x\\). A série converge uniformemente no conjunto? Digite sim ou não.", m)
+		explanation := "A série limitante é convergente, então o teste M de Weierstrass se aplica e a série converge uniformemente."
+		return w3Choice(kp, question, "sim", "não", explanation, map[string]string{
 			"m_series": m, "m_converges": "1",
 		})
 	}
@@ -606,8 +606,8 @@ func (g *w3EulerTransformGen) Generate(ctx generator.GeneratorContext) generator
 		r := ratios[rand.Intn(len(ratios))]
 		k := rand.Intn(3)
 		coef := w3MakeFrac(mathutil.IntPow(r.den-r.num, k), mathutil.IntPow(r.den, k)*mathutil.IntPow(2, k+1))
-		question := fmt.Sprintf("Euler's transformation writes \\(\\sum_{n\\ge0}(-1)^n a_n=\\sum_{k\\ge0}c_k\\). For \\(a_n=(%s)^n\\), what is \\(c_{%d}\\)?", w3FracTex(r.num, r.den), k)
-		explanation := fmt.Sprintf("For a geometric term, \\(\\Delta^k a_0=(1-r)^k\\), so \\(c_k=(1-r)^k/2^{k+1}\\). With \\(r=%s\\) and \\(k=%d\\), \\(c_k=%s\\).", w3FracTex(r.num, r.den), k, coef.String())
+		question := fmt.Sprintf("A transformação de Euler escreve \\(\\sum_{n\\ge0}(-1)^n a_n=\\sum_{k\\ge0}c_k\\). Para \\(a_n=(%s)^n\\), qual é \\(c_{%d}\\)?", w3FracTex(r.num, r.den), k)
+		explanation := fmt.Sprintf("Para um termo geométrico, \\(\\Delta^k a_0=(1-r)^k\\), logo \\(c_k=(1-r)^k/2^{k+1}\\). Com \\(r=%s\\) e \\(k=%d\\), \\(c_k=%s\\).", w3FracTex(r.num, r.den), k, coef.String())
 		return generator.Problem{
 			Question:    question,
 			Answer:      coef.String(),
@@ -620,8 +620,8 @@ func (g *w3EulerTransformGen) Generate(ctx generator.GeneratorContext) generator
 		ratios := []ratio{{1, 2}, {1, 3}, {2, 3}, {1, 4}, {3, 4}, {1, 5}}
 		r := ratios[rand.Intn(len(ratios))]
 		sum := w3MakeFrac(r.den, r.den+r.num)
-		question := fmt.Sprintf("For \\(a_n=(%s)^n\\), Euler's transformation sums to \\(1/(1+r)\\). What is the sum?", w3FracTex(r.num, r.den))
-		explanation := fmt.Sprintf("The transformed geometric series has ratio \\((1-r)/2=%s\\), so its sum is \\(1/(1-(1-r)/2)=1/(1+r)=%s\\).", w3FracTex(r.den-r.num, 2*r.den), sum.String())
+		question := fmt.Sprintf("Para \\(a_n=(%s)^n\\), a transformação de Euler soma \\(1/(1+r)\\). Qual é a soma?", w3FracTex(r.num, r.den))
+		explanation := fmt.Sprintf("A série geométrica transformada tem razão \\((1-r)/2=%s\\), então sua soma é \\(1/(1-(1-r)/2)=1/(1+r)=%s\\).", w3FracTex(r.den-r.num, 2*r.den), sum.String())
 		return generator.Problem{
 			Question:    question,
 			Answer:      sum.String(),
@@ -632,8 +632,8 @@ func (g *w3EulerTransformGen) Generate(ctx generator.GeneratorContext) generator
 	default:
 		k := rand.Intn(30)
 		coef := w3MakeFrac(1, (k+1)*mathutil.IntPow(2, k+1))
-		question := fmt.Sprintf("For the alternating harmonic series \\(\\sum_{n\\ge0}(-1)^n/(n+1)\\), Euler's transformation gives \\(c_k=1/((k+1)2^{k+1})\\). What is \\(c_{%d}\\)?", k)
-		explanation := fmt.Sprintf("The forward differences of \\(a_n=1/(n+1)\\) are \\(\\Delta^k a_0=1/(k+1)\\). Divide by \\(2^{k+1}\\): \\(c_k=1/((k+1)2^{k+1})=%s\\).", coef.String())
+		question := fmt.Sprintf("Para a série harmônica alternada \\(\\sum_{n\\ge0}(-1)^n/(n+1)\\), a transformação de Euler dá \\(c_k=1/((k+1)2^{k+1})\\). Qual é \\(c_{%d}\\)?", k)
+		explanation := fmt.Sprintf("As diferenças finitas progressivas de \\(a_n=1/(n+1)\\) são \\(\\Delta^k a_0=1/(k+1)\\). Dividindo por \\(2^{k+1}\\): \\(c_k=1/((k+1)2^{k+1})=%s\\).", coef.String())
 		return generator.Problem{
 			Question:    question,
 			Answer:      coef.String(),
@@ -657,8 +657,8 @@ func (g *w3PowerIntegrationGen) Generate(ctx generator.GeneratorContext) generat
 		n := rand.Intn(5) + 1
 		k := rand.Intn(4) + 1
 		c := k * (n + 1)
-		question := fmt.Sprintf("A power series \\(\\sum a_m x^m\\) has \\(a_{%d}=%d\\). Term-by-term integration gives the coefficient of \\(x^{%d}\\) equal to \\(k\\). What is \\(k\\)?", n, c, n+1)
-		explanation := fmt.Sprintf("\\(\\int a_n x^n\\,dx=a_n x^{n+1}/(n+1)\\). With \\(a_{%d}=%d\\) the coefficient is \\(%d/%d=%d\\), so \\(k=%d\\).", n, c, c, n+1, k, k)
+		question := fmt.Sprintf("Uma série de potências \\(\\sum a_m x^m\\) tem \\(a_{%d}=%d\\). A integração termo a termo dá o coeficiente de \\(x^{%d}\\) igual a \\(k\\). Qual é \\(k\\)?", n, c, n+1)
+		explanation := fmt.Sprintf("\\(\\int a_n x^n\\,dx=a_n x^{n+1}/(n+1)\\). Com \\(a_{%d}=%d\\) o coeficiente é \\(%d/%d=%d\\), então \\(k=%d\\).", n, c, c, n+1, k, k)
 		return generator.Problem{
 			Question:    question,
 			Answer:      strconv.Itoa(k),
@@ -669,8 +669,8 @@ func (g *w3PowerIntegrationGen) Generate(ctx generator.GeneratorContext) generat
 	case 2:
 		m := rand.Intn(30) + 2
 		coef := w3MakeFrac(1, m)
-		question := fmt.Sprintf("Integrating \\(\\sum_{n\\ge0}x^n=1/(1-x)\\) term by term gives \\(-\\ln(1-x)=\\sum_{m\\ge1}x^m/m\\). What is the coefficient of \\(x^{%d}\\)?", m)
-		explanation := fmt.Sprintf("Integrating \\(x^{m-1}\\) gives \\(x^m/m\\), so the coefficient of \\(x^{%d}\\) is \\(1/%d=%s\\).", m, m, coef.String())
+		question := fmt.Sprintf("Integrando \\(\\sum_{n\\ge0}x^n=1/(1-x)\\) termo a termo obtém-se \\(-\\ln(1-x)=\\sum_{m\\ge1}x^m/m\\). Qual é o coeficiente de \\(x^{%d}\\)?", m)
+		explanation := fmt.Sprintf("Integrando \\(x^{m-1}\\) obtém-se \\(x^m/m\\), então o coeficiente de \\(x^{%d}\\) é \\(1/%d=%s\\).", m, m, coef.String())
 		return generator.Problem{
 			Question:    question,
 			Answer:      coef.String(),
@@ -681,8 +681,8 @@ func (g *w3PowerIntegrationGen) Generate(ctx generator.GeneratorContext) generat
 	default:
 		k := rand.Intn(30)
 		coef := w3MakeFrac(1, 2*k+1)
-		question := fmt.Sprintf("Integrating \\(\\sum_{n\\ge0}x^{2n}=1/(1-x^2)\\) term by term gives \\(\\sum_{n\\ge0}x^{2n+1}/(2n+1)\\). What is the coefficient of \\(x^{%d}\\)?", 2*k+1)
-		explanation := fmt.Sprintf("The term with \\(2n=%d\\) is \\(x^{%d}/%d\\), so the coefficient is \\(1/%d=%s\\).", 2*k, 2*k+1, 2*k+1, 2*k+1, coef.String())
+		question := fmt.Sprintf("Integrando \\(\\sum_{n\\ge0}x^{2n}=1/(1-x^2)\\) termo a termo obtém-se \\(\\sum_{n\\ge0}x^{2n+1}/(2n+1)\\). Qual é o coeficiente de \\(x^{%d}\\)?", 2*k+1)
+		explanation := fmt.Sprintf("O termo com \\(2n=%d\\) é \\(x^{%d}/%d\\), então o coeficiente é \\(1/%d=%s\\).", 2*k, 2*k+1, 2*k+1, 2*k+1, coef.String())
 		return generator.Problem{
 			Question:    question,
 			Answer:      coef.String(),
@@ -706,8 +706,8 @@ func (g *w3PowerDifferentiationGen) Generate(ctx generator.GeneratorContext) gen
 		n := rand.Intn(6) + 1
 		c := rand.Intn(5) + 1
 		coef := n * c
-		question := fmt.Sprintf("A power series \\(\\sum a_m x^m\\) has \\(a_{%d}=%d\\). Term-by-term differentiation gives the coefficient of \\(x^{%d}\\) equal to \\(k\\). What is \\(k\\)?", n, c, n-1)
-		explanation := fmt.Sprintf("Differentiating \\(a_n x^n\\) gives \\(n a_n x^{n-1}\\), so the coefficient is \\(%d\\cdot%d=%d\\).", n, c, coef)
+		question := fmt.Sprintf("Uma série de potências \\(\\sum a_m x^m\\) tem \\(a_{%d}=%d\\). A diferenciação termo a termo dá o coeficiente de \\(x^{%d}\\) igual a \\(k\\). Qual é o valor de \\(k\\)?", n, c, n-1)
+		explanation := fmt.Sprintf("Derivando \\(a_n x^n\\) obtém-se \\(n a_n x^{n-1}\\), então o coeficiente é \\(%d\\cdot%d=%d\\).", n, c, coef)
 		return generator.Problem{
 			Question:    question,
 			Answer:      strconv.Itoa(coef),
@@ -718,8 +718,8 @@ func (g *w3PowerDifferentiationGen) Generate(ctx generator.GeneratorContext) gen
 	case 2:
 		k := rand.Intn(30)
 		coef := k + 1
-		question := fmt.Sprintf("Differentiating \\(\\sum_{n\\ge0}x^n=1/(1-x)\\) gives \\(\\sum_{n\\ge1}n x^{n-1}=1/(1-x)^2\\). What is the coefficient of \\(x^{%d}\\)?", k)
-		explanation := fmt.Sprintf("The coefficient of \\(x^{%d}\\) comes from \\(n=%d\\), so it is %d.", k, k+1, coef)
+		question := fmt.Sprintf("Derivando \\(\\sum_{n\\ge0}x^n=1/(1-x)\\) obtém-se \\(\\sum_{n\\ge1}n x^{n-1}=1/(1-x)^2\\). Qual é o coeficiente de \\(x^{%d}\\)?", k)
+		explanation := fmt.Sprintf("O coeficiente de \\(x^{%d}\\) vem de \\(n=%d\\), então é %d.", k, k+1, coef)
 		return generator.Problem{
 			Question:    question,
 			Answer:      strconv.Itoa(coef),
@@ -730,8 +730,8 @@ func (g *w3PowerDifferentiationGen) Generate(ctx generator.GeneratorContext) gen
 	default:
 		k := rand.Intn(30) + 1
 		coef := 2 * k
-		question := fmt.Sprintf("Differentiating \\(\\sum_{n\\ge0}x^{2n}=1/(1-x^2)\\) gives \\(\\sum_{n\\ge1}2n x^{2n-1}=2x/(1-x^2)^2\\). What is the coefficient of \\(x^{%d}\\)?", 2*k-1)
-		explanation := fmt.Sprintf("The coefficient of \\(x^{2n-1}\\) is \\(2n\\). With \\(2n-1=%d\\) we have \\(n=%d\\), so the coefficient is %d.", 2*k-1, k, coef)
+		question := fmt.Sprintf("Derivando \\(\\sum_{n\\ge0}x^{2n}=1/(1-x^2)\\) obtém-se \\(\\sum_{n\\ge1}2n x^{2n-1}=2x/(1-x^2)^2\\). Qual é o coeficiente de \\(x^{%d}\\)?", 2*k-1)
+		explanation := fmt.Sprintf("O coeficiente de \\(x^{2n-1}\\) é \\(2n\\). Com \\(2n-1=%d\\) temos \\(n=%d\\), então o coeficiente é %d.", 2*k-1, k, coef)
 		return generator.Problem{
 			Question:    question,
 			Answer:      strconv.Itoa(coef),
@@ -755,8 +755,8 @@ func (g *w3LagrangeInversionGen) Generate(ctx generator.GeneratorContext) genera
 		n := rand.Intn(8) + 1
 		p := rand.Intn(4) + 1
 		coef := w3Binom(p*n, n-1) / n
-		question := fmt.Sprintf("Lagrange inversion gives \\([z^n]w(z)=\\frac1n[t^{n-1}]\\phi(t)^n\\). If \\(w=z(1+w)^{%d}\\), what is the coefficient of \\(z^{%d}\\)?", p, n)
-		explanation := fmt.Sprintf("\\(\\phi(t)^n=(1+t)^{%d}\\), whose \\(t^{%d}\\) coefficient is \\(\\binom{%d}{%d}=%d\\). Divide by \\(n=%d\\): the coefficient is %d.", p*n, n-1, p*n, n-1, w3Binom(p*n, n-1), n, coef)
+		question := fmt.Sprintf("A inversão de Lagrange dá \\([z^n]w(z)=\\frac1n[t^{n-1}]\\phi(t)^n\\). Se \\(w=z(1+w)^{%d}\\), qual é o coeficiente de \\(z^{%d}\\)?", p, n)
+		explanation := fmt.Sprintf("\\(\\phi(t)^n=(1+t)^{%d}\\), cujo coeficiente de \\(t^{%d}\\) é \\(\\binom{%d}{%d}=%d\\). Dividindo por \\(n=%d\\): o coeficiente é %d.", p*n, n-1, p*n, n-1, w3Binom(p*n, n-1), n, coef)
 		return generator.Problem{
 			Question:    question,
 			Answer:      strconv.Itoa(coef),
@@ -767,7 +767,7 @@ func (g *w3LagrangeInversionGen) Generate(ctx generator.GeneratorContext) genera
 	case 2:
 		n := rand.Intn(15) + 1
 		coef := w3MakeFrac(mathutil.IntPow(n, n-1), w3Factorial(n))
-		question := fmt.Sprintf("For \\(w=z e^w\\), Lagrange inversion gives \\([z^n]w=n^{n-1}/n!\\). What is the coefficient of \\(z^{%d}\\)?", n)
+		question := fmt.Sprintf("Para \\(w=z e^w\\), a inversão de Lagrange dá \\([z^n]w=n^{n-1}/n!\\). Qual é o coeficiente de \\(z^{%d}\\)?", n)
 		explanation := fmt.Sprintf("\\(n^{n-1}/n!=%d/%d=%s\\).", mathutil.IntPow(n, n-1), w3Factorial(n), coef.String())
 		return generator.Problem{
 			Question:    question,
@@ -779,8 +779,8 @@ func (g *w3LagrangeInversionGen) Generate(ctx generator.GeneratorContext) genera
 	default:
 		n := rand.Intn(16)
 		coef := w3Binom(2*n, n) / (n + 1)
-		question := fmt.Sprintf("For \\(w=z/(1-w)\\), the coefficient \\([z^n]w\\) is the \\(n\\)-th Catalan number. Compute it for \\(n=%d\\).", n)
-		explanation := fmt.Sprintf("The Catalan number is \\(\\binom{2n}{n}/(n+1)=\\binom{%d}{%d}/%d=%d/%d=%d\\).", 2*n, n, n+1, w3Binom(2*n, n), n+1, coef)
+		question := fmt.Sprintf("Para \\(w=z/(1-w)\\), o coeficiente \\([z^n]w\\) é o \\(n\\)-ésimo número de Catalan. Calcule-o para \\(n=%d\\).", n)
+		explanation := fmt.Sprintf("O número de Catalan é \\(\\binom{2n}{n}/(n+1)=\\binom{%d}{%d}/%d=%d/%d=%d\\).", 2*n, n, n+1, w3Binom(2*n, n), n+1, coef)
 		return generator.Problem{
 			Question:    question,
 			Answer:      strconv.Itoa(coef),
@@ -807,7 +807,7 @@ func (g *w3RombergGen) Generate(ctx generator.GeneratorContext) generator.Proble
 			t2 = t1%20 + 1
 		}
 		r := w3MakeFrac(4*t2-t1, 3)
-		question := fmt.Sprintf("A Romberg table has \\(T(h)=%d\\) and \\(T(h/2)=%d\\). The first extrapolated value is \\(R_{1,1}=T(h/2)+[T(h/2)-T(h)]/3\\). What is \\(R_{1,1}\\)?", t1, t2)
+		question := fmt.Sprintf("Uma tabela de Romberg tem \\(T(h)=%d\\) e \\(T(h/2)=%d\\). O primeiro valor extrapolado é \\(R_{1,1}=T(h/2)+[T(h/2)-T(h)]/3\\). Qual é o valor de \\(R_{1,1}\\)?", t1, t2)
 		explanation := fmt.Sprintf("\\(R_{1,1}=%d+(%d-%d)/3=(4\\cdot%d-%d)/3=%s\\).", t2, t2, t1, t2, t1, r.String())
 		return generator.Problem{
 			Question:    question,
@@ -823,7 +823,7 @@ func (g *w3RombergGen) Generate(ctx generator.GeneratorContext) generator.Proble
 			r2 = r1%20 + 1
 		}
 		r := w3MakeFrac(16*r2-r1, 15)
-		question := fmt.Sprintf("A Romberg table has \\(R_{k-1,1}=%d\\) and \\(R_{k,1}=%d\\). The next column is \\(R_{k,2}=R_{k,1}+(R_{k,1}-R_{k-1,1})/15\\). What is \\(R_{k,2}\\)?", r1, r2)
+		question := fmt.Sprintf("Uma tabela de Romberg tem \\(R_{k-1,1}=%d\\) e \\(R_{k,1}=%d\\). A próxima coluna é \\(R_{k,2}=R_{k,1}+(R_{k,1}-R_{k-1,1})/15\\). Qual é o valor de \\(R_{k,2}\\)?", r1, r2)
 		explanation := fmt.Sprintf("\\(R_{k,2}=%d+(%d-%d)/15=(16\\cdot%d-%d)/15=%s\\).", r2, r2, r1, r2, r1, r.String())
 		return generator.Problem{
 			Question:    question,
@@ -839,8 +839,8 @@ func (g *w3RombergGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		r11 := w3MakeFrac(4*t1-t0, 3)
 		r21 := w3MakeFrac(4*t2-t1, 3)
 		r22 := r21.add(r21.sub(r11).div(w3MakeFrac(15, 1)))
-		question := fmt.Sprintf("A Romberg table starts with \\(T(h)=%d\\), \\(T(h/2)=%d\\) and \\(T(h/4)=%d\\). Compute \\(R_{2,2}\\) in the order \\(R_{1,1}\\), \\(R_{2,1}\\), then \\(R_{2,2}=R_{2,1}+(R_{2,1}-R_{1,1})/15\\).", t0, t1, t2)
-		explanation := fmt.Sprintf("\\(R_{1,1}=(4\\cdot%d-%d)/3=%s\\) and \\(R_{2,1}=(4\\cdot%d-%d)/3=%s\\). Therefore \\(R_{2,2}=%s+(%s-(%s))/15=%s\\).", t1, t0, r11.String(), t2, t1, r21.String(), r21.String(), r21.String(), r11.String(), r22.String())
+		question := fmt.Sprintf("Uma tabela de Romberg começa com \\(T(h)=%d\\), \\(T(h/2)=%d\\) e \\(T(h/4)=%d\\). Calcule \\(R_{2,2}\\) na ordem \\(R_{1,1}\\), \\(R_{2,1}\\), depois \\(R_{2,2}=R_{2,1}+(R_{2,1}-R_{1,1})/15\\).", t0, t1, t2)
+		explanation := fmt.Sprintf("\\(R_{1,1}=(4\\cdot%d-%d)/3=%s\\) e \\(R_{2,1}=(4\\cdot%d-%d)/3=%s\\). Portanto \\(R_{2,2}=%s+(%s-(%s))/15=%s\\).", t1, t0, r11.String(), t2, t1, r21.String(), r21.String(), r21.String(), r11.String(), r22.String())
 		return generator.Problem{
 			Question:    question,
 			Answer:      r22.String(),
@@ -873,8 +873,8 @@ func (g *w3MonteCarloGen) Generate(ctx generator.GeneratorContext) generator.Pro
 			parts[i] = strconv.Itoa(values[i])
 		}
 		estimate := w3MakeFrac((b-a)*sum, n)
-		question := fmt.Sprintf("A Monte Carlo estimate of \\(\\int_{%d}^{%d} f(x)\\,dx\\) uses %d uniform samples with values %s. The estimate is \\(\\frac{b-a}{N}\\sum f(x_i)\\). Compute it.", a, b, n, strings.Join(parts, ", "))
-		explanation := fmt.Sprintf("The sample sum is %d and the interval has length %d, so the estimate is \\((b-a)\\cdot\\text{sum}/N=%d\\cdot%d/%d=%s\\).", sum, b-a, b-a, sum, n, estimate.String())
+		question := fmt.Sprintf("Uma estimativa de Monte Carlo de \\(\\int_{%d}^{%d} f(x)\\,dx\\) usa %d amostras uniformes com valores %s. A estimativa é \\(\\frac{b-a}{N}\\sum f(x_i)\\). Calcule-a.", a, b, n, strings.Join(parts, ", "))
+		explanation := fmt.Sprintf("A soma das amostras é %d e o intervalo tem comprimento %d, então a estimativa é \\((b-a)\\cdot\\text{sum}/N=%d\\cdot%d/%d=%s\\).", sum, b-a, b-a, sum, n, estimate.String())
 		return generator.Problem{
 			Question:    question,
 			Answer:      estimate.String(),
@@ -892,8 +892,8 @@ func (g *w3MonteCarloGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		}
 		p := pairs[rand.Intn(len(pairs))]
 		estimate := w3Fixed(w3Round(4*float64(p.m)/float64(p.n), 3), 3)
-		question := fmt.Sprintf("In a Monte Carlo estimate of \\(\\pi\\), %d of %d random points fall inside a quarter circle. The estimate is \\(4m/N\\). Compute it to three decimal places.", p.m, p.n)
-		explanation := fmt.Sprintf("\\(4m/N=4\\cdot%d/%d=%s\\), rounded to three decimal places. This is a sampled approximation, not an exact value of \\(\\pi\\).", p.m, p.n, estimate)
+		question := fmt.Sprintf("Em uma estimativa de Monte Carlo de \\(\\pi\\), %d de %d pontos aleatórios caem dentro de um quarto de círculo. A estimativa é \\(4m/N\\). Calcule-a com três casas decimais.", p.m, p.n)
+		explanation := fmt.Sprintf("\\(4m/N=4\\cdot%d/%d=%s\\), arredondado para três casas decimais. Esta é uma aproximação por amostragem, não um valor exato de \\(\\pi\\).", p.m, p.n, estimate)
 		return generator.Problem{
 			Question:    question,
 			Answer:      estimate,
@@ -906,8 +906,8 @@ func (g *w3MonteCarloGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		sizes := []int{10, 20, 50, 100, 200}
 		n := sizes[rand.Intn(len(sizes))]
 		se := w3Fixed(w3Round(float64(s)/math.Sqrt(float64(n)), 3), 3)
-		question := fmt.Sprintf("A Monte Carlo average has sample standard deviation \\(s=%d\\) and \\(N=%d\\) samples. Its standard error is \\(s/\\sqrt{N}\\). Compute it to three decimal places.", s, n)
-		explanation := fmt.Sprintf("\\(s/\\sqrt{N}=%d/\\sqrt{%d}=%s\\), rounded to three decimal places. The square root is irrational, so the answer is an approximation.", s, n, se)
+		question := fmt.Sprintf("Uma média de Monte Carlo tem desvio padrão amostral \\(s=%d\\) e \\(N=%d\\) amostras. Seu erro padrão é \\(s/\\sqrt{N}\\). Calcule-o com três casas decimais.", s, n)
+		explanation := fmt.Sprintf("\\(s/\\sqrt{N}=%d/\\sqrt{%d}=%s\\), arredondado para três casas decimais. A raiz quadrada é irracional, então a resposta é uma aproximação.", s, n, se)
 		return generator.Problem{
 			Question:    question,
 			Answer:      se,
@@ -930,8 +930,8 @@ func (g *w3GaussLegendreGen) Generate(ctx generator.GeneratorContext) generator.
 	case 1:
 		a := rand.Intn(30) + 1
 		value := w3MakeFrac(2*a*a*a, 3)
-		question := fmt.Sprintf("Apply the two-point Gauss-Legendre rule, with nodes \\(\\pm1/\\sqrt3\\), to \\(f(x)=x^2\\) on \\([-%d,%d]\\). What value does the rule return?", a, a)
-		explanation := fmt.Sprintf("On \\([-%d,%d]\\) the nodes are \\(\\pm %d/\\sqrt3\\) and each weight is %d. Each node contributes \\(%d\\cdot %d^2/3=%s\\), so the rule returns \\(2\\cdot%s=%s\\).", a, a, a, a, a, a, w3MakeFrac(a*a*a, 3).String(), w3MakeFrac(a*a*a, 3).String(), value.String())
+		question := fmt.Sprintf("Aplique a regra de Gauss-Legendre de dois pontos, com nós \\(\\pm1/\\sqrt3\\), a \\(f(x)=x^2\\) em \\([-%d,%d]\\). Que valor a regra retorna?", a, a)
+		explanation := fmt.Sprintf("Em \\([-%d,%d]\\) os nós são \\(\\pm %d/\\sqrt3\\) e cada peso é %d. Cada nó contribui com \\(%d\\cdot %d^2/3=%s\\), então a regra retorna \\(2\\cdot%s=%s\\).", a, a, a, a, a, a, w3MakeFrac(a*a*a, 3).String(), w3MakeFrac(a*a*a, 3).String(), value.String())
 		return generator.Problem{
 			Question:    question,
 			Answer:      value.String(),
@@ -942,8 +942,8 @@ func (g *w3GaussLegendreGen) Generate(ctx generator.GeneratorContext) generator.
 	case 2:
 		a := rand.Intn(30) + 1
 		value := w3MakeFrac(2*mathutil.IntPow(a, 5), 5)
-		question := fmt.Sprintf("Apply the three-point Gauss-Legendre rule, with nodes \\(-\\sqrt{3/5},0,\\sqrt{3/5}\\) and weights \\(5/9,8/9,5/9\\), to \\(f(x)=x^4\\) on \\([-%d,%d]\\). What value does the rule return?", a, a)
-		explanation := fmt.Sprintf("On \\([-%d,%d]\\) each outer node contributes \\(%d\\cdot(5/9)\\cdot(%d^4\\cdot9/25)=%s\\), and the center term is zero. The rule returns \\(2\\cdot%s=%s\\).", a, a, a, a, w3MakeFrac(mathutil.IntPow(a, 5), 5).String(), w3MakeFrac(mathutil.IntPow(a, 5), 5).String(), value.String())
+		question := fmt.Sprintf("Aplique a regra de Gauss-Legendre de três pontos, com nós \\(-\\sqrt{3/5},0,\\sqrt{3/5}\\) e pesos \\(5/9,8/9,5/9\\), a \\(f(x)=x^4\\) em \\([-%d,%d]\\). Que valor a regra retorna?", a, a)
+		explanation := fmt.Sprintf("Em \\([-%d,%d]\\) cada nó externo contribui com \\(%d\\cdot(5/9)\\cdot(%d^4\\cdot9/25)=%s\\), e o termo central é zero. A regra retorna \\(2\\cdot%s=%s\\).", a, a, a, a, w3MakeFrac(mathutil.IntPow(a, 5), 5).String(), w3MakeFrac(mathutil.IntPow(a, 5), 5).String(), value.String())
 		return generator.Problem{
 			Question:    question,
 			Answer:      value.String(),
@@ -955,8 +955,8 @@ func (g *w3GaussLegendreGen) Generate(ctx generator.GeneratorContext) generator.
 		a := rand.Intn(4) + 1
 		b := a + rand.Intn(5) + 1
 		value := w3MakeFrac((b-a)*(a+b), 2)
-		question := fmt.Sprintf("Apply the two-point Gauss-Legendre rule to \\(f(x)=x\\) on \\([%d,%d]\\). What value does the rule return?", a, b)
-		explanation := fmt.Sprintf("The midpoint is %d and each weight is \\(%d/2\\). The two nodes are symmetric, so the rule returns \\((b-a)(a+b)/2=%d\\cdot%d/2=%s\\).", (a+b)/2, b-a, b-a, a+b, value.String())
+		question := fmt.Sprintf("Aplique a regra de Gauss-Legendre de dois pontos a \\(f(x)=x\\) em \\([%d,%d]\\). Que valor a regra retorna?", a, b)
+		explanation := fmt.Sprintf("O ponto médio é %d e cada peso é \\(%d/2\\). Os dois nós são simétricos, então a regra retorna \\((b-a)(a+b)/2=%d\\cdot%d/2=%s\\).", (a+b)/2, b-a, b-a, a+b, value.String())
 		return generator.Problem{
 			Question:    question,
 			Answer:      value.String(),
@@ -980,8 +980,8 @@ func (g *w3FresnelGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	case 1:
 		x := xs[rand.Intn(len(xs))]
 		value := w3Fixed(w3Round(w3FresnelSeries(x, false), 4), 4)
-		question := fmt.Sprintf("The Fresnel cosine integral is \\(C(x)=\\int_0^x\\cos(\\pi t^2/2)\\,dt\\). Compute \\(C(%s)\\) to four decimal places.", w3Fixed(x, 1))
-		explanation := fmt.Sprintf("Summing the Maclaurin series \\(C(x)=\\sum_{n\\ge0}(-1)^n(\\pi/2)^{2n}x^{4n+1}/((2n)!(4n+1))\\) through thirty terms at \\(x=%s\\) gives %s. The answer is a numerical approximation.", w3Fixed(x, 1), value)
+		question := fmt.Sprintf("A integral cosseno de Fresnel é \\(C(x)=\\int_0^x\\cos(\\pi t^2/2)\\,dt\\). Calcule \\(C(%s)\\) com quatro casas decimais.", w3Fixed(x, 1))
+		explanation := fmt.Sprintf("Somando a série de Maclaurin \\(C(x)=\\sum_{n\\ge0}(-1)^n(\\pi/2)^{2n}x^{4n+1}/((2n)!(4n+1))\\) até trinta termos em \\(x=%s\\) obtém-se %s. A resposta é uma aproximação numérica.", w3Fixed(x, 1), value)
 		return generator.Problem{
 			Question:    question,
 			Answer:      value,
@@ -992,8 +992,8 @@ func (g *w3FresnelGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	case 2:
 		x := xs[rand.Intn(len(xs))]
 		value := w3Fixed(w3Round(w3FresnelSeries(x, true), 4), 4)
-		question := fmt.Sprintf("The Fresnel sine integral is \\(S(x)=\\int_0^x\\sin(\\pi t^2/2)\\,dt\\). Compute \\(S(%s)\\) to four decimal places.", w3Fixed(x, 1))
-		explanation := fmt.Sprintf("Summing the Maclaurin series \\(S(x)=\\sum_{n\\ge0}(-1)^n(\\pi/2)^{2n+1}x^{4n+3}/((2n+1)!(4n+3))\\) through thirty terms at \\(x=%s\\) gives %s. The answer is a numerical approximation.", w3Fixed(x, 1), value)
+		question := fmt.Sprintf("A integral seno de Fresnel é \\(S(x)=\\int_0^x\\sin(\\pi t^2/2)\\,dt\\). Calcule \\(S(%s)\\) com quatro casas decimais.", w3Fixed(x, 1))
+		explanation := fmt.Sprintf("Somar a série de Maclaurin \\(S(x)=\\sum_{n\\ge0}(-1)^n(\\pi/2)^{2n+1}x^{4n+3}/((2n+1)!(4n+3))\\) até trinta termos em \\(x=%s\\) dá %s. A resposta é uma aproximação numérica.", w3Fixed(x, 1), value)
 		return generator.Problem{
 			Question:    question,
 			Answer:      value,
@@ -1006,8 +1006,8 @@ func (g *w3FresnelGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		value := math.Pow(-1, float64(n)) * math.Pow(math.Pi/2, float64(2*n)) /
 			(w3FloatFactorial(2*n) * float64(4*n+1))
 		out := w3Fixed(w3Round(value, 6), 6)
-		question := fmt.Sprintf("The Maclaurin series of \\(C(x)\\) is \\(\\sum_{n\\ge0}(-1)^n(\\pi/2)^{2n}x^{4n+1}/((2n)!(4n+1))\\). What is the coefficient of \\(x^{%d}\\) to six decimal places?", 4*n+1)
-		explanation := fmt.Sprintf("Set \\(n=%d\\) in \\((-1)^n(\\pi/2)^{2n}/((2n)!(4n+1))\\): the value is %s. It is written to six decimal places because it involves powers of \\(\\pi\\).", n, out)
+		question := fmt.Sprintf("A série de Maclaurin de \\(C(x)\\) é \\(\\sum_{n\\ge0}(-1)^n(\\pi/2)^{2n}x^{4n+1}/((2n)!(4n+1))\\). Qual é o coeficiente de \\(x^{%d}\\) com seis casas decimais?", 4*n+1)
+		explanation := fmt.Sprintf("Substitua \\(n=%d\\) em \\((-1)^n(\\pi/2)^{2n}/((2n)!(4n+1))\\): o valor é %s. Ele é escrito com seis casas decimais porque envolve potências de \\(\\pi\\).", n, out)
 		return generator.Problem{
 			Question:    question,
 			Answer:      out,
@@ -1034,8 +1034,8 @@ func (g *w3EllipticGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	case 1:
 		k := ks[rand.Intn(len(ks))]
 		value := w3Fixed(w3Round(w3EllipticK(k), 4), 4)
-		question := fmt.Sprintf("The complete elliptic integral of the first kind is \\(K(k)=\\int_0^{\\pi/2}d\\theta/\\sqrt{1-k^2\\sin^2\\theta}\\). Compute \\(K(%s)\\) to four decimal places.", w3Fixed(k, 2))
-		explanation := fmt.Sprintf("Summing \\(K(k)=\\frac{\\pi}{2}\\sum_{n\\ge0}\\left(\\frac{(2n)!}{2^{2n}(n!)^2}\\right)^2k^{2n}\\) through thirty terms at \\(k=%s\\) gives %s. The answer is a numerical approximation.", w3Fixed(k, 2), value)
+		question := fmt.Sprintf("A integral elíptica completa de primeira espécie é \\(K(k)=\\int_0^{\\pi/2}d\\theta/\\sqrt{1-k^2\\sin^2\\theta}\\). Calcule \\(K(%s)\\) com quatro casas decimais.", w3Fixed(k, 2))
+		explanation := fmt.Sprintf("Somar \\(K(k)=\\frac{\\pi}{2}\\sum_{n\\ge0}\\left(\\frac{(2n)!}{2^{2n}(n!)^2}\\right)^2k^{2n}\\) até trinta termos em \\(k=%s\\) dá %s. A resposta é uma aproximação numérica.", w3Fixed(k, 2), value)
 		return generator.Problem{
 			Question:    question,
 			Answer:      value,
@@ -1046,8 +1046,8 @@ func (g *w3EllipticGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	case 2:
 		k := ks[rand.Intn(len(ks))]
 		value := w3Fixed(w3Round(w3EllipticE(k), 4), 4)
-		question := fmt.Sprintf("The complete elliptic integral of the second kind is \\(E(k)=\\int_0^{\\pi/2}\\sqrt{1-k^2\\sin^2\\theta}\\,d\\theta\\). Compute \\(E(%s)\\) to four decimal places.", w3Fixed(k, 2))
-		explanation := fmt.Sprintf("Summing \\(E(k)=\\frac{\\pi}{2}\\left[1-\\sum_{n\\ge1}\\left(\\frac{(2n)!}{2^{2n}(n!)^2}\\right)^2\\frac{k^{2n}}{2n-1}\\right]\\) through thirty terms at \\(k=%s\\) gives %s. The answer is a numerical approximation.", w3Fixed(k, 2), value)
+		question := fmt.Sprintf("A integral elíptica completa de segunda espécie é \\(E(k)=\\int_0^{\\pi/2}\\sqrt{1-k^2\\sin^2\\theta}\\,d\\theta\\). Calcule \\(E(%s)\\) com quatro casas decimais.", w3Fixed(k, 2))
+		explanation := fmt.Sprintf("Somar \\(E(k)=\\frac{\\pi}{2}\\left[1-\\sum_{n\\ge1}\\left(\\frac{(2n)!}{2^{2n}(n!)^2}\\right)^2\\frac{k^{2n}}{2n-1}\\right]\\) até trinta termos em \\(k=%s\\) dá %s. A resposta é uma aproximação numérica.", w3Fixed(k, 2), value)
 		return generator.Problem{
 			Question:    question,
 			Answer:      value,
@@ -1059,8 +1059,8 @@ func (g *w3EllipticGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		k := ks[rand.Intn(len(ks))]
 		agm := w3AGM(1, math.Sqrt(1-k*k))
 		value := w3Fixed(w3Round(math.Pi/(2*agm), 4), 4)
-		question := fmt.Sprintf("Using the arithmetic-geometric mean, \\(K(k)=\\pi/(2\\,\\mathrm{AGM}(1,\\sqrt{1-k^2}))\\). Compute \\(K(%s)\\) to four decimal places.", w3Fixed(k, 2))
-		explanation := fmt.Sprintf("Iterating \\(a_{n+1}=(a_n+b_n)/2\\) and \\(b_{n+1}=\\sqrt{a_nb_n}\\) from \\((1,\\sqrt{1-k^2})\\) at \\(k=%s\\) gives \\(\\mathrm{AGM}=%s\\). Then \\(K=\\pi/(2\\cdot%s)=%s\\), a numerical approximation.", w3Fixed(k, 2), w3Fixed(agm, 10), w3Fixed(agm, 10), value)
+		question := fmt.Sprintf("Usando a média aritmético-geométrica, \\(K(k)=\\pi/(2\\,\\mathrm{AGM}(1,\\sqrt{1-k^2}))\\). Calcule \\(K(%s)\\) com quatro casas decimais.", w3Fixed(k, 2))
+		explanation := fmt.Sprintf("Iterar \\(a_{n+1}=(a_n+b_n)/2\\) e \\(b_{n+1}=\\sqrt{a_nb_n}\\) a partir de \\((1,\\sqrt{1-k^2})\\) em \\(k=%s\\) dá \\(\\mathrm{AGM}=%s\\). Então \\(K=\\pi/(2\\cdot%s)=%s\\), uma aproximação numérica.", w3Fixed(k, 2), w3Fixed(agm, 10), w3Fixed(agm, 10), value)
 		return generator.Problem{
 			Question:    question,
 			Answer:      value,
@@ -1087,8 +1087,8 @@ func (g *w3WallisGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		for j := 1; j <= m; j++ {
 			value = value.mul(w3MakeFrac(2*j, 2*j+1))
 		}
-		question := fmt.Sprintf("The Wallis integral is \\(W_n=\\int_0^{\\pi/2}\\sin^n x\\,dx\\). Compute \\(W_{%d}\\).", n)
-		explanation := fmt.Sprintf("For odd \\(n=2m+1\\), \\(W_n=\\prod_{j=1}^{m}\\frac{2j}{2j+1}\\). With \\(m=%d\\) the product is %s.", m, value.String())
+		question := fmt.Sprintf("A integral de Wallis é \\(W_n=\\int_0^{\\pi/2}\\sin^n x\\,dx\\). Calcule \\(W_{%d}\\).", n)
+		explanation := fmt.Sprintf("Para \\(n=2m+1\\) ímpar, \\(W_n=\\prod_{j=1}^{m}\\frac{2j}{2j+1}\\). Com \\(m=%d\\) o produto é %s.", m, value.String())
 		return generator.Problem{
 			Question:    question,
 			Answer:      value.String(),
@@ -1103,8 +1103,8 @@ func (g *w3WallisGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		for j := 1; j <= m; j++ {
 			coef = coef.mul(w3MakeFrac(2*j-1, 2*j))
 		}
-		question := fmt.Sprintf("For the Wallis integral \\(W_n=\\int_0^{\\pi/2}\\sin^n x\\,dx\\), \\(W_{%d}=c\\pi\\). What is \\(c\\)?", n)
-		explanation := fmt.Sprintf("For even \\(n=2m\\), \\(W_n=\\frac{\\pi}{2}\\prod_{j=1}^{m}\\frac{2j-1}{2j}\\). With \\(m=%d\\) the coefficient is %s.", m, coef.String())
+		question := fmt.Sprintf("Para a integral de Wallis \\(W_n=\\int_0^{\\pi/2}\\sin^n x\\,dx\\), \\(W_{%d}=c\\pi\\). Qual é \\(c\\)?", n)
+		explanation := fmt.Sprintf("Para \\(n=2m\\) par, \\(W_n=\\frac{\\pi}{2}\\prod_{j=1}^{m}\\frac{2j-1}{2j}\\). Com \\(m=%d\\) o coeficiente é %s.", m, coef.String())
 		return generator.Problem{
 			Question:    question,
 			Answer:      coef.String(),
@@ -1115,8 +1115,8 @@ func (g *w3WallisGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	default:
 		n := rand.Intn(29) + 2
 		factor := w3MakeFrac(n-1, n)
-		question := fmt.Sprintf("Wallis' recurrence is \\(W_n=\\frac{n-1}{n}W_{n-2}\\). For \\(n=%d\\), what is the factor multiplying \\(W_{n-2}\\)?", n)
-		explanation := fmt.Sprintf("Substitute \\(n=%d\\) into \\((n-1)/n\\): the factor is \\(%d/%d=%s\\).", n, n-1, n, factor.String())
+		question := fmt.Sprintf("A recorrência de Wallis é \\(W_n=\\frac{n-1}{n}W_{n-2}\\). Para \\(n=%d\\), qual é o fator que multiplica \\(W_{n-2}\\)?", n)
+		explanation := fmt.Sprintf("Substitua \\(n=%d\\) em \\((n-1)/n\\): o fator é \\(%d/%d=%s\\).", n, n-1, n, factor.String())
 		return generator.Problem{
 			Question:    question,
 			Answer:      factor.String(),
@@ -1142,8 +1142,8 @@ func (g *w3CentroidCurveGen) Generate(ctx generator.GeneratorContext) generator.
 		y1 := rand.Intn(12) + 1
 		y2 := rand.Intn(12) + 1
 		xbar := w3MakeFrac(x1+x2, 2)
-		question := fmt.Sprintf("A straight curve runs from \\((%d,%d)\\) to \\((%d,%d)\\). Its centroid \\(x\\)-coordinate is the average of the endpoint \\(x\\)-coordinates. Compute \\(\\bar x\\).", x1, y1, x2, y2)
-		explanation := fmt.Sprintf("The segment is a straight line, so its centroid is its midpoint. Thus \\(\\bar x=(%d+%d)/2=%s\\).", x1, x2, xbar.String())
+		question := fmt.Sprintf("Uma curva reta vai de \\((%d,%d)\\) a \\((%d,%d)\\). A coordenada \\(x\\) do seu centroide é a média das coordenadas \\(x\\) dos extremos. Calcule \\(\\bar x\\).", x1, y1, x2, y2)
+		explanation := fmt.Sprintf("O segmento é uma reta, então seu centroide é seu ponto médio. Assim, \\(\\bar x=(%d+%d)/2=%s\\).", x1, x2, xbar.String())
 		return generator.Problem{
 			Question:    question,
 			Answer:      xbar.String(),
@@ -1157,8 +1157,8 @@ func (g *w3CentroidCurveGen) Generate(ctx generator.GeneratorContext) generator.
 		y1 := rand.Intn(9) + 1
 		y2 := y1 + rand.Intn(9) + 1
 		ybar := w3MakeFrac(y1+y2, 2)
-		question := fmt.Sprintf("A straight curve runs from \\((%d,%d)\\) to \\((%d,%d)\\). Its centroid \\(y\\)-coordinate is the average of the endpoint \\(y\\)-coordinates. Compute \\(\\bar y\\).", x1, y1, x2, y2)
-		explanation := fmt.Sprintf("The centroid of a straight segment is its midpoint. Thus \\(\\bar y=(%d+%d)/2=%s\\).", y1, y2, ybar.String())
+		question := fmt.Sprintf("Uma curva reta vai de \\((%d,%d)\\) a \\((%d,%d)\\). A coordenada \\(y\\) do seu centroide é a média das coordenadas \\(y\\) dos extremos. Calcule \\(\\bar y\\).", x1, y1, x2, y2)
+		explanation := fmt.Sprintf("O centroide de um segmento de reta é seu ponto médio. Assim, \\(\\bar y=(%d+%d)/2=%s\\).", y1, y2, ybar.String())
 		return generator.Problem{
 			Question:    question,
 			Answer:      ybar.String(),
@@ -1176,8 +1176,8 @@ func (g *w3CentroidCurveGen) Generate(ctx generator.GeneratorContext) generator.
 		length := scale * t.c
 		x1 := rand.Intn(9) + 1
 		y1 := rand.Intn(9) + 1
-		question := fmt.Sprintf("A straight curve runs from \\((%d,%d)\\) to \\((%d,%d)\\). Compute its arc length.", x1, y1, x1+dx, y1+dy)
-		explanation := fmt.Sprintf("The displacement is \\((%d,%d)\\), whose length is \\(\\sqrt{%d^2+%d^2}=\\sqrt{%d}=%d\\). The centroid formula divides by this length.", dx, dy, dx, dy, dx*dx+dy*dy, length)
+		question := fmt.Sprintf("Uma curva reta vai de \\((%d,%d)\\) a \\((%d,%d)\\). Calcule seu comprimento de arco.", x1, y1, x1+dx, y1+dy)
+		explanation := fmt.Sprintf("O deslocamento é \\((%d,%d)\\), cujo comprimento é \\(\\sqrt{%d^2+%d^2}=\\sqrt{%d}=%d\\). A fórmula do centroide divide por esse comprimento.", dx, dy, dx, dy, dx*dx+dy*dy, length)
 		return generator.Problem{
 			Question:    question,
 			Answer:      strconv.Itoa(length),

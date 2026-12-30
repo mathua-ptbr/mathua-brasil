@@ -79,7 +79,7 @@ func w10IntSet(s string) map[int]bool {
 
 func w10SetString(xs []int) string {
 	if len(xs) == 0 {
-		return "none"
+		return "nenhum"
 	}
 	parts := make([]string, len(xs))
 	for i, x := range xs {
@@ -186,21 +186,21 @@ func (g *w10FeedbackVertexSetGen) Generate(ctx generator.GeneratorContext) gener
 	switch o {
 	case 1:
 		return w10P(o,
-			fmt.Sprintf("A graph is a disjoint union of cycles whose lengths are %s. What is the minimum number of vertices that must be removed to make the graph acyclic?", strings.ReplaceAll(w10SetString(lengths), ",", ", ")),
+			fmt.Sprintf("Um grafo é uma união disjunta de ciclos cujos comprimentos são %s. Qual é o número mínimo de vértices que devem ser removidos para tornar o grafo acíclico?", strings.ReplaceAll(w10SetString(lengths), ",", ", ")),
 			strconv.Itoa(k),
-			fmt.Sprintf("Each cycle needs at least one removed vertex, and removing one vertex from each cycle leaves a forest. The minimum is %d.", k),
+			fmt.Sprintf("Cada ciclo precisa de pelo menos um vértice removido, e remover um vértice de cada ciclo deixa uma floresta. O mínimo é %d.", k),
 			facts)
 	case 2:
 		return w10P(o,
-			fmt.Sprintf("A graph is a disjoint union of cycles with edge list %s. A proposed feedback vertex set is %s. How many cycles remain after removing it?", w10EdgesString(edges), w10SetDisplay(proposed)),
+			fmt.Sprintf("Um grafo é uma união disjunta de ciclos com lista de arestas %s. Um conjunto de feedback de vértices proposto é %s. Quantos ciclos permanecem após removê-lo?", w10EdgesString(edges), w10SetDisplay(proposed)),
 			strconv.Itoa(remainingCycles),
-			fmt.Sprintf("Check each cycle for a removed vertex. The number of cycles that contain none of the proposed vertices is %d.", remainingCycles),
+			fmt.Sprintf("Verifique cada ciclo para um vértice removido. O número de ciclos que não contêm nenhum dos vértices propostos é %d.", remainingCycles),
 			facts)
 	default:
 		return w10P(o,
-			fmt.Sprintf("A graph is a disjoint union of cycles with lengths %s. Remove one vertex from each cycle. How many edges remain?", strings.ReplaceAll(w10SetString(lengths), ",", ", ")),
+			fmt.Sprintf("Um grafo é uma união disjunta de ciclos com comprimentos %s. Remova um vértice de cada ciclo. Quantas arestas permanecem?", strings.ReplaceAll(w10SetString(lengths), ",", ", ")),
 			strconv.Itoa(forestEdges),
-			fmt.Sprintf("A cycle of length L becomes a path with L-2 edges after one vertex is removed. The total is %d.", forestEdges),
+			fmt.Sprintf("Um ciclo de comprimento L se torna um caminho com L-2 arestas após um vértice ser removido. O total é %d.", forestEdges),
 			facts)
 	}
 }
@@ -282,9 +282,9 @@ func (g *w10EdgeCoverGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		w10I(facts, "uncovered", 0)
 		facts["proposed"] = w10EdgesString(edges)
 		return w10P(o,
-			fmt.Sprintf("A graph has %d vertices and edge list %s. No vertex is isolated. What is the minimum size of an edge cover?", n, w10EdgesString(edges)),
+			fmt.Sprintf("Um grafo tem %d vértices e lista de arestas %s. Nenhum vértice é isolado. Qual é o tamanho mínimo de uma cobertura por arestas?", n, w10EdgesString(edges)),
 			strconv.Itoa(cover),
-			fmt.Sprintf("A maximum matching has size %d. The minimum edge cover is n - matching = %d - %d = %d.", matching, n, matching, cover),
+			fmt.Sprintf("Um emparelhamento máximo tem tamanho %d. A cobertura mínima por arestas é n - emparelhamento = %d - %d = %d.", matching, n, matching, cover),
 			facts)
 	case 2:
 		shuffled := append([][2]int(nil), edges...)
@@ -323,17 +323,17 @@ func (g *w10EdgeCoverGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		facts["proposed"] = w10EdgesString(proposed)
 		w10I(facts, "uncovered", uncovered)
 		return w10P(o,
-			fmt.Sprintf("A graph has %d vertices and edge list %s. A proposed set of edges is %s. How many vertices are not covered by this proposed set?", n, w10EdgesString(edges), w10EdgesString(proposed)),
+			fmt.Sprintf("Um grafo tem %d vértices e lista de arestas %s. Um conjunto proposto de arestas é %s. Quantos vértices não são cobertos por esse conjunto proposto?", n, w10EdgesString(edges), w10EdgesString(proposed)),
 			strconv.Itoa(uncovered),
-			fmt.Sprintf("Mark the endpoints of every proposed edge. %d %s remain uncovered.", uncovered, w10VertexWord(uncovered)),
+			fmt.Sprintf("Marque as extremidades de cada aresta proposta. %d %s permanecem descobertos.", uncovered, w10VertexWord(uncovered)),
 			facts)
 	default:
 		w10I(facts, "uncovered", 0)
 		facts["proposed"] = w10EdgesString(edges)
 		return w10P(o,
-			fmt.Sprintf("A graph has %d vertices, no isolated vertices and edge list %s. Its minimum edge cover has size %d. What is the size of a maximum matching?", n, w10EdgesString(edges), cover),
+			fmt.Sprintf("Um grafo tem %d vértices, nenhum vértice isolado e lista de arestas %s. Sua cobertura mínima por arestas tem tamanho %d. Qual é o tamanho de um emparelhamento máximo?", n, w10EdgesString(edges), cover),
 			strconv.Itoa(matching),
-			fmt.Sprintf("For a graph with no isolated vertices, minimum edge cover + maximum matching = number of vertices. Thus %d - %d = %d.", n, cover, matching),
+			fmt.Sprintf("Para um grafo sem vértices isolados, cobertura mínima por arestas + emparelhamento máximo = número de vértices. Assim, %d - %d = %d.", n, cover, matching),
 			facts)
 	}
 }

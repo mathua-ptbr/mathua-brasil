@@ -41,9 +41,9 @@ func (g *cauchyGroupGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		prime := p[rand.Intn(len(p))]
 		ans := prime - 1
 		return generator.Problem{
-			Question:    fmt.Sprintf("A cyclic group has order %d. How many of its elements have order %d? (enter a number)", prime, prime),
+			Question:    fmt.Sprintf("Um grupo cíclico tem ordem %d. Quantos de seus elementos têm ordem %d? (digite um número)", prime, prime),
 			Answer:      strconv.Itoa(ans),
-			Explanation: fmt.Sprintf("A cyclic group of prime order %d has %d non-identity elements, and each has order %d.", prime, ans, prime),
+			Explanation: fmt.Sprintf("Um grupo cíclico de ordem prima %d tem %d elementos não identidade, e cada um tem ordem %d.", prime, ans, prime),
 			KPOrdinal:   o,
 			Facts:       map[string]string{"answer": strconv.Itoa(ans)},
 		}
@@ -52,9 +52,9 @@ func (g *cauchyGroupGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		ps := cauchyPrimes(n)
 		ans := len(ps)
 		return generator.Problem{
-			Question:    fmt.Sprintf("A group has order %d. Cauchy's theorem guarantees an element of prime order for each distinct prime divisor. How many such prime orders are guaranteed? (enter a number)", n),
+			Question:    fmt.Sprintf("Um grupo tem ordem %d. O teorema de Cauchy garante um elemento de ordem prima para cada divisor primo distinto. Quantas dessas ordens primas são garantidas? (digite um número)", n),
 			Answer:      strconv.Itoa(ans),
-			Explanation: fmt.Sprintf("The distinct prime divisors of %d are %v, so %d prime orders are guaranteed.", n, ps, ans),
+			Explanation: fmt.Sprintf("Os divisores primos distintos de %d são %v, então %d ordens primas são garantidas.", n, ps, ans),
 			KPOrdinal:   o,
 			Facts:       map[string]string{"answer": strconv.Itoa(ans)},
 		}
@@ -63,9 +63,9 @@ func (g *cauchyGroupGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		ps := cauchyPrimes(n)
 		ans := ps[len(ps)-1]
 		return generator.Problem{
-			Question:    fmt.Sprintf("A group has order %d. What is the largest prime order that Cauchy's theorem guarantees? (enter a number)", n),
+			Question:    fmt.Sprintf("Um grupo tem ordem %d. Qual é a maior ordem prima que o teorema de Cauchy garante? (digite um número)", n),
 			Answer:      strconv.Itoa(ans),
-			Explanation: fmt.Sprintf("The prime divisors of %d are %v, and the largest is %d.", n, ps, ans),
+			Explanation: fmt.Sprintf("Os divisores primos de %d são %v, e o maior é %d.", n, ps, ans),
 			KPOrdinal:   o,
 			Facts:       map[string]string{"answer": strconv.Itoa(ans)},
 		}

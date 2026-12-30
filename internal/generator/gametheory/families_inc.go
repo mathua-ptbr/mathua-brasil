@@ -3,7 +3,7 @@ package gametheory
 var incompleteInfoConcepts = []concept{
 	{
 		id:    "games.inc.bayesian_games",
-		label: "Bayesian games and private types",
+		label: "Jogos bayesianos e tipos privados",
 		families: [3]family{
 			{
 				kind:   "inc_bayes_prior_payoff",
@@ -17,8 +17,8 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return (p["p"]*p["a"] + (100-p["p"])*p["b"]) / 100
 				},
-				question:    "An opponent's private type is high with probability {p} percent and low otherwise. A chosen action pays {a} against the high type and {b} against the low type. Find the action's expected payoff.",
-				explanation: "The prior weights the two payoffs, giving ({p}·{a}+(100-{p})·{b})/100 = {answer}.",
+				question:    "O tipo privado de um oponente é alto com probabilidade {p} por cento e baixo caso contrário. Uma ação escolhida paga {a} contra o tipo alto e {b} contra o tipo baixo. Encontre o pagamento esperado da ação.",
+				explanation: "A priori pondera os dois pagamentos, resultando em ({p}·{a}+(100-{p})·{b})/100 = {answer}.",
 			},
 			{
 				kind:   "inc_bayes_strategy_profiles",
@@ -26,8 +26,8 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return ipow(p["a1"], p["t1"]) * ipow(p["a2"], p["t2"])
 				},
-				question:    "In a Bayesian game player 1 has {t1} possible types and {a1} actions, while player 2 has {t2} possible types and {a2} actions. A pure strategy specifies one action for every type. Find the number of pure strategy profiles.",
-				explanation: "Player 1 has {a1} to the power t1 type-contingent strategies and player 2 has {a2} to the power t2. Multiplying gives {answer} pure strategy profiles.",
+				question:    "Em um jogo bayesiano, o jogador 1 tem {t1} tipos possíveis e {a1} ações, enquanto o jogador 2 tem {t2} tipos possíveis e {a2} ações. Uma estratégia pura especifica uma ação para cada tipo. Encontre o número de perfis de estratégias puras.",
+				explanation: "O jogador 1 tem {a1} elevado a t1 estratégias contingentes ao tipo e o jogador 2 tem {a2} elevado a t2. Multiplicando, obtém-se {answer} perfis de estratégias puras.",
 			},
 			{
 				kind:   "inc_bayes_type_average",
@@ -39,14 +39,14 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["a"] + (p["b"]/2)*(p["n"]-1)
 				},
-				question:    "A player has {n} equally likely types. An action pays {a} on the first type and the payoff rises by {b} for each successive type. Find the action's ex ante expected payoff.",
-				explanation: "Averaging the arithmetic progression of {n} type payoffs gives first term {a} plus half the common difference {b} times {n}-1, which is {answer}.",
+				question:    "Um jogador tem {n} tipos igualmente prováveis. Uma ação paga {a} no primeiro tipo e o pagamento aumenta em {b} para cada tipo sucessivo. Encontre o pagamento esperado ex ante da ação.",
+				explanation: "Fazendo a média da progressão aritmética de {n} pagamentos por tipo, obtém-se o primeiro termo {a} mais metade da razão {b} vezes {n}-1, que é {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.inc.bayes_nash",
-		label: "Bayesian Nash equilibrium",
+		label: "Equilíbrio de Nash bayesiano",
 		families: [3]family{
 			{
 				kind:   "inc_bnash_threshold",
@@ -62,8 +62,8 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return 100 * (p["BY"] - p["AY"]) / ((p["AX"] - p["BX"]) + (p["BY"] - p["AY"]))
 				},
-				question:    "Action A pays {AX} against a high-type opponent and {AY} against a low-type opponent, while action B pays {BX} against the high type and {BY} against the low type. If the opponent is high with probability p percent, find the smallest integer p at which action A is at least as good as action B.",
-				explanation: "Equating expected payoffs gives p = 100·({BY}-{AY})/(({AX}-{BX})+({BY}-{AY})) = {answer} percent, the indifference threshold for a Bayesian best response.",
+				question:    "A ação A paga {AX} contra um oponente do tipo alto e {AY} contra um oponente do tipo baixo, enquanto a ação B paga {BX} contra o tipo alto e {BY} contra o tipo baixo. Se o oponente é do tipo alto com probabilidade p por cento, encontre o menor inteiro p para o qual a ação A é pelo menos tão boa quanto a ação B.",
+				explanation: "Igualando os pagamentos esperados, obtém-se p = 100·({BY}-{AY})/(({AX}-{BX})+({BY}-{AY})) = {answer} por cento, o limiar de indiferença para uma melhor resposta bayesiana.",
 			},
 			{
 				kind:   "inc_bnash_indiff_payoff",
@@ -80,8 +80,8 @@ var incompleteInfoConcepts = []concept{
 					d := (p["AX"] - p["BX"]) + (p["BY"] - p["AY"])
 					return ((p["BY"]-p["AY"])*p["AX"] + (p["AX"]-p["BX"])*p["AY"]) / d
 				},
-				question:    "Action A pays {AX} against a high-type opponent and {AY} against a low-type opponent, while action B pays {BX} against the high type and {BY} against the low type. At the belief that makes the two actions equally attractive, find their common expected payoff.",
-				explanation: "The indifference belief makes both actions yield the same expected payoff. Solving the linear indifference condition and substituting back gives {answer}.",
+				question:    "A ação A paga {AX} contra um oponente do tipo alto e {AY} contra um oponente do tipo baixo, enquanto a ação B paga {BX} contra o tipo alto e {BY} contra o tipo baixo. Na crença que torna as duas ações igualmente atrativas, encontre o pagamento esperado comum a ambas.",
+				explanation: "A crença de indiferença faz com que ambas as ações produzam o mesmo pagamento esperado. Resolvendo a condição linear de indiferença e substituindo de volta, obtém-se {answer}.",
 			},
 			{
 				kind:   "inc_bnash_exante",
@@ -95,14 +95,14 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return (p["p"]*p["u1"] + (100-p["p"])*p["u2"]) / 100
 				},
-				question:    "In a Bayesian Nash equilibrium player 1 receives {u1} when the state is high and {u2} when the state is low. The high state occurs with probability {p} percent. Find player 1's ex ante expected payoff.",
-				explanation: "The ex ante payoff averages the two equilibrium payoffs with the prior weights, giving {answer}.",
+				question:    "Em um equilíbrio de Nash bayesiano, o jogador 1 recebe {u1} quando o estado é alto e {u2} quando o estado é baixo. O estado alto ocorre com probabilidade {p} por cento. Encontre o pagamento esperado ex ante do jogador 1.",
+				explanation: "O pagamento ex ante faz a média dos dois pagamentos de equilíbrio com os pesos da priori, resultando em {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.inc.signaling_games",
-		label: "Signaling games and Spence education",
+		label: "Jogos de sinalização e educação de Spence",
 		families: [3]family{
 			{
 				kind:   "inc_sig_mimic_gain",
@@ -110,8 +110,8 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["w"] - p["c"]*p["e"]
 				},
-				question:    "In a Spence signaling game the low type gains a wage premium {w} by mimicking the high type. Mimicking requires {e} units of education at cost {c} per unit for the low type. Find the low type's net gain from mimicking.",
-				explanation: "Mimicking costs {c}·{e} and raises wages by {w}, so the net gain is {w}-{c}·{e} = {answer}. Separation requires this gain to be nonpositive.",
+				question:    "Em um jogo de sinalização de Spence, o tipo baixo ganha um prêmio salarial {w} ao imitar o tipo alto. A imitação exige {e} unidades de educação a um custo de {c} por unidade para o tipo baixo. Encontre o ganho líquido do tipo baixo ao imitar.",
+				explanation: "A imitação custa {c}·{e} e aumenta o salário em {w}, então o ganho líquido é {w}-{c}·{e} = {answer}. A separação exige que esse ganho seja não positivo.",
 			},
 			{
 				kind:   "inc_sig_separating_payoff",
@@ -119,8 +119,8 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["w"] - p["c"]*p["e"]
 				},
-				question:    "A high-type worker separates by obtaining {e} units of education that cost {c} per unit, and then receives wage {w}. Find the high type's separating payoff.",
-				explanation: "The separating payoff is the wage minus education cost, {w}-{c}·{e} = {answer}.",
+				question:    "Um trabalhador do tipo alto se separa obtendo {e} unidades de educação que custam {c} por unidade, e então recebe o salário {w}. Encontre o pagamento de separação do tipo alto.",
+				explanation: "O pagamento de separação é o salário menos o custo de educação, {w}-{c}·{e} = {answer}.",
 			},
 			{
 				kind:   "inc_sig_min_education",
@@ -132,14 +132,14 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["w"] / p["c"]
 				},
-				question:    "The low type's education cost is {c} per unit and the wage premium from separation is {w}. Find the minimum integer education level at which the low type's total education cost is at least the wage premium.",
-				explanation: "The low type is deterred from mimicking when {c} times the education level is at least {w}. The minimum integer level is {w}/{c} = {answer}.",
+				question:    "O custo de educação do tipo baixo é {c} por unidade e o prêmio salarial da separação é {w}. Encontre o nível mínimo inteiro de educação no qual o custo total de educação do tipo baixo é pelo menos o prêmio salarial.",
+				explanation: "O tipo baixo é dissuadido de imitar quando {c} vezes o nível de educação é pelo menos {w}. O nível mínimo inteiro é {w}/{c} = {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.inc.perfect_bayesian",
-		label: "Perfect Bayesian equilibrium and belief updating",
+		label: "Equilíbrio bayesiano perfeito e atualização de crenças",
 		families: [3]family{
 			{
 				kind:   "inc_pbe_posterior",
@@ -154,8 +154,8 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return 100 * p["h"] / (p["h"] + p["l"])
 				},
-				question:    "In a signaling game {h} high-type senders and {l} low-type senders choose the same observed signal. By Bayes' rule, find the posterior probability in percent that a sender who chose the signal is the high type.",
-				explanation: "The high type makes up {h} of the {h}+{l} signalers, so the posterior percentage is 100·{h}/({h}+{l}) = {answer} percent.",
+				question:    "Em um jogo de sinalização, {h} emissores do tipo alto e {l} emissores do tipo baixo escolhem o mesmo sinal observado. Pela regra de Bayes, encontre a probabilidade a posteriori, em por cento, de que um emissor que escolheu o sinal seja do tipo alto.",
+				explanation: "O tipo alto representa {h} dos {h}+{l} emissores do sinal, então a porcentagem a posteriori é 100·{h}/({h}+{l}) = {answer} por cento.",
 			},
 			{
 				kind:   "inc_pbe_belief_payoff",
@@ -169,8 +169,8 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return (p["p"]*p["a"] + (100-p["p"])*p["b"]) / 100
 				},
-				question:    "After observing a signal, a receiver believes with probability {p} percent that the sender is the high type. The receiver's chosen action pays {a} against the high type and {b} against the low type. Find the action's expected payoff under this belief.",
-				explanation: "Bayes-consistent expected payoff uses the posterior weights, giving ({p}·{a}+(100-{p})·{b})/100 = {answer}.",
+				question:    "Após observar um sinal, um receptor acredita com probabilidade {p} por cento que o emissor é do tipo alto. A ação escolhida pelo receptor paga {a} contra o tipo alto e {b} contra o tipo baixo. Encontre o pagamento esperado da ação sob essa crença.",
+				explanation: "O pagamento esperado consistente com Bayes usa os pesos a posteriori, resultando em ({p}·{a}+(100-{p})·{b})/100 = {answer}.",
 			},
 			{
 				kind:   "inc_pbe_threshold_belief",
@@ -185,14 +185,14 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return 100 * (p["B2"] - p["A2"]) / ((p["A1"] - p["B1"]) + (p["B2"] - p["A2"]))
 				},
-				question:    "Action A pays {A1} if the sender is high and {A2} if low, while action B pays {B1} if high and {B2} if low. Find the smallest integer posterior probability in percent on the high type for which action A is sequentially rational against action B.",
-				explanation: "Setting the expected payoff of A equal to that of B gives the threshold 100·({B2}-{A2})/(({A1}-{B1})+({B2}-{A2})) = {answer} percent.",
+				question:    "A ação A paga {A1} se o emissor é do tipo alto e {A2} se é do tipo baixo, enquanto a ação B paga {B1} se é do tipo alto e {B2} se é do tipo baixo. Encontre a menor probabilidade a posteriori inteira, em por cento, sobre o tipo alto para a qual a ação A é sequencialmente racional em relação à ação B.",
+				explanation: "Igualando o pagamento esperado de A ao de B, obtém-se o limiar 100·({B2}-{A2})/(({A1}-{B1})+({B2}-{A2})) = {answer} por cento.",
 			},
 		},
 	},
 	{
 		id:    "games.inc.separating_pooling",
-		label: "Separating, pooling and hybrid signaling equilibria",
+		label: "Equilíbrios de sinalização separadores, agregadores e híbridos",
 		families: [3]family{
 			{
 				kind:   "inc_sp_separating_net",
@@ -200,8 +200,8 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["wH"] - p["cH"]*p["e"] - p["wL"]
 				},
-				question:    "In a signaling game the high type earns wage {wH} by acquiring {e} units of education at cost {cH} per unit, while the low type pools at wage {wL}. Find the high type's net advantage from separating over pooling.",
-				explanation: "Separating pays {wH}-{cH}·{e}, and pooling pays {wL}. The net advantage is {answer}.",
+				question:    "Em um jogo de sinalização, o tipo alto ganha o salário {wH} ao adquirir {e} unidades de educação a um custo de {cH} por unidade, enquanto o tipo baixo se agrega ao salário {wL}. Encontre a vantagem líquida do tipo alto ao se separar em vez de se agregar.",
+				explanation: "Separar paga {wH}-{cH}·{e}, e agrupar paga {wL}. A vantagem líquida é {answer}.",
 			},
 			{
 				kind:   "inc_sp_pooling_wage",
@@ -215,8 +215,8 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return (p["p"]*p["wH"] + (100-p["p"])*p["wL"]) / 100
 				},
-				question:    "A worker is the high type with prior probability {p} percent. Under pooling, employers pay the high type's productivity {wH} and the low type's productivity {wL} on average. Find the pooling wage.",
-				explanation: "The pooling wage is the prior-weighted average of the two productivities, ({p}·{wH}+(100-{p})·{wL})/100 = {answer}.",
+				question:    "Um trabalhador é do tipo alto com probabilidade a priori de {p} por cento. Sob agrupamento, os empregadores pagam a produtividade do tipo alto {wH} e a produtividade do tipo baixo {wL} em média. Encontre o salário de agrupamento.",
+				explanation: "O salário de agrupamento é a média ponderada pelas probabilidades a priori das duas produtividades, ({p}·{wH}+(100-{p})·{wL})/100 = {answer}.",
 			},
 			{
 				kind:   "inc_sp_max_separating_edu",
@@ -228,14 +228,14 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return (p["wH"] - p["wL"]) / (2 * p["cL"])
 				},
-				question:    "High and low types are equally likely, high types produce {wH} and low types produce {wL}. The low type's education cost is {cL} per unit. Find the minimum integer education level that stops the low type from mimicking the separating wage.",
-				explanation: "The pooling wage is ({wH}+{wL})/2, so deterring mimicry needs {cL}·e at least {wH}-({wH}+{wL})/2. Solving gives e = ({wH}-{wL})/(2·{cL}) = {answer}.",
+				question:    "Os tipos alto e baixo são igualmente prováveis, os tipos altos produzem {wH} e os tipos baixos produzem {wL}. O custo de educação do tipo baixo é {cL} por unidade. Encontre o nível mínimo inteiro de educação que impede o tipo baixo de imitar o salário de separação.",
+				explanation: "O salário de agrupamento é ({wH}+{wL})/2, então para impedir a imitação é preciso que {cL}·e seja pelo menos {wH}-({wH}+{wL})/2. Resolvendo, obtém-se e = ({wH}-{wL})/(2·{cL}) = {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.inc.cheap_talk",
-		label: "Cheap talk and Crawford-Sobel partitions",
+		label: "Conversa fiada e partições de Crawford-Sobel",
 		families: [3]family{
 			{
 				kind:   "inc_ct_partitions",
@@ -247,8 +247,8 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return choose(p["m"]-1, p["k"]-1)
 				},
-				question:    "A cheap-talk sender partitions {m} ordered states into {k} nonempty contiguous intervals. Find the number of distinct partitions that can serve as a message rule.",
-				explanation: "A partition into {k} nonempty intervals is fixed by choosing {k}-1 of the {m}-1 gaps between states, so the count is {answer}.",
+				question:    "Um emissor de conversa fiada particiona {m} estados ordenados em {k} intervalos contíguos não vazios. Encontre o número de partições distintas que podem servir como regra de mensagem.",
+				explanation: "Uma partição em {k} intervalos não vazios é determinada pela escolha de {k}-1 dos {m}-1 espaços entre estados, então a contagem é {answer}.",
 			},
 			{
 				kind:   "inc_ct_babbling_payoff",
@@ -262,8 +262,8 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return (p["p"]*p["a"] + (100-p["p"])*p["b"]) / 100
 				},
-				question:    "Under babbling tautology the receiver ignores the sender's message and fixes one action. That action pays {a} in state 1 and {b} in state 2, and state 1 occurs with probability {p} percent. Find the receiver's expected payoff.",
-				explanation: "With no information transmission the receiver's payoff is the prior average ({p}·{a}+(100-{p})·{b})/100 = {answer}.",
+				question:    "Sob a tautologia do balbucio, o receptor ignora a mensagem do emissor e fixa uma ação. Essa ação paga {a} no estado 1 e {b} no estado 2, e o estado 1 ocorre com probabilidade de {p} por cento. Encontre o pagamento esperado do receptor.",
+				explanation: "Sem transmissão de informação, o pagamento do receptor é a média a priori ({p}·{a}+(100-{p})·{b})/100 = {answer}.",
 			},
 			{
 				kind:   "inc_ct_value_info",
@@ -276,14 +276,14 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return (p["u1"]+p["u2"])/2 - p["b"]
 				},
-				question:    "A two-state cheap-talk game has equally likely states. Full information lets the receiver earn {u1} in state 1 and {u2} in state 2, while a babbling equilibrium yields {b} in either state. Find the value of full information over babbling.",
-				explanation: "Full information is worth the average of the two state payoffs, ({u1}+{u2})/2. Subtracting the babbling payoff {b} gives {answer}.",
+				question:    "Um jogo de conversa fiada com dois estados tem estados igualmente prováveis. A informação completa permite ao receptor ganhar {u1} no estado 1 e {u2} no estado 2, enquanto um equilíbrio de balbucio rende {b} em qualquer estado. Encontre o valor da informação completa em relação ao balbucio.",
+				explanation: "A informação completa vale a média dos dois pagamentos de estado, ({u1}+{u2})/2. Subtraindo o pagamento de balbucio {b}, obtém-se {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.inc.screening_selection",
-		label: "Screening menus and adverse selection",
+		label: "Menus de triagem e seleção adversa",
 		families: [3]family{
 			{
 				kind:   "inc_screen_expected_value",
@@ -297,8 +297,8 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return (p["p"]*p["vH"] + (100-p["p"])*p["vL"]) / 100
 				},
-				question:    "In a market with adverse selection, a fraction {p} percent of units are high quality worth {vH} each and the rest are low quality worth {vL} each. Find the expected value of a randomly chosen unit.",
-				explanation: "Buyers value the random unit at the prior-weighted average ({p}·{vH}+(100-{p})·{vL})/100 = {answer}.",
+				question:    "Em um mercado com seleção adversa, uma fração de {p} por cento das unidades é de alta qualidade, valendo {vH} cada, e o restante é de baixa qualidade, valendo {vL} cada. Encontre o valor esperado de uma unidade escolhida aleatoriamente.",
+				explanation: "Os compradores avaliam a unidade aleatória pela média ponderada pelas probabilidades a priori ({p}·{vH}+(100-{p})·{vL})/100 = {answer}.",
 			},
 			{
 				kind:   "inc_screen_surplus",
@@ -310,8 +310,8 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["v"] - p["p"]
 				},
-				question:    "A screening menu offers a bundle that a buyer values at {v} for price {p}. Find the buyer's surplus from accepting this bundle.",
-				explanation: "Surplus is value minus price, {v}-{p} = {answer}.",
+				question:    "Um menu de triagem oferece um pacote que um comprador avalia em {v} por um preço {p}. Encontre o excedente do comprador ao aceitar esse pacote.",
+				explanation: "O excedente é o valor menos o preço, {v}-{p} = {answer}.",
 			},
 			{
 				kind:   "inc_screen_min_high_fraction",
@@ -324,14 +324,14 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return 100 * (p["T"] - p["vL"]) / (p["vH"] - p["vL"])
 				},
-				question:    "High-quality units are worth {vH} and low-quality units are worth {vL}. A buyer requires expected value at least {T}. Find the minimum integer percentage of high-quality units needed.",
-				explanation: "Expected value is p·{vH}+(1-p)·{vL} with p a fraction. Solving for the threshold percentage gives 100·({T}-{vL})/({vH}-{vL}) = {answer} percent.",
+				question:    "Unidades de alta qualidade valem {vH} e unidades de baixa qualidade valem {vL}. Um comprador exige valor esperado de pelo menos {T}. Encontre a porcentagem inteira mínima de unidades de alta qualidade necessária.",
+				explanation: "O valor esperado é p·{vH}+(1-p)·{vL}, com p uma fração. Resolvendo para a porcentagem limite, obtém-se 100·({T}-{vL})/({vH}-{vL}) = {answer} por cento.",
 			},
 		},
 	},
 	{
 		id:    "games.inc.moral_hazard",
-		label: "Moral hazard and hidden-action contracts",
+		label: "Risco moral e contratos de ação oculta",
 		families: [3]family{
 			{
 				kind:   "inc_mh_min_bonus",
@@ -345,8 +345,8 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return 100 * (p["cH"] - p["cL"]) / (p["pH"] - p["pL"])
 				},
-				question:    "An agent succeeds with probability {pL} percent under low effort and {pH} percent under high effort. Effort costs are {cL} for low effort and {cH} for high effort. A bonus is paid only on success. Find the minimum integer bonus that makes high effort incentive compatible.",
-				explanation: "Incentive compatibility requires ({pH}-{pL})·bonus/100 to be at least {cH}-{cL}. Solving gives bonus = {answer}.",
+				question:    "Um agente tem sucesso com probabilidade de {pL} por cento sob esforço baixo e {pH} por cento sob esforço alto. Os custos de esforço são {cL} para esforço baixo e {cH} para esforço alto. Um bônus é pago apenas em caso de sucesso. Encontre o bônus inteiro mínimo que torna o esforço alto compatível com os incentivos.",
+				explanation: "A compatibilidade de incentivos exige que ({pH}-{pL})·bônus/100 seja pelo menos {cH}-{cL}. Resolvendo, obtém-se bônus = {answer}.",
 			},
 			{
 				kind:   "inc_mh_principal_profit",
@@ -359,8 +359,8 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["p"] * (p["V"] - p["b"]) / 100
 				},
-				question:    "A project pays {V} on success and succeeds with probability {p} percent. The principal pays the agent a bonus {b} only on success and pays nothing on failure. Find the principal's expected profit.",
-				explanation: "On success the principal keeps {V}-{b}, and success occurs with probability {p} percent. Expected profit is {answer}.",
+				question:    "Um projeto paga {V} em caso de sucesso e tem sucesso com probabilidade de {p} por cento. O principal paga ao agente um bônus {b} apenas em caso de sucesso e não paga nada em caso de fracasso. Encontre o lucro esperado do principal.",
+				explanation: "Em caso de sucesso, o principal fica com {V}-{b}, e o sucesso ocorre com probabilidade de {p} por cento. O lucro esperado é {answer}.",
 			},
 			{
 				kind:   "inc_mh_agent_rent",
@@ -376,14 +376,14 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["p"]*p["B"]/100 - p["cH"]
 				},
-				question:    "Under a bonus contract the agent succeeds with probability {p} percent and receives bonus {B} only on success. High effort costs the agent {cH}. Find the agent's expected utility from accepting the contract and exerting high effort.",
-				explanation: "Expected bonus is {p} percent of {B}, which equals {p}·{B}/100. Subtracting the effort cost {cH} gives the expected utility {answer}.",
+				question:    "Sob um contrato de bônus, o agente tem sucesso com probabilidade de {p} por cento e recebe o bônus {B} apenas em caso de sucesso. O esforço alto custa ao agente {cH}. Encontre a utilidade esperada do agente ao aceitar o contrato e exercer esforço alto.",
+				explanation: "O bônus esperado é {p} por cento de {B}, o que equivale a {p}·{B}/100. Subtraindo o custo de esforço {cH}, obtém-se a utilidade esperada {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.inc.global_games",
-		label: "Global games and equilibrium selection",
+		label: "Jogos globais e seleção de equilíbrio",
 		families: [3]family{
 			{
 				kind:   "inc_gg_attack_threshold",
@@ -391,8 +391,8 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["c"] + p["o"] + 1
 				},
-				question:    "In a coordination game with state theta, attacking pays theta minus {c} while staying out pays {o}. Find the smallest integer state theta at which attacking is strictly better than staying out.",
-				explanation: "Attacking is strictly better when theta-{c} exceeds {o}, so theta must exceed {c}+{o}. The smallest integer state satisfying this is {answer}.",
+				question:    "Em um jogo de coordenação com estado theta, atacar paga theta menos {c}, enquanto ficar de fora paga {o}. Encontre o menor estado inteiro theta no qual atacar é estritamente melhor do que ficar de fora.",
+				explanation: "Atacar é estritamente melhor quando theta-{c} excede {o}, então theta deve exceder {c}+{o}. O menor estado inteiro que satisfaz isso é {answer}.",
 			},
 			{
 				kind:   "inc_gg_posterior_mean",
@@ -404,8 +404,8 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return (p["a"] + p["b"]) / 2
 				},
-				question:    "In a global game a player's posterior belief about the fundamental state is uniform on the interval from {a} to {b}. Find the posterior mean.",
-				explanation: "The mean of a uniform distribution on an interval is its midpoint, ({a}+{b})/2 = {answer}.",
+				question:    "Em um jogo global, a crença a posteriori de um jogador sobre o estado fundamental é uniforme no intervalo de {a} a {b}. Encontre a média a posteriori.",
+				explanation: "A média de uma distribuição uniforme em um intervalo é seu ponto médio, ({a}+{b})/2 = {answer}.",
 			},
 			{
 				kind:   "inc_gg_signal_mean",
@@ -419,14 +419,14 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return (p["p"]*p["s"] + (100-p["p"])*p["mu"]) / 100
 				},
-				question:    "A player's posterior belief about the fundamental is a weighted average of a private signal {s} and a prior mean {mu}, with weight {p} percent on the signal. Find the posterior mean.",
-				explanation: "The posterior mean is {p} percent of {s} plus the remaining weight on {mu}, which equals {answer}.",
+				question:    "A crença a posteriori de um jogador sobre o fundamental é uma média ponderada de um sinal privado {s} e uma média a priori {mu}, com peso de {p} por cento no sinal. Encontre a média a posteriori.",
+				explanation: "A média a posteriori é {p} por cento de {s} mais o peso restante sobre {mu}, o que é igual a {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.inc.reputation_incomplete",
-		label: "Reputation building under incomplete information",
+		label: "Construção de reputação sob informação incompleta",
 		families: [3]family{
 			{
 				kind:   "inc_rep_survival_count",
@@ -442,8 +442,8 @@ var incompleteInfoConcepts = []concept{
 					}
 					return p["C"] * p["q"] * p["q"] * p["q"] / 1000000
 				},
-				question:    "A firm has a tough reputation in {C} independent chains. Each period preserves that reputation with probability {q} percent, independently across periods. Find the expected number of chains that still have the reputation after {n} periods.",
-				explanation: "Each chain survives {n} periods with probability ({q}/100) to the power n. Multiplying by {C} chains gives {answer} expected survivors.",
+				question:    "Uma empresa tem reputação de durona em {C} cadeias independentes. Cada período preserva essa reputação com probabilidade de {q} por cento, de forma independente entre os períodos. Encontre o número esperado de cadeias que ainda têm a reputação após {n} períodos.",
+				explanation: "Cada cadeia sobrevive {n} períodos com probabilidade ({q}/100) elevada a n. Multiplicando por {C} cadeias, obtém-se {answer} sobreviventes esperados.",
 			},
 			{
 				kind:   "inc_rep_mimic_gain",
@@ -455,8 +455,8 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["k"] * (p["d"] - p["e"])
 				},
-				question:    "A normal-type incumbent mimics a tough type for {k} early periods. Each mimicry period earns deterrence payoff {d} instead of entry payoff {e}. Find the total gain from mimicking over those periods.",
-				explanation: "Each of the {k} periods gains {d}-{e}, so the total gain is {k}·({d}-{e}) = {answer}.",
+				question:    "Um incumbente do tipo normal imita um tipo durão por {k} períodos iniciais. Cada período de imitação rende pagamento de dissuasão {d} em vez do pagamento de entrada {e}. Encontre o ganho total da imitação ao longo desses períodos.",
+				explanation: "Cada um dos {k} períodos ganha {d}-{e}, então o ganho total é {k}·({d}-{e}) = {answer}.",
 			},
 			{
 				kind:   "inc_rep_value",
@@ -469,8 +469,8 @@ var incompleteInfoConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["q"]*p["B"]/100 - p["C"]
 				},
-				question:    "Building a reputation costs an incumbent {C} and produces a deterrence benefit {B} with probability {q} percent. Find the expected net value of investing in reputation.",
-				explanation: "Expected benefit is {q} percent of {B}. Subtracting the cost {C} gives the net value {answer}.",
+				question:    "Construir uma reputação custa {C} a um incumbente e produz um benefício de dissuasão {B} com probabilidade de {q} por cento. Encontre o valor líquido esperado de investir em reputação.",
+				explanation: "O benefício esperado é {q} por cento de {B}. Subtraindo o custo {C}, obtém-se o valor líquido {answer}.",
 			},
 		},
 	},

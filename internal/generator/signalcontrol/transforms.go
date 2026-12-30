@@ -14,18 +14,18 @@ func genCTFTKP1(cid string, kp int) generator.Problem {
 	amp := limit(1, 30)
 	decay := limit(1, 15)
 	ans := fmt2(float64(2*amp) / float64(decay))
-	q := fmt.Sprintf("A continuous-time signal is $x(t) = %d e^{-%d|t|}$. Find the value of its Fourier transform $X(\\omega) = \\int_{-\\infty}^{\\infty}x(t)e^{-j\\omega t}\\,dt$ at $\\omega = 0$ rounded to 2 decimal places.", amp, decay)
-	ex := fmt.Sprintf("At zero frequency the transform is the total area: $X(0) = 2\\int_0^{\\infty} %d e^{-%d t}\\,dt = \\frac{2 \\times %d}{%d} = %s$.", amp, decay, amp, decay, ans)
-	return mkProblem(cid, "ctft_exp_dc", kp, q, ans, ex, meta("signal*time", "amplitude*time", "angular frequency transform with e^{-j omega t}", "(t, x(t); omega, X(omega))", "absolutely integrable two-sided exponential", "increasing decay narrows the spectrum and lowers the DC value"), map[string]string{"amp": strconv.Itoa(amp), "decay": strconv.Itoa(decay)})
+	q := fmt.Sprintf("Um sinal de tempo contínuo é $x(t) = %d e^{-%d|t|}$. Encontre o valor de sua transformada de Fourier $X(\\omega) = \\int_{-\\infty}^{\\infty}x(t)e^{-j\\omega t}\\,dt$ em $\\omega = 0$ arredondado para 2 casas decimais.", amp, decay)
+	ex := fmt.Sprintf("Na frequência zero a transformada é a área total: $X(0) = 2\\int_0^{\\infty} %d e^{-%d t}\\,dt = \\frac{2 \\times %d}{%d} = %s$.", amp, decay, amp, decay, ans)
+	return mkProblem(cid, "ctft_exp_dc", kp, q, ans, ex, meta("sinal*tempo", "amplitude*tempo", "transformada em frequência angular com e^{-j ômega t}", "(t, x(t); ômega, X(ômega))", "exponencial bilateral absolutamente integrável", "um decaimento maior estreita o espectro e diminui o valor DC"), map[string]string{"amp": strconv.Itoa(amp), "decay": strconv.Itoa(decay)})
 }
 
 func genCTFTKP2(cid string, kp int) generator.Problem {
 	amp := limit(1, 40)
 	scale := limit(1, 12)
 	ans := fmt2(float64(amp) / float64(scale))
-	q := fmt.Sprintf("A continuous-time signal is $x(t) = %d\\,\\mathrm{sinc}(%d t)$ where $\\mathrm{sinc}(u) = \\sin(\\pi u)/(\\pi u)$. Using the duality property, find $X(0)$, the Fourier transform at zero frequency, rounded to 2 decimal places.", amp, scale)
-	ex := fmt.Sprintf("The rectangular transform of the scaled sinc has height $\\frac{%d}{%d}$ at zero frequency because $\\int_{-\\infty}^{\\infty}\\mathrm{sinc}(a t)\\,dt = 1/a$. Thus $X(0) = %s$.", amp, scale, ans)
-	return mkProblem(cid, "ctft_sinc_dc", kp, q, ans, ex, meta("signal*time", "amplitude*time", "normalized sinc convention sin(pi u)/(pi u)", "(t, x(t); f, X(f))", "bandlimited sinc pulse with finite area", "larger scale compresses the time pulse and raises its area"), map[string]string{"amp": strconv.Itoa(amp), "scale": strconv.Itoa(scale)})
+	q := fmt.Sprintf("Um sinal de tempo contínuo é $x(t) = %d\\,\\mathrm{sinc}(%d t)$ onde $\\mathrm{sinc}(u) = \\sin(\\pi u)/(\\pi u)$. Usando a propriedade da dualidade, encontre $X(0)$, a transformada de Fourier na frequência zero, arredondada para 2 casas decimais.", amp, scale)
+	ex := fmt.Sprintf("A transformada retangular do sinc escalonado tem altura $\\frac{%d}{%d}$ na frequência zero porque $\\int_{-\\infty}^{\\infty}\\mathrm{sinc}(a t)\\,dt = 1/a$. Assim $X(0) = %s$.", amp, scale, ans)
+	return mkProblem(cid, "ctft_sinc_dc", kp, q, ans, ex, meta("sinal*tempo", "amplitude*tempo", "convenção de sinc normalizada sin(pi u)/(pi u)", "(t, x(t); f, X(f))", "pulso sinc de banda limitada com área finita", "uma escala maior comprime o pulso no tempo e aumenta sua área"), map[string]string{"amp": strconv.Itoa(amp), "scale": strconv.Itoa(scale)})
 }
 
 func genCTFTKP3(cid string, kp int) generator.Problem {
@@ -34,9 +34,9 @@ func genCTFTKP3(cid string, kp int) generator.Problem {
 	w := limit(1, 15)
 	val := float64(amp*w) / math.Sqrt(float64(decay*decay+w*w))
 	ans := fmt2(val)
-	q := fmt.Sprintf("A causal signal is $x(t) = %d e^{-%d t}u(t)$. Using the derivative property of the continuous-time Fourier transform, find the magnitude of the transform of $dx/dt$ at angular frequency $\\omega = %d$ rounded to 2 decimal places.", amp, decay, w)
-	ex := fmt.Sprintf("Since $X(\\omega) = \\frac{%d}{%d + j\\omega}$, differentiating multiplies by $j\\omega$. Its magnitude is $\\frac{%d \\times %d}{\\sqrt{%d^2 + %d^2}} = %s$.", amp, decay, amp, w, decay, w, ans)
-	return mkProblem(cid, "ctft_derivative_mag", kp, q, ans, ex, meta("signal/time", "amplitude*angular frequency", "derivative multiplies the transform by j omega", "(t, x(t); omega, X(omega))", "causal differentiable exponential with zero value at t = 0", "omega = 0 makes the differentiated transform vanish"), map[string]string{"amp": strconv.Itoa(amp), "decay": strconv.Itoa(decay), "w": strconv.Itoa(w)})
+	q := fmt.Sprintf("Um sinal causal é $x(t) = %d e^{-%d t}u(t)$. Usando a propriedade da derivada da transformada de Fourier de tempo contínuo, encontre o módulo da transformada de $dx/dt$ na frequência angular $\\omega = %d$ arredondado para 2 casas decimais.", amp, decay, w)
+	ex := fmt.Sprintf("Como $X(\\omega) = \\frac{%d}{%d + j\\omega}$, derivar multiplica por $j\\omega$. Seu módulo é $\\frac{%d \\times %d}{\\sqrt{%d^2 + %d^2}} = %s$.", amp, decay, amp, w, decay, w, ans)
+	return mkProblem(cid, "ctft_derivative_mag", kp, q, ans, ex, meta("sinal/tempo", "amplitude*frequência angular", "a derivada multiplica a transformada por j ômega", "(t, x(t); ômega, X(ômega))", "exponencial causal diferenciável com valor zero em t = 0", "ômega = 0 faz a transformada da derivada se anular"), map[string]string{"amp": strconv.Itoa(amp), "decay": strconv.Itoa(decay), "w": strconv.Itoa(w)})
 }
 
 // 12. sigctrl.tr.dtft
@@ -45,9 +45,9 @@ func genDTFTKP1(cid string, kp int) generator.Problem {
 	amp := limit(-10, 25)
 	length := limit(2, 30)
 	ans := amp * length
-	q := fmt.Sprintf("A finite discrete-time sequence of length $%d$ equals $%d$ for $0 \\le n \\le %d$ and zero elsewhere. Find its discrete-time Fourier transform $X(e^{j\\Omega})$ at $\\Omega = 0$.", length, amp, length-1)
-	ex := fmt.Sprintf("At $\\Omega = 0$ each exponential factor equals one, so $X(e^{j0}) = \\sum_{n=0}^{%d}%d = %d \\times %d = %d$.", length-1, amp, amp, length, ans)
-	return mkProblem(cid, "dtft_dc_sum", kp, q, strconv.Itoa(ans), ex, meta("signal units", "amplitude", "DTFT evaluated on the unit circle z = e^{j Omega}", "(n, x[n]; Omega, X(e^{j Omega}))", "finite rectangular sequence with 2pi-periodic spectrum", "the DC value is the sum of all samples"), map[string]string{"amp": strconv.Itoa(amp), "len": strconv.Itoa(length)})
+	q := fmt.Sprintf("Uma sequência discreta no tempo de comprimento $%d$ é igual a $%d$ para $0 \\le n \\le %d$ e zero caso contrário. Encontre sua transformada de Fourier de tempo discreto $X(e^{j\\Omega})$ em $\\Omega = 0$.", length, amp, length-1)
+	ex := fmt.Sprintf("Em $\\Omega = 0$ cada fator exponencial é igual a um, então $X(e^{j0}) = \\sum_{n=0}^{%d}%d = %d \\times %d = %d$.", length-1, amp, amp, length, ans)
+	return mkProblem(cid, "dtft_dc_sum", kp, q, strconv.Itoa(ans), ex, meta("unidades de sinal", "amplitude", "DTFT avaliada na circunferência unitária z = e^{j ômega}", "(n, x[n]; ômega, X(e^{j ômega}))", "sequência retangular finita com espectro 2pi-periódico", "o valor DC é a soma de todas as amostras"), map[string]string{"amp": strconv.Itoa(amp), "len": strconv.Itoa(length)})
 }
 
 func genDTFTKP2(cid string, kp int) generator.Problem {
@@ -56,9 +56,9 @@ func genDTFTKP2(cid string, kp int) generator.Problem {
 	r := float64(rnum) / 10.0
 	rStr := fmtClean(r)
 	ans := fmt2(float64(amp) / (1.0 + r))
-	q := fmt.Sprintf("A causal sequence is $x[n] = %d r^n u[n]$ with $r = %s$. Find the real value of its discrete-time Fourier transform at $\\Omega = \\pi$ rounded to 2 decimal places.", amp, rStr)
-	ex := fmt.Sprintf("At $\\Omega = \\pi$ the factor $e^{-j\\pi n}$ equals $(-1)^n$, so the sum is the alternating geometric series $\\frac{%d}{1 + %s} = %s$.", amp, rStr, ans)
-	return mkProblem(cid, "dtft_geo_pi", kp, q, ans, ex, meta("signal units", "amplitude", "DTFT at Omega = pi alternates sample signs", "(n, x[n]; Omega, X(e^{j Omega}))", "causal geometric sequence with 0 < r < 1", "r = 0 leaves the single sample amp at n = 0"), map[string]string{"amp": strconv.Itoa(amp), "r": rStr})
+	q := fmt.Sprintf("Uma sequência causal é $x[n] = %d r^n u[n]$ com $r = %s$. Encontre o valor real de sua transformada de Fourier de tempo discreto em $\\Omega = \\pi$ arredondado para 2 casas decimais.", amp, rStr)
+	ex := fmt.Sprintf("Em $\\Omega = \\pi$ o fator $e^{-j\\pi n}$ é igual a $(-1)^n$, então a soma é a série geométrica alternada $\\frac{%d}{1 + %s} = %s$.", amp, rStr, ans)
+	return mkProblem(cid, "dtft_geo_pi", kp, q, ans, ex, meta("unidades de sinal", "amplitude", "DTFT em ômega = pi alterna os sinais das amostras", "(n, x[n]; ômega, X(e^{j ômega}))", "sequência geométrica causal com 0 < r < 1", "r = 0 deixa a única amostra de amplitude em n = 0"), map[string]string{"amp": strconv.Itoa(amp), "r": rStr})
 }
 
 func genDTFTKP3(cid string, kp int) generator.Problem {
@@ -66,9 +66,9 @@ func genDTFTKP3(cid string, kp int) generator.Problem {
 	b := limit(1, 20)
 	val := math.Sqrt(float64(amp*amp + b*b))
 	ans := fmt2(val)
-	q := fmt.Sprintf("A finite sequence is $x[n] = %d\\delta[n-1] + %d\\delta[n-2]$. Using the $2\\pi$ periodicity of the discrete-time Fourier transform, find $|X(e^{j\\Omega})|$ at $\\Omega = 5\\pi/2$ rounded to 2 decimal places.", amp, b)
-	ex := fmt.Sprintf("Periodicity replaces $5\\pi/2$ by $\\pi/2$. Then $X = %d e^{-j\\pi/2} + %d e^{-j\\pi} = -%d - j%d$, whose magnitude is $\\sqrt{%d^2 + %d^2} = %s$.", amp, b, b, amp, amp, b, ans)
-	return mkProblem(cid, "dtft_period_eval", kp, q, ans, ex, meta("signal units", "amplitude", "DTFT is periodic with period 2pi in Omega", "(n, x[n]; Omega, X(e^{j Omega}))", "two-sample finite sequence", "reducing Omega modulo 2pi leaves the DTFT unchanged"), map[string]string{"amp": strconv.Itoa(amp), "b": strconv.Itoa(b)})
+	q := fmt.Sprintf("Uma sequência finita é $x[n] = %d\\delta[n-1] + %d\\delta[n-2]$. Usando a periodicidade $2\\pi$ da transformada de Fourier de tempo discreto, encontre $|X(e^{j\\Omega})|$ em $\\Omega = 5\\pi/2$ arredondado para 2 casas decimais.", amp, b)
+	ex := fmt.Sprintf("A periodicidade substitui $5\\pi/2$ por $\\pi/2$. Então $X = %d e^{-j\\pi/2} + %d e^{-j\\pi} = -%d - j%d$, cujo módulo é $\\sqrt{%d^2 + %d^2} = %s$.", amp, b, b, amp, amp, b, ans)
+	return mkProblem(cid, "dtft_period_eval", kp, q, ans, ex, meta("unidades de sinal", "amplitude", "A DTFT é periódica com período 2pi em ômega", "(n, x[n]; ômega, X(e^{j ômega}))", "sequência finita de duas amostras", "reduzir Ômega módulo 2pi deixa a DTFT inalterada"), map[string]string{"amp": strconv.Itoa(amp), "b": strconv.Itoa(b)})
 }
 
 // 13. sigctrl.tr.dft
@@ -78,9 +78,9 @@ func genDFTKP1(cid string, kp int) generator.Problem {
 	amp := limit(1, 20)
 	slope := limit(0, 5)
 	sum := n*amp + slope*n*(n-1)/2
-	q := fmt.Sprintf("An $%d$-point sequence is $x[n] = %d + %d n$ for $0 \\le n \\le %d$. Find the zero-frequency discrete Fourier transform coefficient $X[0]$.", n, amp, slope, n-1)
-	ex := fmt.Sprintf("At $k = 0$ every twiddle factor is one, so $X[0] = \\sum_{n=0}^{%d}(%d + %d n) = %d \\times %d + %d \\times \\frac{%d \\times %d}{2} = %d$.", n-1, amp, slope, n, amp, slope, n, n-1, sum)
-	return mkProblem(cid, "dft_dc_bin", kp, q, strconv.Itoa(sum), ex, meta("sample units", "amplitude*length", "DFT uses e^{-2pi i k n/N} with k = 0 summing samples", "(n, x[n]; k, X[k])", "finite N-point sequence with linear ramp samples", "a constant sequence puts all energy in the DC bin"), map[string]string{"N": strconv.Itoa(n), "amp": strconv.Itoa(amp), "slope": strconv.Itoa(slope)})
+	q := fmt.Sprintf("Uma sequência de $%d$ pontos é $x[n] = %d + %d n$ para $0 \\le n \\le %d$. Encontre o coeficiente de frequência zero da transformada discreta de Fourier $X[0]$.", n, amp, slope, n-1)
+	ex := fmt.Sprintf("Em $k = 0$ todo fator de rotação é um, então $X[0] = \\sum_{n=0}^{%d}(%d + %d n) = %d \\times %d + %d \\times \\frac{%d \\times %d}{2} = %d$.", n-1, amp, slope, n, amp, slope, n, n-1, sum)
+	return mkProblem(cid, "dft_dc_bin", kp, q, strconv.Itoa(sum), ex, meta("unidades de amostra", "amplitude*comprimento", "a DFT usa e^{-2pi i k n/N} com k = 0 somando as amostras", "(n, x[n]; k, X[k])", "sequência finita de N pontos com amostras em rampa linear", "uma sequência constante concentra toda a energia no bin DC"), map[string]string{"N": strconv.Itoa(n), "amp": strconv.Itoa(amp), "slope": strconv.Itoa(slope)})
 }
 
 func genDFTKP2(cid string, kp int) generator.Problem {
@@ -88,9 +88,9 @@ func genDFTKP2(cid string, kp int) generator.Problem {
 	b := limit(1, 20)
 	val := math.Sqrt(float64(amp*amp + b*b))
 	ans := fmt2(val)
-	q := fmt.Sprintf("A four-point sequence is $x[0] = %d$, $x[1] = %d$ and $x[2] = x[3] = 0$. Find the magnitude $|X[1]|$ of its discrete Fourier transform rounded to 2 decimal places.", amp, b)
-	ex := fmt.Sprintf("For $N = 4$ and $k = 1$, $X[1] = %d - j%d$, so $|X[1]| = \\sqrt{%d^2 + %d^2} = %s$.", amp, b, amp, b, ans)
-	return mkProblem(cid, "dft_two_tap_mag", kp, q, ans, ex, meta("sample units", "amplitude", "DFT bins use roots of unity of order four", "(n, x[n]; k, X[k])", "four-point sequence with two nonzero samples", "a single impulse has unit magnitude in every bin"), map[string]string{"amp": strconv.Itoa(amp), "b": strconv.Itoa(b)})
+	q := fmt.Sprintf("Uma sequência de quatro pontos é $x[0] = %d$, $x[1] = %d$ e $x[2] = x[3] = 0$. Encontre o módulo $|X[1]|$ de sua transformada discreta de Fourier arredondado para 2 casas decimais.", amp, b)
+	ex := fmt.Sprintf("Para $N = 4$ e $k = 1$, $X[1] = %d - j%d$, então $|X[1]| = \\sqrt{%d^2 + %d^2} = %s$.", amp, b, amp, b, ans)
+	return mkProblem(cid, "dft_two_tap_mag", kp, q, ans, ex, meta("unidades de amostra", "amplitude", "os bins da DFT usam raízes da unidade de ordem quatro", "(n, x[n]; k, X[k])", "sequência de quatro pontos com duas amostras não nulas", "um único impulso tem módulo unitário em todos os bins"), map[string]string{"amp": strconv.Itoa(amp), "b": strconv.Itoa(b)})
 }
 
 func genDFTKP3(cid string, kp int) generator.Problem {
@@ -99,9 +99,9 @@ func genDFTKP3(cid string, kp int) generator.Problem {
 	c := limit(-10, 15)
 	d := limit(-10, 15)
 	ans := a*c + b*d
-	q := fmt.Sprintf("Two length-two sequences are $x[0] = %d$, $x[1] = %d$ and $h[0] = %d$, $h[1] = %d$. They are convolved circularly with DFT length $N = 2$. Find the circular convolution sample $y[0]$.", a, b, c, d)
-	ex := fmt.Sprintf("For $N = 2$, $y[0] = x[0]h[0] + x[1]h[(0-1)\\bmod 2] = x[0]h[0] + x[1]h[1] = (%d)(%d) + (%d)(%d) = %d$.", a, c, b, d, ans)
-	return mkProblem(cid, "dft_circular_pair", kp, q, strconv.Itoa(ans), ex, meta("output units", "output amplitude", "circular convolution wraps high-index terms modulo N", "(n, y[n])", "length-two circular convolution over two bins", "zero-padding to length three restores the linear convolution"), map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "d": strconv.Itoa(d)})
+	q := fmt.Sprintf("Duas sequências de comprimento dois são $x[0] = %d$, $x[1] = %d$ e $h[0] = %d$, $h[1] = %d$. Elas são convoluídas circularmente com comprimento de DFT $N = 2$. Encontre a amostra da convolução circular $y[0]$.", a, b, c, d)
+	ex := fmt.Sprintf("Para $N = 2$, $y[0] = x[0]h[0] + x[1]h[(0-1)\\bmod 2] = x[0]h[0] + x[1]h[1] = (%d)(%d) + (%d)(%d) = %d$.", a, c, b, d, ans)
+	return mkProblem(cid, "dft_circular_pair", kp, q, strconv.Itoa(ans), ex, meta("unidades de saída", "amplitude de saída", "a convolução circular envolve os termos de índice alto módulo N", "(n, y[n])", "convolução circular de comprimento dois sobre dois bins", "preencher com zeros até o comprimento três restaura a convolução linear"), map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "d": strconv.Itoa(d)})
 }
 
 // 14. sigctrl.tr.fft
@@ -111,9 +111,9 @@ func genFFTKP1(cid string, kp int) generator.Problem {
 	batch := limit(1, 40)
 	n := 1 << m
 	total := batch * m * (n / 2)
-	q := fmt.Sprintf("A radix-2 Cooley-Tukey FFT computes one length-$2^%d$ transform using $%d$ butterflies per stage across all stages. If %d independent transforms are processed, find the total number of radix-2 butterflies.", m, n/2, batch)
-	ex := fmt.Sprintf("A length-$2^%d$ transform has $%d$ stages with $%d$ butterflies each, giving %d per transform and $%d \\times %d = %d$ in total.", m, m, n/2, m*(n/2), batch, m*(n/2), total)
-	return mkProblem(cid, "fft_butterflies", kp, q, strconv.Itoa(total), ex, meta("butterflies", "operation count", "one butterfly pairs two inputs with a twiddle factor", "(m, operation count)", "power-of-two length with radix-2 decimation", "m = 1 has a single butterfly per transform"), map[string]string{"m": strconv.Itoa(m), "batch": strconv.Itoa(batch)})
+	q := fmt.Sprintf("Uma FFT radix-2 de Cooley-Tukey calcula uma transformada de comprimento $2^%d$ usando $%d$ borboletas por estágio em todos os estágios. Se %d transformadas independentes são processadas, encontre o número total de borboletas radix-2.", m, n/2, batch)
+	ex := fmt.Sprintf("Uma transformada de comprimento $2^%d$ tem $%d$ estágios com $%d$ borboletas cada, dando %d por transformada e $%d \\times %d = %d$ no total.", m, m, n/2, m*(n/2), batch, m*(n/2), total)
+	return mkProblem(cid, "fft_butterflies", kp, q, strconv.Itoa(total), ex, meta("butterflies", "contagem de operações", "uma borboleta emparelha duas entradas com um fator de rotação", "(m, contagem de operações)", "comprimento potência de dois com decimação radix-2", "m = 1 tem uma única borboleta por transformada"), map[string]string{"m": strconv.Itoa(m), "batch": strconv.Itoa(batch)})
 }
 
 func genFFTKP2(cid string, kp int) generator.Problem {
@@ -123,9 +123,9 @@ func genFFTKP2(cid string, kp int) generator.Problem {
 	direct := n * n
 	fft := (n / 2) * m
 	savings := batch * (direct - fft)
-	q := fmt.Sprintf("For a length-$2^%d$ transform, direct DFT evaluation costs $N^2$ complex multiplications and radix-2 FFT costs $(N/2)\\log_2 N$. For %d transforms, find the total number of complex multiplications saved by using FFT instead of direct DFT.", m, batch)
-	ex := fmt.Sprintf("Here $N = %d$. Direct cost per transform is $%d^2 = %d$ and FFT cost is $\\frac{%d}{2} \\times %d = %d$. The saving per transform is $%d$, and over %d transforms the total saving is $%d$.", n, n, direct, n, m, fft, direct-fft, batch, savings)
-	return mkProblem(cid, "fft_mult_savings", kp, q, strconv.Itoa(savings), ex, meta("multiplications", "operation count", "complex multiplication count comparison", "(m, operation count)", "power-of-two length with radix-2 cost model", "m = 2 gives equal or small saving while larger m increases the ratio"), map[string]string{"m": strconv.Itoa(m), "batch": strconv.Itoa(batch)})
+	q := fmt.Sprintf("Para uma transformada de comprimento $2^%d$, a avaliação direta da DFT custa $N^2$ multiplicações complexas e a FFT radix-2 custa $(N/2)\\log_2 N$. Para %d transformadas, encontre o número total de multiplicações complexas economizadas ao usar a FFT em vez da DFT direta.", m, batch)
+	ex := fmt.Sprintf("Aqui $N = %d$. O custo direto por transformada é $%d^2 = %d$ e o custo da FFT é $\\frac{%d}{2} \\times %d = %d$. A economia por transformada é $%d$, e ao longo de %d transformadas a economia total é $%d$.", n, n, direct, n, m, fft, direct-fft, batch, savings)
+	return mkProblem(cid, "fft_mult_savings", kp, q, strconv.Itoa(savings), ex, meta("multiplications", "contagem de operações", "comparação da contagem de multiplicações complexas", "(m, contagem de operações)", "comprimento potência de dois com modelo de custo radix-2", "m = 2 dá economia igual ou pequena enquanto m maior aumenta a razão"), map[string]string{"m": strconv.Itoa(m), "batch": strconv.Itoa(batch)})
 }
 
 func genFFTKP3(cid string, kp int) generator.Problem {
@@ -133,9 +133,9 @@ func genFFTKP3(cid string, kp int) generator.Problem {
 	batch := limit(1, 40)
 	n := 1 << m
 	total := batch * n * m
-	q := fmt.Sprintf("A radix-2 Cooley-Tukey FFT of length $2^%d$ performs $N\\log_2 N$ complex additions in total because each of the $N/2$ butterflies per stage needs two additions. For %d transforms, find the total number of complex additions.", m, batch)
-	ex := fmt.Sprintf("With $N = %d$ and $\\log_2 N = %d$, one transform uses $%d \\times %d = %d$ complex additions. For %d transforms the total is $%d$.", n, m, n, m, n*m, batch, total)
-	return mkProblem(cid, "fft_additions", kp, q, strconv.Itoa(total), ex, meta("additions", "operation count", "each radix-2 butterfly uses two complex additions", "(m, operation count)", "power-of-two length with radix-2 decomposition", "m = 1 has two additions per transform"), map[string]string{"m": strconv.Itoa(m), "batch": strconv.Itoa(batch)})
+	q := fmt.Sprintf("Uma FFT radix-2 de Cooley-Tukey de comprimento $2^%d$ realiza $N\\log_2 N$ adições complexas no total porque cada uma das $N/2$ borboletas por estágio precisa de duas adições. Para %d transformadas, encontre o número total de adições complexas.", m, batch)
+	ex := fmt.Sprintf("Com $N = %d$ e $\\log_2 N = %d$, uma transformada usa $%d \\times %d = %d$ adições complexas. Para %d transformadas o total é $%d$.", n, m, n, m, n*m, batch, total)
+	return mkProblem(cid, "fft_additions", kp, q, strconv.Itoa(total), ex, meta("additions", "contagem de operações", "cada borboleta radix-2 usa duas adições complexas", "(m, contagem de operações)", "comprimento potência de dois com decomposição radix-2", "m = 1 tem duas adições por transformada"), map[string]string{"m": strconv.Itoa(m), "batch": strconv.Itoa(batch)})
 }
 
 // 15. sigctrl.tr.parseval_energy
@@ -146,9 +146,9 @@ func genParsevalKP1(cid string, kp int) generator.Problem {
 	amp := limit(1, 30)
 	val := float64(bins*amp*amp) / float64(n)
 	ans := fmt2(val)
-	q := fmt.Sprintf("An $%d$-point discrete Fourier transform has magnitude $|X[k]| = %d$ in exactly %d bins and zero in all other bins. Using Parseval's relation, find the time-domain energy $\\sum_n |x[n]|^2$ rounded to 2 decimal places.", n, amp, bins)
-	ex := fmt.Sprintf("Parseval's relation gives $\\sum_n |x[n]|^2 = \\frac{1}{%d}\\sum_k |X[k]|^2 = \\frac{%d \\times %d^2}{%d} = %s$.", n, bins, amp, n, ans)
-	return mkProblem(cid, "parseval_dft_bins", kp, q, ans, ex, meta("energy", "sample^2", "energy is invariant up to the 1/N DFT normalization", "(n, x[n]; k, X[k])", "finite N-point sequence with specified DFT magnitudes", "a single unit bin spreads energy 1/N across time samples"), map[string]string{"N": strconv.Itoa(n), "bins": strconv.Itoa(bins), "amp": strconv.Itoa(amp)})
+	q := fmt.Sprintf("Uma transformada discreta de Fourier de $%d$ pontos tem magnitude $|X[k]| = %d$ em exatamente %d bins e zero em todos os outros bins. Usando a relação de Parseval, encontre a energia no domínio do tempo $\\sum_n |x[n]|^2$ arredondada para 2 casas decimais.", n, amp, bins)
+	ex := fmt.Sprintf("A relação de Parseval dá $\\sum_n |x[n]|^2 = \\frac{1}{%d}\\sum_k |X[k]|^2 = \\frac{%d \\times %d^2}{%d} = %s$.", n, bins, amp, n, ans)
+	return mkProblem(cid, "parseval_dft_bins", kp, q, ans, ex, meta("energy", "amostra^2", "a energia é invariante a menos da normalização 1/N da DFT", "(n, x[n]; k, X[k])", "sequência finita de N pontos com magnitudes de DFT especificadas", "um único bin unitário espalha a energia 1/N pelas amostras no tempo"), map[string]string{"N": strconv.Itoa(n), "bins": strconv.Itoa(bins), "amp": strconv.Itoa(amp)})
 }
 
 func genParsevalKP2(cid string, kp int) generator.Problem {
@@ -156,9 +156,9 @@ func genParsevalKP2(cid string, kp int) generator.Problem {
 	decay := limit(1, 15)
 	val := float64(amp*amp) / float64(decay)
 	ans := fmt2(val)
-	q := fmt.Sprintf("A continuous-time signal is $x(t) = %d e^{-%d|t|}$. Find its total energy $\\int_{-\\infty}^{\\infty}|x(t)|^2\\,dt$ rounded to 2 decimal places; by Plancherel's theorem this equals the scaled energy of its Fourier transform.", amp, decay)
-	ex := fmt.Sprintf("Integrating the squared signal over both tails gives $E = 2\\int_0^{\\infty} %d^2 e^{-%d t}\\,dt = \\frac{%d^2}{%d} = %s$.", amp, 2*decay, amp, decay, ans)
-	return mkProblem(cid, "parseval_two_sided_exp", kp, q, ans, ex, meta("energy", "amplitude^2*time", "Plancherel relates time energy to frequency energy", "(t, x(t))", "two-sided absolutely integrable exponential", "larger decay concentrates energy near the origin"), map[string]string{"amp": strconv.Itoa(amp), "decay": strconv.Itoa(decay)})
+	q := fmt.Sprintf("Um sinal de tempo contínuo é $x(t) = %d e^{-%d|t|}$. Encontre sua energia total $\\int_{-\\infty}^{\\infty}|x(t)|^2\\,dt$ arredondada para 2 casas decimais; pelo teorema de Plancherel isso é igual à energia escalonada de sua transformada de Fourier.", amp, decay)
+	ex := fmt.Sprintf("Integrando o sinal ao quadrado em ambas as caudas obtém-se $E = 2\\int_0^{\\infty} %d^2 e^{-%d t}\\,dt = \\frac{%d^2}{%d} = %s$.", amp, 2*decay, amp, decay, ans)
+	return mkProblem(cid, "parseval_two_sided_exp", kp, q, ans, ex, meta("energy", "amplitude^2*tempo", "Plancherel relaciona a energia no tempo com a energia na frequência", "(t, x(t))", "exponencial bilateral absolutamente integrável", "decaimento maior concentra a energia perto da origem"), map[string]string{"amp": strconv.Itoa(amp), "decay": strconv.Itoa(decay)})
 }
 
 func genParsevalKP3(cid string, kp int) generator.Problem {
@@ -166,9 +166,9 @@ func genParsevalKP3(cid string, kp int) generator.Problem {
 	b := limit(1, 25)
 	val := float64(amp*amp+b*b) / 2.0
 	ans := fmt2(val)
-	q := fmt.Sprintf("A periodic discrete-time signal is $x[n] = %d\\cos(\\Omega n) + %d\\sin(\\Omega n)$ with $0 < \\Omega < \\pi$. Find its average power $\\lim_{N\\to\\infty}\\frac{1}{N}\\sum_{n=0}^{N-1}|x[n]|^2$ rounded to 2 decimal places.", amp, b)
-	ex := fmt.Sprintf("Cosine and sine at the same frequency are orthogonal with mean square $1/2$, so the average power is $\\frac{%d^2}{2} + \\frac{%d^2}{2} = %s$.", amp, b, ans)
-	return mkProblem(cid, "parseval_quadrature_power", kp, q, ans, ex, meta("power", "amplitude^2", "mean square power equals Parseval sum of squared spectral amplitudes", "(n, x[n])", "periodic trigonometric signal with distinct quadrature phase", "one term vanishing halves the power contribution"), map[string]string{"amp": strconv.Itoa(amp), "b": strconv.Itoa(b)})
+	q := fmt.Sprintf("Um sinal periódico de tempo discreto é $x[n] = %d\\cos(\\Omega n) + %d\\sin(\\Omega n)$ com $0 < \\Omega < \\pi$. Encontre sua potência média $\\lim_{N\\to\\infty}\\frac{1}{N}\\sum_{n=0}^{N-1}|x[n]|^2$ arredondada para 2 casas decimais.", amp, b)
+	ex := fmt.Sprintf("Cosseno e seno na mesma frequência são ortogonais com valor quadrático médio $1/2$, então a potência média é $\\frac{%d^2}{2} + \\frac{%d^2}{2} = %s$.", amp, b, ans)
+	return mkProblem(cid, "parseval_quadrature_power", kp, q, ans, ex, meta("power", "amplitude^2", "a potência quadrática média é igual à soma de Parseval das amplitudes espectrais ao quadrado", "(n, x[n])", "sinal trigonométrico periódico com fase em quadratura distinta", "um termo que se anula reduz pela metade a contribuição de potência"), map[string]string{"amp": strconv.Itoa(amp), "b": strconv.Itoa(b)})
 }
 
 // 16. sigctrl.tr.laplace_roc
@@ -178,9 +178,9 @@ func genLaplaceROCKP1(cid string, kp int) generator.Problem {
 	decay := limit(1, 10)
 	s0 := limit(0, 20)
 	ans := fmt2(float64(amp) / float64(s0+decay))
-	q := fmt.Sprintf("A causal signal is $x(t) = %d e^{-%d t}u(t)$, whose bilateral Laplace transform has region of convergence $\\mathrm{Re}(s) > -%d$. Find the transform value $X(s)$ at $s = %d$ rounded to 2 decimal places.", amp, decay, decay, s0)
-	ex := fmt.Sprintf("On the region of convergence $X(s) = \\frac{%d}{s + %d}$. At $s = %d$ this gives $\\frac{%d}{%d + %d} = %s$.", amp, decay, s0, amp, s0, decay, ans)
-	return mkProblem(cid, "laplace_eval_real", kp, q, ans, ex, meta("signal*time", "amplitude*time", "bilateral Laplace transform with Re(s) in the ROC", "(t, x(t); s, X(s))", "causal exponential with Re(s) > -decay", "approaching the ROC boundary makes the transform grow without bound"), map[string]string{"amp": strconv.Itoa(amp), "decay": strconv.Itoa(decay), "s0": strconv.Itoa(s0)})
+	q := fmt.Sprintf("Um sinal causal é $x(t) = %d e^{-%d t}u(t)$, cuja transformada de Laplace bilateral tem região de convergência $\\mathrm{Re}(s) > -%d$. Encontre o valor da transformada $X(s)$ em $s = %d$ arredondado para 2 casas decimais.", amp, decay, decay, s0)
+	ex := fmt.Sprintf("Na região de convergência $X(s) = \\frac{%d}{s + %d}$. Em $s = %d$ isso dá $\\frac{%d}{%d + %d} = %s$.", amp, decay, s0, amp, s0, decay, ans)
+	return mkProblem(cid, "laplace_eval_real", kp, q, ans, ex, meta("sinal*tempo", "amplitude*tempo", "transformada de Laplace bilateral com Re(s) na ROC", "(t, x(t); s, X(s))", "exponencial causal com Re(s) > -decaimento", "aproximar-se da fronteira da ROC faz a transformada crescer sem limite"), map[string]string{"amp": strconv.Itoa(amp), "decay": strconv.Itoa(decay), "s0": strconv.Itoa(s0)})
 }
 
 func genLaplaceROCKP2(cid string, kp int) generator.Problem {
@@ -189,9 +189,9 @@ func genLaplaceROCKP2(cid string, kp int) generator.Problem {
 	a := limit(1, 15)
 	b := limit(1, 15)
 	ans := a + b
-	q := fmt.Sprintf("A two-sided signal is $x(t) = %d e^{-%d t}u(t) + %d e^{%d t}u(-t)$. Find the width of its strip of convergence in the complex $s$ plane.", ampA, a, ampB, b)
-	ex := fmt.Sprintf("The right-sided term converges for $\\mathrm{Re}(s) > -%d$ and the left-sided term converges for $\\mathrm{Re}(s) < %d$. The strip has width $%d - (-%d) = %d$.", a, b, b, a, ans)
-	return mkProblem(cid, "laplace_roc_width", kp, q, strconv.Itoa(ans), ex, meta("frequency", "decay rate", "left term sets upper boundary and right term sets lower boundary", "(t, x(t); s, X(s))", "two-sided exponential with a nonempty strip of convergence", "one tail removed makes the ROC a half-plane instead of a strip"), map[string]string{"ampA": strconv.Itoa(ampA), "ampB": strconv.Itoa(ampB), "a": strconv.Itoa(a), "b": strconv.Itoa(b)})
+	q := fmt.Sprintf("Um sinal bilateral é $x(t) = %d e^{-%d t}u(t) + %d e^{%d t}u(-t)$. Encontre a largura de sua faixa de convergência no plano complexo $s$.", ampA, a, ampB, b)
+	ex := fmt.Sprintf("O termo à direita converge para $\\mathrm{Re}(s) > -%d$ e o termo à esquerda converge para $\\mathrm{Re}(s) < %d$. A faixa tem largura $%d - (-%d) = %d$.", a, b, b, a, ans)
+	return mkProblem(cid, "laplace_roc_width", kp, q, strconv.Itoa(ans), ex, meta("frequency", "taxa de decaimento", "o termo da esquerda define o limite superior e o termo da direita define o limite inferior", "(t, x(t); s, X(s))", "exponencial bilateral com faixa de convergência não vazia", "remover uma cauda torna a ROC um semiplano em vez de uma faixa"), map[string]string{"ampA": strconv.Itoa(ampA), "ampB": strconv.Itoa(ampB), "a": strconv.Itoa(a), "b": strconv.Itoa(b)})
 }
 
 func genLaplaceROCKP3(cid string, kp int) generator.Problem {
@@ -199,9 +199,9 @@ func genLaplaceROCKP3(cid string, kp int) generator.Problem {
 	decay := limit(1, 10)
 	s0 := limit(0, 15)
 	ans := fmt2(float64(amp) / float64((s0+decay)*(s0+decay)))
-	q := fmt.Sprintf("A signal is $x(t) = %d e^{-%d t}u(t)$. Using the Laplace multiplication-by-$t$ property, find the transform of $t x(t)$ at $s = %d$ rounded to 2 decimal places.", amp, decay, s0)
-	ex := fmt.Sprintf("Since $\\mathcal{L}\\{x(t)\\} = \\frac{%d}{s + %d}$ with ROC $\\mathrm{Re}(s) > -%d$, multiplying by $t$ gives $-dX/ds = \\frac{%d}{(s + %d)^2}$. At $s = %d$ the value is $%s$.", amp, decay, decay, amp, decay, s0, ans)
-	return mkProblem(cid, "laplace_t_mul", kp, q, ans, ex, meta("signal*time", "amplitude*time^2", "multiplication by t differentiates and negates the transform", "(t, x(t); s, X(s))", "causal exponential in its region of convergence", "multiplication by t raises the pole order by one"), map[string]string{"amp": strconv.Itoa(amp), "decay": strconv.Itoa(decay), "s0": strconv.Itoa(s0)})
+	q := fmt.Sprintf("Um sinal é $x(t) = %d e^{-%d t}u(t)$. Usando a propriedade de multiplicação por $t$ da transformada de Laplace, encontre a transformada de $t x(t)$ em $s = %d$ arredondada para 2 casas decimais.", amp, decay, s0)
+	ex := fmt.Sprintf("Como $\\mathcal{L}\\{x(t)\\} = \\frac{%d}{s + %d}$ com ROC $\\mathrm{Re}(s) > -%d$, multiplicar por $t$ dá $-dX/ds = \\frac{%d}{(s + %d)^2}$. Em $s = %d$ o valor é $%s$.", amp, decay, decay, amp, decay, s0, ans)
+	return mkProblem(cid, "laplace_t_mul", kp, q, ans, ex, meta("sinal*tempo", "amplitude*tempo^2", "multiplicação por t diferencia e nega a transformada", "(t, x(t); s, X(s))", "exponencial causal em sua região de convergência", "multiplicação por t eleva a ordem do polo em um"), map[string]string{"amp": strconv.Itoa(amp), "decay": strconv.Itoa(decay), "s0": strconv.Itoa(s0)})
 }
 
 // 17. sigctrl.tr.z_transform
@@ -213,9 +213,9 @@ func genZTransformKP1(cid string, kp int) generator.Problem {
 	rStr := fmtClean(r)
 	z0 := limit(2, 15)
 	ans := fmt2(float64(amp) * float64(z0) / (float64(z0) - r))
-	q := fmt.Sprintf("A causal sequence is $x[n] = %d r^n u[n]$ with $r = %s$, so its Z-transform converges for $|z| > %s$. Find $X(z)$ at $z = %d$ rounded to 2 decimal places.", amp, rStr, rStr, z0)
-	ex := fmt.Sprintf("The transform is $X(z) = \\frac{%d}{1 - %s z^{-1}}$ on $|z| > %s$. At $z = %d$ this equals $\\frac{%d \\times %d}{%d - %s} = %s$.", amp, rStr, rStr, z0, amp, z0, z0, rStr, ans)
-	return mkProblem(cid, "z_eval_real", kp, q, ans, ex, meta("sample units", "amplitude", "Z-transform sums x[n] z^{-n} on its ROC", "(n, x[n]; z, X(z))", "causal geometric sequence with 0 < r < 1", "evaluation outside the ROC ignores the stated convergence region"), map[string]string{"amp": strconv.Itoa(amp), "r": rStr, "z0": strconv.Itoa(z0)})
+	q := fmt.Sprintf("Uma sequência causal é $x[n] = %d r^n u[n]$ com $r = %s$, então sua transformada Z converge para $|z| > %s$. Encontre $X(z)$ em $z = %d$ arredondado para 2 casas decimais.", amp, rStr, rStr, z0)
+	ex := fmt.Sprintf("A transformada é $X(z) = \\frac{%d}{1 - %s z^{-1}}$ em $|z| > %s$. Em $z = %d$ isso é igual a $\\frac{%d \\times %d}{%d - %s} = %s$.", amp, rStr, rStr, z0, amp, z0, z0, rStr, ans)
+	return mkProblem(cid, "z_eval_real", kp, q, ans, ex, meta("unidades de amostra", "amplitude", "a transformada Z soma x[n] z^{-n} em sua ROC", "(n, x[n]; z, X(z))", "sequência geométrica causal com 0 < r < 1", "a avaliação fora da ROC ignora a região de convergência declarada"), map[string]string{"amp": strconv.Itoa(amp), "r": rStr, "z0": strconv.Itoa(z0)})
 }
 
 func genZTransformKP2(cid string, kp int) generator.Problem {
@@ -224,9 +224,9 @@ func genZTransformKP2(cid string, kp int) generator.Problem {
 	z0 := limit(2, 8)
 	val := float64(amp) * (1.0 - math.Pow(float64(z0), -float64(n))) / (1.0 - 1.0/float64(z0))
 	ans := fmt2(val)
-	q := fmt.Sprintf("A finite sequence of length $%d$ equals $%d$ for $0 \\le n \\le %d$ and zero elsewhere. Find its Z-transform value at $z = %d$ rounded to 2 decimal places.", n, amp, n-1, z0)
-	ex := fmt.Sprintf("The finite geometric sum gives $X(z) = %d\\frac{1 - z^{-%d}}{1 - z^{-1}}$. At $z = %d$ this is $%s$.", amp, n, z0, ans)
-	return mkProblem(cid, "z_finite_eval", kp, q, ans, ex, meta("sample units", "amplitude", "finite sum has no convergence restriction except z = 0", "(n, x[n]; z, X(z))", "finite rectangular sequence of length N", "as N grows with |z| > 1 the value approaches amp z/(z-1)"), map[string]string{"amp": strconv.Itoa(amp), "len": strconv.Itoa(n), "z0": strconv.Itoa(z0)})
+	q := fmt.Sprintf("Uma sequência finita de comprimento $%d$ é igual a $%d$ para $0 \\le n \\le %d$ e zero fora disso. Encontre o valor de sua transformada Z em $z = %d$ arredondado para 2 casas decimais.", n, amp, n-1, z0)
+	ex := fmt.Sprintf("A soma geométrica finita dá $X(z) = %d\\frac{1 - z^{-%d}}{1 - z^{-1}}$. Em $z = %d$ isso é $%s$.", amp, n, z0, ans)
+	return mkProblem(cid, "z_finite_eval", kp, q, ans, ex, meta("unidades de amostra", "amplitude", "a soma finita não tem restrição de convergência exceto z = 0", "(n, x[n]; z, X(z))", "sequência retangular finita de comprimento N", "à medida que N cresce com |z| > 1 o valor se aproxima de amp z/(z-1)"), map[string]string{"amp": strconv.Itoa(amp), "len": strconv.Itoa(n), "z0": strconv.Itoa(z0)})
 }
 
 func genZTransformKP3(cid string, kp int) generator.Problem {
@@ -235,9 +235,9 @@ func genZTransformKP3(cid string, kp int) generator.Problem {
 	z0 := limit(2, 10)
 	val := float64(amp)/float64(z0) + float64(b)/float64(z0*z0)
 	ans := fmt2(val)
-	q := fmt.Sprintf("A finite sequence is $x[n] = %d\\delta[n-1] + (%d)\\delta[n-2]$. Using the time-shift property of the Z-transform, find $X(z)$ at $z = %d$ rounded to 2 decimal places.", amp, b, z0)
-	ex := fmt.Sprintf("The delay property gives $X(z) = %d z^{-1} + (%d)z^{-2}$. At $z = %d$ this is $\\frac{%d}{%d} + \\frac{%d}{%d^2} = %s$.", amp, b, z0, amp, z0, b, z0, ans)
-	return mkProblem(cid, "z_delay_eval", kp, q, ans, ex, meta("sample units", "amplitude", "a delay of one sample multiplies the transform by z^{-1}", "(n, x[n]; z, X(z))", "finite sequence supported on positive delays", "at z = 1 the transform reduces to the sum of coefficients"), map[string]string{"amp": strconv.Itoa(amp), "b": strconv.Itoa(b), "z0": strconv.Itoa(z0)})
+	q := fmt.Sprintf("Uma sequência finita é $x[n] = %d\\delta[n-1] + (%d)\\delta[n-2]$. Usando a propriedade de deslocamento temporal da transformada Z, encontre $X(z)$ em $z = %d$ arredondado para 2 casas decimais.", amp, b, z0)
+	ex := fmt.Sprintf("A propriedade de atraso dá $X(z) = %d z^{-1} + (%d)z^{-2}$. Em $z = %d$ isso é $\\frac{%d}{%d} + \\frac{%d}{%d^2} = %s$.", amp, b, z0, amp, z0, b, z0, ans)
+	return mkProblem(cid, "z_delay_eval", kp, q, ans, ex, meta("unidades de amostra", "amplitude", "um atraso de uma amostra multiplica a transformada por z^{-1}", "(n, x[n]; z, X(z))", "sequência finita com suporte em atrasos positivos", "em z = 1 a transformada se reduz à soma dos coeficientes"), map[string]string{"amp": strconv.Itoa(amp), "b": strconv.Itoa(b), "z0": strconv.Itoa(z0)})
 }
 
 // 18. sigctrl.tr.inverse_z
@@ -248,9 +248,9 @@ func genInverseZKP1(cid string, kp int) generator.Problem {
 	q := p + limit(1, 4)
 	n := limit(1, 5)
 	ans := amp * (ipowInt(q, n) - ipowInt(p, n)) / (q - p)
-	qstr := fmt.Sprintf("A causal sequence has Z-transform $X(z) = \\frac{%d z}{(z - %d)(z - %d)}$ with region of convergence $|z| > %d$. Find the sequence value $x[%d]$.", amp, p, q, q, n)
-	ex := fmt.Sprintf("Partial fractions give $X(z) = \\frac{%d}{%d - %d}\\left(\\frac{z}{z - %d} - \\frac{z}{z - %d}\\right)$ for $|z| > %d$. Inverting each causal pole yields $x[%d] = \\frac{%d}{%d - %d}(%d^{%d} - %d^{%d}) = %d$.", amp, q, p, q, p, q, n, amp, q, p, q, n, p, n, ans)
-	return mkProblem(cid, "iz_two_causal_poles", kp, qstr, strconv.Itoa(ans), ex, meta("sample units", "amplitude", "causal ROC outside the outer pole gives right-sided exponentials", "(n, x[n]; z, X(z))", "rational transform with two simple real poles", "equal poles require the repeated-pole form with n factor"), map[string]string{"amp": strconv.Itoa(amp), "p": strconv.Itoa(p), "q": strconv.Itoa(q), "N": strconv.Itoa(n)})
+	qstr := fmt.Sprintf("Uma sequência causal tem transformada Z $X(z) = \\frac{%d z}{(z - %d)(z - %d)}$ com região de convergência $|z| > %d$. Encontre o valor da sequência $x[%d]$.", amp, p, q, q, n)
+	ex := fmt.Sprintf("Frações parciais dão $X(z) = \\frac{%d}{%d - %d}\\left(\\frac{z}{z - %d} - \\frac{z}{z - %d}\\right)$ para $|z| > %d$. Invertendo cada polo causal obtém-se $x[%d] = \\frac{%d}{%d - %d}(%d^{%d} - %d^{%d}) = %d$.", amp, q, p, q, p, q, n, amp, q, p, q, n, p, n, ans)
+	return mkProblem(cid, "iz_two_causal_poles", kp, qstr, strconv.Itoa(ans), ex, meta("unidades de amostra", "amplitude", "ROC causal fora do polo externo dá exponenciais à direita", "(n, x[n]; z, X(z))", "transformada racional com dois polos reais simples", "polos iguais exigem a forma de polo repetido com fator n"), map[string]string{"amp": strconv.Itoa(amp), "p": strconv.Itoa(p), "q": strconv.Itoa(q), "N": strconv.Itoa(n)})
 }
 
 func genInverseZKP2(cid string, kp int) generator.Problem {
@@ -261,9 +261,9 @@ func genInverseZKP2(cid string, kp int) generator.Problem {
 	n := limit(1, 8)
 	val := float64(amp) * float64(n) * math.Pow(r, float64(n-1))
 	ans := fmt2(val)
-	q := fmt.Sprintf("A causal sequence has Z-transform $X(z) = \\frac{%d z}{(z - %s)^2}$ with region of convergence $|z| > %s$. Find the sequence value $x[%d]$ rounded to 2 decimal places.", amp, rStr, rStr, n)
-	ex := fmt.Sprintf("A repeated causal pole pair gives $x[n] = %d n (%s)^{n-1}$ for $n \\ge 1$. At $n = %d$ this is $%d \\times %d \\times (%s)^{%d} = %s$.", amp, rStr, n, amp, n, rStr, n-1, ans)
-	return mkProblem(cid, "iz_repeated_pole", kp, q, ans, ex, meta("sample units", "amplitude", "repeated pole contributes a linear factor in n", "(n, x[n]; z, X(z))", "causal double pole inside the unit circle", "n = 0 recovers the leading coefficient amp"), map[string]string{"amp": strconv.Itoa(amp), "r": rStr, "N": strconv.Itoa(n)})
+	q := fmt.Sprintf("Uma sequência causal tem transformada Z $X(z) = \\frac{%d z}{(z - %s)^2}$ com região de convergência $|z| > %s$. Encontre o valor da sequência $x[%d]$ arredondado para 2 casas decimais.", amp, rStr, rStr, n)
+	ex := fmt.Sprintf("Um par de polos causais repetidos dá $x[n] = %d n (%s)^{n-1}$ para $n \\ge 1$. Em $n = %d$ isso é $%d \\times %d \\times (%s)^{%d} = %s$.", amp, rStr, n, amp, n, rStr, n-1, ans)
+	return mkProblem(cid, "iz_repeated_pole", kp, q, ans, ex, meta("unidades de amostra", "amplitude", "polo repetido contribui com um fator linear em n", "(n, x[n]; z, X(z))", "polo duplo causal dentro do círculo unitário", "n = 0 recupera o coeficiente principal amp"), map[string]string{"amp": strconv.Itoa(amp), "r": rStr, "N": strconv.Itoa(n)})
 }
 
 func genInverseZKP3(cid string, kp int) generator.Problem {
@@ -272,9 +272,9 @@ func genInverseZKP3(cid string, kp int) generator.Problem {
 	q := p + limit(1, 4)
 	n := limit(2, 6)
 	ans := amp * (ipowInt(p, n-1) - ipowInt(q, n-1)) / (p - q)
-	qstr := fmt.Sprintf("A causal sequence has Z-transform $X(z) = \\frac{%d}{(z - %d)(z - %d)}$ with region of convergence $|z| > %d$. Using residues or partial fractions, find $x[%d]$.", amp, p, q, q, n)
-	ex := fmt.Sprintf("The coefficient is the sum of residues of $X(z)z^{%d}$: $x[%d] = \\frac{%d}{%d - %d}(%d^{%d} - %d^{%d}) = %d$.", n-1, n, amp, p, q, p, n-1, q, n-1, ans)
-	return mkProblem(cid, "iz_residue_coeff", kp, qstr, strconv.Itoa(ans), ex, meta("sample units", "amplitude", "residue sum over poles inside the causal ROC contour", "(n, x[n]; z, X(z))", "rational transform with zero at infinity and two simple poles", "a three-pole transform needs residues at each enclosed pole"), map[string]string{"amp": strconv.Itoa(amp), "p": strconv.Itoa(p), "q": strconv.Itoa(q), "N": strconv.Itoa(n)})
+	qstr := fmt.Sprintf("Uma sequência causal tem transformada Z $X(z) = \\frac{%d}{(z - %d)(z - %d)}$ com região de convergência $|z| > %d$. Usando resíduos ou frações parciais, encontre $x[%d]$.", amp, p, q, q, n)
+	ex := fmt.Sprintf("O coeficiente é a soma dos resíduos de $X(z)z^{%d}$: $x[%d] = \\frac{%d}{%d - %d}(%d^{%d} - %d^{%d}) = %d$.", n-1, n, amp, p, q, p, n-1, q, n-1, ans)
+	return mkProblem(cid, "iz_residue_coeff", kp, qstr, strconv.Itoa(ans), ex, meta("unidades de amostra", "amplitude", "soma de resíduos sobre os polos dentro do contorno da ROC causal", "(n, x[n]; z, X(z))", "transformada racional com zero no infinito e dois polos simples", "uma transformada com três polos precisa de resíduos em cada polo envolvido"), map[string]string{"amp": strconv.Itoa(amp), "p": strconv.Itoa(p), "q": strconv.Itoa(q), "N": strconv.Itoa(n)})
 }
 
 // 19. sigctrl.tr.poles_zeros
@@ -285,9 +285,9 @@ func genPolesZerosKP1(cid string, kp int) generator.Problem {
 	w := limit(1, 15)
 	val := float64(gain) / math.Sqrt(float64(pole*pole+w*w))
 	ans := fmt2(val)
-	q := fmt.Sprintf("A first-order low-pass system has transfer function $H(s) = \\frac{%d}{s + %d}$. Find the geometric magnitude $|H(j\\omega)|$ at $\\omega = %d$ rounded to 2 decimal places.", gain, pole, w)
-	ex := fmt.Sprintf("The magnitude is the gain divided by the distance from $j\\omega$ to the pole at $s = -%d$: $|H(j%d)| = \\frac{%d}{\\sqrt{%d^2 + %d^2}} = %s$.", pole, w, gain, pole, w, ans)
-	return mkProblem(cid, "pz_first_order_mag", kp, q, ans, ex, meta("gain", "output/input", "magnitude is gain over geometric pole distance", "(omega, H(j omega))", "stable first-order pole in the left half-plane", "low frequency approaches the DC gain gain/pole"), map[string]string{"gain": strconv.Itoa(gain), "pole": strconv.Itoa(pole), "w": strconv.Itoa(w)})
+	q := fmt.Sprintf("Um sistema passa-baixas de primeira ordem tem função de transferência $H(s) = \\frac{%d}{s + %d}$. Encontre a magnitude geométrica $|H(j\\omega)|$ em $\\omega = %d$ arredondada para 2 casas decimais.", gain, pole, w)
+	ex := fmt.Sprintf("A magnitude é o ganho dividido pela distância de $j\\omega$ ao polo em $s = -%d$: $|H(j%d)| = \\frac{%d}{\\sqrt{%d^2 + %d^2}} = %s$.", pole, w, gain, pole, w, ans)
+	return mkProblem(cid, "pz_first_order_mag", kp, q, ans, ex, meta("gain", "saída/entrada", "a magnitude é o ganho sobre a distância geométrica ao polo", "(ômega, H(j ômega))", "polo estável de primeira ordem no semiplano esquerdo", "baixa frequência se aproxima do ganho DC gain/pole"), map[string]string{"gain": strconv.Itoa(gain), "pole": strconv.Itoa(pole), "w": strconv.Itoa(w)})
 }
 
 func genPolesZerosKP2(cid string, kp int) generator.Problem {
@@ -297,9 +297,9 @@ func genPolesZerosKP2(cid string, kp int) generator.Problem {
 	w := limit(1, 12)
 	val := float64(gain) * math.Sqrt(float64(zero*zero+w*w)) / math.Sqrt(float64(pole*pole+w*w))
 	ans := fmt2(val)
-	q := fmt.Sprintf("A lead network has transfer function $H(s) = %d\\frac{s + %d}{s + %d}$. Find the geometric magnitude $|H(j\\omega)|$ at $\\omega = %d$ rounded to 2 decimal places.", gain, zero, pole, w)
-	ex := fmt.Sprintf("The magnitude is the gain times the zero-to-point distance over the pole-to-point distance: $%d \\times \\frac{\\sqrt{%d^2 + %d^2}}{\\sqrt{%d^2 + %d^2}} = %s$.", gain, zero, w, pole, w, ans)
-	return mkProblem(cid, "pz_lead_mag", kp, q, ans, ex, meta("gain", "output/input", "zero distance scales magnitude and pole distance divides it", "(omega, H(j omega))", "minimum-phase lead network with real zero and pole", "low frequency approaches gain*zero/pole and high frequency approaches gain"), map[string]string{"gain": strconv.Itoa(gain), "zero": strconv.Itoa(zero), "pole": strconv.Itoa(pole), "w": strconv.Itoa(w)})
+	q := fmt.Sprintf("Uma rede de avanço tem função de transferência $H(s) = %d\\frac{s + %d}{s + %d}$. Encontre a magnitude geométrica $|H(j\\omega)|$ em $\\omega = %d$ arredondada para 2 casas decimais.", gain, zero, pole, w)
+	ex := fmt.Sprintf("A magnitude é o ganho vezes a distância do zero ao ponto sobre a distância do polo ao ponto: $%d \\times \\frac{\\sqrt{%d^2 + %d^2}}{\\sqrt{%d^2 + %d^2}} = %s$.", gain, zero, w, pole, w, ans)
+	return mkProblem(cid, "pz_lead_mag", kp, q, ans, ex, meta("gain", "saída/entrada", "a distância ao zero escala a magnitude e a distância ao polo a divide", "(ômega, H(j ômega))", "rede de avanço de fase mínima com zero e polo reais", "baixa frequência se aproxima de ganho*zero/polo e alta frequência se aproxima de ganho"), map[string]string{"gain": strconv.Itoa(gain), "zero": strconv.Itoa(zero), "pole": strconv.Itoa(pole), "w": strconv.Itoa(w)})
 }
 
 func genPolesZerosKP3(cid string, kp int) generator.Problem {
@@ -309,9 +309,9 @@ func genPolesZerosKP3(cid string, kp int) generator.Problem {
 	rStr := fmtClean(r)
 	val := float64(gain) / (1.0 + r)
 	ans := fmt2(val)
-	q := fmt.Sprintf("A causal discrete-time filter is $H(z) = \\frac{%d}{1 - %s z^{-1}}$ with pole at $z = %s$. Find the magnitude $|H(e^{j\\Omega})|$ at normalized frequency $\\Omega = \\pi$ rounded to 2 decimal places.", gain, rStr, rStr)
-	ex := fmt.Sprintf("At $\\Omega = \\pi$ the point $z = e^{j\\pi} = -1$ lies at distance $1 + %s$ from the pole. Thus $|H(-1)| = \\frac{%d}{1 + %s} = %s$.", rStr, gain, rStr, ans)
-	return mkProblem(cid, "pz_discrete_pi_mag", kp, q, ans, ex, meta("gain", "output/input", "geometric distance in the z plane", "(Omega, H(e^{j Omega}))", "stable real pole inside the unit circle", "at Omega = 0 the magnitude is gain/(1 - r)"), map[string]string{"gain": strconv.Itoa(gain), "r": rStr})
+	q := fmt.Sprintf("Um filtro causal de tempo discreto é $H(z) = \\frac{%d}{1 - %s z^{-1}}$ com polo em $z = %s$. Encontre o módulo $|H(e^{j\\Omega})|$ na frequência normalizada $\\Omega = \\pi$ arredondado para 2 casas decimais.", gain, rStr, rStr)
+	ex := fmt.Sprintf("Em $\\Omega = \\pi$ o ponto $z = e^{j\\pi} = -1$ está a uma distância $1 + %s$ do polo. Assim, $|H(-1)| = \\frac{%d}{1 + %s} = %s$.", rStr, gain, rStr, ans)
+	return mkProblem(cid, "pz_discrete_pi_mag", kp, q, ans, ex, meta("gain", "saída/entrada", "distância geométrica no plano z", "(Omega, H(e^{j Omega}))", "polo real estável dentro do círculo unitário", "em Omega = 0 o módulo é ganho/(1 - r)"), map[string]string{"gain": strconv.Itoa(gain), "r": rStr})
 }
 
 // 20. sigctrl.tr.allpass_minphase
@@ -323,9 +323,9 @@ func genAllpassMinphaseKP1(cid string, kp int) generator.Problem {
 	n := limit(1, 8)
 	val := (1.0 - a*a) * math.Pow(a, float64(n-1))
 	ans := fmt2(val)
-	q := fmt.Sprintf("A causal first-order all-pass system is $H(z) = \\frac{z^{-1} - %s}{1 - %s z^{-1}}$ with region of convergence $|z| > %s$. Find the impulse response sample $h[%d]$ rounded to 2 decimal places.", aStr, aStr, aStr, n)
-	ex := fmt.Sprintf("Rewriting gives $H(z) = -%s + \\frac{1 - %s^2}{1 - %s z^{-1}} z^{-1}$. Hence for $n \\ge 1$, $h[n] = (1 - %s^2)%s^{n-1}$. At $n = %d$ this is $%s$.", aStr, aStr, aStr, aStr, aStr, n, ans)
-	return mkProblem(cid, "allpass_impulse", kp, q, ans, ex, meta("sample units", "dimensionless", "stable and causal all-pass A(z) = (z^{-1} - a)/(1 - a z^{-1})", "(n, h[n])", "real coefficient with |a| < 1", "a = 0 gives a single-sample delay"), map[string]string{"a": aStr, "N": strconv.Itoa(n)})
+	q := fmt.Sprintf("Um sistema passa-tudo causal de primeira ordem é $H(z) = \\frac{z^{-1} - %s}{1 - %s z^{-1}}$ com região de convergência $|z| > %s$. Encontre a amostra da resposta ao impulso $h[%d]$ arredondada para 2 casas decimais.", aStr, aStr, aStr, n)
+	ex := fmt.Sprintf("Reescrevendo, obtém-se $H(z) = -%s + \\frac{1 - %s^2}{1 - %s z^{-1}} z^{-1}$. Portanto, para $n \\ge 1$, $h[n] = (1 - %s^2)%s^{n-1}$. Em $n = %d$ isso é $%s$.", aStr, aStr, aStr, aStr, aStr, n, ans)
+	return mkProblem(cid, "allpass_impulse", kp, q, ans, ex, meta("unidades de amostra", "dimensionless", "passa-tudo estável e causal A(z) = (z^{-1} - a)/(1 - a z^{-1})", "(n, h[n])", "coeficiente real com |a| < 1", "a = 0 resulta em um atraso de uma amostra"), map[string]string{"a": aStr, "N": strconv.Itoa(n)})
 }
 
 func genAllpassMinphaseKP2(cid string, kp int) generator.Problem {
@@ -337,9 +337,9 @@ func genAllpassMinphaseKP2(cid string, kp int) generator.Problem {
 	aStr := fmtClean(a)
 	val := (1.0 + a) / (1.0 - a)
 	ans := fmt2(val)
-	q := fmt.Sprintf("A first-order all-pass filter is $H(z) = \\frac{z^{-1} - %s}{1 - %s z^{-1}}$ with $|%s| < 1$. Find its group delay at normalized frequency $\\Omega = 0$ rounded to 2 decimal places.", aStr, aStr, aStr)
-	ex := fmt.Sprintf("The group delay of this all-pass section is $\\tau(\\Omega) = \\frac{1 - %s^2}{1 - 2%s\\cos\\Omega + %s^2}$. At $\\Omega = 0$ this simplifies to $\\frac{1 + %s}{1 - %s} = %s$.", aStr, aStr, aStr, aStr, aStr, ans)
-	return mkProblem(cid, "allpass_group_delay_dc", kp, q, ans, ex, meta("samples", "time/sample", "positive group delay follows the standard sign convention", "(Omega, tau(Omega))", "first-order all-pass section with stable real coefficient", "a approaching 1 makes group delay diverge at DC"), map[string]string{"a": aStr})
+	q := fmt.Sprintf("Um filtro passa-tudo de primeira ordem é $H(z) = \\frac{z^{-1} - %s}{1 - %s z^{-1}}$ com $|%s| < 1$. Encontre seu atraso de grupo na frequência normalizada $\\Omega = 0$ arredondado para 2 casas decimais.", aStr, aStr, aStr)
+	ex := fmt.Sprintf("O atraso de grupo desta seção passa-tudo é $\\tau(\\Omega) = \\frac{1 - %s^2}{1 - 2%s\\cos\\Omega + %s^2}$. Em $\\Omega = 0$ isso simplifica para $\\frac{1 + %s}{1 - %s} = %s$.", aStr, aStr, aStr, aStr, aStr, ans)
+	return mkProblem(cid, "allpass_group_delay_dc", kp, q, ans, ex, meta("samples", "tempo/amostra", "atraso de grupo positivo segue a convenção de sinal padrão", "(Omega, tau(Omega))", "seção passa-tudo de primeira ordem com coeficiente real estável", "a se aproximando de 1 faz o atraso de grupo divergir em DC"), map[string]string{"a": aStr})
 }
 
 func genAllpassMinphaseKP3(cid string, kp int) generator.Problem {
@@ -349,7 +349,7 @@ func genAllpassMinphaseKP3(cid string, kp int) generator.Problem {
 	pStr := fmtClean(p)
 	val := float64(zero-1) / (1.0 - p)
 	ans := fmt2(val)
-	q := fmt.Sprintf("A nonminimum-phase discrete-time system has transfer function $H(z) = \\frac{1 - %d z^{-1}}{1 - %s z^{-1}}$. Its minimum-phase replacement keeps the same magnitude response on the unit circle. Find the DC gain of the minimum-phase system at $z = 1$ rounded to 2 decimal places.", zero, pStr)
-	ex := fmt.Sprintf("The zero at $z = %d$ outside the unit circle is reflected to $1/%d$ with scaling factor $%d$. The minimum-phase numerator is $%d(1 - \\frac{1}{%d}z^{-1})$, so the DC gain is $\\frac{%d - 1}{1 - %s} = %s$.", zero, zero, zero, zero, zero, zero, pStr, ans)
-	return mkProblem(cid, "minphase_dc_gain", kp, q, ans, ex, meta("gain", "output/input", "minimum-phase reflection keeps unit-circle magnitude", "(Omega, H(e^{j Omega}))", "one outside zero and one inside pole", "a zero approaching the unit circle reduces the required scaling"), map[string]string{"zero": strconv.Itoa(zero), "pole": pStr})
+	q := fmt.Sprintf("Um sistema de tempo discreto de fase não mínima tem função de transferência $H(z) = \\frac{1 - %d z^{-1}}{1 - %s z^{-1}}$. Sua substituição de fase mínima mantém a mesma resposta de módulo no círculo unitário. Encontre o ganho em DC do sistema de fase mínima em $z = 1$ arredondado para 2 casas decimais.", zero, pStr)
+	ex := fmt.Sprintf("O zero em $z = %d$ fora do círculo unitário é refletido para $1/%d$ com fator de escala $%d$. O numerador de fase mínima é $%d(1 - \\frac{1}{%d}z^{-1})$, então o ganho em DC é $\\frac{%d - 1}{1 - %s} = %s$.", zero, zero, zero, zero, zero, zero, pStr, ans)
+	return mkProblem(cid, "minphase_dc_gain", kp, q, ans, ex, meta("gain", "saída/entrada", "a reflexão de fase mínima mantém o módulo no círculo unitário", "(Omega, H(e^{j Omega}))", "um zero fora e um polo dentro", "um zero se aproximando do círculo unitário reduz a escala necessária"), map[string]string{"zero": strconv.Itoa(zero), "pole": pStr})
 }

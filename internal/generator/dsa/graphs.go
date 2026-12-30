@@ -118,27 +118,27 @@ func traversalProblem(kp int) generator.Problem {
 	case 1:
 		order := g.bfs(start)
 		return orderingProblem(
-			fmt.Sprintf("Breadth-first search starts at %s on the undirected graph with edges %s. Neighbours are visited in alphabetical order. Give the BFS visit order as letters separated by commas.", string(rune('A'+start)), graphLines(g)),
+			fmt.Sprintf("A busca em largura começa em %s no grafo não direcionado com arestas %s. Os vizinhos são visitados em ordem alfabética. Dê a ordem de visita da BFS como letras separadas por vírgulas.", string(rune('A'+start)), graphLines(g)),
 			orderLetters(order),
-			fmt.Sprintf("BFS marks the start, enqueues %s and visits every vertex at distance d before any at distance d+1. With alphabetical neighbour order the visit sequence is %s. The queue is what makes the order breadth-first.", string(rune('A'+start)), orderLetters(order)))
+			fmt.Sprintf("A BFS marca o início, enfileira %s e visita todo vértice a distância d antes de qualquer um a distância d+1. Com ordem alfabética dos vizinhos, a sequência de visita é %s. A fila é o que torna a ordem em largura.", string(rune('A'+start)), orderLetters(order)))
 	case 2:
 		order := g.dfs(start)
 		return orderingProblem(
-			fmt.Sprintf("Depth-first search starts at %s on the undirected graph with edges %s. Neighbours are visited in alphabetical order. Give the DFS preorder as letters separated by commas.", string(rune('A'+start)), graphLines(g)),
+			fmt.Sprintf("A busca em profundidade começa em %s no grafo não direcionado com arestas %s. Os vizinhos são visitados em ordem alfabética. Dê a pré-ordem da DFS como letras separadas por vírgulas.", string(rune('A'+start)), graphLines(g)),
 			orderLetters(order),
-			fmt.Sprintf("DFS follows the first unvisited neighbour to the end before backtracking, so the preorder is %s. Discovery and finish times bracket the descendants of each vertex, which is what makes the DFS forest useful for cycle and connectivity arguments.", orderLetters(order)))
+			fmt.Sprintf("A DFS segue o primeiro vizinho não visitado até o fim antes de retroceder, então a pré-ordem é %s. Os tempos de descoberta e término delimitam os descendentes de cada vértice, o que torna a floresta DFS útil para argumentos de ciclo e conectividade.", orderLetters(order)))
 	default:
 		e := len(g.edges())
 		if rand.Intn(2) == 0 {
 			return numericProblem(
-				fmt.Sprintf("An undirected graph has V = %d vertices and E = %d edges and is stored as adjacency lists. A full BFS examines every adjacency entry once. How many entries does it examine?", n, e),
+				fmt.Sprintf("Um grafo não direcionado tem V = %d vértices e E = %d arestas e é armazenado como listas de adjacência. Uma BFS completa examina cada entrada de adjacência uma vez. Quantas entradas ela examina?", n, e),
 				num(2*e),
-				fmt.Sprintf("Each undirected edge appears twice, once in each endpoint's list, so the lists hold 2E = 2*%d = %d entries. The traversal cost is Theta(V+E), not Theta(V^2).", e, 2*e))
+				fmt.Sprintf("Cada aresta não direcionada aparece duas vezes, uma na lista de cada extremidade, então as listas contêm 2E = 2*%d = %d entradas. O custo da travessia é Theta(V+E), não Theta(V^2).", e, 2*e))
 		}
 		return numericProblem(
-			fmt.Sprintf("A graph has V = %d vertices and is stored as an adjacency matrix. A full BFS checks every possible neighbour of every vertex. How many matrix entries does it inspect?", n),
+			fmt.Sprintf("Um grafo tem V = %d vértices e é armazenado como matriz de adjacência. Uma BFS completa verifica todos os possíveis vizinhos de cada vértice. Quantas entradas da matriz ela inspeciona?", n),
 			num(n*n),
-			fmt.Sprintf("The matrix has V^2 = %d entries and a traversal that scans a row per vertex inspects all of them. This is worse than adjacency lists when the graph is sparse, which is the representation half of the cost claim.", n*n))
+			fmt.Sprintf("A matriz tem V^2 = %d entradas e uma travessia que varre uma linha por vértice inspeciona todas elas. Isso é pior que listas de adjacência quando o grafo é esparso, o que é a metade da representação na afirmação de custo.", n*n))
 	}
 }
 
@@ -200,9 +200,9 @@ func shortestPathProblem(kp int) generator.Problem {
 			lines[i] = fmt.Sprintf("%s->%s (%d)", string(rune('A'+e.from)), string(rune('A'+e.to)), e.weight)
 		}
 		return tupleProblem(
-			fmt.Sprintf("A directed graph has vertices A through %s and edges %s. Run Dijkstra from A and give the shortest distances to all vertices in order A, B, ..., separated by commas.", string(rune('A'+n-1)), joinStrings(lines, ", ")),
+			fmt.Sprintf("Um grafo direcionado tem vértices de A até %s e arestas %s. Execute o algoritmo de Dijkstra a partir de A e dê as distâncias mais curtas para todos os vértices na ordem A, B, ..., separadas por vírgulas.", string(rune('A'+n-1)), joinStrings(lines, ", ")),
 			nums(dist),
-			fmt.Sprintf("Dijkstra settles the closest unsettled vertex, then relaxes its outgoing edges. Every edge has nonnegative weight, so a settled distance cannot later improve. The final distance vector is [%s].", nums(dist)))
+			fmt.Sprintf("O algoritmo de Dijkstra fixa o vértice não fixado mais próximo e então relaxa suas arestas de saída. Toda aresta tem peso não negativo, então uma distância fixada não pode melhorar depois. O vetor de distâncias final é [%s].", nums(dist)))
 
 	case 2:
 		wAC := pick(6, 10)
@@ -210,33 +210,33 @@ func shortestPathProblem(kp int) generator.Problem {
 		wAB := wAC + delta
 		neg := delta + pick(1, 4)
 		return numericProblem(
-			fmt.Sprintf("Consider a directed graph with source A and edges A->C (%d), A->B (%d), and B->C (%d). Because B->C is negative, Dijkstra settles C first with distance %d. What is the true shortest distance from A to C?", wAC, wAB, -neg, wAC),
+			fmt.Sprintf("Considere um grafo direcionado com origem A e arestas A->C (%d), A->B (%d) e B->C (%d). Como B->C é negativa, o algoritmo de Dijkstra fixa C primeiro com distância %d. Qual é a verdadeira distância mais curta de A até C?", wAC, wAB, -neg, wAC),
 			num(wAB-neg),
-			fmt.Sprintf("Dijkstra requires nonnegative edge weights so that once a vertex is settled, its distance cannot decrease. Here A->C has cost %d, so C is settled before B (%d), missing the path A->B->C of cost %d + (%d) = %d.", wAC, wAB, wAB, -neg, wAB-neg))
+			fmt.Sprintf("O algoritmo de Dijkstra exige pesos de aresta não negativos para que, uma vez que um vértice é fixado, sua distância não possa diminuir. Aqui A->C tem custo %d, então C é fixado antes de B (%d), perdendo o caminho A->B->C de custo %d + (%d) = %d.", wAC, wAB, wAB, -neg, wAB-neg))
 
 	default:
 		e := len(edges)
 		switch rand.Intn(4) {
 		case 0:
 			return numericProblem(
-				fmt.Sprintf("A directed graph has V = %d vertices and E = %d edges. Dijkstra with a binary heap performs one extract-minimum per vertex. How many extract-minimum operations does it perform?", n, e),
+				fmt.Sprintf("Um grafo direcionado tem V = %d vértices e E = %d arestas. O algoritmo de Dijkstra com um heap binário realiza uma extração de mínimo por vértice. Quantas operações de extração de mínimo ele realiza?", n, e),
 				num(n),
-				fmt.Sprintf("Each of the %d vertices is extracted once, giving %d extract-minimum operations. Each extract costs O(log V), which contributes the V log V part of O((V+E) log V).", n, n))
+				fmt.Sprintf("Cada um dos %d vértices é extraído uma vez, resultando em %d operações de extração de mínimo. Cada extração custa O(log V), o que contribui com a parte V log V de O((V+E) log V).", n, n))
 		case 1:
 			return numericProblem(
-				fmt.Sprintf("A directed graph has V = %d vertices and E = %d edges. How many edge relaxation attempts does Dijkstra make in the worst case, one per outgoing edge?", n, e),
+				fmt.Sprintf("Um grafo direcionado tem V = %d vértices e E = %d arestas. Quantas tentativas de relaxamento de aresta o algoritmo de Dijkstra faz no pior caso, uma por aresta de saída?", n, e),
 				num(e),
-				fmt.Sprintf("Each directed edge is examined once when its tail is settled, so there are E = %d relaxations. Each relaxation may update the heap in O(log V), giving the E log V part of the bound.", e))
+				fmt.Sprintf("Cada aresta direcionada é examinada uma vez quando sua cauda é fixada, então há E = %d relaxamentos. Cada relaxamento pode atualizar o heap em O(log V), dando a parte E log V do limite.", e))
 		case 2:
 			return numericProblem(
-				fmt.Sprintf("A directed graph has V = %d vertices. An array-based Dijkstra scans all V distances to find the minimum on each extraction. How many distance scans does it perform over the whole run?", n),
+				fmt.Sprintf("Um grafo direcionado tem V = %d vértices. Um algoritmo de Dijkstra baseado em vetor varre todas as V distâncias para encontrar o mínimo em cada extração. Quantas varreduras de distância ele realiza ao longo de toda a execução?", n),
 				num(n*n),
-				fmt.Sprintf("There are V = %d extractions and each scans V = %d distances, so the scans total V^2 = %d. This is why the array implementation is Theta(V^2), which can beat a heap on a dense graph.", n, n, n*n))
+				fmt.Sprintf("Há V = %d extrações e cada uma varre V = %d distâncias, então as varreduras totalizam V^2 = %d. É por isso que a implementação com vetor é Theta(V^2), o que pode superar um heap em um grafo denso.", n, n, n*n))
 		default:
 			return numericProblem(
-				fmt.Sprintf("A directed graph has V = %d vertices and E = %d edges. Bellman-Ford relaxes every edge once per round for V-1 rounds. How many relaxation attempts does it make?", n, e),
+				fmt.Sprintf("Um grafo direcionado tem V = %d vértices e E = %d arestas. O algoritmo de Bellman-Ford relaxa cada aresta uma vez por rodada durante V-1 rodadas. Quantas tentativas de relaxamento ele faz?", n, e),
 				num(e*(n-1)),
-				fmt.Sprintf("Each round examines all E = %d edges and there are V-1 = %d rounds, so the total is %d. Bellman-Ford pays this extra factor to tolerate negative edges, which Dijkstra cannot.", e, n-1, e*(n-1)))
+				fmt.Sprintf("Cada rodada examina todas as E = %d arestas e há V-1 = %d rodadas, então o total é %d. O Bellman-Ford paga esse fator extra para tolerar arestas negativas, o que o algoritmo de Dijkstra não pode.", e, n-1, e*(n-1)))
 		}
 	}
 }
@@ -312,36 +312,36 @@ func mstProblem(kp int) generator.Problem {
 	chosen, total, examined := kruskal(n, edges)
 	lines := make([]string, len(edges))
 	for i, e := range edges {
-		lines[i] = fmt.Sprintf("e%d: %s-%s weight %d", e.id, string(rune('A'+e.u)), string(rune('A'+e.v)), e.weight)
+		lines[i] = fmt.Sprintf("e%d: %s-%s peso %d", e.id, string(rune('A'+e.u)), string(rune('A'+e.v)), e.weight)
 	}
 	list := joinStrings(lines, ", ")
 	switch kp {
 	case 1:
 		return problem(
-			fmt.Sprintf("An undirected weighted graph has vertices A through %s and edges %s. Give the total weight of a minimum spanning tree.", string(rune('A'+n-1)), list),
+			fmt.Sprintf("Um grafo ponderado não direcionado tem vértices de A até %s e arestas %s. Dê o peso total de uma árvore geradora mínima.", string(rune('A'+n-1)), list),
 			num(total),
-			fmt.Sprintf("Kruskal sorts the edges by weight and accepts an edge exactly when it joins two different components. The accepted edges have total weight %d, and the cut property guarantees no spanning tree can do better.", total))
+			fmt.Sprintf("O algoritmo de Kruskal ordena as arestas por peso e aceita uma aresta exatamente quando ela une dois componentes diferentes. As arestas aceitas têm peso total %d, e a propriedade do corte garante que nenhuma árvore geradora pode fazer melhor.", total))
 	case 2:
 		ids := make([]string, len(chosen))
 		for i, idx := range chosen {
 			ids[i] = fmt.Sprintf("e%d", edges[idx].id)
 		}
 		return orderingProblem(
-			fmt.Sprintf("An undirected weighted graph has vertices A through %s and edges %s. Kruskal processes edges in increasing weight. Give the accepted edges in the order Kruskal accepts them, as e-labels separated by commas.", string(rune('A'+n-1)), list),
+			fmt.Sprintf("Um grafo ponderado não direcionado tem vértices de A até %s e arestas %s. O algoritmo de Kruskal processa as arestas em ordem crescente de peso. Dê as arestas aceitas na ordem em que Kruskal as aceita, como rótulos e separados por vírgulas.", string(rune('A'+n-1)), list),
 			joinStrings(ids, ","),
-			fmt.Sprintf("Kruskal examines edges from lightest to heaviest and accepts one when union-find says its endpoints are in different components. The safe choices are %s, and rejecting all others gives a spanning tree of minimum total weight.", joinStrings(ids, ", ")))
+			fmt.Sprintf("O algoritmo de Kruskal examina as arestas da mais leve à mais pesada e aceita uma quando a união e busca indica que suas extremidades estão em componentes diferentes. As escolhas seguras são %s, e rejeitar todas as outras dá uma árvore geradora de peso total mínimo.", joinStrings(ids, ", ")))
 	default:
 		switch rand.Intn(2) {
 		case 0:
 			return problem(
-				fmt.Sprintf("An undirected weighted graph has vertices A through %s and edges %s. Kruskal processes edges in increasing weight. How many edges does it examine before the spanning tree is complete?", string(rune('A'+n-1)), list),
+				fmt.Sprintf("Um grafo ponderado não direcionado tem vértices de A até %s e arestas %s. Kruskal processa as arestas em ordem crescente de peso. Quantas arestas ele examina antes que a árvore geradora esteja completa?", string(rune('A'+n-1)), list),
 				num(examined),
-				fmt.Sprintf("Kruskal examines edges in weight order and stops as soon as %d edges have been accepted. That happens after %d examinations, including the edges rejected for closing a cycle. The stop is safe because every accepted edge was safe for the cut it crossed.", n-1, examined))
+				fmt.Sprintf("Kruskal examina as arestas em ordem de peso e para assim que %d arestas forem aceitas. Isso acontece após %d exames, incluindo as arestas rejeitadas por fecharem um ciclo. A parada é segura porque toda aresta aceita era segura para o corte que ela cruzava.", n-1, examined))
 		default:
 			return problem(
-				fmt.Sprintf("An undirected weighted graph has vertices A through %s, %d edges and a minimum spanning tree with %d edges. Kruskal examines %d edges in weight order. How many edges does it reject because they close a cycle?", string(rune('A'+n-1)), len(edges), n-1, examined),
+				fmt.Sprintf("Um grafo ponderado não direcionado tem vértices de A até %s, %d arestas e uma árvore geradora mínima com %d arestas. Kruskal examina %d arestas em ordem de peso. Quantas arestas ele rejeita por fecharem um ciclo?", string(rune('A'+n-1)), len(edges), n-1, examined),
 				num(examined-(n-1)),
-				fmt.Sprintf("Of the %d examined edges, %d are accepted and form the tree. The remaining %d are rejected because their endpoints are already connected. The cycle property explains why rejecting them cannot lose a minimum spanning tree.", examined, n-1, examined-(n-1)))
+				fmt.Sprintf("Das %d arestas examinadas, %d são aceitas e formam a árvore. As %d restantes são rejeitadas porque suas extremidades já estão conectadas. A propriedade do ciclo explica por que rejeitá-las não pode perder uma árvore geradora mínima.", examined, n-1, examined-(n-1)))
 		}
 	}
 }

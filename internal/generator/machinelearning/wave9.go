@@ -30,18 +30,18 @@ func (g *w9LogLossGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	w9MI(f, "n", n)
 	switch kp {
 	case 1:
-		return w9MP(kp, fmt.Sprintf("A positive example is predicted with probability 1/%d. What is its log loss in bits? (enter a number)", 1<<k), strconv.Itoa(k),
-			fmt.Sprintf("For a positive label, log loss is -log2(p). With p=1/%d, the value is %d bits.", 1<<k, k), f)
+		return w9MP(kp, fmt.Sprintf("Um exemplo positivo é previsto com probabilidade 1/%d. Qual é a sua perda logarítmica em bits? (digite um número)", 1<<k), strconv.Itoa(k),
+			fmt.Sprintf("Para um rótulo positivo, a perda logarítmica é -log2(p). Com p=1/%d, o valor é %d bits.", 1<<k, k), f)
 	case 2:
 		bitWord := "bits"
 		if k == 1 {
 			bitWord = "bit"
 		}
-		return w9MP(kp, fmt.Sprintf("%d positive examples are each predicted with probability 1/%d. What is the total log loss in bits? (enter a number)", n, 1<<k), strconv.Itoa(n*k),
-			fmt.Sprintf("Each example contributes %d %s, so %d examples contribute %d bits.", k, bitWord, n, n*k), f)
+		return w9MP(kp, fmt.Sprintf("%d exemplos positivos são previstos, cada um com probabilidade 1/%d. Qual é a perda logarítmica total em bits? (digite um número)", n, 1<<k), strconv.Itoa(n*k),
+			fmt.Sprintf("Cada exemplo contribui com %d %s, então %d exemplos contribuem com %d bits.", k, bitWord, n, n*k), f)
 	default:
-		return w9MP(kp, fmt.Sprintf("On %d positive examples, model A always predicts 1/2 and model B predicts 1/%d. How many extra bits does model B use in total? (enter a number)", n, 1<<k), strconv.Itoa((k-1)*n),
-			fmt.Sprintf("Model A uses %d bits and model B uses %d bits. The extra is %d bits.", n, k*n, (k-1)*n), f)
+		return w9MP(kp, fmt.Sprintf("Em %d exemplos positivos, o modelo A sempre prevê 1/2 e o modelo B prevê 1/%d. Quantos bits extras o modelo B usa no total? (digite um número)", n, 1<<k), strconv.Itoa((k-1)*n),
+			fmt.Sprintf("O modelo A usa %d bits e o modelo B usa %d bits. O extra é %d bits.", n, k*n, (k-1)*n), f)
 	}
 }
 

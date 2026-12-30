@@ -44,10 +44,10 @@ func (g *calc3BridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 				parts = append(parts, fmt.Sprintf("(%c) %s", 'a'+i, pool[j].eq))
 			}
 			return calcBridgeProblem(o,
-				fmt.Sprintf("How many of these equations represent an ellipsoid?\n%s\n(enter a number)", strings.Join(parts, "\n")),
+				fmt.Sprintf("Quantas dessas equações representam um elipsoide?\n%s\n(digite um número)", strings.Join(parts, "\n")),
 				strconv.Itoa(count),
-				fmt.Sprintf("Exactly %d of the four equations represent an ellipsoid; the others are hyperboloids, paraboloids or a cone.", count),
-				map[string]string{"kind": "ellipsoid-count"})
+				fmt.Sprintf("Exatamente %d das quatro equações representam um elipsoide; as outras são hiperboloides, paraboloides ou um cone.", count),
+				map[string]string{"kind": "contagem-elipsoide"})
 		case 2:
 			type entry struct {
 				eq  string
@@ -73,10 +73,10 @@ func (g *calc3BridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 				parts = append(parts, fmt.Sprintf("(%c) %s", 'a'+i, pool[j].eq))
 			}
 			return calcBridgeProblem(o,
-				fmt.Sprintf("How many of these equations represent an elliptic paraboloid?\n%s\n(enter a number)", strings.Join(parts, "\n")),
+				fmt.Sprintf("Quantas dessas equações representam um paraboloide elíptico?\n%s\n(digite um número)", strings.Join(parts, "\n")),
 				strconv.Itoa(count),
-				fmt.Sprintf("Exactly %d of the four equations represent an elliptic paraboloid; the hyperbolic paraboloid is not one of them.", count),
-				map[string]string{"kind": "paraboloid-count"})
+				fmt.Sprintf("Exatamente %d das quatro equações representam um paraboloide elíptico; o paraboloide hiperbólico não é uma delas.", count),
+				map[string]string{"kind": "contagem-paraboloide"})
 		default:
 			a := 1 + rand.Intn(3)
 			b := 1 + rand.Intn(3)
@@ -84,9 +84,9 @@ func (g *calc3BridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			q := rand.Intn(5) - 2
 			ans := a*p*p + b*q*q
 			return calcBridgeProblem(o,
-				fmt.Sprintf("For the elliptic paraboloid \\(z=%d x^2+%d y^2\\), what is \\(z\\) at \\((x,y)=(%d,%d)\\)? (enter a number)", a, b, p, q),
+				fmt.Sprintf("Para o paraboloide elíptico \\(z=%d x^2+%d y^2\\), qual é o valor de \\(z\\) em \\((x,y)=(%d,%d)\\)? (digite um número)", a, b, p, q),
 				strconv.Itoa(ans),
-				fmt.Sprintf("Substitute the point: z = %d(%d)^2 + %d(%d)^2 = %d.", a, p, b, q, ans),
+				fmt.Sprintf("Substitua o ponto: z = %d(%d)^2 + %d(%d)^2 = %d.", a, p, b, q, ans),
 				map[string]string{"kind": "evaluate"})
 		}
 	case "triple_integral_region":
@@ -97,9 +97,9 @@ func (g *calc3BridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			c := 2 + rand.Intn(5)
 			ans := a * b * c
 			return calcBridgeProblem(o,
-				fmt.Sprintf("What is the volume of the box \\(0\\le x\\le %d\\), \\(0\\le y\\le %d\\), \\(0\\le z\\le %d\\)? (enter a number)", a, b, c),
+				fmt.Sprintf("Qual é o volume da caixa \\(0\\le x\\le %d\\), \\(0\\le y\\le %d\\), \\(0\\le z\\le %d\\)? (digite um número)", a, b, c),
 				strconv.Itoa(ans),
-				fmt.Sprintf("The volume of a box is the product of its side lengths: %d x %d x %d = %d.", a, b, c, ans),
+				fmt.Sprintf("O volume de uma caixa é o produto de seus comprimentos laterais: %d x %d x %d = %d.", a, b, c, ans),
 				map[string]string{"kind": "box"})
 		case 2:
 			m := 1 + rand.Intn(3)
@@ -108,9 +108,9 @@ func (g *calc3BridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			c := 2 + rand.Intn(4)
 			ans := a * b * c / 6
 			return calcBridgeProblem(o,
-				fmt.Sprintf("Find the volume of the tetrahedron in the first octant bounded by \\(x/%d+y/%d+z/%d=1\\) and the coordinate planes. (enter a number)", a, b, c),
+				fmt.Sprintf("Encontre o volume do tetraedro no primeiro octante limitado por \\(x/%d+y/%d+z/%d=1\\) e pelos planos coordenados. (digite um número)", a, b, c),
 				strconv.Itoa(ans),
-				fmt.Sprintf("The volume of this tetrahedron is abc/6 = (%d)(%d)(%d)/6 = %d.", a, b, c, ans),
+				fmt.Sprintf("O volume desse tetraedro é abc/6 = (%d)(%d)(%d)/6 = %d.", a, b, c, ans),
 				map[string]string{"kind": "tetrahedron"})
 		default:
 			a := 2 + rand.Intn(4)
@@ -119,9 +119,9 @@ func (g *calc3BridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			d := 2 + rand.Intn(4)
 			ans := d * a * b * c
 			return calcBridgeProblem(o,
-				fmt.Sprintf("A box \\(0\\le x\\le %d\\), \\(0\\le y\\le %d\\), \\(0\\le z\\le %d\\) has constant density %d. What is its mass? (enter a number)", a, b, c, d),
+				fmt.Sprintf("Uma caixa \\(0\\le x\\le %d\\), \\(0\\le y\\le %d\\), \\(0\\le z\\le %d\\) tem densidade constante %d. Qual é a sua massa? (digite um número)", a, b, c, d),
 				strconv.Itoa(ans),
-				fmt.Sprintf("Mass is density times volume: %d x %d x %d x %d = %d.", d, a, b, c, ans),
+				fmt.Sprintf("A massa é a densidade vezes o volume: %d x %d x %d x %d = %d.", d, a, b, c, ans),
 				map[string]string{"kind": "mass"})
 		}
 	case "vector_field":
@@ -132,9 +132,9 @@ func (g *calc3BridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			c := 1 + rand.Intn(4)
 			ans := a + b + c
 			return calcBridgeProblem(o,
-				fmt.Sprintf("For \\(\\mathbf F=\\langle %d x,%d y,%d z\\rangle\\), what is the divergence? (enter a number)", a, b, c),
+				fmt.Sprintf("Para \\(\\mathbf F=\\langle %d x,%d y,%d z\\rangle\\), qual é o divergente? (digite um número)", a, b, c),
 				strconv.Itoa(ans),
-				fmt.Sprintf("The divergence is the sum of the partial derivatives: %d + %d + %d = %d.", a, b, c, ans),
+				fmt.Sprintf("O divergente é a soma das derivadas parciais: %d + %d + %d = %d.", a, b, c, ans),
 				map[string]string{"kind": "divergence"})
 		case 2:
 			a := 1 + rand.Intn(4)
@@ -144,9 +144,9 @@ func (g *calc3BridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			names := []string{"x", "y", "z"}
 			k := rand.Intn(3)
 			return calcBridgeProblem(o,
-				fmt.Sprintf("For \\(\\mathbf F=\\langle %d y,%d z,%d x\\rangle\\), what is the %s-component of the curl? (enter a number)", a, b, c, names[k]),
+				fmt.Sprintf("Para \\(\\mathbf F=\\langle %d y,%d z,%d x\\rangle\\), qual é a componente %s do rotacional? (digite um número)", a, b, c, names[k]),
 				strconv.Itoa(vals[k]),
-				fmt.Sprintf("The curl is \\(\\langle %d,%d,%d\\rangle\\), so the %s-component is %d.", -b, -c, -a, names[k], vals[k]),
+				fmt.Sprintf("O rotacional é \\(\\langle %d,%d,%d\\rangle\\), então a componente %s é %d.", -b, -c, -a, names[k], vals[k]),
 				map[string]string{"kind": "curl"})
 		default:
 			a := 1 + rand.Intn(4)
@@ -159,9 +159,9 @@ func (g *calc3BridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			names := []string{"x", "y", "z"}
 			k := rand.Intn(3)
 			return calcBridgeProblem(o,
-				fmt.Sprintf("For \\(\\mathbf F=\\langle %d y,%d z,%d x\\rangle\\), what is the %s-component at \\((%d,%d,%d)\\)? (enter a number)", a, b, c, names[k], p, q, r),
+				fmt.Sprintf("Para \\(\\mathbf F=\\langle %d y,%d z,%d x\\rangle\\), qual é a componente %s em \\((%d,%d,%d)\\)? (digite um número)", a, b, c, names[k], p, q, r),
 				strconv.Itoa(vals[k]),
-				fmt.Sprintf("Substitute the point into the %s-component, giving %d.", names[k], vals[k]),
+				fmt.Sprintf("Substitua o ponto na componente %s, obtendo %d.", names[k], vals[k]),
 				map[string]string{"kind": "evaluate"})
 		}
 	case "surface_tangent":
@@ -173,24 +173,24 @@ func (g *calc3BridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		case 1:
 			ans := 2 * a * p
 			return calcBridgeProblem(o,
-				fmt.Sprintf("For the surface \\(z=%d x^2+%d y^2\\), what is the x-component of a normal vector at \\((x,y)=(%d,%d)\\)? (enter a number)", a, b, p, q),
+				fmt.Sprintf("Para a superfície \\(z=%d x^2+%d y^2\\), qual é a componente x de um vetor normal em \\((x,y)=(%d,%d)\\)? (digite um número)", a, b, p, q),
 				strconv.Itoa(ans),
-				fmt.Sprintf("A normal is \\(\\langle f_x,f_y,-1\\rangle\\), and f_x = %d x, so at x=%d the x-component is %d.", 2*a, p, ans),
+				fmt.Sprintf("Um vetor normal é \\(\\langle f_x,f_y,-1\\rangle\\), e f_x = %d x, então em x=%d a componente x é %d.", 2*a, p, ans),
 				map[string]string{"kind": "normal-x"})
 		case 2:
 			ans := 2 * b * q
 			return calcBridgeProblem(o,
-				fmt.Sprintf("For the surface \\(z=%d x^2+%d y^2\\), what is the y-component of a normal vector at \\((x,y)=(%d,%d)\\)? (enter a number)", a, b, p, q),
+				fmt.Sprintf("Para a superfície \\(z=%d x^2+%d y^2\\), qual é a componente y de um vetor normal em \\((x,y)=(%d,%d)\\)? (insira um número)", a, b, p, q),
 				strconv.Itoa(ans),
-				fmt.Sprintf("A normal is \\(\\langle f_x,f_y,-1\\rangle\\), and f_y = %d y, so at y=%d the y-component is %d.", 2*b, q, ans),
+				fmt.Sprintf("Uma normal é \\(\\langle f_x,f_y,-1\\rangle\\), e f_y = %d y, então em y=%d a componente y é %d.", 2*b, q, ans),
 				map[string]string{"kind": "normal-y"})
 		default:
 			z0 := a*p*p + b*q*q
 			ans := z0 + 2*a*p
 			return calcBridgeProblem(o,
-				fmt.Sprintf("For \\(z=%d x^2+%d y^2\\), use the tangent plane at \\((x,y)=(%d,%d)\\) to estimate \\(z\\) at \\((%d,%d)\\). (enter a number)", a, b, p, q, p+1, q),
+				fmt.Sprintf("Para \\(z=%d x^2+%d y^2\\), use o plano tangente em \\((x,y)=(%d,%d)\\) para estimar \\(z\\) em \\((%d,%d)\\). (insira um número)", a, b, p, q, p+1, q),
 				strconv.Itoa(ans),
-				fmt.Sprintf("The tangent-plane estimate is f(%d,%d)+f_x(%d,%d) = %d + %d = %d.", p, q, p, q, z0, 2*a*p, ans),
+				fmt.Sprintf("A estimativa pelo plano tangente é f(%d,%d)+f_x(%d,%d) = %d + %d = %d.", p, q, p, q, z0, 2*a*p, ans),
 				map[string]string{"kind": "estimate"})
 		}
 	case "multi_continuity":
@@ -200,23 +200,23 @@ func (g *calc3BridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			b := rand.Intn(5) - 2
 			ans := a*a + b*b
 			return calcBridgeProblem(o,
-				fmt.Sprintf("For \\(f(x,y)=x^2+y^2\\), what is \\(\\lim_{(x,y)\\to(%d,%d)} f(x,y)\\)? (enter a number)", a, b),
+				fmt.Sprintf("Para \\(f(x,y)=x^2+y^2\\), qual é \\(\\lim_{(x,y)\\to(%d,%d)} f(x,y)\\)? (insira um número)", a, b),
 				strconv.Itoa(ans),
-				fmt.Sprintf("The function is a polynomial, so substitute the point: %d^2 + %d^2 = %d.", a, b, ans),
+				fmt.Sprintf("A função é um polinômio, então substitua o ponto: %d^2 + %d^2 = %d.", a, b, ans),
 				map[string]string{"kind": "polynomial"})
 		case 2:
 			m := []int{0, 2, 3, 4, 5}[rand.Intn(5)]
 			ans := calcBridgeDecimal(float64(1-m*m) / float64(1+m*m))
 			return calcBridgeProblem(o,
-				fmt.Sprintf("For \\(f(x,y)=(x^2-y^2)/(x^2+y^2)\\), what is the limit along the path \\(y=%d x\\) as \\((x,y)\\to(0,0)\\)? (enter a decimal)", m),
+				fmt.Sprintf("Para \\(f(x,y)=(x^2-y^2)/(x^2+y^2)\\), qual é o limite ao longo do caminho \\(y=%d x\\) quando \\((x,y)\\to(0,0)\\)? (insira um decimal)", m),
 				ans,
-				fmt.Sprintf("Substituting y=%dx gives (1-%d^2)/(1+%d^2) = %s.", m, m, m, ans),
+				fmt.Sprintf("Substituindo y=%dx obtém-se (1-%d^2)/(1+%d^2) = %s.", m, m, m, ans),
 				map[string]string{"kind": "path"})
 		default:
 			items := []string{
-				"\\(x^2+y^2\\)", "\\(xy\\)", "\\(3x+2y\\)", "\\(x^2y/(x^2+y^2)\\) with value 0 at the origin",
-				"\\(xy/(x^2+y^2)\\) with value 0 at the origin", "\\((x-y)/(x+y)\\) with value 0 at the origin",
-				"\\(x^2/(x^2+y^2)\\) with value 0 at the origin", "\\(|x|/(|x|+|y|)\\) with value 0 at the origin",
+				"\\(x^2+y^2\\)", "\\(xy\\)", "\\(3x+2y\\)", "\\(x^2y/(x^2+y^2)\\) com valor 0 na origem",
+				"\\(xy/(x^2+y^2)\\) com valor 0 na origem", "\\((x-y)/(x+y)\\) com valor 0 na origem",
+				"\\(x^2/(x^2+y^2)\\) com valor 0 na origem", "\\(|x|/(|x|+|y|)\\) com valor 0 na origem",
 			}
 			perm := rand.Perm(len(items))[:5]
 			count := 0
@@ -228,9 +228,9 @@ func (g *calc3BridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 				parts = append(parts, fmt.Sprintf("(%c) %s", 'a'+i, items[j]))
 			}
 			return calcBridgeProblem(o,
-				fmt.Sprintf("How many of these functions are continuous at the origin?\n%s\n(enter a number)", strings.Join(parts, "\n")),
+				fmt.Sprintf("Quantas dessas funções são contínuas na origem?\n%s\n(insira um número)", strings.Join(parts, "\n")),
 				strconv.Itoa(count),
-				fmt.Sprintf("Exactly %d of the five functions are continuous at the origin; the others have path-dependent limits.", count),
+				fmt.Sprintf("Exatamente %d das cinco funções são contínuas na origem; as outras têm limites que dependem do caminho.", count),
 				map[string]string{"kind": "count"})
 		}
 	case "moments_3d":
@@ -242,19 +242,19 @@ func (g *calc3BridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			d := 2 + rand.Intn(4)
 			ans := d * a * b * c
 			return calcBridgeProblem(o,
-				fmt.Sprintf("A box has side lengths %d, %d and %d and constant density %d. What is its mass? (enter a number)", a, b, c, d),
+				fmt.Sprintf("Uma caixa tem lados de comprimentos %d, %d e %d e densidade constante %d. Qual é a sua massa? (insira um número)", a, b, c, d),
 				strconv.Itoa(ans),
-				fmt.Sprintf("Mass is density times volume: %d x %d x %d x %d = %d.", d, a, b, c, ans),
+				fmt.Sprintf("A massa é a densidade vezes o volume: %d x %d x %d x %d = %d.", d, a, b, c, ans),
 				map[string]string{"kind": "mass"})
 		case 2:
 			c := 2 * (1 + rand.Intn(3))
 			d := 2 + rand.Intn(4)
 			ans := d * a * b * c * c / 2
 			return calcBridgeProblem(o,
-				fmt.Sprintf("A box has side lengths %d, %d and %d and constant density %d. What is its first moment with respect to the xy-plane? (enter a number)", a, b, c, d),
+				fmt.Sprintf("Uma caixa tem lados de comprimentos %d, %d e %d e densidade constante %d. Qual é o seu momento de primeira ordem em relação ao plano xy? (insira um número)", a, b, c, d),
 				strconv.Itoa(ans),
-				fmt.Sprintf("The z-coordinate of the centroid is %d/2, so the moment is mass times that height: %d.", c, ans),
-				map[string]string{"kind": "first-moment"})
+				fmt.Sprintf("A coordenada z do centroide é %d/2, então o momento é a massa vezes essa altura: %d.", c, ans),
+				map[string]string{"kind": "momento-primeira-ordem"})
 		default:
 			p := 1 + rand.Intn(3)
 			q := 1 + rand.Intn(3)
@@ -264,9 +264,9 @@ func (g *calc3BridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			d := 2 + rand.Intn(4)
 			ans := d * x * y * z * (x*x + y*y) / 12
 			return calcBridgeProblem(o,
-				fmt.Sprintf("A box has side lengths %d, %d and %d and constant density %d. What is its moment of inertia about the z-axis? (enter a number)", x, y, z, d),
+				fmt.Sprintf("Uma caixa tem lados de comprimentos %d, %d e %d e densidade constante %d. Qual é o seu momento de inércia em relação ao eixo z? (insira um número)", x, y, z, d),
 				strconv.Itoa(ans),
-				fmt.Sprintf("The moment is density times volume times (a^2+b^2)/12: %d x %d x %d x %d x (%d^2+%d^2)/12 = %d.", d, x, y, z, x, y, ans),
+				fmt.Sprintf("O momento é a densidade vezes o volume vezes (a^2+b^2)/12: %d x %d x %d x %d x (%d^2+%d^2)/12 = %d.", d, x, y, z, x, y, ans),
 				map[string]string{"kind": "inertia"})
 		}
 	default: // normal_line
@@ -278,25 +278,25 @@ func (g *calc3BridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		case 1:
 			ans := 2 * a * p
 			return calcBridgeProblem(o,
-				fmt.Sprintf("For the surface \\(z=%d x^2+%d y^2\\), what is the x-component of the direction of the normal line at \\((x,y)=(%d,%d)\\)? (enter a number)", a, b, p, q),
+				fmt.Sprintf("Para a superfície \\(z=%d x^2+%d y^2\\), qual é a componente x da direção da reta normal em \\((x,y)=(%d,%d)\\)? (insira um número)", a, b, p, q),
 				strconv.Itoa(ans),
-				fmt.Sprintf("The normal direction is \\(\\langle 2ax,2by,-1\\rangle\\); at x=%d the x-component is %d.", p, ans),
-				map[string]string{"kind": "direction-x"})
+				fmt.Sprintf("A direção normal é \\(\\langle 2ax,2by,-1\\rangle\\); em x=%d a componente x é %d.", p, ans),
+				map[string]string{"kind": "direção-x"})
 		case 2:
 			ans := q * (1 + 2*b)
 			return calcBridgeProblem(o,
-				fmt.Sprintf("The normal line to \\(z=%d x^2+%d y^2\\) at \\((x,y)=(%d,%d)\\) is parametrized with \\(t=0\\) at the surface point. What is its y-coordinate at \\(t=1\\)? (enter a number)", a, b, p, q),
+				fmt.Sprintf("A reta normal a \\(z=%d x^2+%d y^2\\) em \\((x,y)=(%d,%d)\\) é parametrizada com \\(t=0\\) no ponto da superfície. Qual é a sua coordenada y em \\(t=1\\)? (insira um número)", a, b, p, q),
 				strconv.Itoa(ans),
-				fmt.Sprintf("The y-coordinate is %d + (2 x %d x %d) = %d.", q, b, q, ans),
-				map[string]string{"kind": "y-at-one"})
+				fmt.Sprintf("A coordenada y é %d + (2 x %d x %d) = %d.", q, b, q, ans),
+				map[string]string{"kind": "y-em-um"})
 		default:
 			z0 := a*p*p + b*q*q
 			ans := z0 - 1
 			return calcBridgeProblem(o,
-				fmt.Sprintf("The normal line to \\(z=%d x^2+%d y^2\\) at \\((x,y)=(%d,%d)\\) is parametrized with \\(t=0\\) at the surface point. What is its z-coordinate at \\(t=1\\)? (enter a number)", a, b, p, q),
+				fmt.Sprintf("A reta normal a \\(z=%d x^2+%d y^2\\) em \\((x,y)=(%d,%d)\\) é parametrizada com \\(t=0\\) no ponto da superfície. Qual é a sua coordenada z em \\(t=1\\)? (insira um número)", a, b, p, q),
 				strconv.Itoa(ans),
-				fmt.Sprintf("The z-coordinate is f(%d,%d) - 1 = %d - 1 = %d.", p, q, z0, ans),
-				map[string]string{"kind": "z-at-one"})
+				fmt.Sprintf("A coordenada z é f(%d,%d) - 1 = %d - 1 = %d.", p, q, z0, ans),
+				map[string]string{"kind": "z-em-um"})
 		}
 	}
 }

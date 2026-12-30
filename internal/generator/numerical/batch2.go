@@ -122,15 +122,15 @@ func (g *leastSquaresGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		ysStrs[i] = strconv.Itoa(ys[i])
 	}
 
-	subgoal1 := "Subgoal 1: State governing formula. The slope b of the least-squares regression line y = a + b x is given by b = s_xy / s_xx, where s_xy = \\sum (x_i - \\bar{x})(y_i - \\bar{y}) and s_xx = \\sum (x_i - \\bar{x})^2."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. For the given points, the sample means are \\bar{x} = %s and \\bar{y} = %s. The centred cross-sum is s_xy = %s and the centred sum of squares is s_xx = %s.",
+	subgoal1 := "Subobjetivo 1: Enunciar a fórmula que rege o cálculo. O coeficiente angular b da reta de regressão por mínimos quadrados y = a + b x é dado por b = s_xy / s_xx, onde s_xy = \\sum (x_i - \\bar{x})(y_i - \\bar{y}) e s_xx = \\sum (x_i - \\bar{x})^2."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substituir os parâmetros. Para os pontos dados, as médias amostrais são \\bar{x} = %s e \\bar{y} = %s. A soma cruzada centrada é s_xy = %s e a soma de quadrados centrada é s_xx = %s.",
 		decimal6(xbar), decimal6(ybar), decimal6(sxy), decimal6(sxx))
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Dividing yields slope b = %s / %s = %s.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Calcular e simplificar. A divisão resulta no coeficiente angular b = %s / %s = %s.",
 		decimal6(sxy), decimal6(sxx), answer)
 
 	return generator.Problem{
-		Question: "The least-squares line y = a + b x through the points with x values " + strings.Join(xsStrs, ", ") +
-			" and y values " + strings.Join(ysStrs, ", ") + " has slope b equal to the centred sum of x times y divided by the centred sum of x squared. What is b? (enter a decimal)",
+		Question: "A reta de mínimos quadrados y = a + b x pelos pontos com valores de x " + strings.Join(xsStrs, ", ") +
+			" e valores de y " + strings.Join(ysStrs, ", ") + " tem coeficiente angular b igual à soma centrada de x vezes y dividida pela soma centrada de x ao quadrado. Qual é b? (insira um decimal)",
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -235,15 +235,15 @@ func (g *normalEquationsGen) Generate(ctx generator.GeneratorContext) generator.
 		ysStrs[i] = strconv.Itoa(ys[i])
 	}
 
-	subgoal1 := "Subgoal 1: State governing formula. The normal equations for least squares determine that the regression line passes through the data centroid, giving intercept a = \\bar{y} - b \\bar{x}, where b = s_xy / s_xx."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. For the sample data, sample means are \\bar{x} = %s and \\bar{y} = %s with slope b = %s.",
+	subgoal1 := "Subobjetivo 1: Enunciar a fórmula que rege o cálculo. As equações normais para mínimos quadrados determinam que a reta de regressão passa pelo centroide dos dados, dando o intercepto a = \\bar{y} - b \\bar{x}, onde b = s_xy / s_xx."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substituir os parâmetros. Para os dados amostrais, as médias amostrais são \\bar{x} = %s e \\bar{y} = %s com coeficiente angular b = %s.",
 		decimal6(xbar), decimal6(ybar), decimal6(bVal))
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Evaluating the intercept gives a = %s - (%s * %s) = %s.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Calcular e simplificar. Calcular o intercepto dá a = %s - (%s * %s) = %s.",
 		decimal6(ybar), decimal6(bVal), decimal6(xbar), answer)
 
 	return generator.Problem{
-		Question: "The normal equations for the least-squares line y = a + b x through the points with x values " + strings.Join(xsStrs, ", ") +
-			" and y values " + strings.Join(ysStrs, ", ") + " give the intercept a = mean(y) − b·mean(x). What is a? (enter a decimal)",
+		Question: "As equações normais para a reta de mínimos quadrados y = a + b x pelos pontos com valores de x " + strings.Join(xsStrs, ", ") +
+			" e valores de y " + strings.Join(ysStrs, ", ") + " dão o intercepto a = média(y) − b·média(x). Qual é a? (insira um decimal)",
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -299,15 +299,15 @@ func (g *trapezoidGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		}
 	}
 
-	subgoal1 := "Subgoal 1: State governing formula. The single-interval trapezoid rule approximates the definite integral by T = (b - a)(f(a) + f(b)) / 2."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. For f(x) = x² on interval [%d, %d], the width is b - a = %d, with f(%d) = %d and f(%d) = %d.",
+	subgoal1 := "Subobjetivo 1: Enunciar a fórmula que rege o cálculo. A regra do trapézio de intervalo único aproxima a integral definida por T = (b - a)(f(a) + f(b)) / 2."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substituir os parâmetros. Para f(x) = x² no intervalo [%d, %d], a largura é b - a = %d, com f(%d) = %d e f(%d) = %d.",
 		a, b, b-a, a, a*a, b, b*b)
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Evaluating the trapezoid sum gives (%d)(%d + %d) / 2 = %s.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Avaliar e simplificar. Avaliar a soma do trapézio dá (%d)(%d + %d) / 2 = %s.",
 		b-a, a*a, b*b, answer)
 
 	return generator.Problem{
-		Question: "The trapezoid rule estimates the integral of f over the interval from a to b by (b − a)(f(a) + f(b))/2. For f(x) = x², a = " +
-			strconv.Itoa(a) + " and b = " + strconv.Itoa(b) + ", what is the estimate? (enter a decimal)",
+		Question: "A regra do trapézio estima a integral de f no intervalo de a até b por (b − a)(f(a) + f(b))/2. Para f(x) = x², a = " +
+			strconv.Itoa(a) + " e b = " + strconv.Itoa(b) + ", qual é a estimativa? (insira um decimal)",
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -346,15 +346,15 @@ func (g *midpointGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		}
 	}
 
-	subgoal1 := "Subgoal 1: State governing formula. The midpoint rule approximates the integral of f over [a, b] by M = (b - a) * f((a + b)/2)."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. For f(x) = x² on [%d, %d], the width is b - a = %d and the midpoint is m = %s with f(m) = %s.",
+	subgoal1 := "Subobjetivo 1: Enunciar a fórmula que rege. A regra do ponto médio aproxima a integral de f em [a, b] por M = (b - a) * f((a + b)/2)."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substituir os parâmetros. Para f(x) = x² em [%d, %d], a largura é b - a = %d e o ponto médio é m = %s com f(m) = %s.",
 		a, b, b-a, decimal6(m), decimal6(m*m))
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Evaluating the midpoint product gives (%d) * %s = %s.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Avaliar e simplificar. Avaliar o produto do ponto médio dá (%d) * %s = %s.",
 		b-a, decimal6(m*m), answer)
 
 	return generator.Problem{
-		Question: "The midpoint rule estimates the integral of f over the interval from a to b by (b − a)·f((a + b)/2). For f(x) = x², a = " +
-			strconv.Itoa(a) + " and b = " + strconv.Itoa(b) + ", what is the estimate? (enter a decimal)",
+		Question: "A regra do ponto médio estima a integral de f no intervalo de a até b por (b − a)·f((a + b)/2). Para f(x) = x², a = " +
+			strconv.Itoa(a) + " e b = " + strconv.Itoa(b) + ", qual é a estimativa? (insira um decimal)",
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -393,15 +393,15 @@ func (g *simpsonGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		}
 	}
 
-	subgoal1 := "Subgoal 1: State governing formula. Simpson's rule approximates the integral of f over [a, b] by S = ((b - a)/6) * (f(a) + 4 f(mid) + f(b))."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. For f(x) = x² on [%d, %d], the width is %d, midpoint is %s, f(%d) = %d, f(%d) = %d and f(mid) = %s.",
+	subgoal1 := "Subobjetivo 1: Enunciar a fórmula que rege. A regra de Simpson aproxima a integral de f em [a, b] por S = ((b - a)/6) * (f(a) + 4 f(mid) + f(b))."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substituir os parâmetros. Para f(x) = x² em [%d, %d], a largura é %d, o ponto médio é %s, f(%d) = %d, f(%d) = %d e f(mid) = %s.",
 		a, b, b-a, decimal6(m), a, a*a, b, b*b, decimal6(m*m))
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Evaluating gives (%d/6) * (%d + 4 * %s + %d) = %s.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Avaliar e simplificar. Avaliar dá (%d/6) * (%d + 4 * %s + %d) = %s.",
 		b-a, a*a, decimal6(m*m), b*b, answer)
 
 	return generator.Problem{
-		Question: "Simpson's rule estimates the integral of f over the interval from a to b by (b − a)(f(a) + 4 f(mid) + f(b))/6. For f(x) = x², a = " +
-			strconv.Itoa(a) + " and b = " + strconv.Itoa(b) + ", what is the estimate? (enter a decimal)",
+		Question: "A regra de Simpson estima a integral de f no intervalo de a até b por (b − a)(f(a) + 4 f(mid) + f(b))/6. Para f(x) = x², a = " +
+			strconv.Itoa(a) + " e b = " + strconv.Itoa(b) + ", qual é a estimativa? (insira um decimal)",
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -444,15 +444,15 @@ func (g *compositeGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		}
 	}
 
-	subgoal1 := "Subgoal 1: State governing formula. The composite trapezoid rule on [0, b] with n equal subintervals is T_n = h (f_0/2 + f_1 + ... + f_{n-1} + f_n/2), where h = b/n."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. For f(x) = x² on [0, %d] with n = %d subintervals, the width is h = %s and endpoints carry half-weight.",
+	subgoal1 := "Subobjetivo 1: Enunciar a fórmula que rege. A regra do trapézio composta em [0, b] com n subintervalos iguais é T_n = h (f_0/2 + f_1 + ... + f_{n-1} + f_n/2), onde h = b/n."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substituir os parâmetros. Para f(x) = x² em [0, %d] com n = %d subintervalos, a largura é h = %s e os extremos recebem peso meio.",
 		b, n, decimal6(h))
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Summing the weighted function values and multiplying by h yields T_n = %s.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Avaliar e simplificar. Somar os valores ponderados da função e multiplicar por h resulta em T_n = %s.",
 		answer)
 
 	return generator.Problem{
-		Question: "The composite trapezoid rule with n equal subintervals of width h on the interval from 0 to b is h(f_0/2 + f_1 + ... + f_{n−1} + f_n/2). For f(x) = x², b = " +
-			strconv.Itoa(b) + " and n = " + strconv.Itoa(n) + ", what is the estimate? (enter a decimal)",
+		Question: "A regra do trapézio composta com n subintervalos iguais de largura h no intervalo de 0 até b é h(f_0/2 + f_1 + ... + f_{n−1} + f_n/2). Para f(x) = x², b = " +
+			strconv.Itoa(b) + " e n = " + strconv.Itoa(n) + ", qual é a estimativa? (insira um decimal)",
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -494,15 +494,15 @@ func (g *gaussGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	est := 2.0 * math.Pow(1.0/3.0, float64(k))
 	answer := decimal6(est)
 
-	subgoal1 := "Subgoal 1: State governing formula. Two-point Gauss quadrature on [-1, 1] uses symmetric nodes at \\pm 1/\\sqrt{3} with unit weights, estimating the integral of f by f(-1/\\sqrt{3}) + f(1/\\sqrt{3})."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. For f(x) = x^{2k} with k = %d (degree 2k = %d), each node contributes (\\pm 1/\\sqrt{3})^{%d} = (1/3)^%d = %s.",
+	subgoal1 := "Subobjetivo 1: Enunciar a fórmula que rege. A quadratura de Gauss de dois pontos em [-1, 1] usa nós simétricos em \\pm 1/\\sqrt{3} com pesos unitários, estimando a integral de f por f(-1/\\sqrt{3}) + f(1/\\sqrt{3})."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substituir os parâmetros. Para f(x) = x^{2k} com k = %d (grau 2k = %d), cada nó contribui com (\\pm 1/\\sqrt{3})^{%d} = (1/3)^%d = %s.",
 		k, 2*k, 2*k, k, decimal6(math.Pow(1.0/3.0, float64(k))))
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Adding both node contributions gives 2 * (1/3)^%d = %s.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Avaliar e simplificar. Somar as contribuições dos dois nós dá 2 * (1/3)^%d = %s.",
 		k, answer)
 
 	return generator.Problem{
-		Question: "Two-point Gauss quadrature on the interval from minus one to one uses the nodes at plus and minus one over the square root of three, with equal weights, so it estimates the integral of f by f(node) + f(−node). For f(x) = x raised to the power 2k with k = " +
-			strconv.Itoa(k) + " (power " + strconv.Itoa(2*k) + "), what is the estimate? (enter a decimal)",
+		Question: "A quadratura de Gauss de dois pontos no intervalo de menos um até um usa os nós em mais e menos um sobre a raiz quadrada de três, com pesos iguais, então estima a integral de f por f(nó) + f(−nó). Para f(x) = x elevado à potência 2k com k = " +
+			strconv.Itoa(k) + " (potência " + strconv.Itoa(2*k) + "), qual é a estimativa? (insira um decimal)",
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -589,16 +589,16 @@ func (g *eliminationGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	det := a*d - b*c
 	num := a*f - c*e
 
-	subgoal1 := "Subgoal 1: State governing formula. Gaussian elimination eliminates x by subtracting (c/a) times the first row from the second, giving y = (a f - c e) / (a d - b c)."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. For a = %d, b = %d, c = %d, d = %d, e = %d and f = %d, the numerator is a f - c e = (%d)(%d) - (%d)(%d) = %d and the pivot determinant is a d - b c = (%d)(%d) - (%d)(%d) = %d.",
+	subgoal1 := "Subobjetivo 1: Enunciar a fórmula que rege. A eliminação de Gauss elimina x subtraindo (c/a) vezes a primeira linha da segunda, dando y = (a f - c e) / (a d - b c)."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substituir os parâmetros. Para a = %d, b = %d, c = %d, d = %d, e = %d e f = %d, o numerador é a f - c e = (%d)(%d) - (%d)(%d) = %d e o determinante pivô é a d - b c = (%d)(%d) - (%d)(%d) = %d.",
 		a, b, c, d, e, f, a, f, c, e, num, a, d, b, c, det)
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Dividing gives y = %d / %d = %s.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Avaliar e simplificar. Dividir dá y = %d / %d = %s.",
 		num, det, answer)
 
 	return generator.Problem{
-		Question: "Solve the linear system a x + b y = e and c x + d y = f by Gaussian elimination. For a = " +
+		Question: "Resolva o sistema linear a x + b y = e e c x + d y = f por eliminação de Gauss. Para a = " +
 			strconv.Itoa(a) + ", b = " + strconv.Itoa(b) + ", c = " + strconv.Itoa(c) + ", d = " + strconv.Itoa(d) +
-			", e = " + strconv.Itoa(e) + " and f = " + strconv.Itoa(f) + ", what is y? (enter a decimal)",
+			", e = " + strconv.Itoa(e) + " e f = " + strconv.Itoa(f) + ", qual é y? (insira um decimal)",
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -658,16 +658,16 @@ func (g *luGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		}
 	}
 
-	subgoal1 := "Subgoal 1: State governing formula. In the LU factorization A = L U of a 2x2 matrix without pivoting, the elimination multiplier in L is l_21 = a_21 / a_11 = c / a."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. From the given matrix, the pivot entry is a_11 = a = %d and the entry below the pivot is a_21 = c = %d.",
+	subgoal1 := "Subobjetivo 1: Enunciar a fórmula que rege. Na decomposição LU A = L U de uma matriz 2x2 sem pivoteamento, o multiplicador de eliminação em L é l_21 = a_21 / a_11 = c / a."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substituir os parâmetros. Da matriz dada, a entrada pivô é a_11 = a = %d e a entrada abaixo do pivô é a_21 = c = %d.",
 		a, c)
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Dividing gives multiplier l_21 = %d / %d = %s.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Avaliar e simplificar. Dividir dá o multiplicador l_21 = %d / %d = %s.",
 		c, a, answer)
 
 	return generator.Problem{
-		Question: "For the matrix whose first row is a and b and second row is c and d, the elimination multiplier in the LU factorization is c divided by a. For a = " +
-			strconv.Itoa(a) + ", b = " + strconv.Itoa(b) + ", c = " + strconv.Itoa(c) + " and d = " + strconv.Itoa(d) +
-			", what is the multiplier? (enter a decimal)",
+		Question: "Para a matriz cuja primeira linha é a e b e a segunda linha é c e d, o multiplicador de eliminação na decomposição LU é c dividido por a. Para a = " +
+			strconv.Itoa(a) + ", b = " + strconv.Itoa(b) + ", c = " + strconv.Itoa(c) + " e d = " + strconv.Itoa(d) +
+			", qual é o multiplicador? (insira um decimal)",
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -716,16 +716,16 @@ func (g *jacobiGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		}
 	}
 
-	subgoal1 := "Subgoal 1: State governing formula. One step of the Jacobi method solves row 1 for x using the iterate value from the previous step: x^{(k+1)} = (e - b y^{(k)}) / a."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. For equation %d x + %d y = %d with previous iterate y = %d, the remaining term is b y = (%d)(%d) = %d.",
+	subgoal1 := "Subobjetivo 1: Enunciar a fórmula que rege o método. Um passo do método de Jacobi resolve a linha 1 para x usando o valor da iteração anterior: x^{(k+1)} = (e - b y^{(k)}) / a."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substituir os parâmetros. Para a equação %d x + %d y = %d com a iteração anterior y = %d, o termo restante é b y = (%d)(%d) = %d.",
 		a, b, e, y0, b, y0, b*y0)
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Evaluating gives x = (%d - %d) / %d = %s.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Calcular e simplificar. Calculando, obtém-se x = (%d - %d) / %d = %s.",
 		e, b*y0, a, answer)
 
 	return generator.Problem{
-		Question: "One step of the Jacobi iteration solves each equation for its own unknown using the previous values. For the equation " +
-			strconv.Itoa(a) + " x + " + strconv.Itoa(b) + " y = " + strconv.Itoa(e) + " with the previous value y = " +
-			strconv.Itoa(y0) + ", what is the new x? (enter a decimal)",
+		Question: "Um passo da iteração de Jacobi resolve cada equação para sua própria incógnita usando os valores anteriores. Para a equação " +
+			strconv.Itoa(a) + " x + " + strconv.Itoa(b) + " y = " + strconv.Itoa(e) + " com o valor anterior y = " +
+			strconv.Itoa(y0) + ", qual é o novo x? (digite um decimal)",
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -801,16 +801,16 @@ func (g *powerMethodGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		}
 	}
 
-	subgoal1 := "Subgoal 1: State governing formula. The power method converges to the dominant eigenvalue of a matrix; for a 2x2 symmetric matrix, the larger eigenvalue is \\lambda_1 = (a + d)/2 + \\sqrt{((a - d)/2)^2 + b^2}."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. For a = %d, d = %d and b = %d, the diagonal midpoint is (a + d)/2 = %s and the radius term is \\sqrt{((%d - %d)/2)^2 + %d^2} = \\sqrt{%s + %d} = %s.",
+	subgoal1 := "Subobjetivo 1: Enunciar a fórmula que rege o método. O método das potências converge para o autovalor dominante de uma matriz; para uma matriz simétrica 2x2, o maior autovalor é \\lambda_1 = (a + d)/2 + \\sqrt{((a - d)/2)^2 + b^2}."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substituir os parâmetros. Para a = %d, d = %d e b = %d, o ponto médio da diagonal é (a + d)/2 = %s e o termo do raio é \\sqrt{((%d - %d)/2)^2 + %d^2} = \\sqrt{%s + %d} = %s.",
 		a, d, b, decimal6(mid), a, d, b, decimal6(math.Pow(float64(a-d)/2.0, 2)), b*b, decimal6(rad))
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Summing the center and radius yields dominant eigenvalue \\lambda_1 = %s + %s = %s.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Calcular e simplificar. Somando o centro e o raio, obtém-se o autovalor dominante \\lambda_1 = %s + %s = %s.",
 		decimal6(mid), decimal6(rad), answer)
 
 	return generator.Problem{
-		Question: "The power method converges to the dominant eigenvalue of a matrix. For the symmetric matrix with diagonal entries a = " +
-			strconv.Itoa(a) + " and d = " + strconv.Itoa(d) + " and off-diagonal entry b = " + strconv.Itoa(b) +
-			", the dominant eigenvalue is (a + d)/2 + sqrt(((a − d)/2)² + b²). What is it? (enter a decimal)",
+		Question: "O método das potências converge para o autovalor dominante de uma matriz. Para a matriz simétrica com entradas da diagonal a = " +
+			strconv.Itoa(a) + " e d = " + strconv.Itoa(d) + " e entrada fora da diagonal b = " + strconv.Itoa(b) +
+			", o autovalor dominante é (a + d)/2 + sqrt(((a − d)/2)² + b²). Qual é ele? (digite um decimal)",
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{

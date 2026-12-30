@@ -71,23 +71,23 @@ func w21Reciprocal(kp int) generator.Problem {
 		n := w21N(1, 30)
 		w21I(f, "n", n)
 		return w21P(kp,
-			fmt.Sprintf("What is the magnitude of the coefficient in the derivative of 1/x^%d? (enter a number)", n),
+			fmt.Sprintf("Qual é o módulo do coeficiente na derivada de 1/x^%d? (insira um número)", n),
 			strconv.Itoa(n),
-			fmt.Sprintf("The derivative is -%d/x^%d, so the coefficient has magnitude %d.", n, n+1, n), f)
+			fmt.Sprintf("A derivada é -%d/x^%d, então o coeficiente tem módulo %d.", n, n+1, n), f)
 	case 2:
 		a := w21N(1, 20)
 		w21I(f, "a", a)
 		return w21P(kp,
-			fmt.Sprintf("For g(x)=x, the derivative of 1/g at x=%d is -1/a^2. What is a^2? (enter a number)", a),
+			fmt.Sprintf("Para g(x)=x, a derivada de 1/g em x=%d é -1/a^2. Quanto é a^2? (insira um número)", a),
 			strconv.Itoa(a*a),
-			fmt.Sprintf("At x=%d the squared denominator is %d.", a, a*a), f)
+			fmt.Sprintf("Em x=%d o denominador ao quadrado é %d.", a, a*a), f)
 	default:
 		q := w21N(1, 30)
 		w21I(f, "q", q)
 		return w21P(kp,
-			fmt.Sprintf("At a point where u=1 and u'=%d, the derivative of 1/u is -q. What is q? (enter a number)", q),
+			fmt.Sprintf("Em um ponto onde u=1 e u'=%d, a derivada de 1/u é -q. Quanto é q? (insira um número)", q),
 			strconv.Itoa(q),
-			fmt.Sprintf("The reciprocal rule gives -u'/u^2 = -%d, so q=%d.", q, q), f)
+			fmt.Sprintf("A regra do recíproco dá -u'/u^2 = -%d, então q=%d.", q, q), f)
 	}
 }
 
@@ -98,25 +98,25 @@ func w21Leibniz(kp int) generator.Problem {
 		n := w21N(1, 20)
 		w21I(f, "n", n)
 		return w21P(kp,
-			fmt.Sprintf("How many terms does the %d-th derivative of a product have? (enter a number)", n),
+			fmt.Sprintf("Quantos termos tem a %d-ésima derivada de um produto? (insira um número)", n),
 			strconv.Itoa(n+1),
-			fmt.Sprintf("The orders split as 0 through %d, giving %d terms.", n, n+1), f)
+			fmt.Sprintf("As ordens se dividem de 0 até %d, dando %d termos.", n, n+1), f)
 	case 2:
 		n := w21N(2, 15)
 		k := w21N(1, n-1)
 		w21I(f, "n", n)
 		w21I(f, "k", k)
 		return w21P(kp,
-			fmt.Sprintf("In the %d-th derivative of a product, what is the coefficient of the term with %d derivatives on the second factor? (enter a number)", n, k),
+			fmt.Sprintf("Na %d-ésima derivada de um produto, qual é o coeficiente do termo com %d derivadas no segundo fator? (insira um número)", n, k),
 			strconv.Itoa(w21Binom(n, k)),
-			fmt.Sprintf("The coefficient is C(%d,%d), which is %d.", n, k, w21Binom(n, k)), f)
+			fmt.Sprintf("O coeficiente é C(%d,%d), que é %d.", n, k, w21Binom(n, k)), f)
 	default:
 		d := w21N(1, 20)
 		w21I(f, "d", d)
 		return w21P(kp,
-			fmt.Sprintf("One factor is a polynomial of degree %d. How many terms survive in a high-order Leibniz expansion? (enter a number)", d),
+			fmt.Sprintf("Um fator é um polinômio de grau %d. Quantos termos sobrevivem em uma expansão de Leibniz de ordem alta? (insira um número)", d),
 			strconv.Itoa(d+1),
-			fmt.Sprintf("The polynomial contributes derivatives of order 0 through %d, so %d terms survive.", d, d+1), f)
+			fmt.Sprintf("O polinômio contribui com derivadas de ordem 0 até %d, então %d termos sobrevivem.", d, d+1), f)
 	}
 }
 
@@ -129,7 +129,7 @@ func w21LinearError(kp int) generator.Problem {
 		w21I(f, "m", m)
 		w21I(f, "d", d)
 		return w21P(kp,
-			fmt.Sprintf("A function has second-derivative bound %d and the step is %d. The error bound is M d^2/2. What is the bound? (enter a number)", 2*m, d),
+			fmt.Sprintf("Uma função tem limitante da segunda derivada %d e o passo é %d. O limitante do erro é M d^2/2. Qual é o limitante? (insira um número)", 2*m, d),
 			strconv.Itoa(m*d*d),
 			fmt.Sprintf("M d^2/2 = %d * %d^2 / 2 = %d.", 2*m, d, m*d*d), f)
 	case 2:
@@ -138,16 +138,16 @@ func w21LinearError(kp int) generator.Problem {
 		w21I(f, "m", bigM)
 		w21I(f, "d", d)
 		return w21P(kp,
-			fmt.Sprintf("The second-derivative bound is %d and the step is %d. What is the linear-approximation error bound? (enter a number)", bigM, d),
+			fmt.Sprintf("O limitante da segunda derivada é %d e o passo é %d. Qual é o limitante do erro da aproximação linear? (insira um número)", bigM, d),
 			strconv.Itoa(bigM*d*d/2),
 			fmt.Sprintf("%d * %d^2 / 2 = %d.", bigM, d, bigM*d*d/2), f)
 	default:
 		k := w21N(2, 12)
 		w21I(f, "k", k)
 		return w21P(kp,
-			fmt.Sprintf("The step is multiplied by %d. By what factor does the linear-approximation error bound change? (enter a number)", k),
+			fmt.Sprintf("O passo é multiplicado por %d. Por qual fator o limitante do erro da aproximação linear muda? (insira um número)", k),
 			strconv.Itoa(k*k),
-			fmt.Sprintf("The error scales with the square of the step, so the factor is %d^2 = %d.", k, k*k), f)
+			fmt.Sprintf("O erro escala com o quadrado do passo, então o fator é %d^2 = %d.", k, k*k), f)
 	}
 }
 
@@ -158,25 +158,25 @@ func w21Stolz(kp int) generator.Problem {
 		p := w21N(2, 20)
 		w21I(f, "p", p)
 		return w21P(kp,
-			fmt.Sprintf("For a_n=n^p and b_n=n^(p+1), the difference ratio tends to p/(p+1). What is p+1? p is %d. (enter a number)", p),
+			fmt.Sprintf("Para a_n=n^p e b_n=n^(p+1), a razão das diferenças tende a p/(p+1). Quanto é p+1? p é %d. (insira um número)", p),
 			strconv.Itoa(p+1),
-			fmt.Sprintf("The numerator exponent is %d, so the denominator exponent is %d.", p, p+1), f)
+			fmt.Sprintf("O expoente do numerador é %d, então o expoente do denominador é %d.", p, p+1), f)
 	case 2:
 		k := w21N(1, 20)
 		w21I(f, "k", k)
 		return w21P(kp,
-			fmt.Sprintf("For b_n=n^%d, the difference ratio tends to k+1. What is k+1? (enter a number)", k),
+			fmt.Sprintf("Para b_n=n^%d, a razão das diferenças tende a k+1. Quanto é k+1? (insira um número)", k),
 			strconv.Itoa(k+1),
-			fmt.Sprintf("The exponent of the denominator is %d, so the limit is %d.", k, k+1), f)
+			fmt.Sprintf("O expoente do denominador é %d, então o limite é %d.", k, k+1), f)
 	default:
 		p := w21N(2, 9)
 		q := p + w21N(1, 6)
 		w21I(f, "p", p)
 		w21I(f, "q", q)
 		return w21P(kp,
-			fmt.Sprintf("For a_n=%d^n and b_n=%d^n, the difference ratio tends to q/p. What is q? (enter a number)", q, p),
+			fmt.Sprintf("Para a_n=%d^n e b_n=%d^n, a razão das diferenças tende a q/p. Quanto é q? (insira um número)", q, p),
 			strconv.Itoa(q),
-			fmt.Sprintf("The numerator base is %d, so q=%d.", q, q), f)
+			fmt.Sprintf("A base do numerador é %d, então q=%d.", q, q), f)
 	}
 }
 
@@ -192,23 +192,23 @@ func w21Recursive(kp int) generator.Problem {
 		}
 		// steps counts k, k/2, ... down to 1; halvings needed to drop below 1.
 		return w21P(kp,
-			fmt.Sprintf("The sequence starts at %d and halves each step. How many halvings are needed to drop below 1? (enter a number)", k),
+			fmt.Sprintf("A sequência começa em %d e se divide pela metade a cada passo. Quantas divisões pela metade são necessárias para cair abaixo de 1? (insira um número)", k),
 			strconv.Itoa(steps),
-			fmt.Sprintf("Halving %d repeatedly: %d halvings reach 1 and one more drops below it.", k, steps-1), f)
+			fmt.Sprintf("Dividindo %d pela metade repetidamente: %d divisões pela metade chegam a 1 e mais uma o deixa abaixo disso.", k, steps-1), f)
 	case 2:
 		a := w21N(1, 30)
 		w21I(f, "a", a)
 		return w21P(kp,
-			fmt.Sprintf("The recursion is x(n+1)=(x(n)+%d)/2. What is the limit? (enter a number)", a),
+			fmt.Sprintf("A recursão é x(n+1)=(x(n)+%d)/2. Qual é o limite? (insira um número)", a),
 			strconv.Itoa(a),
-			fmt.Sprintf("The fixed point solves x=(x+%d)/2, so x=%d.", a, a), f)
+			fmt.Sprintf("O ponto fixo resolve x=(x+%d)/2, então x=%d.", a, a), f)
 	default:
 		c := w21N(1, 30)
 		w21I(f, "c", c)
 		return w21P(kp,
-			fmt.Sprintf("The recursion is x(n+1)=x(n)/2+%d. What is the limit? (enter a number)", c),
+			fmt.Sprintf("A recursão é x(n+1)=x(n)/2+%d. Qual é o limite? (insira um número)", c),
 			strconv.Itoa(2*c),
-			fmt.Sprintf("The fixed point is c/(1-1/2)=2c, which is %d.", 2*c), f)
+			fmt.Sprintf("O ponto fixo é c/(1-1/2)=2c, que é %d.", 2*c), f)
 	}
 }
 
@@ -221,18 +221,18 @@ func w21Periodic(kp int) generator.Problem {
 		w21I(f, "i", i)
 		w21I(f, "k", k)
 		return w21P(kp,
-			fmt.Sprintf("A periodic function has integral %d over one period. What is its integral over %d periods? (enter a number)", i, k),
+			fmt.Sprintf("Uma função periódica tem integral %d em um período. Qual é a sua integral em %d períodos? (insira um número)", i, k),
 			strconv.Itoa(k*i),
-			fmt.Sprintf("Each period contributes %d, so %d periods contribute %d.", i, k, k*i), f)
+			fmt.Sprintf("Cada período contribui com %d, então %d períodos contribuem com %d.", i, k, k*i), f)
 	case 2:
 		i := w21N(2, 40)
 		j := w21N(1, i-1)
 		w21I(f, "i", i)
 		w21I(f, "j", j)
 		return w21P(kp,
-			fmt.Sprintf("Over one full period the integral is %d and over the first half it is %d. What is the integral over the second half? (enter a number)", i, j),
+			fmt.Sprintf("Em um período completo a integral é %d e na primeira metade é %d. Qual é a integral na segunda metade? (insira um número)", i, j),
 			strconv.Itoa(i-j),
-			fmt.Sprintf("The halves add to the whole, so the second half contributes %d-%d=%d.", i, j, i-j), f)
+			fmt.Sprintf("As metades somam o todo, então a segunda metade contribui com %d-%d=%d.", i, j, i-j), f)
 	default:
 		t := w21N(1, 10)
 		q := w21N(1, 12)
@@ -240,8 +240,8 @@ func w21Periodic(kp int) generator.Problem {
 		w21I(f, "i", i)
 		w21I(f, "t", t)
 		return w21P(kp,
-			fmt.Sprintf("A periodic function has period %d and integral %d over that period. What is its average value? (enter a number)", t, i),
+			fmt.Sprintf("Uma função periódica tem período %d e integral %d nesse período. Qual é o seu valor médio? (insira um número)", t, i),
 			strconv.Itoa(q),
-			fmt.Sprintf("The average is the integral divided by the period: %d/%d=%d.", i, t, q), f)
+			fmt.Sprintf("A média é a integral dividida pelo período: %d/%d=%d.", i, t, q), f)
 	}
 }

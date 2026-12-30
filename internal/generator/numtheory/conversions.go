@@ -68,15 +68,15 @@ func (g *legendreConvertedGen) Generate(ctx generator.GeneratorContext) generato
 	var explanation string
 	switch ans {
 	case 0:
-		explanation = fmt.Sprintf("%d is divisible by %d, so the Legendre symbol (%d/%d) is 0.", a, p, a, p)
+		explanation = fmt.Sprintf("%d é divisível por %d, então o símbolo de Legendre (%d/%d) é 0.", a, p, a, p)
 	case 1:
-		explanation = fmt.Sprintf("%d is a quadratic residue modulo %d, so the Legendre symbol (%d/%d) is 1.", a, p, a, p)
+		explanation = fmt.Sprintf("%d é um resíduo quadrático módulo %d, então o símbolo de Legendre (%d/%d) é 1.", a, p, a, p)
 	case -1:
-		explanation = fmt.Sprintf("%d is a quadratic non-residue modulo %d, so the Legendre symbol (%d/%d) is -1.", a, p, a, p)
+		explanation = fmt.Sprintf("%d é um não resíduo quadrático módulo %d, então o símbolo de Legendre (%d/%d) é -1.", a, p, a, p)
 	}
 
 	return generator.Problem{
-		Question:    fmt.Sprintf("Compute the value of the Legendre symbol (%d/%d).", a, p),
+		Question:    fmt.Sprintf("Calcule o valor do símbolo de Legendre (%d/%d).", a, p),
 		Answer:      convInt(ans),
 		Explanation: explanation,
 		Facts: map[string]string{
@@ -123,19 +123,19 @@ func (g *mobiusConvertedGen) Generate(ctx generator.GeneratorContext) generator.
 	var explanation string
 	switch mu {
 	case 0:
-		explanation = fmt.Sprintf("%d has a squared prime factor, so μ(%d) is 0.", n, n)
+		explanation = fmt.Sprintf("%d tem um fator primo ao quadrado, então μ(%d) é 0.", n, n)
 	case 1:
 		if n == 1 {
-			explanation = "By definition, μ(1) is 1."
+			explanation = "Por definição, μ(1) é 1."
 		} else {
-			explanation = fmt.Sprintf("%d has an even number of distinct prime factors and no squared prime factor, so μ(%d) is 1.", n, n)
+			explanation = fmt.Sprintf("%d tem um número par de fatores primos distintos e nenhum fator primo ao quadrado, então μ(%d) é 1.", n, n)
 		}
 	case -1:
-		explanation = fmt.Sprintf("%d has an odd number of distinct prime factors and no squared prime factor, so μ(%d) is -1.", n, n)
+		explanation = fmt.Sprintf("%d tem um número ímpar de fatores primos distintos e nenhum fator primo ao quadrado, então μ(%d) é -1.", n, n)
 	}
 
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is the value of the Möbius function μ(%d)?", n),
+		Question:    fmt.Sprintf("Qual é o valor da função de Möbius μ(%d)?", n),
 		Answer:      convInt(mu),
 		Explanation: explanation,
 		Facts: map[string]string{
@@ -176,9 +176,9 @@ func (g *orderModConvertedGen) Generate(ctx generator.GeneratorContext) generato
 	ord := multiplicativeOrder(a, m)
 
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is the multiplicative order of %d modulo %d?", a, m),
+		Question:    fmt.Sprintf("Qual é a ordem multiplicativa de %d módulo %d?", a, m),
 		Answer:      convInt(ord),
-		Explanation: fmt.Sprintf("The powers of %d modulo %d cycle with period %d, which is the smallest positive integer k with %d^k ≡ 1 (mod %d).", a, m, ord, a, m),
+		Explanation: fmt.Sprintf("As potências de %d módulo %d se repetem com período %d, que é o menor inteiro positivo k com %d^k ≡ 1 (mod %d).", a, m, ord, a, m),
 		Facts: map[string]string{
 			"a":      convInt(a),
 			"m":      convInt(m),

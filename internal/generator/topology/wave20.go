@@ -93,19 +93,19 @@ func w20SurfConnectedSum(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		chi := 2 - 2*(g1+g2)
-		return w20T(kp, fmt.Sprintf("Two closed orientable surfaces have genera %d and %d. What is the Euler characteristic of their connected sum?", g1, g2),
-			strconv.Itoa(chi), fmt.Sprintf("The connected sum satisfies \\(\\chi(S_1 \\# S_2)=\\chi(S_1)+\\chi(S_2)-2\\). With \\(\\chi=2-2g\\) for each surface, the genus adds: \\(\\chi=2-2(%d+%d)=%d\\).", g1, g2, chi), f)
+		return w20T(kp, fmt.Sprintf("Duas superfícies fechadas orientáveis têm gêneros %d e %d. Qual é a característica de Euler da soma conexa delas?", g1, g2),
+			strconv.Itoa(chi), fmt.Sprintf("A soma conexa satisfaz \\(\\chi(S_1 \\# S_2)=\\chi(S_1)+\\chi(S_2)-2\\). Com \\(\\chi=2-2g\\) para cada superfície, os gêneros se somam: \\(\\chi=2-2(%d+%d)=%d\\).", g1, g2, chi), f)
 	case 2:
 		chi1, chi2 := 2-2*g1, 2-2*g2
 		w20I(f, "chi1", chi1)
 		w20I(f, "chi2", chi2)
 		chi := chi1 + chi2 - 2
-		return w20T(kp, fmt.Sprintf("A surface with \\(\\chi=%d\\) is glued to one with \\(\\chi=%d\\) by a connected sum. What is the Euler characteristic of the result?", chi1, chi2),
-			strconv.Itoa(chi), fmt.Sprintf("The connected sum subtracts one disk from each surface before gluing, so \\(\\chi=\\chi_1+\\chi_2-2=%d+%d-2=%d\\).", chi1, chi2, chi), f)
+		return w20T(kp, fmt.Sprintf("Uma superfície com \\(\\chi=%d\\) é colada a outra com \\(\\chi=%d\\) por uma soma conexa. Qual é a característica de Euler do resultado?", chi1, chi2),
+			strconv.Itoa(chi), fmt.Sprintf("A soma conexa remove um disco de cada superfície antes de colar, então \\(\\chi=\\chi_1+\\chi_2-2=%d+%d-2=%d\\).", chi1, chi2, chi), f)
 	default:
 		genus := g1 + g2
-		return w20T(kp, fmt.Sprintf("A surface of genus %d is connected-summed with one of genus %d. What is the genus of the result?", g1, g2),
-			strconv.Itoa(genus), fmt.Sprintf("Connected sum adds orientable genera: \\(%d+%d=%d\\).", g1, g2, genus), f)
+		return w20T(kp, fmt.Sprintf("Uma superfície de gênero %d é somada conexamente a uma de gênero %d. Qual é o gênero do resultado?", g1, g2),
+			strconv.Itoa(genus), fmt.Sprintf("A soma conexa adiciona os gêneros orientáveis: \\(%d+%d=%d\\).", g1, g2, genus), f)
 	}
 }
 
@@ -116,17 +116,17 @@ func w20SurfCrosscap(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		chi := 2 - k
-		return w20T(kp, fmt.Sprintf("The nonorientable surface \\(N_{%d}\\) is the connected sum of %d projective planes. What is its Euler characteristic?", k, k),
-			strconv.Itoa(chi), fmt.Sprintf("A connected sum of \\(k\\) projective planes has \\(\\chi=2-k=2-%d=%d\\).", k, chi), f)
+		return w20T(kp, fmt.Sprintf("A superfície não orientável \\(N_{%d}\\) é a soma conexa de %d planos projetivos. Qual é a sua característica de Euler?", k, k),
+			strconv.Itoa(chi), fmt.Sprintf("Uma soma conexa de \\(k\\) planos projetivos tem \\(\\chi=2-k=2-%d=%d\\).", k, chi), f)
 	case 2:
 		chi := 2 - k
 		w20I(f, "chi", chi)
-		return w20T(kp, fmt.Sprintf("A connected sum of projective planes has Euler characteristic %d. How many projective planes does it contain?", chi),
-			strconv.Itoa(k), fmt.Sprintf("Solve \\(2-k=%d\\), so \\(k=2-%d=%d\\).", chi, chi, k), f)
+		return w20T(kp, fmt.Sprintf("Uma soma conexa de planos projetivos tem característica de Euler %d. Quantos planos projetivos ela contém?", chi),
+			strconv.Itoa(k), fmt.Sprintf("Resolva \\(2-k=%d\\), então \\(k=2-%d=%d\\).", chi, chi, k), f)
 	default:
 		genus := k - 1
-		return w20T(kp, fmt.Sprintf("What is the genus of the orientable double cover of \\(N_{%d}\\), the connected sum of %d projective planes?", k, k),
-			strconv.Itoa(genus), fmt.Sprintf("The orientable double cover of \\(N_k\\) is the orientable surface of genus \\(k-1=%d-1=%d\\).", k, genus), f)
+		return w20T(kp, fmt.Sprintf("Qual é o gênero do recobrimento duplo orientável de \\(N_{%d}\\), a soma conexa de %d planos projetivos?", k, k),
+			strconv.Itoa(genus), fmt.Sprintf("O recobrimento duplo orientável de \\(N_k\\) é a superfície orientável de gênero \\(k-1=%d-1=%d\\).", k, genus), f)
 	}
 }
 
@@ -137,16 +137,16 @@ func w20SurfHandle(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		oneHandles := 2 * g
-		return w20T(kp, fmt.Sprintf("A closed orientable surface of genus %d is built from one 0-handle, some 1-handles and one 2-handle. How many 1-handles are needed?", g),
-			strconv.Itoa(oneHandles), fmt.Sprintf("Each handle adds one to the genus and contributes two 1-handles, so \\(2g=2\\cdot %d=%d\\).", g, oneHandles), f)
+		return w20T(kp, fmt.Sprintf("Uma superfície fechada orientável de gênero %d é construída a partir de uma 0-alça, algumas 1-alças e uma 2-alça. Quantas 1-alças são necessárias?", g),
+			strconv.Itoa(oneHandles), fmt.Sprintf("Cada alça adiciona um ao gênero e contribui com duas 1-alças, então \\(2g=2\\cdot %d=%d\\).", g, oneHandles), f)
 	case 2:
 		total := 2*g + 2
-		return w20T(kp, fmt.Sprintf("A genus-%d handle decomposition uses one 0-handle, \\(2g\\) 1-handles and one 2-handle. How many handles are there in total?", g),
-			strconv.Itoa(total), fmt.Sprintf("The total is \\(1+2g+1=2g+2=2\\cdot %d+2=%d\\).", g, total), f)
+		return w20T(kp, fmt.Sprintf("Uma decomposição em alças de gênero %d usa uma 0-alça, \\(2g\\) 1-alças e uma 2-alça. Quantas alças há no total?", g),
+			strconv.Itoa(total), fmt.Sprintf("O total é \\(1+2g+1=2g+2=2\\cdot %d+2=%d\\).", g, total), f)
 	default:
 		chi := 1 - 2*g
-		return w20T(kp, fmt.Sprintf("A surface is built from one 0-handle and %d 1-handles, with no 2-handle. What is its Euler characteristic?", 2*g),
-			strconv.Itoa(chi), fmt.Sprintf("Handles contribute with sign: \\(\\chi=1-(2g)=1-%d=%d\\).", 2*g, chi), f)
+		return w20T(kp, fmt.Sprintf("Uma superfície é construída a partir de uma 0-alça e %d 1-alças, sem 2-alça. Qual é a sua característica de Euler?", 2*g),
+			strconv.Itoa(chi), fmt.Sprintf("As alças contribuem com sinal: \\(\\chi=1-(2g)=1-%d=%d\\).", 2*g, chi), f)
 	}
 }
 
@@ -157,17 +157,17 @@ func w20SurfEuler(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		chi := 2 - 2*g
-		return w20T(kp, fmt.Sprintf("What is the Euler characteristic of the closed orientable surface of genus %d?", g),
-			strconv.Itoa(chi), fmt.Sprintf("For a closed orientable genus-\\(g\\) surface, \\(\\chi=2-2g=2-2\\cdot %d=%d\\).", g, chi), f)
+		return w20T(kp, fmt.Sprintf("Qual é a característica de Euler da superfície orientável fechada de gênero %d?", g),
+			strconv.Itoa(chi), fmt.Sprintf("Para uma superfície orientável fechada de gênero \\(g\\), \\(\\chi=2-2g=2-2\\cdot %d=%d\\).", g, chi), f)
 	case 2:
 		chi := 2 - 2*g
 		w20I(f, "chi", chi)
-		return w20T(kp, fmt.Sprintf("A closed orientable surface has Euler characteristic %d. What is its genus?", chi),
-			strconv.Itoa(g), fmt.Sprintf("Solve \\(2-2g=%d\\), so \\(g=(2-%d)/2=%d\\).", chi, chi, g), f)
+		return w20T(kp, fmt.Sprintf("Uma superfície orientável fechada tem característica de Euler %d. Qual é o seu gênero?", chi),
+			strconv.Itoa(g), fmt.Sprintf("Resolva \\(2-2g=%d\\), então \\(g=(2-%d)/2=%d\\).", chi, chi, g), f)
 	default:
 		b1 := 2 * g
-		return w20T(kp, fmt.Sprintf("What is the first Betti number \\(b_1\\) of the closed orientable surface of genus %d?", g),
-			strconv.Itoa(b1), fmt.Sprintf("The first Betti number of a genus-\\(g\\) surface is \\(2g=2\\cdot %d=%d\\).", g, b1), f)
+		return w20T(kp, fmt.Sprintf("Qual é o primeiro número de Betti \\(b_1\\) da superfície orientável fechada de gênero %d?", g),
+			strconv.Itoa(b1), fmt.Sprintf("O primeiro número de Betti de uma superfície de gênero \\(g\\) é \\(2g=2\\cdot %d=%d\\).", g, b1), f)
 	}
 }
 
@@ -179,16 +179,16 @@ func w20SurfPunctured(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		chi := 2 - 2*g - p
-		return w20T(kp, fmt.Sprintf("An orientable surface of genus %d has %d punctures. What is its Euler characteristic?", g, p),
-			strconv.Itoa(chi), fmt.Sprintf("Each puncture lowers \\(\\chi\\) by one: \\(\\chi=2-2g-p=2-2\\cdot %d-%d=%d\\).", g, p, chi), f)
+		return w20T(kp, fmt.Sprintf("Uma superfície orientável de gênero %d tem %d puncturas. Qual é a sua característica de Euler?", g, p),
+			strconv.Itoa(chi), fmt.Sprintf("Cada punctura diminui \\(\\chi\\) em uma unidade: \\(\\chi=2-2g-p=2-2\\cdot %d-%d=%d\\).", g, p, chi), f)
 	case 2:
 		b1 := 2*g + p - 1
-		return w20T(kp, fmt.Sprintf("An orientable surface of genus %d with %d punctures retracts onto a wedge of circles. What is the first Betti number?", g, p),
-			strconv.Itoa(b1), fmt.Sprintf("With \\(H_2=0\\), \\(\\chi=1-b_1\\), so \\(b_1=2g+p-1=2\\cdot %d+%d-1=%d\\).", g, p, b1), f)
+		return w20T(kp, fmt.Sprintf("Uma superfície orientável de gênero %d com %d puncturas se retrai a um buquê de círculos. Qual é o primeiro número de Betti?", g, p),
+			strconv.Itoa(b1), fmt.Sprintf("Com \\(H_2=0\\), \\(\\chi=1-b_1\\), então \\(b_1=2g+p-1=2\\cdot %d+%d-1=%d\\).", g, p, b1), f)
 	default:
 		chi := 2 - p
-		return w20T(kp, fmt.Sprintf("The sphere is punctured at %d points. What is the Euler characteristic of the punctured surface?", p),
-			strconv.Itoa(chi), fmt.Sprintf("A sphere has \\(\\chi=2\\) and each of the %d punctures subtracts one, giving \\(2-%d=%d\\).", p, p, chi), f)
+		return w20T(kp, fmt.Sprintf("A esfera é punctada em %d pontos. Qual é a característica de Euler da superfície punctada?", p),
+			strconv.Itoa(chi), fmt.Sprintf("Uma esfera tem \\(\\chi=2\\) e cada uma das %d puncturas subtrai uma unidade, resultando em \\(2-%d=%d\\).", p, p, chi), f)
 	}
 }
 
@@ -200,16 +200,16 @@ func w20SurfBoundary(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		chi := 2 - 2*g - b
-		return w20T(kp, fmt.Sprintf("An orientable surface of genus %d has %d boundary components. What is its Euler characteristic?", g, b),
-			strconv.Itoa(chi), fmt.Sprintf("Boundary components subtract like punctures: \\(\\chi=2-2g-b=2-2\\cdot %d-%d=%d\\).", g, b, chi), f)
+		return w20T(kp, fmt.Sprintf("Uma superfície orientável de gênero %d tem %d componentes de fronteira. Qual é a sua característica de Euler?", g, b),
+			strconv.Itoa(chi), fmt.Sprintf("As componentes de fronteira subtraem como puncturas: \\(\\chi=2-2g-b=2-2\\cdot %d-%d=%d\\).", g, b, chi), f)
 	case 2:
 		b1 := 2*g + b - 1
-		return w20T(kp, fmt.Sprintf("An orientable surface of genus %d with %d boundary components has the homotopy type of a wedge of circles. What is its first Betti number?", g, b),
-			strconv.Itoa(b1), fmt.Sprintf("Since \\(\\chi=1-b_1\\) for this surface, \\(b_1=2g+b-1=2\\cdot %d+%d-1=%d\\).", g, b, b1), f)
+		return w20T(kp, fmt.Sprintf("Uma superfície orientável de gênero %d com %d componentes de fronteira tem o tipo de homotopia de um buquê de círculos. Qual é o seu primeiro número de Betti?", g, b),
+			strconv.Itoa(b1), fmt.Sprintf("Como \\(\\chi=1-b_1\\) para esta superfície, \\(b_1=2g+b-1=2\\cdot %d+%d-1=%d\\).", g, b, b1), f)
 	default:
 		chi := 2 - b
-		return w20T(kp, fmt.Sprintf("A sphere has %d open disks removed. What is the Euler characteristic of the resulting surface with boundary?", b),
-			strconv.Itoa(chi), fmt.Sprintf("Each removed disk lowers \\(\\chi\\) by one, so \\(\\chi=2-b=2-%d=%d\\).", b, chi), f)
+		return w20T(kp, fmt.Sprintf("Uma esfera tem %d discos abertos removidos. Qual é a característica de Euler da superfície com fronteira resultante?", b),
+			strconv.Itoa(chi), fmt.Sprintf("Cada disco removido diminui \\(\\chi\\) em uma unidade, então \\(\\chi=2-b=2-%d=%d\\).", b, chi), f)
 	}
 }
 
@@ -220,16 +220,16 @@ func w20SurfDoubleCover(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		genus := k - 1
-		return w20T(kp, fmt.Sprintf("What is the genus of the orientable double cover of the nonorientable surface \\(N_{%d}\\)?", k),
-			strconv.Itoa(genus), fmt.Sprintf("The double cover of \\(N_k\\) is orientable of genus \\(k-1=%d-1=%d\\).", k, genus), f)
+		return w20T(kp, fmt.Sprintf("Qual é o gênero do recobrimento duplo orientável da superfície não orientável \\(N_{%d}\\)?", k),
+			strconv.Itoa(genus), fmt.Sprintf("O recobrimento duplo de \\(N_k\\) é orientável de gênero \\(k-1=%d-1=%d\\).", k, genus), f)
 	case 2:
 		chi := 4 - 2*k
-		return w20T(kp, fmt.Sprintf("The nonorientable surface \\(N_{%d}\\) has Euler characteristic \\(2-%d\\). What is the Euler characteristic of its orientable double cover?", k, k),
-			strconv.Itoa(chi), fmt.Sprintf("A double cover multiplies \\(\\chi\\) by two: \\(2(2-k)=4-2\\cdot %d=%d\\).", k, chi), f)
+		return w20T(kp, fmt.Sprintf("A superfície não orientável \\(N_{%d}\\) tem característica de Euler \\(2-%d\\). Qual é a característica de Euler do seu recobrimento duplo orientável?", k, k),
+			strconv.Itoa(chi), fmt.Sprintf("Um recobrimento duplo multiplica \\(\\chi\\) por dois: \\(2(2-k)=4-2\\cdot %d=%d\\).", k, chi), f)
 	default:
 		genus := k
-		return w20T(kp, fmt.Sprintf("The orientable double cover of a nonorientable surface has genus %d. How many projective planes make up the original surface?", genus),
-			strconv.Itoa(k), fmt.Sprintf("The cover of \\(N_k\\) has genus \\(k-1\\), so \\(k=%d+1=%d\\).", genus, k), f)
+		return w20T(kp, fmt.Sprintf("O recobrimento duplo orientável de uma superfície não orientável tem gênero %d. Quantos planos projetivos formam a superfície original?", genus),
+			strconv.Itoa(k), fmt.Sprintf("O recobrimento de \\(N_k\\) tem gênero \\(k-1\\), então \\(k=%d+1=%d\\).", genus, k), f)
 	}
 }
 
@@ -241,16 +241,16 @@ func w20SurfGenusFormula(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		chi := 2 - 2*g - k
-		return w20T(kp, fmt.Sprintf("The orientable surface of genus %d is connected-summed with \\(N_{%d}\\). What is the Euler characteristic of the result?", g, k),
+		return w20T(kp, fmt.Sprintf("A superfície orientável de gênero %d é somada conexa com \\(N_{%d}\\). Qual é a característica de Euler do resultado?", g, k),
 			strconv.Itoa(chi), fmt.Sprintf("Use \\(\\chi_1+\\chi_2-2=(2-2g)+(2-k)-2=2-2g-k=2-2\\cdot %d-%d=%d\\).", g, k, chi), f)
 	case 2:
 		genus := 2*g + k
-		return w20T(kp, fmt.Sprintf("The orientable surface of genus %d is connected-summed with the connected sum of %d projective planes. What is the nonorientable genus of the result?", g, k),
-			strconv.Itoa(genus), fmt.Sprintf("The sum is nonorientable with genus \\(2g+k=2\\cdot %d+%d=%d\\).", g, k, genus), f)
+		return w20T(kp, fmt.Sprintf("A superfície orientável de gênero %d é somada conexa com a soma conexa de %d planos projetivos. Qual é o gênero não orientável do resultado?", g, k),
+			strconv.Itoa(genus), fmt.Sprintf("A soma é não orientável com gênero \\(2g+k=2\\cdot %d+%d=%d\\).", g, k, genus), f)
 	default:
 		chi := 2 - k
-		return w20T(kp, fmt.Sprintf("What is the Euler characteristic of the connected sum of %d projective planes?", k),
-			strconv.Itoa(chi), fmt.Sprintf("Each projective plane contributes one crosscap, so \\(\\chi=2-k=2-%d=%d\\).", k, chi), f)
+		return w20T(kp, fmt.Sprintf("Qual é a característica de Euler da soma conexa de %d planos projetivos?", k),
+			strconv.Itoa(chi), fmt.Sprintf("Cada plano projetivo contribui com um crosscap, então \\(\\chi=2-k=2-%d=%d\\).", k, chi), f)
 	}
 }
 
@@ -268,15 +268,15 @@ func w20SurfBoundaryConnect(kp int) generator.Problem {
 		w20I(f, "chi1", chi1)
 		w20I(f, "chi2", chi2)
 		chi := chi1 + chi2 - 1
-		return w20T(kp, fmt.Sprintf("Two surfaces with boundary have \\(\\chi=%d\\) and \\(\\chi=%d\\). They are joined by a boundary connected sum. What is the Euler characteristic?", chi1, chi2),
-			strconv.Itoa(chi), fmt.Sprintf("A boundary connected sum glues one boundary interval from each, so \\(\\chi=\\chi_1+\\chi_2-1=%d+%d-1=%d\\).", chi1, chi2, chi), f)
+		return w20T(kp, fmt.Sprintf("Duas superfícies com fronteira têm \\(\\chi=%d\\) e \\(\\chi=%d\\). Elas são unidas por uma soma conexa de fronteira. Qual é a característica de Euler?", chi1, chi2),
+			strconv.Itoa(chi), fmt.Sprintf("Uma soma conexa de fronteira cola um intervalo de fronteira de cada uma, então \\(\\chi=\\chi_1+\\chi_2-1=%d+%d-1=%d\\).", chi1, chi2, chi), f)
 	case 2:
 		genus := g1 + g2
-		return w20T(kp, fmt.Sprintf("A genus-%d surface with boundary is boundary-connected to a genus-%d surface with boundary. What is the genus of the result?", g1, g2),
-			strconv.Itoa(genus), fmt.Sprintf("Boundary connected sum adds genera: \\(%d+%d=%d\\).", g1, g2, genus), f)
+		return w20T(kp, fmt.Sprintf("Uma superfície de gênero %d com bordo é conectada por bordo a uma superfície de gênero %d com bordo. Qual é o gênero do resultado?", g1, g2),
+			strconv.Itoa(genus), fmt.Sprintf("A soma conexa por bordo adiciona os gêneros: \\(%d+%d=%d\\).", g1, g2, genus), f)
 	default:
 		chi := 2 - 2*g1 - b1
-		return w20T(kp, fmt.Sprintf("What is the Euler characteristic of an orientable surface of genus %d with %d boundary components?", g1, b1),
+		return w20T(kp, fmt.Sprintf("Qual é a característica de Euler de uma superfície orientável de gênero %d com %d componentes de bordo?", g1, b1),
 			strconv.Itoa(chi), fmt.Sprintf("Use \\(\\chi=2-2g-b=2-2\\cdot %d-%d=%d\\).", g1, b1, chi), f)
 	}
 }
@@ -292,14 +292,14 @@ func w20SurfTriangulation(kp int) generator.Problem {
 		v := w20R(5, 40)
 		w20I(f, "V", v)
 		edges := 3 * (v - chi)
-		return w20T(kp, fmt.Sprintf("A closed orientable surface of Euler characteristic %d is triangulated with %d vertices and every face a triangle. How many edges does the triangulation have?", chi, v),
-			strconv.Itoa(edges), fmt.Sprintf("Since \\(3F=2E\\), substitution into \\(V-E+F=\\chi\\) gives \\(E=3(V-\\chi)=3(%d-%d)=%d\\).", v, chi, edges), f)
+		return w20T(kp, fmt.Sprintf("Uma superfície orientável fechada de característica de Euler %d é triangulada com %d vértices e cada face é um triângulo. Quantas arestas tem a triangulação?", chi, v),
+			strconv.Itoa(edges), fmt.Sprintf("Como \\(3F=2E\\), substituindo em \\(V-E+F=\\chi\\) obtém-se \\(E=3(V-\\chi)=3(%d-%d)=%d\\).", v, chi, edges), f)
 	case 2:
 		v := w20R(5, 40)
 		w20I(f, "V", v)
 		faces := 2 * (v - chi)
-		return w20T(kp, fmt.Sprintf("A triangulation of a surface with \\(\\chi=%d\\) has %d vertices and all faces triangular. How many faces are there?", chi, v),
-			strconv.Itoa(faces), fmt.Sprintf("From \\(3F=2E\\) and \\(V-E+F=\\chi\\) one gets \\(F=2(V-\\chi)=2(%d-%d)=%d\\).", v, chi, faces), f)
+		return w20T(kp, fmt.Sprintf("Uma triangulação de uma superfície com \\(\\chi=%d\\) tem %d vértices e todas as faces triangulares. Quantas faces existem?", chi, v),
+			strconv.Itoa(faces), fmt.Sprintf("De \\(3F=2E\\) e \\(V-E+F=\\chi\\) obtém-se \\(F=2(V-\\chi)=2(%d-%d)=%d\\).", v, chi, faces), f)
 	default:
 		start := 4 - chi
 		if start < 4 {
@@ -310,8 +310,8 @@ func w20SurfTriangulation(kp int) generator.Problem {
 		w20I(f, "V", v)
 		edges := 3 * t
 		w20I(f, "E", edges)
-		return w20T(kp, fmt.Sprintf("A triangulated surface with \\(\\chi=%d\\) has %d edges. How many vertices does the triangulation have?", chi, edges),
-			strconv.Itoa(v), fmt.Sprintf("Triangular faces give \\(E=3(V-\\chi)\\), so \\(V=E/3+\\chi=%d/3+%d=%d\\).", edges, chi, v), f)
+		return w20T(kp, fmt.Sprintf("Uma superfície triangulada com \\(\\chi=%d\\) tem %d arestas. Quantos vértices tem a triangulação?", chi, edges),
+			strconv.Itoa(v), fmt.Sprintf("As faces triangulares dão \\(E=3(V-\\chi)\\), logo \\(V=E/3+\\chi=%d/3+%d=%d\\).", edges, chi, v), f)
 	}
 }
 
@@ -323,16 +323,16 @@ func w20DiffTangentBundle(kp int) generator.Problem {
 	w20I(f, "n", n)
 	switch kp {
 	case 1:
-		return w20T(kp, fmt.Sprintf("What is the rank of the tangent bundle \\(TM\\) of a smooth %d-manifold?", n),
-			strconv.Itoa(n), fmt.Sprintf("The fibre \\(T_pM\\) is an %d-dimensional vector space, so the bundle has rank %d.", n, n), f)
+		return w20T(kp, fmt.Sprintf("Qual é o posto do fibrado tangente \\(TM\\) de uma variedade suave %d-dimensional?", n),
+			strconv.Itoa(n), fmt.Sprintf("A fibra \\(T_pM\\) é um espaço vetorial %d-dimensional, então o fibrado tem posto %d.", n, n), f)
 	case 2:
 		dim := 2 * n
-		return w20T(kp, fmt.Sprintf("The tangent bundle of a smooth %d-manifold is itself a smooth manifold. What is its dimension?", n),
-			strconv.Itoa(dim), fmt.Sprintf("The total space has dimension \\(2n=2\\cdot %d=%d\\).", n, dim), f)
+		return w20T(kp, fmt.Sprintf("O fibrado tangente de uma variedade suave %d-dimensional é ele próprio uma variedade suave. Qual é a sua dimensão?", n),
+			strconv.Itoa(dim), fmt.Sprintf("O espaço total tem dimensão \\(2n=2\\cdot %d=%d\\).", n, dim), f)
 	default:
 		dim := 2*n - 1
-		return w20T(kp, fmt.Sprintf("What is the dimension of the unit tangent bundle of a smooth %d-manifold?", n),
-			strconv.Itoa(dim), fmt.Sprintf("The unit tangent bundle is a sphere bundle of rank \\(n-1\\), so its total dimension is \\(n+(n-1)=2n-1=2\\cdot %d-1=%d\\).", n, dim), f)
+		return w20T(kp, fmt.Sprintf("Qual é a dimensão do fibrado tangente unitário de uma variedade suave %d-dimensional?", n),
+			strconv.Itoa(dim), fmt.Sprintf("O fibrado tangente unitário é um fibrado de esferas de posto \\(n-1\\), então sua dimensão total é \\(n+(n-1)=2n-1=2\\cdot %d-1=%d\\).", n, dim), f)
 	}
 }
 
@@ -349,21 +349,21 @@ func w20DiffVectorField(kp int) generator.Problem {
 			index = 0
 		}
 		// chi(S^n) = 1 + (-1)^n: 2 in even dimensions, 0 in odd.
-		return w20T(kp, fmt.Sprintf("What is the sum of the indices of the zeros of a generic vector field on the sphere \\(S^{%d}\\)?", n),
-			strconv.Itoa(index), fmt.Sprintf("By Poincaré-Hopf the index sum equals \\(\\chi(S^n)=1+(-1)^n\\), which is %d for \\(n=%d\\).", index, n), f)
+		return w20T(kp, fmt.Sprintf("Qual é a soma dos índices dos zeros de um campo vetorial genérico na esfera \\(S^{%d}\\)?", n),
+			strconv.Itoa(index), fmt.Sprintf("Pelo teorema de Poincaré-Hopf a soma dos índices é igual a \\(\\chi(S^n)=1+(-1)^n\\), que é %d para \\(n=%d\\).", index, n), f)
 	case 2:
 		sources, saddles := w20R(1, 8), w20R(1, 8)
 		w20I(f, "sources", sources)
 		w20I(f, "saddles", saddles)
 		sum := sources - saddles
-		return w20T(kp, fmt.Sprintf("A vector field on a closed surface has %d zeros of index 1 and %d zeros of index -1, and no other zeros. What is the index sum?", sources, saddles),
-			strconv.Itoa(sum), fmt.Sprintf("Add the indices: \\(%d\\cdot 1+%d\\cdot(-1)=%d\\).", sources, saddles, sum), f)
+		return w20T(kp, fmt.Sprintf("Um campo vetorial em uma superfície fechada tem %d zeros de índice 1 e %d zeros de índice -1, e nenhum outro zero. Qual é a soma dos índices?", sources, saddles),
+			strconv.Itoa(sum), fmt.Sprintf("Some os índices: \\(%d\\cdot 1+%d\\cdot(-1)=%d\\).", sources, saddles, sum), f)
 	default:
 		g := w20R(1, 30)
 		w20I(f, "g", g)
 		sum := 2 - 2*g
-		return w20T(kp, fmt.Sprintf("What is the sum of the indices of the zeros of a generic vector field on the closed orientable surface of genus %d?", g),
-			strconv.Itoa(sum), fmt.Sprintf("The index sum equals \\(\\chi=2-2g=2-2\\cdot %d=%d\\).", g, sum), f)
+		return w20T(kp, fmt.Sprintf("Qual é a soma dos índices dos zeros de um campo vetorial genérico na superfície orientável fechada de gênero %d?", g),
+			strconv.Itoa(sum), fmt.Sprintf("A soma dos índices é igual a \\(\\chi=2-2g=2-2\\cdot %d=%d\\).", g, sum), f)
 	}
 }
 
@@ -374,20 +374,20 @@ func w20DiffCriticalPoint(kp int) generator.Problem {
 		n := w20R(1, 20)
 		w20I(f, "n", n)
 		count := 1 << n
-		return w20T(kp, fmt.Sprintf("What is the minimum number of critical points of a Morse function on the torus \\(T^{%d}\\)?", n),
-			strconv.Itoa(count), fmt.Sprintf("A Morse function on \\(T^n\\) has at least \\(2^n\\) critical points, one for each cell of the torus, so \\(2^{%d}=%d\\).", n, count), f)
+		return w20T(kp, fmt.Sprintf("Qual é o número mínimo de pontos críticos de uma função de Morse no toro \\(T^{%d}\\)?", n),
+			strconv.Itoa(count), fmt.Sprintf("Uma função de Morse em \\(T^n\\) tem pelo menos \\(2^n\\) pontos críticos, um para cada célula do toro, então \\(2^{%d}=%d\\).", n, count), f)
 	case 2:
 		g := w20R(1, 30)
 		w20I(f, "g", g)
 		count := 2*g + 2
-		return w20T(kp, fmt.Sprintf("What is the minimum number of critical points of a Morse function on the closed orientable surface of genus %d?", g),
-			strconv.Itoa(count), fmt.Sprintf("Such a surface needs at least \\(2g+2\\) critical points, one maximum, one minimum and two saddles per handle: \\(2\\cdot %d+2=%d\\).", g, count), f)
+		return w20T(kp, fmt.Sprintf("Qual é o número mínimo de pontos críticos de uma função de Morse na superfície orientável fechada de gênero %d?", g),
+			strconv.Itoa(count), fmt.Sprintf("Tal superfície precisa de pelo menos \\(2g+2\\) pontos críticos, um máximo, um mínimo e dois pontos de sela por alça: \\(2\\cdot %d+2=%d\\).", g, count), f)
 	default:
 		n := w20R(2, 30)
 		w20I(f, "n", n)
 		count := 2
-		return w20T(kp, fmt.Sprintf("What is the minimum number of critical points of the height function on the sphere \\(S^{%d}\\)?", n),
-			strconv.Itoa(count), "A height function on a sphere has one maximum and one minimum, so the minimum is 2.", f)
+		return w20T(kp, fmt.Sprintf("Qual é o número mínimo de pontos críticos da função altura na esfera \\(S^{%d}\\)?", n),
+			strconv.Itoa(count), "Uma função altura em uma esfera tem um máximo e um mínimo, então o mínimo é 2.", f)
 	}
 }
 
@@ -398,20 +398,20 @@ func w20DiffMorse(kp int) generator.Problem {
 		n := w20R(1, 20)
 		w20I(f, "n", n)
 		total := 1 << n
-		return w20T(kp, fmt.Sprintf("What is the sum of the Betti numbers of the torus \\(T^{%d}\\)?", n),
-			strconv.Itoa(total), fmt.Sprintf("The Betti numbers of \\(T^n\\) are \\(\\binom{n}{k}\\), which sum to \\(2^n=2^{%d}=%d\\).", n, total), f)
+		return w20T(kp, fmt.Sprintf("Qual é a soma dos números de Betti do toro \\(T^{%d}\\)?", n),
+			strconv.Itoa(total), fmt.Sprintf("Os números de Betti de \\(T^n\\) são \\(\\binom{n}{k}\\), cuja soma é \\(2^n=2^{%d}=%d\\).", n, total), f)
 	case 2:
 		g := w20R(1, 30)
 		w20I(f, "g", g)
 		total := 2 + 2*g
-		return w20T(kp, fmt.Sprintf("What is the sum of the Betti numbers of the closed orientable surface of genus %d?", g),
-			strconv.Itoa(total), fmt.Sprintf("The Betti numbers are \\(1, 2g, 1\\), whose sum is \\(2+2g=2+2\\cdot %d=%d\\).", g, total), f)
+		return w20T(kp, fmt.Sprintf("Qual é a soma dos números de Betti da superfície orientável fechada de gênero %d?", g),
+			strconv.Itoa(total), fmt.Sprintf("Os números de Betti são \\(1, 2g, 1\\), cuja soma é \\(2+2g=2+2\\cdot %d=%d\\).", g, total), f)
 	default:
 		n := w20R(1, 20)
 		w20I(f, "n", n)
 		count := n + 1
-		return w20T(kp, fmt.Sprintf("A Morse function on a compact %d-manifold satisfies the Morse inequalities at how many degrees?", n),
-			strconv.Itoa(count), fmt.Sprintf("There is one inequality for each degree from 0 to %d, so there are %d.", n, count), f)
+		return w20T(kp, fmt.Sprintf("Uma função de Morse em uma variedade compacta %d-dimensional satisfaz as desigualdades de Morse em quantos graus?", n),
+			strconv.Itoa(count), fmt.Sprintf("Há uma desigualdade para cada grau de 0 a %d, então há %d.", n, count), f)
 	}
 }
 
@@ -424,18 +424,18 @@ func w20DiffSard(kp int) generator.Problem {
 		m := w20R(1, n)
 		w20I(f, "m", m)
 		dim := m - 1
-		return w20T(kp, fmt.Sprintf("A smooth map \\(f:\\mathbb{R}^{%d}\\to\\mathbb{R}^{%d}\\) has critical set of dimension at most %d. What is the largest possible dimension of its set of critical values?", m, n, dim),
-			strconv.Itoa(dim), fmt.Sprintf("Sard's theorem allows the critical values to have dimension at most \\(m-1=%d-1=%d\\).", m, dim), f)
+		return w20T(kp, fmt.Sprintf("Uma aplicação suave \\(f:\\mathbb{R}^{%d}\\to\\mathbb{R}^{%d}\\) tem conjunto crítico de dimensão no máximo %d. Qual é a maior dimensão possível do seu conjunto de valores críticos?", m, n, dim),
+			strconv.Itoa(dim), fmt.Sprintf("O teorema de Sard permite que os valores críticos tenham dimensão no máximo \\(m-1=%d-1=%d\\).", m, dim), f)
 	case 2:
 		m := w20R(1, n)
 		w20I(f, "m", m)
 		codim := n - m + 1
-		return w20T(kp, fmt.Sprintf("For a smooth map \\(f:\\mathbb{R}^{%d}\\to\\mathbb{R}^{%d}\\), the set of critical values has measure zero. What is its codimension in the target?", m, n),
-			strconv.Itoa(codim), fmt.Sprintf("The image has dimension at most \\(m-1\\), so the codimension is at least \\(n-(m-1)=%d-%d+1=%d\\).", n, m, codim), f)
+		return w20T(kp, fmt.Sprintf("Para uma aplicação suave \\(f:\\mathbb{R}^{%d}\\to\\mathbb{R}^{%d}\\), o conjunto dos valores críticos tem medida nula. Qual é a sua codimensão no contradomínio?", m, n),
+			strconv.Itoa(codim), fmt.Sprintf("A imagem tem dimensão no máximo \\(m-1\\), então a codimensão é pelo menos \\(n-(m-1)=%d-%d+1=%d\\).", n, m, codim), f)
 	default:
 		dim := n
-		return w20T(kp, fmt.Sprintf("For a smooth map \\(f:\\mathbb{R}^{%d}\\to\\mathbb{R}^{%d}\\), Sard's theorem says the set of critical values has measure zero. What is the dimension of the target space?", n, n),
-			strconv.Itoa(dim), fmt.Sprintf("The target is \\(\\mathbb{R}^{%d}\\), of dimension %d.", n, n), f)
+		return w20T(kp, fmt.Sprintf("Para uma aplicação suave \\(f:\\mathbb{R}^{%d}\\to\\mathbb{R}^{%d}\\), o teorema de Sard diz que o conjunto dos valores críticos tem medida nula. Qual é a dimensão do espaço de chegada?", n, n),
+			strconv.Itoa(dim), fmt.Sprintf("O contradomínio é \\(\\mathbb{R}^{%d}\\), de dimensão %d.", n, n), f)
 	}
 }
 
@@ -453,22 +453,22 @@ func w20DiffTransversality(kp int) generator.Problem {
 		if dim < 0 {
 			dim = 0
 		}
-		return w20T(kp, fmt.Sprintf("Submanifolds \\(A\\) and \\(B\\) of dimensions %d and %d meet transversely in an %d-manifold. What is the expected dimension of \\(A\\cap B\\)?", a, b, n),
-			strconv.Itoa(dim), fmt.Sprintf("Transversality gives \\(\\dim(A\\cap B)=\\dim A+\\dim B-n=%d+%d-%d=%d\\), and a negative value means a generic intersection is empty.", a, b, n, dim), f)
+		return w20T(kp, fmt.Sprintf("As subvariedades \\(A\\) e \\(B\\) de dimensões %d e %d se intersectam transversalmente em uma variedade de dimensão %d. Qual é a dimensão esperada de \\(A\\cap B\\)?", a, b, n),
+			strconv.Itoa(dim), fmt.Sprintf("A transversalidade dá \\(\\dim(A\\cap B)=\\dim A+\\dim B-n=%d+%d-%d=%d\\), e um valor negativo significa que a interseção genérica é vazia.", a, b, n, dim), f)
 	case 2:
 		a := w20R(1, n-1)
 		w20I(f, "a", a)
 		codim := n - a
-		return w20T(kp, fmt.Sprintf("A submanifold \\(A\\) of dimension %d lies in an %d-manifold. What is its codimension?", a, n),
-			strconv.Itoa(codim), fmt.Sprintf("Codimension is \\(n-\\dim A=%d-%d=%d\\).", n, a, codim), f)
+		return w20T(kp, fmt.Sprintf("Uma subvariedade \\(A\\) de dimensão %d está contida em uma variedade de dimensão %d. Qual é a sua codimensão?", a, n),
+			strconv.Itoa(codim), fmt.Sprintf("A codimensão é \\(n-\\dim A=%d-%d=%d\\).", n, a, codim), f)
 	default:
 		a := w20R(1, n-1)
 		b := w20R(1, n-1)
 		w20I(f, "a", a)
 		w20I(f, "b", b)
 		codim := 2*n - a - b
-		return w20T(kp, fmt.Sprintf("Submanifolds of dimensions %d and %d in an %d-manifold meet transversely. What is the codimension of their intersection?", a, b, n),
-			strconv.Itoa(codim), fmt.Sprintf("The codimensions add: \\((n-a)+(n-b)=2n-a-b=2\\cdot %d-%d-%d=%d\\).", n, a, b, codim), f)
+		return w20T(kp, fmt.Sprintf("Subvariedades de dimensões %d e %d em uma variedade de dimensão %d se intersectam transversalmente. Qual é a codimensão da interseção delas?", a, b, n),
+			strconv.Itoa(codim), fmt.Sprintf("As codimensões se somam: \\((n-a)+(n-b)=2n-a-b=2\\cdot %d-%d-%d=%d\\).", n, a, b, codim), f)
 	}
 }
 
@@ -479,16 +479,16 @@ func w20DiffWhitney(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		dim := 2 * n
-		return w20T(kp, fmt.Sprintf("By the Whitney embedding theorem, every smooth %d-manifold embeds in some Euclidean space. What is the guaranteed embedding dimension?", n),
-			strconv.Itoa(dim), fmt.Sprintf("The theorem gives an embedding into \\(\\mathbb{R}^{2n}\\), here \\(\\mathbb{R}^{%d}\\).", dim), f)
+		return w20T(kp, fmt.Sprintf("Pelo teorema de imersão de Whitney, toda variedade suave de dimensão %d se mergulha em algum espaço euclidiano. Qual é a dimensão de mergulho garantida?", n),
+			strconv.Itoa(dim), fmt.Sprintf("O teorema garante um mergulho em \\(\\mathbb{R}^{2n}\\), aqui \\(\\mathbb{R}^{%d}\\).", dim), f)
 	case 2:
 		dim := 2*n - 1
-		return w20T(kp, fmt.Sprintf("By the Whitney immersion theorem, every smooth %d-manifold immerses in some Euclidean space. What is the guaranteed immersion dimension?", n),
-			strconv.Itoa(dim), fmt.Sprintf("The theorem gives an immersion into \\(\\mathbb{R}^{2n-1}\\), here \\(\\mathbb{R}^{%d}\\).", dim), f)
+		return w20T(kp, fmt.Sprintf("Pelo teorema de imersão de Whitney, toda variedade suave de dimensão %d se imerge em algum espaço euclidiano. Qual é a dimensão de imersão garantida?", n),
+			strconv.Itoa(dim), fmt.Sprintf("O teorema garante uma imersão em \\(\\mathbb{R}^{2n-1}\\), aqui \\(\\mathbb{R}^{%d}\\).", dim), f)
 	default:
 		codim := n
-		return w20T(kp, fmt.Sprintf("A smooth %d-manifold is embedded in \\(\\mathbb{R}^{2n}\\) by the Whitney theorem. What is its codimension in that embedding?", n),
-			strconv.Itoa(codim), fmt.Sprintf("Codimension is \\(2n-n=n=%d\\).", codim), f)
+		return w20T(kp, fmt.Sprintf("Uma variedade suave de dimensão %d é mergulhada em \\(\\mathbb{R}^{2n}\\) pelo teorema de Whitney. Qual é a sua codimensão nesse mergulho?", n),
+			strconv.Itoa(codim), fmt.Sprintf("A codimensão é \\(2n-n=n=%d\\).", codim), f)
 	}
 }
 
@@ -501,16 +501,16 @@ func w20DiffTubular(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		rank := n - m
-		return w20T(kp, fmt.Sprintf("An %d-dimensional submanifold sits in an %d-dimensional manifold. What is the rank of its normal bundle?", m, n),
-			strconv.Itoa(rank), fmt.Sprintf("The normal bundle has rank equal to the codimension, \\(n-m=%d-%d=%d\\).", n, m, rank), f)
+		return w20T(kp, fmt.Sprintf("Uma subvariedade de dimensão %d está contida em uma variedade de dimensão %d. Qual é o posto do seu fibrado normal?", m, n),
+			strconv.Itoa(rank), fmt.Sprintf("O fibrado normal tem posto igual à codimensão, \\(n-m=%d-%d=%d\\).", n, m, rank), f)
 	case 2:
 		dim := n
-		return w20T(kp, fmt.Sprintf("A tubular neighbourhood of an %d-dimensional submanifold inside an %d-dimensional manifold has what dimension?", m, n),
-			strconv.Itoa(dim), fmt.Sprintf("A tubular neighbourhood is open in the ambient manifold, so its dimension is the ambient dimension %d.", n), f)
+		return w20T(kp, fmt.Sprintf("Uma vizinhança tubular de uma subvariedade de dimensão %d dentro de uma variedade de dimensão %d tem qual dimensão?", m, n),
+			strconv.Itoa(dim), fmt.Sprintf("Uma vizinhança tubular é aberta na variedade ambiente, então sua dimensão é a dimensão ambiente %d.", n), f)
 	default:
 		dim := n
-		return w20T(kp, fmt.Sprintf("A normal bundle of rank %d sits over an %d-dimensional submanifold. What is the dimension of the total space of the bundle?", n-m, m),
-			strconv.Itoa(dim), fmt.Sprintf("The total space has dimension \\(m+\\operatorname{rank}=%d+(%d-%d)=%d\\).", m, n, m, dim), f)
+		return w20T(kp, fmt.Sprintf("Um fibrado normal de posto %d está sobre uma subvariedade de dimensão %d. Qual é a dimensão do espaço total do fibrado?", n-m, m),
+			strconv.Itoa(dim), fmt.Sprintf("O espaço total tem dimensão \\(m+\\operatorname{rank}=%d+(%d-%d)=%d\\).", m, n, m, dim), f)
 	}
 }
 
@@ -520,8 +520,8 @@ func w20DiffDegree(kp int) generator.Problem {
 	w20I(f, "k", k)
 	switch kp {
 	case 1:
-		return w20T(kp, fmt.Sprintf("What is the degree of the circle map \\(z\\mapsto z^{%d}\\)?", k),
-			strconv.Itoa(k), fmt.Sprintf("The map wraps the circle %d times, so its degree is %d.", k, k), f)
+		return w20T(kp, fmt.Sprintf("Qual é o grau da aplicação do círculo \\(z\\mapsto z^{%d}\\)?", k),
+			strconv.Itoa(k), fmt.Sprintf("A aplicação dá %d voltas no círculo, então seu grau é %d.", k, k), f)
 	case 2:
 		n := w20R(1, 30)
 		w20I(f, "n", n)
@@ -529,12 +529,12 @@ func w20DiffDegree(kp int) generator.Problem {
 		if n%2 == 0 {
 			degree = -1
 		}
-		return w20T(kp, fmt.Sprintf("What is the degree of the antipodal map on the sphere \\(S^{%d}\\)?", n),
-			strconv.Itoa(degree), fmt.Sprintf("The antipodal map on \\(S^n\\) has degree \\((-1)^{n+1}\\), which is %d for \\(n=%d\\).", degree, n), f)
+		return w20T(kp, fmt.Sprintf("Qual é o grau da aplicação antípoda na esfera \\(S^{%d}\\)?", n),
+			strconv.Itoa(degree), fmt.Sprintf("A aplicação antípoda em \\(S^n\\) tem grau \\((-1)^{n+1}\\), que é %d para \\(n=%d\\).", degree, n), f)
 	default:
 		degree := -k
-		return w20T(kp, fmt.Sprintf("What is the degree of the circle map \\(z\\mapsto z^{-%d}\\)?", k),
-			strconv.Itoa(degree), fmt.Sprintf("Reversing orientation negates the winding, so the degree is \\(-%d\\).", k), f)
+		return w20T(kp, fmt.Sprintf("Qual é o grau da aplicação do círculo \\(z\\mapsto z^{-%d}\\)?", k),
+			strconv.Itoa(degree), fmt.Sprintf("Inverter a orientação nega o número de voltas, então o grau é \\(-%d\\).", k), f)
 	}
 }
 
@@ -544,18 +544,18 @@ func w20DiffFlow(kp int) generator.Problem {
 	w20I(f, "n", n)
 	switch kp {
 	case 1:
-		return w20T(kp, fmt.Sprintf("A smooth vector field on an %d-manifold generates a flow. What is the dimension of the phase space of the flow?", n),
-			strconv.Itoa(n), fmt.Sprintf("The flow moves points inside the %d-manifold, so the phase space has dimension %d.", n, n), f)
+		return w20T(kp, fmt.Sprintf("Um campo vetorial suave em uma variedade de dimensão %d gera um fluxo. Qual é a dimensão do espaço de fases do fluxo?", n),
+			strconv.Itoa(n), fmt.Sprintf("O fluxo move pontos dentro da variedade de dimensão %d, então o espaço de fases tem dimensão %d.", n, n), f)
 	case 2:
 		k := w20R(1, n-1)
 		w20I(f, "k", k)
-		return w20T(kp, fmt.Sprintf("A linear vector field on \\(\\mathbb{R}^{%d}\\) has %d positive eigenvalues and no zero eigenvalues. What is the dimension of its unstable manifold?", n, k),
-			strconv.Itoa(k), fmt.Sprintf("The unstable manifold is spanned by the eigenvectors of the positive eigenvalues, so its dimension is %d.", k), f)
+		return w20T(kp, fmt.Sprintf("Um campo vetorial linear em \\(\\mathbb{R}^{%d}\\) tem %d autovalores positivos e nenhum autovalor nulo. Qual é a dimensão da sua variedade instável?", n, k),
+			strconv.Itoa(k), fmt.Sprintf("A variedade instável é gerada pelos autovetores dos autovalores positivos, então sua dimensão é %d.", k), f)
 	default:
 		k := w20R(1, n-1)
 		w20I(f, "k", k)
 		dim := n - k
-		return w20T(kp, fmt.Sprintf("A linear vector field on \\(\\mathbb{R}^{%d}\\) has %d positive eigenvalues and no zero eigenvalues. What is the dimension of its stable manifold?", n, k),
-			strconv.Itoa(dim), fmt.Sprintf("The remaining \\(n-k=%d-%d=%d\\) eigenvalues are negative, which span the stable manifold.", n, k, dim), f)
+		return w20T(kp, fmt.Sprintf("Um campo vetorial linear em \\(\\mathbb{R}^{%d}\\) tem %d autovalores positivos e nenhum autovalor nulo. Qual é a dimensão da sua variedade estável?", n, k),
+			strconv.Itoa(dim), fmt.Sprintf("Os \\(n-k=%d-%d=%d\\) autovalores restantes são negativos, os quais geram a variedade estável.", n, k, dim), f)
 	}
 }

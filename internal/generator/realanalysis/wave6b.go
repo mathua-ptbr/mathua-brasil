@@ -75,7 +75,7 @@ func (g *w6bGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	case "weak_convergence":
 		return w6bWeakConvergence(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (insira um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w6bR(o int, q, a, ex string, facts map[string]string) generator.Problem {
@@ -191,8 +191,8 @@ func w6bCantor(kp int) generator.Problem {
 	w6bI(f, "binary_denominator", den2)
 	f["ternary_digits"] = w6bJoin(digits)
 	f["binary_digits"] = w6bJoin(bits)
-	q := fmt.Sprintf("Let \\(C\\) be the Cantor function. The ternary endpoint \\(x=%d/%d\\) has ternary digits 0.%s. If \\(C(x)=A/%d\\), what is \\(A\\)? (enter a number)", m, den3, w6bDigits(digits), den2)
-	ex := fmt.Sprintf("On the Cantor set a ternary digit 0 becomes the binary digit 0, and a ternary digit 2 becomes the binary digit 1. The digits %s give the binary digits %s, so \\(C(%d/%d)=%d/%d\\). The numerator is %d.", w6bDigits(digits), w6bDigits(bits), m, den3, a, den2, a)
+	q := fmt.Sprintf("Seja \\(C\\) a função de Cantor. O ponto ternário \\(x=%d/%d\\) tem dígitos ternários 0.%s. Se \\(C(x)=A/%d\\), qual é \\(A\\)? (digite um número)", m, den3, w6bDigits(digits), den2)
+	ex := fmt.Sprintf("No conjunto de Cantor um dígito ternário 0 se torna o dígito binário 0, e um dígito ternário 2 se torna o dígito binário 1. Os dígitos %s dão os dígitos binários %s, então \\(C(%d/%d)=%d/%d\\). O numerador é %d.", w6bDigits(digits), w6bDigits(bits), m, den3, a, den2, a)
 	return w6bR(kp, q, strconv.Itoa(a), ex, f)
 }
 
@@ -205,8 +205,8 @@ func w6bOuterMeasure(kp int) generator.Problem {
 		w6bI(f, "a", a)
 		w6bI(f, "b", b)
 		ans := b - a
-		return w6bR(kp, fmt.Sprintf("What is the outer measure \\(m^*([%d,%d])\\)? (enter a number)", a, b), strconv.Itoa(ans),
-			fmt.Sprintf("The outer measure of a bounded interval is its length: \\(%d-%d=%d\\).", b, a, ans), f)
+		return w6bR(kp, fmt.Sprintf("Qual é a medida exterior \\(m^*([%d,%d])\\)? (digite um número)", a, b), strconv.Itoa(ans),
+			fmt.Sprintf("A medida exterior de um intervalo limitado é seu comprimento: \\(%d-%d=%d\\).", b, a, ans), f)
 	case 2:
 		a := w6bRR(-4, 2)
 		b := a + w6bRR(1, 18)
@@ -215,8 +215,8 @@ func w6bOuterMeasure(kp int) generator.Problem {
 		w6bI(f, "b", b)
 		w6bI(f, "points", n)
 		ans := b - a
-		return w6bR(kp, fmt.Sprintf("What is the outer measure of \\([%d,%d]\\) together with a set of %d points? (enter a number)", a, b, n), strconv.Itoa(ans),
-			fmt.Sprintf("A finite set is countable, and every countable set has outer measure 0. The union therefore has the measure of the interval, \\(%d-%d=%d\\).", b, a, ans), f)
+		return w6bR(kp, fmt.Sprintf("Qual é a medida exterior de \\([%d,%d]\\) junto com um conjunto de %d pontos? (digite um número)", a, b, n), strconv.Itoa(ans),
+			fmt.Sprintf("Um conjunto finito é enumerável, e todo conjunto enumerável tem medida exterior 0. A união, portanto, tem a medida do intervalo, \\(%d-%d=%d\\).", b, a, ans), f)
 	default:
 		a := w6bRR(-5, 0)
 		c := a + w6bRR(1, 4)
@@ -227,8 +227,8 @@ func w6bOuterMeasure(kp int) generator.Problem {
 		w6bI(f, "c", c)
 		w6bI(f, "d", d)
 		ans := d - a
-		return w6bR(kp, fmt.Sprintf("What is \\(m^*([%d,%d]\\cup[%d,%d])\\) when the two intervals overlap? (enter a number)", a, b, c, d), strconv.Itoa(ans),
-			fmt.Sprintf("Because \\(%d<%d<%d<%d\\), the union is the single interval \\([%d,%d]\\), whose measure is \\(%d-%d=%d\\).", a, c, b, d, a, d, d, a, ans), f)
+		return w6bR(kp, fmt.Sprintf("Qual é \\(m^*([%d,%d]\\cup[%d,%d])\\) quando os dois intervalos se sobrepõem? (digite um número)", a, b, c, d), strconv.Itoa(ans),
+			fmt.Sprintf("Como \\(%d<%d<%d<%d\\), a união é o único intervalo \\([%d,%d]\\), cuja medida é \\(%d-%d=%d\\).", a, c, b, d, a, d, d, a, ans), f)
 	}
 }
 
@@ -243,8 +243,8 @@ func w6bCaratheodory(kp int) generator.Problem {
 		w6bI(f, "b", b)
 		w6bI(f, "c", c)
 		ans := b - c
-		return w6bR(kp, fmt.Sprintf("Carathéodory's criterion writes \\(m^*(E)=m^*(E\\cap A)+m^*(E\\cap A^c)\\). For \\(E=[%d,%d]\\) and \\(A=[%d,%d]\\), what is \\(m^*(E\\cap A^c)\\)? (enter a number)", a, b, a, c), strconv.Itoa(ans),
-			fmt.Sprintf("\\(E\\cap A^c=[%d,%d]\\), which has measure \\(%d-%d=%d\\).", c, b, b, c, ans), f)
+		return w6bR(kp, fmt.Sprintf("O critério de Carathéodory escreve \\(m^*(E)=m^*(E\\cap A)+m^*(E\\cap A^c)\\). Para \\(E=[%d,%d]\\) e \\(A=[%d,%d]\\), qual é \\(m^*(E\\cap A^c)\\)? (digite um número)", a, b, a, c), strconv.Itoa(ans),
+			fmt.Sprintf("\\(E\\cap A^c=[%d,%d]\\), que tem medida \\(%d-%d=%d\\).", c, b, b, c, ans), f)
 	case 2:
 		a := w6bRR(-5, 0)
 		b := a + w6bRR(1, 10)
@@ -255,8 +255,8 @@ func w6bCaratheodory(kp int) generator.Problem {
 		w6bI(f, "c", c)
 		w6bI(f, "d", d)
 		ans := (b - a) + (d - c)
-		return w6bR(kp, fmt.Sprintf("For the test set \\(E=[%d,%d]\\) and the measurable set \\(A=[%d,%d]\\), what is \\(m^*(E\\cap A^c)\\)? (enter a number)", a, d, b, c), strconv.Itoa(ans),
-			fmt.Sprintf("\\(E\\cap A^c\\) is the two-piece set \\([%d,%d]\\cup[%d,%d]\\), so its measure is \\((%d-%d)+(%d-%d)=%d\\).", a, b, c, d, b, a, d, c, ans), f)
+		return w6bR(kp, fmt.Sprintf("Para o conjunto de teste \\(E=[%d,%d]\\) e o conjunto mensurável \\(A=[%d,%d]\\), qual é \\(m^*(E\\cap A^c)\\)? (digite um número)", a, d, b, c), strconv.Itoa(ans),
+			fmt.Sprintf("\\(E\\cap A^c\\) é o conjunto de duas partes \\([%d,%d]\\cup[%d,%d]\\), então sua medida é \\((%d-%d)+(%d-%d)=%d\\).", a, b, c, d, b, a, d, c, ans), f)
 	default:
 		l1 := w6bRR(3, 12)
 		x1 := w6bRR(1, l1-1)
@@ -267,8 +267,8 @@ func w6bCaratheodory(kp int) generator.Problem {
 		w6bI(f, "x1", x1)
 		w6bI(f, "x2", x2)
 		ans := (l1 - x1) + (l2 - x2)
-		return w6bR(kp, fmt.Sprintf("A test set \\(E\\) is the disjoint union of two intervals of lengths %d and %d. A measurable set \\(A\\) covers %d units of the first interval and %d units of the second. What is \\(m^*(E\\cap A^c)\\)? (enter a number)", l1, l2, x1, x2), strconv.Itoa(ans),
-			fmt.Sprintf("The uncovered lengths are \\(%d-%d\\) and \\(%d-%d\\), and they add to \\(%d+%d=%d\\).", l1, x1, l2, x2, l1-x1, l2-x2, ans), f)
+		return w6bR(kp, fmt.Sprintf("Um conjunto de teste \\(E\\) é a união disjunta de dois intervalos de comprimentos %d e %d. Um conjunto mensurável \\(A\\) cobre %d unidades do primeiro intervalo e %d unidades do segundo. Qual é \\(m^*(E\\cap A^c)\\)? (digite um número)", l1, l2, x1, x2), strconv.Itoa(ans),
+			fmt.Sprintf("Os comprimentos descobertos são \\(%d-%d\\) e \\(%d-%d\\), e somam \\(%d+%d=%d\\).", l1, x1, l2, x2, l1-x1, l2-x2, ans), f)
 	}
 }
 
@@ -283,8 +283,8 @@ func w6bRadonNikodym(kp int) generator.Problem {
 		w6bI(f, "length", l)
 		w6bI(f, "a", a)
 		ans := rho * l
-		return w6bR(kp, fmt.Sprintf("For the measure \\(\\nu(A)=\\int_A %d\\,dx\\), what is \\(\\nu([%d,%d])\\)? (enter a number)", rho, a, a+l), strconv.Itoa(ans),
-			fmt.Sprintf("A constant density multiplies the length: \\(%d\\cdot%d=%d\\).", rho, l, ans), f)
+		return w6bR(kp, fmt.Sprintf("Para a medida \\(\\nu(A)=\\int_A %d\\,dx\\), qual é \\(\\nu([%d,%d])\\)? (insira um número)", rho, a, a+l), strconv.Itoa(ans),
+			fmt.Sprintf("Uma densidade constante multiplica o comprimento: \\(%d\\cdot%d=%d\\).", rho, l, ans), f)
 	case 2:
 		r1 := w6bRR(1, 6)
 		l1 := w6bRR(1, 6)
@@ -295,8 +295,8 @@ func w6bRadonNikodym(kp int) generator.Problem {
 		w6bI(f, "density2", r2)
 		w6bI(f, "length2", l2)
 		ans := r1*l1 + r2*l2
-		return w6bR(kp, fmt.Sprintf("A density equals %d on an interval of length %d and %d on a disjoint interval of length %d. What is the total mass? (enter a number)", r1, l1, r2, l2), strconv.Itoa(ans),
-			fmt.Sprintf("Integrate the step density piece by piece: \\(%d\\cdot%d+%d\\cdot%d=%d\\).", r1, l1, r2, l2, ans), f)
+		return w6bR(kp, fmt.Sprintf("Uma densidade é igual a %d em um intervalo de comprimento %d e %d em um intervalo disjunto de comprimento %d. Qual é a massa total? (insira um número)", r1, l1, r2, l2), strconv.Itoa(ans),
+			fmt.Sprintf("Integre a densidade escada peça por peça: \\(%d\\cdot%d+%d\\cdot%d=%d\\).", r1, l1, r2, l2, ans), f)
 	default:
 		r1, r2, r3 := w6bRR(1, 5), w6bRR(1, 5), w6bRR(1, 5)
 		l1, l2, l3 := w6bRR(1, 5), w6bRR(1, 5), w6bRR(1, 5)
@@ -307,8 +307,8 @@ func w6bRadonNikodym(kp int) generator.Problem {
 		w6bI(f, "density3", r3)
 		w6bI(f, "length3", l3)
 		ans := r1*l1 + r2*l2 + r3*l3
-		return w6bR(kp, fmt.Sprintf("A step density equals %d, %d and %d on three disjoint intervals of lengths %d, %d and %d. What is the total mass? (enter a number)", r1, r2, r3, l1, l2, l3), strconv.Itoa(ans),
-			fmt.Sprintf("Add the three pieces: \\(%d\\cdot%d+%d\\cdot%d+%d\\cdot%d=%d\\).", r1, l1, r2, l2, r3, l3, ans), f)
+		return w6bR(kp, fmt.Sprintf("Uma densidade escada é igual a %d, %d e %d em três intervalos disjuntos de comprimentos %d, %d e %d. Qual é a massa total? (insira um número)", r1, r2, r3, l1, l2, l3), strconv.Itoa(ans),
+			fmt.Sprintf("Some as três partes: \\(%d\\cdot%d+%d\\cdot%d+%d\\cdot%d=%d\\).", r1, l1, r2, l2, r3, l3, ans), f)
 	}
 }
 
@@ -336,11 +336,11 @@ func w6bSigned(kp int) generator.Problem {
 	}
 	var q string
 	if len(masses) == 2 {
-		q = fmt.Sprintf("A signed measure is supported on two atoms with masses %d and %d. What is its total variation? (enter a number)", masses[0], masses[1])
+		q = fmt.Sprintf("Uma medida com sinal tem suporte em dois átomos com massas %d e %d. Qual é a sua variação total? (insira um número)", masses[0], masses[1])
 	} else {
-		q = fmt.Sprintf("A signed measure is supported on three atoms with masses %d, %d and %d. What is its total variation? (enter a number)", masses[0], masses[1], masses[2])
+		q = fmt.Sprintf("Uma medida com sinal tem suporte em três átomos com massas %d, %d e %d. Qual é a sua variação total? (insira um número)", masses[0], masses[1], masses[2])
 	}
-	ex := fmt.Sprintf("The total variation adds the absolute masses: \\(%s=%d\\).", strings.Join(parts, "+"), ans)
+	ex := fmt.Sprintf("A variação total soma as massas absolutas: \\(%s=%d\\).", strings.Join(parts, "+"), ans)
 	return w6bR(kp, q, strconv.Itoa(ans), ex, f)
 }
 
@@ -370,16 +370,16 @@ func w6bConvergenceInMeasure(kp int) generator.Problem {
 		w6bI(f, "N", bigN)
 		w6bI(f, "threshold", q)
 		ans := bigN - q
-		return w6bR(kp, fmt.Sprintf("On \\(\\{1,\\ldots,%d\\}\\) with counting measure, \\(f_n(k)=%d k/%d\\) and \\(\\epsilon=%d\\). What is the measure of \\(\\{k: f_n(k)>\\epsilon\\}\\)? (enter a number)", bigN, cc, nn, ee), strconv.Itoa(ans),
-			fmt.Sprintf("The inequality \\(%d k/%d>%d\\) is \\(k>%d/%d\\), so the first %d integers satisfy it. That leaves \\(%d-%d=%d\\) points.", cc, nn, ee, ee*nn, cc, q, bigN, q, ans), f)
+		return w6bR(kp, fmt.Sprintf("Em \\(\\{1,\\ldots,%d\\}\\) com medida de contagem, \\(f_n(k)=%d k/%d\\) e \\(\\epsilon=%d\\). Qual é a medida de \\(\\{k: f_n(k)>\\epsilon\\}\\)? (insira um número)", bigN, cc, nn, ee), strconv.Itoa(ans),
+			fmt.Sprintf("A desigualdade \\(%d k/%d>%d\\) é \\(k>%d/%d\\), então os primeiros %d inteiros a satisfazem. Isso deixa \\(%d-%d=%d\\) pontos.", cc, nn, ee, ee*nn, cc, q, bigN, q, ans), f)
 	case 3:
 		w6bI(f, "n", n)
 		w6bI(f, "c", c)
 		w6bI(f, "epsilon", e)
 		w6bI(f, "L", l)
 		w6bI(f, "threshold", q0)
-		return w6bR(kp, fmt.Sprintf("On \\([0,%d]\\), \\(f_n(x)=%d x/%d\\) and \\(\\epsilon=%d\\). What is the measure of \\(\\{x: f_n(x)<\\epsilon\\}\\)? (enter a number)", l, c, n, e), strconv.Itoa(q0),
-			fmt.Sprintf("The inequality \\(%d x/%d<%d\\) is \\(x<%d\\), so the set is \\([0,%d)\\), of measure %d.", c, n, e, q0, q0, q0), f)
+		return w6bR(kp, fmt.Sprintf("Em \\([0,%d]\\), \\(f_n(x)=%d x/%d\\) e \\(\\epsilon=%d\\). Qual é a medida de \\(\\{x: f_n(x)<\\epsilon\\}\\)? (insira um número)", l, c, n, e), strconv.Itoa(q0),
+			fmt.Sprintf("A desigualdade \\(%d x/%d<%d\\) é \\(x<%d\\), então o conjunto é \\([0,%d)\\), de medida %d.", c, n, e, q0, q0, q0), f)
 	default:
 		w6bI(f, "n", n)
 		w6bI(f, "c", c)
@@ -387,8 +387,8 @@ func w6bConvergenceInMeasure(kp int) generator.Problem {
 		w6bI(f, "L", l)
 		w6bI(f, "threshold", q0)
 		ans := l - q0
-		return w6bR(kp, fmt.Sprintf("On \\([0,%d]\\), \\(f_n(x)=%d x/%d\\) and \\(\\epsilon=%d\\). What is the measure of \\(\\{x: f_n(x)>\\epsilon\\}\\)? (enter a number)", l, c, n, e), strconv.Itoa(ans),
-			fmt.Sprintf("The inequality \\(%d x/%d>%d\\) is \\(x>%d\\), so the set is \\((%d,%d]\\), of measure \\(%d-%d=%d\\).", c, n, e, q0, q0, l, l, q0, ans), f)
+		return w6bR(kp, fmt.Sprintf("Em \\([0,%d]\\), \\(f_n(x)=%d x/%d\\) e \\(\\epsilon=%d\\). Qual é a medida de \\(\\{x: f_n(x)>\\epsilon\\}\\)? (insira um número)", l, c, n, e), strconv.Itoa(ans),
+			fmt.Sprintf("A desigualdade \\(%d x/%d>%d\\) é \\(x>%d\\), então o conjunto é \\((%d,%d]\\), de medida \\(%d-%d=%d\\).", c, n, e, q0, q0, l, l, q0, ans), f)
 	}
 }
 
@@ -401,8 +401,8 @@ func w6bEgorov(kp int) generator.Problem {
 		w6bI(f, "total", total)
 		w6bI(f, "exceptional", removed)
 		ans := total - removed
-		return w6bR(kp, fmt.Sprintf("A set \\(E\\) has measure %d. Egorov's theorem gives a set \\(F\\subset E\\) with \\(m(E\\setminus F)=%d\\) on which the sequence converges uniformly. What is \\(m(F)\\)? (enter a number)", total, removed), strconv.Itoa(ans),
-			fmt.Sprintf("Measures subtract on a subset: \\(%d-%d=%d\\).", total, removed, ans), f)
+		return w6bR(kp, fmt.Sprintf("Um conjunto \\(E\\) tem medida %d. O teorema de Egorov fornece um conjunto \\(F\\subset E\\) com \\(m(E\\setminus F)=%d\\) no qual a sequência converge uniformemente. Qual é \\(m(F)\\)? (insira um número)", total, removed), strconv.Itoa(ans),
+			fmt.Sprintf("As medidas se subtraem em um subconjunto: \\(%d-%d=%d\\).", total, removed, ans), f)
 	case 2:
 		m1 := w6bRR(3, 10)
 		e1 := w6bRR(1, m1-1)
@@ -411,16 +411,16 @@ func w6bEgorov(kp int) generator.Problem {
 		w6bI(f, "exceptional1", e1)
 		w6bI(f, "m2", m2)
 		ans := (m1 - e1) + m2
-		return w6bR(kp, fmt.Sprintf("A set \\(E\\) is the disjoint union of \\(E_1\\) of measure %d and \\(E_2\\) of measure %d. On \\(E_1\\) an exceptional set of measure %d is removed, and \\(E_2\\) is kept whole. What is the measure of the set that remains? (enter a number)", m1, m2, e1), strconv.Itoa(ans),
-			fmt.Sprintf("Keep \\(%d-%d=%d\\) from \\(E_1\\) and all %d from \\(E_2\\), giving \\(%d+%d=%d\\).", m1, e1, m1-e1, m2, m1-e1, m2, ans), f)
+		return w6bR(kp, fmt.Sprintf("Um conjunto \\(E\\) é a união disjunta de \\(E_1\\) de medida %d e \\(E_2\\) de medida %d. Em \\(E_1\\) remove-se um conjunto excepcional de medida %d, e \\(E_2\\) é mantido inteiro. Qual é a medida do conjunto que resta? (insira um número)", m1, m2, e1), strconv.Itoa(ans),
+			fmt.Sprintf("Mantenha \\(%d-%d=%d\\) de \\(E_1\\) e todo o %d de \\(E_2\\), obtendo \\(%d+%d=%d\\).", m1, e1, m1-e1, m2, m1-e1, m2, ans), f)
 	default:
 		total := w6bRR(8, 20)
 		eps := w6bRR(1, total/2)
 		w6bI(f, "total", total)
 		w6bI(f, "epsilon", eps)
 		ans := total - eps
-		return w6bR(kp, fmt.Sprintf("A set \\(E\\) has measure %d. Egorov's theorem gives uniform convergence off a set of measure at most %d. What is the smallest integer lower bound on the measure of the set where convergence is uniform? (enter a number)", total, eps), strconv.Itoa(ans),
-			fmt.Sprintf("The uniform set has measure at least \\(%d-%d=%d\\).", total, eps, ans), f)
+		return w6bR(kp, fmt.Sprintf("Um conjunto \\(E\\) tem medida %d. O teorema de Egorov fornece convergência uniforme fora de um conjunto de medida no máximo %d. Qual é a menor cota inferior inteira para a medida do conjunto onde a convergência é uniforme? (insira um número)", total, eps), strconv.Itoa(ans),
+			fmt.Sprintf("O conjunto de convergência uniforme tem medida pelo menos \\(%d-%d=%d\\).", total, eps, ans), f)
 	}
 }
 
@@ -433,8 +433,8 @@ func w6bLusin(kp int) generator.Problem {
 		w6bI(f, "total", total)
 		w6bI(f, "removed", removed)
 		ans := total - removed
-		return w6bR(kp, fmt.Sprintf("A measurable set \\(E\\) has measure %d. An open set of measure %d is removed. What is the measure of the closed set that remains? (enter a number)", total, removed), strconv.Itoa(ans),
-			fmt.Sprintf("Lusin's theorem keeps a closed subset, and its measure is \\(%d-%d=%d\\).", total, removed, ans), f)
+		return w6bR(kp, fmt.Sprintf("Um conjunto mensurável \\(E\\) tem medida %d. Remove-se um conjunto aberto de medida %d. Qual é a medida do conjunto fechado que resta? (insira um número)", total, removed), strconv.Itoa(ans),
+			fmt.Sprintf("O teorema de Lusin mantém um subconjunto fechado, e sua medida é \\(%d-%d=%d\\).", total, removed, ans), f)
 	case 2:
 		count := w6bRR(2, 3)
 		each := w6bRR(1, 4)
@@ -445,8 +445,8 @@ func w6bLusin(kp int) generator.Problem {
 		w6bI(f, "each", each)
 		w6bI(f, "removed", count*each)
 		ans := slack
-		return w6bR(kp, fmt.Sprintf("A measurable set of measure %d has %d disjoint open intervals removed, each of length %d. What is the measure of the closed set that remains? (enter a number)", total, count, each), strconv.Itoa(ans),
-			fmt.Sprintf("The removed measure is \\(%d\\cdot%d=%d\\), so \\(%d-%d=%d\\) remains.", count, each, count*each, total, count*each, ans), f)
+		return w6bR(kp, fmt.Sprintf("Um conjunto mensurável de medida %d tem %d intervalos abertos disjuntos removidos, cada um de comprimento %d. Qual é a medida do conjunto fechado que resta? (insira um número)", total, count, each), strconv.Itoa(ans),
+			fmt.Sprintf("A medida removida é \\(%d\\cdot%d=%d\\), então resta \\(%d-%d=%d\\).", count, each, count*each, total, count*each, ans), f)
 	default:
 		r1, r2, r3 := w6bRR(1, 3), w6bRR(1, 3), w6bRR(1, 3)
 		slack := w6bRR(1, 15)
@@ -456,8 +456,8 @@ func w6bLusin(kp int) generator.Problem {
 		w6bI(f, "removed2", r2)
 		w6bI(f, "removed3", r3)
 		ans := total - (r1 + r2 + r3)
-		return w6bR(kp, fmt.Sprintf("A measurable set of measure %d has three disjoint open intervals removed, of lengths %d, %d and %d. What is the measure of the closed set that remains? (enter a number)", total, r1, r2, r3), strconv.Itoa(ans),
-			fmt.Sprintf("Remove \\(%d+%d+%d=%d\\) from %d, leaving %d.", r1, r2, r3, r1+r2+r3, total, ans), f)
+		return w6bR(kp, fmt.Sprintf("Um conjunto mensurável de medida %d tem três intervalos abertos disjuntos removidos, de comprimentos %d, %d e %d. Qual é a medida do conjunto fechado que resta? (insira um número)", total, r1, r2, r3), strconv.Itoa(ans),
+			fmt.Sprintf("Remova \\(%d+%d+%d=%d\\) de %d, restando %d.", r1, r2, r3, r1+r2+r3, total, ans), f)
 	}
 }
 
@@ -472,16 +472,16 @@ func w6bCauchySchwarz(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		ans := a*c + b*d
-		return w6bR(kp, fmt.Sprintf("For \\(x=(%d,%d)\\) and \\(y=(%d,%d)\\), what is \\(\\langle x,y\\rangle\\)? (enter a number)", a, b, c, d), strconv.Itoa(ans),
-			fmt.Sprintf("The inner product is \\((%d)(%d)+(%d)(%d)=%d\\).", a, c, b, d, ans), f)
+		return w6bR(kp, fmt.Sprintf("Para \\(x=(%d,%d)\\) e \\(y=(%d,%d)\\), quanto é \\(\\langle x,y\\rangle\\)? (digite um número)", a, b, c, d), strconv.Itoa(ans),
+			fmt.Sprintf("O produto interno é \\((%d)(%d)+(%d)(%d)=%d\\).", a, c, b, d, ans), f)
 	case 2:
 		ans := (a+c)*(a+c) + (b+d)*(b+d)
-		return w6bR(kp, fmt.Sprintf("For \\(x=(%d,%d)\\) and \\(y=(%d,%d)\\), what is \\(\\|x+y\\|^2\\)? (enter a number)", a, b, c, d), strconv.Itoa(ans),
-			fmt.Sprintf("Add the vectors to get \\((%s,%s)\\), then square: \\((%s)^2+(%s)^2=%d\\).", w6bCn(a+c), w6bCn(b+d), w6bCn(a+c), w6bCn(b+d), ans), f)
+		return w6bR(kp, fmt.Sprintf("Para \\(x=(%d,%d)\\) e \\(y=(%d,%d)\\), qual é \\(\\|x+y\\|^2\\)? (insira um número)", a, b, c, d), strconv.Itoa(ans),
+			fmt.Sprintf("Some os vetores para obter \\((%s,%s)\\), depois eleve ao quadrado: \\((%s)^2+(%s)^2=%d\\).", w6bCn(a+c), w6bCn(b+d), w6bCn(a+c), w6bCn(b+d), ans), f)
 	default:
 		ans := (a*d - b*c) * (a*d - b*c)
-		return w6bR(kp, fmt.Sprintf("For \\(x=(%d,%d)\\) and \\(y=(%d,%d)\\), what is \\(\\|x\\|^2\\|y\\|^2-\\langle x,y\\rangle^2\\)? (enter a number)", a, b, c, d), strconv.Itoa(ans),
-			fmt.Sprintf("The Gram determinant equals \\((ad-bc)^2\\), here \\((%d\\cdot%d-%d\\cdot%d)^2=%d\\). It vanishes exactly when the vectors are parallel, which is the equality case of Cauchy-Schwarz.", a, d, b, c, ans), f)
+		return w6bR(kp, fmt.Sprintf("Para \\(x=(%d,%d)\\) e \\(y=(%d,%d)\\), qual é \\(\\|x\\|^2\\|y\\|^2-\\langle x,y\\rangle^2\\)? (insira um número)", a, b, c, d), strconv.Itoa(ans),
+			fmt.Sprintf("O determinante de Gram é igual a \\((ad-bc)^2\\), aqui \\((%d\\cdot%d-%d\\cdot%d)^2=%d\\). Ele se anula exatamente quando os vetores são paralelos, que é o caso de igualdade de Cauchy-Schwarz.", a, d, b, c, ans), f)
 	}
 }
 
@@ -494,8 +494,8 @@ func w6bProjection(kp int) generator.Problem {
 		w6bI(f, "a", a)
 		w6bI(f, "b", b)
 		w6bI(f, "k", k)
-		return w6bR(kp, fmt.Sprintf("For \\(u=(%d,%d)\\) and \\(v=(%d,%d)\\), the projection of \\(v\\) onto \\(u\\) is \\(\\frac{v\\cdot u}{u\\cdot u}u\\). What is the coefficient \\(\\frac{v\\cdot u}{u\\cdot u}\\)? (enter a number)", a, b, k*a, k*b), strconv.Itoa(k),
-			fmt.Sprintf("Here \\(v=%du\\), so \\(v\\cdot u=%d(u\\cdot u)\\) and the coefficient is %d.", k, k, k), f)
+		return w6bR(kp, fmt.Sprintf("Para \\(u=(%d,%d)\\) e \\(v=(%d,%d)\\), a projeção de \\(v\\) sobre \\(u\\) é \\(\\frac{v\\cdot u}{u\\cdot u}u\\). Qual é o coeficiente \\(\\frac{v\\cdot u}{u\\cdot u}\\)? (insira um número)", a, b, k*a, k*b), strconv.Itoa(k),
+			fmt.Sprintf("Aqui \\(v=%du\\), então \\(v\\cdot u=%d(u\\cdot u)\\) e o coeficiente é %d.", k, k, k), f)
 	case 2:
 		a, b := w6bRNZ(-4, 4), w6bRNZ(-4, 4)
 		c, d := w6bRNZ(-4, 4), w6bRNZ(-4, 4)
@@ -504,8 +504,8 @@ func w6bProjection(kp int) generator.Problem {
 		w6bI(f, "c", c)
 		w6bI(f, "d", d)
 		ans := a*c + b*d
-		return w6bR(kp, fmt.Sprintf("For \\(u=(%d,%d)\\) and \\(v=(%d,%d)\\), the coefficient of the projection of \\(v\\) onto \\(u\\) is \\(\\frac{v\\cdot u}{u\\cdot u}\\). What is the numerator \\(v\\cdot u\\)? (enter a number)", a, b, c, d), strconv.Itoa(ans),
-			fmt.Sprintf("The numerator is the inner product \\((%d)(%d)+(%d)(%d)=%d\\).", a, c, b, d, ans), f)
+		return w6bR(kp, fmt.Sprintf("Para \\(u=(%d,%d)\\) e \\(v=(%d,%d)\\), o coeficiente da projeção de \\(v\\) sobre \\(u\\) é \\(\\frac{v\\cdot u}{u\\cdot u}\\). Qual é o numerador \\(v\\cdot u\\)? (insira um número)", a, b, c, d), strconv.Itoa(ans),
+			fmt.Sprintf("O numerador é o produto interno \\((%d)(%d)+(%d)(%d)=%d\\).", a, c, b, d, ans), f)
 	default:
 		a, b := w6bRNZ(-3, 3), w6bRNZ(-3, 3)
 		k := w6bRR(2, 5)
@@ -513,8 +513,8 @@ func w6bProjection(kp int) generator.Problem {
 		w6bI(f, "b", b)
 		w6bI(f, "k", k)
 		ans := k * k * (a*a + b*b)
-		return w6bR(kp, fmt.Sprintf("For \\(u=(%d,%d)\\) and \\(v=(%d,%d)\\), the projection of \\(v\\) onto \\(u\\) is \\(v\\) itself. What is the square of its length? (enter a number)", a, b, k*a, k*b), strconv.Itoa(ans),
-			fmt.Sprintf("The projection is \\(v=%du\\), so its squared length is \\(%d^2((%d)^2+(%d)^2)=%d\\).", k, k, a, b, ans), f)
+		return w6bR(kp, fmt.Sprintf("Para \\(u=(%d,%d)\\) e \\(v=(%d,%d)\\), a projeção de \\(v\\) sobre \\(u\\) é o próprio \\(v\\). Qual é o quadrado do seu comprimento? (digite um número)", a, b, k*a, k*b), strconv.Itoa(ans),
+			fmt.Sprintf("A projeção é \\(v=%du\\), então seu comprimento ao quadrado é \\(%d^2((%d)^2+(%d)^2)=%d\\).", k, k, a, b, ans), f)
 	}
 }
 
@@ -528,16 +528,16 @@ func w6bUniformBoundedness(kp int) generator.Problem {
 	w6bI(f, "bound3", r)
 	switch kp {
 	case 1:
-		return w6bR(kp, fmt.Sprintf("Each operator \\(T_n\\) on \\(\\mathbb{R}\\) satisfies \\(|T_n(1)|\\le %d\\) for every \\(n\\). What is the smallest integer \\(B\\) with \\(\\|T_n\\|\\le B\\) for all \\(n\\)? (enter a number)", p), strconv.Itoa(p),
-			fmt.Sprintf("In one dimension \\(\\|T_n\\|=|T_n(1)|\\), so the pointwise bound %d is the uniform bound.", p), f)
+		return w6bR(kp, fmt.Sprintf("Cada operador \\(T_n\\) em \\(\\mathbb{R}\\) satisfaz \\(|T_n(1)|\\le %d\\) para todo \\(n\\). Qual é o menor inteiro \\(B\\) com \\(\\|T_n\\|\\le B\\) para todo \\(n\\)? (digite um número)", p), strconv.Itoa(p),
+			fmt.Sprintf("Em uma dimensão \\(\\|T_n\\|=|T_n(1)|\\), então a cota pontual %d é a cota uniforme.", p), f)
 	case 2:
 		ans := w6bMax(p, q)
-		return w6bR(kp, fmt.Sprintf("Each diagonal operator \\(T_n(x,y)=(\\alpha_n x,\\beta_n y)\\) on \\(\\mathbb{R}^2\\) satisfies \\(|\\alpha_n|\\le %d\\) and \\(|\\beta_n|\\le %d\\) for every \\(n\\). What is the smallest integer \\(B\\) with \\(\\|T_n\\|\\le B\\) for all \\(n\\)? (enter a number)", p, q), strconv.Itoa(ans),
-			fmt.Sprintf("The operator norm is the largest diagonal magnitude, and the pointwise bounds give \\(\\max(%d,%d)=%d\\).", p, q, ans), f)
+		return w6bR(kp, fmt.Sprintf("Cada operador diagonal \\(T_n(x,y)=(\\alpha_n x,\\beta_n y)\\) em \\(\\mathbb{R}^2\\) satisfaz \\(|\\alpha_n|\\le %d\\) e \\(|\\beta_n|\\le %d\\) para todo \\(n\\). Qual é o menor inteiro \\(B\\) com \\(\\|T_n\\|\\le B\\) para todo \\(n\\)? (digite um número)", p, q), strconv.Itoa(ans),
+			fmt.Sprintf("A norma do operador é a maior magnitude diagonal, e as cotas pontuais dão \\(\\max(%d,%d)=%d\\).", p, q, ans), f)
 	default:
 		ans := w6bMax(w6bMax(p, q), r)
-		return w6bR(kp, fmt.Sprintf("Each diagonal operator \\(T_n\\) on \\(\\mathbb{R}^3\\) has diagonal entries bounded by %d, %d and %d for every \\(n\\). What is the smallest integer \\(B\\) with \\(\\|T_n\\|\\le B\\) for all \\(n\\)? (enter a number)", p, q, r), strconv.Itoa(ans),
-			fmt.Sprintf("The uniform bound is the largest of the three pointwise bounds: \\(\\max(%d,%d,%d)=%d\\).", p, q, r, ans), f)
+		return w6bR(kp, fmt.Sprintf("Cada operador diagonal \\(T_n\\) em \\(\\mathbb{R}^3\\) tem entradas diagonais limitadas por %d, %d e %d para todo \\(n\\). Qual é o menor inteiro \\(B\\) com \\(\\|T_n\\|\\le B\\) para todo \\(n\\)? (digite um número)", p, q, r), strconv.Itoa(ans),
+			fmt.Sprintf("A cota uniforme é a maior das três cotas pontuais: \\(\\max(%d,%d,%d)=%d\\).", p, q, r, ans), f)
 	}
 }
 
@@ -550,16 +550,16 @@ func w6bOpenMapping(kp int) generator.Problem {
 		w6bI(f, "a", a)
 		w6bI(f, "radius", r)
 		ans := w6bAbs(a) * r
-		return w6bR(kp, fmt.Sprintf("The map \\(T(x,y)=(%d x,%d y)\\) is open. The image of the ball of radius %d centred at the origin contains a ball of radius \\(s\\) centred at the origin. What is \\(s\\)? (enter a number)", a, a, r), strconv.Itoa(ans),
-			fmt.Sprintf("The map scales every vector by \\(|%d|=%d\\), so the image ball has radius \\(%d\\cdot%d=%d\\).", a, w6bAbs(a), w6bAbs(a), r, ans), f)
+		return w6bR(kp, fmt.Sprintf("A aplicação \\(T(x,y)=(%d x,%d y)\\) é aberta. A imagem da bola de raio %d centrada na origem contém uma bola de raio \\(s\\) centrada na origem. Qual é \\(s\\)? (digite um número)", a, a, r), strconv.Itoa(ans),
+			fmt.Sprintf("A aplicação escala cada vetor por \\(|%d|=%d\\), então a bola imagem tem raio \\(%d\\cdot%d=%d\\).", a, w6bAbs(a), w6bAbs(a), r, ans), f)
 	case 2:
 		a := w6bRNZ(-16, 16)
 		b := w6bRNZ(-16, 16)
 		w6bI(f, "a", a)
 		w6bI(f, "b", b)
 		ans := w6bMin(w6bAbs(a), w6bAbs(b))
-		return w6bR(kp, fmt.Sprintf("The map \\(T(x,y)=(%d x,%d y)\\) has inverse \\(T^{-1}\\) with \\(\\|T^{-1}\\|=1/m\\). What is \\(m\\)? (enter a number)", a, b), strconv.Itoa(ans),
-			fmt.Sprintf("\\(T^{-1}(u,v)=(u/%d,v/%d)\\), so \\(\\|T^{-1}\\|=1/\\min(|%d|,|%d|)=1/%d\\) and \\(m=%d\\).", a, b, a, b, ans, ans), f)
+		return w6bR(kp, fmt.Sprintf("A aplicação \\(T(x,y)=(%d x,%d y)\\) tem inversa \\(T^{-1}\\) com \\(\\|T^{-1}\\|=1/m\\). Qual é \\(m\\)? (digite um número)", a, b), strconv.Itoa(ans),
+			fmt.Sprintf("\\(T^{-1}(u,v)=(u/%d,v/%d)\\), então \\(\\|T^{-1}\\|=1/\\min(|%d|,|%d|)=1/%d\\) e \\(m=%d\\).", a, b, a, b, ans, ans), f)
 	default:
 		a := w6bRNZ(-6, 6)
 		b := w6bRNZ(-6, 6)
@@ -568,8 +568,8 @@ func w6bOpenMapping(kp int) generator.Problem {
 		w6bI(f, "b", b)
 		w6bI(f, "radius", r)
 		ans := w6bAbs(a*b) * r
-		return w6bR(kp, fmt.Sprintf("Let \\(T(x,y)=(%d x,%d y)\\) and \\(S(x,y)=(%d x,%d y)\\). The image of the ball of radius %d under \\(S\\circ T\\) contains a ball of radius \\(s\\). What is \\(s\\)? (enter a number)", a, a, b, b, r), strconv.Itoa(ans),
-			fmt.Sprintf("The composite scales by \\(|%d\\cdot%d|=%d\\), so \\(s=%d\\cdot%d=%d\\).", a, b, w6bAbs(a*b), w6bAbs(a*b), r, ans), f)
+		return w6bR(kp, fmt.Sprintf("Sejam \\(T(x,y)=(%d x,%d y)\\) e \\(S(x,y)=(%d x,%d y)\\). A imagem da bola de raio %d sob \\(S\\circ T\\) contém uma bola de raio \\(s\\). Qual é \\(s\\)? (digite um número)", a, a, b, b, r), strconv.Itoa(ans),
+			fmt.Sprintf("A composta escala por \\(|%d\\cdot%d|=%d\\), então \\(s=%d\\cdot%d=%d\\).", a, b, w6bAbs(a*b), w6bAbs(a*b), r, ans), f)
 	}
 }
 
@@ -586,8 +586,8 @@ func w6bClosedGraph(kp int) generator.Problem {
 		w6bI(f, "a", a)
 		w6bI(f, "b", b)
 		ans := w6bMax(w6bAbs(a), w6bAbs(b))
-		return w6bR(kp, fmt.Sprintf("For the diagonal operator \\(T(x,y)=(%d x,%d y)\\), what is its operator norm? (enter a number)", a, b), strconv.Itoa(ans),
-			fmt.Sprintf("The norm of a diagonal operator is the largest diagonal magnitude, \\(\\max(|%d|,|%d|)=%d\\).", a, b, ans), f)
+		return w6bR(kp, fmt.Sprintf("Para o operador diagonal \\(T(x,y)=(%d x,%d y)\\), qual é a sua norma de operador? (digite um número)", a, b), strconv.Itoa(ans),
+			fmt.Sprintf("A norma de um operador diagonal é a maior magnitude diagonal, \\(\\max(|%d|,|%d|)=%d\\).", a, b, ans), f)
 	case 2:
 		a, b := w6bRR(1, 4), w6bRR(1, 4)
 		p, q := w6bRR(1, 5), w6bRR(1, 5)
@@ -596,16 +596,16 @@ func w6bClosedGraph(kp int) generator.Problem {
 		w6bI(f, "p", p)
 		w6bI(f, "q", q)
 		ans := (p + q) + (a*p + b*q)
-		return w6bR(kp, fmt.Sprintf("For \\(T(x,y)=(%d x,%d y)\\) and the point \\((p,q)=(%d,%d)\\), the graph norm is \\(\\|(x,Tx)\\|_1=\\|x\\|_1+\\|Tx\\|_1\\). What is the graph norm of \\((%d,%d)\\)? (enter a number)", a, b, p, q, p, q), strconv.Itoa(ans),
-			fmt.Sprintf("\\(\\|(%d,%d)\\|_1=%d\\) and \\(\\|T(%d,%d)\\|_1=%d+%d=%d\\). The graph norm is \\(%d+%d=%d\\).", p, q, p+q, p, q, a*p, b*q, a*p+b*q, p+q, a*p+b*q, ans), f)
+		return w6bR(kp, fmt.Sprintf("Para \\(T(x,y)=(%d x,%d y)\\) e o ponto \\((p,q)=(%d,%d)\\), a norma do gráfico é \\(\\|(x,Tx)\\|_1=\\|x\\|_1+\\|Tx\\|_1\\). Qual é a norma do gráfico de \\((%d,%d)\\)? (digite um número)", a, b, p, q, p, q), strconv.Itoa(ans),
+			fmt.Sprintf("\\(\\|(%d,%d)\\|_1=%d\\) e \\(\\|T(%d,%d)\\|_1=%d+%d=%d\\). A norma do gráfico é \\(%d+%d=%d\\).", p, q, p+q, p, q, a*p, b*q, a*p+b*q, p+q, a*p+b*q, ans), f)
 	default:
 		a := w6bRNZ(-9, 9)
 		b := w6bRNZ(-9, 9)
 		w6bI(f, "a", a)
 		w6bI(f, "b", b)
 		ans := w6bAbs(a * b)
-		return w6bR(kp, fmt.Sprintf("Let \\(T(x,y)=(%d x,%d y)\\) and \\(S(x,y)=(%d x,%d y)\\). The graph of \\(S\\circ T\\) is closed. What is \\(\\|S\\circ T\\|\\)? (enter a number)", a, a, b, b), strconv.Itoa(ans),
-			fmt.Sprintf("The composite is scaling by \\(%d\\cdot%d\\), so its norm is \\(|%d\\cdot%d|=%d\\).", a, b, a, b, ans), f)
+		return w6bR(kp, fmt.Sprintf("Sejam \\(T(x,y)=(%d x,%d y)\\) e \\(S(x,y)=(%d x,%d y)\\). O gráfico de \\(S\\circ T\\) é fechado. Qual é \\(\\|S\\circ T\\|\\)? (digite um número)", a, a, b, b), strconv.Itoa(ans),
+			fmt.Sprintf("A composta é a escala por \\(%d\\cdot%d\\), então sua norma é \\(|%d\\cdot%d|=%d\\).", a, b, a, b, ans), f)
 	}
 }
 
@@ -622,16 +622,16 @@ func w6bHahnBanach(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		ans := w6bAbs(a)
-		return w6bR(kp, fmt.Sprintf("On \\((\\mathbb{R}^2,\\|\\cdot\\|_1)\\) the functional \\(f(x,y)=%d x\\) has a norm-preserving Hahn-Banach extension. What is its norm? (enter a number)", a), strconv.Itoa(ans),
-			fmt.Sprintf("The bound \\(|%d x|\\le %d(|x|+|y|)\\) is attained at \\((1,0)\\), so the norm is \\(|%d|=%d\\).", a, w6bAbs(a), a, ans), f)
+		return w6bR(kp, fmt.Sprintf("Em \\((\\mathbb{R}^2,\\|\\cdot\\|_1)\\) o funcional \\(f(x,y)=%d x\\) tem uma extensão de Hahn-Banach que preserva a norma. Qual é a sua norma? (digite um número)", a), strconv.Itoa(ans),
+			fmt.Sprintf("A cota \\(|%d x|\\le %d(|x|+|y|)\\) é atingida em \\((1,0)\\), então a norma é \\(|%d|=%d\\).", a, w6bAbs(a), a, ans), f)
 	case 2:
 		ans := w6bAbs(p)
-		return w6bR(kp, fmt.Sprintf("Hahn-Banach separates the point \\((%d,%d)\\) from the hyperplane \\(\\{(x,y):x=0\\}\\). What is the separation distance? (enter a number)", p, q), strconv.Itoa(ans),
-			fmt.Sprintf("The nearest point of the hyperplane is \\((0,%d)\\), so the distance is \\(|%d|=%d\\).", q, p, ans), f)
+		return w6bR(kp, fmt.Sprintf("Hahn-Banach separa o ponto \\((%d,%d)\\) do hiperplano \\(\\{(x,y):x=0\\}\\). Qual é a distância de separação? (digite um número)", p, q), strconv.Itoa(ans),
+			fmt.Sprintf("O ponto mais próximo do hiperplano é \\((0,%d)\\), então a distância é \\(|%d|=%d\\).", q, p, ans), f)
 	default:
 		ans := w6bAbs(a) + w6bAbs(b)
-		return w6bR(kp, fmt.Sprintf("On \\((\\mathbb{R}^2,\\|\\cdot\\|_\\infty)\\) the functional \\(f(x,y)=%d x+%d y\\) has a norm-preserving Hahn-Banach extension. What is its norm? (enter a number)", a, b), strconv.Itoa(ans),
-			fmt.Sprintf("On the \\(\\ell^\\infty\\) norm the dual norm is the \\(\\ell^1\\) norm: \\(|%d|+|%d|=%d\\).", a, b, ans), f)
+		return w6bR(kp, fmt.Sprintf("Em \\((\\mathbb{R}^2,\\|\\cdot\\|_\\infty)\\) o funcional \\(f(x,y)=%d x+%d y\\) tem uma extensão de Hahn-Banach que preserva a norma. Qual é a sua norma? (digite um número)", a, b), strconv.Itoa(ans),
+			fmt.Sprintf("Na norma \\(\\ell^\\infty\\) a norma dual é a norma \\(\\ell^1\\): \\(|%d|+|%d|=%d\\).", a, b, ans), f)
 	}
 }
 
@@ -644,8 +644,8 @@ func w6bWeakConvergence(kp int) generator.Problem {
 		f["coords"] = w6bJoin(coords)
 		w6bI(f, "N", n)
 		ans := coords[n-1]
-		return w6bR(kp, fmt.Sprintf("In \\(\\ell^2\\) the vector \\(x\\) has coordinates \\((%s)\\). What is \\(\\langle e_{%d},x\\rangle\\)? (enter a number)", w6bJoin(coords), n), strconv.Itoa(ans),
-			fmt.Sprintf("The basis vector \\(e_{%d}\\) picks out the %d-th coordinate, which is %d.", n, n, ans), f)
+		return w6bR(kp, fmt.Sprintf("Em \\(\\ell^2\\) o vetor \\(x\\) tem coordenadas \\((%s)\\). Qual é \\(\\langle e_{%d},x\\rangle\\)? (digite um número)", w6bJoin(coords), n), strconv.Itoa(ans),
+			fmt.Sprintf("O vetor da base \\(e_{%d}\\) seleciona a %d-ésima coordenada, que é %d.", n, n, ans), f)
 	case 2:
 		c := w6bRR(1, 3)
 		r := w6bRR(1, 3)
@@ -654,15 +654,15 @@ func w6bWeakConvergence(kp int) generator.Problem {
 		w6bI(f, "ratio", r)
 		w6bI(f, "N", n)
 		ans := c * w6bPow(r, n-1)
-		return w6bR(kp, fmt.Sprintf("In \\(\\mathbb{R}^4\\) the vector \\(x\\) has \\(k\\)-th coordinate \\(%d\\cdot%d^{k-1}\\). What is \\(\\langle e_{%d},x\\rangle\\)? (enter a number)", c, r, n), strconv.Itoa(ans),
-			fmt.Sprintf("The functional \\(\\langle e_{%d},\\cdot\\rangle\\) reads the %d-th coordinate: \\(%d\\cdot%d^{%d}=%d\\).", n, n, c, r, n-1, ans), f)
+		return w6bR(kp, fmt.Sprintf("Em \\(\\mathbb{R}^4\\) o vetor \\(x\\) tem \\(k\\)-ésima coordenada \\(%d\\cdot%d^{k-1}\\). Qual é \\(\\langle e_{%d},x\\rangle\\)? (digite um número)", c, r, n), strconv.Itoa(ans),
+			fmt.Sprintf("O funcional \\(\\langle e_{%d},\\cdot\\rangle\\) lê a %d-ésima coordenada: \\(%d\\cdot%d^{%d}=%d\\).", n, n, c, r, n-1, ans), f)
 	default:
 		a1, a2, a3 := w6bRR(-4, 6), w6bRR(-4, 6), w6bRR(-4, 6)
 		w6bI(f, "a1", a1)
 		w6bI(f, "a2", a2)
 		w6bI(f, "a3", a3)
 		ans := a1 + a2 + a3
-		return w6bR(kp, fmt.Sprintf("In \\(\\mathbb{R}^3\\) the sequence \\(x^{(n)}=(%d+1/n,\\ %d-1/n,\\ %d)\\) converges weakly to \\(x\\). What is \\(x_1+x_2+x_3\\)? (enter a number)", a1, a2, a3), strconv.Itoa(ans),
-			fmt.Sprintf("Weak convergence in finite dimensions is coordinatewise, so \\(x=(%d,%d,%d)\\) and the sum is \\(%d+%d+%d=%d\\).", a1, a2, a3, a1, a2, a3, ans), f)
+		return w6bR(kp, fmt.Sprintf("Em \\(\\mathbb{R}^3\\) a sequência \\(x^{(n)}=(%d+1/n,\\ %d-1/n,\\ %d)\\) converge fracamente para \\(x\\). Qual é \\(x_1+x_2+x_3\\)? (digite um número)", a1, a2, a3), strconv.Itoa(ans),
+			fmt.Sprintf("A convergência fraca em dimensão finita é coordenada a coordenada, então \\(x=(%d,%d,%d)\\) e a soma é \\(%d+%d+%d=%d\\).", a1, a2, a3, a1, a2, a3, ans), f)
 	}
 }

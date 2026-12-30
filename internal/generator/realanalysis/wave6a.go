@@ -78,7 +78,7 @@ func (g *w6aGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	case "inverse_function":
 		return w6aNoReadOff(func() generator.Problem { return w6aInverseFunction(kp) })
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4.", KPOrdinal: kp}
+	return generator.Problem{Question: "Quanto é 2 + 2? (insira um número)", Answer: "4", Explanation: "2 + 2 = 4.", KPOrdinal: kp}
 }
 
 // w6aNoReadOff redraws a bounded number of times when the integer answer would
@@ -185,24 +185,24 @@ func w6aDedekind(kp int) generator.Problem {
 		w6aRI(f, "numerator", num)
 		w6aRI(f, "denominator", 2)
 		ans := k + 1
-		return w6aR(kp, fmt.Sprintf("A Dedekind cut is the set of all rationals \\(q\\) with \\(q<\\frac{%d}{2}\\). What is the least integer upper bound of the cut? (enter a number)", num), strconv.Itoa(ans),
-			fmt.Sprintf("The cut lies below \\(\\frac{%d}{2}=%d+\\frac{1}{2}\\), so the least integer at or above the cut is %d.", num, k, ans), f)
+		return w6aR(kp, fmt.Sprintf("Um corte de Dedekind é o conjunto de todos os racionais \\(q\\) com \\(q<\\frac{%d}{2}\\). Qual é a menor cota superior inteira do corte? (digite um número)", num), strconv.Itoa(ans),
+			fmt.Sprintf("O corte está abaixo de \\(\\frac{%d}{2}=%d+\\frac{1}{2}\\), então o menor inteiro maior ou igual ao corte é %d.", num, k, ans), f)
 	case 2:
 		num := 3*k + 1
 		w6aRI(f, "k", k)
 		w6aRI(f, "numerator", num)
 		w6aRI(f, "denominator", 3)
 		ans := k
-		return w6aR(kp, fmt.Sprintf("A Dedekind cut is the set of all rationals \\(q\\) with \\(q<\\frac{%d}{3}\\). What is the greatest integer that belongs to the cut? (enter a number)", num), strconv.Itoa(ans),
-			fmt.Sprintf("The cut lies below \\(\\frac{%d}{3}=%d+\\frac{1}{3}\\), so the greatest integer below the cut is %d.", num, k, ans), f)
+		return w6aR(kp, fmt.Sprintf("Um corte de Dedekind é o conjunto de todos os racionais \\(q\\) com \\(q<\\frac{%d}{3}\\). Qual é o maior inteiro que pertence ao corte? (digite um número)", num), strconv.Itoa(ans),
+			fmt.Sprintf("O corte está abaixo de \\(\\frac{%d}{3}=%d+\\frac{1}{3}\\), então o maior inteiro abaixo do corte é %d.", num, k, ans), f)
 	default:
 		num := 4*k + 3
 		w6aRI(f, "k", k)
 		w6aRI(f, "numerator", num)
 		w6aRI(f, "denominator", 4)
 		ans := 2*k + 1
-		return w6aR(kp, fmt.Sprintf("A Dedekind cut is the set of all rationals \\(q\\) with \\(q<\\frac{%d}{4}\\). What is the sum of the greatest integer in the cut and the least integer upper bound of the cut? (enter a number)", num), strconv.Itoa(ans),
-			fmt.Sprintf("The cut lies below \\(\\frac{%d}{4}=%d+\\frac{3}{4}\\). Its greatest integer is %d and its least integer upper bound is %d, so the sum is \\(%d+%d=%d\\).", num, k, k, k+1, k, k+1, ans), f)
+		return w6aR(kp, fmt.Sprintf("Um corte de Dedekind é o conjunto de todos os racionais \\(q\\) com \\(q<\\frac{%d}{4}\\). Qual é a soma do maior inteiro no corte com a menor cota superior inteira do corte? (digite um número)", num), strconv.Itoa(ans),
+			fmt.Sprintf("O corte está abaixo de \\(\\frac{%d}{4}=%d+\\frac{3}{4}\\). Seu maior inteiro é %d e sua menor cota superior inteira é %d, então a soma é \\(%d+%d=%d\\).", num, k, k, k+1, k, k+1, ans), f)
 	}
 }
 
@@ -227,8 +227,8 @@ func w6aWellOrdering(kp int) generator.Problem {
 		i := rand.Intn(n)
 		w6aRI(f, "target", vals[i])
 		ans := i + 1
-		return w6aR(kp, fmt.Sprintf("A finite set is well ordered as \\(v_1\\prec v_2\\prec\\cdots\\prec v_{%d}\\), with values \\((%s)\\). What is the 1-indexed rank of the value %d? (enter a number)", n, order, vals[i]), strconv.Itoa(ans),
-			fmt.Sprintf("The values are listed in well-order, so %d is the %d-th value and its rank is %d.", vals[i], ans, ans), f)
+		return w6aR(kp, fmt.Sprintf("Um conjunto finito está bem ordenado como \\(v_1\\prec v_2\\prec\\cdots\\prec v_{%d}\\), com valores \\((%s)\\). Qual é a posição (com índice começando em 1) do valor %d? (digite um número)", n, order, vals[i]), strconv.Itoa(ans),
+			fmt.Sprintf("Os valores estão listados em boa ordem, então %d é o %d-ésimo valor e sua posição é %d.", vals[i], ans, ans), f)
 	case 2:
 		imax := 0
 		for i, v := range vals {
@@ -238,16 +238,16 @@ func w6aWellOrdering(kp int) generator.Problem {
 		}
 		w6aRI(f, "largest", vals[imax])
 		ans := imax + 1
-		return w6aR(kp, fmt.Sprintf("A finite set is well ordered as \\(v_1\\prec\\cdots\\prec v_{%d}\\), with values \\((%s)\\). What is the 1-indexed rank of the greatest value? (enter a number)", n, order), strconv.Itoa(ans),
-			fmt.Sprintf("The greatest value is %d, and it is the %d-th value in the listing, so its rank is %d.", vals[imax], ans, ans), f)
+		return w6aR(kp, fmt.Sprintf("Um conjunto finito está bem ordenado como \\(v_1\\prec\\cdots\\prec v_{%d}\\), com valores \\((%s)\\). Qual é a posição (com índice começando em 1) do maior valor? (digite um número)", n, order), strconv.Itoa(ans),
+			fmt.Sprintf("O maior valor é %d, e ele é o %d-ésimo valor da listagem, então sua posição é %d.", vals[imax], ans, ans), f)
 	default:
 		i := rand.Intn(n - 1)
 		j := i + 1 + rand.Intn(n-i-1)
 		w6aRI(f, "first", vals[i])
 		w6aRI(f, "second", vals[j])
 		ans := j - i - 1
-		return w6aR(kp, fmt.Sprintf("A finite set is well ordered as \\(v_1\\prec\\cdots\\prec v_{%d}\\), with values \\((%s)\\). How many elements lie strictly between the values %d and %d in this well-order? (enter a number)", n, order, vals[i], vals[j]), strconv.Itoa(ans),
-			fmt.Sprintf("The values %d and %d occupy ranks %d and %d, so \\(%d-%d-1=%d\\) values lie between them.", vals[i], vals[j], i+1, j+1, j+1, i+1, ans), f)
+		return w6aR(kp, fmt.Sprintf("Um conjunto finito está bem ordenado como \\(v_1\\prec\\cdots\\prec v_{%d}\\), com valores \\((%s)\\). Quantos elementos estão estritamente entre os valores %d e %d nesta boa ordem? (digite um número)", n, order, vals[i], vals[j]), strconv.Itoa(ans),
+			fmt.Sprintf("Os valores %d e %d ocupam as posições %d e %d, então \\(%d-%d-1=%d\\) valores estão entre eles.", vals[i], vals[j], i+1, j+1, j+1, i+1, ans), f)
 	}
 }
 
@@ -258,15 +258,15 @@ func w6aCardinal(kp int) generator.Problem {
 		n := w6aRR(1, 10)
 		w6aRI(f, "n", n)
 		ans := 1 << n
-		return w6aR(kp, fmt.Sprintf("A set \\(A\\) has %d elements. How many elements does its power set have? (enter a number)", n), strconv.Itoa(ans),
-			fmt.Sprintf("Each element is either included or excluded, so the power set has \\(2^{%d}=%d\\) elements.", n, ans), f)
+		return w6aR(kp, fmt.Sprintf("Um conjunto \\(A\\) tem %d elementos. Quantos elementos tem seu conjunto das partes? (digite um número)", n), strconv.Itoa(ans),
+			fmt.Sprintf("Cada elemento é incluído ou excluído, então o conjunto das partes tem \\(2^{%d}=%d\\) elementos.", n, ans), f)
 	case 2:
 		a, b := w6aRR(2, 9), w6aRR(2, 9)
 		w6aRI(f, "a", a)
 		w6aRI(f, "b", b)
 		ans := a * b
-		return w6aR(kp, fmt.Sprintf("Finite sets \\(A\\) and \\(B\\) have %d and %d elements. What is the cardinality of \\(A\\times B\\)? (enter a number)", a, b), strconv.Itoa(ans),
-			fmt.Sprintf("Every element of \\(A\\) pairs with every element of \\(B\\): \\(%d\\cdot%d=%d\\).", a, b, ans), f)
+		return w6aR(kp, fmt.Sprintf("Conjuntos finitos \\(A\\) e \\(B\\) têm %d e %d elementos. Qual é a cardinalidade de \\(A\\times B\\)? (digite um número)", a, b), strconv.Itoa(ans),
+			fmt.Sprintf("Cada elemento de \\(A\\) se combina com cada elemento de \\(B\\): \\(%d\\cdot%d=%d\\).", a, b, ans), f)
 	default:
 		a, b := w6aRR(3, 9), w6aRR(3, 9)
 		overlap := w6aRR(1, w6aMin(a, b)-1)
@@ -274,8 +274,8 @@ func w6aCardinal(kp int) generator.Problem {
 		w6aRI(f, "b", b)
 		w6aRI(f, "overlap", overlap)
 		ans := a + b - overlap
-		return w6aR(kp, fmt.Sprintf("Finite sets \\(A\\) and \\(B\\) have %d and %d elements, and their intersection has %d elements. What is the cardinality of \\(A\\cup B\\)? (enter a number)", a, b, overlap), strconv.Itoa(ans),
-			fmt.Sprintf("Inclusion-exclusion gives \\(%d+%d-%d=%d\\).", a, b, overlap, ans), f)
+		return w6aR(kp, fmt.Sprintf("Conjuntos finitos \\(A\\) e \\(B\\) têm %d e %d elementos, e sua interseção tem %d elementos. Qual é a cardinalidade de \\(A\\cup B\\)? (digite um número)", a, b, overlap), strconv.Itoa(ans),
+			fmt.Sprintf("O princípio da inclusão-exclusão dá \\(%d+%d-%d=%d\\).", a, b, overlap, ans), f)
 	}
 }
 
@@ -290,14 +290,14 @@ func w6aRootTest(kp int) generator.Problem {
 	w6aRI(f, "limit", sq)
 	switch kp {
 	case 1:
-		return w6aR(kp, fmt.Sprintf("For the sequence \\(a_n=(%d^2)^n\\), what is \\(\\lim |a_n|^{1/n}\\)? (enter a number)", m), strconv.Itoa(sq),
-			fmt.Sprintf("\\(|a_n|^{1/n}=%d^2=%d\\), so the limiting root is %d.", m, sq, sq), f)
+		return w6aR(kp, fmt.Sprintf("Para a sequência \\(a_n=(%d^2)^n\\), qual é \\(\\lim |a_n|^{1/n}\\)? (digite um número)", m), strconv.Itoa(sq),
+			fmt.Sprintf("\\(|a_n|^{1/n}=%d^2=%d\\), então a raiz limite é %d.", m, sq, sq), f)
 	case 2:
-		return w6aR(kp, fmt.Sprintf("For the power series \\(\\sum_{n\\ge0}(x/(%d^2))^n\\), what is the radius of convergence? (enter a number)", m), strconv.Itoa(sq),
-			fmt.Sprintf("The series is geometric with ratio \\(x/%d\\), so it converges exactly for \\(|x|<%d\\). The radius of convergence is %d.", sq, sq, sq), f)
+		return w6aR(kp, fmt.Sprintf("Para a série de potências \\(\\sum_{n\\ge0}(x/(%d^2))^n\\), qual é o raio de convergência? (digite um número)", m), strconv.Itoa(sq),
+			fmt.Sprintf("A série é geométrica de razão \\(x/%d\\), então converge exatamente para \\(|x|<%d\\). O raio de convergência é %d.", sq, sq, sq), f)
 	default:
-		return w6aR(kp, fmt.Sprintf("For the sequence \\(a_n=(%d^2)^n\\), what is \\(\\lim |a_{n+1}/a_n|\\)? (enter a number)", m), strconv.Itoa(sq),
-			fmt.Sprintf("The ratio is \\(|a_{n+1}/a_n|=%d^2=%d\\), so the ratio test limit is %d.", m, sq, sq), f)
+		return w6aR(kp, fmt.Sprintf("Para a sequência \\(a_n=(%d^2)^n\\), qual é \\(\\lim |a_{n+1}/a_n|\\)? (digite um número)", m), strconv.Itoa(sq),
+			fmt.Sprintf("A razão é \\(|a_{n+1}/a_n|=%d^2=%d\\), então o limite do teste da razão é %d.", m, sq, sq), f)
 	}
 }
 
@@ -311,20 +311,20 @@ func w6aIntegralTest(kp int) generator.Problem {
 		n := w6aRR(2, 9)
 		w6aRI(f, "n", n)
 		ans := 2 * n * n
-		return w6aR(kp, fmt.Sprintf("The integral test bounds the tail \\(\\sum_{n>N}1/n^3\\) by \\(\\int_N^\\infty x^{-3}\\,dx\\). For \\(N=%d\\) this bound is \\(1/k\\). What is \\(k\\)? (enter a number)", n), strconv.Itoa(ans),
-			fmt.Sprintf("\\(\\int_N^\\infty x^{-3}\\,dx=\\frac{1}{2N^2}\\), so for \\(N=%d\\) the denominator is \\(2\\cdot%d^2=%d\\).", n, n, ans), f)
+		return w6aR(kp, fmt.Sprintf("O teste da integral limita a cauda \\(\\sum_{n>N}1/n^3\\) por \\(\\int_N^\\infty x^{-3}\\,dx\\). Para \\(N=%d\\) essa cota é \\(1/k\\). Qual é \\(k\\)? (digite um número)", n), strconv.Itoa(ans),
+			fmt.Sprintf("\\(\\int_N^\\infty x^{-3}\\,dx=\\frac{1}{2N^2}\\), então para \\(N=%d\\) o denominador é \\(2\\cdot%d^2=%d\\).", n, n, ans), f)
 	case 2:
 		p := w6aRR(3, 14)
 		w6aRI(f, "p", p)
 		ans := p - 1
-		return w6aR(kp, fmt.Sprintf("For \\(p=%d\\), the integral \\(\\int_1^\\infty x^{-p}\\,dx\\) equals \\(1/k\\). What is \\(k\\)? (enter a number)", p), strconv.Itoa(ans),
-			fmt.Sprintf("\\(\\int_1^\\infty x^{-p}\\,dx=\\frac{1}{p-1}=\\frac{1}{%d}\\), so \\(k=%d\\).", ans, ans), f)
+		return w6aR(kp, fmt.Sprintf("Para \\(p=%d\\), a integral \\(\\int_1^\\infty x^{-p}\\,dx\\) é igual a \\(1/k\\). Qual é \\(k\\)? (digite um número)", p), strconv.Itoa(ans),
+			fmt.Sprintf("\\(\\int_1^\\infty x^{-p}\\,dx=\\frac{1}{p-1}=\\frac{1}{%d}\\), então \\(k=%d\\).", ans, ans), f)
 	default:
 		l := w6aRR(2, 20)
 		w6aRI(f, "bound_denominator", l)
 		ans := l + 1
-		return w6aR(kp, fmt.Sprintf("For the p-series with \\(p=2\\), the tail bound is \\(\\int_N^\\infty x^{-2}\\,dx=1/N\\). What is the smallest integer \\(N\\) for which this bound is less than \\(1/%d\\)? (enter a number)", l), strconv.Itoa(ans),
-			fmt.Sprintf("\\(1/N<1/%d\\) exactly when \\(N>%d\\), so the smallest integer is %d.", l, l, ans), f)
+		return w6aR(kp, fmt.Sprintf("Para a p-série com \\(p=2\\), a cota da cauda é \\(\\int_N^\\infty x^{-2}\\,dx=1/N\\). Qual é o menor inteiro \\(N\\) para o qual essa cota é menor que \\(1/%d\\)? (digite um número)", l), strconv.Itoa(ans),
+			fmt.Sprintf("\\(1/N<1/%d\\) exatamente quando \\(N>%d\\), então o menor inteiro é %d.", l, l, ans), f)
 	}
 }
 
@@ -337,8 +337,8 @@ func w6aCesaro(kp int) generator.Problem {
 		w6aRI(f, "value", c)
 		w6aRI(f, "terms", n)
 		ans := c * n
-		return w6aR(kp, fmt.Sprintf("For the constant sequence \\(a_n=%d\\), the Cesaro mean of the first \\(N\\) terms is \\(\\sigma_N=(a_1+\\cdots+a_N)/N\\). What is \\(N\\sigma_N\\) for \\(N=%d\\)? (enter a number)", c, n), strconv.Itoa(ans),
-			fmt.Sprintf("A constant sequence has \\(\\sigma_N=%d\\), so \\(N\\sigma_N=%d\\cdot%d=%d\\).", c, n, c, ans), f)
+		return w6aR(kp, fmt.Sprintf("Para a sequência constante \\(a_n=%d\\), a média de Cesàro dos primeiros \\(N\\) termos é \\(\\sigma_N=(a_1+\\cdots+a_N)/N\\). Qual é \\(N\\sigma_N\\) para \\(N=%d\\)? (digite um número)", c, n), strconv.Itoa(ans),
+			fmt.Sprintf("Uma sequência constante tem \\(\\sigma_N=%d\\), então \\(N\\sigma_N=%d\\cdot%d=%d\\).", c, n, c, ans), f)
 	case 2:
 		a := w6aRR(10, 20)
 		d := w6aRR(2, 9)
@@ -347,8 +347,8 @@ func w6aCesaro(kp int) generator.Problem {
 		w6aRI(f, "d", d)
 		w6aRI(f, "terms", n)
 		ans := a + d*(n-1)/2
-		return w6aR(kp, fmt.Sprintf("For the arithmetic progression \\(a_n=%d+(n-1)%d\\), what is the Cesaro mean of the first \\(N\\) terms for \\(N=%d\\)? (enter a number)", a, d, n), strconv.Itoa(ans),
-			fmt.Sprintf("The mean of an arithmetic progression is its midpoint value: \\(%d+%d\\cdot\\frac{%d-1}{2}=%d\\).", a, d, n, ans), f)
+		return w6aR(kp, fmt.Sprintf("Para a progressão aritmética \\(a_n=%d+(n-1)%d\\), qual é a média de Cesàro dos primeiros \\(N\\) termos para \\(N=%d\\)? (digite um número)", a, d, n), strconv.Itoa(ans),
+			fmt.Sprintf("A média de uma progressão aritmética é seu valor central: \\(%d+%d\\cdot\\frac{%d-1}{2}=%d\\).", a, d, n, ans), f)
 	default:
 		a := w6aRR(10, 20)
 		d := w6aRR(2, 9)
@@ -357,8 +357,8 @@ func w6aCesaro(kp int) generator.Problem {
 		w6aRI(f, "d", d)
 		w6aRI(f, "terms", n)
 		ans := n*a + d*n*(n-1)/2
-		return w6aR(kp, fmt.Sprintf("For the arithmetic progression \\(a_n=%d+(n-1)%d\\), what is \\(N\\) times the Cesaro mean of the first \\(N\\) terms for \\(N=%d\\)? (enter a number)", a, d, n), strconv.Itoa(ans),
-			fmt.Sprintf("The mean is \\(%d+%d\\cdot\\frac{%d-1}{2}=%d\\). Multiplying by \\(N=%d\\) gives \\(%d\\cdot%d=%d\\).", a, d, n, a+d*(n-1)/2, n, n, a+d*(n-1)/2, ans), f)
+		return w6aR(kp, fmt.Sprintf("Para a progressão aritmética \\(a_n=%d+(n-1)%d\\), qual é \\(N\\) vezes a média de Cesàro dos primeiros \\(N\\) termos para \\(N=%d\\)? (digite um número)", a, d, n), strconv.Itoa(ans),
+			fmt.Sprintf("A média é \\(%d+%d\\cdot\\frac{%d-1}{2}=%d\\). Multiplicando por \\(N=%d\\) obtém-se \\(%d\\cdot%d=%d\\).", a, d, n, a+d*(n-1)/2, n, n, a+d*(n-1)/2, ans), f)
 	}
 }
 
@@ -374,14 +374,14 @@ func w6aDirichlet(kp int) generator.Problem {
 		w6aRI(f, "partial_bound", m)
 		w6aRI(f, "first_term", k)
 		ans := m * k
-		return w6aR(kp, fmt.Sprintf("The partial sums of \\((a_n)\\) satisfy \\(|\\sum_{n\\le N}a_n|\\le %d\\) for every \\(N\\), and \\((b_n)\\) decreases to 0 with \\(b_1=%d\\). Dirichlet's test bounds \\(|\\sum a_n b_n|\\) by \\(M b_1\\). What is this bound? (enter a number)", m, k), strconv.Itoa(ans),
-			fmt.Sprintf("The bound is \\(M b_1=%d\\cdot%d=%d\\).", m, k, ans), f)
+		return w6aR(kp, fmt.Sprintf("As somas parciais de \\((a_n)\\) satisfazem \\(|\\sum_{n\\le N}a_n|\\le %d\\) para todo \\(N\\), e \\((b_n)\\) decresce para 0 com \\(b_1=%d\\). O teste de Dirichlet limita \\(|\\sum a_n b_n|\\) por \\(M b_1\\). Qual é essa cota? (digite um número)", m, k), strconv.Itoa(ans),
+			fmt.Sprintf("A cota é \\(M b_1=%d\\cdot%d=%d\\).", m, k, ans), f)
 	case 2:
 		n := w6aRR(2, 9)
 		w6aRI(f, "terms", n)
 		ans := (n + 1) * (n + 1)
-		return w6aR(kp, fmt.Sprintf("For the alternating series \\(\\sum(-1)^{n+1}/n^2\\), the error after \\(N\\) terms is at most \\(1/(N+1)^2\\). For \\(N=%d\\), write this bound as \\(1/k\\). What is \\(k\\)? (enter a number)", n), strconv.Itoa(ans),
-			fmt.Sprintf("The first omitted term is \\(1/(%d+1)^2=1/%d\\), so \\(k=%d\\).", n, ans, ans), f)
+		return w6aR(kp, fmt.Sprintf("Para a série alternada \\(\\sum(-1)^{n+1}/n^2\\), o erro após \\(N\\) termos é no máximo \\(1/(N+1)^2\\). Para \\(N=%d\\), escreva essa cota como \\(1/k\\). Qual é \\(k\\)? (digite um número)", n), strconv.Itoa(ans),
+			fmt.Sprintf("O primeiro termo omitido é \\(1/(%d+1)^2=1/%d\\), então \\(k=%d\\).", n, ans, ans), f)
 	default:
 		n := 4 + 2*rand.Intn(5)
 		b := w6aRR(50, 90)
@@ -390,8 +390,8 @@ func w6aDirichlet(kp int) generator.Problem {
 		w6aRI(f, "constant", b)
 		w6aRI(f, "difference", d)
 		ans := (n / 2) * d
-		return w6aR(kp, fmt.Sprintf("For \\(a_n=(-1)^{n+1}\\) and \\(b_n=%d-(n-1)%d\\), what is \\(\\sum_{n=1}^{N}a_n b_n\\) for \\(N=%d\\)? (enter a number)", b, d, n), strconv.Itoa(ans),
-			fmt.Sprintf("Group consecutive terms: \\((b_1-b_2)+(b_3-b_4)+\\cdots\\). Each pair cancels the constant and leaves the difference %d, and there are \\(%d/2=%d\\) pairs, so the sum is \\(%d\\cdot%d=%d\\).", d, n, n/2, n/2, d, ans), f)
+		return w6aR(kp, fmt.Sprintf("Para \\(a_n=(-1)^{n+1}\\) e \\(b_n=%d-(n-1)%d\\), qual é \\(\\sum_{n=1}^{N}a_n b_n\\) para \\(N=%d\\)? (digite um número)", b, d, n), strconv.Itoa(ans),
+			fmt.Sprintf("Agrupe termos consecutivos: \\((b_1-b_2)+(b_3-b_4)+\\cdots\\). Cada par cancela a constante e deixa a diferença %d, e há \\(%d/2=%d\\) pares, então a soma é \\(%d\\cdot%d=%d\\).", d, n, n/2, n/2, d, ans), f)
 	}
 }
 
@@ -406,8 +406,8 @@ func w6aOscillation(kp int) generator.Problem {
 		w6aRI(f, "value_left", a)
 		w6aRI(f, "value_right", b)
 		ans := b - a
-		return w6aR(kp, fmt.Sprintf("Let \\(f(x)=%d\\) for \\(x<1\\) and \\(f(x)=%d\\) for \\(x\\ge1\\). What is the oscillation of \\(f\\) on \\([0,2]\\)? (enter a number)", a, b), strconv.Itoa(ans),
-			fmt.Sprintf("On \\([0,2]\\) the values are %d and %d, so the oscillation is \\(%d-%d=%d\\).", a, b, b, a, ans), f)
+		return w6aR(kp, fmt.Sprintf("Seja \\(f(x)=%d\\) para \\(x<1\\) e \\(f(x)=%d\\) para \\(x\\ge1\\). Qual é a oscilação de \\(f\\) em \\([0,2]\\)? (digite um número)", a, b), strconv.Itoa(ans),
+			fmt.Sprintf("Em \\([0,2]\\) os valores são %d e %d, então a oscilação é \\(%d-%d=%d\\).", a, b, b, a, ans), f)
 	case 2:
 		a := w6aRR(1, 9)
 		b := w6aRR(10, 19)
@@ -416,16 +416,16 @@ func w6aOscillation(kp int) generator.Problem {
 		w6aRI(f, "value_mid", b)
 		w6aRI(f, "value_high", c)
 		ans := c - a
-		return w6aR(kp, fmt.Sprintf("Let \\(f(x)=%d\\) on \\([0,1)\\), \\(f(x)=%d\\) on \\([1,2)\\) and \\(f(x)=%d\\) on \\([2,3]\\). What is the oscillation of \\(f\\) on \\([0,3]\\)? (enter a number)", a, b, c), strconv.Itoa(ans),
-			fmt.Sprintf("The largest value is %d and the smallest is %d, so the oscillation is \\(%d-%d=%d\\).", c, a, c, a, ans), f)
+		return w6aR(kp, fmt.Sprintf("Seja \\(f(x)=%d\\) em \\([0,1)\\), \\(f(x)=%d\\) em \\([1,2)\\) e \\(f(x)=%d\\) em \\([2,3]\\). Qual é a oscilação de \\(f\\) em \\([0,3]\\)? (digite um número)", a, b, c), strconv.Itoa(ans),
+			fmt.Sprintf("O maior valor é %d e o menor é %d, então a oscilação é \\(%d-%d=%d\\).", c, a, c, a, ans), f)
 	default:
 		a := w6aRR(2, 5)
 		b := w6aRR(10, 15)
 		w6aRI(f, "a", a)
 		w6aRI(f, "b", b)
 		ans := b*b - a*a
-		return w6aR(kp, fmt.Sprintf("For \\(f(x)=x^2\\) on \\([%d,%d]\\), what is the oscillation of \\(f\\) on that interval? (enter a number)", a, b), strconv.Itoa(ans),
-			fmt.Sprintf("\\(f\\) increases on the interval, so the supremum is \\(%d^2=%d\\) and the infimum is \\(%d^2=%d\\). The oscillation is \\(%d-%d=%d\\).", b, b*b, a, a*a, b*b, a*a, ans), f)
+		return w6aR(kp, fmt.Sprintf("Para \\(f(x)=x^2\\) em \\([%d,%d]\\), qual é a oscilação de \\(f\\) nesse intervalo? (digite um número)", a, b), strconv.Itoa(ans),
+			fmt.Sprintf("\\(f\\) é crescente no intervalo, então o supremo é \\(%d^2=%d\\) e o ínfimo é \\(%d^2=%d\\). A oscilação é \\(%d-%d=%d\\).", b, b*b, a, a*a, b*b, a*a, ans), f)
 	}
 }
 
@@ -448,16 +448,16 @@ func w6aSemicontinuity(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		ans := w6aMin(left, right)
-		return w6aR(kp, fmt.Sprintf("A function equals \\(%dx+%d\\) for \\(x<%d\\) and \\(%dx+%d\\) for \\(x>%d\\). It is lower semicontinuous at %d. What is the largest permitted value of \\(f(%d)\\)? (enter a number)", m, b, c, m, d, c, c, c), strconv.Itoa(ans),
-			fmt.Sprintf("The left limit is \\(%d\\cdot%d+%d=%d\\) and the right limit is \\(%d\\cdot%d+%d=%d\\). Lower semicontinuity needs \\(f(%d)\\le\\min(%d,%d)=%d\\), so the largest permitted value is %d.", m, c, b, left, m, c, d, right, c, left, right, ans, ans), f)
+		return w6aR(kp, fmt.Sprintf("Uma função é igual a \\(%dx+%d\\) para \\(x<%d\\) e \\(%dx+%d\\) para \\(x>%d\\). Ela é semicontínua inferiormente em %d. Qual é o maior valor permitido de \\(f(%d)\\)? (digite um número)", m, b, c, m, d, c, c, c), strconv.Itoa(ans),
+			fmt.Sprintf("O limite à esquerda é \\(%d\\cdot%d+%d=%d\\) e o limite à direita é \\(%d\\cdot%d+%d=%d\\). A semicontinuidade inferior exige \\(f(%d)\\le\\min(%d,%d)=%d\\), então o maior valor permitido é %d.", m, c, b, left, m, c, d, right, c, left, right, ans, ans), f)
 	case 2:
 		ans := w6aMax(left, right)
-		return w6aR(kp, fmt.Sprintf("A function equals \\(%dx+%d\\) for \\(x<%d\\) and \\(%dx+%d\\) for \\(x>%d\\). It is upper semicontinuous at %d. What is the smallest permitted value of \\(f(%d)\\)? (enter a number)", m, b, c, m, d, c, c, c), strconv.Itoa(ans),
-			fmt.Sprintf("The left limit is \\(%d\\cdot%d+%d=%d\\) and the right limit is \\(%d\\cdot%d+%d=%d\\). Upper semicontinuity needs \\(f(%d)\\ge\\max(%d,%d)=%d\\), so the smallest permitted value is %d.", m, c, b, left, m, c, d, right, c, left, right, ans, ans), f)
+		return w6aR(kp, fmt.Sprintf("Uma função é igual a \\(%dx+%d\\) para \\(x<%d\\) e \\(%dx+%d\\) para \\(x>%d\\). Ela é semicontínua superiormente em %d. Qual é o menor valor permitido de \\(f(%d)\\)? (digite um número)", m, b, c, m, d, c, c, c), strconv.Itoa(ans),
+			fmt.Sprintf("O limite à esquerda é \\(%d\\cdot%d+%d=%d\\) e o limite à direita é \\(%d\\cdot%d+%d=%d\\). A semicontinuidade superior exige \\(f(%d)\\ge\\max(%d,%d)=%d\\), então o menor valor permitido é %d.", m, c, b, left, m, c, d, right, c, left, right, ans, ans), f)
 	default:
 		ans := d - b
-		return w6aR(kp, fmt.Sprintf("A function equals \\(%dx+%d\\) for \\(x<%d\\) and \\(%dx+%d\\) for \\(x>%d\\), and is upper semicontinuous at %d. At the smallest permitted \\(f(%d)\\), what is \\(f(%d)-f(%d^-)\\), where the second term is the left limit? (enter a number)", m, b, c, m, d, c, c, c, c, c), strconv.Itoa(ans),
-			fmt.Sprintf("Upper semicontinuity gives \\(f(%d)\\ge\\max(%d,%d)=%d\\). The left limit is %d, so the jump is \\(%d-%d=%d\\).", c, left, right, right, left, right, left, ans), f)
+		return w6aR(kp, fmt.Sprintf("Uma função é igual a \\(%dx+%d\\) para \\(x<%d\\) e \\(%dx+%d\\) para \\(x>%d\\), e é semicontínua superiormente em %d. No menor \\(f(%d)\\) permitido, qual é \\(f(%d)-f(%d^-)\\), onde o segundo termo é o limite à esquerda? (digite um número)", m, b, c, m, d, c, c, c, c, c), strconv.Itoa(ans),
+			fmt.Sprintf("A semicontinuidade superior dá \\(f(%d)\\ge\\max(%d,%d)=%d\\). O limite à esquerda é %d, então o salto é \\(%d-%d=%d\\).", c, left, right, right, left, right, left, ans), f)
 	}
 }
 
@@ -470,22 +470,22 @@ func w6aDini(kp int) generator.Problem {
 		a := k * n
 		w6aRI(f, "index", n)
 		w6aRI(f, "endpoint", a)
-		return w6aR(kp, fmt.Sprintf("For \\(f_n(x)=x/%d\\) on \\([0,%d]\\), what is the sup norm \\(\\|f_n\\|_\\infty\\)? (enter a number)", n, a), strconv.Itoa(k),
-			fmt.Sprintf("\\(f_n\\) increases on the interval, so its maximum is at \\(x=%d\\): \\(%d/%d=%d\\).", a, a, n, k), f)
+		return w6aR(kp, fmt.Sprintf("Para \\(f_n(x)=x/%d\\) em \\([0,%d]\\), qual é a norma do supremo \\(\\|f_n\\|_\\infty\\)? (digite um número)", n, a), strconv.Itoa(k),
+			fmt.Sprintf("\\(f_n\\) é crescente no intervalo, então seu máximo está em \\(x=%d\\): \\(%d/%d=%d\\).", a, a, n, k), f)
 	case 2:
 		n := w6aRR(2, 6)
 		k := w6aRR(10, 19)
 		a := k * n * n
 		w6aRI(f, "index", n)
 		w6aRI(f, "endpoint", a)
-		return w6aR(kp, fmt.Sprintf("For \\(f_n(x)=x/(%d^2)\\) on \\([0,%d]\\), what is the sup norm \\(\\|f_n\\|_\\infty\\)? (enter a number)", n, a), strconv.Itoa(k),
-			fmt.Sprintf("\\(f_n\\) increases and reaches \\(%d/%d^2=%d\\) at the endpoint.", a, n, k), f)
+		return w6aR(kp, fmt.Sprintf("Para \\(f_n(x)=x/(%d^2)\\) em \\([0,%d]\\), qual é a norma do supremo \\(\\|f_n\\|_\\infty\\)? (digite um número)", n, a), strconv.Itoa(k),
+			fmt.Sprintf("\\(f_n\\) é crescente e atinge \\(%d/%d^2=%d\\) no extremo.", a, n, k), f)
 	default:
 		a := w6aRR(3, 20)
 		w6aRI(f, "endpoint", a)
 		ans := a + 1
-		return w6aR(kp, fmt.Sprintf("For \\(f_n(x)=x/n\\) on \\([0,%d]\\), what is the smallest \\(N\\) with \\(\\|f_N\\|_\\infty<1\\)? (enter a number)", a), strconv.Itoa(ans),
-			fmt.Sprintf("The sup norm is \\(%d/N\\), and \\(%d/N<1\\) exactly when \\(N>%d\\). The smallest integer is %d.", a, a, a, ans), f)
+		return w6aR(kp, fmt.Sprintf("Para \\(f_n(x)=x/n\\) em \\([0,%d]\\), qual é o menor \\(N\\) com \\(\\|f_N\\|_\\infty<1\\)? (digite um número)", a), strconv.Itoa(ans),
+			fmt.Sprintf("A norma do supremo é \\(%d/N\\), e \\(%d/N<1\\) exatamente quando \\(N>%d\\). O menor inteiro é %d.", a, a, a, ans), f)
 	}
 }
 
@@ -500,8 +500,8 @@ func w6aUniformLimit(kp int) generator.Problem {
 		w6aRI(f, "level", c)
 		w6aRI(f, "index", n)
 		w6aRI(f, "endpoint", a)
-		return w6aR(kp, fmt.Sprintf("For \\(f_n(x)=%d+x/%d\\) on \\([0,%d]\\), the pointwise limit is the constant %d. What is \\(\\|f_n-%d\\|_\\infty\\)? (enter a number)", c, n, a, c, c), strconv.Itoa(k),
-			fmt.Sprintf("The difference is \\(x/%d\\), which is largest at \\(x=%d\\): \\(%d/%d=%d\\).", n, a, a, n, k), f)
+		return w6aR(kp, fmt.Sprintf("Para \\(f_n(x)=%d+x/%d\\) em \\([0,%d]\\), o limite pontual é a constante %d. Qual é \\(\\|f_n-%d\\|_\\infty\\)? (digite um número)", c, n, a, c, c), strconv.Itoa(k),
+			fmt.Sprintf("A diferença é \\(x/%d\\), que é máxima em \\(x=%d\\): \\(%d/%d=%d\\).", n, a, a, n, k), f)
 	case 2:
 		c := w6aRR(20, 30)
 		n := w6aRR(2, 6)
@@ -510,14 +510,14 @@ func w6aUniformLimit(kp int) generator.Problem {
 		w6aRI(f, "level", c)
 		w6aRI(f, "index", n)
 		w6aRI(f, "endpoint", a)
-		return w6aR(kp, fmt.Sprintf("For \\(f_n(x)=%d-x/%d\\) on \\([0,%d]\\), the pointwise limit is the constant %d. What is \\(\\|f_n-%d\\|_\\infty\\)? (enter a number)", c, n, a, c, c), strconv.Itoa(k),
-			fmt.Sprintf("The difference is \\(-x/%d\\), whose size is largest at \\(x=%d\\): \\(%d/%d=%d\\).", n, a, a, n, k), f)
+		return w6aR(kp, fmt.Sprintf("Para \\(f_n(x)=%d-x/%d\\) em \\([0,%d]\\), o limite pontual é a constante %d. Qual é \\(\\|f_n-%d\\|_\\infty\\)? (digite um número)", c, n, a, c, c), strconv.Itoa(k),
+			fmt.Sprintf("A diferença é \\(-x/%d\\), cujo módulo é máximo em \\(x=%d\\): \\(%d/%d=%d\\).", n, a, a, n, k), f)
 	default:
 		a := w6aRR(3, 20)
 		w6aRI(f, "endpoint", a)
 		ans := 2 * a
-		return w6aR(kp, fmt.Sprintf("For \\(f_n(x)=x/n\\) on \\([0,%d]\\), what is the smallest \\(N\\) with \\(\\|f_N\\|_\\infty\\le\\frac{1}{2}\\)? (enter a number)", a), strconv.Itoa(ans),
-			fmt.Sprintf("The sup norm is \\(%d/N\\), and \\(%d/N\\le\\frac{1}{2}\\) exactly when \\(N\\ge%d\\). The smallest integer is %d.", a, a, ans, ans), f)
+		return w6aR(kp, fmt.Sprintf("Para \\(f_n(x)=x/n\\) em \\([0,%d]\\), qual é o menor \\(N\\) com \\(\\|f_N\\|_\\infty\\le\\frac{1}{2}\\)? (digite um número)", a), strconv.Itoa(ans),
+			fmt.Sprintf("A norma do supremo é \\(%d/N\\), e \\(%d/N\\le\\frac{1}{2}\\) exatamente quando \\(N\\ge%d\\). O menor inteiro é %d.", a, a, ans, ans), f)
 	}
 }
 
@@ -530,18 +530,18 @@ func w6aRolle(kp int) generator.Problem {
 	w6aRI(f, "root2", b)
 	switch kp {
 	case 1:
-		return w6aR(kp, fmt.Sprintf("The quadratic \\(f(x)=(x-%d)(x-%d)\\) has roots %d and %d. Rolle's theorem gives one interior critical point. What is it? (enter a number)", a, b, a, b), strconv.Itoa(c),
-			fmt.Sprintf("A quadratic is symmetric about the midpoint of its roots: \\(x=\\frac{%d+%d}{2}=%d\\), and %d lies strictly between the roots.", a, b, c, c), f)
+		return w6aR(kp, fmt.Sprintf("A quadrática \\(f(x)=(x-%d)(x-%d)\\) tem raízes %d e %d. O teorema de Rolle garante um ponto crítico interior. Qual é ele? (digite um número)", a, b, a, b), strconv.Itoa(c),
+			fmt.Sprintf("Uma quadrática é simétrica em relação ao ponto médio de suas raízes: \\(x=\\frac{%d+%d}{2}=%d\\), e %d está estritamente entre as raízes.", a, b, c, c), f)
 	case 2:
 		k := w6aRR(2, 5)
 		w6aRI(f, "scale", k)
-		return w6aR(kp, fmt.Sprintf("The quadratic \\(f(x)=%d(x-%d)(x-%d)\\) has roots %d and %d. Where is its interior critical point? (enter a number)", k, a, b, a, b), strconv.Itoa(c),
-			fmt.Sprintf("The factor %d rescales the values but not the location of the critical point: \\(x=\\frac{%d+%d}{2}=%d\\).", k, a, b, c), f)
+		return w6aR(kp, fmt.Sprintf("A quadrática \\(f(x)=%d(x-%d)(x-%d)\\) tem raízes %d e %d. Onde está seu ponto crítico interior? (digite um número)", k, a, b, a, b), strconv.Itoa(c),
+			fmt.Sprintf("O fator %d reescala os valores, mas não a localização do ponto crítico: \\(x=\\frac{%d+%d}{2}=%d\\).", k, a, b, c), f)
 	default:
 		half := (b - a) / 2
 		ans := -half * half
-		return w6aR(kp, fmt.Sprintf("The quadratic \\(f(x)=(x-%d)(x-%d)\\) has roots %d and %d. What is the value of \\(f\\) at its interior critical point? (enter a number)", a, b, a, b), strconv.Itoa(ans),
-			fmt.Sprintf("The critical point is \\(\\frac{%d+%d}{2}=%d\\). Then \\(f(%d)=(%d-%d)(%d-%d)=(%d)(%d)=%d\\).", a, b, c, c, c, a, c, b, c-a, c-b, ans), f)
+		return w6aR(kp, fmt.Sprintf("A quadrática \\(f(x)=(x-%d)(x-%d)\\) tem raízes %d e %d. Qual é o valor de \\(f\\) em seu ponto crítico interior? (digite um número)", a, b, a, b), strconv.Itoa(ans),
+			fmt.Sprintf("O ponto crítico é \\(\\frac{%d+%d}{2}=%d\\). Então \\(f(%d)=(%d-%d)(%d-%d)=(%d)(%d)=%d\\).", a, b, c, c, c, a, c, b, c-a, c-b, ans), f)
 	}
 }
 
@@ -558,24 +558,24 @@ func w6aConvex(kp int) generator.Problem {
 		ans := half * half
 		w6aRI(f, "a", a)
 		w6aRI(f, "b", b)
-		return w6aR(kp, fmt.Sprintf("For \\(f(x)=x^2\\), the Jensen gap at the midpoint \\(m\\) of %d and %d is \\(\\frac{f(%d)+f(%d)}{2}-f(m)\\). What is this gap? (enter a number)", a, b, a, b), strconv.Itoa(ans),
-			fmt.Sprintf("\\(m=%d\\), so the gap is \\(\\frac{%d+%d}{2}-%d=%d\\), which also equals \\((\\frac{%d-%d}{2})^2=%d\\).", c, a*a, b*b, c*c, ans, a, b, ans), f)
+		return w6aR(kp, fmt.Sprintf("Para \\(f(x)=x^2\\), a lacuna de Jensen no ponto médio \\(m\\) de %d e %d é \\(\\frac{f(%d)+f(%d)}{2}-f(m)\\). Qual é essa lacuna? (digite um número)", a, b, a, b), strconv.Itoa(ans),
+			fmt.Sprintf("\\(m=%d\\), então a lacuna é \\(\\frac{%d+%d}{2}-%d=%d\\), que também é igual a \\((\\frac{%d-%d}{2})^2=%d\\).", c, a*a, b*b, c*c, ans, a, b, ans), f)
 	case 2:
 		a := w6aRR(-8, 8)
 		b := a + w6aRR(1, 7)
 		ans := (a - b) * (a - b)
 		w6aRI(f, "a", a)
 		w6aRI(f, "b", b)
-		return w6aR(kp, fmt.Sprintf("For \\(f(x)=x^2\\), the Jensen gap at the midpoint of %d and %d is \\(\\frac{(a-b)^2}{4}\\). What is four times the gap? (enter a number)", a, b), strconv.Itoa(ans),
-			fmt.Sprintf("The gap is \\(\\frac{(%d-%d)^2}{4}\\), so four times it is \\((%d-%d)^2=%d\\).", a, b, a, b, ans), f)
+		return w6aR(kp, fmt.Sprintf("Para \\(f(x)=x^2\\), a lacuna de Jensen no ponto médio de %d e %d é \\(\\frac{(a-b)^2}{4}\\). Qual é o quádruplo da lacuna? (digite um número)", a, b), strconv.Itoa(ans),
+			fmt.Sprintf("A lacuna é \\(\\frac{(%d-%d)^2}{4}\\), então o quádruplo dela é \\((%d-%d)^2=%d\\).", a, b, a, b, ans), f)
 	default:
 		a := w6aRR(-8, 8)
 		b := a + 2*w6aRR(1, 5)
 		ans := (a*a + b*b) / 2
 		w6aRI(f, "a", a)
 		w6aRI(f, "b", b)
-		return w6aR(kp, fmt.Sprintf("For \\(f(x)=x^2\\), what is the average \\(\\frac{f(%d)+f(%d)}{2}\\)? (enter a number)", a, b), strconv.Itoa(ans),
-			fmt.Sprintf("The average is \\(\\frac{%d+%d}{2}=\\frac{%d}{2}=%d\\).", a*a, b*b, a*a+b*b, ans), f)
+		return w6aR(kp, fmt.Sprintf("Para \\(f(x)=x^2\\), qual é a média \\(\\frac{f(%d)+f(%d)}{2}\\)? (digite um número)", a, b), strconv.Itoa(ans),
+			fmt.Sprintf("A média é \\(\\frac{%d+%d}{2}=\\frac{%d}{2}=%d\\).", a*a, b*b, a*a+b*b, ans), f)
 	}
 }
 
@@ -600,8 +600,8 @@ func w6aJensen(kp int) generator.Problem {
 	w6aRI(f, "a", a)
 	w6aRI(f, "b", b)
 	ans := p * q * k * k
-	return w6aR(kp, fmt.Sprintf("For \\(f(x)=x^2\\) and weights \\(\\frac{%d}{%d}\\) and \\(\\frac{%d}{%d}\\), the Jensen gap at %d and %d is \\(\\frac{%d}{%d}f(%d)+\\frac{%d}{%d}f(%d)-f(\\frac{%d}{%d}%d+\\frac{%d}{%d}%d)\\). What is this gap? (enter a number)", p, d, q, d, a, b, p, d, a, q, d, b, p, d, a, q, d, b), strconv.Itoa(ans),
-		fmt.Sprintf("For \\(f(x)=x^2\\) the gap is \\(\\frac{pq}{d^2}(a-b)^2\\). Here \\(a-b=%d\\), so the gap is \\(\\frac{%d\\cdot%d}{%d^2}\\cdot%d^2=%d\\).", a-b, p, q, d, k, ans), f)
+	return w6aR(kp, fmt.Sprintf("Para \\(f(x)=x^2\\) e pesos \\(\\frac{%d}{%d}\\) e \\(\\frac{%d}{%d}\\), a lacuna de Jensen em %d e %d é \\(\\frac{%d}{%d}f(%d)+\\frac{%d}{%d}f(%d)-f(\\frac{%d}{%d}%d+\\frac{%d}{%d}%d)\\). Qual é essa lacuna? (digite um número)", p, d, q, d, a, b, p, d, a, q, d, b, p, d, a, q, d, b), strconv.Itoa(ans),
+		fmt.Sprintf("Para \\(f(x)=x^2\\) a lacuna é \\(\\frac{pq}{d^2}(a-b)^2\\). Aqui \\(a-b=%d\\), então a lacuna é \\(\\frac{%d\\cdot%d}{%d^2}\\cdot%d^2=%d\\).", a-b, p, q, d, k, ans), f)
 }
 
 func w6aLipschitz(kp int) generator.Problem {
@@ -618,22 +618,22 @@ func w6aLipschitz(kp int) generator.Problem {
 		w6aRI(f, "f0", p0)
 		w6aRI(f, "f2", p2)
 		ans := w6aAbs(s)
-		return w6aR(kp, fmt.Sprintf("A linear function satisfies \\(f(0)=%d\\) and \\(f(2)=%d\\). What is its best Lipschitz constant on \\(\\mathbb{R}\\)? (enter a number)", p0, p2), strconv.Itoa(ans),
-			fmt.Sprintf("The slope is \\(\\frac{%d-%d}{2}=%d\\), so \\(|f(x)-f(y)|=%d|x-y|\\) and the best constant is %d.", p2, p0, s, ans, ans), f)
+		return w6aR(kp, fmt.Sprintf("Uma função linear satisfaz \\(f(0)=%d\\) e \\(f(2)=%d\\). Qual é sua melhor constante de Lipschitz em \\(\\mathbb{R}\\)? (digite um número)", p0, p2), strconv.Itoa(ans),
+			fmt.Sprintf("A inclinação é \\(\\frac{%d-%d}{2}=%d\\), então \\(|f(x)-f(y)|=%d|x-y|\\) e a melhor constante é %d.", p2, p0, s, ans, ans), f)
 	case 2:
 		a := w6aRR(2, 9)
 		w6aRI(f, "endpoint", a)
 		ans := 2 * a
-		return w6aR(kp, fmt.Sprintf("What is the best Lipschitz constant of \\(f(x)=x^2\\) on \\([0,%d]\\)? (enter a number)", a), strconv.Itoa(ans),
-			fmt.Sprintf("\\(|f'(x)|=2x\\le 2\\cdot%d=%d\\) on the interval, and the bound is attained at \\(x=%d\\).", a, ans, a), f)
+		return w6aR(kp, fmt.Sprintf("Qual é a melhor constante de Lipschitz de \\(f(x)=x^2\\) em \\([0,%d]\\)? (digite um número)", a), strconv.Itoa(ans),
+			fmt.Sprintf("\\(|f'(x)|=2x\\le 2\\cdot%d=%d\\) no intervalo, e a cota é atingida em \\(x=%d\\).", a, ans, a), f)
 	default:
 		a := w6aRR(1, 6)
 		b := w6aRR(8, 20)
 		w6aRI(f, "a", a)
 		w6aRI(f, "b", b)
 		ans := 2 * b
-		return w6aR(kp, fmt.Sprintf("What is the best Lipschitz constant of \\(f(x)=x^2\\) on \\([-%d,%d]\\)? (enter a number)", a, b), strconv.Itoa(ans),
-			fmt.Sprintf("\\(|f'(x)|=2|x|\\), and the largest value on \\([-%d,%d]\\) is at \\(x=%d\\): \\(2\\cdot%d=%d\\).", a, b, b, b, ans), f)
+		return w6aR(kp, fmt.Sprintf("Qual é a melhor constante de Lipschitz de \\(f(x)=x^2\\) em \\([-%d,%d]\\)? (digite um número)", a, b), strconv.Itoa(ans),
+			fmt.Sprintf("\\(|f'(x)|=2|x|\\), e o maior valor em \\([-%d,%d]\\) é em \\(x=%d\\): \\(2\\cdot%d=%d\\).", a, b, b, b, ans), f)
 	}
 }
 
@@ -651,16 +651,16 @@ func w6aInverseFunction(kp int) generator.Problem {
 		p2 := p0 + 2*s
 		w6aRI(f, "f0", p0)
 		w6aRI(f, "f2", p2)
-		return w6aR(kp, fmt.Sprintf("A linear function satisfies \\(f(0)=%d\\) and \\(f(2)=%d\\). Let \\(g=f^{-1}\\). At \\(y_0=f(0)\\), \\(g'(y_0)=1/k\\). What is \\(k\\)? (enter a number)", p0, p2), strconv.Itoa(s),
-			fmt.Sprintf("The slope is \\(\\frac{%d-%d}{2}=%d\\), so \\(f'(0)=%d\\) and \\(g'(y_0)=\\frac{1}{%d}\\). Hence \\(k=%d\\).", p2, p0, s, s, s, s), f)
+		return w6aR(kp, fmt.Sprintf("Uma função linear satisfaz \\(f(0)=%d\\) e \\(f(2)=%d\\). Seja \\(g=f^{-1}\\). Em \\(y_0=f(0)\\), \\(g'(y_0)=1/k\\). Qual é \\(k\\)? (digite um número)", p0, p2), strconv.Itoa(s),
+			fmt.Sprintf("A inclinação é \\(\\frac{%d-%d}{2}=%d\\), então \\(f'(0)=%d\\) e \\(g'(y_0)=\\frac{1}{%d}\\). Portanto \\(k=%d\\).", p2, p0, s, s, s, s), f)
 	case 2:
 		c := w6aRR(20, 30)
 		x0 := w6aRR(2, 9)
 		w6aRI(f, "c", c)
 		w6aRI(f, "x0", x0)
 		ans := 2 * x0
-		return w6aR(kp, fmt.Sprintf("On \\(x\\ge0\\), \\(f(x)=x^2+%d\\). Let \\(g=f^{-1}\\). At \\(y_0=f(%d)\\), \\(g'(y_0)=1/k\\). What is \\(k\\)? (enter a number)", c, x0), strconv.Itoa(ans),
-			fmt.Sprintf("\\(f'(x)=2x\\), so \\(f'(%d)=%d\\) and \\(g'(y_0)=\\frac{1}{%d}\\). Hence \\(k=%d\\).", x0, ans, ans, ans), f)
+		return w6aR(kp, fmt.Sprintf("Em \\(x\\ge0\\), \\(f(x)=x^2+%d\\). Seja \\(g=f^{-1}\\). Em \\(y_0=f(%d)\\), \\(g'(y_0)=1/k\\). Qual é \\(k\\)? (digite um número)", c, x0), strconv.Itoa(ans),
+			fmt.Sprintf("\\(f'(x)=2x\\), então \\(f'(%d)=%d\\) e \\(g'(y_0)=\\frac{1}{%d}\\). Portanto \\(k=%d\\).", x0, ans, ans, ans), f)
 	default:
 		a := w6aRR(1, 4)
 		c := w6aRR(2, 9)
@@ -671,7 +671,7 @@ func w6aInverseFunction(kp int) generator.Problem {
 		w6aRI(f, "x0", x0)
 		w6aRI(f, "d", d)
 		ans := 3*a*x0*x0 + c
-		return w6aR(kp, fmt.Sprintf("Let \\(f(x)=%dx^3+%dx+%d\\) and \\(g=f^{-1}\\). At \\(y_0=f(%d)\\), \\(g'(y_0)=1/k\\). What is \\(k\\)? (enter a number)", a, c, d, x0), strconv.Itoa(ans),
-			fmt.Sprintf("\\(f'(x)=3\\cdot%d\\,x^2+%d\\), so \\(f'(%d)=3\\cdot%d\\cdot%d^2+%d=%d\\) and \\(g'(y_0)=\\frac{1}{%d}\\). Hence \\(k=%d\\).", a, c, x0, a, x0, c, ans, ans, ans), f)
+		return w6aR(kp, fmt.Sprintf("Seja \\(f(x)=%dx^3+%dx+%d\\) e \\(g=f^{-1}\\). Em \\(y_0=f(%d)\\), \\(g'(y_0)=1/k\\). Qual é \\(k\\)? (digite um número)", a, c, d, x0), strconv.Itoa(ans),
+			fmt.Sprintf("\\(f'(x)=3\\cdot%d\\,x^2+%d\\), então \\(f'(%d)=3\\cdot%d\\cdot%d^2+%d=%d\\) e \\(g'(y_0)=\\frac{1}{%d}\\). Portanto \\(k=%d\\).", a, c, x0, a, x0, c, ans, ans, ans), f)
 	}
 }

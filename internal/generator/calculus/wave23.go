@@ -27,7 +27,7 @@ import (
 func registerWave23(reg *generator.Registry) {
 	for id, kind := range map[string]string{
 		"calc.multi.laplace_operator":    "laplace",
-		"calc.multi.green_function":      "green",
+		"calc.multi.green_function":      "verde",
 		"calc.multi.heat_kernel":         "heat",
 		"calc.multi.wave_equation":       "wave",
 		"calc.multi.separation":          "separation",
@@ -153,9 +153,9 @@ func w23Laplace(kp int) generator.Problem {
 	w23I(f, "a", a)
 	w23I(f, "b", b)
 	return w23P(kp,
-		fmt.Sprintf("For \\(f(x,y)=%d x^2+%d y^2\\), enter \\(\\Delta f=f_{xx}+f_{yy}\\). (enter a number)", a, b),
+		fmt.Sprintf("Para \\(f(x,y)=%d x^2+%d y^2\\), insira \\(\\Delta f=f_{xx}+f_{yy}\\). (insira um número)", a, b),
 		strconv.Itoa(ans),
-		fmt.Sprintf("The second derivative in x is %d and the second derivative in y is %d, so the Laplacian is %d+%d=%d.", 2*a, 2*b, 2*a, 2*b, ans),
+		fmt.Sprintf("A segunda derivada em x é %d e a segunda derivada em y é %d, então o laplaciano é %d+%d=%d.", 2*a, 2*b, 2*a, 2*b, ans),
 		f)
 }
 
@@ -173,17 +173,17 @@ func w23Green(kp int) generator.Problem {
 		d, m = w23N(8, 10), w23N(3, 5)
 	}
 	ans := 2*m - d
-	op := "the Laplacian"
+	op := "o laplaciano"
 	if m > 1 {
-		op = fmt.Sprintf("the %d-th power of the Laplacian", m)
+		op = fmt.Sprintf("a %d-ésima potência do laplaciano", m)
 	}
 	f := map[string]string{}
 	w23I(f, "d", d)
 	w23I(f, "m", m)
 	return w23P(kp,
-		fmt.Sprintf("In dimension \\(d=%d\\), the fundamental solution of %s scales as \\(G\\sim r^p\\). Enter \\(p\\). (enter a number)", d, op),
+		fmt.Sprintf("Na dimensão \\(d=%d\\), a solução fundamental de %s escala como \\(G\\sim r^p\\). Insira \\(p\\). (insira um número)", d, op),
 		strconv.Itoa(ans),
-		fmt.Sprintf("Each Laplacian factor contributes two to the exponent, so \\(p=2m-d=2\\cdot %d-%d=%d\\). At exponent zero the solution is logarithmic, and the exponent is still recorded as 0.", m, d, ans),
+		fmt.Sprintf("Cada fator laplaciano contribui com dois para o expoente, então \\(p=2m-d=2\\cdot %d-%d=%d\\). No expoente zero a solução é logarítmica, e o expoente ainda é registrado como 0.", m, d, ans),
 		f)
 }
 
@@ -203,9 +203,9 @@ func w23Heat(kp int) generator.Problem {
 	f := map[string]string{}
 	w23I(f, "d", d)
 	return w23P(kp,
-		fmt.Sprintf("On \\(\\mathbb{R}^{%d}\\) the heat kernel prefactor is \\((4\\pi t)^{-d/2}\\). Enter the exponent of \\(4\\pi t\\). (enter a number)", d),
+		fmt.Sprintf("Em \\(\\mathbb{R}^{%d}\\) o prefator do núcleo do calor é \\((4\\pi t)^{-d/2}\\). Insira o expoente de \\(4\\pi t\\). (insira um número)", d),
 		strconv.Itoa(ans),
-		fmt.Sprintf("With \\(d=%d\\) the exponent is \\(-d/2=-%d/2=%d\\).", d, d, ans),
+		fmt.Sprintf("Com \\(d=%d\\) o expoente é \\(-d/2=-%d/2=%d\\).", d, d, ans),
 		f)
 }
 
@@ -225,9 +225,9 @@ func w23Wave(kp int) generator.Problem {
 	f := map[string]string{}
 	w23I(f, "k", k)
 	return w23P(kp,
-		fmt.Sprintf("The wave equation \\(u_{tt}=%d u_{xx}\\) has speed \\(c\\) with \\(c^2=%d\\). Enter \\(c\\). (enter a number)", k, k),
+		fmt.Sprintf("A equação de onda \\(u_{tt}=%d u_{xx}\\) tem velocidade \\(c\\) com \\(c^2=%d\\). Insira \\(c\\). (insira um número)", k, k),
 		strconv.Itoa(c),
-		fmt.Sprintf("The coefficient of \\(u_{xx}\\) is \\(c^2=%d\\), and its square root is %d.", k, c),
+		fmt.Sprintf("O coeficiente de \\(u_{xx}\\) é \\(c^2=%d\\), e sua raiz quadrada é %d.", k, c),
 		f)
 }
 
@@ -248,18 +248,18 @@ func w23Separation(kp int) generator.Problem {
 		f["ask"] = "odes"
 		w23I(f, "speed", speed)
 		return w23P(kp,
-			fmt.Sprintf("Separating \\(u_{tt}=%d u_{xx}\\) into \\(u=X(x)T(t)\\) gives one equation for X and one for T. Enter the number of ordinary differential equations. (enter a number)", speed),
+			fmt.Sprintf("Separando \\(u_{tt}=%d u_{xx}\\) em \\(u=X(x)T(t)\\) obtém-se uma equação para X e uma para T. Insira o número de equações diferenciais ordinárias. (insira um número)", speed),
 			strconv.Itoa(2),
-			"The product ansatz splits the partial differential equation into two ordinary differential equations, one in x and one in t.",
+			"A hipótese de produto separa a equação diferencial parcial em duas equações diferenciais ordinárias, uma em x e uma em t.",
 			f)
 	}
 	ans := n * n
 	f["ask"] = "eigenvalue"
 	w23I(f, "n", n)
 	return w23P(kp,
-		fmt.Sprintf("For \\(X''+\\lambda X=0\\) with \\(X(0)=X(L)=0\\) the eigenvalues are \\(\\lambda_n=n^2\\pi^2/L^2\\). For \\(n=%d\\), enter \\(\\lambda_n L^2/\\pi^2\\). (enter a number)", n),
+		fmt.Sprintf("Para \\(X''+\\lambda X=0\\) com \\(X(0)=X(L)=0\\) os autovalores são \\(\\lambda_n=n^2\\pi^2/L^2\\). Para \\(n=%d\\), insira \\(\\lambda_n L^2/\\pi^2\\). (insira um número)", n),
 		strconv.Itoa(ans),
-		fmt.Sprintf("Multiply \\(\\lambda_n\\) by \\(L^2/\\pi^2\\) and the factor cancels, leaving \\(n^2=%d\\).", ans),
+		fmt.Sprintf("Multiplique \\(\\lambda_n\\) por \\(L^2/\\pi^2\\) e o fator se cancela, restando \\(n^2=%d\\).", ans),
 		f)
 }
 
@@ -281,17 +281,17 @@ func w23SturmLiouville(kp int) generator.Problem {
 		f["ask"] = "zeros"
 		ans := n - 1
 		return w23P(kp,
-			fmt.Sprintf("For \\(y''+\\lambda y=0\\) on \\((0,\\pi)\\) with \\(y(0)=y(\\pi)=0\\), the n-th eigenfunction has \\(n-1\\) interior zeros. For \\(n=%d\\), enter that count. (enter a number)", n),
+			fmt.Sprintf("Para \\(y''+\\lambda y=0\\) em \\((0,\\pi)\\) com \\(y(0)=y(\\pi)=0\\), a n-ésima autofunção tem \\(n-1\\) zeros interiores. Para \\(n=%d\\), insira essa contagem. (insira um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Subtracting one from %d gives %d interior zeros.", n, ans),
+			fmt.Sprintf("Subtraindo um de %d obtém-se %d zeros interiores.", n, ans),
 			f)
 	}
 	f["ask"] = "lambda"
 	ans := n * n
 	return w23P(kp,
-		fmt.Sprintf("For \\(y''+\\lambda y=0\\) on \\((0,\\pi)\\) with \\(y(0)=y(\\pi)=0\\), the eigenvalues are \\(\\lambda_n=n^2\\). For \\(n=%d\\), enter \\(\\lambda_n\\). (enter a number)", n),
+		fmt.Sprintf("Para \\(y''+\\lambda y=0\\) em \\((0,\\pi)\\) com \\(y(0)=y(\\pi)=0\\), os autovalores são \\(\\lambda_n=n^2\\). Para \\(n=%d\\), insira \\(\\lambda_n\\). (insira um número)", n),
 		strconv.Itoa(ans),
-		fmt.Sprintf("The eigenvalue at index %d is %d squared, which is %d.", n, n, ans),
+		fmt.Sprintf("O autovalor no índice %d é %d ao quadrado, que é %d.", n, n, ans),
 		f)
 }
 
@@ -313,25 +313,25 @@ func w23Legendre(kp int) generator.Problem {
 	case 0:
 		f["ask"] = "at_one"
 		return w23P(kp,
-			fmt.Sprintf("Every Legendre polynomial satisfies \\(P_n(1)=1\\). For \\(n=%d\\), enter \\(P_n(1)\\). (enter a number)", n),
+			fmt.Sprintf("Todo polinômio de Legendre satisfaz \\(P_n(1)=1\\). Para \\(n=%d\\), insira \\(P_n(1)\\). (insira um número)", n),
 			strconv.Itoa(1),
-			"At x equal to one the Legendre polynomials all take the value 1, independently of n.",
+			"Em x igual a um, todos os polinômios de Legendre assumem o valor 1, independentemente de n.",
 			f)
 	case 1:
 		f["ask"] = "at_minus_one"
 		ans := w23Sign(n)
 		return w23P(kp,
-			fmt.Sprintf("Every Legendre polynomial satisfies \\(P_n(-1)=(-1)^n\\). For \\(n=%d\\), enter \\(P_n(-1)\\) as 1 or -1. (enter a number)", n),
+			fmt.Sprintf("Todo polinômio de Legendre satisfaz \\(P_n(-1)=(-1)^n\\). Para \\(n=%d\\), insira \\(P_n(-1)\\) como 1 ou -1. (insira um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The index %d is %s, so the endpoint value is %d.", n, w23Word(n), ans),
+			fmt.Sprintf("O índice %d é %s, então o valor no extremo é %d.", n, w23Word(n), ans),
 			f)
 	default:
 		f["ask"] = "coefficient"
 		ans := 2*n + 1
 		return w23P(kp,
-			fmt.Sprintf("The recurrence \\((n+1)P_{n+1}=(2n+1)xP_n-nP_{n-1}\\) carries the coefficient \\(2n+1\\). For \\(n=%d\\), enter that coefficient. (enter a number)", n),
+			fmt.Sprintf("A recorrência \\((n+1)P_{n+1}=(2n+1)xP_n-nP_{n-1}\\) carrega o coeficiente \\(2n+1\\). Para \\(n=%d\\), insira esse coeficiente. (insira um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Twice %d plus one is %d.", n, ans),
+			fmt.Sprintf("Duas vezes %d mais um é %d.", n, ans),
 			f)
 	}
 }
@@ -339,9 +339,9 @@ func w23Legendre(kp int) generator.Problem {
 // w23Word names the parity of n for an explanation.
 func w23Word(n int) string {
 	if n%2 == 0 {
-		return "even"
+		return "par"
 	}
-	return "odd"
+	return "ímpar"
 }
 
 // w23Bessel covers the value at zero, the power of the leading term and the
@@ -366,9 +366,9 @@ func w23Bessel(kp int) generator.Problem {
 		f["ask"] = "at_zero"
 		w23I(f, "n", n)
 		return w23P(kp,
-			fmt.Sprintf("For the Bessel function \\(J_n\\), enter \\(J_n(0)\\) at \\(n=%d\\). (enter a number)", n),
+			fmt.Sprintf("Para a função de Bessel \\(J_n\\), insira \\(J_n(0)\\) em \\(n=%d\\). (insira um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Only \\(J_0(0)\\) equals one, so at index %d the value is %d.", n, ans),
+			fmt.Sprintf("Apenas \\(J_0(0)\\) é igual a um, então no índice %d o valor é %d.", n, ans),
 			f)
 	case 1:
 		var n int
@@ -383,9 +383,9 @@ func w23Bessel(kp int) generator.Problem {
 		f["ask"] = "power"
 		w23I(f, "n", n)
 		return w23P(kp,
-			fmt.Sprintf("The leading term of \\(J_n(x)\\) is proportional to \\(x^n\\). For \\(n=%d\\), enter the power of x in that term. (enter a number)", n),
+			fmt.Sprintf("O termo dominante de \\(J_n(x)\\) é proporcional a \\(x^n\\). Para \\(n=%d\\), insira a potência de x nesse termo. (insira um número)", n),
 			strconv.Itoa(n),
-			fmt.Sprintf("The series for \\(J_n\\) starts at \\(x^n\\), so the power is n=%d.", n),
+			fmt.Sprintf("A série para \\(J_n\\) começa em \\(x^n\\), então a potência é n=%d.", n),
 			f)
 	default:
 		var n int
@@ -401,9 +401,9 @@ func w23Bessel(kp int) generator.Problem {
 		f["ask"] = "factor"
 		w23I(f, "n", n)
 		return w23P(kp,
-			fmt.Sprintf("The leading term of \\(J_n\\) is \\((x/2)^n/n!\\), whose denominator carries \\(2^n\\). For \\(n=%d\\), enter \\(2^n\\). (enter a number)", n),
+			fmt.Sprintf("O termo dominante de \\(J_n\\) é \\((x/2)^n/n!\\), cujo denominador carrega \\(2^n\\). Para \\(n=%d\\), insira \\(2^n\\). (insira um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Two to the power %d is %d.", n, ans),
+			fmt.Sprintf("Dois elevado a %d é %d.", n, ans),
 			f)
 	}
 }
@@ -427,26 +427,26 @@ func w23Spherical(kp int) generator.Problem {
 		f["ask"] = "count"
 		ans := 2*l + 1
 		return w23P(kp,
-			fmt.Sprintf("For angular momentum \\(l=%d\\), the magnetic quantum number m takes \\(2l+1\\) values. Enter that count. (enter a number)", l),
+			fmt.Sprintf("Para o momento angular \\(l=%d\\), o número quântico magnético m assume \\(2l+1\\) valores. Insira essa contagem. (insira um número)", l),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Twice %d plus one is %d.", l, ans),
+			fmt.Sprintf("Duas vezes %d mais um é %d.", l, ans),
 			f)
 	case 1:
 		f["ask"] = "parity"
 		ans := w23Sign(l)
 		return w23P(kp,
-			fmt.Sprintf("A spherical harmonic of degree \\(l=%d\\) has parity \\((-1)^l\\) under reflection. Enter that parity as 1 or -1. (enter a number)", l),
+			fmt.Sprintf("Um harmônico esférico de grau \\(l=%d\\) tem paridade \\((-1)^l\\) sob reflexão. Insira essa paridade como 1 ou -1. (insira um número)", l),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The degree %d is %s, so the parity is %d.", l, w23Word(l), ans),
+			fmt.Sprintf("O grau %d é %s, então a paridade é %d.", l, w23Word(l), ans),
 			f)
 	default:
 		count := 2*l + 1
 		f["ask"] = "degree"
 		w23I(f, "count", count)
 		return w23P(kp,
-			fmt.Sprintf("A spherical harmonic of degree l has \\(2l+1\\) values of m. For %d values, enter l. (enter a number)", count),
+			fmt.Sprintf("Um harmônico esférico de grau l tem \\(2l+1\\) valores de m. Para %d valores, insira l. (insira um número)", count),
 			strconv.Itoa(l),
-			fmt.Sprintf("Solving \\(2l+1=%d\\) gives \\(l=%d\\).", count, l),
+			fmt.Sprintf("Resolvendo \\(2l+1=%d\\) obtém-se \\(l=%d\\).", count, l),
 			f)
 	}
 }
@@ -472,9 +472,9 @@ func w23Delta(kp int) generator.Problem {
 		w23I(f, "d", d)
 		w23I(f, "a", a)
 		return w23P(kp,
-			fmt.Sprintf("The delta function samples a function at a point: \\(\\int f(x)\\delta(x-a)\\,dx=f(a)\\). For \\(f(x)=%d x+%d\\) and \\(a=%d\\), enter \\(f(a)\\). (enter a number)", c, d, a),
+			fmt.Sprintf("A função delta amostra uma função em um ponto: \\(\\int f(x)\\delta(x-a)\\,dx=f(a)\\). Para \\(f(x)=%d x+%d\\) e \\(a=%d\\), insira \\(f(a)\\). (insira um número)", c, d, a),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Evaluating the linear function at %d gives %d times %d plus %d, which is %d.", a, c, a, d, ans),
+			fmt.Sprintf("Avaliar a função linear em %d dá %d vezes %d mais %d, que é %d.", a, c, a, d, ans),
 			f)
 	case 1:
 		var a int
@@ -496,9 +496,9 @@ func w23Delta(kp int) generator.Problem {
 		f["ask"] = "denominator"
 		w23I(f, "a", a)
 		return w23P(kp,
-			fmt.Sprintf("The identity \\(\\delta(ax)=\\delta(x)/|a|\\) has denominator \\(|a|\\). For \\(a=%d\\), enter \\(|a|\\). (enter a number)", a),
+			fmt.Sprintf("A identidade \\(\\delta(ax)=\\delta(x)/|a|\\) tem denominador \\(|a|\\). Para \\(a=%d\\), insira \\(|a|\\). (insira um número)", a),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The absolute value of %d is %d.", a, ans),
+			fmt.Sprintf("O valor absoluto de %d é %d.", a, ans),
 			f)
 	default:
 		var e int
@@ -513,9 +513,9 @@ func w23Delta(kp int) generator.Problem {
 		f["ask"] = "dimension"
 		w23I(f, "e", e)
 		return w23P(kp,
-			fmt.Sprintf("In \\(\\mathbb{R}^n\\) the delta function scales as \\(\\delta(ax)=|a|^{-e}\\delta(x)\\). For \\(e=%d\\), enter the dimension \\(n\\). (enter a number)", e),
+			fmt.Sprintf("Em \\(\\mathbb{R}^n\\) a função delta escala como \\(\\delta(ax)=|a|^{-e}\\delta(x)\\). Para \\(e=%d\\), insira a dimensão \\(n\\). (insira um número)", e),
 			strconv.Itoa(e),
-			fmt.Sprintf("The scaling exponent equals the dimension, so \\(n=e=%d\\).", e),
+			fmt.Sprintf("O expoente de escala é igual à dimensão, então \\(n=e=%d\\).", e),
 			f)
 	}
 }
@@ -540,9 +540,9 @@ func w23WeakDerivative(kp int) generator.Problem {
 		f["ask"] = "scaled"
 		w23I(f, "a", a)
 		return w23P(kp,
-			fmt.Sprintf("The weak derivative of \\(f(x)=%d x|x|\\) is \\(c|x|\\). Enter \\(c\\). (enter a number)", a),
+			fmt.Sprintf("A derivada fraca de \\(f(x)=%d x|x|\\) é \\(c|x|\\). Insira \\(c\\). (insira um número)", a),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Differentiating \\(x|x|\\) away from zero gives \\(2|x|\\), and the factor %d doubles it to %d.", a, ans),
+			fmt.Sprintf("Derivar \\(x|x|\\) longe de zero dá \\(2|x|\\), e o fator %d o dobra para %d.", a, ans),
 			f)
 	case 1:
 		var b int
@@ -557,9 +557,9 @@ func w23WeakDerivative(kp int) generator.Problem {
 		f["ask"] = "x_abs"
 		w23I(f, "b", b)
 		return w23P(kp,
-			fmt.Sprintf("The weak derivative of \\(f(x)=x|x|+%d\\) is \\(c|x|\\). Enter \\(c\\). (enter a number)", b),
+			fmt.Sprintf("A derivada fraca de \\(f(x)=x|x|+%d\\) é \\(c|x|\\). Insira \\(c\\). (insira um número)", b),
 			strconv.Itoa(2),
-			fmt.Sprintf("The constant %d differentiates to zero, and \\(x|x|\\) differentiates to \\(2|x|\\), so the coefficient is 2.", b),
+			fmt.Sprintf("A constante %d tem derivada zero, e \\(x|x|\\) tem derivada \\(2|x|\\), então o coeficiente é 2.", b),
 			f)
 	default:
 		var p int
@@ -574,9 +574,9 @@ func w23WeakDerivative(kp int) generator.Problem {
 		f["ask"] = "point"
 		w23I(f, "p", p)
 		return w23P(kp,
-			fmt.Sprintf("Enter the derivative of \\(|x|\\) at the positive point \\(x=%d\\). (enter a number)", p),
+			fmt.Sprintf("Insira a derivada de \\(|x|\\) no ponto positivo \\(x=%d\\). (insira um número)", p),
 			strconv.Itoa(1),
-			fmt.Sprintf("To the right of zero the absolute value is the identity, so its derivative at %d is 1.", p),
+			fmt.Sprintf("À direita de zero o valor absoluto é a identidade, então sua derivada em %d é 1.", p),
 			f)
 	}
 }
@@ -599,9 +599,9 @@ func w23Sobolev(kp int) generator.Problem {
 		f["ask"] = "order"
 		w23I(f, "k", k)
 		return w23P(kp,
-			fmt.Sprintf("Membership in \\(H^k(\\mathbb{R})\\) requires k weak derivatives in \\(L^2\\). For \\(k=%d\\), enter the number of weak derivatives. (enter a number)", k),
+			fmt.Sprintf("Pertencer a \\(H^k(\\mathbb{R})\\) exige k derivadas fracas em \\(L^2\\). Para \\(k=%d\\), insira o número de derivadas fracas. (insira um número)", k),
 			strconv.Itoa(k),
-			fmt.Sprintf("The space \\(H^{%d}\\) imposes exactly %d weak derivatives.", k, k),
+			fmt.Sprintf("O espaço \\(H^{%d}\\) impõe exatamente %d derivadas fracas.", k, k),
 			f)
 	case 1:
 		var n int
@@ -616,9 +616,9 @@ func w23Sobolev(kp int) generator.Problem {
 		f["ask"] = "exponent"
 		w23I(f, "n", n)
 		return w23P(kp,
-			fmt.Sprintf("The Sobolev norm \\(\\|u\\|_{H^1(\\mathbb{R}^{%d})}=\\left(\\sum_{|\\alpha|\\le1}\\|D^\\alpha u\\|_2^2\\right)^{1/p}\\) raises the sum to \\(1/p\\). Enter \\(p\\). (enter a number)", n),
+			fmt.Sprintf("A norma de Sobolev \\(\\|u\\|_{H^1(\\mathbb{R}^{%d})}=\\left(\\sum_{|\\alpha|\\le1}\\|D^\\alpha u\\|_2^2\\right)^{1/p}\\) eleva a soma a \\(1/p\\). Insira \\(p\\). (insira um número)", n),
 			strconv.Itoa(2),
-			"The sum of the squared norms sits under a square root, so it is raised to the power 1/2 and p is 2.",
+			"A soma das normas ao quadrado está sob uma raiz quadrada, então é elevada à potência 1/2 e p é 2.",
 			f)
 	default:
 		var n int
@@ -634,9 +634,9 @@ func w23Sobolev(kp int) generator.Problem {
 		f["ask"] = "embedding"
 		w23I(f, "n", n)
 		return w23P(kp,
-			fmt.Sprintf("Enter the smallest integer \\(k\\) with \\(2k>%d\\). (enter a number)", n),
+			fmt.Sprintf("Insira o menor inteiro \\(k\\) com \\(2k>%d\\). (insira um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Dividing %d by two gives %d with remainder, and the next integer is %d.", n, n/2, ans),
+			fmt.Sprintf("Dividir %d por dois dá %d com resto, e o próximo inteiro é %d.", n, n/2, ans),
 			f)
 	}
 }
@@ -660,9 +660,9 @@ func w23WeakSolution(kp int) generator.Problem {
 		f["ask"] = "boundary"
 		w23I(f, "a", a)
 		return w23P(kp,
-			fmt.Sprintf("For \\(-\\nabla\\cdot(a\\nabla u)=f\\) with \\(a=%d\\), integration by parts leaves the boundary term \\(a\\,\\partial_\\nu u\\,v\\), which vanishes because \\(v=0\\) on the boundary. Enter its coefficient. (enter a number)", a),
+			fmt.Sprintf("Para \\(-\\nabla\\cdot(a\\nabla u)=f\\) com \\(a=%d\\), a integração por partes deixa o termo de fronteira \\(a\\,\\partial_\\nu u\\,v\\), que se anula porque \\(v=0\\) na fronteira. Insira seu coeficiente. (insira um número)", a),
 			strconv.Itoa(a),
-			fmt.Sprintf("The coefficient of the boundary term is the conductivity %d, and the test function removes the term.", a),
+			fmt.Sprintf("O coeficiente do termo de fronteira é a condutividade %d, e a função teste remove o termo.", a),
 			f)
 	case 1:
 		var a int
@@ -677,9 +677,9 @@ func w23WeakSolution(kp int) generator.Problem {
 		f["ask"] = "bilinear"
 		w23I(f, "a", a)
 		return w23P(kp,
-			fmt.Sprintf("For \\(-a u''=f\\) the weak form is \\(a\\int u'v'=\\int fv\\). With \\(a=%d\\), enter the coefficient of the integral on the left. (enter a number)", a),
+			fmt.Sprintf("Para \\(-a u''=f\\) a forma fraca é \\(a\\int u'v'=\\int fv\\). Com \\(a=%d\\), insira o coeficiente da integral do lado esquerdo. (insira um número)", a),
 			strconv.Itoa(a),
-			fmt.Sprintf("The weak form multiplies the symmetric bilinear form by %d, so that is the coefficient.", a),
+			fmt.Sprintf("A forma fraca multiplica a forma bilinear simétrica por %d, então esse é o coeficiente.", a),
 			f)
 	default:
 		var m int
@@ -694,9 +694,9 @@ func w23WeakSolution(kp int) generator.Problem {
 		f["ask"] = "steps"
 		w23I(f, "m", m)
 		return w23P(kp,
-			fmt.Sprintf("The weak form of a \\(2m\\)-th order equation needs one integration by parts per order. For \\(m=%d\\), enter the number of steps. (enter a number)", m),
+			fmt.Sprintf("A forma fraca de uma equação de ordem \\(2m\\) precisa de uma integração por partes por ordem. Para \\(m=%d\\), insira o número de passos. (insira um número)", m),
 			strconv.Itoa(m),
-			fmt.Sprintf("There are %d orders in \\(2m\\) with \\(m=%d\\), so %d integrations by parts are needed.", m, m, m),
+			fmt.Sprintf("Há %d ordens em \\(2m\\) com \\(m=%d\\), então são necessárias %d integrações por partes.", m, m, m),
 			f)
 	}
 }
@@ -719,9 +719,9 @@ func w23FormIntegral(kp int) generator.Problem {
 		f["ask"] = "square"
 		w23I(f, "c", c)
 		return w23P(kp,
-			fmt.Sprintf("Enter \\(\\int_{[0,1]^2} %d\\,dx\\wedge dy\\). (enter a number)", c),
+			fmt.Sprintf("Insira \\(\\int_{[0,1]^2} %d\\,dx\\wedge dy\\). (insira um número)", c),
 			strconv.Itoa(c),
-			fmt.Sprintf("The unit square has area 1, so the integral of the constant form is %d.", c),
+			fmt.Sprintf("O quadrado unitário tem área 1, então a integral da forma constante é %d.", c),
 			f)
 	case 1:
 		var a, b int
@@ -738,9 +738,9 @@ func w23FormIntegral(kp int) generator.Problem {
 		w23I(f, "a", a)
 		w23I(f, "b", b)
 		return w23P(kp,
-			fmt.Sprintf("The map \\((u,v)\\mapsto(%d u,%d v)\\) pulls \\(dx\\wedge dy\\) back to \\(D\\,du\\wedge dv\\). Enter \\(D\\). (enter a number)", a, b),
+			fmt.Sprintf("A aplicação \\((u,v)\\mapsto(%d u,%d v)\\) puxa \\(dx\\wedge dy\\) de volta para \\(D\\,du\\wedge dv\\). Insira \\(D\\). (insira um número)", a, b),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The pullback determinant is the product of the diagonal entries, %d times %d, which is %d.", a, b, ans),
+			fmt.Sprintf("O determinante do pullback é o produto das entradas diagonais, %d vezes %d, que é %d.", a, b, ans),
 			f)
 	default:
 		var c, area int
@@ -757,9 +757,9 @@ func w23FormIntegral(kp int) generator.Problem {
 		w23I(f, "c", c)
 		w23I(f, "area", area)
 		return w23P(kp,
-			fmt.Sprintf("The 2-form \\(\\omega=%d\\,dx\\wedge dy\\) is integrated over a planar region of area %d. Enter \\(\\int\\omega\\). (enter a number)", c, area),
+			fmt.Sprintf("A 2-forma \\(\\omega=%d\\,dx\\wedge dy\\) é integrada sobre uma região plana de área %d. Insira \\(\\int\\omega\\). (insira um número)", c, area),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The integral is the coefficient %d times the area %d, which is %d.", c, area, ans),
+			fmt.Sprintf("A integral é o coeficiente %d vezes a área %d, que é %d.", c, area, ans),
 			f)
 	}
 }
@@ -783,18 +783,18 @@ func w23StokesManifold(kp int) generator.Problem {
 		f["ask"] = "boundary"
 		w23I(f, "n", n)
 		return w23P(kp,
-			fmt.Sprintf("A manifold of dimension \\(n=%d\\) has a boundary of dimension \\(n-1\\). Enter that dimension. (enter a number)", n),
+			fmt.Sprintf("Uma variedade de dimensão \\(n=%d\\) tem fronteira de dimensão \\(n-1\\). Insira essa dimensão. (insira um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Subtracting one from %d gives %d.", n, ans),
+			fmt.Sprintf("Subtrair um de %d dá %d.", n, ans),
 			f)
 	case 1:
 		ans := w23Sign(n)
 		f["ask"] = "orientation"
 		w23I(f, "n", n)
 		return w23P(kp,
-			fmt.Sprintf("With the outward normal first, the induced orientation of the boundary of \\(\\mathbb{R}^n_+\\) carries the sign \\((-1)^n\\). For \\(n=%d\\), enter that sign as 1 or -1. (enter a number)", n),
+			fmt.Sprintf("Com a normal exterior primeiro, a orientação induzida da fronteira de \\(\\mathbb{R}^n_+\\) carrega o sinal \\((-1)^n\\). Para \\(n=%d\\), insira esse sinal como 1 ou -1. (insira um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The dimension %d is %s, so the sign is %d.", n, w23Word(n), ans),
+			fmt.Sprintf("A dimensão %d é %s, então o sinal é %d.", n, w23Word(n), ans),
 			f)
 	default:
 		var v int
@@ -810,9 +810,9 @@ func w23StokesManifold(kp int) generator.Problem {
 		w23I(f, "v", v)
 		w23I(f, "n", n)
 		return w23P(kp,
-			fmt.Sprintf("Stokes' theorem gives \\(\\int_M d\\omega=\\int_{\\partial M}\\omega\\). For a form whose two integrals both equal %d, enter that common value. (enter a number)", v),
+			fmt.Sprintf("O teorema de Stokes dá \\(\\int_M d\\omega=\\int_{\\partial M}\\omega\\). Para uma forma cujas duas integrais são ambas iguais a %d, insira esse valor comum. (insira um número)", v),
 			strconv.Itoa(v),
-			"The theorem forces the two integrals to agree, so both carry the stated value.",
+			"O teorema força as duas integrais a concordarem, então ambas carregam o valor indicado.",
 			f)
 	}
 }
@@ -864,9 +864,9 @@ func w23DeRham(kp int) generator.Problem {
 		w23I(f, "n", n)
 		w23I(f, "k", k)
 		return w23P(kp,
-			fmt.Sprintf("For the sphere \\(S^{%d}\\), enter the Betti number \\(b_{%d}\\). (enter a number)", n, k),
+			fmt.Sprintf("Para a esfera \\(S^{%d}\\), insira o número de Betti \\(b_{%d}\\). (insira um número)", n, k),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The homology of \\(S^{%d}\\) is one-dimensional in degrees 0 and %d and zero between them, so \\(b_{%d}=%d\\).", n, n, k, ans),
+			fmt.Sprintf("A homologia de \\(S^{%d}\\) é unidimensional nos graus 0 e %d e nula entre eles, logo \\(b_{%d}=%d\\).", n, n, k, ans),
 			f)
 	case "genus":
 		var g int
@@ -882,9 +882,9 @@ func w23DeRham(kp int) generator.Problem {
 		f["ask"] = "b1"
 		w23I(f, "g", g)
 		return w23P(kp,
-			fmt.Sprintf("A closed orientable surface of genus %d has first Betti number \\(2g\\). Enter \\(b_1\\). (enter a number)", g),
+			fmt.Sprintf("Uma superfície fechada orientável de gênero %d tem primeiro número de Betti \\(2g\\). Insira \\(b_1\\). (insira um número)", g),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Twice the genus %d is %d.", g, ans),
+			fmt.Sprintf("O dobro do gênero %d é %d.", g, ans),
 			f)
 	case "wedge":
 		var m int
@@ -899,9 +899,9 @@ func w23DeRham(kp int) generator.Problem {
 		f["ask"] = "b1"
 		w23I(f, "m", m)
 		return w23P(kp,
-			fmt.Sprintf("A wedge of %d circles has first Betti number equal to the number of circles. Enter \\(b_1\\). (enter a number)", m),
+			fmt.Sprintf("Um buquê de %d círculos tem primeiro número de Betti igual ao número de círculos. Insira \\(b_1\\). (insira um número)", m),
 			strconv.Itoa(m),
-			fmt.Sprintf("Each circle contributes one generator, so there are %d of them.", m),
+			fmt.Sprintf("Cada círculo contribui com um gerador, então há %d deles.", m),
 			f)
 	default:
 		var k int
@@ -920,9 +920,9 @@ func w23DeRham(kp int) generator.Problem {
 		f["ask"] = "betti"
 		w23I(f, "k", k)
 		return w23P(kp,
-			fmt.Sprintf("The punctured plane \\(\\mathbb{R}^2\\setminus\\{0\\}\\) deformation retracts to a circle. Enter its Betti number \\(b_{%d}\\). (enter a number)", k),
+			fmt.Sprintf("O plano perfurado \\(\\mathbb{R}^2\\setminus\\{0\\}\\) se retrai por deformação a um círculo. Insira seu número de Betti \\(b_{%d}\\). (insira um número)", k),
 			strconv.Itoa(ans),
-			fmt.Sprintf("A circle has Betti numbers one in degree 0 and 1 and zero above, so \\(b_{%d}=%d\\).", k, ans),
+			fmt.Sprintf("Um círculo tem números de Betti iguais a um nos graus 0 e 1 e nulos acima, logo \\(b_{%d}=%d\\).", k, ans),
 			f)
 	}
 }
@@ -947,9 +947,9 @@ func w23HodgeStar(kp int) generator.Problem {
 	if rand.Intn(2) == 0 {
 		f["ask"] = "exponent"
 		return w23P(kp,
-			fmt.Sprintf("On k-forms in \\(\\mathbb{R}^n\\) the Hodge star satisfies \\(\\star^2=(-1)^{k(n-k)}\\). For \\(n=%d\\) and \\(k=%d\\), enter \\(k(n-k)\\). (enter a number)", n, k),
+			fmt.Sprintf("Sobre k-formas em \\(\\mathbb{R}^n\\) o operador estrela de Hodge satisfaz \\(\\star^2=(-1)^{k(n-k)}\\). Para \\(n=%d\\) e \\(k=%d\\), insira \\(k(n-k)\\). (insira um número)", n, k),
 			strconv.Itoa(e),
-			fmt.Sprintf("The product is %d times %d, which is %d.", k, n-k, e),
+			fmt.Sprintf("O produto é %d vezes %d, que é %d.", k, n-k, e),
 			f)
 	}
 	ans := 1
@@ -958,9 +958,9 @@ func w23HodgeStar(kp int) generator.Problem {
 	}
 	f["ask"] = "sign"
 	return w23P(kp,
-		fmt.Sprintf("For \\(n=%d\\) and \\(k=%d\\), enter the sign \\((-1)^{k(n-k)}\\) as 1 or -1. (enter a number)", n, k),
+		fmt.Sprintf("Para \\(n=%d\\) e \\(k=%d\\), insira o sinal \\((-1)^{k(n-k)}\\) como 1 ou -1. (insira um número)", n, k),
 		strconv.Itoa(ans),
-		fmt.Sprintf("The exponent \\(k(n-k)\\) is %d, which is %s, so the sign is %d.", e, w23Word(e), ans),
+		fmt.Sprintf("O expoente \\(k(n-k)\\) é %d, que é %s, logo o sinal é %d.", e, w23Word(e), ans),
 		f)
 }
 
@@ -984,9 +984,9 @@ func w23Christoffel(kp int) generator.Problem {
 		f["ask"] = "symbols"
 		w23I(f, "n", n)
 		return w23P(kp,
-			fmt.Sprintf("In dimension n the Christoffel symbols \\(\\Gamma^k_{ij}\\) number \\(n^3\\). For \\(n=%d\\), enter the number of symbols. (enter a number)", n),
+			fmt.Sprintf("Em dimensão n os símbolos de Christoffel \\(\\Gamma^k_{ij}\\) são em número de \\(n^3\\). Para \\(n=%d\\), insira o número de símbolos. (insira um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Cubing %d gives %d.", n, ans),
+			fmt.Sprintf("Elevar %d ao cubo dá %d.", n, ans),
 			f)
 	case 1:
 		var m int
@@ -1002,9 +1002,9 @@ func w23Christoffel(kp int) generator.Problem {
 		f["ask"] = "polar"
 		w23I(f, "m", m)
 		return w23P(kp,
-			fmt.Sprintf("For the metric \\(ds^2=dr^2+r^{2m}d\\theta^2\\) the connection coefficient is \\(\\Gamma^r_{\\theta\\theta}=-m r^{2m-1}\\). For \\(m=%d\\), enter the coefficient of \\(r^{2m-1}\\). (enter a number)", m),
+			fmt.Sprintf("Para a métrica \\(ds^2=dr^2+r^{2m}d\\theta^2\\) o coeficiente de conexão é \\(\\Gamma^r_{\\theta\\theta}=-m r^{2m-1}\\). Para \\(m=%d\\), insira o coeficiente de \\(r^{2m-1}\\). (insira um número)", m),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The coefficient is \\(-m\\), and with \\(m=%d\\) that is %d.", m, ans),
+			fmt.Sprintf("O coeficiente é \\(-m\\), e com \\(m=%d\\) isso dá %d.", m, ans),
 			f)
 	default:
 		var a int
@@ -1019,9 +1019,9 @@ func w23Christoffel(kp int) generator.Problem {
 		f["ask"] = "nonzero"
 		w23I(f, "a", a)
 		return w23P(kp,
-			fmt.Sprintf("For the metric \\(ds^2=dr^2+(%d r)^2d\\theta^2\\), how many Christoffel symbols are nonzero? (enter a number)", a),
+			fmt.Sprintf("Para a métrica \\(ds^2=dr^2+(%d r)^2d\\theta^2\\), quantos símbolos de Christoffel são não nulos? (insira um número)", a),
 			strconv.Itoa(3),
-			fmt.Sprintf("The nonzero symbols are \\(\\Gamma^r_{\\theta\\theta}=-a^2r\\) and the pair \\(\\Gamma^\\theta_{r\\theta}=\\Gamma^\\theta_{\\theta r}=1/r\\), so the count is 3 for every value of a, here %d.", a),
+			fmt.Sprintf("Os símbolos não nulos são \\(\\Gamma^r_{\\theta\\theta}=-a^2r\\) e o par \\(\\Gamma^\\theta_{r\\theta}=\\Gamma^\\theta_{\\theta r}=1/r\\), logo a contagem é 3 para todo valor de a, aqui %d.", a),
 			f)
 	}
 }
@@ -1045,9 +1045,9 @@ func w23CovariantDerivative(kp int) generator.Problem {
 		f["ask"] = "basis"
 		w23I(f, "phi", phi)
 		return w23P(kp,
-			fmt.Sprintf("In polar coordinates \\(\\partial_\\theta\\hat e_r=\\hat e_\\theta\\) at every angle. At \\(\\theta=%d\\) radians, enter the coefficient \\(c\\) in \\(\\partial_\\theta\\hat e_r=c\\hat e_\\theta\\). (enter a number)", phi),
+			fmt.Sprintf("Em coordenadas polares \\(\\partial_\\theta\\hat e_r=\\hat e_\\theta\\) em todo ângulo. Em \\(\\theta=%d\\) radianos, insira o coeficiente \\(c\\) em \\(\\partial_\\theta\\hat e_r=c\\hat e_\\theta\\). (insira um número)", phi),
 			strconv.Itoa(1),
-			"The angular derivative of the radial unit vector is the angular unit vector, with coefficient 1 at every point.",
+			"A derivada angular do vetor unitário radial é o vetor unitário angular, com coeficiente 1 em todo ponto.",
 			f)
 	case 1:
 		var n int
@@ -1062,9 +1062,9 @@ func w23CovariantDerivative(kp int) generator.Problem {
 		f["ask"] = "components"
 		w23I(f, "n", n)
 		return w23P(kp,
-			fmt.Sprintf("A vector field on a manifold of dimension %d has how many components? (enter a number)", n),
+			fmt.Sprintf("Um campo vetorial em uma variedade de dimensão %d tem quantas componentes? (insira um número)", n),
 			strconv.Itoa(n),
-			fmt.Sprintf("One component for each coordinate direction, so %d in total.", n),
+			fmt.Sprintf("Uma componente para cada direção coordenada, logo %d no total.", n),
 			f)
 	default:
 		var r int
@@ -1080,9 +1080,9 @@ func w23CovariantDerivative(kp int) generator.Problem {
 		f["ask"] = "connection"
 		w23I(f, "r", r)
 		return w23P(kp,
-			fmt.Sprintf("For the polar metric, \\(\\Gamma^r_{\\theta\\theta}=-r\\). At \\(r=%d\\), enter \\(\\Gamma^r_{\\theta\\theta}\\). (enter a number)", r),
+			fmt.Sprintf("Para a métrica polar, \\(\\Gamma^r_{\\theta\\theta}=-r\\). Em \\(r=%d\\), insira \\(\\Gamma^r_{\\theta\\theta}\\). (insira um número)", r),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Substituting %d for r gives %d.", r, ans),
+			fmt.Sprintf("Substituindo %d no lugar de r obtém-se %d.", r, ans),
 			f)
 	}
 }
@@ -1106,9 +1106,9 @@ func w23RiemannTensor(kp int) generator.Problem {
 		f["ask"] = "components"
 		w23I(f, "n", n)
 		return w23P(kp,
-			fmt.Sprintf("The Riemann tensor \\(R^i{}_{jkl}\\) in dimension n has \\(n^4\\) components. For \\(n=%d\\), enter the number of components. (enter a number)", n),
+			fmt.Sprintf("O tensor de Riemann \\(R^i{}_{jkl}\\) em dimensão n tem \\(n^4\\) componentes. Para \\(n=%d\\), insira o número de componentes. (insira um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Raising %d to the fourth power gives %d.", n, ans),
+			fmt.Sprintf("Elevar %d à quarta potência dá %d.", n, ans),
 			f)
 	case 1:
 		var a int
@@ -1123,9 +1123,9 @@ func w23RiemannTensor(kp int) generator.Problem {
 		f["ask"] = "independent"
 		w23I(f, "a", a)
 		return w23P(kp,
-			fmt.Sprintf("In dimension 2 the Riemann tensor has one independent component. For a surface with \\(R_{1212}=%d\\), enter the number of independent components. (enter a number)", a),
+			fmt.Sprintf("Em dimensão 2 o tensor de Riemann tem uma componente independente. Para uma superfície com \\(R_{1212}=%d\\), insira o número de componentes independentes. (insira um número)", a),
 			strconv.Itoa(1),
-			fmt.Sprintf("All curvature information in two dimensions sits in \\(R_{1212}\\); here that component is %d and the count stays 1.", a),
+			fmt.Sprintf("Toda a informação de curvatura em duas dimensões está em \\(R_{1212}\\); aqui essa componente é %d e a contagem permanece 1.", a),
 			f)
 	default:
 		var r int
@@ -1140,9 +1140,9 @@ func w23RiemannTensor(kp int) generator.Problem {
 		f["ask"] = "curvature"
 		w23I(f, "radius", r)
 		return w23P(kp,
-			fmt.Sprintf("The sphere of radius \\(R=%d\\) has sectional curvature \\(1/R^2\\). Enter the numerator of that curvature when it is written over \\(R^2\\). (enter a number)", r),
+			fmt.Sprintf("A esfera de raio \\(R=%d\\) tem curvatura seccional \\(1/R^2\\). Insira o numerador dessa curvatura quando escrita sobre \\(R^2\\). (insira um número)", r),
 			strconv.Itoa(1),
-			fmt.Sprintf("The curvature is the unit numerator over \\(R^2\\), so the numerator is 1 for every radius, here %d.", r),
+			fmt.Sprintf("A curvatura é o numerador unitário sobre \\(R^2\\), logo o numerador é 1 para todo raio, aqui %d.", r),
 			f)
 	}
 }
@@ -1165,26 +1165,26 @@ func w23ConnectionForm(kp int) generator.Problem {
 		f["ask"] = "curvature"
 		w23I(f, "n", n)
 		return w23P(kp,
-			fmt.Sprintf("A connection on a manifold of dimension %d has curvature \\(\\Omega=d\\omega+\\frac{1}{c}[\\omega,\\omega]\\). Enter \\(c\\). (enter a number)", n),
+			fmt.Sprintf("Uma conexão em uma variedade de dimensão %d tem curvatura \\(\\Omega=d\\omega+\\frac{1}{c}[\\omega,\\omega]\\). Insira \\(c\\). (insira um número)", n),
 			strconv.Itoa(2),
-			"The wedge product of two one-forms is antisymmetric, so the symmetry factor is 1/2 and c is 2.",
+			"O produto wedge de duas 1-formas é antissimétrico, logo o fator de simetria é 1/2 e c é 2.",
 			f)
 	case 1:
 		f["ask"] = "equations"
 		w23I(f, "n", n)
 		return w23P(kp,
-			fmt.Sprintf("Cartan's structure equations on a manifold of dimension %d are the torsion equation and the curvature equation. Enter how many equations there are. (enter a number)", n),
+			fmt.Sprintf("As equações de estrutura de Cartan em uma variedade de dimensão %d são a equação de torção e a equação de curvatura. Insira quantas equações há. (insira um número)", n),
 			strconv.Itoa(2),
-			"One equation defines torsion and one defines curvature, so there are two.",
+			"Uma equação define a torção e uma define a curvatura, logo há duas.",
 			f)
 	default:
 		ans := n * n
 		f["ask"] = "forms"
 		w23I(f, "n", n)
 		return w23P(kp,
-			fmt.Sprintf("A connection on a manifold of dimension %d is a matrix \\(\\omega^i{}_j\\) of one-forms. Enter the number of entries \\(n^2\\). (enter a number)", n),
+			fmt.Sprintf("Uma conexão em uma variedade de dimensão %d é uma matriz \\(\\omega^i{}_j\\) de 1-formas. Insira o número de entradas \\(n^2\\). (insira um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The matrix has %d rows and %d columns, which is %d entries.", n, n, ans),
+			fmt.Sprintf("A matriz tem %d linhas e %d colunas, o que dá %d entradas.", n, n, ans),
 			f)
 	}
 }
@@ -1208,9 +1208,9 @@ func w23GammaFunction(kp int) generator.Problem {
 		f["ask"] = "value"
 		w23I(f, "n", n)
 		return w23P(kp,
-			fmt.Sprintf("For integer n the gamma function satisfies \\(\\Gamma(n)=(n-1)!\\). For \\(n=%d\\), enter \\(\\Gamma(n)\\). (enter a number)", n),
+			fmt.Sprintf("Para n inteiro, a função gama satisfaz \\(\\Gamma(n)=(n-1)!\\). Para \\(n=%d\\), informe \\(\\Gamma(n)\\). (informe um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The factorial of %d is %d.", n-1, ans),
+			fmt.Sprintf("O fatorial de %d é %d.", n-1, ans),
 			f)
 	case 1:
 		var x int
@@ -1225,9 +1225,9 @@ func w23GammaFunction(kp int) generator.Problem {
 		f["ask"] = "coefficient"
 		w23I(f, "x", x)
 		return w23P(kp,
-			fmt.Sprintf("The recurrence \\(\\Gamma(x+1)=x\\Gamma(x)\\) at \\(x=%d\\) has a coefficient c multiplying \\(\\Gamma(x)\\). Enter c. (enter a number)", x),
+			fmt.Sprintf("A recorrência \\(\\Gamma(x+1)=x\\Gamma(x)\\) em \\(x=%d\\) tem um coeficiente c multiplicando \\(\\Gamma(x)\\). Informe c. (informe um número)", x),
 			strconv.Itoa(x),
-			fmt.Sprintf("The coefficient is the argument itself, so at x=%d it is %d.", x, x),
+			fmt.Sprintf("O coeficiente é o próprio argumento, então em x=%d ele é %d.", x, x),
 			f)
 	default:
 		var k int
@@ -1243,9 +1243,9 @@ func w23GammaFunction(kp int) generator.Problem {
 		w23I(f, "k", k)
 		w23I(f, "target", k+1)
 		return w23P(kp,
-			fmt.Sprintf("Starting from \\(\\Gamma(1)=1\\), the recurrence reaches \\(\\Gamma(%d)\\) after %d steps. Enter the value you start from. (enter a number)", k+1, k),
+			fmt.Sprintf("Partindo de \\(\\Gamma(1)=1\\), a recorrência chega a \\(\\Gamma(%d)\\) após %d passos. Informe o valor de onde você parte. (informe um número)", k+1, k),
 			strconv.Itoa(1),
-			"The recurrence multiplies by successive integers, and the base case is \\(\\Gamma(1)=1\\).",
+			"A recorrência multiplica por inteiros sucessivos, e o caso base é \\(\\Gamma(1)=1\\).",
 			f)
 	}
 }
@@ -1269,9 +1269,9 @@ func w23Asymptotic(kp int) generator.Problem {
 		f["ask"] = "factorial"
 		w23I(f, "n", n)
 		return w23P(kp,
-			fmt.Sprintf("The asymptotic expansion of the exponential integral is \\(\\mathrm{Ei}(x)\\sim\\frac{e^x}{x}\\sum_{n\\ge0}\\frac{n!}{x^n}\\). For \\(n=%d\\), enter \\(n!\\). (enter a number)", n),
+			fmt.Sprintf("A expansão assintótica da integral exponencial é \\(\\mathrm{Ei}(x)\\sim\\frac{e^x}{x}\\sum_{n\\ge0}\\frac{n!}{x^n}\\). Para \\(n=%d\\), informe \\(n!\\). (informe um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The factorial of %d is %d.", n, ans),
+			fmt.Sprintf("O fatorial de %d é %d.", n, ans),
 			f)
 	case 1:
 		var n int
@@ -1287,9 +1287,9 @@ func w23Asymptotic(kp int) generator.Problem {
 		f["ask"] = "sign"
 		w23I(f, "n", n)
 		return w23P(kp,
-			fmt.Sprintf("In the alternating expansion of \\(\\mathrm{Ei}(-x)\\) the n-th term carries the sign \\((-1)^n\\). For \\(n=%d\\), enter that sign as 1 or -1. (enter a number)", n),
+			fmt.Sprintf("Na expansão alternada de \\(\\mathrm{Ei}(-x)\\), o n-ésimo termo carrega o sinal \\((-1)^n\\). Para \\(n=%d\\), informe esse sinal como 1 ou -1. (informe um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The index %d is %s, so the sign is %d.", n, w23Word(n), ans),
+			fmt.Sprintf("O índice %d é %s, então o sinal é %d.", n, w23Word(n), ans),
 			f)
 	default:
 		var x int
@@ -1305,9 +1305,9 @@ func w23Asymptotic(kp int) generator.Problem {
 		f["ask"] = "smallest"
 		w23I(f, "x", x)
 		return w23P(kp,
-			fmt.Sprintf("For \\(\\sum_{n\\ge0}n!/x^{n+1}\\) consecutive terms have ratio \\((n+1)/x\\). For \\(x=%d\\), enter the smallest n with \\((n+1)/x\\ge1\\). (enter a number)", x),
+			fmt.Sprintf("Para \\(\\sum_{n\\ge0}n!/x^{n+1}\\), termos consecutivos têm razão \\((n+1)/x\\). Para \\(x=%d\\), informe o menor n com \\((n+1)/x\\ge1\\). (informe um número)", x),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The inequality is n+1 at least %d, so the smallest n is %d.", x, ans),
+			fmt.Sprintf("A desigualdade é n+1 pelo menos %d, então o menor n é %d.", x, ans),
 			f)
 	}
 }

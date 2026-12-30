@@ -32,19 +32,19 @@ func (g *limitPiecewiseGen) Generate(ctx generator.GeneratorContext) generator.P
 	switch kp {
 	case 1:
 		answer = leftValue
-		question = fmt.Sprintf("For f(x) = %s when x < %d, and f(x) = %s when x ≥ %d, what is the left-hand limit as x approaches %d? (enter a number)",
+		question = fmt.Sprintf("Para f(x) = %s quando x < %d, e f(x) = %s quando x ≥ %d, qual é o limite à esquerda quando x tende a %d? (digite um número)",
 			formatCalcLine(m1, b1), boundary, formatCalcLine(m2, b1+3), boundary, boundary)
-		explanation = fmt.Sprintf("Below x = %d the rule is %s, so the left-hand limit is %d.", boundary, formatCalcLine(m1, b1), leftValue)
+		explanation = fmt.Sprintf("Abaixo de x = %d a regra é %s, então o limite à esquerda é %d.", boundary, formatCalcLine(m1, b1), leftValue)
 	case 2:
 		answer = m2*boundary + b1 + 3
-		question = fmt.Sprintf("For f(x) = %s when x < %d, and f(x) = %s when x ≥ %d, what is the right-hand limit as x approaches %d? (enter a number)",
+		question = fmt.Sprintf("Para f(x) = %s quando x < %d, e f(x) = %s quando x ≥ %d, qual é o limite à direita quando x tende a %d? (digite um número)",
 			formatCalcLine(m1, b1), boundary, formatCalcLine(m2, b1+3), boundary, boundary)
-		explanation = fmt.Sprintf("Above x = %d the rule is %s, so the right-hand limit is %d.", boundary, formatCalcLine(m2, b1+3), answer)
+		explanation = fmt.Sprintf("Acima de x = %d a regra é %s, então o limite à direita é %d.", boundary, formatCalcLine(m2, b1+3), answer)
 	default:
 		answer = leftValue - m2*boundary
-		question = fmt.Sprintf("For f(x) = %s when x < %d, and f(x) = %s + c when x ≥ %d, what value of c makes f continuous at x = %d? (enter a number)",
+		question = fmt.Sprintf("Para f(x) = %s quando x < %d, e f(x) = %s + c quando x ≥ %d, qual valor de c torna f contínua em x = %d? (digite um número)",
 			formatCalcLine(m1, b1), boundary, formatCalcLine(m2, 0), boundary, boundary)
-		explanation = fmt.Sprintf("The left limit is %d. The right branch is %s + c, so continuity needs c = %d - %d = %d.",
+		explanation = fmt.Sprintf("O limite à esquerda é %d. O ramo da direita é %s + c, então a continuidade exige c = %d - %d = %d.",
 			leftValue, formatCalcLine(m2, 0), leftValue, m2*boundary, answer)
 	}
 
@@ -97,21 +97,21 @@ func (g *continuityIntervalGen) Generate(ctx generator.GeneratorContext) generat
 	case 1:
 		a := rand.Intn(9) + 1
 		answer = a
-		question = fmt.Sprintf("The function f(x) = 1/(x - %d) is continuous everywhere except at one point. At what x is it discontinuous? (enter a number)", a)
-		explanation = fmt.Sprintf("The denominator x - %d is zero at x = %d, so the function is undefined and discontinuous there.", a, a)
+		question = fmt.Sprintf("A função f(x) = 1/(x - %d) é contínua em todos os pontos, exceto em um. Em qual x ela é descontínua? (digite um número)", a)
+		explanation = fmt.Sprintf("O denominador x - %d é zero em x = %d, então a função é indefinida e descontínua nesse ponto.", a, a)
 
 	case 2:
 		a := rand.Intn(9) + 1
 		answer = -a
-		question = fmt.Sprintf("The function f(x) = √(x + %d) is continuous on an interval [c, ∞). What is the left endpoint c? (enter a number)", a)
-		explanation = fmt.Sprintf("The radicand x + %d is nonnegative when x ≥ %d, so the interval starts at %d.", a, answer, answer)
+		question = fmt.Sprintf("A função f(x) = √(x + %d) é contínua em um intervalo [c, ∞). Qual é o extremo esquerdo c? (digite um número)", a)
+		explanation = fmt.Sprintf("O radicando x + %d é não negativo quando x ≥ %d, então o intervalo começa em %d.", a, answer, answer)
 
 	default:
 		a := rand.Intn(5) + 1
 		b := a + rand.Intn(5) + 1
 		answer = b
-		question = fmt.Sprintf("The function f(x) = 1/((x - %d)(x - %d)) has two points of discontinuity. What is the larger x? (enter a number)", a, b)
-		explanation = fmt.Sprintf("The denominator is zero at x = %d and x = %d, so the larger point of discontinuity is %d.", a, b, b)
+		question = fmt.Sprintf("A função f(x) = 1/((x - %d)(x - %d)) tem dois pontos de descontinuidade. Qual é o maior x? (digite um número)", a, b)
+		explanation = fmt.Sprintf("O denominador é zero em x = %d e x = %d, então o maior ponto de descontinuidade é %d.", a, b, b)
 	}
 
 	return generator.Problem{

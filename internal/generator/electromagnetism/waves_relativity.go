@@ -10,16 +10,16 @@ import (
 
 func wavesRelativityConcepts() []emGen {
 	return []emGen{
-		{id: "em.wave.wave_equation", label: "Electromagnetic wave equation in vacuum", gen: genWaveEquation},
-		{id: "em.wave.plane_polarization", label: "Plane electromagnetic waves and polarization", gen: genPlanePolarization},
-		{id: "em.wave.fresnel_reflection", label: "Reflection, refraction and Fresnel equations", gen: genFresnelReflection},
-		{id: "em.wave.conductors_skin", label: "Electromagnetic waves in conductors and skin depth", gen: genConductorsSkin},
-		{id: "em.wave.waveguides", label: "Rectangular waveguides and cutoff frequencies", gen: genWaveguides},
-		{id: "em.wave.resonant_cavities", label: "Electromagnetic resonant cavities and quality factor", gen: genResonantCavities},
-		{id: "em.wave.retarded_potentials", label: "Retarded potentials and causal propagation", gen: genRetardedPotentials},
-		{id: "em.wave.dipole_radiation", label: "Electric dipole radiation and Larmor formula", gen: genDipoleRadiation},
-		{id: "em.wave.field_tensor", label: "Relativistic electromagnetic field tensor", gen: genFieldTensor},
-		{id: "em.wave.covariant_maxwell", label: "Covariant Maxwell equations and field invariants", gen: genCovariantMaxwell},
+		{id: "em.wave.wave_equation", label: "Equação de onda eletromagnética no vácuo", gen: genWaveEquation},
+		{id: "em.wave.plane_polarization", label: "Ondas eletromagnéticas planas e polarização", gen: genPlanePolarization},
+		{id: "em.wave.fresnel_reflection", label: "Reflexão, refração e equações de Fresnel", gen: genFresnelReflection},
+		{id: "em.wave.conductors_skin", label: "Ondas eletromagnéticas em condutores e profundidade pelicular", gen: genConductorsSkin},
+		{id: "em.wave.waveguides", label: "Guias de onda retangulares e frequências de corte", gen: genWaveguides},
+		{id: "em.wave.resonant_cavities", label: "Cavidades ressonantes eletromagnéticas e fator de qualidade", gen: genResonantCavities},
+		{id: "em.wave.retarded_potentials", label: "Potenciais retardados e propagação causal", gen: genRetardedPotentials},
+		{id: "em.wave.dipole_radiation", label: "Radiação de dipolo elétrico e fórmula de Larmor", gen: genDipoleRadiation},
+		{id: "em.wave.field_tensor", label: "Tensor relativístico do campo eletromagnético", gen: genFieldTensor},
+		{id: "em.wave.covariant_maxwell", label: "Equações de Maxwell covariantes e invariantes de campo", gen: genCovariantMaxwell},
 	}
 }
 
@@ -31,15 +31,15 @@ func genWaveEquation(kp int) generator.Problem {
 		lamCm := (constC / (freq * 1e6)) * 100.0
 		ansStr := fmt2(lamCm)
 		return makeProblem("wave_eq_lambda", kp,
-			fmt.Sprintf(`An electromagnetic wave propagates in vacuum at frequency %s MHz. Using $c = 3 \times 10^8\text{ m/s}$, compute its vacuum wavelength $\lambda$ in centimeters (cm). Round to 2 decimal places.`, fmt1(freq)),
+			fmt.Sprintf(`Uma onda eletromagnética se propaga no vácuo com frequência %s MHz. Usando $c = 3 \times 10^8\text{ m/s}$, calcule seu comprimento de onda no vácuo $\lambda$ em centímetros (cm). Arredonde para 2 casas decimais.`, fmt1(freq)),
 			ansStr,
-			fmt.Sprintf(`From $c = \lambda f$, the wavelength is $\lambda = (3 \times 10^8\text{ m/s}) / (%s \times 10^6\text{ Hz}) = %s$ cm.`, fmt1(freq), ansStr),
+			fmt.Sprintf(`De $c = \lambda f$, o comprimento de onda é $\lambda = (3 \times 10^8\text{ m/s}) / (%s \times 10^6\text{ Hz}) = %s$ cm.`, fmt1(freq), ansStr),
 			physicsMeta{
 				unit: "cm", dimension: "L",
-				signConvention: "positive spatial wavelength",
-				coordinates:    "1D propagation in homogeneous vacuum",
-				modelValidity:  "nondispersive vacuum electromagnetic wave equation",
-				limitingCase:   "lambda scales inversely with frequency f",
+				signConvention: "comprimento de onda espacial positivo",
+				coordinates:    "propagação 1D em vácuo homogêneo",
+				modelValidity:  "equação de onda eletromagnética no vácuo não dispersivo",
+				limitingCase:   "lambda escala inversamente com a frequência f",
 			},
 			map[string]string{"f_MHz": fmt1(freq)},
 		)
@@ -51,15 +51,15 @@ func genWaveEquation(kp int) generator.Problem {
 		lamMed := float64(lam0Nm) / nIdx
 		ansStr := fmt2(lamMed)
 		return makeProblem("wave_eq_medium_lambda", kp,
-			fmt.Sprintf(`Monochromatic light with vacuum wavelength %d nm enters a non-magnetic ($\mu_r = 1$) lossless dielectric whose optical relative permittivity is $\kappa = %s$. Compute the wavelength of the light inside the dielectric in nanometers (nm). Round to 2 decimal places.`, lam0Nm, fmt2(kappa)),
+			fmt.Sprintf(`Luz monocromática com comprimento de onda no vácuo de %d nm entra em um dielétrico sem perdas e não magnético ($\mu_r = 1$) cuja permissividade relativa óptica é $\kappa = %s$. Calcule o comprimento de onda da luz dentro do dielétrico em nanômetros (nm). Arredonde para 2 casas decimais.`, lam0Nm, fmt2(kappa)),
 			ansStr,
-			fmt.Sprintf(`Refractive index is $n = \sqrt{\kappa} = \sqrt{%s} = %s$. At fixed frequency, $\lambda_{\text{med}} = \lambda_0 / n = %d / %s = %s$ nm.`, fmt2(kappa), fmt2(nIdx), lam0Nm, fmt2(nIdx), ansStr),
+			fmt.Sprintf(`O índice de refração é $n = \sqrt{\kappa} = \sqrt{%s} = %s$. A frequência fixa, $\lambda_{\text{med}} = \lambda_0 / n = %d / %s = %s$ nm.`, fmt2(kappa), fmt2(nIdx), lam0Nm, fmt2(nIdx), ansStr),
 			physicsMeta{
 				unit: "nm", dimension: "L",
-				signConvention: "positive compressed wavelength in medium",
-				coordinates:    "propagation across vacuum-dielectric interface",
-				modelValidity:  "linear non-magnetic transparent dielectric at optical frequency",
-				limitingCase:   "lambda_med -> lambda_0 in vacuum (kappa = 1)",
+				signConvention: "comprimento de onda comprimido positivo no meio",
+				coordinates:    "propagação através da interface vácuo-dielétrico",
+				modelValidity:  "dielétrico transparente linear não magnético em frequência óptica",
+				limitingCase:   "lambda_med -> lambda_0 no vácuo (kappa = 1)",
 			},
 			map[string]string{"lambda0_nm": strconv.Itoa(lam0Nm), "kappa": fmt2(kappa)},
 		)
@@ -72,15 +72,15 @@ func genWaveEquation(kp int) generator.Problem {
 		b0Nt := (nIdx * e0 / constC) * 1e9
 		ansStr := fmt2(b0Nt)
 		return makeProblem("wave_eq_eb_ratio", kp,
-			fmt.Sprintf(`A plane electromagnetic wave travels through a transparent non-magnetic medium of refractive index $n = %s$ with peak electric field amplitude $E_0 = %s\text{ V/m}$. Using $c = 3 \times 10^8\text{ m/s}$, compute the peak magnetic field amplitude $B_0$ in nanoteslas (nT). Round to 2 decimal places.`, fmt2(nIdx), fmt1(e0)),
+			fmt.Sprintf(`Uma onda eletromagnética plana se propaga através de um meio transparente não magnético de índice de refração $n = %s$ com amplitude de campo elétrico de pico $E_0 = %s\text{ V/m}$. Usando $c = 3 \times 10^8\text{ m/s}$, calcule a amplitude de campo magnético de pico $B_0$ em nanoteslas (nT). Arredonde para 2 casas decimais.`, fmt2(nIdx), fmt1(e0)),
 			ansStr,
-			fmt.Sprintf(`In a dielectric of wave speed $v = c/n$, $B_0 = E_0 / v = n E_0 / c = (%s)(%s) / (3 \times 10^8) = %s$ nT.`, fmt2(nIdx), fmt1(e0), ansStr),
+			fmt.Sprintf(`Em um dielétrico de velocidade de onda $v = c/n$, $B_0 = E_0 / v = n E_0 / c = (%s)(%s) / (3 \times 10^8) = %s$ nT.`, fmt2(nIdx), fmt1(e0), ansStr),
 			physicsMeta{
 				unit: "nT", dimension: "M T^-2 I^-1",
-				signConvention: "B_0 = n E_0 / c in phase with E_0 and perpendicular to k and E",
-				coordinates:    "transverse plane wave triad (E, B, k-hat)",
-				modelValidity:  "lossless non-magnetic linear dielectric",
-				limitingCase:   "reduces to B_0 = E_0 / c in vacuum (n = 1)",
+				signConvention: "B_0 = n E_0 / c em fase com E_0 e perpendicular a k e E",
+				coordinates:    "triedro de onda plana transversal (E, B, k-chapéu)",
+				modelValidity:  "dielétrico linear não magnético sem perdas",
+				limitingCase:   "reduz-se a B_0 = E_0 / c no vácuo (n = 1)",
 			},
 			map[string]string{"n": fmt2(nIdx), "E0_Vm": fmt1(e0)},
 		)
@@ -98,15 +98,15 @@ func genPlanePolarization(kp int) generator.Problem {
 		vp8 := wVal / kVal
 		ansStr := fmt2(vp8)
 		return makeProblem("wave_pol_phase_speed", kp,
-			fmt.Sprintf(`A monochromatic plane wave in a dielectric has phase $\phi(z, t) = %s z - (%s \times 10^8) t$ (with $z$ in meters and $t$ in seconds). Compute its phase velocity $v_p$ in units of $10^8\text{ m/s}$. Round to 2 decimal places.`, fmt1(kVal), fmt1(wVal)),
+			fmt.Sprintf(`Uma onda plana monocromática em um dielétrico tem fase $\phi(z, t) = %s z - (%s \times 10^8) t$ (com $z$ em metros e $t$ em segundos). Calcule sua velocidade de fase $v_p$ em unidades de $10^8\text{ m/s}$. Arredonde para 2 casas decimais.`, fmt1(kVal), fmt1(wVal)),
 			ansStr,
-			fmt.Sprintf(`With wavenumber $k = %s$ rad/m and angular frequency $\omega = %s \times 10^8$ rad/s, phase velocity is $v_p = \omega / k = %s \times 10^8$ m/s.`, fmt1(kVal), fmt1(wVal), ansStr),
+			fmt.Sprintf(`Com número de onda $k = %s$ rad/m e frequência angular $\omega = %s \times 10^8$ rad/s, a velocidade de fase é $v_p = \omega / k = %s \times 10^8$ m/s.`, fmt1(kVal), fmt1(wVal), ansStr),
 			physicsMeta{
 				unit: "10^8 m/s", dimension: "L T^-1",
-				signConvention: "phase kz - omega t propagates in +z direction",
-				coordinates:    "1D propagation coordinate z and time t",
-				modelValidity:  "monochromatic plane wave in linear isotropic medium",
-				limitingCase:   "v_p = c when omega/k = 3 x 10^8 m/s",
+				signConvention: "fase kz - omega t se propaga na direção +z",
+				coordinates:    "coordenada de propagação 1D z e tempo t",
+				modelValidity:  "onda plana monocromática em meio linear isotrópico",
+				limitingCase:   "v_p = c quando omega/k = 3 x 10^8 m/s",
 			},
 			map[string]string{"k_radm": fmt1(kVal), "omega_1e8": fmt1(wVal)},
 		)
@@ -118,15 +118,15 @@ func genPlanePolarization(kp int) generator.Problem {
 		iOut := 0.5 * float64(i0) * math.Pow(math.Cos(deg2rad(float64(th1))), 2) * math.Pow(math.Cos(deg2rad(float64(th2))), 2)
 		ansStr := fmt2(iOut)
 		return makeProblem("wave_pol_malus", kp,
-			fmt.Sprintf(`Unpolarized light of intensity %d $\text{W/m}^2$ passes sequentially through three ideal linear polarizers. The second polarizer's axis is rotated %d degrees from the first, and the third polarizer's axis is rotated an additional %d degrees from the second. Compute the final transmitted intensity in $\text{W/m}^2$. Round to 2 decimal places.`, i0, th1, th2),
+			fmt.Sprintf(`Luz não polarizada de intensidade %d $\text{W/m}^2$ passa sequencialmente por três polarizadores lineares ideais. O eixo do segundo polarizador está girado %d graus em relação ao primeiro, e o eixo do terceiro polarizador está girado mais %d graus em relação ao segundo. Calcule a intensidade transmitida final em $\text{W/m}^2$. Arredonde para 2 casas decimais.`, i0, th1, th2),
 			ansStr,
-			fmt.Sprintf(`The first polarizer halves unpolarized light to %s $\text{W/m}^2$. Applying Malus's law twice gives $I = \frac{1}{2}(%d)\cos^2(%d^\circ)\cos^2(%d^\circ) = %s$ $\text{W/m}^2$.`, fmt2(0.5*float64(i0)), i0, th1, th2, ansStr),
+			fmt.Sprintf(`O primeiro polarizador reduz a luz não polarizada à metade, para %s $\text{W/m}^2$. Aplicando a lei de Malus duas vezes, obtém-se $I = \frac{1}{2}(%d)\cos^2(%d^\circ)\cos^2(%d^\circ) = %s$ $\text{W/m}^2$.`, fmt2(0.5*float64(i0)), i0, th1, th2, ansStr),
 			physicsMeta{
 				unit: "W/m^2", dimension: "M T^-3",
-				signConvention: "nonnegative transmitted optical irradiance",
-				coordinates:    "relative polarizer transmission angles in transverse plane",
-				modelValidity:  "ideal lossless linear polarizers in sequence",
-				limitingCase:   "I = 0 if any adjacent pair is crossed at 90 degrees",
+				signConvention: "irradiância óptica transmitida não negativa",
+				coordinates:    "ângulos relativos de transmissão dos polarizadores no plano transversal",
+				modelValidity:  "polarizadores lineares ideais sem perdas em sequência",
+				limitingCase:   "I = 0 se qualquer par adjacente estiver cruzado a 90 graus",
 			},
 			map[string]string{"I0_Wm2": strconv.Itoa(i0), "theta1_deg": strconv.Itoa(th1), "theta2_deg": strconv.Itoa(th2)},
 		)
@@ -137,15 +137,15 @@ func genPlanePolarization(kp int) generator.Problem {
 		iTot := float64(ex*ex+ey*ey) / (2.0 * constZ0)
 		ansStr := fmt2(iTot)
 		return makeProblem("wave_pol_elliptical_intensity", kp,
-			fmt.Sprintf(`An elliptically polarized plane wave in vacuum has orthogonal electric field amplitudes $E_{0x} = %d\text{ V/m}$ and $E_{0y} = %d\text{ V/m}$ with a relative phase shift of $\pi/2\text{ rad}$. Using $Z_0 = 377\,\Omega$, compute the total time-averaged wave intensity in $\text{W/m}^2$. Round to 2 decimal places.`, ex, ey),
+			fmt.Sprintf(`Uma onda plana elipticamente polarizada no vácuo tem amplitudes de campo elétrico ortogonais $E_{0x} = %d\text{ V/m}$ e $E_{0y} = %d\text{ V/m}$ com uma diferença de fase relativa de $\pi/2\text{ rad}$. Usando $Z_0 = 377\,\Omega$, calcule a intensidade total da onda média no tempo em $\text{W/m}^2$. Arredonde para 2 casas decimais.`, ex, ey),
 			ansStr,
-			fmt.Sprintf(`Orthogonal polarization components do not interfere in time-averaged intensity: $I = (E_{0x}^2 + E_{0y}^2) / (2 Z_0) = (%d^2 + %d^2)/754 = %s$ $\text{W/m}^2$.`, ex, ey, ansStr),
+			fmt.Sprintf(`Componentes de polarização ortogonais não interferem na intensidade média no tempo: $I = (E_{0x}^2 + E_{0y}^2) / (2 Z_0) = (%d^2 + %d^2)/754 = %s$ $\text{W/m}^2$.`, ex, ey, ansStr),
 			physicsMeta{
 				unit: "W/m^2", dimension: "M T^-3",
-				signConvention: "total irradiance sums intensities of orthogonal transverse modes",
-				coordinates:    "transverse xy polarization basis for wave along +z",
-				modelValidity:  "monochromatic plane wave in vacuum",
-				limitingCase:   "reduces to circular polarization I = E_0^2 / Z_0 when E_0x = E_0y",
+				signConvention: "a irradiância total soma as intensidades dos modos transversais ortogonais",
+				coordinates:    "base de polarização xy transversal para onda ao longo de +z",
+				modelValidity:  "onda plana monocromática no vácuo",
+				limitingCase:   "reduz-se à polarização circular I = E_0^2 / Z_0 quando E_0x = E_0y",
 			},
 			map[string]string{"Ex_Vm": strconv.Itoa(ex), "Ey_Vm": strconv.Itoa(ey)},
 		)
@@ -162,15 +162,15 @@ func genFresnelReflection(kp int) generator.Problem {
 		thC := math.Asin(n2/n1) * 180.0 / math.Pi
 		ansStr := fmt2(thC)
 		return makeProblem("wave_fresnel_critical", kp,
-			fmt.Sprintf(`Light travels inside an optical core of refractive index $n_1 = %s$ toward a smooth boundary with cladding of refractive index $n_2 = %s$. Compute the critical angle $\theta_c$ for total internal reflection in degrees. Round to 2 decimal places.`, fmt2(n1), fmt2(n2)),
+			fmt.Sprintf(`A luz viaja dentro de um núcleo óptico de índice de refração $n_1 = %s$ em direção a uma fronteira suave com revestimento de índice de refração $n_2 = %s$. Calcule o ângulo crítico $\theta_c$ para reflexão interna total em graus. Arredonde para 2 casas decimais.`, fmt2(n1), fmt2(n2)),
 			ansStr,
-			fmt.Sprintf(`Setting $\theta_t = 90^\circ$ in Snell's law gives $\sin\theta_c = n_2 / n_1 = %s / %s$, so $\theta_c = \arcsin(%s) = %s$ degrees.`, fmt2(n2), fmt2(n1), fmt2(n2/n1), ansStr),
+			fmt.Sprintf(`Fazendo $\theta_t = 90^\circ$ na lei de Snell, obtém-se $\sin\theta_c = n_2 / n_1 = %s / %s$, logo $\theta_c = \arcsin(%s) = %s$ graus.`, fmt2(n2), fmt2(n1), fmt2(n2/n1), ansStr),
 			physicsMeta{
 				unit: "deg", dimension: "1",
-				signConvention: "critical angle measured from interface normal in (0, 90) degrees",
-				coordinates:    "plane of incidence normal to dielectric interface",
-				modelValidity:  "lossless dielectrics with n_1 > n_2",
-				limitingCase:   "theta_c -> 90 degrees as n_2 -> n_1; TIR does not occur if n_1 <= n_2",
+				signConvention: "ângulo crítico medido a partir da normal à interface em (0, 90) graus",
+				coordinates:    "plano de incidência normal à interface dielétrica",
+				modelValidity:  "dielétricos sem perdas com n_1 > n_2",
+				limitingCase:   "theta_c -> 90 graus quando n_2 -> n_1; a reflexão total interna não ocorre se n_1 <= n_2",
 			},
 			map[string]string{"n1": fmt2(n1), "n2": fmt2(n2)},
 		)
@@ -182,15 +182,15 @@ func genFresnelReflection(kp int) generator.Problem {
 		rPow := math.Pow((n1-n2)/(n1+n2), 2) * 100.0 // percentage reflectance
 		ansStr := fmt2(rPow)
 		return makeProblem("wave_fresnel_normal_r", kp,
-			fmt.Sprintf(`A light beam strikes a smooth flat boundary from medium 1 ($n_1 = %s$) into medium 2 ($n_2 = %s$) at normal incidence (both media non-magnetic). Compute the normal-incidence power reflectance $R$ expressed as a percentage (0 to 100). Round to 2 decimal places.`, fmt2(n1), fmt2(n2)),
+			fmt.Sprintf(`Um feixe de luz incide sobre uma fronteira plana e lisa do meio 1 ($n_1 = %s$) para o meio 2 ($n_2 = %s$) em incidência normal (ambos os meios não magnéticos). Calcule a refletância de potência em incidência normal $R$ expressa como porcentagem (0 a 100). Arredonde para 2 casas decimais.`, fmt2(n1), fmt2(n2)),
 			ansStr,
-			fmt.Sprintf(`Normal-incidence Fresnel reflectance is $R = ((n_1 - n_2)/(n_1 + n_2))^2 = ((%s - %s)/(%s + %s))^2 = %s$ percent.`, fmt2(n1), fmt2(n2), fmt2(n1), fmt2(n2), ansStr),
+			fmt.Sprintf(`A refletância de Fresnel em incidência normal é $R = ((n_1 - n_2)/(n_1 + n_2))^2 = ((%s - %s)/(%s + %s))^2 = %s$ por cento.`, fmt2(n1), fmt2(n2), fmt2(n1), fmt2(n2), ansStr),
 			physicsMeta{
 				unit: "%", dimension: "1",
-				signConvention: "power reflectance fraction in [0, 100] percent",
-				coordinates:    "normal incidence (theta_i = 0) at flat dielectric boundary",
-				modelValidity:  "lossless non-magnetic linear dielectrics (R + T = 1)",
-				limitingCase:   "R = 0 when n_1 = n_2; R -> 100% as n_2/n_1 -> infinity",
+				signConvention: "fração de refletância de potência em [0, 100] por cento",
+				coordinates:    "incidência normal (theta_i = 0) em fronteira dielétrica plana",
+				modelValidity:  "dielétricos lineares não magnéticos sem perdas (R + T = 1)",
+				limitingCase:   "R = 0 quando n_1 = n_2; R -> 100% quando n_2/n_1 -> infinito",
 			},
 			map[string]string{"n1": fmt2(n1), "n2": fmt2(n2)},
 		)
@@ -205,15 +205,15 @@ func genFresnelReflection(kp int) generator.Problem {
 		thB := math.Atan(n2/n1) * 180.0 / math.Pi
 		ansStr := fmt2(thB)
 		return makeProblem("wave_fresnel_brewster", kp,
-			fmt.Sprintf(`A $p$-polarized electromagnetic wave propagates from medium 1 ($n_1 = %s$) toward a flat interface with medium 2 ($n_2 = %s$), both non-magnetic. Compute Brewster's polarizing angle $\theta_B$ at which reflected power vanishes, in degrees. Round to 2 decimal places.`, fmt2(n1), fmt2(n2)),
+			fmt.Sprintf(`Uma onda eletromagnética $p$-polarizada se propaga do meio 1 ($n_1 = %s$) em direção a uma interface plana com o meio 2 ($n_2 = %s$), ambos não magnéticos. Calcule o ângulo polarizante de Brewster $\theta_B$ no qual a potência refletida se anula, em graus. Arredonde para 2 casas decimais.`, fmt2(n1), fmt2(n2)),
 			ansStr,
-			fmt.Sprintf(`Brewster's condition $\tan\theta_B = n_2 / n_1 = %s / %s$ yields $\theta_B = \arctan(%s) = %s$ degrees.`, fmt2(n2), fmt2(n1), fmt2(n2/n1), ansStr),
+			fmt.Sprintf(`A condição de Brewster $\tan\theta_B = n_2 / n_1 = %s / %s$ fornece $\theta_B = \arctan(%s) = %s$ graus.`, fmt2(n2), fmt2(n1), fmt2(n2/n1), ansStr),
 			physicsMeta{
 				unit: "deg", dimension: "1",
-				signConvention: "polarizing angle measured from interface normal",
-				coordinates:    "plane of incidence for p-polarized wave",
-				modelValidity:  "non-magnetic lossless dielectrics (mu_r1 = mu_r2 = 1)",
-				limitingCase:   "theta_B = 45 degrees as n_2 -> n_1; theta_B + theta_t = 90 degrees",
+				signConvention: "ângulo polarizante medido a partir da normal à interface",
+				coordinates:    "plano de incidência para onda p-polarizada",
+				modelValidity:  "dielétricos sem perdas não magnéticos (mu_r1 = mu_r2 = 1)",
+				limitingCase:   "theta_B = 45 graus quando n_2 -> n_1; theta_B + theta_t = 90 graus",
 			},
 			map[string]string{"n1": fmt2(n1), "n2": fmt2(n2)},
 		)
@@ -228,15 +228,15 @@ func genConductorsSkin(kp int) generator.Problem {
 		deltaMm := (1.0 / math.Sqrt(math.Pi*(float64(fKhz)*1e3)*constMu0*(float64(sigMs)*1e6))) * 1000.0
 		ansStr := fmt2(deltaMm)
 		return makeProblem("wave_skin_depth", kp,
-			fmt.Sprintf(`A non-magnetic metal conductor ($\mu_r = 1$) of conductivity $\sigma = %d\text{ MS/m}$ carries a sinusoidal electromagnetic wave at frequency %d kHz. Using $\mu_0 = 4\pi \times 10^{-7}\text{ H/m}$, compute the good-conductor skin depth $\delta$ in millimeters (mm). Round to 2 decimal places.`, sigMs, fKhz),
+			fmt.Sprintf(`Um condutor metálico não magnético ($\mu_r = 1$) de condutividade $\sigma = %d\text{ MS/m}$ transporta uma onda eletromagnética senoidal na frequência de %d kHz. Usando $\mu_0 = 4\pi \times 10^{-7}\text{ H/m}$, calcule a profundidade pelicular de bom condutor $\delta$ em milímetros (mm). Arredonde para 2 casas decimais.`, sigMs, fKhz),
 			ansStr,
-			fmt.Sprintf(`The good-conductor skin depth is $\delta = 1/\sqrt{\pi f \mu_0 \sigma} = 1/\sqrt{\pi(%d \times 10^3)(4\pi \times 10^{-7})(%d \times 10^6)} = %s$ mm.`, fKhz, sigMs, ansStr),
+			fmt.Sprintf(`A profundidade pelicular de bom condutor é $\delta = 1/\sqrt{\pi f \mu_0 \sigma} = 1/\sqrt{\pi(%d \times 10^3)(4\pi \times 10^{-7})(%d \times 10^6)} = %s$ mm.`, fKhz, sigMs, ansStr),
 			physicsMeta{
 				unit: "mm", dimension: "L",
-				signConvention: "positive 1/e field penetration depth",
-				coordinates:    "depth z normal to flat conducting surface",
-				modelValidity:  "good-conductor limit sigma >> omega epsilon",
-				limitingCase:   "delta -> 0 as f -> infinity or sigma -> infinity (perfect conductor)",
+				signConvention: "profundidade de penetração positiva de 1/e do campo",
+				coordinates:    "profundidade z normal à superfície condutora plana",
+				modelValidity:  "limite de bom condutor sigma >> omega epsilon",
+				limitingCase:   "delta -> 0 quando f -> infinito ou sigma -> infinito (condutor perfeito)",
 			},
 			map[string]string{"sigma_MSm": strconv.Itoa(sigMs), "f_kHz": strconv.Itoa(fKhz)},
 		)
@@ -249,15 +249,15 @@ func genConductorsSkin(kp int) generator.Problem {
 		pct := 100.0 * math.Exp(-2.0*zMm/delta)
 		ansStr := fmt2(pct)
 		return makeProblem("wave_skin_atten", kp,
-			fmt.Sprintf(`An electromagnetic wave enters a flat metal shield whose skin depth at the operating frequency is $\delta = %s\text{ mm}$. Compute the percentage (0 to 100) of incident wave intensity surviving at depth $z = %s\text{ mm}$. Round to 2 decimal places.`, fmt1(delta), fmt1(zMm)),
+			fmt.Sprintf(`Uma onda eletromagnética entra em uma blindagem metálica plana cuja profundidade pelicular na frequência de operação é $\delta = %s\text{ mm}$. Calcule a porcentagem (0 a 100) da intensidade da onda incidente que sobrevive na profundidade $z = %s\text{ mm}$. Arredonde para 2 casas decimais.`, fmt1(delta), fmt1(zMm)),
 			ansStr,
-			fmt.Sprintf(`Because intensity scales as $E^2$, $I(z)/I_0 = e^{-2z/\delta} = e^{-2(%s)/(%s)}$, giving %s percent surviving.`, fmt1(zMm), fmt1(delta), ansStr),
+			fmt.Sprintf(`Como a intensidade escala com $E^2$, $I(z)/I_0 = e^{-2z/\delta} = e^{-2(%s)/(%s)}$, resultando em %s por cento sobrevivente.`, fmt1(zMm), fmt1(delta), ansStr),
 			physicsMeta{
 				unit: "%", dimension: "1",
-				signConvention: "attenuated intensity fraction in (0, 100] percent",
-				coordinates:    "penetration depth z >= 0 inside flat conductor",
-				modelValidity:  "exponential attenuation inside thick good conductor",
-				limitingCase:   "100% at z = 0; 13.53% at z = delta",
+				signConvention: "fração de intensidade atenuada em (0, 100] por cento",
+				coordinates:    "profundidade de penetração z >= 0 dentro do condutor plano",
+				modelValidity:  "atenuação exponencial dentro de bom condutor espesso",
+				limitingCase:   "100% em z = 0; 13,53% em z = delta",
 			},
 			map[string]string{"delta_mm": fmt1(delta), "z_mm": fmt1(zMm)},
 		)
@@ -269,15 +269,15 @@ func genConductorsSkin(kp int) generator.Problem {
 		vp := 2.0 * math.Pi * float64(fKhz) * delta
 		ansStr := fmt2(vp)
 		return makeProblem("wave_skin_vp", kp,
-			fmt.Sprintf(`Inside a good conductor at frequency %d kHz, the skin depth is $\delta = %s\text{ mm}$. Using the good-conductor relation $v_p = \omega\delta$, compute the wave phase velocity inside the conductor in m/s. Round to 2 decimal places.`, fKhz, fmt1(delta)),
+			fmt.Sprintf(`Dentro de um bom condutor na frequência de %d kHz, a profundidade pelicular é $\delta = %s\text{ mm}$. Usando a relação de bom condutor $v_p = \omega\delta$, calcule a velocidade de fase da onda dentro do condutor em m/s. Arredonde para 2 casas decimais.`, fKhz, fmt1(delta)),
 			ansStr,
-			fmt.Sprintf(`With $\omega = 2\pi f = 2\pi(%d \times 10^3)$ rad/s and $\delta = %s \times 10^{-3}$ m, phase velocity is $v_p = \omega\delta = %s$ m/s.`, fKhz, fmt1(delta), ansStr),
+			fmt.Sprintf(`Com $\omega = 2\pi f = 2\pi(%d \times 10^3)$ rad/s e $\delta = %s \times 10^{-3}$ m, a velocidade de fase é $v_p = \omega\delta = %s$ m/s.`, fKhz, fmt1(delta), ansStr),
 			physicsMeta{
 				unit: "m/s", dimension: "L T^-1",
-				signConvention: "positive phase speed into conductor interior",
-				coordinates:    "normal propagation axis inside good conductor",
-				modelValidity:  "good-conductor limit Re(k) = Im(k) = 1/delta",
-				limitingCase:   "v_p << c inside metals; v_p -> 0 as sigma -> infinity",
+				signConvention: "velocidade de fase positiva para o interior do condutor",
+				coordinates:    "eixo de propagação normal dentro do bom condutor",
+				modelValidity:  "limite de bom condutor Re(k) = Im(k) = 1/delta",
+				limitingCase:   "v_p << c dentro de metais; v_p -> 0 quando sigma -> infinito",
 			},
 			map[string]string{"f_kHz": strconv.Itoa(fKhz), "delta_mm": fmt1(delta)},
 		)
@@ -295,15 +295,15 @@ func genWaveguides(kp int) generator.Problem {
 		f10Ghz := 150.0 / (nIdx * aMm)
 		ansStr := fmt2(f10Ghz)
 		return makeProblem("wave_wg_te10", kp,
-			fmt.Sprintf(`A rectangular metallic waveguide of broad inner width $a = %s\text{ mm}$ is filled with a lossless dielectric of refractive index $n = %s$. Using $c = 3 \times 10^8\text{ m/s}$, compute the dominant $\text{TE}_{10}$ cutoff frequency $f_{10}$ in gigahertz (GHz). Round to 2 decimal places.`, fmt1(aMm), fmt2(nIdx)),
+			fmt.Sprintf(`Um guia de onda metálico retangular de largura interna maior $a = %s\text{ mm}$ é preenchido com um dielétrico sem perdas de índice de refração $n = %s$. Usando $c = 3 \times 10^8\text{ m/s}$, calcule a frequência de corte dominante $\text{TE}_{10}$ $f_{10}$ em gigahertz (GHz). Arredonde para 2 casas decimais.`, fmt1(aMm), fmt2(nIdx)),
 			ansStr,
-			fmt.Sprintf(`For the dominant $\text{TE}_{10}$ mode, $f_{10} = c / (2 n a) = (3 \times 10^8) / (2(%s)(%s \times 10^{-3})) = %s$ GHz.`, fmt2(nIdx), fmt1(aMm), ansStr),
+			fmt.Sprintf(`Para o modo dominante $\text{TE}_{10}$, $f_{10} = c / (2 n a) = (3 \times 10^8) / (2(%s)(%s \times 10^{-3})) = %s$ GHz.`, fmt2(nIdx), fmt1(aMm), ansStr),
 			physicsMeta{
 				unit: "GHz", dimension: "T^-1",
-				signConvention: "positive lowest propagating cutoff frequency",
-				coordinates:    "rectangular waveguide cross section a x b (a > b)",
-				modelValidity:  "ideal conducting walls filled with linear lossless dielectric",
-				limitingCase:   "waves below f_10 decay evanescently; reduces to c/(2a) in vacuum",
+				signConvention: "frequência de corte de propagação mais baixa positiva",
+				coordinates:    "seção transversal retangular do guia de onda a x b (a > b)",
+				modelValidity:  "paredes condutoras ideais preenchidas com dielétrico linear sem perdas",
+				limitingCase:   "ondas abaixo de f_10 decaem evanescentemente; reduz-se a c/(2a) no vácuo",
 			},
 			map[string]string{"a_mm": fmt1(aMm), "n": fmt2(nIdx)},
 		)
@@ -316,15 +316,15 @@ func genWaveguides(kp int) generator.Problem {
 		fMn := 150.0 * math.Hypot(float64(mMode)/float64(aMm), float64(nMode)/float64(bMm))
 		ansStr := fmt2(fMn)
 		return makeProblem("wave_wg_temn", kp,
-			fmt.Sprintf(`An air-filled rectangular waveguide has inner width $a = %d\text{ mm}$ and height $b = %d\text{ mm}$. Using $c = 3 \times 10^8\text{ m/s}$, compute the cutoff frequency of the $\text{TE}_{%d%d}$ mode in gigahertz (GHz). Round to 2 decimal places.`, aMm, bMm, mMode, nMode),
+			fmt.Sprintf(`Um guia de onda retangular preenchido com ar tem largura interna $a = %d\text{ mm}$ e altura $b = %d\text{ mm}$. Usando $c = 3 \times 10^8\text{ m/s}$, calcule a frequência de corte do modo $\text{TE}_{%d%d}$ em gigahertz (GHz). Arredonde para 2 casas decimais.`, aMm, bMm, mMode, nMode),
 			ansStr,
-			fmt.Sprintf(`Applying $f_{mn} = \frac{c}{2}\sqrt{(m/a)^2 + (n/b)^2}$ with $m = %d$, $n = %d$, $a = %d$ mm and $b = %d$ mm gives $f_{%d%d} = %s$ GHz.`, mMode, nMode, aMm, bMm, mMode, nMode, ansStr),
+			fmt.Sprintf(`Aplicando $f_{mn} = \frac{c}{2}\sqrt{(m/a)^2 + (n/b)^2}$ com $m = %d$, $n = %d$, $a = %d$ mm e $b = %d$ mm, obtém-se $f_{%d%d} = %s$ GHz.`, mMode, nMode, aMm, bMm, mMode, nMode, ansStr),
 			physicsMeta{
 				unit: "GHz", dimension: "T^-1",
-				signConvention: "positive modal cutoff frequency",
-				coordinates:    "rectangular cross section 0 <= x <= a, 0 <= y <= b",
-				modelValidity:  "air-filled ideal conducting rectangular waveguide",
-				limitingCase:   "reduces to c/(2a) when m = 1 and n = 0",
+				signConvention: "frequência de corte modal positiva",
+				coordinates:    "seção transversal retangular 0 <= x <= a, 0 <= y <= b",
+				modelValidity:  "guia de onda retangular condutor ideal preenchido com ar",
+				limitingCase:   "reduz-se a c/(2a) quando m = 1 e n = 0",
 			},
 			map[string]string{"a_mm": strconv.Itoa(aMm), "b_mm": strconv.Itoa(bMm), "m": strconv.Itoa(mMode), "n": strconv.Itoa(nMode)},
 		)
@@ -337,15 +337,15 @@ func genWaveguides(kp int) generator.Problem {
 		vg8 := 3.0 * math.Sqrt(1.0-(fc/freq)*(fc/freq))
 		ansStr := fmt2(vg8)
 		return makeProblem("wave_wg_vg", kp,
-			fmt.Sprintf(`A microwave signal at frequency %s GHz propagates in a vacuum-filled rectangular waveguide mode whose cutoff frequency is $f_c = %s\text{ GHz}$. Using $c = 3 \times 10^8\text{ m/s}$, compute its group velocity $v_g$ in units of $10^8\text{ m/s}$. Round to 2 decimal places.`, fmt1(freq), fmt1(fc)),
+			fmt.Sprintf(`Um sinal de micro-ondas na frequência %s GHz propaga-se em um modo de guia de onda retangular preenchido com vácuo cuja frequência de corte é $f_c = %s\text{ GHz}$. Usando $c = 3 \times 10^8\text{ m/s}$, calcule sua velocidade de grupo $v_g$ em unidades de $10^8\text{ m/s}$. Arredonde para 2 casas decimais.`, fmt1(freq), fmt1(fc)),
 			ansStr,
-			fmt.Sprintf(`Waveguide dispersion gives $v_g = c\sqrt{1 - (f_c/f)^2} = 3\sqrt{1 - (%s/%s)^2} = %s \times 10^8$ m/s.`, fmt1(fc), fmt1(freq), ansStr),
+			fmt.Sprintf(`A dispersão no guia de onda dá $v_g = c\sqrt{1 - (f_c/f)^2} = 3\sqrt{1 - (%s/%s)^2} = %s \times 10^8$ m/s.`, fmt1(fc), fmt1(freq), ansStr),
 			physicsMeta{
 				unit: "10^8 m/s", dimension: "L T^-1",
-				signConvention: "positive subluminal energy propagation speed along waveguide axis",
-				coordinates:    "axial propagation coordinate z",
-				modelValidity:  "propagating mode f > f_c in lossless vacuum waveguide",
-				limitingCase:   "v_g -> 0 as f -> f_c+; v_g -> c as f >> f_c",
+				signConvention: "velocidade de propagação de energia subluminal positiva ao longo do eixo do guia de onda",
+				coordinates:    "coordenada de propagação axial z",
+				modelValidity:  "modo propagante f > f_c em guia de onda de vácuo sem perdas",
+				limitingCase:   "v_g -> 0 quando f -> f_c+; v_g -> c quando f >> f_c",
 			},
 			map[string]string{"f_GHz": fmt1(freq), "fc_GHz": fmt1(fc)},
 		)
@@ -362,15 +362,15 @@ func genResonantCavities(kp int) generator.Problem {
 		f111 := 150.0 * math.Sqrt(1.0/float64(aMm*aMm)+1.0/float64(bMm*bMm)+1.0/float64(dMm*dMm))
 		ansStr := fmt2(f111)
 		return makeProblem("wave_cav_f111", kp,
-			fmt.Sprintf(`An evacuated rectangular conducting resonant cavity has interior dimensions $a = %d\text{ mm}$, $b = %d\text{ mm}$ and $d = %d\text{ mm}$. Using $c = 3 \times 10^8\text{ m/s}$, compute the resonant frequency $f_{111}$ of the $(1, 1, 1)$ mode in gigahertz (GHz). Round to 2 decimal places.`, aMm, bMm, dMm),
+			fmt.Sprintf(`Uma cavidade ressonante retangular condutora evacuada tem dimensões internas $a = %d\text{ mm}$, $b = %d\text{ mm}$ e $d = %d\text{ mm}$. Usando $c = 3 \times 10^8\text{ m/s}$, calcule a frequência de ressonância $f_{111}$ do modo $(1, 1, 1)$ em gigahertz (GHz). Arredonde para 2 casas decimais.`, aMm, bMm, dMm),
 			ansStr,
-			fmt.Sprintf(`Applying $f_{mnp} = \frac{c}{2}\sqrt{(m/a)^2 + (n/b)^2 + (p/d)^2}$ for $(1, 1, 1)$ gives $f_{111} = %s$ GHz.`, ansStr),
+			fmt.Sprintf(`Aplicando $f_{mnp} = \frac{c}{2}\sqrt{(m/a)^2 + (n/b)^2 + (p/d)^2}$ para $(1, 1, 1)$, obtém-se $f_{111} = %s$ GHz.`, ansStr),
 			physicsMeta{
 				unit: "GHz", dimension: "T^-1",
-				signConvention: "positive discrete standing-wave resonant frequency",
-				coordinates:    "3D rectangular box 0 <= x <= a, 0 <= y <= b, 0 <= z <= d",
-				modelValidity:  "ideal conducting walls enclosing vacuum",
-				limitingCase:   "reduces to cubic cavity f_111 = sqrt(3) c / (2a) when a = b = d",
+				signConvention: "frequência de ressonância de onda estacionária discreta positiva",
+				coordinates:    "caixa retangular 3D 0 <= x <= a, 0 <= y <= b, 0 <= z <= d",
+				modelValidity:  "paredes condutoras ideais envolvendo vácuo",
+				limitingCase:   "reduz-se a cavidade cúbica f_111 = sqrt(3) c / (2a) quando a = b = d",
 			},
 			map[string]string{"a_mm": strconv.Itoa(aMm), "b_mm": strconv.Itoa(bMm), "d_mm": strconv.Itoa(dMm)},
 		)
@@ -384,15 +384,15 @@ func genResonantCavities(kp int) generator.Problem {
 		pKw := 2.0 * math.Pi * fGhz * uMj * 1e3 / float64(qFac)
 		ansStr := fmt2(pKw)
 		return makeProblem("wave_cav_ploss", kp,
-			fmt.Sprintf(`A microwave resonant cavity operates at $f_0 = %s\text{ GHz}$ with quality factor $Q = %d$ while storing electromagnetic energy $U = %s\text{ mJ}$. Compute the average wall power dissipation $P_{\text{loss}}$ in kilowatts (kW). Round to 2 decimal places.`, fmt1(fGhz), qFac, fmt1(uMj)),
+			fmt.Sprintf(`Uma cavidade ressonante de micro-ondas opera em $f_0 = %s\text{ GHz}$ com fator de qualidade $Q = %d$ enquanto armazena energia eletromagnética $U = %s\text{ mJ}$. Calcule a dissipação média de potência nas paredes $P_{\text{loss}}$ em quilowatts (kW). Arredonde para 2 casas decimais.`, fmt1(fGhz), qFac, fmt1(uMj)),
 			ansStr,
-			fmt.Sprintf(`From $Q = \omega_0 U / P_{\text{loss}}$ with $\omega_0 = 2\pi f_0$, solving $P_{\text{loss}} = 2\pi f_0 U / Q$ yields %s kW.`, ansStr),
+			fmt.Sprintf(`De $Q = \omega_0 U / P_{\text{loss}}$ com $\omega_0 = 2\pi f_0$, resolvendo $P_{\text{loss}} = 2\pi f_0 U / Q$, obtém-se %s kW.`, ansStr),
 			physicsMeta{
 				unit: "kW", dimension: "M L^2 T^-3",
-				signConvention: "positive average ohmic wall power loss",
-				coordinates:    "single cavity resonant mode at frequency f_0",
-				modelValidity:  "high-Q resonant cavity (Q >> 1)",
-				limitingCase:   "P_loss -> 0 as Q -> infinity (ideal lossless walls)",
+				signConvention: "perda de potência ôhmica média positiva nas paredes",
+				coordinates:    "modo ressonante único da cavidade na frequência f_0",
+				modelValidity:  "cavidade ressonante de alto Q (Q >> 1)",
+				limitingCase:   "P_loss -> 0 quando Q -> infinito (paredes ideais sem perdas)",
 			},
 			map[string]string{"f0_GHz": fmt1(fGhz), "Q": strconv.Itoa(qFac), "U_mJ": fmt1(uMj)},
 		)
@@ -403,15 +403,15 @@ func genResonantCavities(kp int) generator.Problem {
 		dfKhz := 1000.0 * float64(fMhz) / float64(qFac)
 		ansStr := fmt2(dfKhz)
 		return makeProblem("wave_cav_bandwidth", kp,
-			fmt.Sprintf(`A resonant cavity tuned to $f_0 = %d\text{ MHz}$ has quality factor $Q = %d$. Compute its full-width at half-maximum (FWHM) resonance bandwidth $\Delta f$ in kilohertz (kHz). Round to 2 decimal places.`, fMhz, qFac),
+			fmt.Sprintf(`Uma cavidade ressonante sintonizada em $f_0 = %d\text{ MHz}$ tem fator de qualidade $Q = %d$. Calcule sua largura de banda de ressonância a meia potência (FWHM) $\Delta f$ em quilohertz (kHz). Arredonde para 2 casas decimais.`, fMhz, qFac),
 			ansStr,
-			fmt.Sprintf(`For a high-$Q$ resonance, $\Delta f = f_0 / Q = (%d \times 10^3\text{ kHz}) / %d = %s$ kHz.`, fMhz, qFac, ansStr),
+			fmt.Sprintf(`Para uma ressonância de alto $Q$, $\Delta f = f_0 / Q = (%d \times 10^3\text{ kHz}) / %d = %s$ kHz.`, fMhz, qFac, ansStr),
 			physicsMeta{
 				unit: "kHz", dimension: "T^-1",
-				signConvention: "positive FWHM spectral width",
-				coordinates:    "frequency-domain Lorentzian resonance peak",
-				modelValidity:  "high-Q cavity approximation Q >> 1",
-				limitingCase:   "bandwidth shrinks to zero as Q -> infinity",
+				signConvention: "largura espectral FWHM positiva",
+				coordinates:    "pico de ressonância lorentziano no domínio da frequência",
+				modelValidity:  "aproximação de cavidade de alto Q, Q >> 1",
+				limitingCase:   "a largura de banda tende a zero quando Q -> infinito",
 			},
 			map[string]string{"f0_MHz": strconv.Itoa(fMhz), "Q": strconv.Itoa(qFac)},
 		)
@@ -427,15 +427,15 @@ func genRetardedPotentials(kp int) generator.Problem {
 		trNs := float64(tNs) - float64(rM)*10.0/3.0
 		ansStr := fmt2(trNs)
 		return makeProblem("wave_ret_time", kp,
-			fmt.Sprintf(`An observer located %d m from a localized electromagnetic source records a field measurement at laboratory time $t = %d\text{ ns}$. Using $c = 3 \times 10^8\text{ m/s}$, compute the retarded time $t_r$ at the source in nanoseconds (ns). Round to 2 decimal places.`, rM, tNs),
+			fmt.Sprintf(`Um observador localizado a %d m de uma fonte eletromagnética localizada registra uma medição de campo no tempo de laboratório $t = %d\text{ ns}$. Usando $c = 3 \times 10^8\text{ m/s}$, calcule o tempo retardado $t_r$ na fonte em nanossegundos (ns). Arredonde para 2 casas decimais.`, rM, tNs),
 			ansStr,
-			fmt.Sprintf(`Causal light-travel delay is $r/c = %d / (3 \times 10^8) = %s$ ns, so $t_r = t - r/c = %d - %s = %s$ ns.`, rM, fmt2(float64(rM)*10.0/3.0), tNs, fmt2(float64(rM)*10.0/3.0), ansStr),
+			fmt.Sprintf(`O atraso causal de propagação da luz é $r/c = %d / (3 \times 10^8) = %s$ ns, então $t_r = t - r/c = %d - %s = %s$ ns.`, rM, fmt2(float64(rM)*10.0/3.0), tNs, fmt2(float64(rM)*10.0/3.0), ansStr),
 			physicsMeta{
 				unit: "ns", dimension: "T",
-				signConvention: "retarded time t_r = t - R/c strictly precedes observation time t",
-				coordinates:    "Euclidean separation R between source and observer in vacuum",
-				modelValidity:  "causal light-cone propagation in Lorenz gauge",
-				limitingCase:   "t_r -> t as R -> 0 (instantaneous static limit)",
+				signConvention: "o tempo retardado t_r = t - R/c precede estritamente o tempo de observação t",
+				coordinates:    "separação euclidiana R entre fonte e observador no vácuo",
+				modelValidity:  "propagação causal no cone de luz no calibre de Lorenz",
+				limitingCase:   "t_r -> t quando R -> 0 (limite estático instantâneo)",
 			},
 			map[string]string{"r_m": strconv.Itoa(rM), "t_ns": strconv.Itoa(tNs)},
 		)
@@ -450,15 +450,15 @@ func genRetardedPotentials(kp int) generator.Problem {
 		vVolt := 9.0 * float64(qRate) * trNs / float64(rM)
 		ansStr := fmt2(vVolt)
 		return makeProblem("wave_ret_scalar_v", kp,
-			fmt.Sprintf(`A compact source at the origin ramps its net charge linearly as $Q(t) = %d t\text{ nC}$ for $t \ge 0$ (with $t$ in nanoseconds). Using $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$ and $c = 3 \times 10^8\text{ m/s}$, compute the retarded scalar potential $V(r, t)$ at distance $r = %d\text{ m}$ and time $t = %d\text{ ns}$ in volts. Round to 2 decimal places.`, qRate, rM, tNs),
+			fmt.Sprintf(`Uma fonte compacta na origem aumenta linearmente sua carga líquida como $Q(t) = %d t\text{ nC}$ para $t \ge 0$ (com $t$ em nanossegundos). Usando $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$ e $c = 3 \times 10^8\text{ m/s}$, calcule o potencial escalar retardado $V(r, t)$ a uma distância $r = %d\text{ m}$ e tempo $t = %d\text{ ns}$ em volts. Arredonde para 2 casas decimais.`, qRate, rM, tNs),
 			ansStr,
-			fmt.Sprintf(`Retarded time is $t_r = %d - %d/(0.3) = %s$ ns, giving $Q(t_r) = %s$ nC and $V = k_e Q(t_r)/r = %s$ V.`, tNs, rM, fmt2(trNs), fmt2(float64(qRate)*trNs), ansStr),
+			fmt.Sprintf(`O tempo retardado é $t_r = %d - %d/(0.3) = %s$ ns, resultando em $Q(t_r) = %s$ nC e $V = k_e Q(t_r)/r = %s$ V.`, tNs, rM, fmt2(trNs), fmt2(float64(qRate)*trNs), ansStr),
 			physicsMeta{
 				unit: "V", dimension: "M L^2 T^-3 I^-1",
-				signConvention: "positive retarded scalar potential from positive source charge",
-				coordinates:    "radial distance r from compact source at origin",
-				modelValidity:  "Lorenz-gauge retarded scalar potential for compact source r >> d",
-				limitingCase:   "V = 0 for all t <= r/c before causal news arrives",
+				signConvention: "potencial escalar retardado positivo de uma carga fonte positiva",
+				coordinates:    "distância radial r de uma fonte compacta na origem",
+				modelValidity:  "potencial escalar retardado no calibre de Lorenz para fonte compacta r >> d",
+				limitingCase:   "V = 0 para todo t <= r/c antes de a informação causal chegar",
 			},
 			map[string]string{"qRate_nCns": strconv.Itoa(qRate), "r_m": strconv.Itoa(rM), "t_ns": strconv.Itoa(tNs)},
 		)
@@ -469,15 +469,15 @@ func genRetardedPotentials(kp int) generator.Problem {
 		dPhi := 2.0 * math.Pi * float64(freqMhz*rM) / 300.0
 		ansStr := fmt2(dPhi)
 		return makeProblem("wave_ret_phase", kp,
-			fmt.Sprintf(`A harmonic current source oscillates at frequency %d MHz in vacuum. Using $c = 3 \times 10^8\text{ m/s}$, compute the causal propagation phase lag $\Delta\phi = \omega r / c$ experienced by the retarded vector potential at distance $r = %d\text{ m}$ in radians. Round to 2 decimal places.`, freqMhz, rM),
+			fmt.Sprintf(`Uma fonte de corrente harmônica oscila na frequência de %d MHz no vácuo. Usando $c = 3 \times 10^8\text{ m/s}$, calcule o atraso de fase causal de propagação $\Delta\phi = \omega r / c$ sofrido pelo potencial vetorial retardado a uma distância $r = %d\text{ m}$ em radianos. Arredonde para 2 casas decimais.`, freqMhz, rM),
 			ansStr,
-			fmt.Sprintf(`With $\omega = 2\pi(%d \times 10^6)$ rad/s, the retardation phase lag is $\Delta\phi = \omega r / c = 2\pi(%d)(%d)/300 = %s$ rad.`, freqMhz, freqMhz, rM, ansStr),
+			fmt.Sprintf(`Com $\omega = 2\pi(%d \times 10^6)$ rad/s, o atraso de fase de retardo é $\Delta\phi = \omega r / c = 2\pi(%d)(%d)/300 = %s$ rad.`, freqMhz, freqMhz, rM, ansStr),
 			physicsMeta{
 				unit: "rad", dimension: "1",
-				signConvention: "positive phase delay kr = omega r / c",
-				coordinates:    "radial separation r in vacuum",
-				modelValidity:  "harmonic localized source in Lorenz gauge",
-				limitingCase:   "Delta phi << 1 defines the quasistatic near-field regime r << lambda",
+				signConvention: "atraso de fase positivo kr = omega r / c",
+				coordinates:    "separação radial r no vácuo",
+				modelValidity:  "fonte localizada harmônica no calibre de Lorenz",
+				limitingCase:   "Delta phi << 1 define o regime quase-estático de campo próximo r << lambda",
 			},
 			map[string]string{"f_MHz": strconv.Itoa(freqMhz), "r_m": strconv.Itoa(rM)},
 		)
@@ -502,15 +502,15 @@ func genDipoleRadiation(kp int) generator.Problem {
 		pMw := (constMu0 * math.Pow(float64(pPcm)*1e-12, 2) * math.Pow(wG*1e9, 4) / (12.0 * math.Pi * constC)) * 1e3
 		ansStr := fmt2(pMw)
 		return makeProblem("wave_dip_power", kp,
-			fmt.Sprintf(`An oscillating electric dipole in vacuum has dipole moment amplitude $p_0 = %d\text{ pC}\cdot\text{m}$ and angular frequency $\omega = %s \times 10^9\text{ rad/s}$. Using $\mu_0 = 4\pi \times 10^{-7}\text{ H/m}$ and $c = 3 \times 10^8\text{ m/s}$, compute its time-averaged radiated power $\langle P \rangle$ in milliwatts (mW). Round to 2 decimal places.`, pPcm, fmt1(wG)),
+			fmt.Sprintf(`Um dipolo elétrico oscilante no vácuo tem amplitude do momento de dipolo $p_0 = %d\text{ pC}\cdot\text{m}$ e frequência angular $\omega = %s \times 10^9\text{ rad/s}$. Usando $\mu_0 = 4\pi \times 10^{-7}\text{ H/m}$ e $c = 3 \times 10^8\text{ m/s}$, calcule sua potência radiada média no tempo $\langle P \rangle$ em miliwatts (mW). Arredonde para 2 casas decimais.`, pPcm, fmt1(wG)),
 			ansStr,
-			fmt.Sprintf(`Dipole radiation power is $\langle P \rangle = \mu_0 p_0^2 \omega^4 / (12\pi c) = %s$ mW.`, ansStr),
+			fmt.Sprintf(`A potência de radiação do dipolo é $\langle P \rangle = \mu_0 p_0^2 \omega^4 / (12\pi c) = %s$ mW.`, ansStr),
 			physicsMeta{
 				unit: "mW", dimension: "M L^2 T^-3",
-				signConvention: "positive time-averaged total power radiated across a distant sphere",
-				coordinates:    "far radiation zone integrated over all solid angles",
-				modelValidity:  "ideal oscillating electric dipole d << lambda in vacuum",
-				limitingCase:   "scales as omega^4 (Rayleigh scattering law); vanishes in static limit omega -> 0",
+				signConvention: "potência total média no tempo positiva radiada através de uma esfera distante",
+				coordinates:    "zona de radiação distante integrada sobre todos os ângulos sólidos",
+				modelValidity:  "dipolo elétrico oscilante ideal d << lambda no vácuo",
+				limitingCase:   "escala como omega^4 (lei de espalhamento de Rayleigh); anula-se no limite estático omega -> 0",
 			},
 			map[string]string{"p0_pCm": strconv.Itoa(pPcm), "omega_1e9": fmt1(wG)},
 		)
@@ -527,15 +527,15 @@ func genDipoleRadiation(kp int) generator.Problem {
 		pAvg := 0.5 * i0 * i0 * rRad
 		ansStr := fmt2(pAvg)
 		return makeProblem("wave_dip_antenna", kp,
-			fmt.Sprintf(`A short Hertzian dipole antenna of length %d cm carries uniform peak current $I_0 = %s\text{ A}$ at wavelength $\lambda = %s\text{ m}$. Using $R_{\text{rad}} = 80\pi^2(d/\lambda)^2\,\Omega$, compute its time-averaged radiated power in watts. Round to 2 decimal places.`, dCm, fmt1(i0), fmt1(lam)),
+			fmt.Sprintf(`Uma antena dipolo hertziano curta de comprimento %d cm transporta corrente de pico uniforme $I_0 = %s\text{ A}$ no comprimento de onda $\lambda = %s\text{ m}$. Usando $R_{\text{rad}} = 80\pi^2(d/\lambda)^2\,\Omega$, calcule sua potência radiada média no tempo em watts. Arredonde para 2 casas decimais.`, dCm, fmt1(i0), fmt1(lam)),
 			ansStr,
-			fmt.Sprintf(`With $d/\lambda = %s$, radiation resistance is $R_{\text{rad}} = 80\pi^2(d/\lambda)^2 = %s$ $\Omega$, so $\langle P \rangle = \frac{1}{2} I_0^2 R_{\text{rad}} = %s$ W.`, fmt2(ratio), fmt2(rRad), ansStr),
+			fmt.Sprintf(`Com $d/\lambda = %s$, a resistência de radiação é $R_{\text{rad}} = 80\pi^2(d/\lambda)^2 = %s$ $\Omega$, então $\langle P \rangle = \frac{1}{2} I_0^2 R_{\text{rad}} = %s$ W.`, fmt2(ratio), fmt2(rRad), ansStr),
 			physicsMeta{
 				unit: "W", dimension: "M L^2 T^-3",
-				signConvention: "positive average radiated power",
-				coordinates:    "short center-fed dipole antenna of length d << lambda",
-				modelValidity:  "uniform-current Hertzian dipole approximation d << lambda",
-				limitingCase:   "R_rad -> 0 quadratically as d/lambda -> 0",
+				signConvention: "potência média radiada positiva",
+				coordinates:    "antena dipolo curta alimentada no centro de comprimento d << lambda",
+				modelValidity:  "aproximação de dipolo hertziano de corrente uniforme d << lambda",
+				limitingCase:   "R_rad -> 0 quadraticamente quando d/lambda -> 0",
 			},
 			map[string]string{"d_cm": strconv.Itoa(dCm), "I0_A": fmt1(i0), "lambda_m": fmt1(lam)},
 		)
@@ -549,15 +549,15 @@ func genDipoleRadiation(kp int) generator.Problem {
 		pMw := (constMu0 * math.Pow(float64(qNc)*1e-9, 2) * math.Pow(float64(a15)*1e15, 2) / (6.0 * math.Pi * constC)) * 1e3
 		ansStr := fmt2(pMw)
 		return makeProblem("wave_dip_larmor", kp,
-			fmt.Sprintf(`A non-relativistic charged particle carrying $q = %d\text{ nC}$ undergoes instantaneous acceleration $a = %d \times 10^{15}\text{ m/s}^2$ in vacuum. Using $\mu_0 = 4\pi \times 10^{-7}\text{ H/m}$ and $c = 3 \times 10^8\text{ m/s}$, compute the instantaneous Larmor radiated power in milliwatts (mW). Round to 2 decimal places.`, qNc, a15),
+			fmt.Sprintf(`Uma partícula carregada não relativística com $q = %d\text{ nC}$ sofre aceleração instantânea $a = %d \times 10^{15}\text{ m/s}^2$ no vácuo. Usando $\mu_0 = 4\pi \times 10^{-7}\text{ H/m}$ e $c = 3 \times 10^8\text{ m/s}$, calcule a potência radiada instantânea de Larmor em miliwatts (mW). Arredonde para 2 casas decimais.`, qNc, a15),
 			ansStr,
-			fmt.Sprintf(`Larmor's formula gives $P = \mu_0 q^2 a^2 / (6\pi c) = %s$ mW.`, ansStr),
+			fmt.Sprintf(`A fórmula de Larmor dá $P = \mu_0 q^2 a^2 / (6\pi c) = %s$ mW.`, ansStr),
 			physicsMeta{
 				unit: "mW", dimension: "M L^2 T^-3",
-				signConvention: "positive total instantaneous radiated power",
-				coordinates:    "non-relativistic accelerating point charge in vacuum",
-				modelValidity:  "non-relativistic Larmor limit v << c",
-				limitingCase:   "P = 0 for uniform velocity (a = 0); relativistic speeds require Lienard correction",
+				signConvention: "potência total instantânea radiada positiva",
+				coordinates:    "carga pontual acelerada não relativística no vácuo",
+				modelValidity:  "limite de Larmor não relativístico v << c",
+				limitingCase:   "P = 0 para velocidade uniforme (a = 0); velocidades relativísticas exigem correção de Lienard",
 			},
 			map[string]string{"q_nC": strconv.Itoa(qNc), "a_1e15": strconv.Itoa(a15)},
 		)
@@ -573,15 +573,15 @@ func genFieldTensor(kp int) generator.Problem {
 		f02MtVal := (ey / constC) * 1e3
 		ansStr := fmt2(f02MtVal)
 		return makeProblem("wave_tensor_f02", kp,
-			fmt.Sprintf(`A parallel-plate gap of width %d mm held at %d kV establishes a uniform electric field along $+\hat{\mathbf{y}}$ in vacuum. Using metric signature $(-, +, +, +)$ with $F^{02} = E_y / c$ and $c = 3 \times 10^8\text{ m/s}$, compute the Faraday tensor component $F^{02}$ in milliteslas (mT). Round to 2 decimal places.`, dMm, vKv),
+			fmt.Sprintf(`Uma separação de placas paralelas de largura %d mm mantida a %d kV estabelece um campo elétrico uniforme ao longo de $+\hat{\mathbf{y}}$ no vácuo. Usando a assinatura métrica $(-, +, +, +)$ com $F^{02} = E_y / c$ e $c = 3 \times 10^8\text{ m/s}$, calcule a componente do tensor de Faraday $F^{02}$ em militeslas (mT). Arredonde para 2 casas decimais.`, dMm, vKv),
 			ansStr,
-			fmt.Sprintf(`The electric field is $E_y = V/d = (%d \times 10^3)/(%d \times 10^{-3})$ V/m, so $F^{02} = E_y / c = %s$ mT.`, vKv, dMm, ansStr),
+			fmt.Sprintf(`O campo elétrico é $E_y = V/d = (%d \times 10^3)/(%d \times 10^{-3})$ V/m, então $F^{02} = E_y / c = %s$ mT.`, vKv, dMm, ansStr),
 			physicsMeta{
 				unit: "mT", dimension: "M T^-2 I^-1",
-				signConvention: "signature (-,+,+,+) gives F^{0i} = +E_i / c and F^{mu nu} = -F^{nu mu}",
-				coordinates:    "Minkowski spacetime (ct, x, y, z)",
-				modelValidity:  "special relativistic Faraday tensor in flat spacetime",
-				limitingCase:   "F^{02} -> 0 when E_y -> 0; F^{20} = -F^{02}",
+				signConvention: "a assinatura (-,+,+,+) dá F^{0i} = +E_i / c e F^{mu nu} = -F^{nu mu}",
+				coordinates:    "espaço-tempo de Minkowski (ct, x, y, z)",
+				modelValidity:  "tensor de Faraday relativístico especial no espaço-tempo plano",
+				limitingCase:   "F^{02} -> 0 quando E_y -> 0; F^{20} = -F^{02}",
 			},
 			map[string]string{"d_mm": strconv.Itoa(dMm), "V_kV": strconv.Itoa(vKv)},
 		)
@@ -596,15 +596,15 @@ func genFieldTensor(kp int) generator.Problem {
 		eyPrime := gamma * (float64(eyKv) - 0.3*beta*float64(bzUt))
 		ansStr := fmt2(eyPrime)
 		return makeProblem("wave_tensor_boost_e", kp,
-			fmt.Sprintf(`In frame $S$, a uniform field has $E_y = %d\text{ kV/m}$ and $B_z = %d\,\mu\text{T}$. Inertial frame $S'$ moves along $+x$ at speed $v = %s c$ ($c = 3 \times 10^8\text{ m/s}$). Compute the transformed electric field component $E_y'$ in frame $S'$ in kV/m. Round to 2 decimal places.`, eyKv, bzUt, fmt2(beta)),
+			fmt.Sprintf(`No referencial $S$, um campo uniforme tem $E_y = %d\text{ kV/m}$ e $B_z = %d\,\mu\text{T}$. O referencial inercial $S'$ se move ao longo de $+x$ com velocidade $v = %s c$ ($c = 3 \times 10^8\text{ m/s}$). Calcule a componente transformada do campo elétrico $E_y'$ no referencial $S'$ em kV/m. Arredonde para 2 casas decimais.`, eyKv, bzUt, fmt2(beta)),
 			ansStr,
-			fmt.Sprintf(`With $\gamma = 1/\sqrt{1 - %s^2} = %s$ and $v B_z = %s$ kV/m, the Lorentz field transformation gives $E_y' = \gamma(E_y - v B_z) = %s$ kV/m.`, fmt2(beta), fmt2(gamma), fmt2(0.3*beta*float64(bzUt)), ansStr),
+			fmt.Sprintf(`Com $\gamma = 1/\sqrt{1 - %s^2} = %s$ e $v B_z = %s$ kV/m, a transformação de Lorentz do campo dá $E_y' = \gamma(E_y - v B_z) = %s$ kV/m.`, fmt2(beta), fmt2(gamma), fmt2(0.3*beta*float64(bzUt)), ansStr),
 			physicsMeta{
 				unit: "kV/m", dimension: "M L T^-3 I^-1",
-				signConvention: "frame S' boosted along +x gives E_y' = gamma(E_y - v B_z)",
-				coordinates:    "standard Lorentz boost along +x axis",
-				modelValidity:  "special relativity in inertial frames (|beta| < 1)",
-				limitingCase:   "reduces to motional field E_y - v B_z for beta << 1",
+				signConvention: "o referencial S' impulsionado ao longo de +x dá E_y' = gamma(E_y - v B_z)",
+				coordinates:    "impulso de Lorentz padrão ao longo do eixo +x",
+				modelValidity:  "relatividade especial em referenciais inerciais (|beta| < 1)",
+				limitingCase:   "reduz-se ao campo de movimento E_y - v B_z para beta << 1",
 			},
 			map[string]string{"Ey_kVm": strconv.Itoa(eyKv), "Bz_uT": strconv.Itoa(bzUt), "beta": fmt2(beta)},
 		)
@@ -619,15 +619,15 @@ func genFieldTensor(kp int) generator.Problem {
 		ePrimeMag := math.Hypot(float64(exKv), gamma*float64(eyKv))
 		ansStr := fmt2(ePrimeMag)
 		return makeProblem("wave_tensor_longitudinal", kp,
-			fmt.Sprintf(`In frame $S$, a purely electric field ($\mathbf{B} = \mathbf{0}$) has components $E_x = %d\text{ kV/m}$ and $E_y = %d\text{ kV/m}$. Frame $S'$ moves along $+x$ at speed $v = %s c$. Using $E_x' = E_x$ and $E_y' = \gamma E_y$, compute the total electric field magnitude $|\mathbf{E}'|$ measured in $S'$ in kV/m. Round to 2 decimal places.`, exKv, eyKv, fmt2(beta)),
+			fmt.Sprintf(`No referencial $S$, um campo puramente elétrico ($\mathbf{B} = \mathbf{0}$) tem componentes $E_x = %d\text{ kV/m}$ e $E_y = %d\text{ kV/m}$. O referencial $S'$ se move ao longo de $+x$ com velocidade $v = %s c$. Usando $E_x' = E_x$ e $E_y' = \gamma E_y$, calcule o módulo total do campo elétrico $|\mathbf{E}'|$ medido em $S'$ em kV/m. Arredonde para 2 casas decimais.`, exKv, eyKv, fmt2(beta)),
 			ansStr,
-			fmt.Sprintf(`Longitudinal $E_x' = %d$ kV/m is invariant while transverse $E_y' = \gamma E_y = %s$ kV/m ($\gamma = %s$). Thus $|\mathbf{E}'| = \sqrt{(E_x')^2 + (E_y')^2} = %s$ kV/m.`, exKv, fmt2(gamma*float64(eyKv)), fmt2(gamma), ansStr),
+			fmt.Sprintf(`O campo longitudinal $E_x' = %d$ kV/m é invariante enquanto o transversal $E_y' = \gamma E_y = %s$ kV/m ($\gamma = %s$). Assim, $|\mathbf{E}'| = \sqrt{(E_x')^2 + (E_y')^2} = %s$ kV/m.`, exKv, fmt2(gamma*float64(eyKv)), fmt2(gamma), ansStr),
 			physicsMeta{
 				unit: "kV/m", dimension: "M L T^-3 I^-1",
-				signConvention: "positive magnitude with E_parallel invariant and E_perp scaled by gamma",
-				coordinates:    "boost along x-axis from pure-electric rest frame",
-				modelValidity:  "special relativistic Lorentz boost with B = 0 in frame S",
-				limitingCase:   "|E'| -> |E| as beta -> 0; longitudinal component never acquires gamma",
+				signConvention: "módulo positivo com E_paralelo invariante e E_perp escalado por gamma",
+				coordinates:    "impulso ao longo do eixo x a partir do referencial de repouso puramente elétrico",
+				modelValidity:  "impulso de Lorentz relativístico especial com B = 0 no referencial S",
+				limitingCase:   "|E'| -> |E| quando beta -> 0; a componente longitudinal nunca adquire gamma",
 			},
 			map[string]string{"Ex_kVm": strconv.Itoa(exKv), "Ey_kVm": strconv.Itoa(eyKv), "beta": fmt2(beta)},
 		)
@@ -646,15 +646,15 @@ func genCovariantMaxwell(kp int) generator.Problem {
 		inv1 := bT*bT - ecT*ecT
 		ansStr := fmt2(inv1)
 		return makeProblem("wave_cov_inv1", kp,
-			fmt.Sprintf(`In an inertial frame, uniform fields have magnitudes $E = %d\text{ MV/m}$ and $B = %s\text{ T}$. Using $c = 3 \times 10^8\text{ m/s}$, compute the first Lorentz field invariant $B^2 - E^2 / c^2$ in $\text{T}^2$. Round to 2 decimal places.`, eMvm, fmt1(bT)),
+			fmt.Sprintf(`Em um referencial inercial, campos uniformes têm módulos $E = %d\text{ MV/m}$ e $B = %s\text{ T}$. Usando $c = 3 \times 10^8\text{ m/s}$, calcule o primeiro invariante de Lorentz dos campos $B^2 - E^2 / c^2$ em $\text{T}^2$. Arredonde para 2 casas decimais.`, eMvm, fmt1(bT)),
 			ansStr,
-			fmt.Sprintf(`Converting $E/c = (%d \times 10^6)/(3 \times 10^8) = %s$ T gives $B^2 - E^2/c^2 = (%s)^2 - (%s)^2 = %s$ $\text{T}^2$.`, eMvm, fmt2(ecT), fmt1(bT), fmt2(ecT), ansStr),
+			fmt.Sprintf(`Convertendo $E/c = (%d \times 10^6)/(3 \times 10^8) = %s$ T, obtém-se $B^2 - E^2/c^2 = (%s)^2 - (%s)^2 = %s$ $\text{T}^2$.`, eMvm, fmt2(ecT), fmt1(bT), fmt2(ecT), ansStr),
 			physicsMeta{
 				unit: "T^2", dimension: "M^2 T^-4 I^-2",
-				signConvention: "positive invariant denotes magnetic-dominated field; negative denotes electric-dominated",
-				coordinates:    "Lorentz scalar (1/2) F_{mu nu} F^{mu nu}",
-				modelValidity:  "exact special relativistic invariant across all inertial frames",
-				limitingCase:   "vanishes identically for a vacuum plane electromagnetic wave (E = c B)",
+				signConvention: "invariante positivo indica campo dominado pelo magnético; negativo indica dominado pelo elétrico",
+				coordinates:    "escalar de Lorentz (1/2) F_{mu nu} F^{mu nu}",
+				modelValidity:  "invariante relativístico especial exato em todos os referenciais inerciais",
+				limitingCase:   "anula-se identicamente para uma onda eletromagnética plana no vácuo (E = c B)",
 			},
 			map[string]string{"E_MVm": strconv.Itoa(eMvm), "B_T": fmt1(bT)},
 		)
@@ -669,15 +669,15 @@ func genCovariantMaxwell(kp int) generator.Problem {
 		inv2 := float64(ex)*bx + float64(ey)*by
 		ansStr := fmt2(inv2)
 		return makeProblem("wave_cov_inv2", kp,
-			fmt.Sprintf(`In an inertial frame, the electromagnetic fields are $\mathbf{E} = \bigl((%d)\hat{\mathbf{x}} + (%d)\hat{\mathbf{y}}\bigr)\text{ kV/m}$ and $\mathbf{B} = \bigl((%s)\hat{\mathbf{x}} + (%s)\hat{\mathbf{y}}\bigr)\text{ T}$. Compute the Lorentz pseudoscalar invariant $\mathbf{E}\cdot\mathbf{B}$ in $\text{kV}\cdot\text{T/m}$. Round to 2 decimal places.`, ex, ey, fmt1(bx), fmt1(by)),
+			fmt.Sprintf(`Em um referencial inercial, os campos eletromagnéticos são $\mathbf{E} = \bigl((%d)\hat{\mathbf{x}} + (%d)\hat{\mathbf{y}}\bigr)\text{ kV/m}$ e $\mathbf{B} = \bigl((%s)\hat{\mathbf{x}} + (%s)\hat{\mathbf{y}}\bigr)\text{ T}$. Calcule o invariante pseudoscalar de Lorentz $\mathbf{E}\cdot\mathbf{B}$ em $\text{kV}\cdot\text{T/m}$. Arredonde para 2 casas decimais.`, ex, ey, fmt1(bx), fmt1(by)),
 			ansStr,
-			fmt.Sprintf(`Evaluating the dot product gives $\mathbf{E}\cdot\mathbf{B} = (%d)(%s) + (%d)(%s) = %s$ $\text{kV}\cdot\text{T/m}$, identical in all boosted frames.`, ex, fmt1(bx), ey, fmt1(by), ansStr),
+			fmt.Sprintf(`Calculando o produto escalar, obtém-se $\mathbf{E}\cdot\mathbf{B} = (%d)(%s) + (%d)(%s) = %s$ $\text{kV}\cdot\text{T/m}$, idêntico em todos os referenciais impulsionados.`, ex, fmt1(bx), ey, fmt1(by), ansStr),
 			physicsMeta{
 				unit: "kV T/m", dimension: "M^2 L T^-5 I^-2",
-				signConvention: "signed pseudoscalar invariant unchanged under proper Lorentz boosts",
-				coordinates:    "Cartesian field components at a spacetime point",
-				modelValidity:  "exact relativistic pseudoscalar invariant from dual tensor contraction",
-				limitingCase:   "E dot B = 0 is a necessary condition to boost away either E or B",
+				signConvention: "invariante pseudoscalar com sinal inalterado sob impulsos de Lorentz próprios",
+				coordinates:    "componentes cartesianas do campo em um ponto do espaço-tempo",
+				modelValidity:  "invariante pseudoscalar relativístico exato da contração com o tensor dual",
+				limitingCase:   "E dot B = 0 é condição necessária para impulsionar e anular E ou B",
 			},
 			map[string]string{"Ex_kVm": strconv.Itoa(ex), "Ey_kVm": strconv.Itoa(ey), "Bx_T": fmt1(bx), "By_T": fmt1(by)},
 		)
@@ -696,15 +696,15 @@ func genCovariantMaxwell(kp int) generator.Problem {
 		rhoPrime := gamma * (float64(rhoUc) - (beta*float64(jxKa)*1e3/constC)*1e6)
 		ansStr := fmt2(rhoPrime)
 		return makeProblem("wave_cov_four_current", kp,
-			fmt.Sprintf(`A steady beam in frame $S$ carries charge density $\rho = %d\,\mu\text{C/m}^3$ and current density $J_x = %d\text{ kA/m}^2$ along $+x$. Frame $S'$ moves along $+x$ at speed $v = %s c$ ($c = 3 \times 10^8\text{ m/s}$). Compute the transformed charge density $\rho'$ measured in $S'$ in $\mu\text{C/m}^3$. Round to 2 decimal places.`, rhoUc, jxKa, fmt2(beta)),
+			fmt.Sprintf(`Um feixe estacionário no referencial $S$ carrega densidade de carga $\rho = %d\,\mu\text{C/m}^3$ e densidade de corrente $J_x = %d\text{ kA/m}^2$ ao longo de $+x$. O referencial $S'$ se move ao longo de $+x$ com velocidade $v = %s c$ ($c = 3 \times 10^8\text{ m/s}$). Calcule a densidade de carga transformada $\rho'$ medida em $S'$ em $\mu\text{C/m}^3$. Arredonde para 2 casas decimais.`, rhoUc, jxKa, fmt2(beta)),
 			ansStr,
-			fmt.Sprintf(`Transforming the four-current $J^\mu = (c\rho, \mathbf{J})$ with $\gamma = %s$ yields $\rho' = \gamma(\rho - v J_x / c^2) = %s$ $\mu\text{C/m}^3$.`, fmt2(gamma), ansStr),
+			fmt.Sprintf(`Transformando a quadricorrente $J^\mu = (c\rho, \mathbf{J})$ com $\gamma = %s$ obtém-se $\rho' = \gamma(\rho - v J_x / c^2) = %s$ $\mu\text{C/m}^3$.`, fmt2(gamma), ansStr),
 			physicsMeta{
 				unit: "uC/m^3", dimension: "I T L^-3",
-				signConvention: "signed charge density in boosted inertial frame S'",
-				coordinates:    "Lorentz boost along +x axis of four-current J^mu",
-				modelValidity:  "exact special relativistic transformation of four-current",
-				limitingCase:   "neutral wire (rho = 0, J_x != 0) acquires nonzero rho' = -gamma v J_x / c^2",
+				signConvention: "densidade de carga com sinal no referencial inercial impulsionado S'",
+				coordinates:    "impulso de Lorentz ao longo do eixo +x da quadricorrente J^mu",
+				modelValidity:  "transformação relativística especial exata da quadricorrente",
+				limitingCase:   "fio neutro (rho = 0, J_x != 0) adquire rho' = -gamma v J_x / c^2 não nulo",
 			},
 			map[string]string{"rho_uCm3": strconv.Itoa(rhoUc), "Jx_kAm2": strconv.Itoa(jxKa), "beta": fmt2(beta)},
 		)

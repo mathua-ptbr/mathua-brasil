@@ -17,9 +17,9 @@ func genHookeKP1(cid string, kp int) generator.Problem {
 	dlUm := limit(1, 500)
 	sigma := float64(eGPa) * float64(dlUm) / float64(lMm)
 	ans := fmt2(sigma)
-	q := fmt.Sprintf("A steel rod with Young's modulus %d GPa and original length %d mm stretches by %d micrometers under axial load. Compute the axial stress in MPa.", eGPa, lMm, dlUm)
-	ex := fmt.Sprintf("Axial strain is $\\varepsilon = \\Delta L/L = (%d\\times 10^{-6})/(%d\\times 10^{-3})$, so $\\sigma = E\\varepsilon = %s$ MPa.", dlUm, lMm, ans)
-	return mkProblem(cid, "elas_hooke_uniaxial_stress", kp, q, ans, ex, meta("MPa", "M L^-1 T^-2", "tensile stress positive", "one-dimensional axial rod coordinate", "small-strain isotropic linear elasticity in uniaxial tension", "delta L = 0 gives zero stress"), map[string]string{
+	q := fmt.Sprintf("Uma barra de aço com módulo de Young de %d GPa e comprimento original de %d mm alonga-se em %d micrômetros sob carga axial. Calcule a tensão axial em MPa.", eGPa, lMm, dlUm)
+	ex := fmt.Sprintf("A deformação axial é $\\varepsilon = \\Delta L/L = (%d\\times 10^{-6})/(%d\\times 10^{-3})$, então $\\sigma = E\\varepsilon = %s$ MPa.", dlUm, lMm, ans)
+	return mkProblem(cid, "elas_hooke_uniaxial_stress", kp, q, ans, ex, meta("MPa", "M L^-1 T^-2", "tensão de tração positiva", "coordenada unidimensional da barra axial", "elasticidade linear isotrópica de pequenas deformações em tração uniaxial", "delta L = 0 dá tensão nula"), map[string]string{
 		"E_GPa": strconv.Itoa(eGPa),
 		"L_mm":  strconv.Itoa(lMm),
 		"dL_um": strconv.Itoa(dlUm),
@@ -36,9 +36,9 @@ func genHookeKP2(cid string, kp int) generator.Problem {
 	GMPa := float64(eGPa) * 1000.0 / (2.0 * (1.0 + nu))
 	tau := GMPa * gamma
 	ans := fmt3(tau)
-	q := fmt.Sprintf("An isotropic elastic solid has Young's modulus %d GPa and Poisson's ratio %s. It carries a shear strain of %s. Compute the shear stress in MPa.", eGPa, fmt2(nu), fmt3(gamma))
-	ex := fmt.Sprintf("The shear modulus is $G = E/[2(1+\\nu)] = %s$ MPa, so $\\tau = G\\gamma = %s$ MPa.", fmt2(GMPa), ans)
-	return mkProblem(cid, "elas_hooke_shear_stress", kp, q, ans, ex, meta("MPa", "M L^-1 T^-2", "signed shear stress", "isotropic material point", "small-strain isotropic linear elasticity", "gamma = 0 gives zero shear stress"), map[string]string{
+	q := fmt.Sprintf("Um sólido elástico isotrópico tem módulo de Young de %d GPa e coeficiente de Poisson de %s. Ele suporta uma deformação de cisalhamento de %s. Calcule a tensão de cisalhamento em MPa.", eGPa, fmt2(nu), fmt3(gamma))
+	ex := fmt.Sprintf("O módulo de cisalhamento é $G = E/[2(1+\\nu)] = %s$ MPa, então $\\tau = G\\gamma = %s$ MPa.", fmt2(GMPa), ans)
+	return mkProblem(cid, "elas_hooke_shear_stress", kp, q, ans, ex, meta("MPa", "M L^-1 T^-2", "tensão de cisalhamento com sinal", "ponto material isotrópico", "elasticidade linear isotrópica de pequenas deformações", "gama = 0 dá tensão de cisalhamento nula"), map[string]string{
 		"E_GPa":        strconv.Itoa(eGPa),
 		"nu":           fmt2(nu),
 		"shear_strain": fmt3(gamma),
@@ -52,9 +52,9 @@ func genHookeKP3(cid string, kp int) generator.Problem {
 	kGPa := limit(50, 300)
 	dv := float64(v0L) * float64(pMPa) / float64(kGPa)
 	ans := fmt3(dv)
-	q := fmt.Sprintf("A liquid volume of %d L is compressed by an excess pressure of %d MPa. Its bulk modulus is %d GPa. Compute the magnitude of the volume decrease in mL.", v0L, pMPa, kGPa)
-	ex := fmt.Sprintf("The volumetric strain magnitude is $\\Delta V/V = p/K$, so $\\Delta V = %d \\times (%d\\times 10^6)/(%d\\times 10^9) = %s$ mL.", v0L, pMPa, kGPa, ans)
-	return mkProblem(cid, "elas_hooke_bulk_compression", kp, q, ans, ex, meta("mL", "L³", "compression magnitude positive", "hydrostatic compression of a bulk volume", "linear elastic bulk response at small volumetric strain", "p = 0 gives zero volume change"), map[string]string{
+	q := fmt.Sprintf("Um volume de líquido de %d L é comprimido por uma pressão em excesso de %d MPa. Seu módulo de compressibilidade é %d GPa. Calcule o módulo da diminuição de volume em mL.", v0L, pMPa, kGPa)
+	ex := fmt.Sprintf("O módulo da deformação volumétrica é $\\Delta V/V = p/K$, então $\\Delta V = %d \\times (%d\\times 10^6)/(%d\\times 10^9) = %s$ mL.", v0L, pMPa, kGPa, ans)
+	return mkProblem(cid, "elas_hooke_bulk_compression", kp, q, ans, ex, meta("mL", "L³", "módulo da compressão positivo", "compressão hidrostática de um volume", "resposta volumétrica elástica linear em pequena deformação volumétrica", "p = 0 dá variação de volume nula"), map[string]string{
 		"V0_L":  strconv.Itoa(v0L),
 		"p_MPa": strconv.Itoa(pMPa),
 		"K_GPa": strconv.Itoa(kGPa),
@@ -70,9 +70,9 @@ func genLameKP1(cid string, kp int) generator.Problem {
 	nu := float64(nuHund) / 100.0
 	lambda := float64(eGPa) * nu / ((1.0 + nu) * (1.0 - 2.0*nu))
 	ans := fmt3(lambda)
-	q := fmt.Sprintf("An isotropic linear elastic material has Young's modulus %d GPa and Poisson's ratio %s. Compute the first Lame parameter $\\lambda$ in GPa.", eGPa, fmt2(nu))
-	ex := fmt.Sprintf("Using $\\lambda = E\\nu/[(1+\\nu)(1-2\\nu)]$ gives $\\lambda = %s$ GPa.", ans)
-	return mkProblem(cid, "elas_lame_lambda", kp, q, ans, ex, meta("GPa", "M L^-1 T^-2", "positive for nu between 0 and 0.5", "isotropic material point", "isotropic linear elasticity with -1 < nu < 0.5", "nu -> 0 gives lambda -> 0"), map[string]string{
+	q := fmt.Sprintf("Um material elástico linear isotrópico tem módulo de Young de %d GPa e coeficiente de Poisson de %s. Calcule o primeiro parâmetro de Lamé $\\lambda$ em GPa.", eGPa, fmt2(nu))
+	ex := fmt.Sprintf("Usando $\\lambda = E\\nu/[(1+\\nu)(1-2\\nu)]$ obtém-se $\\lambda = %s$ GPa.", ans)
+	return mkProblem(cid, "elas_lame_lambda", kp, q, ans, ex, meta("GPa", "M L^-1 T^-2", "positivo para nu entre 0 e 0,5", "ponto material isotrópico", "elasticidade linear isotrópica com -1 < nu < 0,5", "nu -> 0 dá lambda -> 0"), map[string]string{
 		"E_GPa": strconv.Itoa(eGPa),
 		"nu":    fmt2(nu),
 	})
@@ -84,9 +84,9 @@ func genLameKP2(cid string, kp int) generator.Problem {
 	mu := limit(1, 300)
 	eVal := float64(mu) * (3.0*float64(lambda) + 2.0*float64(mu)) / (float64(lambda) + float64(mu))
 	ans := fmt3(eVal)
-	q := fmt.Sprintf("An isotropic solid has Lame parameters $\\lambda = %d$ GPa and $\\mu = %d$ GPa. Compute Young's modulus $E = \\mu(3\\lambda + 2\\mu)/(\\lambda + \\mu)$ in GPa.", lambda, mu)
-	ex := fmt.Sprintf("Substituting the Lame parameters gives $E = %s$ GPa.", ans)
-	return mkProblem(cid, "elas_lame_young_from_lame", kp, q, ans, ex, meta("GPa", "M L^-1 T^-2", "positive Young modulus", "isotropic material point", "isotropic linear elasticity with positive Lame parameters", "lambda -> 0 gives E -> 3 mu"), map[string]string{
+	q := fmt.Sprintf("Um sólido isotrópico tem parâmetros de Lamé $\\lambda = %d$ GPa e $\\mu = %d$ GPa. Calcule o módulo de Young $E = \\mu(3\\lambda + 2\\mu)/(\\lambda + \\mu)$ em GPa.", lambda, mu)
+	ex := fmt.Sprintf("Substituindo os parâmetros de Lamé obtém-se $E = %s$ GPa.", ans)
+	return mkProblem(cid, "elas_lame_young_from_lame", kp, q, ans, ex, meta("GPa", "M L^-1 T^-2", "módulo de Young positivo", "ponto material isotrópico", "elasticidade linear isotrópica com parâmetros de Lamé positivos", "lambda -> 0 dá E -> 3 mu"), map[string]string{
 		"lambda_GPa": strconv.Itoa(lambda),
 		"mu_GPa":     strconv.Itoa(mu),
 	})
@@ -99,9 +99,9 @@ func genLameKP3(cid string, kp int) generator.Problem {
 	nu := float64(nuHund) / 100.0
 	kVal := float64(eGPa) / (3.0 * (1.0 - 2.0*nu))
 	ans := fmt3(kVal)
-	q := fmt.Sprintf("A linear elastic solid has Young's modulus %d GPa and Poisson's ratio %s. Compute its bulk modulus $K = E/[3(1-2\\nu)]$ in GPa.", eGPa, fmt2(nu))
-	ex := fmt.Sprintf("Evaluating $K = E/[3(1-2\\nu)]$ yields %s GPa.", ans)
-	return mkProblem(cid, "elas_lame_bulk_modulus", kp, q, ans, ex, meta("GPa", "M L^-1 T^-2", "positive bulk modulus", "hydrostatic material point", "isotropic linear elasticity with nu < 0.5", "nu -> 0.5 gives K -> infinity incompressible limit"), map[string]string{
+	q := fmt.Sprintf("Um sólido elástico linear tem módulo de Young de %d GPa e coeficiente de Poisson de %s. Calcule seu módulo de compressibilidade $K = E/[3(1-2\\nu)]$ em GPa.", eGPa, fmt2(nu))
+	ex := fmt.Sprintf("Calculando $K = E/[3(1-2\\nu)]$ obtém-se %s GPa.", ans)
+	return mkProblem(cid, "elas_lame_bulk_modulus", kp, q, ans, ex, meta("GPa", "M L^-1 T^-2", "módulo de compressibilidade positivo", "ponto material hidrostático", "elasticidade linear isotrópica com nu < 0,5", "nu -> 0,5 dá K -> infinito no limite incompressível"), map[string]string{
 		"E_GPa": strconv.Itoa(eGPa),
 		"nu":    fmt2(nu),
 	})
@@ -119,9 +119,9 @@ func genNavierCauchyKP1(cid string, kp int) generator.Problem {
 	b := float64(bHund) / 100.0
 	force := 2.0 * (float64(lambda) + 2.0*float64(mu)) * math.Hypot(a, b)
 	ans := fmt3(force)
-	q := fmt.Sprintf("A static isotropic elastic solid has $\\lambda = %d$ GPa and $\\mu = %d$ GPa. Its displacement field is $u_x = %s x^2$ and $u_y = %s y^2$ with x and y in m. Compute the magnitude of the required body force per unit volume in GN/m³ from the Navier-Cauchy equations.", lambda, mu, fmt2(a), fmt2(b))
-	ex := fmt.Sprintf("Static equilibrium requires $\\mathbf{f} = -(\\lambda+\\mu)\\nabla(\\nabla\\cdot\\mathbf{u}) - \\mu\\nabla^2\\mathbf{u}$, whose magnitude here is $2(\\lambda+2\\mu)\\sqrt{a^2+b^2} = %s$ GN/m³.", ans)
-	return mkProblem(cid, "elas_navier_cauchy_quadratic_force", kp, q, ans, ex, meta("GN/m³", "M L^-2 T^-2", "positive magnitude of body force", "two-dimensional Cartesian displacement field", "static homogeneous isotropic linear elasticity", "zero displacement gradients give zero body force"), map[string]string{
+	q := fmt.Sprintf("Um sólido elástico isotrópico estático tem $\\lambda = %d$ GPa e $\\mu = %d$ GPa. Seu campo de deslocamento é $u_x = %s x^2$ e $u_y = %s y^2$ com x e y em m. Calcule o módulo da força de corpo por unidade de volume necessária em GN/m³ a partir das equações de Navier-Cauchy.", lambda, mu, fmt2(a), fmt2(b))
+	ex := fmt.Sprintf("O equilíbrio estático exige $\\mathbf{f} = -(\\lambda+\\mu)\\nabla(\\nabla\\cdot\\mathbf{u}) - \\mu\\nabla^2\\mathbf{u}$, cujo módulo aqui é $2(\\lambda+2\\mu)\\sqrt{a^2+b^2} = %s$ GN/m³.", ans)
+	return mkProblem(cid, "elas_navier_cauchy_quadratic_force", kp, q, ans, ex, meta("GN/m³", "M L^-2 T^-2", "módulo positivo da força de corpo", "campo de deslocamento cartesiano bidimensional", "elasticidade linear isotrópica homogênea estática", "gradientes de deslocamento nulos dão força de corpo nula"), map[string]string{
 		"lambda_GPa": strconv.Itoa(lambda),
 		"mu_GPa":     strconv.Itoa(mu),
 		"a_inv_m":    fmt2(a),
@@ -139,9 +139,9 @@ func genNavierCauchyKP2(cid string, kp int) generator.Problem {
 	b := float64(bHund) / 100.0
 	fy := -((float64(lambda)+float64(mu))*a + 2.0*float64(mu)*b)
 	ans := fmt3(fy)
-	q := fmt.Sprintf("A static elastic solid has $\\lambda = %d$ GPa and $\\mu = %d$ GPa. Its displacement field is $u_x = %s x y$ and $u_y = %s x^2$ with x and y in m. Compute the y component of the required body force per unit volume in GN/m³ from static Navier-Cauchy equilibrium.", lambda, mu, fmt2(a), fmt2(b))
-	ex := fmt.Sprintf("Evaluating $-(\\lambda+\\mu)\\partial_y(\\nabla\\cdot u) - \\mu\\nabla^2 u_y$ gives $f_y = -[(\\lambda+\\mu)a + 2\\mu b] = %s$ GN/m³.", ans)
-	return mkProblem(cid, "elas_navier_cauchy_cubic_force", kp, q, ans, ex, meta("GN/m³", "M L^-2 T^-2", "signed body force component", "two-dimensional Cartesian displacement field", "static homogeneous isotropic linear elasticity", "zero gradients give zero body force"), map[string]string{
+	q := fmt.Sprintf("Um sólido elástico estático tem $\\lambda = %d$ GPa e $\\mu = %d$ GPa. Seu campo de deslocamento é $u_x = %s x y$ e $u_y = %s x^2$ com x e y em m. Calcule a componente y da força de corpo por unidade de volume necessária em GN/m³ a partir do equilíbrio estático de Navier-Cauchy.", lambda, mu, fmt2(a), fmt2(b))
+	ex := fmt.Sprintf("Avaliando $-(\\lambda+\\mu)\\partial_y(\\nabla\\cdot u) - \\mu\\nabla^2 u_y$ obtém-se $f_y = -[(\\lambda+\\mu)a + 2\\mu b] = %s$ GN/m³.", ans)
+	return mkProblem(cid, "elas_navier_cauchy_cubic_force", kp, q, ans, ex, meta("GN/m³", "M L^-2 T^-2", "componente com sinal da força de corpo", "campo de deslocamento cartesiano bidimensional", "elasticidade linear isotrópica homogênea estática", "gradientes nulos dão força de corpo nula"), map[string]string{
 		"lambda_GPa": strconv.Itoa(lambda),
 		"mu_GPa":     strconv.Itoa(mu),
 		"a_inv_m":    fmt2(a),
@@ -157,9 +157,9 @@ func genNavierCauchyKP3(cid string, kp int) generator.Problem {
 	eps := float64(epsMilli) / 1000.0
 	sigmaMPa := (float64(lambda) + 2.0*float64(mu)) * 1000.0 * eps
 	ans := fmt2(sigmaMPa)
-	q := fmt.Sprintf("An isotropic elastic solid with $\\lambda = %d$ GPa and $\\mu = %d$ GPa is constrained to uniaxial strain of %s. Compute the axial stress in MPa from the isotropic Navier-Cauchy constitutive relation.", lambda, mu, fmt3(eps))
-	ex := fmt.Sprintf("For uniaxial strain with zero lateral strain the axial stress is $\\sigma = (\\lambda + 2\\mu)\\varepsilon = %s$ MPa.", ans)
-	return mkProblem(cid, "elas_navier_cauchy_uniaxial_stress", kp, q, ans, ex, meta("MPa", "M L^-1 T^-2", "tensile stress positive", "one-dimensional constrained column", "isotropic linear elasticity with lateral displacement restrained", "epsilon = 0 gives zero stress"), map[string]string{
+	q := fmt.Sprintf("Um sólido elástico isotrópico com $\\lambda = %d$ GPa e $\\mu = %d$ GPa está restrito a uma deformação uniaxial de %s. Calcule a tensão axial em MPa a partir da relação constitutiva isotrópica de Navier-Cauchy.", lambda, mu, fmt3(eps))
+	ex := fmt.Sprintf("Para deformação uniaxial com deformação lateral nula, a tensão axial é $\\sigma = (\\lambda + 2\\mu)\\varepsilon = %s$ MPa.", ans)
+	return mkProblem(cid, "elas_navier_cauchy_uniaxial_stress", kp, q, ans, ex, meta("MPa", "M L^-1 T^-2", "tensão de tração positiva", "coluna unidimensional restringida", "elasticidade linear isotrópica com deslocamento lateral restringido", "epsilon = 0 dá tensão nula"), map[string]string{
 		"lambda_GPa": strconv.Itoa(lambda),
 		"mu_GPa":     strconv.Itoa(mu),
 		"epsilon":    fmt3(eps),
@@ -178,9 +178,9 @@ func genCompatibilityKP1(cid string, kp int) generator.Problem {
 	c := float64(cHund) / 100.0
 	res := 2.0*a + 2.0*b - 2.0*c
 	ans := fmt3(res)
-	q := fmt.Sprintf("A planar strain field is $\\varepsilon_{xx} = %s y^2$, $\\varepsilon_{yy} = %s x^2$ and $\\varepsilon_{xy} = %s x y$ with x and y in m. Compute the Saint-Venant compatibility residual $\\partial_{yy}\\varepsilon_{xx} + \\partial_{xx}\\varepsilon_{yy} - 2\\partial_{xy}\\varepsilon_{xy}$ in 1/m².", fmt2(a), fmt2(b), fmt2(c))
-	ex := fmt.Sprintf("Differentiating twice gives $2a + 2b - 2c = 2(%s) + 2(%s) - 2(%s) = %s$ 1/m².", fmt2(a), fmt2(b), fmt2(c), ans)
-	return mkProblem(cid, "elas_compat_2d_residual", kp, q, ans, ex, meta("m^-2", "L^-2", "signed compatibility residual", "two-dimensional Cartesian strain field", "smooth infinitesimal strain field compatibility test", "residual zero means a compatible strain field"), map[string]string{
+	q := fmt.Sprintf("Um campo de deformação plano é $\\varepsilon_{xx} = %s y^2$, $\\varepsilon_{yy} = %s x^2$ e $\\varepsilon_{xy} = %s x y$ com x e y em m. Calcule o resíduo de compatibilidade de Saint-Venant $\\partial_{yy}\\varepsilon_{xx} + \\partial_{xx}\\varepsilon_{yy} - 2\\partial_{xy}\\varepsilon_{xy}$ em 1/m².", fmt2(a), fmt2(b), fmt2(c))
+	ex := fmt.Sprintf("Derivando duas vezes obtém-se $2a + 2b - 2c = 2(%s) + 2(%s) - 2(%s) = %s$ 1/m².", fmt2(a), fmt2(b), fmt2(c), ans)
+	return mkProblem(cid, "elas_compat_2d_residual", kp, q, ans, ex, meta("m^-2", "L^-2", "resíduo de compatibilidade com sinal", "campo de deformação cartesiano bidimensional", "teste de compatibilidade de campo de deformação infinitesimal suave", "resíduo nulo significa campo de deformação compatível"), map[string]string{
 		"a_inv_m2": fmt2(a),
 		"b_inv_m2": fmt2(b),
 		"c_inv_m2": fmt2(c),
@@ -197,9 +197,9 @@ func genCompatibilityKP2(cid string, kp int) generator.Problem {
 	r := float64(rTenth) / 10.0
 	eps := a + b/(r*r)
 	ans := fmt4(eps)
-	q := fmt.Sprintf("An axisymmetric displacement field is $u_r = %s r + %s/r$ with r in m and radial displacement in m. Compute the hoop strain $\\varepsilon_{\\theta\\theta} = u_r/r$ at r = %s m.", fmt2(a), fmt2(b), fmt2(r))
-	ex := fmt.Sprintf("The hoop strain is $\\varepsilon_{\\theta\\theta} = a + b/r^2 = %s + %s/%s^2 = %s$.", fmt2(a), fmt2(b), fmt2(r), ans)
-	return mkProblem(cid, "elas_compat_axisymmetric_hoop", kp, q, ans, ex, meta("1", "dimensionless", "signed hoop strain", "axisymmetric cylindrical coordinates", "smooth radial displacement compatible with single-valued displacement", "r -> infinity gives hoop strain a"), map[string]string{
+	q := fmt.Sprintf("Um campo de deslocamento axissimétrico é $u_r = %s r + %s/r$ com r em m e deslocamento radial em m. Calcule a deformação circunferencial $\\varepsilon_{\\theta\\theta} = u_r/r$ em r = %s m.", fmt2(a), fmt2(b), fmt2(r))
+	ex := fmt.Sprintf("A deformação circunferencial é $\\varepsilon_{\\theta\\theta} = a + b/r^2 = %s + %s/%s^2 = %s$.", fmt2(a), fmt2(b), fmt2(r), ans)
+	return mkProblem(cid, "elas_compat_axisymmetric_hoop", kp, q, ans, ex, meta("1", "dimensionless", "deformação circunferencial com sinal", "coordenadas cilíndricas axissimétricas", "deslocamento radial suave compatível com deslocamento unívoco", "r -> infinito dá deformação circunferencial a"), map[string]string{
 		"a":    fmt2(a),
 		"b_m2": fmt2(b),
 		"r_m":  fmt2(r),
@@ -218,9 +218,9 @@ func genCompatibilityKP3(cid string, kp int) generator.Problem {
 	y := float64(yTenth) / 10.0
 	gamma := 2.0 * x * y * (a + b)
 	ans := fmt3(gamma)
-	q := fmt.Sprintf("A compatible displacement field is $u_x = %s x y^2$ and $u_y = %s x^2 y$ with x and y in m. Compute the engineering shear strain $\\gamma_{xy} = \\partial_y u_x + \\partial_x u_y$ at x = %s m and y = %s m.", fmt2(a), fmt2(b), fmt2(x), fmt2(y))
-	ex := fmt.Sprintf("Differentiating the displacement gives $\\gamma_{xy} = 2(a+b)xy = %s$.", ans)
-	return mkProblem(cid, "elas_compat_displacement_shear", kp, q, ans, ex, meta("1", "dimensionless", "signed engineering shear strain", "two-dimensional Cartesian displacement field", "small-strain compatible displacement field", "x = 0 or y = 0 gives zero shear"), map[string]string{
+	q := fmt.Sprintf("Um campo de deslocamento compatível é $u_x = %s x y^2$ e $u_y = %s x^2 y$ com x e y em m. Calcule a deformação de cisalhamento de engenharia $\\gamma_{xy} = \\partial_y u_x + \\partial_x u_y$ em x = %s m e y = %s m.", fmt2(a), fmt2(b), fmt2(x), fmt2(y))
+	ex := fmt.Sprintf("Derivando o deslocamento obtém-se $\\gamma_{xy} = 2(a+b)xy = %s$.", ans)
+	return mkProblem(cid, "elas_compat_displacement_shear", kp, q, ans, ex, meta("1", "dimensionless", "deformação de cisalhamento de engenharia com sinal", "campo de deslocamento cartesiano bidimensional", "campo de deslocamento compatível de pequenas deformações", "x = 0 ou y = 0 dá cisalhamento nulo"), map[string]string{
 		"a_inv_m2": fmt2(a),
 		"b_inv_m2": fmt2(b),
 		"x_m":      fmt2(x),
@@ -240,9 +240,9 @@ func genAiryKP1(cid string, kp int) generator.Problem {
 	y := float64(yTenth) / 10.0
 	sxy := -2.0 * (float64(a)*x + float64(b)*y)
 	ans := fmt2(sxy)
-	q := fmt.Sprintf("A plane stress field is generated by the Airy function $\\phi = %d x^2 y + %d x y^2$ with x and y in m and coefficients in N/m³. Compute the shear stress $\\sigma_{xy} = -\\partial_{xy}\\phi$ at x = %s m and y = %s m in Pa.", a, b, fmt2(x), fmt2(y))
-	ex := fmt.Sprintf("Mixed differentiation gives $\\sigma_{xy} = -(2a x + 2b y) = %s$ Pa.", ans)
-	return mkProblem(cid, "elas_airy_shear_stress", kp, q, ans, ex, meta("Pa", "M L^-1 T^-2", "signed shear stress", "two-dimensional Cartesian stress field", "plane stress or plane strain equilibrium without body force", "a = b = 0 gives zero stress"), map[string]string{
+	q := fmt.Sprintf("Um campo de tensão plana é gerado pela função de Airy $\\phi = %d x^2 y + %d x y^2$ com x e y em m e coeficientes em N/m³. Calcule a tensão de cisalhamento $\\sigma_{xy} = -\\partial_{xy}\\phi$ em x = %s m e y = %s m em Pa.", a, b, fmt2(x), fmt2(y))
+	ex := fmt.Sprintf("A diferenciação mista dá $\\sigma_{xy} = -(2a x + 2b y) = %s$ Pa.", ans)
+	return mkProblem(cid, "elas_airy_shear_stress", kp, q, ans, ex, meta("Pa", "M L^-1 T^-2", "tensão de cisalhamento com sinal", "campo de tensões cartesiano bidimensional", "equilíbrio de tensão plana ou deformação plana sem força de corpo", "a = b = 0 resulta em tensão nula"), map[string]string{
 		"a_Nm3": strconv.Itoa(a),
 		"b_Nm3": strconv.Itoa(b),
 		"x_m":   fmt2(x),
@@ -260,9 +260,9 @@ func genAiryKP2(cid string, kp int) generator.Problem {
 	c := float64(cHund) / 100.0
 	res := 24.0*a + 8.0*b + 24.0*c
 	ans := fmt2(res)
-	q := fmt.Sprintf("An Airy stress function has polynomial form $\\phi = %s x^4 + %s x^2 y^2 + %s y^4$ with x and y in m. Compute its biharmonic residual $\\nabla^4 \\phi$ in N/m⁴.", fmt2(a), fmt2(b), fmt2(c))
-	ex := fmt.Sprintf("Fourth derivatives give $\\partial_{xxxx}\\phi = 24a$, $\\partial_{xxyy}\\phi = 4b$ and $\\partial_{yyyy}\\phi = 24c$, so $\\nabla^4\\phi = 24a + 8b + 24c = %s$ N/m⁴.", ans)
-	return mkProblem(cid, "elas_airy_biharmonic_residual", kp, q, ans, ex, meta("N/m⁴", "M L^-3 T^-2", "signed biharmonic residual", "two-dimensional Cartesian plane", "smooth Airy stress function in equilibrium", "biharmonic residual zero gives a compatible plane stress field"), map[string]string{
+	q := fmt.Sprintf("Uma função de tensão de Airy tem forma polinomial $\\phi = %s x^4 + %s x^2 y^2 + %s y^4$ com x e y em m. Calcule seu resíduo biharmônico $\\nabla^4 \\phi$ em N/m⁴.", fmt2(a), fmt2(b), fmt2(c))
+	ex := fmt.Sprintf("As derivadas quartas dão $\\partial_{xxxx}\\phi = 24a$, $\\partial_{xxyy}\\phi = 4b$ e $\\partial_{yyyy}\\phi = 24c$, então $\\nabla^4\\phi = 24a + 8b + 24c = %s$ N/m⁴.", ans)
+	return mkProblem(cid, "elas_airy_biharmonic_residual", kp, q, ans, ex, meta("N/m⁴", "M L^-3 T^-2", "resíduo biharmônico com sinal", "plano cartesiano bidimensional", "função de tensão de Airy suave em equilíbrio", "resíduo biharmônico nulo fornece um campo de tensão plana compatível"), map[string]string{
 		"a": fmt2(a),
 		"b": fmt2(b),
 		"c": fmt2(c),
@@ -276,9 +276,9 @@ func genAiryKP3(cid string, kp int) generator.Problem {
 	nu := float64(nuHund) / 100.0
 	eEff := float64(eGPa) / (1.0 - nu*nu)
 	ans := fmt3(eEff)
-	q := fmt.Sprintf("An elastic solid has Young's modulus %d GPa and Poisson's ratio %s. Compute the plane-strain effective modulus $E' = E/(1-\\nu^2)$ in GPa.", eGPa, fmt2(nu))
-	ex := fmt.Sprintf("The plane-strain effective modulus is $E/(1-\\nu^2) = %s$ GPa, larger than E because out-of-plane strain is suppressed.", ans)
-	return mkProblem(cid, "elas_airy_plane_strain_modulus", kp, q, ans, ex, meta("GPa", "M L^-1 T^-2", "positive effective modulus", "plane strain with suppressed out-of-plane strain", "isotropic linear elasticity in plane strain", "nu -> 0 gives E' -> E"), map[string]string{
+	q := fmt.Sprintf("Um sólido elástico tem módulo de Young %d GPa e coeficiente de Poisson %s. Calcule o módulo efetivo em deformação plana $E' = E/(1-\\nu^2)$ em GPa.", eGPa, fmt2(nu))
+	ex := fmt.Sprintf("O módulo efetivo em deformação plana é $E/(1-\\nu^2) = %s$ GPa, maior que E porque a deformação fora do plano é suprimida.", ans)
+	return mkProblem(cid, "elas_airy_plane_strain_modulus", kp, q, ans, ex, meta("GPa", "M L^-1 T^-2", "módulo efetivo positivo", "deformação plana com deformação fora do plano suprimida", "elasticidade linear isotrópica em deformação plana", "nu -> 0 resulta em E' -> E"), map[string]string{
 		"E_GPa": strconv.Itoa(eGPa),
 		"nu":    fmt2(nu),
 	})
@@ -295,9 +295,9 @@ func genBeamKP1(cid string, kp int) generator.Problem {
 	L := float64(lTenth) / 10.0
 	deltaMm := (100.0 / 3.0) * float64(pN) * math.Pow(L, 3) / (float64(eGPa) * float64(iCm4))
 	ans := fmt3(deltaMm)
-	q := fmt.Sprintf("A cantilever beam of length %s m has Young's modulus %d GPa and second moment of area %d cm⁴. A point load of %d N acts at its free end. Compute the tip deflection in mm from Euler-Bernoulli beam theory.", fmt2(L), eGPa, iCm4, pN)
-	ex := fmt.Sprintf("For a cantilever with an end load, $\\delta = PL^3/(3EI) = %s$ mm.", ans)
-	return mkProblem(cid, "elas_beam_cantilever_point", kp, q, ans, ex, meta("mm", "L", "positive deflection along load", "one-dimensional beam axis with small transverse deflection", "slender Euler-Bernoulli beam with linear elasticity", "P -> 0 gives zero deflection"), map[string]string{
+	q := fmt.Sprintf("Uma viga em balanço de comprimento %s m tem módulo de Young %d GPa e momento de inércia de área %d cm⁴. Uma carga pontual de %d N atua em sua extremidade livre. Calcule a deflexão na extremidade em mm pela teoria de vigas de Euler-Bernoulli.", fmt2(L), eGPa, iCm4, pN)
+	ex := fmt.Sprintf("Para uma viga em balanço com carga na extremidade, $\\delta = PL^3/(3EI) = %s$ mm.", ans)
+	return mkProblem(cid, "elas_beam_cantilever_point", kp, q, ans, ex, meta("mm", "L", "deflexão positiva ao longo da carga", "eixo unidimensional da viga com pequena deflexão transversal", "viga esbelta de Euler-Bernoulli com elasticidade linear", "P -> 0 resulta em deflexão nula"), map[string]string{
 		"P_N":   strconv.Itoa(pN),
 		"L_m":   fmt2(L),
 		"E_GPa": strconv.Itoa(eGPa),
@@ -315,9 +315,9 @@ func genBeamKP2(cid string, kp int) generator.Problem {
 	M := float64(wNm) * L * L / 8.0
 	sigmaPa := 6.0 * M / ((float64(bMm) * 1e-3) * math.Pow(float64(hMm)*1e-3, 2))
 	ans := fmt2(sigmaPa / 1e6)
-	q := fmt.Sprintf("A simply supported rectangular beam of length %s m carries a uniform load of %d N/m. Its cross-section is %d mm wide and %d mm deep. Compute the maximum bending stress in MPa.", fmt2(L), wNm, bMm, hMm)
-	ex := fmt.Sprintf("The peak moment is $wL^2/8$, and for a rectangle $\\sigma = 6M/(bh^2) = %s$ MPa.", ans)
-	return mkProblem(cid, "elas_beam_simply_supported_stress", kp, q, ans, ex, meta("MPa", "M L^-1 T^-2", "tensile and compressive extreme-fiber stress", "beam axis with transverse uniform load", "Euler-Bernoulli beam with rectangular cross-section", "w -> 0 gives zero stress"), map[string]string{
+	q := fmt.Sprintf("Uma viga retangular simplesmente apoiada de comprimento %s m suporta uma carga uniforme de %d N/m. Sua seção transversal tem %d mm de largura e %d mm de altura. Calcule a tensão de flexão máxima em MPa.", fmt2(L), wNm, bMm, hMm)
+	ex := fmt.Sprintf("O momento máximo é $wL^2/8$, e para um retângulo $\\sigma = 6M/(bh^2) = %s$ MPa.", ans)
+	return mkProblem(cid, "elas_beam_simply_supported_stress", kp, q, ans, ex, meta("MPa", "M L^-1 T^-2", "tensão de tração e compressão nas fibras extremas", "eixo da viga com carga uniforme transversal", "viga de Euler-Bernoulli com seção transversal retangular", "w -> 0 resulta em tensão nula"), map[string]string{
 		"w_Nm": strconv.Itoa(wNm),
 		"L_m":  fmt2(L),
 		"b_mm": strconv.Itoa(bMm),
@@ -334,9 +334,9 @@ func genBeamKP3(cid string, kp int) generator.Problem {
 	L := float64(lTenth) / 10.0
 	deltaMm := 12.5 * float64(wNm) * math.Pow(L, 4) / (float64(eGPa) * float64(iCm4))
 	ans := fmt2(deltaMm)
-	q := fmt.Sprintf("A cantilever beam of length %s m carries a uniform load of %d N/m. Its Young's modulus is %d GPa and its second moment of area equals %d cm⁴. Compute the free-end deflection in mm.", fmt2(L), wNm, eGPa, iCm4)
-	ex := fmt.Sprintf("For a uniformly loaded cantilever, $\\delta = wL^4/(8EI) = %s$ mm.", ans)
-	return mkProblem(cid, "elas_beam_cantilever_uniform", kp, q, ans, ex, meta("mm", "L", "positive downward deflection", "one-dimensional beam axis with distributed transverse load", "slender Euler-Bernoulli beam with uniform load", "w -> 0 gives zero deflection"), map[string]string{
+	q := fmt.Sprintf("Uma viga em balanço de comprimento %s m suporta uma carga uniforme de %d N/m. Seu módulo de Young é %d GPa e seu momento de inércia de área é igual a %d cm⁴. Calcule a deflexão na extremidade livre em mm.", fmt2(L), wNm, eGPa, iCm4)
+	ex := fmt.Sprintf("Para uma viga em balanço com carga uniforme, $\\delta = wL^4/(8EI) = %s$ mm.", ans)
+	return mkProblem(cid, "elas_beam_cantilever_uniform", kp, q, ans, ex, meta("mm", "L", "deflexão positiva para baixo", "eixo unidimensional da viga com carga transversal distribuída", "viga esbelta de Euler-Bernoulli com carga uniforme", "w -> 0 resulta em deflexão nula"), map[string]string{
 		"w_Nm":  strconv.Itoa(wNm),
 		"L_m":   fmt2(L),
 		"E_GPa": strconv.Itoa(eGPa),
@@ -353,9 +353,9 @@ func genTorsionKP1(cid string, kp int) generator.Problem {
 	R := float64(rHund) / 100.0 * 1e-3
 	tauMPa := 2.0 * float64(tNm) / (math.Pi * R * R * R) / 1e6
 	ans := fmt2(tauMPa)
-	q := fmt.Sprintf("A solid circular shaft of radius %s mm transmits a torque of %d N m. Compute the maximum shear stress in MPa.", fmt2(float64(rHund)/100.0), tNm)
-	ex := fmt.Sprintf("With polar second moment $J = \\pi R^4/2$, the outer-fiber stress is $\\tau_{max} = T R/J = 2T/(\\pi R^3) = %s$ MPa.", ans)
-	return mkProblem(cid, "elas_torsion_max_shear", kp, q, ans, ex, meta("MPa", "M L^-1 T^-2", "positive shear magnitude", "circular cross-section radial coordinate", "Saint-Venant torsion of a solid circular elastic shaft", "R -> infinity gives zero stress for fixed torque"), map[string]string{
+	q := fmt.Sprintf("Um eixo circular maciço de raio %s mm transmite um torque de %d N m. Calcule a tensão de cisalhamento máxima em MPa.", fmt2(float64(rHund)/100.0), tNm)
+	ex := fmt.Sprintf("Com momento polar de inércia $J = \\pi R^4/2$, a tensão na fibra externa é $\\tau_{max} = T R/J = 2T/(\\pi R^3) = %s$ MPa.", ans)
+	return mkProblem(cid, "elas_torsion_max_shear", kp, q, ans, ex, meta("MPa", "M L^-1 T^-2", "magnitude positiva do cisalhamento", "coordenada radial da seção transversal circular", "torção de Saint-Venant de um eixo elástico circular maciço", "R -> infinito dá tensão nula para torque fixo"), map[string]string{
 		"T_Nm": strconv.Itoa(tNm),
 		"R_mm": fmt2(float64(rHund) / 100.0),
 	})
@@ -373,9 +373,9 @@ func genTorsionKP2(cid string, kp int) generator.Problem {
 	J := math.Pi * math.Pow(R, 4) / 2.0
 	phiDeg := float64(tNm) * L / (G * J) * 180.0 / math.Pi
 	ans := fmt3(phiDeg)
-	q := fmt.Sprintf("A solid circular shaft of length %s m and radius %s mm has shear modulus %d GPa. It carries a torque of %d N m. Compute the angle of twist in degrees.", fmt2(L), fmt2(float64(rHund)/100.0), gGPa, tNm)
-	ex := fmt.Sprintf("The twist is $\\phi = T L/(GJ)$ with $J = \\pi R^4/2$, giving %s degrees.", ans)
-	return mkProblem(cid, "elas_torsion_twist_angle", kp, q, ans, ex, meta("deg", "1", "positive twist in torque direction", "shaft axis with circular cross-section", "linear elastic circular shaft in pure torsion", "T -> 0 gives zero twist"), map[string]string{
+	q := fmt.Sprintf("Um eixo circular maciço de comprimento %s m e raio %s mm tem módulo de cisalhamento %d GPa. Ele suporta um torque de %d N m. Calcule o ângulo de torção em graus.", fmt2(L), fmt2(float64(rHund)/100.0), gGPa, tNm)
+	ex := fmt.Sprintf("A torção é $\\phi = T L/(GJ)$ com $J = \\pi R^4/2$, resultando em %s graus.", ans)
+	return mkProblem(cid, "elas_torsion_twist_angle", kp, q, ans, ex, meta("deg", "1", "torção positiva no sentido do torque", "eixo do eixo com seção transversal circular", "eixo circular elástico linear em torção pura", "T -> 0 dá torção nula"), map[string]string{
 		"T_Nm":  strconv.Itoa(tNm),
 		"L_m":   fmt2(L),
 		"G_GPa": strconv.Itoa(gGPa),
@@ -390,9 +390,9 @@ func genTorsionKP3(cid string, kp int) generator.Problem {
 	R := float64(rHund) / 100.0 * 1e-3
 	GJ := float64(gGPa) * 1e9 * math.Pi * math.Pow(R, 4) / 2.0 / 1e3
 	ans := fmt2(GJ)
-	q := fmt.Sprintf("A circular shaft of radius %s mm is made of material with shear modulus %d GPa. Compute its torsional rigidity $GJ$ in kN m² using $J = \\pi R^4/2$.", fmt2(float64(rHund)/100.0), gGPa)
-	ex := fmt.Sprintf("The polar second moment is $J = \\pi R^4/2$, so $GJ = %s$ kN m².", ans)
-	return mkProblem(cid, "elas_torsion_rigidity", kp, q, ans, ex, meta("kN m²", "M L³ T^-2", "positive torsional stiffness", "circular shaft cross-section", "Saint-Venant torsion with Prandtl stress function", "R -> 0 gives zero rigidity"), map[string]string{
+	q := fmt.Sprintf("Um eixo circular de raio %s mm é feito de material com módulo de cisalhamento %d GPa. Calcule sua rigidez torcional $GJ$ em kN m² usando $J = \\pi R^4/2$.", fmt2(float64(rHund)/100.0), gGPa)
+	ex := fmt.Sprintf("O segundo momento polar é $J = \\pi R^4/2$, então $GJ = %s$ kN m².", ans)
+	return mkProblem(cid, "elas_torsion_rigidity", kp, q, ans, ex, meta("kN m²", "M L³ T^-2", "rigidez torcional positiva", "seção transversal do eixo circular", "torção de Saint-Venant com função de tensão de Prandtl", "R -> 0 dá rigidez nula"), map[string]string{
 		"G_GPa": strconv.Itoa(gGPa),
 		"R_mm":  fmt2(float64(rHund) / 100.0),
 	})
@@ -406,9 +406,9 @@ func genStrainEnergyKP1(cid string, kp int) generator.Problem {
 	eGPa := limit(20, 300)
 	uKJm3 := float64(sigmaMPa*sigmaMPa) / (2.0 * float64(eGPa))
 	ans := fmt2(uKJm3)
-	q := fmt.Sprintf("An elastic material with Young's modulus %d GPa is loaded to an axial stress of %d MPa. Compute the uniaxial elastic strain energy density $u = \\sigma^2/(2E)$ in kJ/m³.", eGPa, sigmaMPa)
-	ex := fmt.Sprintf("The strain energy density is $u = (%d\\times 10^6)^2/[2(%d\\times 10^9)] = %s$ kJ/m³.", sigmaMPa, eGPa, ans)
-	return mkProblem(cid, "elas_energy_uniaxial_density", kp, q, ans, ex, meta("kJ/m³", "M L^-1 T^-2", "nonnegative stored energy density", "uniaxial stress state", "linear elastic material below yield", "sigma = 0 gives zero stored energy"), map[string]string{
+	q := fmt.Sprintf("Um material elástico com módulo de Young %d GPa é carregado com uma tensão axial de %d MPa. Calcule a densidade de energia de deformação elástica uniaxial $u = \\sigma^2/(2E)$ em kJ/m³.", eGPa, sigmaMPa)
+	ex := fmt.Sprintf("A densidade de energia de deformação é $u = (%d\\times 10^6)^2/[2(%d\\times 10^9)] = %s$ kJ/m³.", sigmaMPa, eGPa, ans)
+	return mkProblem(cid, "elas_energy_uniaxial_density", kp, q, ans, ex, meta("kJ/m³", "M L^-1 T^-2", "densidade de energia armazenada não negativa", "estado de tensão uniaxial", "material elástico linear abaixo do escoamento", "sigma = 0 dá energia armazenada nula"), map[string]string{
 		"sigma_MPa": strconv.Itoa(sigmaMPa),
 		"E_GPa":     strconv.Itoa(eGPa),
 	})
@@ -423,9 +423,9 @@ func genStrainEnergyKP2(cid string, kp int) generator.Problem {
 	L := float64(lTenth) / 10.0
 	U := 5.0 * float64(pKN*pKN) * L / (float64(eGPa) * float64(aCm2))
 	ans := fmt3(U)
-	q := fmt.Sprintf("A bar of length %s m has Young's modulus %d GPa and cross-sectional area %d cm². It carries an axial tensile force of %d kN. Compute its elastic strain energy in J.", fmt2(L), eGPa, aCm2, pKN)
-	ex := fmt.Sprintf("For a uniform axial bar $U = P^2 L/(2EA) = %s$ J.", ans)
-	return mkProblem(cid, "elas_energy_axial_bar", kp, q, ans, ex, meta("J", "M L² T^-2", "nonnegative stored energy", "one-dimensional axial bar", "linear elastic bar with uniform axial force", "P = 0 gives zero energy"), map[string]string{
+	q := fmt.Sprintf("Uma barra de comprimento %s m tem módulo de Young %d GPa e área da seção transversal %d cm². Ela suporta uma força axial de tração de %d kN. Calcule sua energia de deformação elástica em J.", fmt2(L), eGPa, aCm2, pKN)
+	ex := fmt.Sprintf("Para uma barra axial uniforme $U = P^2 L/(2EA) = %s$ J.", ans)
+	return mkProblem(cid, "elas_energy_axial_bar", kp, q, ans, ex, meta("J", "M L² T^-2", "energia armazenada não negativa", "barra axial unidimensional", "barra elástica linear com força axial uniforme", "P = 0 dá energia nula"), map[string]string{
 		"P_kN":  strconv.Itoa(pKN),
 		"L_m":   fmt2(L),
 		"E_GPa": strconv.Itoa(eGPa),
@@ -444,9 +444,9 @@ func genStrainEnergyKP3(cid string, kp int) generator.Problem {
 	a := float64(aTenth) / 10.0
 	deltaMm := (50.0 / 3.0) * float64(pN) * a * a * (3.0*L - a) / (float64(eGPa) * float64(iCm4))
 	ans := fmt3(deltaMm)
-	q := fmt.Sprintf("A cantilever of length %s m has Young's modulus %d GPa and second moment of area %d cm⁴. A point load of %d N acts at its free end. Compute the deflection in mm at the point %s m from the fixed support; by Maxwell-Betti reciprocity this equals the tip deflection produced by the same load applied there.", fmt2(L), eGPa, iCm4, pN, fmt2(a))
-	ex := fmt.Sprintf("The cross flexibility gives $\\delta(a) = Pa^2(3L-a)/(6EI) = %s$ mm.", ans)
-	return mkProblem(cid, "elas_energy_betti_deflection", kp, q, ans, ex, meta("mm", "L", "positive transverse deflection", "cantilever beam with two reciprocal load stations", "linear elastic Euler-Bernoulli beam obeying Maxwell-Betti reciprocity", "a -> L recovers tip deflection"), map[string]string{
+	q := fmt.Sprintf("Uma viga em balanço de comprimento %s m tem módulo de Young %d GPa e segundo momento de área %d cm⁴. Uma carga pontual de %d N atua em sua extremidade livre. Calcule a deflexão em mm no ponto %s m a partir do apoio fixo; pela reciprocidade de Maxwell-Betti, isso é igual à deflexão na extremidade produzida pela mesma carga aplicada ali.", fmt2(L), eGPa, iCm4, pN, fmt2(a))
+	ex := fmt.Sprintf("A flexibilidade cruzada dá $\\delta(a) = Pa^2(3L-a)/(6EI) = %s$ mm.", ans)
+	return mkProblem(cid, "elas_energy_betti_deflection", kp, q, ans, ex, meta("mm", "L", "deflexão transversal positiva", "viga em balanço com duas estações de carga recíprocas", "viga de Euler-Bernoulli elástica linear obedecendo à reciprocidade de Maxwell-Betti", "a -> L recupera a deflexão da ponta"), map[string]string{
 		"P_N":   strconv.Itoa(pN),
 		"L_m":   fmt2(L),
 		"a_m":   fmt2(a),
@@ -464,9 +464,9 @@ func genElasticWavesKP1(cid string, kp int) generator.Problem {
 	rho := limit(1000, 8000)
 	cp := math.Sqrt((float64(lambda) + 2.0*float64(mu)) * 1e9 / float64(rho))
 	ans := fmt2(cp)
-	q := fmt.Sprintf("An isotropic elastic medium has Lame parameters $\\lambda = %d$ GPa and $\\mu = %d$ GPa with density %d kg/m³. Compute the longitudinal P-wave speed in m/s.", lambda, mu, rho)
-	ex := fmt.Sprintf("The longitudinal wave speed is $c_p = \\sqrt{(\\lambda+2\\mu)/\\rho} = %s$ m/s.", ans)
-	return mkProblem(cid, "elas_waves_p_speed", kp, q, ans, ex, meta("m/s", "L T^-1", "positive wave speed", "unbounded homogeneous isotropic medium", "small-strain linear elastodynamics without dispersion", "stiffer medium or lower density increases speed"), map[string]string{
+	q := fmt.Sprintf("Um meio elástico isotrópico tem parâmetros de Lamé $\\lambda = %d$ GPa e $\\mu = %d$ GPa com densidade %d kg/m³. Calcule a velocidade da onda P longitudinal em m/s.", lambda, mu, rho)
+	ex := fmt.Sprintf("A velocidade da onda longitudinal é $c_p = \\sqrt{(\\lambda+2\\mu)/\\rho} = %s$ m/s.", ans)
+	return mkProblem(cid, "elas_waves_p_speed", kp, q, ans, ex, meta("m/s", "L T^-1", "velocidade de onda positiva", "meio homogêneo isotrópico ilimitado", "elastodinâmica linear de pequenas deformações sem dispersão", "meio mais rígido ou densidade menor aumenta a velocidade"), map[string]string{
 		"lambda_GPa": strconv.Itoa(lambda),
 		"mu_GPa":     strconv.Itoa(mu),
 		"rho_kgm3":   strconv.Itoa(rho),
@@ -479,9 +479,9 @@ func genElasticWavesKP2(cid string, kp int) generator.Problem {
 	rho := limit(1000, 8000)
 	cs := math.Sqrt(float64(mu) * 1e9 / float64(rho))
 	ans := fmt2(cs)
-	q := fmt.Sprintf("A solid elastic medium has shear modulus %d GPa and density %d kg/m³. Compute the transverse S-wave speed in m/s.", mu, rho)
-	ex := fmt.Sprintf("The shear wave speed is $c_s = \\sqrt{\\mu/\\rho} = %s$ m/s.", ans)
-	return mkProblem(cid, "elas_waves_s_speed", kp, q, ans, ex, meta("m/s", "L T^-1", "positive shear wave speed", "unbounded homogeneous isotropic medium", "linear elastodynamics with purely shear deformation", "mu -> 0 eliminates shear waves"), map[string]string{
+	q := fmt.Sprintf("Um meio elástico sólido tem módulo de cisalhamento %d GPa e densidade %d kg/m³. Calcule a velocidade da onda S transversal em m/s.", mu, rho)
+	ex := fmt.Sprintf("A velocidade da onda de cisalhamento é $c_s = \\sqrt{\\mu/\\rho} = %s$ m/s.", ans)
+	return mkProblem(cid, "elas_waves_s_speed", kp, q, ans, ex, meta("m/s", "L T^-1", "velocidade de onda de cisalhamento positiva", "meio homogêneo isotrópico ilimitado", "elastodinâmica linear com deformação puramente de cisalhamento", "mu -> 0 elimina as ondas de cisalhamento"), map[string]string{
 		"mu_GPa":   strconv.Itoa(mu),
 		"rho_kgm3": strconv.Itoa(rho),
 	})
@@ -497,9 +497,9 @@ func genElasticWavesKP3(cid string, kp int) generator.Problem {
 	cp := math.Sqrt(float64(eGPa) * 1e9 * (1.0 - nu) / (float64(rho) * (1.0 + nu) * (1.0 - 2.0*nu)))
 	timeMs := float64(distKm) * 1000.0 / cp * 1000.0
 	ans := fmt2(timeMs)
-	q := fmt.Sprintf("A rock mass has Young's modulus %d GPa, Poisson's ratio %s and density %d kg/m³. A seismic P-wave travels %d km. Compute its travel time in ms.", eGPa, fmt2(nu), rho, distKm)
-	ex := fmt.Sprintf("Using $c_p = \\sqrt{E(1-\\nu)/[\\rho(1+\\nu)(1-2\\nu)]}$ and $t = d/c_p$ gives %s ms.", ans)
-	return mkProblem(cid, "elas_waves_p_arrival_time", kp, q, ans, ex, meta("ms", "T", "positive travel time", "one-dimensional ray path in rock mass", "homogeneous isotropic elastic half-space", "distance -> 0 gives zero travel time"), map[string]string{
+	q := fmt.Sprintf("Uma massa rochosa tem módulo de Young %d GPa, coeficiente de Poisson %s e densidade %d kg/m³. Uma onda P sísmica percorre %d km. Calcule seu tempo de percurso em ms.", eGPa, fmt2(nu), rho, distKm)
+	ex := fmt.Sprintf("Usando $c_p = \\sqrt{E(1-\\nu)/[\\rho(1+\\nu)(1-2\\nu)]}$ e $t = d/c_p$ obtém-se %s ms.", ans)
+	return mkProblem(cid, "elas_waves_p_arrival_time", kp, q, ans, ex, meta("ms", "T", "tempo de percurso positivo", "caminho de raio unidimensional na massa rochosa", "semiespaço elástico homogêneo isotrópico", "distância -> 0 resulta em tempo de percurso nulo"), map[string]string{
 		"E_GPa":    strconv.Itoa(eGPa),
 		"nu":       fmt2(nu),
 		"rho_kgm3": strconv.Itoa(rho),
@@ -517,9 +517,9 @@ func genBucklingKP1(cid string, kp int) generator.Problem {
 	L := float64(lTenth) / 10.0
 	pCrKN := math.Pi * math.Pi * float64(eGPa) * float64(iCm4) / (100.0 * L * L)
 	ans := fmt2(pCrKN)
-	q := fmt.Sprintf("A pinned-pinned column of length %s m has Young's modulus %d GPa and second moment of area %d cm⁴. Compute its Euler critical buckling load in kN.", fmt2(L), eGPa, iCm4)
-	ex := fmt.Sprintf("For pinned-pinned ends, $P_{cr} = \\pi^2 EI/L^2 = %s$ kN.", ans)
-	return mkProblem(cid, "elas_buckling_pinned_load", kp, q, ans, ex, meta("kN", "M L T^-2", "positive compressive buckling load", "one-dimensional column axis", "ideal Euler column with pinned ends and elastic response", "L -> infinity gives zero critical load"), map[string]string{
+	q := fmt.Sprintf("Uma coluna biarticulada de comprimento %s m tem módulo de Young %d GPa e momento de inércia de área %d cm⁴. Calcule sua carga crítica de flambagem de Euler em kN.", fmt2(L), eGPa, iCm4)
+	ex := fmt.Sprintf("Para extremidades biarticuladas, $P_{cr} = \\pi^2 EI/L^2 = %s$ kN.", ans)
+	return mkProblem(cid, "elas_buckling_pinned_load", kp, q, ans, ex, meta("kN", "M L T^-2", "carga de flambagem compressiva positiva", "eixo da coluna unidimensional", "coluna de Euler ideal com extremidades biarticuladas e resposta elástica", "L -> infinito resulta em carga crítica nula"), map[string]string{
 		"E_GPa": strconv.Itoa(eGPa),
 		"I_cm4": strconv.Itoa(iCm4),
 		"L_m":   fmt2(L),
@@ -531,7 +531,7 @@ func genBucklingKP2(cid string, kp int) generator.Problem {
 	eGPa := limit(10, 210)
 	iCm4 := limit(1, 500)
 	lTenth := limit(5, 100)
-	bcNames := []string{"pinned-pinned", "fixed-free", "fixed-pinned", "fixed-fixed"}
+	bcNames := []string{"biarticulada", "engastada-livre", "engastada-articulada", "engastada-engastada"}
 	bcKs := []string{"1.00", "2.00", "0.70", "0.50"}
 	idx := limit(0, len(bcNames)-1)
 	kStr := bcKs[idx]
@@ -539,9 +539,9 @@ func genBucklingKP2(cid string, kp int) generator.Problem {
 	L := float64(lTenth) / 10.0
 	pCrKN := math.Pi * math.Pi * float64(eGPa) * float64(iCm4) / (100.0 * math.Pow(kVal*L, 2))
 	ans := fmt2(pCrKN)
-	q := fmt.Sprintf("A column of length %s m with %s ends has Young's modulus %d GPa and second moment of area %d cm⁴. Using effective length factor K = %s, compute the Euler critical buckling load in kN.", fmt2(L), bcNames[idx], eGPa, iCm4, kStr)
-	ex := fmt.Sprintf("The effective length is $KL$ with $K = %s$, so $P_{cr} = \\pi^2 EI/(KL)^2 = %s$ kN.", kStr, ans)
-	return mkProblem(cid, "elas_buckling_effective_length", kp, q, ans, ex, meta("kN", "M L T^-2", "positive compressive buckling load", "one-dimensional column axis", "ideal Euler column with stated end restraints", "K = 1 recovers pinned-pinned load"), map[string]string{
+	q := fmt.Sprintf("Uma coluna de comprimento %s m com extremidades %s tem módulo de Young %d GPa e momento de inércia de área %d cm⁴. Usando o fator de comprimento efetivo K = %s, calcule a carga crítica de flambagem de Euler em kN.", fmt2(L), bcNames[idx], eGPa, iCm4, kStr)
+	ex := fmt.Sprintf("O comprimento efetivo é $KL$ com $K = %s$, então $P_{cr} = \\pi^2 EI/(KL)^2 = %s$ kN.", kStr, ans)
+	return mkProblem(cid, "elas_buckling_effective_length", kp, q, ans, ex, meta("kN", "M L T^-2", "carga de flambagem compressiva positiva", "eixo da coluna unidimensional", "coluna de Euler ideal com as restrições de extremidade indicadas", "K = 1 recupera a carga biarticulada"), map[string]string{
 		"E_GPa":    strconv.Itoa(eGPa),
 		"I_cm4":    strconv.Itoa(iCm4),
 		"L_m":      fmt2(L),
@@ -559,9 +559,9 @@ func genBucklingKP3(cid string, kp int) generator.Problem {
 	rg := (float64(rMm) * 1e-3) / 2.0
 	sigmaMPa := math.Pi * math.Pi * float64(eGPa) * 1e9 * rg * rg / (L * L) / 1e6
 	ans := fmt2(sigmaMPa)
-	q := fmt.Sprintf("A solid circular column of radius %d mm and length %s m has Young's modulus %d GPa and pinned ends. Using radius of gyration $r_g = R/2$, compute the critical buckling stress in MPa.", rMm, fmt2(L), eGPa)
-	ex := fmt.Sprintf("The Euler stress is $\\sigma_{cr} = \\pi^2 E (r_g/L)^2 = %s$ MPa.", ans)
-	return mkProblem(cid, "elas_buckling_critical_stress", kp, q, ans, ex, meta("MPa", "M L^-1 T^-2", "positive compressive critical stress", "one-dimensional column axis", "slender Euler column with solid circular cross-section", "L -> infinity gives zero critical stress"), map[string]string{
+	q := fmt.Sprintf("Uma coluna circular maciça de raio %d mm e comprimento %s m tem módulo de Young %d GPa e extremidades biarticuladas. Usando o raio de giração $r_g = R/2$, calcule a tensão crítica de flambagem em MPa.", rMm, fmt2(L), eGPa)
+	ex := fmt.Sprintf("A tensão de Euler é $\\sigma_{cr} = \\pi^2 E (r_g/L)^2 = %s$ MPa.", ans)
+	return mkProblem(cid, "elas_buckling_critical_stress", kp, q, ans, ex, meta("MPa", "M L^-1 T^-2", "tensão crítica de compressão positiva", "eixo da coluna unidimensional", "coluna esbelta de Euler com seção transversal circular maciça", "L -> infinito resulta em tensão crítica nula"), map[string]string{
 		"E_GPa": strconv.Itoa(eGPa),
 		"R_mm":  strconv.Itoa(rMm),
 		"L_m":   fmt2(L),

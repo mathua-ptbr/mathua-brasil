@@ -21,9 +21,9 @@ func groupChoice(question, correct, explanation string, distractors ...string) g
 // otherAnswer flips a yes/no answer so a pool always contains both.
 func otherAnswer(a string) string {
 	if a == "yes" {
-		return "no"
+		return "não"
 	}
-	return "yes"
+	return "sim"
 }
 
 // choicesFor builds plausible distractors for an answer that may be numeric or
@@ -40,8 +40,8 @@ func choicesFor(answer string) []string {
 // graded multiple_choice, so a bare "yes" with no options cannot be answered in
 // the client.
 func groupYesNo(question, answer, explanation string) generator.Problem {
-	clean := strings.ReplaceAll(question, " (yes/no)", "")
-	clean = strings.ReplaceAll(clean, "(yes/no)", "")
+	clean := strings.ReplaceAll(question, " (sim/não)", "")
+	clean = strings.ReplaceAll(clean, "(sim/não)", "")
 	return groupChoice(clean, answer, explanation, otherAnswer(answer))
 }
 
@@ -59,12 +59,12 @@ func (g *pGroupGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		prime, center           int
 	}
 	concretes := []concrete{
-		{"Q_8", "The quaternion group Q_8 has order 8. What is the order of its center? (enter a number)", "The center of Q_8 is {1, -1}, of order 2.", 2, 2},
-		{"D_4", "The dihedral group D_4 has order 8. What is the order of its center? (enter a number)", "Only the identity and the half-turn commute with everything, so the center has order 2.", 2, 2},
-		{"D_8", "The dihedral group D_8 of order 16 has what order of center? (enter a number)", "A dihedral group of order 2n has center of order 2 when n is even, which includes D_8.", 2, 2},
-		{"Z_9", "The cyclic group Z_9 is abelian. What is the order of its center? (enter a number)", "Every element of an abelian group is central, so the center is the whole group.", 3, 9},
-		{"V_4", "The Klein four-group V_4 has what order of center? (enter a number)", "V_4 is abelian, so its center is all four elements.", 2, 4},
-		{"Heisenberg(3)", "The Heisenberg group over F_3 has order 27. What is the order of its center? (enter a number)", "The center is the scalar matrices, three of them.", 3, 3},
+		{"Q_8", "O grupo dos quatérnios Q_8 tem ordem 8. Qual é a ordem do seu centro? (digite um número)", "O centro de Q_8 é {1, -1}, de ordem 2.", 2, 2},
+		{"D_4", "O grupo diedral D_4 tem ordem 8. Qual é a ordem do seu centro? (digite um número)", "Apenas a identidade e a meia-volta comutam com tudo, então o centro tem ordem 2.", 2, 2},
+		{"D_8", "O grupo diedral D_8 de ordem 16 tem qual ordem de centro? (digite um número)", "Um grupo diedral de ordem 2n tem centro de ordem 2 quando n é par, o que inclui D_8.", 2, 2},
+		{"Z_9", "O grupo cíclico Z_9 é abeliano. Qual é a ordem do seu centro? (digite um número)", "Todo elemento de um grupo abeliano é central, então o centro é o grupo inteiro.", 3, 9},
+		{"V_4", "O grupo de Klein V_4 tem qual ordem de centro? (digite um número)", "V_4 é abeliano, então seu centro é todos os quatro elementos.", 2, 4},
+		{"Heisenberg(3)", "O grupo de Heisenberg sobre F_3 tem ordem 27. Qual é a ordem do seu centro? (digite um número)", "O centro é formado pelas matrizes escalares, três delas.", 3, 3},
 	}
 	if rand.Intn(3) == 0 {
 		c := concretes[rand.Intn(len(concretes))]
@@ -87,9 +87,9 @@ func (g *pGroupGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		order *= p
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("A finite group G has order %d = %d^%d. Its center is nontrivial and |Z(G)| is divisible by %d. What is the least possible value of |Z(G)|? (enter a number)", order, p, k, p),
+		Question:    fmt.Sprintf("Um grupo finito G tem ordem %d = %d^%d. Seu centro é não trivial e |Z(G)| é divisível por %d. Qual é o menor valor possível de |Z(G)|? (digite um número)", order, p, k, p),
 		Answer:      strconv.Itoa(p),
-		Explanation: fmt.Sprintf("The class equation forces |Z(G)| to be a positive multiple of %d, and a group of order %d with center of order %d exists, so the least value is %d.", p, order, p, p),
+		Explanation: fmt.Sprintf("A equação de classes força |Z(G)| a ser um múltiplo positivo de %d, e existe um grupo de ordem %d com centro de ordem %d, então o menor valor é %d.", p, order, p, p),
 		Facts: map[string]string{
 			"kind": "least", "prime": strconv.Itoa(p),
 			"order": strconv.Itoa(order), "answer": strconv.Itoa(p),

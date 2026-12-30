@@ -243,8 +243,8 @@ func (g *jacobiGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 
 	ans := computeJacobi(a, n)
 	ansStr := strconv.Itoa(ans)
-	question := fmt.Sprintf("Compute the Jacobi symbol (a/n) for a = %d and n = %d. (enter 1 or -1)", a, n)
-	explanation := fmt.Sprintf("Subgoal 1: State governing formula. The Jacobi symbol (a/n) extends the Legendre symbol multiplicatively across prime factors of odd modulus n.\nSubgoal 2: Substitute parameters. Substitute a = %d and n = %d into quadratic reciprocity and reduction identities.\nSubgoal 3: Evaluate and simplify. Successive reduction yields (a/n) = %s.", a, n, ansStr)
+	question := fmt.Sprintf("Calcule o símbolo de Jacobi (a/n) para a = %d e n = %d. (digite 1 ou -1)", a, n)
+	explanation := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. O símbolo de Jacobi (a/n) estende o símbolo de Legendre multiplicativamente pelos fatores primos do módulo ímpar n.\nSubobjetivo 2: Substituir os parâmetros. Substitua a = %d e n = %d nas identidades de reciprocidade quadrática e de redução.\nSubobjetivo 3: Avaliar e simplificar. A redução sucessiva resulta em (a/n) = %s.", a, n, ansStr)
 
 	return generator.Problem{
 		Question:    question,
@@ -293,8 +293,8 @@ func (g *discreteLogGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	h := powMod(gElem, x, p)
 
 	ansStr := strconv.Itoa(x)
-	question := fmt.Sprintf("Modulo %d, the element %d is a primitive root. Find x with %d^x = %d (mod %d), where 1 <= x <= %d. (enter a number)", p, gElem, gElem, h, p, p-1)
-	explanation := fmt.Sprintf("Subgoal 1: State governing formula. The discrete logarithm x satisfies g^x = h (mod p) for primitive root g modulo prime p.\nSubgoal 2: Substitute parameters. Set generator base %d, target value %d and prime modulus %d.\nSubgoal 3: Evaluate and simplify. Successive modular exponentiation gives %d^%d = %d (mod %d), so x = %s.", gElem, h, p, gElem, x, h, p, ansStr)
+	question := fmt.Sprintf("Módulo %d, o elemento %d é uma raiz primitiva. Encontre x com %d^x = %d (mod %d), onde 1 <= x <= %d. (digite um número)", p, gElem, gElem, h, p, p-1)
+	explanation := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. O logaritmo discreto x satisfaz g^x = h (mod p) para a raiz primitiva g módulo o primo p.\nSubobjetivo 2: Substituir os parâmetros. Defina a base geradora %d, o valor alvo %d e o módulo primo %d.\nSubobjetivo 3: Avaliar e simplificar. A exponenciação modular sucessiva dá %d^%d = %d (mod %d), logo x = %s.", gElem, h, p, gElem, x, h, p, ansStr)
 
 	return generator.Problem{
 		Question:    question,
@@ -334,8 +334,8 @@ func (g *modularSqrtGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	a := (r * r) % p
 
 	ansStr := strconv.Itoa(r)
-	question := fmt.Sprintf("Solve x^2 = %d (mod %d) for the smaller root x in 1..%d. (enter a number)", a, p, p-1)
-	explanation := fmt.Sprintf("Subgoal 1: State governing formula. The quadratic congruence x^2 = a (mod p) has two roots r and p - r in 1..(p-1).\nSubgoal 2: Substitute parameters. Substitute residue a = %d and prime modulus p = %d.\nSubgoal 3: Evaluate and simplify. The square roots are %d and %d, with smaller root x = %s.", a, p, r, p-r, ansStr)
+	question := fmt.Sprintf("Resolva x^2 = %d (mod %d) para a menor raiz x em 1..%d. (digite um número)", a, p, p-1)
+	explanation := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. A congruência quadrática x^2 = a (mod p) tem duas raízes r e p - r em 1..(p-1).\nSubobjetivo 2: Substituir os parâmetros. Substitua o resíduo a = %d e o módulo primo p = %d.\nSubobjetivo 3: Avaliar e simplificar. As raízes quadradas são %d e %d, com menor raiz x = %s.", a, p, r, p-r, ansStr)
 
 	return generator.Problem{
 		Question:    question,
@@ -372,8 +372,8 @@ func (g *twoSquaresGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	}
 
 	ansStr := strconv.Itoa(count)
-	question := fmt.Sprintf("How many integer pairs (x, y), counting signs and order, satisfy x^2 + y^2 = %d? (enter a number)", n)
-	explanation := fmt.Sprintf("Subgoal 1: State governing formula. By Jacobi's two-square theorem, r_2(n) = 4(d_1(n) - d_3(n)) counts ordered signed coordinate pairs (x, y) with x^2 + y^2 = n.\nSubgoal 2: Substitute parameters. Substitute n = %d and test integer coordinate lattice points.\nSubgoal 3: Evaluate and simplify. Enumerating valid signed pairs yields %s solutions.", n, ansStr)
+	question := fmt.Sprintf("Quantos pares de inteiros (x, y), contando sinais e ordem, satisfazem x^2 + y^2 = %d? (digite um número)", n)
+	explanation := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. Pelo teorema dos dois quadrados de Jacobi, r_2(n) = 4(d_1(n) - d_3(n)) conta pares ordenados com sinal (x, y) tais que x^2 + y^2 = n.\nSubobjetivo 2: Substituir os parâmetros. Substitua n = %d e teste os pontos de coordenadas inteiras da rede.\nSubobjetivo 3: Avaliar e simplificar. A enumeração dos pares com sinal válidos resulta em %s soluções.", n, ansStr)
 
 	return generator.Problem{
 		Question:    question,
@@ -472,8 +472,8 @@ func (g *pellGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	c := pool[rand.Intn(len(pool))]
 
 	ansStr := strconv.Itoa(c.x)
-	question := fmt.Sprintf("Find the smallest positive integer x for which Pell's equation x^2 - %d*y^2 = 1 has a positive integer solution y. (enter a number)", c.d)
-	explanation := fmt.Sprintf("Subgoal 1: State governing formula. Pell's equation x^2 - d*y^2 = 1 has fundamental solution (x_1, y_1) obtained from continued fraction convergents of sqrt(d).\nSubgoal 2: Substitute parameters. Substitute d = %d to evaluate x^2 - %d*y^2 = 1.\nSubgoal 3: Evaluate and simplify. Minimal positive integer solution is x = %s (with y = %d).", c.d, c.d, ansStr, c.y)
+	question := fmt.Sprintf("Encontre o menor inteiro positivo x para o qual a equação de Pell x^2 - %d*y^2 = 1 tem uma solução inteira positiva y. (digite um número)", c.d)
+	explanation := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. A equação de Pell x^2 - d*y^2 = 1 tem solução fundamental (x_1, y_1) obtida a partir dos convergentes da fração continuada de sqrt(d).\nSubobjetivo 2: Substituir os parâmetros. Substitua d = %d para avaliar x^2 - %d*y^2 = 1.\nSubobjetivo 3: Avaliar e simplificar. A solução inteira positiva mínima é x = %s (com y = %d).", c.d, c.d, ansStr, c.y)
 
 	return generator.Problem{
 		Question:    question,
@@ -500,8 +500,8 @@ func (g *pisanoGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	period := computePisano(n)
 	ansStr := strconv.Itoa(period)
 
-	question := fmt.Sprintf("The Fibonacci sequence starts F0 = 0, F1 = 1 and satisfies F(n) = F(n-1) + F(n-2). What is its Pisano period modulo %d, the smallest k > 0 with F(k) = 0 and F(k+1) = 1 mod %d? (enter a number)", n, n)
-	explanation := fmt.Sprintf("Subgoal 1: State governing formula. The Pisano period pi(n) is the length of the repetition cycle of Fibonacci numbers modulo n.\nSubgoal 2: Substitute parameters. Iterate consecutive Fibonacci pairs modulo %d starting from (0, 1).\nSubgoal 3: Evaluate and simplify. The initial pair (0, 1) first repeats after %s steps, giving pi(%d) = %s.", n, ansStr, n, ansStr)
+	question := fmt.Sprintf("A sequência de Fibonacci começa com F0 = 0, F1 = 1 e satisfaz F(n) = F(n-1) + F(n-2). Qual é o seu período de Pisano módulo %d, o menor k > 0 com F(k) = 0 e F(k+1) = 1 mod %d? (digite um número)", n, n)
+	explanation := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. O período de Pisano pi(n) é o comprimento do ciclo de repetição dos números de Fibonacci módulo n.\nSubobjetivo 2: Substituir os parâmetros. Itere pares consecutivos de Fibonacci módulo %d começando de (0, 1).\nSubobjetivo 3: Avaliar e simplificar. O par inicial (0, 1) se repete pela primeira vez após %s passos, dando pi(%d) = %s.", n, ansStr, n, ansStr)
 
 	return generator.Problem{
 		Question:    question,
@@ -528,8 +528,8 @@ func (g *carmichaelFunctionGen) Generate(ctx generator.GeneratorContext) generat
 	ans := computeCarmichael(n)
 	ansStr := strconv.Itoa(ans)
 
-	question := fmt.Sprintf("What is the Carmichael function lambda(%d), the exponent of the multiplicative group modulo %d? (enter a number)", n, n)
-	explanation := fmt.Sprintf("Subgoal 1: State governing formula. The Carmichael function lambda(n) is the lcm of prime power components lambda(p^k), where lambda(2^k) = 2^(k-2) for k >= 3 and lambda(p^k) = phi(p^k) for odd primes.\nSubgoal 2: Substitute parameters. Factor n = %d into prime powers and compute the exponent of each component.\nSubgoal 3: Evaluate and simplify. Taking the least common multiple across all components gives lambda(%d) = %s.", n, n, ansStr)
+	question := fmt.Sprintf("Qual é a função de Carmichael lambda(%d), o expoente do grupo multiplicativo módulo %d? (digite um número)", n, n)
+	explanation := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. A função de Carmichael lambda(n) é o mmc das componentes de potências de primos lambda(p^k), onde lambda(2^k) = 2^(k-2) para k >= 3 e lambda(p^k) = phi(p^k) para primos ímpares.\nSubobjetivo 2: Substituir os parâmetros. Fatore n = %d em potências de primos e calcule o expoente de cada componente.\nSubobjetivo 3: Avaliar e simplificar. Tomando o mínimo múltiplo comum de todas as componentes obtém-se lambda(%d) = %s.", n, n, ansStr)
 
 	return generator.Problem{
 		Question:    question,
@@ -589,8 +589,8 @@ func (g *primeGapGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		ans = next - pVal
 		ansStr := strconv.Itoa(ans)
 
-		question = fmt.Sprintf("What is the gap between %d and the next larger prime? (enter a number)", pVal)
-		explanation = fmt.Sprintf("Subgoal 1: State governing formula. A prime gap g = p_{n+1} - p_n measures the difference between consecutive primes.\nSubgoal 2: Substitute parameters. Identify the prime immediately following %d.\nSubgoal 3: Evaluate and simplify. The next prime after %d is %d, giving gap %d - %d = %s.", pVal, pVal, next, next, pVal, ansStr)
+		question = fmt.Sprintf("Qual é a lacuna entre %d e o próximo primo maior? (digite um número)", pVal)
+		explanation = fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. Uma lacuna entre primos g = p_{n+1} - p_n mede a diferença entre primos consecutivos.\nSubobjetivo 2: Substituir os parâmetros. Identifique o primo imediatamente seguinte a %d.\nSubobjetivo 3: Avaliar e simplificar. O próximo primo após %d é %d, dando lacuna %d - %d = %s.", pVal, pVal, next, next, pVal, ansStr)
 	} else {
 		minVal := mathutil.ScaleInt(ctx.Difficulty, 10, 80)
 		maxVal := mathutil.ScaleInt(ctx.Difficulty, 50, 250)
@@ -602,8 +602,8 @@ func (g *primeGapGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		ans = next
 		ansStr := strconv.Itoa(ans)
 
-		question = fmt.Sprintf("What is the smallest prime greater than %d? (enter a number)", pVal)
-		explanation = fmt.Sprintf("Subgoal 1: State governing formula. Find the minimal integer p > n that has no positive divisors other than 1 and itself.\nSubgoal 2: Substitute parameters. Test sequential integers strictly greater than %d for primality.\nSubgoal 3: Evaluate and simplify. The first prime reached above %d is %s.", pVal, pVal, ansStr)
+		question = fmt.Sprintf("Qual é o menor primo maior que %d? (digite um número)", pVal)
+		explanation = fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. Encontre o menor inteiro p > n que não tem divisores positivos além de 1 e ele mesmo.\nSubobjetivo 2: Substituir os parâmetros. Teste inteiros sequenciais estritamente maiores que %d quanto à primalidade.\nSubobjetivo 3: Avaliar e simplificar. O primeiro primo encontrado acima de %d é %s.", pVal, pVal, ansStr)
 	}
 
 	ansStr := strconv.Itoa(ans)

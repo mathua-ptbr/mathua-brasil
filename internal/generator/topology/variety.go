@@ -17,11 +17,11 @@ func distinctDistractors(correct string, candidates ...string) []string {
 		}
 	}
 	fallbacks := []string{
-		"not enough information is provided",
-		"only on compact subspaces",
-		"none of the other choices holds",
-		"holds only for finite sets",
-		"diverges everywhere",
+		"não há informação suficiente fornecida",
+		"apenas em subespaços compactos",
+		"nenhuma das outras alternativas é válida",
+		"vale apenas para conjuntos finitos",
+		"diverge em todos os pontos",
 	}
 	for _, fb := range fallbacks {
 		if len(out) == 3 {

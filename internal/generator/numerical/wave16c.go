@@ -11,57 +11,57 @@ var wave16FamiliesC = map[string][3]func() w16Trio{
 			sigma := w16Limit(1, 10)
 			k := w16Limit(2, 9)
 			n := k * k
-			return w16Mk(fmt.Sprintf("A Monte Carlo average uses %d independent samples with standard deviation %d. What is its standard error?", n, sigma), sigma/k,
-				fmt.Sprintf("The error is %d/sqrt(%d) = %d/%d = %d.", sigma, n, sigma, k, sigma/k))
+			return w16Mk(fmt.Sprintf("Uma média de Monte Carlo usa %d amostras independentes com desvio padrão %d. Qual é o seu erro padrão?", n, sigma), sigma/k,
+				fmt.Sprintf("O erro é %d/sqrt(%d) = %d/%d = %d.", sigma, n, sigma, k, sigma/k))
 		},
 		func() w16Trio {
 			n := w16Limit(1, 20) * 100
-			return w16Mk(fmt.Sprintf("A Monte Carlo estimate uses %d samples. How many samples are needed to halve the standard error?", n), 4*n,
-				fmt.Sprintf("The error falls with the square root of the count, so halving it needs four times the samples: %d.", 4*n))
+			return w16Mk(fmt.Sprintf("Uma estimativa de Monte Carlo usa %d amostras. Quantas amostras são necessárias para reduzir o erro padrão pela metade?", n), 4*n,
+				fmt.Sprintf("O erro cai com a raiz quadrada da contagem, então reduzi-lo à metade exige quatro vezes mais amostras: %d.", 4*n))
 		},
 		func() w16Trio {
 			f := w16Limit(2, 10)
-			return w16Mk(fmt.Sprintf("A simulation must reduce its standard error by a factor of %d. By what factor must the sample count grow?", f), f*f,
-				fmt.Sprintf("The count must grow by the square of the error factor, %d squared = %d.", f, f*f))
+			return w16Mk(fmt.Sprintf("Uma simulação deve reduzir seu erro padrão por um fator de %d. Por qual fator a contagem de amostras deve crescer?", f), f*f,
+				fmt.Sprintf("A contagem deve crescer pelo quadrado do fator de erro, %d ao quadrado = %d.", f, f*f))
 		},
 	},
 	"numa.stochastic.antithetic": {
 		func() w16Trio {
 			pairs := w16Limit(10, 200)
-			return w16Mk(fmt.Sprintf("An antithetic estimator uses %d pairs, each costing two evaluations. How many evaluations does it perform?", pairs), 2*pairs,
-				fmt.Sprintf("Two evaluations per pair times %d pairs gives %d.", pairs, 2*pairs))
+			return w16Mk(fmt.Sprintf("Um estimador antitético usa %d pares, cada um custando duas avaliações. Quantas avaliações ele realiza?", pairs), 2*pairs,
+				fmt.Sprintf("Duas avaliações por par vezes %d pares dá %d.", pairs, 2*pairs))
 		},
 		func() w16Trio {
 			rho := -10 * w16Limit(1, 9)
-			return w16Mk(fmt.Sprintf("Two antithetic responses have correlation %d percent. The pair average has variance sigma squared (1 + rho)/2. What percentage of sigma squared is that?", rho), (100+rho)/2,
-				fmt.Sprintf("The factor is (100 + (%d))/2 percent = %d percent.", rho, (100+rho)/2))
+			return w16Mk(fmt.Sprintf("Duas respostas antitéticas têm correlação de %d por cento. A média do par tem variância sigma ao quadrado (1 + rho)/2. Que porcentagem de sigma ao quadrado é isso?", rho), (100+rho)/2,
+				fmt.Sprintf("O fator é (100 + (%d))/2 por cento = %d por cento.", rho, (100+rho)/2))
 		},
 		func() w16Trio {
 			pairs := w16Limit(10, 300)
-			return w16Mk(fmt.Sprintf("An antithetic estimator uses %d pairs, each built from one uniform draw and its complement. How many distinct uniform draws does it generate?", pairs), pairs,
-				fmt.Sprintf("Each pair needs one fresh uniform, because the partner is its complement, so %d draws.", pairs))
+			return w16Mk(fmt.Sprintf("Um estimador antitético usa %d pares, cada um construído a partir de um sorteio uniforme e seu complemento. Quantos sorteios uniformes distintos ele gera?", pairs), pairs,
+				fmt.Sprintf("Cada par precisa de um uniforme novo, pois o parceiro é seu complemento, então %d sorteios.", pairs))
 		},
 	},
 	"numa.stochastic.control_variates": {
 		func() w16Trio {
 			rho := 10 * w16Limit(1, 9)
-			return w16Mk(fmt.Sprintf("A control variate has correlation %d percent with the estimator. The variance falls to (10000 - rho squared)/10000 of its value. What percentage of the original variance remains?", rho),
+			return w16Mk(fmt.Sprintf("Uma variável de controle tem correlação de %d por cento com o estimador. A variância cai para (10000 - rho ao quadrado)/10000 de seu valor. Que porcentagem da variância original permanece?", rho),
 				100-rho*rho/100,
-				fmt.Sprintf("The remaining fraction is 100 - %d squared/100 = %d percent.", rho, 100-rho*rho/100))
+				fmt.Sprintf("A fração restante é 100 - %d ao quadrado/100 = %d por cento.", rho, 100-rho*rho/100))
 		},
 		func() w16Trio {
 			cov := w16Limit(1, 20)
 			vr := w16Limit(1, 5) * 10
-			return w16Mk(fmt.Sprintf("A control variate has covariance %d with the estimator and variance %d. What is the optimal coefficient beta = cov/var, in percent?", cov, vr), 100*cov/vr,
-				fmt.Sprintf("The coefficient is %d/%d = %d percent.", cov, vr, 100*cov/vr))
+			return w16Mk(fmt.Sprintf("Uma variável de controle tem covariância %d com o estimador e variância %d. Qual é o coeficiente ótimo beta = cov/var, em porcentagem?", cov, vr), 100*cov/vr,
+				fmt.Sprintf("O coeficiente é %d/%d = %d por cento.", cov, vr, 100*cov/vr))
 		},
 		func() w16Trio {
 			x := w16Limit(10, 50)
 			beta := w16Limit(1, 4)
 			y := w16Limit(1, 9)
 			mu := w16Limit(1, 5)
-			return w16Mk(fmt.Sprintf("A control-variate estimator has X = %d, beta = %d, Y = %d and known mean mu = %d. What is X - beta(Y - mu)?", x, beta, y, mu), x-beta*(y-mu),
-				fmt.Sprintf("The correction is %d · (%d - %d) = %d, so the estimate is %d - %d = %d.", beta, y, mu, beta*(y-mu), x, beta*(y-mu), x-beta*(y-mu)))
+			return w16Mk(fmt.Sprintf("Um estimador com variável de controle tem X = %d, beta = %d, Y = %d e média conhecida mu = %d. Quanto é X - beta(Y - mu)?", x, beta, y, mu), x-beta*(y-mu),
+				fmt.Sprintf("A correção é %d · (%d - %d) = %d, então a estimativa é %d - %d = %d.", beta, y, mu, beta*(y-mu), x, beta*(y-mu), x-beta*(y-mu)))
 		},
 	},
 	"numa.stochastic.importance": {
@@ -69,54 +69,54 @@ var wave16FamiliesC = map[string][3]func() w16Trio{
 			q := w16Limit(2, 10)
 			k := w16Limit(2, 10)
 			p := q * k
-			return w16Mk(fmt.Sprintf("A sample has target density %d and proposal density %d. What is its importance weight p/q?", p, q), k,
-				fmt.Sprintf("The weight is %d/%d = %d.", p, q, k))
+			return w16Mk(fmt.Sprintf("Uma amostra tem densidade alvo %d e densidade proposta %d. Qual é seu peso de importância p/q?", p, q), k,
+				fmt.Sprintf("O peso é %d/%d = %d.", p, q, k))
 		},
 		func() w16Trio {
 			q := []int{1, 2, 4, 5, 10, 20, 25}[w16Limit(0, 6)]
-			return w16Mk(fmt.Sprintf("A sample is drawn from a proposal with density %d while the target has density 1. What is the importance weight as a percentage of the target density?", q), 100/q,
-				fmt.Sprintf("The weight is 1/%d, which is %d percent.", q, 100/q))
+			return w16Mk(fmt.Sprintf("Uma amostra é sorteada de uma proposta com densidade %d enquanto o alvo tem densidade 1. Qual é o peso de importância como porcentagem da densidade alvo?", q), 100/q,
+				fmt.Sprintf("O peso é 1/%d, que é %d por cento.", q, 100/q))
 		},
 		func() w16Trio {
 			n := w16Limit(50, 500)
-			return w16Mk(fmt.Sprintf("A importance-sampling run gives every one of %d samples the same weight. What is the effective sample size?", n), n,
-				fmt.Sprintf("Equal weights leave the effective size equal to the sample count, %d.", n))
+			return w16Mk(fmt.Sprintf("Uma execução de amostragem por importância dá a cada uma das %d amostras o mesmo peso. Qual é o tamanho efetivo da amostra?", n), n,
+				fmt.Sprintf("Pesos iguais deixam o tamanho efetivo igual à contagem de amostras, %d.", n))
 		},
 	},
 	"numa.stochastic.stratified": {
 		func() w16Trio {
 			strata := w16Limit(2, 10)
 			per := w16Limit(5, 40)
-			return w16Mk(fmt.Sprintf("A stratified estimator draws %d samples from each of %d strata. How many samples does it draw in total?", per, strata), per*strata,
-				fmt.Sprintf("%d per stratum times %d strata gives %d.", per, strata, per*strata))
+			return w16Mk(fmt.Sprintf("Um estimador estratificado sorteia %d amostras de cada um de %d estratos. Quantas amostras ele sorteia no total?", per, strata), per*strata,
+				fmt.Sprintf("%d por estrato vezes %d estratos dá %d.", per, strata, per*strata))
 		},
 		func() w16Trio {
 			between := 10 * w16Limit(1, 9)
-			return w16Mk(fmt.Sprintf("Between-stratum variation accounts for %d percent of the total variance and stratification removes it. What percentage of the variance remains?", between), 100-between,
-				fmt.Sprintf("Removing %d percent leaves %d percent.", between, 100-between))
+			return w16Mk(fmt.Sprintf("A variação entre estratos responde por %d por cento da variância total e a estratificação a remove. Que porcentagem da variância permanece?", between), 100-between,
+				fmt.Sprintf("Remover %d por cento deixa %d por cento.", between, 100-between))
 		},
 		func() w16Trio {
 			total := w16Limit(2, 10) * 100
 			strata := w16Limit(2, 10)
-			return w16Mk(fmt.Sprintf("A stratified run uses proportional allocation with %d samples over %d strata. How many samples does each stratum receive?", total, strata), total/strata,
-				fmt.Sprintf("Proportional allocation divides evenly here: %d/%d = %d.", total, strata, total/strata))
+			return w16Mk(fmt.Sprintf("Uma execução estratificada usa alocação proporcional com %d amostras em %d estratos. Quantas amostras cada estrato recebe?", total, strata), total/strata,
+				fmt.Sprintf("A alocação proporcional divide igualmente aqui: %d/%d = %d.", total, strata, total/strata))
 		},
 	},
 	"numa.stochastic.quasi": {
 		func() w16Trio {
 			e := 2 * w16Limit(1, 6)
-			return w16Mk(fmt.Sprintf("A quasi-Monte Carlo rule uses 10 to the power %d points, where its error is about 1/N and the random error is about 1/sqrt(N). How many decimal digits better than random sampling is it?", e), e/2,
-				fmt.Sprintf("The two exponents are %d and %d, so the gain is %d digits.", e, e/2, e/2))
+			return w16Mk(fmt.Sprintf("Uma regra de quase-Monte Carlo usa 10 elevado a %d pontos, onde seu erro é cerca de 1/N e o erro aleatório é cerca de 1/sqrt(N). Quantos dígitos decimais melhor que a amostragem aleatória ela é?", e), e/2,
+				fmt.Sprintf("Os dois expoentes são %d e %d, então o ganho é %d dígitos.", e, e/2, e/2))
 		},
 		func() w16Trio {
 			d := w16Limit(2, 8)
-			return w16Mk(fmt.Sprintf("The quasi-Monte Carlo error bound carries a factor (log N) to the power d. Enter the exponent d for a %d-dimensional integral.", d), d,
-				fmt.Sprintf("The dimension is the exponent of the logarithm, so d = %d.", d))
+			return w16Mk(fmt.Sprintf("O limitante de erro de quase-Monte Carlo carrega um fator (log N) elevado a d. Informe o expoente d para uma integral de dimensão %d.", d), d,
+				fmt.Sprintf("A dimensão é o expoente do logaritmo, então d = %d.", d))
 		},
 		func() w16Trio {
 			n := w16Limit(1, 10) * 1000
-			return w16Mk(fmt.Sprintf("A low-discrepancy sequence supplies %d points. How many points does the rule evaluate?", n), n,
-				fmt.Sprintf("The rule evaluates every point once, so %d evaluations.", n))
+			return w16Mk(fmt.Sprintf("Uma sequência de baixa discrepância fornece %d pontos. Quantos pontos a regra avalia?", n), n,
+				fmt.Sprintf("A regra avalia cada ponto uma vez, então %d avaliações.", n))
 		},
 	},
 	"numa.stochastic.metropolis": {
@@ -126,56 +126,56 @@ var wave16FamiliesC = map[string][3]func() w16Trio{
 			if accept > 100 {
 				accept = 100
 			}
-			return w16Mk(fmt.Sprintf("A Metropolis-Hastings proposal has acceptance ratio %d percent. What is the acceptance probability in percent?", ratio), accept,
-				fmt.Sprintf("The acceptance probability is the minimum of the ratio and one, so %d percent.", accept))
+			return w16Mk(fmt.Sprintf("Uma proposta de Metropolis-Hastings tem razão de aceitação de %d por cento. Qual é a probabilidade de aceitação em porcentagem?", ratio), accept,
+				fmt.Sprintf("A probabilidade de aceitação é o mínimo entre a razão e um, então %d por cento.", accept))
 		},
 		func() w16Trio {
 			piX := w16Limit(2, 10)
 			piY := w16Limit(1, piX)
-			return w16Mk(fmt.Sprintf("A symmetric proposal moves from a point with target density %d to one with density %d. What is the acceptance probability in percent?", piX, piY), 100*piY/piX,
-				fmt.Sprintf("The ratio is %d/%d, so the probability is %d percent.", piY, piX, 100*piY/piX))
+			return w16Mk(fmt.Sprintf("Uma proposta simétrica se move de um ponto com densidade alvo %d para um com densidade %d. Qual é a probabilidade de aceitação em porcentagem?", piX, piY), 100*piY/piX,
+				fmt.Sprintf("A razão é %d/%d, então a probabilidade é %d por cento.", piY, piX, 100*piY/piX))
 		},
 		func() w16Trio {
 			n := w16Limit(2, 10) * 100
 			rate := w16Limit(1, 9) * 10
-			return w16Mk(fmt.Sprintf("A chain makes %d proposals and accepts %d percent of them. How many proposals are accepted?", n, rate), n*rate/100,
-				fmt.Sprintf("%d percent of %d is %d.", rate, n, n*rate/100))
+			return w16Mk(fmt.Sprintf("Uma cadeia faz %d propostas e aceita %d por cento delas. Quantas propostas são aceitas?", n, rate), n*rate/100,
+				fmt.Sprintf("%d por cento de %d é %d.", rate, n, n*rate/100))
 		},
 	},
 	"numa.stochastic.gibbs": {
 		func() w16Trio {
 			d := w16Limit(2, 12)
-			return w16Mk(fmt.Sprintf("A Gibbs sampler updates every coordinate once per sweep. How many updates does one sweep of a %d-dimensional target perform?", d), d,
-				fmt.Sprintf("One sweep updates each of the %d coordinates once.", d))
+			return w16Mk(fmt.Sprintf("Um amostrador de Gibbs atualiza cada coordenada uma vez por varredura. Quantas atualizações uma varredura de um alvo %d-dimensional realiza?", d), d,
+				fmt.Sprintf("Uma varredura atualiza cada uma das %d coordenadas uma vez.", d))
 		},
 		func() w16Trio {
 			d := w16Limit(2, 12)
 			k := w16Limit(2, 10)
-			return w16Mk(fmt.Sprintf("A Gibbs sampler runs %d sweeps on a %d-dimensional target. How many coordinate updates does it perform?", k, d), k*d,
-				fmt.Sprintf("%d updates per sweep times %d sweeps gives %d.", d, k, k*d))
+			return w16Mk(fmt.Sprintf("Um amostrador de Gibbs executa %d varreduras em um alvo %d-dimensional. Quantas atualizações de coordenadas ele realiza?", k, d), k*d,
+				fmt.Sprintf("%d atualizações por varredura vezes %d varreduras dá %d.", d, k, k*d))
 		},
 		func() w16Trio {
 			n := w16Limit(10, 100)
-			return w16Mk(fmt.Sprintf("A Gibbs sampler draws each coordinate from its exact full conditional. Out of %d proposals, how many are accepted?", n), n,
-				fmt.Sprintf("Every full-conditional draw is accepted, so all %d proposals are accepted.", n))
+			return w16Mk(fmt.Sprintf("Um amostrador de Gibbs sorteia cada coordenada de sua condicional completa exata. De %d propostas, quantas são aceitas?", n), n,
+				fmt.Sprintf("Todo sorteio da condicional completa é aceito, então todas as %d propostas são aceitas.", n))
 		},
 	},
 	"numa.stochastic.bootstrap": {
 		func() w16Trio {
 			n := w16Limit(5, 200)
-			return w16Mk(fmt.Sprintf("A bootstrap resamples a data set of %d observations. How many observations does each replicate contain?", n), n,
-				fmt.Sprintf("Each replicate has the same size as the original sample, %d.", n))
+			return w16Mk(fmt.Sprintf("Um bootstrap reamostra um conjunto de dados de %d observações. Quantas observações cada réplica contém?", n), n,
+				fmt.Sprintf("Cada réplica tem o mesmo tamanho da amostra original, %d.", n))
 		},
 		func() w16Trio {
 			b := w16Limit(2, 20) * 100
 			n := w16Limit(5, 50)
-			return w16Mk(fmt.Sprintf("A bootstrap draws %d replicates, each of size %d. How many observations does it draw in total?", b, n), b*n,
-				fmt.Sprintf("%d replicates times %d observations gives %d.", b, n, b*n))
+			return w16Mk(fmt.Sprintf("Um bootstrap sorteia %d réplicas, cada uma de tamanho %d. Quantas observações ele sorteia no total?", b, n), b*n,
+				fmt.Sprintf("%d réplicas vezes %d observações dá %d.", b, n, b*n))
 		},
 		func() w16Trio {
 			b := w16Limit(2, 20) * 100
-			return w16Mk(fmt.Sprintf("A bootstrap uses %d replicates. How many statistic values does it compute?", b), b,
-				fmt.Sprintf("One statistic per replicate, so %d values.", b))
+			return w16Mk(fmt.Sprintf("Um bootstrap usa %d réplicas. Quantos valores de estatística ele calcula?", b), b,
+				fmt.Sprintf("Uma estatística por réplica, então %d valores.", b))
 		},
 	},
 	"numa.stochastic.rng": {
@@ -184,18 +184,18 @@ var wave16FamiliesC = map[string][3]func() w16Trio{
 			x := w16Limit(1, 9)
 			c := w16Limit(1, 9)
 			m := w16Limit(10, 30)
-			return w16Mk(fmt.Sprintf("A linear congruential generator has a = %d, c = %d and m = %d. Starting from x = %d, what is the next value (a x + c) mod m?", a, c, m, x), (a*x+c)%m,
-				fmt.Sprintf("%d · %d + %d = %d, and %d mod %d = %d.", a, x, c, a*x+c, a*x+c, m, (a*x+c)%m))
+			return w16Mk(fmt.Sprintf("Um gerador linear congruencial tem a = %d, c = %d e m = %d. Partindo de x = %d, qual é o próximo valor (a x + c) mod m?", a, c, m, x), (a*x+c)%m,
+				fmt.Sprintf("%d · %d + %d = %d, e %d mod %d = %d.", a, x, c, a*x+c, a*x+c, m, (a*x+c)%m))
 		},
 		func() w16Trio {
 			m := w16Limit(10, 100)
-			return w16Mk(fmt.Sprintf("A linear congruential generator works modulo %d. What is the largest period it can have?", m), m,
-				fmt.Sprintf("The state space has %d values, so no period can exceed %d.", m, m))
+			return w16Mk(fmt.Sprintf("Um gerador linear congruencial trabalha módulo %d. Qual é o maior período que ele pode ter?", m), m,
+				fmt.Sprintf("O espaço de estados tem %d valores, então nenhum período pode exceder %d.", m, m))
 		},
 		func() w16Trio {
 			k := w16Limit(2, 12)
-			return w16Mk(fmt.Sprintf("A parallel simulation runs %d workers and each needs an independent stream. How many seeds must be chosen?", k), k,
-				fmt.Sprintf("One independent seed per worker, so %d seeds.", k))
+			return w16Mk(fmt.Sprintf("Uma simulação paralela executa %d trabalhadores e cada um precisa de um fluxo independente. Quantas sementes devem ser escolhidas?", k), k,
+				fmt.Sprintf("Uma semente independente por trabalhador, então %d sementes.", k))
 		},
 	},
 }

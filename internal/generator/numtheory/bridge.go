@@ -38,7 +38,7 @@ func (g *ntBridgeGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	case "valuation":
 		return valuationProblem(o)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func ntBridgeProblem(o int, question, answer, explanation string) generator.Problem {
@@ -229,14 +229,14 @@ func ftaProblem(o int) generator.Problem {
 	switch o {
 	case 1:
 		k := ntBridgeOmega(n)
-		return ntBridgeProblem(o, fmt.Sprintf("How many prime factors does %d have, counted with multiplicity? (enter a number)", n), strconv.Itoa(k), fmt.Sprintf("%d factors as %v, so there are %d prime factors with multiplicity.", n, ntBridgePrimeFactors(n), k))
+		return ntBridgeProblem(o, fmt.Sprintf("Quantos fatores primos %d tem, contados com multiplicidade? (digite um número)", n), strconv.Itoa(k), fmt.Sprintf("%d se fatora como %v, então há %d fatores primos com multiplicidade.", n, ntBridgePrimeFactors(n), k))
 	case 2:
 		k := ntBridgeDistinct(n)
-		return ntBridgeProblem(o, fmt.Sprintf("How many distinct prime factors does %d have? (enter a number)", n), strconv.Itoa(k), fmt.Sprintf("%d has the distinct prime factors %v.", n, ntBridgePrimeFactors(n)))
+		return ntBridgeProblem(o, fmt.Sprintf("Quantos fatores primos distintos %d tem? (digite um número)", n), strconv.Itoa(k), fmt.Sprintf("%d tem os fatores primos distintos %v.", n, ntBridgePrimeFactors(n)))
 	default:
 		f := ntBridgePrimeFactors(n)
 		largest := f[len(f)-1]
-		return ntBridgeProblem(o, fmt.Sprintf("What is the largest prime factor of %d? (enter a number)", n), strconv.Itoa(largest), fmt.Sprintf("%d factors as %v, so the largest prime factor is %d.", n, f, largest))
+		return ntBridgeProblem(o, fmt.Sprintf("Qual é o maior fator primo de %d? (digite um número)", n), strconv.Itoa(largest), fmt.Sprintf("%d se fatora como %v, então o maior fator primo é %d.", n, f, largest))
 	}
 }
 
@@ -245,11 +245,11 @@ func arithmeticFunctionsProblem(o int) generator.Problem {
 	case 1:
 		n := 2 + rand.Intn(29)
 		v := ntBridgeSigma2(n)
-		return ntBridgeProblem(o, fmt.Sprintf("What is the sum of the squares of the positive divisors of %d? (enter a number)", n), strconv.Itoa(v), fmt.Sprintf("The divisors of %d are summed after squaring, giving %d.", n, v))
+		return ntBridgeProblem(o, fmt.Sprintf("Qual é a soma dos quadrados dos divisores positivos de %d? (digite um número)", n), strconv.Itoa(v), fmt.Sprintf("Os divisores de %d são somados após a quadratura, resultando em %d.", n, v))
 	case 2:
 		n := 2 + rand.Intn(39)
 		v := ntBridgeSigma(n)
-		return ntBridgeProblem(o, fmt.Sprintf("The function sigma sums the positive divisors of an integer. What is sigma(%d)? (enter a number)", n), strconv.Itoa(v), fmt.Sprintf("The positive divisors of %d add to %d, which is the Dirichlet convolution of the identity with the constant function one.", n, v))
+		return ntBridgeProblem(o, fmt.Sprintf("A função sigma soma os divisores positivos de um inteiro. Qual é sigma(%d)? (digite um número)", n), strconv.Itoa(v), fmt.Sprintf("Os divisores positivos de %d somam %d, que é a convolução de Dirichlet da identidade com a função constante um.", n, v))
 	default:
 		primes := []int{2, 3, 5, 7}
 		pi := rand.Intn(len(primes))
@@ -261,7 +261,7 @@ func arithmeticFunctionsProblem(o int) generator.Problem {
 		a := 1 + rand.Intn(3)
 		b := 1 + rand.Intn(3)
 		v := (a + 1) * (b + 1)
-		return ntBridgeProblem(o, fmt.Sprintf("How many positive divisors does %d^%d * %d^%d have? (enter a number)", p, a, q, b), strconv.Itoa(v), fmt.Sprintf("A divisor chooses an exponent from 0 to %d for %d and from 0 to %d for %d, so there are %d choices.", a, p, b, q, v))
+		return ntBridgeProblem(o, fmt.Sprintf("Quantos divisores positivos tem %d^%d * %d^%d? (digite um número)", p, a, q, b), strconv.Itoa(v), fmt.Sprintf("Um divisor escolhe um expoente de 0 a %d para %d e de 0 a %d para %d, então há %d escolhas.", a, p, b, q, v))
 	}
 }
 
@@ -276,13 +276,13 @@ func gaussianIntegersProblem(o int) generator.Problem {
 	switch o {
 	case 1:
 		v := a*a + b*b
-		return ntBridgeProblem(o, fmt.Sprintf("What is the norm of the Gaussian integer %d + %d i? (enter a number)", a, b), strconv.Itoa(v), fmt.Sprintf("The norm is a squared plus b squared: %d + %d = %d.", a*a, b*b, v))
+		return ntBridgeProblem(o, fmt.Sprintf("Qual é a norma do inteiro gaussiano %d + %d i? (digite um número)", a, b), strconv.Itoa(v), fmt.Sprintf("A norma é a ao quadrado mais b ao quadrado: %d + %d = %d.", a*a, b*b, v))
 	case 2:
 		v := a*c - b*d
-		return ntBridgeProblem(o, fmt.Sprintf("What is the real part of (%d + %d i)(%d + %d i)? (enter a number)", a, b, c, d), strconv.Itoa(v), fmt.Sprintf("Multiply out: the real part is a c minus b d, which is %d.", v))
+		return ntBridgeProblem(o, fmt.Sprintf("Qual é a parte real de (%d + %d i)(%d + %d i)? (digite um número)", a, b, c, d), strconv.Itoa(v), fmt.Sprintf("Multiplique: a parte real é a c menos b d, que é %d.", v))
 	default:
 		v := a*d + b*c
-		return ntBridgeProblem(o, fmt.Sprintf("What is the imaginary part of (%d + %d i)(%d + %d i)? (enter a number)", a, b, c, d), strconv.Itoa(v), fmt.Sprintf("Multiply out: the imaginary part is a d plus b c, which is %d.", v))
+		return ntBridgeProblem(o, fmt.Sprintf("Qual é a parte imaginária de (%d + %d i)(%d + %d i)? (digite um número)", a, b, c, d), strconv.Itoa(v), fmt.Sprintf("Multiplique: a parte imaginária é a d mais b c, que é %d.", v))
 	}
 }
 
@@ -291,15 +291,15 @@ func fourSquaresProblem(o int) generator.Problem {
 	case 1:
 		n := 1 + rand.Intn(100)
 		k := ntBridgeMinSquares(n)
-		return ntBridgeProblem(o, fmt.Sprintf("What is the smallest number of nonzero squares needed to write %d as a sum of squares? (enter a number)", n), strconv.Itoa(k), fmt.Sprintf("By the three-square and two-square criteria, %d needs %d squares and no fewer.", n, k))
+		return ntBridgeProblem(o, fmt.Sprintf("Qual é o menor número de quadrados não nulos necessários para escrever %d como soma de quadrados? (digite um número)", n), strconv.Itoa(k), fmt.Sprintf("Pelos critérios dos três quadrados e dos dois quadrados, %d precisa de %d quadrados e não menos.", n, k))
 	case 2:
 		n := 1 + rand.Intn(50)
 		v := ntBridgeR2(n)
-		return ntBridgeProblem(o, fmt.Sprintf("How many ordered pairs of integers (x, y) satisfy x^2 + y^2 = %d? (enter a number)", n), strconv.Itoa(v), fmt.Sprintf("Counting signs and order, there are %d such pairs for %d.", v, n))
+		return ntBridgeProblem(o, fmt.Sprintf("Quantos pares ordenados de inteiros (x, y) satisfazem x^2 + y^2 = %d? (digite um número)", n), strconv.Itoa(v), fmt.Sprintf("Contando sinais e ordem, há %d tais pares para %d.", v, n))
 	default:
 		n := 1 + rand.Intn(15)
 		v := ntBridgeR4(n)
-		return ntBridgeProblem(o, fmt.Sprintf("How many ordered quadruples of integers (a, b, c, d) satisfy a^2 + b^2 + c^2 + d^2 = %d? (enter a number)", n), strconv.Itoa(v), fmt.Sprintf("The four-square representation count is eight times the sum of the divisors of %d that are not divisible by four, giving %d.", n, v))
+		return ntBridgeProblem(o, fmt.Sprintf("Quantas quádruplas ordenadas de inteiros (a, b, c, d) satisfazem a^2 + b^2 + c^2 + d^2 = %d? (digite um número)", n), strconv.Itoa(v), fmt.Sprintf("A contagem de representações como soma de quatro quadrados é oito vezes a soma dos divisores de %d que não são divisíveis por quatro, resultando em %d.", n, v))
 	}
 }
 
@@ -314,7 +314,7 @@ func henselProblem(o int) generator.Problem {
 	lift := (r + p*t) % (p * p)
 	switch o {
 	case 1:
-		return ntBridgeProblem(o, fmt.Sprintf("The congruence x^2 = %d (mod %d) has the root %d. Use Hensel's lemma to find the root modulo %d that reduces to %d. (enter a number)", a, p, r, p*p, r), strconv.Itoa(lift), fmt.Sprintf("The lift is r - (f(r)/p) times the inverse of 2r modulo p, which gives %d modulo %d.", lift, p*p))
+		return ntBridgeProblem(o, fmt.Sprintf("A congruência x^2 = %d (mod %d) tem a raiz %d. Use o lema de Hensel para encontrar a raiz módulo %d que se reduz a %d. (digite um número)", a, p, r, p*p, r), strconv.Itoa(lift), fmt.Sprintf("O levantamento é r - (f(r)/p) vezes o inverso de 2r módulo p, o que dá %d módulo %d.", lift, p*p))
 	case 2:
 		roots := 0
 		switch ntBridgeLegendre(a, p) {
@@ -325,9 +325,9 @@ func henselProblem(o int) generator.Problem {
 		default:
 			roots = 0
 		}
-		return ntBridgeProblem(o, fmt.Sprintf("How many roots does x^2 = %d (mod %d) have? (enter a number)", a, p), strconv.Itoa(roots), fmt.Sprintf("The Legendre symbol decides the count: a zero residue has one root, a quadratic residue has two and a nonresidue has none. Here the count is %d.", roots))
+		return ntBridgeProblem(o, fmt.Sprintf("Quantas raízes tem x^2 = %d (mod %d)? (digite um número)", a, p), strconv.Itoa(roots), fmt.Sprintf("O símbolo de Legendre decide a contagem: um resíduo nulo tem uma raiz, um resíduo quadrático tem duas e um não resíduo não tem nenhuma. Aqui a contagem é %d.", roots))
 	default:
-		return ntBridgeProblem(o, fmt.Sprintf("In the Hensel lift of the root %d of x^2 = %d (mod %d), the lift has the form %d + %d t. What is the correction t modulo %d? (enter a number)", r, a, p, r, p, p), strconv.Itoa(t), fmt.Sprintf("The correction solves (f(r)/p) + 2r t = 0 modulo p, which gives t = %d.", t))
+		return ntBridgeProblem(o, fmt.Sprintf("No levantamento de Hensel da raiz %d de x^2 = %d (mod %d), o levantamento tem a forma %d + %d t. Qual é a correção t módulo %d? (digite um número)", r, a, p, r, p, p), strconv.Itoa(t), fmt.Sprintf("A correção resolve (f(r)/p) + 2r t = 0 módulo p, o que dá t = %d.", t))
 	}
 }
 
@@ -339,17 +339,17 @@ func fareyProblem(o int) generator.Problem {
 		for m := 1; m <= n; m++ {
 			length += ntBridgePhi(m)
 		}
-		return ntBridgeProblem(o, fmt.Sprintf("How many fractions are in the Farey sequence of order %d? (enter a number)", n), strconv.Itoa(length), fmt.Sprintf("The length is one plus the sum of phi(m) for m from one to %d, which is %d.", n, length))
+		return ntBridgeProblem(o, fmt.Sprintf("Quantas frações há na sequência de Farey de ordem %d? (digite um número)", n), strconv.Itoa(length), fmt.Sprintf("O comprimento é um mais a soma de phi(m) para m de um a %d, que é %d.", n, length))
 	case 2:
 		m := 2 + rand.Intn(29)
 		v := ntBridgePhi(m)
-		return ntBridgeProblem(o, fmt.Sprintf("How many fractions in lowest terms with denominator exactly %d lie between zero and one? (enter a number)", m), strconv.Itoa(v), fmt.Sprintf("Exactly phi(%d) = %d numerators are coprime to %d.", m, v, m))
+		return ntBridgeProblem(o, fmt.Sprintf("Quantas frações em termos mínimos com denominador exatamente %d estão entre zero e um? (digite um número)", m), strconv.Itoa(v), fmt.Sprintf("Exatamente phi(%d) = %d numeradores são coprimos com %d.", m, v, m))
 	default:
 		sum := 0
 		for m := 1; m <= n; m++ {
 			sum += ntBridgePhi(m)
 		}
-		return ntBridgeProblem(o, fmt.Sprintf("What is the sum of phi(m) for m from 1 to %d? (enter a number)", n), strconv.Itoa(sum), fmt.Sprintf("Adding the totients from one to %d gives %d, one less than the Farey length.", n, sum))
+		return ntBridgeProblem(o, fmt.Sprintf("Qual é a soma de phi(m) para m de 1 a %d? (digite um número)", n), strconv.Itoa(sum), fmt.Sprintf("Somando as funções totientes de um a %d obtém-se %d, um a menos que o comprimento de Farey.", n, sum))
 	}
 }
 
@@ -364,13 +364,13 @@ func keyExchangeProblem(o int) generator.Problem {
 	switch o {
 	case 1:
 		v := ntBridgeModPow(g, a*b, p)
-		return ntBridgeProblem(o, fmt.Sprintf("Diffie-Hellman uses prime %d and generator %d. Alice has private exponent %d and Bob has private exponent %d. What is their shared secret modulo %d? (enter a number)", p, g, a, b, p), strconv.Itoa(v), fmt.Sprintf("The shared secret is g raised to a b modulo p, which is %d.", v))
+		return ntBridgeProblem(o, fmt.Sprintf("Diffie-Hellman usa o primo %d e o gerador %d. Alice tem expoente privado %d e Bob tem expoente privado %d. Qual é o segredo compartilhado deles módulo %d? (digite um número)", p, g, a, b, p), strconv.Itoa(v), fmt.Sprintf("O segredo compartilhado é g elevado a a b módulo p, que é %d.", v))
 	case 2:
 		v := ntBridgeModPow(g, a, p)
-		return ntBridgeProblem(o, fmt.Sprintf("With prime %d and generator %d, Alice's private exponent is %d. What public value does she send? (enter a number)", p, g, a), strconv.Itoa(v), fmt.Sprintf("Alice sends g raised to a modulo p, which is %d.", v))
+		return ntBridgeProblem(o, fmt.Sprintf("Com primo %d e gerador %d, o expoente privado de Alice é %d. Qual valor público ela envia? (digite um número)", p, g, a), strconv.Itoa(v), fmt.Sprintf("Alice envia g elevado a a módulo p, que é %d.", v))
 	default:
 		v := ntBridgeModPow(g, a*b*c, p)
-		return ntBridgeProblem(o, fmt.Sprintf("Three parties use prime %d and generator %d with private exponents %d, %d and %d. What is their common secret modulo %d? (enter a number)", p, g, a, b, c, p), strconv.Itoa(v), fmt.Sprintf("The common secret is g raised to a b c modulo p, which is %d.", v))
+		return ntBridgeProblem(o, fmt.Sprintf("Três partes usam o primo %d e o gerador %d com expoentes privados %d, %d e %d. Qual é o segredo comum deles módulo %d? (digite um número)", p, g, a, b, c, p), strconv.Itoa(v), fmt.Sprintf("O segredo comum é g elevado a a b c módulo p, que é %d.", v))
 	}
 }
 
@@ -391,7 +391,7 @@ func quadraticFormsProblem(o int) generator.Problem {
 	}
 	switch o {
 	case 1:
-		return ntBridgeProblem(o, fmt.Sprintf("What is the discriminant of the binary quadratic form %d x^2 + %d x y + %d y^2? (enter a number)", a, b, c), strconv.Itoa(disc), fmt.Sprintf("The discriminant is b squared minus four a c: %d - %d = %d.", b*b, 4*a*c, disc))
+		return ntBridgeProblem(o, fmt.Sprintf("Qual é o discriminante da forma quadrática binária %d x^2 + %d x y + %d y^2? (digite um número)", a, b, c), strconv.Itoa(disc), fmt.Sprintf("O discriminante é b ao quadrado menos quatro a c: %d - %d = %d.", b*b, 4*a*c, disc))
 	case 2:
 		kind := 0
 		if disc < 0 {
@@ -401,12 +401,12 @@ func quadraticFormsProblem(o int) generator.Problem {
 				kind = -1
 			}
 		}
-		return ntBridgeProblem(o, fmt.Sprintf("Classify the form %d x^2 + %d x y + %d y^2. Enter 1 for positive definite, -1 for negative definite and 0 for indefinite. (enter a number)", a, b, c), strconv.Itoa(kind), fmt.Sprintf("The discriminant is %d, so the form is %s.", disc, map[int]string{1: "positive definite", -1: "negative definite", 0: "indefinite"}[kind]))
+		return ntBridgeProblem(o, fmt.Sprintf("Classifique a forma %d x^2 + %d x y + %d y^2. Digite 1 para definida positiva, -1 para definida negativa e 0 para indefinida. (digite um número)", a, b, c), strconv.Itoa(kind), fmt.Sprintf("O discriminante é %d, então a forma é %s.", disc, map[int]string{1: "definida positiva", -1: "definida negativa", 0: "indefinite"}[kind]))
 	default:
 		x := rand.Intn(7) - 3
 		y := rand.Intn(7) - 3
 		v := a*x*x + b*x*y + c*y*y
-		return ntBridgeProblem(o, fmt.Sprintf("What is the value of %d x^2 + %d x y + %d y^2 at x = %d and y = %d? (enter a number)", a, b, c, x, y), strconv.Itoa(v), fmt.Sprintf("Substitute and add: %d.", v))
+		return ntBridgeProblem(o, fmt.Sprintf("Qual é o valor de %d x^2 + %d x y + %d y^2 em x = %d e y = %d? (digite um número)", a, b, c, x, y), strconv.Itoa(v), fmt.Sprintf("Substitua e some: %d.", v))
 	}
 }
 
@@ -425,14 +425,14 @@ func valuationProblem(o int) generator.Problem {
 			n *= p
 		}
 		n *= m
-		return ntBridgeProblem(o, fmt.Sprintf("What is the exponent of %d in the prime factorisation of %d? (enter a number)", p, n), strconv.Itoa(e), fmt.Sprintf("%d divides %d exactly %d times and %d does not divide the remaining factor %d.", p, n, e, p, m))
+		return ntBridgeProblem(o, fmt.Sprintf("Qual é o expoente de %d na fatoração em primos de %d? (digite um número)", p, n), strconv.Itoa(e), fmt.Sprintf("%d divide %d exatamente %d vezes e %d não divide o fator restante %d.", p, n, e, p, m))
 	case 2:
 		n := 5 + rand.Intn(96)
 		sum := 0
 		for q := n / p; q > 0; q /= p {
 			sum += q
 		}
-		return ntBridgeProblem(o, fmt.Sprintf("What is the exponent of %d in the prime factorisation of %d! ? (enter a number)", p, n), strconv.Itoa(sum), fmt.Sprintf("Legendre's formula adds the floors of n over p, p squared and higher powers, giving %d.", sum))
+		return ntBridgeProblem(o, fmt.Sprintf("Qual é o expoente de %d na fatoração em primos de %d! ? (digite um número)", p, n), strconv.Itoa(sum), fmt.Sprintf("A fórmula de Legendre soma os pisos de n sobre p, p ao quadrado e potências maiores, resultando em %d.", sum))
 	default:
 		e := 1 + rand.Intn(5)
 		m := 1 + rand.Intn(20)
@@ -446,6 +446,6 @@ func valuationProblem(o int) generator.Problem {
 		n *= m
 		k := 2 + rand.Intn(4)
 		v := e * k
-		return ntBridgeProblem(o, fmt.Sprintf("If the exponent of %d in %d is %d, what is the exponent of %d in %d^%d? (enter a number)", p, n, e, p, n, k), strconv.Itoa(v), fmt.Sprintf("Valuations add under powers, so the exponent is %d times %d, which is %d.", k, e, v))
+		return ntBridgeProblem(o, fmt.Sprintf("Se o expoente de %d em %d é %d, qual é o expoente de %d em %d^%d? (digite um número)", p, n, e, p, n, k), strconv.Itoa(v), fmt.Sprintf("As valorações se somam sob potências, então o expoente é %d vezes %d, que é %d.", k, e, v))
 	}
 }

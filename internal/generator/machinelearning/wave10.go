@@ -76,21 +76,21 @@ func (g *w10AdaGradGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	switch o {
 	case 1:
 		return w10P(o,
-			fmt.Sprintf("AdaGrad starts at w = %d with accumulator 0, learning rate %d and first gradient %d. What is w after the first update?", w0, eta, g1),
+			fmt.Sprintf("O AdaGrad começa em w = %d com acumulador 0, taxa de aprendizado %d e primeiro gradiente %d. Qual é o w após a primeira atualização?", w0, eta, g1),
 			strconv.Itoa(w1),
-			fmt.Sprintf("The accumulator is %d and its square root is %d. The first update is %d x %d / %d = %d, so w becomes %d.", G1, g1, eta, g1, g1, u1, w1),
+			fmt.Sprintf("O acumulador é %d e sua raiz quadrada é %d. A primeira atualização é %d x %d / %d = %d, então w se torna %d.", G1, g1, eta, g1, g1, u1, w1),
 			facts)
 	case 2:
 		return w10P(o,
-			fmt.Sprintf("An AdaGrad run has first gradient %d and second gradient %d. What is the accumulated squared gradient after the second step?", g1, g2),
+			fmt.Sprintf("Uma execução do AdaGrad tem primeiro gradiente %d e segundo gradiente %d. Qual é o gradiente ao quadrado acumulado após o segundo passo?", g1, g2),
 			strconv.Itoa(G2),
-			fmt.Sprintf("Add the new squared gradient: %d + %d^2 = %d.", G1, g2, G2),
+			fmt.Sprintf("Some o novo gradiente ao quadrado: %d + %d^2 = %d.", G1, g2, G2),
 			facts)
 	default:
 		return w10P(o,
-			fmt.Sprintf("An AdaGrad run has first update %d and second update %d. How much smaller is the second update than the first?", u1, u2),
+			fmt.Sprintf("Uma execução do AdaGrad tem primeira atualização %d e segunda atualização %d. Quanto menor é a segunda atualização em relação à primeira?", u1, u2),
 			strconv.Itoa(u1-u2),
-			fmt.Sprintf("Subtract the updates: %d - %d = %d. The growing accumulator shrinks the second step.", u1, u2, u1-u2),
+			fmt.Sprintf("Subtraia as atualizações: %d - %d = %d. O acumulador crescente diminui o segundo passo.", u1, u2, u1-u2),
 			facts)
 	}
 }

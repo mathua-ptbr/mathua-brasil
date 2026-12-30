@@ -35,7 +35,7 @@ func (g *w6GraphGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	case "cograph":
 		return w6Cograph(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w6G(o int, q, a, ex string, facts map[string]string) generator.Problem {
@@ -293,18 +293,18 @@ func w6Chordal(kp int) generator.Problem {
 			is = 1
 		}
 		w6GI(f, "peo", is)
-		return w6G(kp, fmt.Sprintf("For the graph with vertices 0..%d and edges %s, is the ordering %s a perfect elimination ordering? Enter 1 for yes and 0 for no.", n-1, f["edges"], w6GJoin(order)), strconv.Itoa(is),
-			fmt.Sprintf("A perfect elimination ordering requires the later neighbours of every vertex to form a clique. The answer is %d.", is), f)
+		return w6G(kp, fmt.Sprintf("Para o grafo com vértices 0..%d e arestas %s, a ordenação %s é uma ordenação de eliminação perfeita? Digite 1 para sim e 0 para não.", n-1, f["edges"], w6GJoin(order)), strconv.Itoa(is),
+			fmt.Sprintf("Uma ordenação de eliminação perfeita exige que os vizinhos posteriores de cada vértice formem uma clique. A resposta é %d.", is), f)
 	case 2:
 		has := w6GHasChordlessCycle(adj)
 		w6GI(f, "chordless_cycle", has)
-		return w6G(kp, fmt.Sprintf("For the graph with vertices 0..%d and edges %s, does it contain a chordless cycle of length at least 4? Enter 1 for yes and 0 for no.", n-1, f["edges"]), strconv.Itoa(has),
-			fmt.Sprintf("A chordless cycle is an induced cycle. The answer is %d.", has), f)
+		return w6G(kp, fmt.Sprintf("Para o grafo com vértices 0..%d e arestas %s, ele contém um ciclo sem cordas de comprimento pelo menos 4? Digite 1 para sim e 0 para não.", n-1, f["edges"]), strconv.Itoa(has),
+			fmt.Sprintf("Um ciclo sem cordas é um ciclo induzido. A resposta é %d.", has), f)
 	default:
 		count := w6GMaximalCliques(adj)
 		w6GI(f, "maximal_cliques", count)
-		return w6G(kp, fmt.Sprintf("For the chordal graph with vertices 0..%d and edges %s, how many maximal cliques does it have?", n-1, f["edges"]), strconv.Itoa(count),
-			fmt.Sprintf("List every maximal clique and count them. There are %d.", count), f)
+		return w6G(kp, fmt.Sprintf("Para o grafo cordal com vértices 0..%d e arestas %s, quantas cliques maximais ele tem?", n-1, f["edges"]), strconv.Itoa(count),
+			fmt.Sprintf("Liste cada clique maximal e conte-as. Existem %d.", count), f)
 	}
 }
 
@@ -426,8 +426,8 @@ func w6Cograph(kp int) generator.Problem {
 	case 1:
 		count := w6CInternal(t)
 		w6GI(f, "internal_nodes", count)
-		return w6G(kp, fmt.Sprintf("A cograph has cotree expression %s, where U is disjoint union and J is join. How many internal nodes does the cotree have?", f["expression"]), strconv.Itoa(count),
-			fmt.Sprintf("A binary cotree with %d leaves has %d internal nodes.", n, count), f)
+		return w6G(kp, fmt.Sprintf("Um cografo tem expressão de cotree %s, onde U é união disjunta e J é junção. Quantos nós internos a cotree tem?", f["expression"]), strconv.Itoa(count),
+			fmt.Sprintf("Uma cotree binária com %d folhas tem %d nós internos.", n, count), f)
 	case 2:
 		m := len(strings.Split(strings.TrimSpace(f["edges"]), ","))
 		if f["edges"] == "" {
@@ -435,8 +435,8 @@ func w6Cograph(kp int) generator.Problem {
 		}
 		ans := n*(n-1)/2 - m
 		w6GI(f, "complement_edges", ans)
-		return w6G(kp, fmt.Sprintf("For the cograph with cotree expression %s and edges %s, how many edges does its complement have?", f["expression"], f["edges"]), strconv.Itoa(ans),
-			fmt.Sprintf("The complete graph has %d edges and the cograph has %d, so the complement has %d.", n*(n-1)/2, m, ans), f)
+		return w6G(kp, fmt.Sprintf("Para o cografo com expressão de cotree %s e arestas %s, quantas arestas tem seu complemento?", f["expression"], f["edges"]), strconv.Itoa(ans),
+			fmt.Sprintf("O grafo completo tem %d arestas e o cografo tem %d, então o complemento tem %d.", n*(n-1)/2, m, ans), f)
 	default:
 		if rand.Intn(2) == 0 {
 			adj = w6GRandomGraph(n, 4)
@@ -444,7 +444,7 @@ func w6Cograph(kp int) generator.Problem {
 		}
 		is := w6CP4Free(adj)
 		w6GI(f, "p4_free", is)
-		return w6G(kp, fmt.Sprintf("For the graph with vertices 0..%d and edges %s, is it P4-free? Enter 1 for yes and 0 for no.", n-1, f["edges"]), strconv.Itoa(is),
-			fmt.Sprintf("A graph is P4-free exactly when it is a cograph. The answer is %d.", is), f)
+		return w6G(kp, fmt.Sprintf("Para o grafo com vértices 0..%d e arestas %s, ele é livre de P4? Digite 1 para sim e 0 para não.", n-1, f["edges"]), strconv.Itoa(is),
+			fmt.Sprintf("Um grafo é livre de P4 exatamente quando é um cografo. A resposta é %d.", is), f)
 	}
 }

@@ -41,7 +41,7 @@ func (g *w7TopologyGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	case "cup_product":
 		return w7CupProduct(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w7T(o int, q, a, ex string, f map[string]string) generator.Problem {
@@ -77,22 +77,22 @@ func w7Nets(kp int) generator.Problem {
 	case 1:
 		n := w7TR(3, 15)
 		w7TI(f, "n", n)
-		return w7T(kp, fmt.Sprintf("Let \\(D\\) be the finite subsets of \\(\\{1,\\dots,%d\\}\\) ordered by inclusion and let \\(x_S=|S|\\). What is the limit of the net \\((x_S)\\)?", n), strconv.Itoa(n),
-			fmt.Sprintf("The net is eventually %d because the full set is an upper bound in the directed set.", n), f)
+		return w7T(kp, fmt.Sprintf("Seja \\(D\\) o conjunto dos subconjuntos finitos de \\(\\{1,\\dots,%d\\}\\) ordenado por inclusão e seja \\(x_S=|S|\\). Qual é o limite da rede \\((x_S)\\)?", n), strconv.Itoa(n),
+			fmt.Sprintf("A rede é eventualmente %d porque o conjunto completo é uma cota superior no conjunto dirigido.", n), f)
 	case 2:
 		a := w7TR(-3, 3)
 		b := w7TR(1, 4)
 		f["a"] = strconv.Itoa(a)
 		f["b"] = strconv.Itoa(b)
-		return w7T(kp, fmt.Sprintf("A net indexed by \\(\\mathbb{N}\\) has values \\(a_k=%d+(-1)^k\\cdot%d\\). How many distinct cluster points does it have?", a, b), "2",
-			"The even and odd subsequences converge to \\(a+b\\) and \\(a-b\\), which are distinct.", f)
+		return w7T(kp, fmt.Sprintf("Uma rede indexada por \\(\\mathbb{N}\\) tem valores \\(a_k=%d+(-1)^k\\cdot%d\\). Quantos pontos de acumulação distintos ela possui?", a, b), "2",
+			"As subsequências pares e ímpares convergem para \\(a+b\\) e \\(a-b\\), que são distintos.", f)
 	default:
 		c := w7TR(-5, 5)
 		k := w7TR(2, 6)
 		f["c"] = strconv.Itoa(c)
 		f["k"] = strconv.Itoa(k)
-		return w7T(kp, fmt.Sprintf("A net is eventually constant with value %d after index %d. What is its limit?", c, k), strconv.Itoa(c),
-			"An eventually constant net converges to its eventual value.", f)
+		return w7T(kp, fmt.Sprintf("Uma rede é eventualmente constante com valor %d após o índice %d. Qual é o seu limite?", c, k), strconv.Itoa(c),
+			"Uma rede eventualmente constante converge para o seu valor eventual.", f)
 	}
 }
 
@@ -102,13 +102,13 @@ func w7SequentialCompact(kp int) generator.Problem {
 	case 1:
 		m := w7TR(2, 12)
 		w7TI(f, "m", m)
-		return w7T(kp, fmt.Sprintf("The sequence \\(a_n=n\\bmod %d\\) takes values in \\(\\{0,\\dots,%d\\}\\). How many distinct subsequential limits does it have?", m, m-1), strconv.Itoa(m),
-			"Every residue repeats infinitely often, so each residue is a subsequential limit.", f)
+		return w7T(kp, fmt.Sprintf("A sequência \\(a_n=n\\bmod %d\\) assume valores em \\(\\{0,\\dots,%d\\}\\). Quantos limites subsequenciais distintos ela possui?", m, m-1), strconv.Itoa(m),
+			"Cada resíduo se repete infinitas vezes, então cada resíduo é um limite subsequencial.", f)
 	case 2:
 		c := w7TR(1, 12)
 		f["c"] = strconv.Itoa(c)
-		return w7T(kp, fmt.Sprintf("The sequence repeats the four values \\(%d,0,-%d,0\\). How many distinct subsequential limits does it have?", c, c), "3",
-			"The constant subsequences give the three values c, 0 and -c.", f)
+		return w7T(kp, fmt.Sprintf("A sequência repete os quatro valores \\(%d,0,-%d,0\\). Quantos limites subsequenciais distintos ela possui?", c, c), "3",
+			"As subsequências constantes fornecem os três valores c, 0 e -c.", f)
 	default:
 		lo := w7TR(0, 4)
 		hi := lo + w7TR(1, 5)
@@ -124,8 +124,8 @@ func w7SequentialCompact(kp int) generator.Problem {
 		if closed {
 			ans = 1
 		}
-		return w7T(kp, fmt.Sprintf("Is the interval \\(%s%d,%d%s\\) sequentially compact as a subset of \\(\\mathbb{R}\\)? Enter 1 for yes and 0 for no.", left, lo, hi, right), strconv.Itoa(ans),
-			"A closed bounded interval in \\(\\mathbb{R}\\) is compact and hence sequentially compact; an open interval is not.", f)
+		return w7T(kp, fmt.Sprintf("O intervalo \\(%s%d,%d%s\\) é sequencialmente compacto como subconjunto de \\(\\mathbb{R}\\)? Digite 1 para sim e 0 para não.", left, lo, hi, right), strconv.Itoa(ans),
+			"Um intervalo fechado e limitado em \\(\\mathbb{R}\\) é compacto e, portanto, sequencialmente compacto; um intervalo aberto não é.", f)
 	}
 }
 
@@ -135,18 +135,18 @@ func w7Deck(kp int) generator.Problem {
 	case 1:
 		n := w7TR(2, 12)
 		w7TI(f, "n", n)
-		return w7T(kp, fmt.Sprintf("The covering \\(S^1\\to S^1\\), \\(z\\mapsto z^{%d}\\), has how many deck transformations?", n), strconv.Itoa(n),
-			"The deck group is cyclic of order equal to the number of sheets.", f)
+		return w7T(kp, fmt.Sprintf("A aplicação de recobrimento \\(S^1\\to S^1\\), \\(z\\mapsto z^{%d}\\), tem quantas transformações de recobrimento?", n), strconv.Itoa(n),
+			"O grupo de recobrimento é cíclico de ordem igual ao número de folhas.", f)
 	case 2:
 		n := w7TR(3, 15)
 		w7TI(f, "n", n)
-		return w7T(kp, fmt.Sprintf("A regular covering has cyclic deck group of order %d. How many generators does the deck group have?", n), strconv.Itoa(w7TPhi(n)),
-			fmt.Sprintf("A cyclic group of order %d has \\(\\varphi(%d)=%d\\) generators.", n, n, w7TPhi(n)), f)
+		return w7T(kp, fmt.Sprintf("Um recobrimento regular tem grupo de recobrimento cíclico de ordem %d. Quantos geradores o grupo de recobrimento possui?", n), strconv.Itoa(w7TPhi(n)),
+			fmt.Sprintf("Um grupo cíclico de ordem %d tem \\(\\varphi(%d)=%d\\) geradores.", n, n, w7TPhi(n)), f)
 	default:
 		m := w7TR(2, 12)
 		w7TI(f, "m", m)
-		return w7T(kp, fmt.Sprintf("The universal cover of a wedge of %d circles has deck group the free group of rank what?", m), strconv.Itoa(m),
-			"The fundamental group of the wedge is free of rank m, and the deck group is isomorphic to it.", f)
+		return w7T(kp, fmt.Sprintf("O recobrimento universal de um buquê de %d círculos tem grupo de recobrimento o grupo livre de qual posto?", m), strconv.Itoa(m),
+			"O grupo fundamental do buquê é livre de posto m, e o grupo de recobrimento é isomorfo a ele.", f)
 	}
 }
 
@@ -158,8 +158,8 @@ func w7CupProduct(kp int) generator.Problem {
 		q := w7TR(1, 4)
 		f["p"] = strconv.Itoa(p)
 		f["q"] = strconv.Itoa(q)
-		return w7T(kp, fmt.Sprintf("If \\(\\alpha\\) has degree %d and \\(\\beta\\) has degree %d, what is the degree of \\(\\alpha\\cup\\beta\\)?", p, q), strconv.Itoa(p+q),
-			"Cup products add degrees.", f)
+		return w7T(kp, fmt.Sprintf("Se \\(\\alpha\\) tem grau %d e \\(\\beta\\) tem grau %d, qual é o grau de \\(\\alpha\\cup\\beta\\)?", p, q), strconv.Itoa(p+q),
+			"Os produtos cup somam os graus.", f)
 	case 2:
 		p := w7TR(1, 4)
 		q := w7TR(1, 4)
@@ -169,12 +169,12 @@ func w7CupProduct(kp int) generator.Problem {
 		if (p*q)%2 == 1 {
 			sign = -1
 		}
-		return w7T(kp, fmt.Sprintf("For classes of degrees %d and %d, what is the sign in \\(\\alpha\\cup\\beta=(-1)^{pq}\\beta\\cup\\alpha\\)?", p, q), strconv.Itoa(sign),
-			fmt.Sprintf("Evaluate \\((-1)^{%d\\cdot%d}\\).", p, q), f)
+		return w7T(kp, fmt.Sprintf("Para classes de graus %d e %d, qual é o sinal em \\(\\alpha\\cup\\beta=(-1)^{pq}\\beta\\cup\\alpha\\)?", p, q), strconv.Itoa(sign),
+			fmt.Sprintf("Calcule \\((-1)^{%d\\cdot%d}\\).", p, q), f)
 	default:
 		n := w7TR(1, 12)
 		w7TI(f, "n", n)
-		return w7T(kp, fmt.Sprintf("In \\(H^*(\\mathbb{CP}^{%d})\\), the generator \\(\\alpha\\in H^2\\) satisfies \\(\\alpha^k=0\\) for the first time at which \\(k\\)?", n), strconv.Itoa(n+1),
-			"The cohomology ring is truncated above degree \\(2n\\), so the first vanishing power is \\(n+1\\).", f)
+		return w7T(kp, fmt.Sprintf("Em \\(H^*(\\mathbb{CP}^{%d})\\), o gerador \\(\\alpha\\in H^2\\) satisfaz \\(\\alpha^k=0\\) pela primeira vez em qual \\(k\\)?", n), strconv.Itoa(n+1),
+			"O anel de cohomologia é truncado acima do grau \\(2n\\), então a primeira potência que se anula é \\(n+1\\).", f)
 	}
 }

@@ -151,7 +151,7 @@ func graphDistinct(correct string, candidates ...string) []string {
 		seen[c] = true
 		out = append(out, c)
 	}
-	pool := []string{"0", "1", "2", "none of these"}
+	pool := []string{"0", "1", "2", "nenhuma destas"}
 	for _, c := range pool {
 		if len(out) == 3 {
 			break
@@ -175,24 +175,24 @@ func computedGraphClaims(id string) []graphClaim {
 		n := 3 + rand.Intn(8)
 		even := n%2 == 0
 		chi := "3"
-		why := fmt.Sprintf("C_%d is an odd cycle, which is one of the two exceptions, so it needs 3 colours.", n)
+		why := fmt.Sprintf("C_%d é um ciclo ímpar, que é uma das duas exceções, então precisa de 3 cores.", n)
 		if even {
 			chi = "2"
-			why = fmt.Sprintf("C_%d is an even cycle, so two colours alternate around it.", n)
+			why = fmt.Sprintf("C_%d é um ciclo par, então duas cores se alternam ao longo dele.", n)
 		}
 		k := 3 + rand.Intn(6)
 		return []graphClaim{
 			{
-				question:    fmt.Sprintf("What is the chromatic number of the cycle C_%d?", n),
+				question:    fmt.Sprintf("Qual é o número cromático do ciclo C_%d?", n),
 				correct:     chi,
 				distractors: graphDistinct(chi, "1", "4", fmt.Sprintf("%d", n)),
 				reason:      why,
 			},
 			{
-				question:    fmt.Sprintf("How many colours does the complete graph K_%d need?", k),
+				question:    fmt.Sprintf("Quantas cores o grafo completo K_%d precisa?", k),
 				correct:     fmt.Sprintf("%d", k),
 				distractors: graphDistinct(fmt.Sprintf("%d", k), fmt.Sprintf("%d", k-1), "2", "3"),
-				reason:      fmt.Sprintf("Every pair of the %d vertices is adjacent, so all %d need different colours.", k, k),
+				reason:      fmt.Sprintf("Cada par dos %d vértices é adjacente, então todos os %d precisam de cores diferentes.", k, k),
 			},
 		}
 	case "graph.subgraph":
@@ -201,16 +201,16 @@ func computedGraphClaims(id string) []graphClaim {
 		v := 5 + rand.Intn(9)
 		return []graphClaim{
 			{
-				question:    fmt.Sprintf("How many edges does the complete graph K_%d have?", n),
+				question:    fmt.Sprintf("Quantas arestas tem o grafo completo K_%d?", n),
 				correct:     fmt.Sprintf("%d", edges),
 				distractors: graphDistinct(fmt.Sprintf("%d", edges), fmt.Sprintf("%d", n*(n-1)), fmt.Sprintf("%d", edges-n), fmt.Sprintf("%d", n*n)),
-				reason:      fmt.Sprintf("Each of the %d vertices joins the other %d, and every edge is counted twice, so %d * %d / 2 = %d.", n, n-1, n, n-1, edges),
+				reason:      fmt.Sprintf("Cada um dos %d vértices se liga aos outros %d, e cada aresta é contada duas vezes, então %d * %d / 2 = %d.", n, n-1, n, n-1, edges),
 			},
 			{
-				question:    fmt.Sprintf("A tree on %d vertices has how many edges?", v),
+				question:    fmt.Sprintf("Uma árvore com %d vértices tem quantas arestas?", v),
 				correct:     fmt.Sprintf("%d", v-1),
 				distractors: graphDistinct(fmt.Sprintf("%d", v-1), fmt.Sprintf("%d", v), fmt.Sprintf("%d", v*(v-1)/2), fmt.Sprintf("%d", v+1)),
-				reason:      fmt.Sprintf("A tree is connected with no cycle, so it keeps one fewer edge than vertices: %d - 1 = %d.", v, v-1),
+				reason:      fmt.Sprintf("Uma árvore é conexa e sem ciclo, então ela mantém uma aresta a menos que o número de vértices: %d - 1 = %d.", v, v-1),
 			},
 		}
 	case "graph.random_threshold":
@@ -221,81 +221,81 @@ func computedGraphClaims(id string) []graphClaim {
 		pConn := fmt.Sprintf("ln(%d)/%d", n, n)
 		return []graphClaim{
 			{
-				question:    fmt.Sprintf("In G(%d, p), which value of p is the threshold for the emergence of a giant component?", n),
+				question:    fmt.Sprintf("Em G(%d, p), qual valor de p é o limiar para o surgimento de uma componente gigante?", n),
 				correct:     pGiant,
 				distractors: graphDistinct(pGiant, pConn, "1/2", fmt.Sprintf("%d/%d", n, n)),
-				reason:      fmt.Sprintf("The giant component appears around p = 1/n, here 1/%d; connectivity needs the larger ln(n)/n.", n),
+				reason:      fmt.Sprintf("A componente gigante aparece em torno de p = 1/n, aqui 1/%d; a conectividade precisa do valor maior ln(n)/n.", n),
 			},
 			{
-				question:    fmt.Sprintf("In G(%d, p), which value of p is the threshold for the graph to become connected?", n),
+				question:    fmt.Sprintf("Em G(%d, p), qual valor de p é o limiar para o grafo se tornar conexo?", n),
 				correct:     pConn,
 				distractors: graphDistinct(pConn, pGiant, "1/2", fmt.Sprintf("%d/ln(%d)", n, n)),
-				reason:      fmt.Sprintf("Isolated vertices disappear only above p = ln(n)/n, which is ln(%d)/%d here.", n, n),
+				reason:      fmt.Sprintf("Vértices isolados desaparecem apenas acima de p = ln(n)/n, que aqui é ln(%d)/%d.", n, n),
 			},
 		}
 	case "graph.kuratowski":
 		n := 4 + rand.Intn(6)
 		m := 3 + rand.Intn(4)
 		return []graphClaim{
-			{question: fmt.Sprintf("Does K_%d contain a subdivision of K_5?", n), correct: yn(n >= 5), distractors: graphDistinct(yn(n >= 5), yn(n < 5), "only when n is even"), reason: fmt.Sprintf("K_%d contains K_5 as a subgraph exactly when n is at least 5, and a subgraph is a subdivision of length zero.", n)},
-			{question: fmt.Sprintf("Does K_3,3 appear as a subgraph of K_%d,%d?", n, m), correct: yn(n >= 3 && m >= 3), distractors: graphDistinct(yn(n >= 3 && m >= 3), yn(n < 3 || m < 3), "only when n equals m"), reason: "K_3,3 needs at least three vertices on each side."},
-			{question: "Which pair of graphs does Kuratowski's theorem name as the obstructions to planarity?", correct: "K_5 and K_3,3", distractors: graphDistinct("K_5 and K_3,3", "K_4 and K_3,3", "K_5 and K_4"), reason: "A graph is planar exactly when it has no subdivision of K_5 or of K_3,3."},
+			{question: fmt.Sprintf("K_%d contém uma subdivisão de K_5?", n), correct: yn(n >= 5), distractors: graphDistinct(yn(n >= 5), yn(n < 5), "apenas quando n é par"), reason: fmt.Sprintf("K_%d contém K_5 como subgrafo exatamente quando n é pelo menos 5, e um subgrafo é uma subdivisão de comprimento zero.", n)},
+			{question: fmt.Sprintf("K_3,3 aparece como subgrafo de K_%d,%d?", n, m), correct: yn(n >= 3 && m >= 3), distractors: graphDistinct(yn(n >= 3 && m >= 3), yn(n < 3 || m < 3), "apenas quando n é igual a m"), reason: "K_3,3 precisa de pelo menos três vértices de cada lado."},
+			{question: "Qual par de grafos o teorema de Kuratowski nomeia como as obstruções à planaridade?", correct: "K_5 e K_3,3", distractors: graphDistinct("K_5 e K_3,3", "K_4 e K_3,3", "K_5 e K_4"), reason: "Um grafo é planar exatamente quando não tem subdivisão de K_5 nem de K_3,3."},
 		}
 	case "graph.menger":
 		k := 2 + rand.Intn(5)
 		return []graphClaim{
-			{question: fmt.Sprintf("If every pair of non-adjacent vertices in a graph is joined by %d internally disjoint paths, what is the vertex connectivity at least?", k), correct: fmt.Sprintf("%d", k), distractors: graphDistinct(fmt.Sprintf("%d", k), fmt.Sprintf("%d", k-1), fmt.Sprintf("%d", k+1)), reason: "Menger's theorem equates the maximum number of internally disjoint paths with the size of a smallest separating set."},
-			{question: "Menger's theorem relates connectivity to which quantity?", correct: "the maximum number of internally disjoint paths", distractors: graphDistinct("the maximum number of internally disjoint paths", "the number of edges", "the chromatic number"), reason: "The min-cut equals the max number of disjoint paths."},
-			{question: "For a graph with minimum degree d, what is the edge connectivity at most?", correct: "d", distractors: graphDistinct("d", "d+1", "2d"), reason: "Isolating one vertex cuts exactly its d incident edges, so the edge connectivity cannot exceed the minimum degree."},
+			{question: fmt.Sprintf("Se cada par de vértices não adjacentes de um grafo é ligado por %d caminhos internamente disjuntos, qual é a conectividade de vértices no mínimo?", k), correct: fmt.Sprintf("%d", k), distractors: graphDistinct(fmt.Sprintf("%d", k), fmt.Sprintf("%d", k-1), fmt.Sprintf("%d", k+1)), reason: "O teorema de Menger iguala o número máximo de caminhos internamente disjuntos ao tamanho de um menor conjunto separador."},
+			{question: "O teorema de Menger relaciona a conectividade a qual quantidade?", correct: "o número máximo de caminhos internamente disjuntos", distractors: graphDistinct("o número máximo de caminhos internamente disjuntos", "o número de arestas", "o número cromático"), reason: "O corte mínimo é igual ao número máximo de caminhos disjuntos."},
+			{question: "Para um grafo com grau mínimo d, qual é a conectividade de arestas no máximo?", correct: "d", distractors: graphDistinct("d", "d+1", "2d"), reason: "Isolar um vértice corta exatamente suas d arestas incidentes, então a conectividade de arestas não pode exceder o grau mínimo."},
 		}
 	case "graph.minor":
 		n := 4 + rand.Intn(6)
 		return []graphClaim{
-			{question: fmt.Sprintf("How many edges does K_%d have?", n), correct: fmt.Sprintf("%d", n*(n-1)/2), distractors: graphDistinct(fmt.Sprintf("%d", n*(n-1)/2), fmt.Sprintf("%d", n*(n-1)), fmt.Sprintf("%d", n*n)), reason: fmt.Sprintf("Each of the %d vertices joins the other %d, and each edge is counted twice.", n, n-1)},
-			{question: "A graph has a K_5 minor exactly when it can be reduced to K_5 by which operations?", correct: "deleting edges, deleting vertices and contracting edges", distractors: graphDistinct("deleting edges, deleting vertices and contracting edges", "subdividing edges", "adding vertices only"), reason: "Minors allow deletion and contraction, not subdivision."},
-			{question: "Every planar graph excludes which two minors?", correct: "K_5 and K_3,3", distractors: graphDistinct("K_5 and K_3,3", "K_4 and C_5", "K_6 and K_3,3"), reason: "Wagner's form of Kuratowski's theorem states planarity as the exclusion of these two minors."},
+			{question: fmt.Sprintf("Quantas arestas tem K_%d?", n), correct: fmt.Sprintf("%d", n*(n-1)/2), distractors: graphDistinct(fmt.Sprintf("%d", n*(n-1)/2), fmt.Sprintf("%d", n*(n-1)), fmt.Sprintf("%d", n*n)), reason: fmt.Sprintf("Cada um dos %d vértices se liga aos outros %d, e cada aresta é contada duas vezes.", n, n-1)},
+			{question: "Um grafo tem um menor K_5 exatamente quando pode ser reduzido a K_5 por quais operações?", correct: "deletar arestas, deletar vértices e contrair arestas", distractors: graphDistinct("deletar arestas, deletar vértices e contrair arestas", "subdividir arestas", "adicionar apenas vértices"), reason: "Menores permitem deleção e contração, não subdivisão."},
+			{question: "Todo grafo planar exclui quais dois menores?", correct: "K_5 e K_3,3", distractors: graphDistinct("K_5 e K_3,3", "K_4 e C_5", "K_6 e K_3,3"), reason: "A forma de Wagner do teorema de Kuratowski enuncia a planaridade como a exclusão desses dois menores."},
 		}
 	case "graph.perfect_graph":
 		n := 3 + rand.Intn(5)
 		return []graphClaim{
-			{question: fmt.Sprintf("Is the complete bipartite graph K_%d,%d perfect?", n, n+1), correct: "yes", distractors: graphDistinct("yes", "no", "only when both parts are equal"), reason: "Bipartite graphs are perfect: their chromatic number equals their clique number, which is 2."},
-			{question: "Which induced subgraph makes an odd cycle of length five not perfect?", correct: "the cycle itself, whose chromatic number 3 exceeds its clique number 2", distractors: graphDistinct("the cycle itself, whose chromatic number 3 exceeds its clique number 2", "its complement", "its spanning tree"), reason: "An odd hole is the standard obstruction to perfection."},
-			{question: "Is the complement of a perfect graph perfect?", correct: "yes", distractors: graphDistinct("yes", "no", "only for bipartite graphs"), reason: "The strong perfect graph theorem gives perfection to the complement as well."},
+			{question: fmt.Sprintf("O grafo bipartido completo K_%d,%d é perfeito?", n, n+1), correct: "sim", distractors: graphDistinct("sim", "não", "somente quando as duas partes são iguais"), reason: "Grafos bipartidos são perfeitos: seu número cromático é igual ao seu número de clique, que é 2."},
+			{question: "Qual subgrafo induzido faz um ciclo ímpar de comprimento cinco não ser perfeito?", correct: "o próprio ciclo, cujo número cromático 3 excede seu número de clique 2", distractors: graphDistinct("o próprio ciclo, cujo número cromático 3 excede seu número de clique 2", "seu complemento", "sua árvore geradora"), reason: "Um buraco ímpar é a obstrução padrão à perfeição."},
+			{question: "O complemento de um grafo perfeito é perfeito?", correct: "sim", distractors: graphDistinct("sim", "não", "somente para grafos bipartidos"), reason: "O teorema forte dos grafos perfeitos garante a perfeição também para o complemento."},
 		}
 	case "graph.perfect_matching":
 		k := 2 + rand.Intn(5)
 		return []graphClaim{
-			{question: fmt.Sprintf("How many edges does a perfect matching of K_%d have?", 2*k), correct: fmt.Sprintf("%d", k), distractors: graphDistinct(fmt.Sprintf("%d", k), fmt.Sprintf("%d", 2*k), fmt.Sprintf("%d", k+1)), reason: fmt.Sprintf("The %d vertices pair up, so there are %d edges.", 2*k, k)},
-			{question: "Which graph has no perfect matching?", correct: "a path with an odd number of vertices", distractors: graphDistinct("a path with an odd number of vertices", "a cycle of even length", "K_4"), reason: "A perfect matching covers every vertex, which an odd vertex count forbids."},
-			{question: "By Tutte's theorem, a perfect matching exists exactly when which condition holds?", correct: "every vertex set S leaves at most |S| odd components", distractors: graphDistinct("every vertex set S leaves at most |S| odd components", "the graph is bipartite", "every vertex has even degree"), reason: "Tutte's condition counts odd components left after deleting S."},
+			{question: fmt.Sprintf("Quantas arestas tem um emparelhamento perfeito de K_%d?", 2*k), correct: fmt.Sprintf("%d", k), distractors: graphDistinct(fmt.Sprintf("%d", k), fmt.Sprintf("%d", 2*k), fmt.Sprintf("%d", k+1)), reason: fmt.Sprintf("Os %d vértices se emparelham, então há %d arestas.", 2*k, k)},
+			{question: "Qual grafo não tem emparelhamento perfeito?", correct: "um caminho com um número ímpar de vértices", distractors: graphDistinct("um caminho com um número ímpar de vértices", "um ciclo de comprimento par", "K_4"), reason: "Um emparelhamento perfeito cobre todos os vértices, o que um número ímpar de vértices impede."},
+			{question: "Pelo teorema de Tutte, um emparelhamento perfeito existe exatamente quando qual condição vale?", correct: "todo conjunto de vértices S deixa no máximo |S| componentes ímpares", distractors: graphDistinct("todo conjunto de vértices S deixa no máximo |S| componentes ímpares", "o grafo é bipartido", "todo vértice tem grau par"), reason: "A condição de Tutte conta as componentes ímpares restantes após remover S."},
 		}
 	case "graph.strong_connectivity":
 		n := 3 + rand.Intn(6)
 		return []graphClaim{
-			{question: fmt.Sprintf("Is the cycle C_%d strongly connected?", n), correct: "yes", distractors: graphDistinct("yes", "no", "only when n is even"), reason: "Following the cycle in one direction reaches every vertex from every other."},
-			{question: "Is a path with three or more vertices strongly connected?", correct: "no", distractors: graphDistinct("no", "yes", "only when it has an even number of edges"), reason: "The end vertices cannot be reached from the other end, since the edges point one way."},
-			{question: fmt.Sprintf("How many edges does the smallest strongly connected digraph on %d vertices have?", n), correct: fmt.Sprintf("%d", n), distractors: graphDistinct(fmt.Sprintf("%d", n), fmt.Sprintf("%d", n-1), fmt.Sprintf("%d", 2*n)), reason: "A directed cycle on all vertices is minimal, and it has one edge per vertex."},
+			{question: fmt.Sprintf("O ciclo C_%d é fortemente conexo?", n), correct: "sim", distractors: graphDistinct("sim", "não", "apenas quando n é par"), reason: "Percorrer o ciclo em uma direção alcança todo vértice a partir de qualquer outro."},
+			{question: "Um caminho com três ou mais vértices é fortemente conexo?", correct: "não", distractors: graphDistinct("não", "sim", "somente quando tem um número par de arestas"), reason: "Os vértices finais não podem ser alcançados a partir da outra extremidade, pois as arestas apontam em uma única direção."},
+			{question: fmt.Sprintf("Quantas arestas tem o menor dígrafo fortemente conexo com %d vértices?", n), correct: fmt.Sprintf("%d", n), distractors: graphDistinct(fmt.Sprintf("%d", n), fmt.Sprintf("%d", n-1), fmt.Sprintf("%d", 2*n)), reason: "Um ciclo direcionado sobre todos os vértices é mínimo, e tem uma aresta por vértice."},
 		}
 	case "graph.topological_sort":
 		n := 3 + rand.Intn(7)
 		return []graphClaim{
-			{question: "Which graph always admits a topological ordering?", correct: "a directed acyclic graph", distractors: graphDistinct("a directed acyclic graph", "any directed graph", "any connected graph"), reason: "A cycle has no linear order consistent with all its edges."},
-			{question: fmt.Sprintf("How many topological orderings does a directed path on %d vertices have?", n), correct: "1", distractors: graphDistinct("1", fmt.Sprintf("%d", n), fmt.Sprintf("%d", n*(n-1)/2)), reason: "Every vertex except the first has a predecessor, so the order is forced."},
-			{question: "Every finite DAG has at least one vertex of which kind?", correct: "a source with no incoming edges", distractors: graphDistinct("a source with no incoming edges", "a vertex of degree zero", "a vertex with out-degree one"), reason: "Following incoming edges backwards must stop, and it stops at a source."},
+			{question: "Qual grafo sempre admite uma ordenação topológica?", correct: "um grafo direcionado acíclico", distractors: graphDistinct("um grafo direcionado acíclico", "qualquer grafo direcionado", "qualquer grafo conexo"), reason: "Um ciclo não tem ordem linear consistente com todas as suas arestas."},
+			{question: fmt.Sprintf("Quantas ordenações topológicas tem um caminho direcionado com %d vértices?", n), correct: "1", distractors: graphDistinct("1", fmt.Sprintf("%d", n), fmt.Sprintf("%d", n*(n-1)/2)), reason: "Todo vértice exceto o primeiro tem um predecessor, então a ordem é forçada."},
+			{question: "Todo DAG finito tem pelo menos um vértice de qual tipo?", correct: "uma fonte sem arestas de entrada", distractors: graphDistinct("uma fonte sem arestas de entrada", "um vértice de grau zero", "um vértice com grau de saída um"), reason: "Seguir as arestas de entrada para trás deve parar, e para em uma fonte."},
 		}
 	case "graph.homomorphism":
 		n := 3 + rand.Intn(5)
 		return []graphClaim{
-			{question: fmt.Sprintf("Does K_%d admit a homomorphism to K_%d?", n+1, n), correct: "yes", distractors: graphDistinct("yes", "no", "only when the graphs are isomorphic"), reason: "A homomorphism may identify adjacent vertices, so a larger complete graph maps onto a smaller one."},
-			{question: "A graph admits a homomorphism to K_2 exactly when it is...", correct: "bipartite", distractors: graphDistinct("bipartite", "planar", "regular"), reason: "A two-colouring is precisely a homomorphism to K_2."},
-			{question: "Is every graph homomorphism injective on vertices?", correct: "no", distractors: graphDistinct("no", "yes", "only between complete graphs"), reason: "Homomorphisms preserve edges, and they may collapse distinct vertices."},
+			{question: fmt.Sprintf("K_%d admite um homomorfismo para K_%d?", n+1, n), correct: "sim", distractors: graphDistinct("sim", "não", "somente quando os grafos são isomorfos"), reason: "Um homomorfismo pode identificar vértices adjacentes, então um grafo completo maior mapeia sobre um menor."},
+			{question: "Um grafo admite um homomorfismo para K_2 exatamente quando ele é...", correct: "bipartite", distractors: graphDistinct("bipartite", "planar", "regular"), reason: "Uma duas-coloração é precisamente um homomorfismo para K_2."},
+			{question: "Todo homomorfismo de grafos é injetivo nos vértices?", correct: "não", distractors: graphDistinct("não", "sim", "somente entre grafos completos"), reason: "Homomorfismos preservam arestas, e podem colapsar vértices distintos."},
 		}
 	case "graph.isomorphism":
 		n := 3 + rand.Intn(6)
 		return []graphClaim{
-			{question: fmt.Sprintf("Are K_%d and K_%d isomorphic when the numbers differ?", n, n), correct: "yes", distractors: graphDistinct("yes", "no", "only when n is even"), reason: "Complete graphs of the same order are determined by their order."},
-			{question: fmt.Sprintf("For which m is C_%d isomorphic to C_m?", n), correct: fmt.Sprintf("only m = %d", n), distractors: graphDistinct(fmt.Sprintf("only m = %d", n), "every m of the same parity", "no m"), reason: "Cycles are determined by their length up to rotation and reflection."},
-			{question: "Two trees with the same degree sequence are...", correct: "not necessarily isomorphic", distractors: graphDistinct("not necessarily isomorphic", "always isomorphic", "isomorphic only when both are paths"), reason: "The degree sequence does not record how the branches are arranged."},
+			{question: fmt.Sprintf("K_%d e K_%d são isomorfos quando os números diferem?", n, n), correct: "sim", distractors: graphDistinct("sim", "não", "apenas quando n é par"), reason: "Grafos completos da mesma ordem são determinados por sua ordem."},
+			{question: fmt.Sprintf("Para qual m, C_%d é isomorfo a C_m?", n), correct: fmt.Sprintf("somente m = %d", n), distractors: graphDistinct(fmt.Sprintf("somente m = %d", n), "todo m da mesma paridade", "nenhum m"), reason: "Ciclos são determinados por seu comprimento a menos de rotação e reflexão."},
+			{question: "Duas árvores com a mesma sequência de graus são...", correct: "não necessariamente isomorfas", distractors: graphDistinct("não necessariamente isomorfas", "sempre isomorfas", "isomorfas somente quando ambas são caminhos"), reason: "A sequência de graus não registra como os ramos estão arranjados."},
 		}
 	}
 	return nil
@@ -304,7 +304,7 @@ func computedGraphClaims(id string) []graphClaim {
 // yn renders a verdict as the answer string the pools use.
 func yn(ok bool) string {
 	if ok {
-		return "yes"
+		return "sim"
 	}
-	return "no"
+	return "não"
 }

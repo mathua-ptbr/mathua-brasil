@@ -19,23 +19,23 @@ func (g *integralSubstitutionGen) ScaffoldSteps(ctx generator.GeneratorContext) 
 	return []generator.ScaffoldStep{
 		{
 			Ordinal:       1,
-			Prompt:        "For \\(\\int 3x^2 e^{x^3} \\, dx\\), choose substitution \\(u = x^3\\). What is the exponent \\(p\\) in \\(du = 3x^p \\, dx\\)?",
+			Prompt:        "Para \\(\\int 3x^2 e^{x^3} \\, dx\\), escolha a substituição \\(u = x^3\\). Qual é o expoente \\(p\\) em \\(du = 3x^p \\, dx\\)?",
 			Answer:        "2",
-			Explanation:   "Differentiating u = x^3 gives du/dx = 3x^2, so the exponent is 2.",
+			Explanation:   "Derivar u = x^3 dá du/dx = 3x^2, então o expoente é 2.",
 			PrereqConcept: "calc.deriv.power_rule",
 		},
 		{
 			Ordinal:       2,
-			Prompt:        "The integral transforms to \\(\\int e^u \\, du = e^u + C\\). Evaluate \\(e^u\\) at \\(u = 0\\).",
+			Prompt:        "A integral se transforma em \\(\\int e^u \\, du = e^u + C\\). Calcule \\(e^u\\) em \\(u = 0\\).",
 			Answer:        "1",
 			Explanation:   "e^0 = 1.",
 			PrereqConcept: "calc.integral.power_rule",
 		},
 		{
 			Ordinal:       3,
-			Prompt:        "Substitute back to obtain \\(e^{x^k} + C\\). What is the exponent \\(k\\)?",
+			Prompt:        "Substitua de volta para obter \\(e^{x^k} + C\\). Qual é o expoente \\(k\\)?",
 			Answer:        "3",
-			Explanation:   "Substituting u = x^3 gives e^(x^3) + C, so k = 3.",
+			Explanation:   "Substituir u = x^3 dá e^(x^3) + C, então k = 3.",
 			PrereqConcept: "calc.deriv.chain_rule",
 		},
 	}
@@ -45,23 +45,23 @@ func (g *integralPartsGen) ScaffoldSteps(ctx generator.GeneratorContext) []gener
 	return []generator.ScaffoldStep{
 		{
 			Ordinal:       1,
-			Prompt:        "In integration by parts for \\(\\int x e^{2x} \\, dx\\), choose \\(u = x\\). What is \\(du/dx\\)?",
+			Prompt:        "Na integração por partes para \\(\\int x e^{2x} \\, dx\\), escolha \\(u = x\\). Qual é \\(du/dx\\)?",
 			Answer:        "1",
-			Explanation:   "Differentiating x gives 1.",
+			Explanation:   "Derivar x dá 1.",
 			PrereqConcept: "calc.deriv.product_rule",
 		},
 		{
 			Ordinal:       2,
-			Prompt:        "For \\(dv = e^{2x} dx\\), integrate to find \\(v = \\frac{1}{m} e^{2x}\\). What is \\(m\\)?",
+			Prompt:        "Para \\(dv = e^{2x} dx\\), integre para encontrar \\(v = \\frac{1}{m} e^{2x}\\). Qual é \\(m\\)?",
 			Answer:        "2",
-			Explanation:   "Integrating e^(2x) gives (1/2) e^(2x), so m = 2.",
+			Explanation:   "Integrar e^(2x) dá (1/2) e^(2x), então m = 2.",
 			PrereqConcept: "calc.integral.power_rule",
 		},
 		{
 			Ordinal:       3,
-			Prompt:        "Evaluate the boundary product term \\(u v = \\frac{x}{2} e^{2x}\\) at \\(x = 2\\) divided by \\(e^4\\).",
+			Prompt:        "Calcule o termo de fronteira \\(u v = \\frac{x}{2} e^{2x}\\) em \\(x = 2\\) dividido por \\(e^4\\).",
 			Answer:        "1",
-			Explanation:   "At x = 2, (2/2) e^(2*2) = 1 e^4; dividing by e^4 gives 1.",
+			Explanation:   "Em x = 2, (2/2) e^(2*2) = 1 e^4; dividir por e^4 dá 1.",
 			PrereqConcept: "calc.integral.substitution",
 		},
 	}
@@ -71,23 +71,23 @@ func (g *integralPartialFractionsGen) ScaffoldSteps(ctx generator.GeneratorConte
 	return []generator.ScaffoldStep{
 		{
 			Ordinal:       1,
-			Prompt:        "Factor denominator \\(x^2 - 1 = (x - r)(x + r)\\). What is the positive root \\(r\\)?",
+			Prompt:        "Fatore o denominador \\(x^2 - 1 = (x - r)(x + r)\\). Qual é a raiz positiva \\(r\\)?",
 			Answer:        "1",
-			Explanation:   "x^2 - 1 = (x - 1)(x + 1), so r = 1.",
+			Explanation:   "x^2 - 1 = (x - 1)(x + 1), então r = 1.",
 			PrereqConcept: "alg.factor.trinomial",
 		},
 		{
 			Ordinal:       2,
-			Prompt:        "In \\(\\frac{1}{x^2 - 1} = \\frac{A}{x - 1} + \\frac{B}{x + 1}\\), clear fractions: \\(1 = A(x+1) + B(x-1)\\). Setting \\(x = 1\\) yields \\(2A = ?\\)",
+			Prompt:        "Em \\(\\frac{1}{x^2 - 1} = \\frac{A}{x - 1} + \\frac{B}{x + 1}\\), elimine os denominadores: \\(1 = A(x+1) + B(x-1)\\). Fazendo \\(x = 1\\), obtém-se \\(2A = ?\\)",
 			Answer:        "1",
-			Explanation:   "Setting x = 1 gives 1 = A(1 + 1) + B(0) = 2A, so 2A = 1.",
+			Explanation:   "Fazendo x = 1, obtém-se 1 = A(1 + 1) + B(0) = 2A, então 2A = 1.",
 			PrereqConcept: "alg.eq.multi_step",
 		},
 		{
 			Ordinal:       3,
-			Prompt:        "Setting \\(x = -1\\) yields \\(-2B = ?\\)",
+			Prompt:        "Fazendo \\(x = -1\\), obtém-se \\(-2B = ?\\)",
 			Answer:        "1",
-			Explanation:   "Setting x = -1 gives 1 = A(0) + B(-1 - 1) = -2B, so -2B = 1.",
+			Explanation:   "Fazendo x = -1, obtém-se 1 = A(0) + B(-1 - 1) = -2B, então -2B = 1.",
 			PrereqConcept: "calc.integral.parts",
 		},
 	}
@@ -97,21 +97,21 @@ func (g *derivOptimizationGen) ScaffoldSteps(ctx generator.GeneratorContext) []g
 	return []generator.ScaffoldStep{
 		{
 			Ordinal:       1,
-			Prompt:        "A rectangle with perimeter 20 has width \\(w\\) and height \\(10 - w\\). Area is \\(A(w) = w(10 - w) = C w - w^2\\). What is \\(C\\)?",
+			Prompt:        "Um retângulo com perímetro 20 tem largura \\(w\\) e altura \\(10 - w\\). A área é \\(A(w) = w(10 - w) = C w - w^2\\). Qual é o valor de \\(C\\)?",
 			Answer:        "10",
-			Explanation:   "Expanding w(10 - w) gives 10w - w^2, so C = 10.",
+			Explanation:   "Expandindo w(10 - w), obtém-se 10w - w^2, então C = 10.",
 			PrereqConcept: "calc.deriv.power_rule",
 		},
 		{
 			Ordinal:       2,
-			Prompt:        "Compute derivative \\(A'(w) = 10 - 2w = 0\\) to find the critical width \\(w\\).",
+			Prompt:        "Calcule a derivada \\(A'(w) = 10 - 2w = 0\\) para encontrar a largura crítica \\(w\\).",
 			Answer:        "5",
-			Explanation:   "Solving 10 - 2w = 0 gives 2w = 10, so w = 5.",
+			Explanation:   "Resolvendo 10 - 2w = 0, obtém-se 2w = 10, então w = 5.",
 			PrereqConcept: "alg.eq.multi_step",
 		},
 		{
 			Ordinal:       3,
-			Prompt:        "Evaluate the maximum area \\(A(5) = 5 \\times 5\\).",
+			Prompt:        "Calcule a área máxima \\(A(5) = 5 \\times 5\\).",
 			Answer:        "25",
 			Explanation:   "5 * 5 = 25.",
 			PrereqConcept: "calc.deriv.optimization",
@@ -123,23 +123,23 @@ func (g *derivRelatedRatesGen) ScaffoldSteps(ctx generator.GeneratorContext) []g
 	return []generator.ScaffoldStep{
 		{
 			Ordinal:       1,
-			Prompt:        "For area \\(A = \\pi r^2\\), differentiate with respect to \\(r\\): \\(\\frac{dA}{dr} = k \\pi r\\). What is \\(k\\)?",
+			Prompt:        "Para a área \\(A = \\pi r^2\\), derive em relação a \\(r\\): \\(\\frac{dA}{dr} = k \\pi r\\). Qual é o valor de \\(k\\)?",
 			Answer:        "2",
-			Explanation:   "The power rule gives d/dr(pi r^2) = 2 pi r, so k = 2.",
+			Explanation:   "A regra da potência dá d/dr(pi r^2) = 2 pi r, então k = 2.",
 			PrereqConcept: "calc.deriv.power_rule",
 		},
 		{
 			Ordinal:       2,
-			Prompt:        "Using the chain rule \\(\\frac{dA}{dt} = \\frac{dA}{dr} \\frac{dr}{dt} = 2\\pi r \\frac{dr}{dt}\\), compute the scalar multiplier \\(2 r \\frac{dr}{dt}\\) when \\(r = 5\\) and \\(\\frac{dr}{dt} = 3\\).",
+			Prompt:        "Usando a regra da cadeia \\(\\frac{dA}{dt} = \\frac{dA}{dr} \\frac{dr}{dt} = 2\\pi r \\frac{dr}{dt}\\), calcule o multiplicador escalar \\(2 r \\frac{dr}{dt}\\) quando \\(r = 5\\) e \\(\\frac{dr}{dt} = 3\\).",
 			Answer:        "30",
 			Explanation:   "2 * 5 * 3 = 30.",
 			PrereqConcept: "calc.deriv.chain_rule",
 		},
 		{
 			Ordinal:       3,
-			Prompt:        "What is the rate of area growth \\(\\frac{dA}{dt}\\) in units of \\(\\pi\\) cm\\(^2\\)/s?",
+			Prompt:        "Qual é a taxa de crescimento da área \\(\\frac{dA}{dt}\\) em unidades de \\(\\pi\\) cm\\(^2\\)/s?",
 			Answer:        "30",
-			Explanation:   "The rate is 30 pi cm^2/s, giving scalar 30.",
+			Explanation:   "A taxa é 30 pi cm^2/s, o que dá o escalar 30.",
 			PrereqConcept: "calc.deriv.related_rates",
 		},
 	}
@@ -149,23 +149,23 @@ func (g *lhopitalGen) ScaffoldSteps(ctx generator.GeneratorContext) []generator.
 	return []generator.ScaffoldStep{
 		{
 			Ordinal:       1,
-			Prompt:        "For \\(\\lim_{x \\to 0} \\frac{\\sin(x)}{x}\\), what is the value of the numerator \\(\\sin(0)\\)?",
+			Prompt:        "Para \\(\\lim_{x \\to 0} \\frac{\\sin(x)}{x}\\), qual é o valor do numerador \\(\\sin(0)\\)?",
 			Answer:        "0",
-			Explanation:   "sin(0) = 0, verifying the 0/0 indeterminate form.",
+			Explanation:   "sin(0) = 0, confirmando a forma indeterminada 0/0.",
 			PrereqConcept: "calc.limit.concept",
 		},
 		{
 			Ordinal:       2,
-			Prompt:        "Differentiate the denominator \\(g(x) = x\\): what is \\(g'(x)\\)?",
+			Prompt:        "Derive o denominador \\(g(x) = x\\): qual é \\(g'(x)\\)?",
 			Answer:        "1",
-			Explanation:   "The derivative of x is 1.",
+			Explanation:   "A derivada de x é 1.",
 			PrereqConcept: "calc.deriv.power_rule",
 		},
 		{
 			Ordinal:       3,
-			Prompt:        "Apply L'Hôpital's rule \\(\\lim_{x \\to 0} \\frac{\\cos(x)}{1}\\). What is \\(\\cos(0)\\)?",
+			Prompt:        "Aplique a regra de L'Hôpital \\(\\lim_{x \\to 0} \\frac{\\cos(x)}{1}\\). Qual é o valor de \\(\\cos(0)\\)?",
 			Answer:        "1",
-			Explanation:   "cos(0) = 1, so the limit is 1.",
+			Explanation:   "cos(0) = 1, então o limite é 1.",
 			PrereqConcept: "calc.limit.lhopital",
 		},
 	}
@@ -175,21 +175,21 @@ func (g *lagrangeGen) ScaffoldSteps(ctx generator.GeneratorContext) []generator.
 	return []generator.ScaffoldStep{
 		{
 			Ordinal:       1,
-			Prompt:        "Maximize \\(f(x, y) = xy\\) subject to \\(x + y = 10\\). Lagrange condition \\(\\nabla f = \\lambda \\nabla g\\) gives \\(y = \\lambda\\) and \\(x = \\lambda\\), so \\(x = y\\). What is the ratio \\(x/y\\)?",
+			Prompt:        "Maximize \\(f(x, y) = xy\\) sujeito a \\(x + y = 10\\). A condição de Lagrange \\(\\nabla f = \\lambda \\nabla g\\) dá \\(y = \\lambda\\) e \\(x = \\lambda\\), então \\(x = y\\). Qual é a razão \\(x/y\\)?",
 			Answer:        "1",
-			Explanation:   "Since x = y, the ratio is 1.",
+			Explanation:   "Como x = y, a razão é 1.",
 			PrereqConcept: "calc.deriv.partial",
 		},
 		{
 			Ordinal:       2,
-			Prompt:        "Substitute \\(x = y\\) into constraint \\(x + y = 10\\) to find optimal coordinate \\(x\\).",
+			Prompt:        "Substitua \\(x = y\\) na restrição \\(x + y = 10\\) para encontrar a coordenada ótima \\(x\\).",
 			Answer:        "5",
-			Explanation:   "2x = 10 implies x = 5.",
+			Explanation:   "2x = 10 implica x = 5.",
 			PrereqConcept: "alg.eq.multi_step",
 		},
 		{
 			Ordinal:       3,
-			Prompt:        "Evaluate maximum product \\(f(5, 5) = 5 \\times 5\\).",
+			Prompt:        "Calcule o produto máximo \\(f(5, 5) = 5 \\times 5\\).",
 			Answer:        "25",
 			Explanation:   "5 * 5 = 25.",
 			PrereqConcept: "calc.deriv.optimization",

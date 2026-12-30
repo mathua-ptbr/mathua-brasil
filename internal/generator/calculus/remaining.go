@@ -35,9 +35,9 @@ func (g *averageValueGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	intercept := 1 + rand.Intn(5+int(ctx.Difficulty*6))
 	avg := slope*b/2 + intercept
 	return generator.Problem{
-		Question: fmt.Sprintf("Find the average value of \\(f(x) = %dx + %d\\) on the interval \\([0, %d]\\).", slope, intercept, b),
+		Question: fmt.Sprintf("Encontre o valor médio de \\(f(x) = %dx + %d\\) no intervalo \\([0, %d]\\).", slope, intercept, b),
 		Answer:   fmt.Sprintf("%d", avg),
-		Explanation: fmt.Sprintf("The average value is the integral divided by the length of the interval: (1/%d) times the area under the line, which is %d. That gives %d.",
+		Explanation: fmt.Sprintf("O valor médio é a integral dividida pelo comprimento do intervalo: (1/%d) vezes a área sob a reta, que é %d. Isso dá %d.",
 			b, b*(slope*b/2+intercept), avg),
 		Facts: map[string]string{"average": fmt.Sprintf("%d", avg), "width": fmt.Sprintf("%d", b)},
 	}
@@ -52,31 +52,31 @@ func (g *crossSectionGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	// volume: n^3/3, 4n^3/3, n^3/6 and n^3/12 all divide. One square section
 	// left the concept with a single question however the side moved.
 	n := 6 * (1 + rand.Intn(1+int(ctx.Difficulty*2)))
-	shape := []string{"square", "double square", "triangle", "half square"}[rand.Intn(4)]
+	shape := []string{"square", "quadrado duplo", "triangle", "meio quadrado"}[rand.Intn(4)]
 	var v int
 	var section, areaText string
 	switch shape {
 	case "square":
 		v = n * n * n / 3
-		section = "a square with side \\(s(x) = x\\)"
+		section = "um quadrado de lado \\(s(x) = x\\)"
 		areaText = "s(x)^2 = x^2"
 	case "double square":
 		v = 4 * n * n * n / 3
-		section = "a square with side \\(s(x) = 2x\\)"
+		section = "um quadrado de lado \\(s(x) = 2x\\)"
 		areaText = "s(x)^2 = 4x^2"
 	case "triangle":
 		v = n * n * n / 6
-		section = "an isosceles right triangle with legs \\(s(x) = x\\)"
+		section = "um triângulo retângulo isósceles de catetos \\(s(x) = x\\)"
 		areaText = "s(x)^2/2 = x^2/2"
 	default:
 		v = n * n * n / 12
-		section = "a square with side \\(s(x) = x/2\\)"
+		section = "um quadrado de lado \\(s(x) = x/2\\)"
 		areaText = "s(x)^2 = x^2/4"
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("A solid has, for each \\(x\\) between 0 and %d, %s perpendicular to the x-axis. What is the volume of the solid?", n, section),
+		Question: fmt.Sprintf("Um sólido tem, para cada \\(x\\) entre 0 e %d, %s perpendiculares ao eixo x. Qual é o volume do sólido?", n, section),
 		Answer:   fmt.Sprintf("%d", v),
-		Explanation: fmt.Sprintf("Each cross-section has area %s, so the volume is the integral of that area along the axis: integrating over \\(x\\) from 0 to %d gives %d.",
+		Explanation: fmt.Sprintf("Cada seção transversal tem área %s, então o volume é a integral dessa área ao longo do eixo: integrar em relação a \\(x\\) de 0 a %d dá %d.",
 			areaText, n, v),
 		Facts: map[string]string{"volume": fmt.Sprintf("%d", v), "shape": shape, "n": fmt.Sprintf("%d", n)},
 	}
@@ -91,18 +91,18 @@ func (g *changeOrderGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	case 0:
 		v := n * n * n / 2
 		return generator.Problem{
-			Question: fmt.Sprintf("Evaluate \\(\\iint_R (x + y)\\,dA\\) where \\(R\\) is the triangle \\(0 \\le y \\le x \\le %d\\).", n),
+			Question: fmt.Sprintf("Calcule \\(\\iint_R (x + y)\\,dA\\) onde \\(R\\) é o triângulo \\(0 \\le y \\le x \\le %d\\).", n),
 			Answer:   fmt.Sprintf("%d", v),
-			Explanation: fmt.Sprintf("Integrating in y first runs from 0 to x, giving %dx^2/2; integrating that in x from 0 to %d gives %d^3/2 = %d. The other order gives the same value, which is Fubini's theorem, but needs the region written as type II limits.",
+			Explanation: fmt.Sprintf("Integrar primeiro em y vai de 0 a x, dando %dx^2/2; integrar isso em x de 0 a %d dá %d^3/2 = %d. A outra ordem dá o mesmo valor, o que é o teorema de Fubini, mas exige escrever a região como limites do tipo II.",
 				n, n, n, v),
 			Facts: map[string]string{"value": fmt.Sprintf("%d", v)},
 		}
 	case 1:
 		v := n * n * n
 		return generator.Problem{
-			Question: fmt.Sprintf("Evaluate \\(\\iint_R (x + y)\\,dA\\) where \\(R\\) is the square \\(0 \\le x \\le %d\\), \\(0 \\le y \\le %d\\).", n, n),
+			Question: fmt.Sprintf("Calcule \\(\\iint_R (x + y)\\,dA\\) onde \\(R\\) é o quadrado \\(0 \\le x \\le %d\\), \\(0 \\le y \\le %d\\).", n, n),
 			Answer:   fmt.Sprintf("%d", v),
-			Explanation: fmt.Sprintf("The square separates into %d times the integral of x plus %d times the integral of y, and each is %d^2/2, so the total is %d^3 = %d.",
+			Explanation: fmt.Sprintf("O quadrado se separa em %d vezes a integral de x mais %d vezes a integral de y, e cada uma é %d^2/2, então o total é %d^3 = %d.",
 				n, n, n, n, v),
 			Facts: map[string]string{"value": fmt.Sprintf("%d", v)},
 		}
@@ -111,9 +111,9 @@ func (g *changeOrderGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		b := 1 + rand.Intn(3+int(ctx.Difficulty*3))
 		v := a * b * (a + b) / 2
 		return generator.Problem{
-			Question: fmt.Sprintf("Evaluate \\(\\iint_R (x + y)\\,dA\\) where \\(R\\) is the rectangle \\(0 \\le x \\le %d\\), \\(0 \\le y \\le %d\\).", a, b),
+			Question: fmt.Sprintf("Calcule \\(\\iint_R (x + y)\\,dA\\) onde \\(R\\) é o retângulo \\(0 \\le x \\le %d\\), \\(0 \\le y \\le %d\\).", a, b),
 			Answer:   fmt.Sprintf("%d", v),
-			Explanation: fmt.Sprintf("Separating the integrand gives b times the integral of x from 0 to %d, which is %d, plus a times the integral of y from 0 to %d, which is %d; the total is %d.",
+			Explanation: fmt.Sprintf("Separar o integrando dá b vezes a integral de x de 0 a %d, que é %d, mais a vezes a integral de y de 0 a %d, que é %d; o total é %d.",
 				a, b*a*a/2, b, a*b*b/2, v),
 			Facts: map[string]string{"value": fmt.Sprintf("%d", v)},
 		}
@@ -132,9 +132,9 @@ func (g *tangentPlaneGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	f := a*p*p + b*q*q
 	v := f + 2*a*p + 2*b*q
 	return generator.Problem{
-		Question: fmt.Sprintf("For \\(f(x,y) = %dx^2 + %dy^2\\), use the tangent plane at \\((%d,%d)\\) to estimate \\(f(%d,%d)\\).", a, b, p, q, p+1, q+1),
+		Question: fmt.Sprintf("Para \\(f(x,y) = %dx^2 + %dy^2\\), use o plano tangente em \\((%d,%d)\\) para estimar \\(f(%d,%d)\\).", a, b, p, q, p+1, q+1),
 		Answer:   fmt.Sprintf("%d", v),
-		Explanation: fmt.Sprintf("At (%d,%d) the value is %d, and the partial derivatives are %d and %d, so a step of one in each direction adds those: %d + %d + %d = %d. The estimate is exact here because the function is quadratic and the step is one unit.",
+		Explanation: fmt.Sprintf("Em (%d,%d) o valor é %d, e as derivadas parciais são %d e %d, então um passo de uma unidade em cada direção soma esses valores: %d + %d + %d = %d. A estimativa é exata aqui porque a função é quadrática e o passo é de uma unidade.",
 			p, q, f, 2*a*p, 2*b*q, f, 2*a*p, 2*b*q, v),
 		Facts: map[string]string{"estimate": fmt.Sprintf("%d", v), "value": fmt.Sprintf("%d", f)},
 	}
@@ -156,9 +156,9 @@ func (g *closedExtremaGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		// Minimum of a downward paraboloid on x^2 + y^2 <= 4
 		minVal := c - 4*maxCoeff
 		return generator.Problem{
-			Question: fmt.Sprintf("Find the minimum value of \\(f(x,y) = %d - %dx^2 - %dy^2\\) on the closed disc \\(x^2 + y^2 \\le 4\\).", c, a, b),
+			Question: fmt.Sprintf("Encontre o valor mínimo de \\(f(x,y) = %d - %dx^2 - %dy^2\\) no disco fechado \\(x^2 + y^2 \\le 4\\).", c, a, b),
 			Answer:   fmt.Sprintf("%d", minVal),
-			Explanation: fmt.Sprintf("The interior critical point (0,0) is a local maximum with value %d. By the Extreme Value Theorem, the minimum occurs on the boundary circle \\(x^2 + y^2 = 4\\). Parameterizing the boundary gives \\(f(\\theta) = %d - 4(%d\\cos^2\\theta + %d\\sin^2\\theta)\\). The minimum occurs where the larger coefficient %d is multiplied by 4, yielding %d - 4(%d) = %d.",
+			Explanation: fmt.Sprintf("O ponto crítico interior (0,0) é um máximo local com valor %d. Pelo Teorema de Weierstrass, o mínimo ocorre na circunferência de fronteira \\(x^2 + y^2 = 4\\). Parametrizar a fronteira dá \\(f(\\theta) = %d - 4(%d\\cos^2\\theta + %d\\sin^2\\theta)\\). O mínimo ocorre onde o maior coeficiente %d é multiplicado por 4, resultando em %d - 4(%d) = %d.",
 				c, c, a, b, maxCoeff, c, maxCoeff, minVal),
 			Facts: map[string]string{"minimum": fmt.Sprintf("%d", minVal), "constant": fmt.Sprintf("%d", c)},
 		}
@@ -167,9 +167,9 @@ func (g *closedExtremaGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	// Maximum of an upward paraboloid on x^2 + y^2 <= 4
 	maxVal := c + 4*maxCoeff
 	return generator.Problem{
-		Question: fmt.Sprintf("Find the maximum value of \\(f(x,y) = %dx^2 + %dy^2 + %d\\) on the closed disc \\(x^2 + y^2 \\le 4\\).", a, b, c),
+		Question: fmt.Sprintf("Encontre o valor máximo de \\(f(x,y) = %dx^2 + %dy^2 + %d\\) no disco fechado \\(x^2 + y^2 \\le 4\\).", a, b, c),
 		Answer:   fmt.Sprintf("%d", maxVal),
-		Explanation: fmt.Sprintf("The interior critical point (0,0) is a local minimum with value %d. By the Extreme Value Theorem, the maximum occurs on the boundary circle \\(x^2 + y^2 = 4\\). On the boundary, the maximum is reached when the larger coefficient %d takes the full radius squared of 4, giving 4(%d) + %d = %d.",
+		Explanation: fmt.Sprintf("O ponto crítico interior (0,0) é um mínimo local com valor %d. Pelo Teorema de Weierstrass, o máximo ocorre na circunferência de fronteira \\(x^2 + y^2 = 4\\). Na fronteira, o máximo é atingido quando o maior coeficiente %d assume todo o raio ao quadrado, 4, dando 4(%d) + %d = %d.",
 			c, maxCoeff, maxCoeff, c, maxVal),
 		Facts: map[string]string{"maximum": fmt.Sprintf("%d", maxVal), "constant": fmt.Sprintf("%d", c)},
 	}
@@ -183,9 +183,9 @@ func (g *polarAreaGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	k := 2 * (1 + rand.Intn(3+int(ctx.Difficulty*3))) // the angular width, in radians
 	v := r * r * k / 2
 	return generator.Problem{
-		Question: fmt.Sprintf("Find the area of the region swept by \\(r = %d\\) as \\(\\theta\\) runs from 0 to %d radians.", r, k),
+		Question: fmt.Sprintf("Encontre a área da região varrida por \\(r = %d\\) quando \\(\\theta\\) vai de 0 a %d radianos.", r, k),
 		Answer:   fmt.Sprintf("%d", v),
-		Explanation: fmt.Sprintf("The area in polar coordinates is (1/2) times the integral of r^2 dtheta, and here r is constant: (1/2)(%d^2)(%d) = %d. Half the square of the radius times the angle is also the fraction of the circle's area that the angle covers.",
+		Explanation: fmt.Sprintf("A área em coordenadas polares é (1/2) vezes a integral de r^2 dtheta, e aqui r é constante: (1/2)(%d^2)(%d) = %d. Metade do quadrado do raio vezes o ângulo também é a fração da área do círculo que o ângulo cobre.",
 			r, k, v),
 		Facts: map[string]string{"area": fmt.Sprintf("%d", v)},
 	}
@@ -208,9 +208,9 @@ func (g *polarSlopeGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	value := -float64(a) / float64(b)
 	answer := decimal(value, 4)
 	return generator.Problem{
-		Question: fmt.Sprintf("The curve \\(r = 5\\) is a circle in polar coordinates. Find \\(\\frac{dy}{dx}\\) at \\(\\theta\\) where \\(\\tan\\theta = %d/%d\\). (enter a decimal)", b, a),
+		Question: fmt.Sprintf("A curva \\(r = 5\\) é um círculo em coordenadas polares. Encontre \\(\\frac{dy}{dx}\\) em \\(\\theta\\) onde \\(\\tan\\theta = %d/%d\\). (insira um decimal)", b, a),
 		Answer:   answer,
-		Explanation: fmt.Sprintf("For a polar curve, dy/dx is (r' sin t + r cos t)/(r' cos t - r sin t). With r constant its derivative is zero, leaving -cot t = -%d/%d = %s. That agrees with the tangent to the circle at that point.",
+		Explanation: fmt.Sprintf("Para uma curva polar, dy/dx é (r' sen t + r cos t)/(r' cos t - r sen t). Com r constante, sua derivada é zero, restando -cot t = -%d/%d = %s. Isso concorda com a tangente ao círculo nesse ponto.",
 			a, b, answer),
 		Facts: map[string]string{"slope": answer},
 	}

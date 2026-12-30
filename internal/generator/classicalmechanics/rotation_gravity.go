@@ -16,14 +16,14 @@ func rotTorqueCross(cid string, kp int) generator.Problem {
 	fx := rNonZero(-20, 22)
 	fy := rNonZero(-20, 22)
 	tz := x*fy - y*fx
-	q := fmt.Sprintf("A force $\\mathbf{F} = (%d, %d, 0)\\text{ N}$ acts on a particle located at $\\mathbf{r} = (%d, %d, 0)\\text{ m}$ relative to the origin. What is the z-component of torque $\\tau_z$ in $\\text{N}\\cdot\\text{m}$ about the origin? (enter a number)", fx, fy, x, y)
-	ex := fmt.Sprintf("Computing the cross product gives $\\tau_z = x F_y - y F_x = (%d)(%d) - (%d)(%d) = %d\\text{ N}\\cdot\\text{m}$.", x, fy, y, fx, tz)
+	q := fmt.Sprintf("Uma força $\\mathbf{F} = (%d, %d, 0)\\text{ N}$ atua sobre uma partícula localizada em $\\mathbf{r} = (%d, %d, 0)\\text{ m}$ em relação à origem. Qual é a componente z do torque $\\tau_z$ em $\\text{N}\\cdot\\text{m}$ em relação à origem? (insira um número)", fx, fy, x, y)
+	ex := fmt.Sprintf("Calculando o produto vetorial, obtém-se $\\tau_z = x F_y - y F_x = (%d)(%d) - (%d)(%d) = %d\\text{ N}\\cdot\\text{m}$.", x, fy, y, fx, tz)
 	return mkProblem(cid, kp, "rot_torque_z", q, strconv.Itoa(tz), ex,
 		map[string]string{"x": strconv.Itoa(x), "y": strconv.Itoa(y), "fx": strconv.Itoa(fx), "fy": strconv.Itoa(fy)},
 		physicsMeta{
-			unit: "N*m", dimension: "M*L^2*T^-2", signConvention: "+z counterclockwise by right-hand rule",
-			coordinates: "3D Cartesian (x, y, z) with motion in xy-plane", modelValidity: "fixed inertial origin",
-			limitingCase: "F parallel to r gives tau_z = 0",
+			unit: "N*m", dimension: "M*L^2*T^-2", signConvention: "+z anti-horário pela regra da mão direita",
+			coordinates: "cartesiano 3D (x, y, z) com movimento no plano xy", modelValidity: "origem inercial fixa",
+			limitingCase: "F paralela a r dá tau_z = 0",
 		})
 }
 
@@ -35,14 +35,14 @@ func rotAngMomParticle(cid string, kp int) generator.Problem {
 	vx := rNonZero(-12, 14)
 	vy := rNonZero(-12, 14)
 	lz := m * (x*vy - y*vx)
-	q := fmt.Sprintf("A particle of mass $m = %d\\text{ kg}$ passes through $\\mathbf{r} = (%d, %d, 0)\\text{ m}$ with velocity $\\mathbf{v} = (%d, %d, 0)\\text{ m/s}$. What is the z-component of its angular momentum $L_z$ in $\\text{kg}\\cdot\\text{m}^2/\\text{s}$ about the origin? (enter a number)", m, x, y, vx, vy)
-	ex := fmt.Sprintf("Using $\\mathbf{L} = \\mathbf{r} \\times m\\mathbf{v}$, $L_z = %d((%d)(%d) - (%d)(%d)) = %d\\text{ kg}\\cdot\\text{m}^2/\\text{s}$.", m, x, vy, y, vx, lz)
+	q := fmt.Sprintf("Uma partícula de massa $m = %d\\text{ kg}$ passa por $\\mathbf{r} = (%d, %d, 0)\\text{ m}$ com velocidade $\\mathbf{v} = (%d, %d, 0)\\text{ m/s}$. Qual é a componente z do seu momento angular $L_z$ em $\\text{kg}\\cdot\\text{m}^2/\\text{s}$ em relação à origem? (insira um número)", m, x, y, vx, vy)
+	ex := fmt.Sprintf("Usando $\\mathbf{L} = \\mathbf{r} \\times m\\mathbf{v}$, $L_z = %d((%d)(%d) - (%d)(%d)) = %d\\text{ kg}\\cdot\\text{m}^2/\\text{s}$.", m, x, vy, y, vx, lz)
 	return mkProblem(cid, kp, "rot_angmom_z", q, strconv.Itoa(lz), ex,
 		map[string]string{"m": strconv.Itoa(m), "x": strconv.Itoa(x), "y": strconv.Itoa(y), "vx": strconv.Itoa(vx), "vy": strconv.Itoa(vy)},
 		physicsMeta{
-			unit: "kg*m^2/s", dimension: "M*L^2*T^-1", signConvention: "+z counterclockwise by right-hand rule",
-			coordinates: "3D Cartesian (x, y, z) in xy-plane", modelValidity: "point particle, non-relativistic momentum p = m*v",
-			limitingCase: "v parallel to r gives L_z = 0",
+			unit: "kg*m^2/s", dimension: "M*L^2*T^-1", signConvention: "+z anti-horário pela regra da mão direita",
+			coordinates: "cartesiano 3D (x, y, z) no plano xy", modelValidity: "partícula pontual, momento não relativístico p = m*v",
+			limitingCase: "v paralela a r dá L_z = 0",
 		})
 }
 
@@ -54,14 +54,14 @@ func rotAngMomConserved(cid string, kp int) generator.Problem {
 	m := rInt(1, 12) // cancels out of v2
 	v2 := float64(v1*r1) / float64(r2)
 	ansStr := fmtRound2(v2)
-	q := fmt.Sprintf("A puck of mass $m = %d\\text{ kg}$ orbits on a frictionless table at radius $r_1 = %d\\text{ m}$ and speed $v_1 = %d\\text{ m/s}$, tethered by a string passing through a center hole. The string is pulled slowly inward until the orbit radius is $r_2 = %d\\text{ m}$. Find the puck's new orbital speed $v_2$ in m/s. Round to 2 decimal places.", m, r1, v1, r2)
-	ex := fmt.Sprintf("The purely radial tension exerts zero torque about the hole, conserving $L = m r v$. Thus $v_2 = v_1 (r_1/r_2) = %d(%d/%d) = %s\\text{ m/s}$.", v1, r1, r2, ansStr)
+	q := fmt.Sprintf("Um disco de massa $m = %d\\text{ kg}$ orbita em uma mesa sem atrito com raio $r_1 = %d\\text{ m}$ e velocidade $v_1 = %d\\text{ m/s}$, preso por um fio que passa por um orifício central. O fio é puxado lentamente para dentro até que o raio da órbita seja $r_2 = %d\\text{ m}$. Encontre a nova velocidade orbital $v_2$ do disco em m/s. Arredonde para 2 casas decimais.", m, r1, v1, r2)
+	ex := fmt.Sprintf("A tração puramente radial exerce torque nulo em relação ao orifício, conservando $L = m r v$. Assim, $v_2 = v_1 (r_1/r_2) = %d(%d/%d) = %s\\text{ m/s}$.", v1, r1, r2, ansStr)
 	return mkProblem(cid, kp, "rot_angmom_pull", q, ansStr, ex,
 		map[string]string{"m": strconv.Itoa(m), "r1": strconv.Itoa(r1), "v1": strconv.Itoa(v1), "r2": strconv.Itoa(r2)},
 		physicsMeta{
-			unit: "m/s", dimension: "L*T^-1", signConvention: "positive tangential orbital speed",
-			coordinates: "polar (r, theta)", modelValidity: "frictionless table, purely radial central tension",
-			limitingCase: "r2 = r1 leaves v2 = v1",
+			unit: "m/s", dimension: "L*T^-1", signConvention: "velocidade orbital tangencial positiva",
+			coordinates: "polar (r, theta)", modelValidity: "mesa sem atrito, tração central puramente radial",
+			limitingCase: "r2 = r1 deixa v2 = v1",
 		})
 }
 
@@ -75,14 +75,14 @@ func rotInertiaDiscrete(cid string, kp int) generator.Problem {
 	r2 := rInt(1, 9)
 	r3 := rInt(1, 9)
 	I := m1*r1*r1 + m2*r2*r2 + m3*r3*r3
-	q := fmt.Sprintf("Three point masses are mounted on a massless rigid frame at perpendicular distances from a fixed spin axis: $m_1 = %d\\text{ kg}$ at $r_1 = %d\\text{ m}$, $m_2 = %d\\text{ kg}$ at $r_2 = %d\\text{ m}$ and $m_3 = %d\\text{ kg}$ at $r_3 = %d\\text{ m}$. What is the total moment of inertia $I$ in $\\text{kg}\\cdot\\text{m}^2$ about this axis? (enter a number)", m1, r1, m2, r2, m3, r3)
-	ex := fmt.Sprintf("Summing $m_i r_i^2$ gives $I = %d(%d)^2 + %d(%d)^2 + %d(%d)^2 = %d\\text{ kg}\\cdot\\text{m}^2$.", m1, r1, m2, r2, m3, r3, I)
+	q := fmt.Sprintf("Três massas pontuais são montadas em uma estrutura rígida sem massa a distâncias perpendiculares de um eixo de rotação fixo: $m_1 = %d\\text{ kg}$ a $r_1 = %d\\text{ m}$, $m_2 = %d\\text{ kg}$ a $r_2 = %d\\text{ m}$ e $m_3 = %d\\text{ kg}$ a $r_3 = %d\\text{ m}$. Qual é o momento de inércia total $I$ em $\\text{kg}\\cdot\\text{m}^2$ em relação a esse eixo? (insira um número)", m1, r1, m2, r2, m3, r3)
+	ex := fmt.Sprintf("Somando $m_i r_i^2$, obtém-se $I = %d(%d)^2 + %d(%d)^2 + %d(%d)^2 = %d\\text{ kg}\\cdot\\text{m}^2$.", m1, r1, m2, r2, m3, r3, I)
 	return mkProblem(cid, kp, "rot_inertia_discrete", q, strconv.Itoa(I), ex,
 		map[string]string{"m1": strconv.Itoa(m1), "r1": strconv.Itoa(r1), "m2": strconv.Itoa(m2), "r2": strconv.Itoa(r2), "m3": strconv.Itoa(m3), "r3": strconv.Itoa(r3)},
 		physicsMeta{
-			unit: "kg*m^2", dimension: "M*L^2", signConvention: "nonnegative moment of inertia",
-			coordinates: "perpendicular radial distances from spin axis", modelValidity: "rigid massless frame, point masses",
-			limitingCase: "all r_i = 0 gives I = 0",
+			unit: "kg*m^2", dimension: "M*L^2", signConvention: "momento de inércia não negativo",
+			coordinates: "distâncias radiais perpendiculares ao eixo de rotação", modelValidity: "estrutura rígida sem massa, massas pontuais",
+			limitingCase: "todos r_i = 0 dá I = 0",
 		})
 }
 
@@ -93,14 +93,14 @@ func rotInertiaParallelAxis(cid string, kp int) generator.Problem {
 	d := rInt(1, 12)
 	I := 0.5*float64(M*R*R) + float64(M*d*d)
 	ansStr := fmtRound2(I)
-	q := fmt.Sprintf("A uniform solid disk of mass $M = %d\\text{ kg}$ and radius $R = %d\\text{ m}$ ($I_{\\text{cm}} = \\frac{1}{2} M R^2$) rotates about a parallel axis displaced by distance $d = %d\\text{ m}$ from its center. Find its moment of inertia $I$ in $\\text{kg}\\cdot\\text{m}^2$ about this offset axis. Round to 2 decimal places.", M, R, d)
-	ex := fmt.Sprintf("By the parallel-axis theorem, $I = \\frac{1}{2} M R^2 + M d^2 = \\frac{1}{2}(%d)(%d)^2 + (%d)(%d)^2 = %s\\text{ kg}\\cdot\\text{m}^2$.", M, R, M, d, ansStr)
+	q := fmt.Sprintf("Um disco sólido uniforme de massa $M = %d\\text{ kg}$ e raio $R = %d\\text{ m}$ ($I_{\\text{cm}} = \\frac{1}{2} M R^2$) gira em torno de um eixo paralelo deslocado de uma distância $d = %d\\text{ m}$ do seu centro. Encontre seu momento de inércia $I$ em $\\text{kg}\\cdot\\text{m}^2$ em relação a esse eixo deslocado. Arredonde para 2 casas decimais.", M, R, d)
+	ex := fmt.Sprintf("Pelo teorema dos eixos paralelos, $I = \\frac{1}{2} M R^2 + M d^2 = \\frac{1}{2}(%d)(%d)^2 + (%d)(%d)^2 = %s\\text{ kg}\\cdot\\text{m}^2$.", M, R, M, d, ansStr)
 	return mkProblem(cid, kp, "rot_inertia_steiner", q, ansStr, ex,
 		map[string]string{"M": strconv.Itoa(M), "R": strconv.Itoa(R), "d": strconv.Itoa(d)},
 		physicsMeta{
-			unit: "kg*m^2", dimension: "M*L^2", signConvention: "nonnegative rotational inertia",
-			coordinates: "parallel axis offset d from CM", modelValidity: "rigid uniform solid disk, parallel axis",
-			limitingCase: "d = 0 recovers I_cm = 0.5*M*R^2",
+			unit: "kg*m^2", dimension: "M*L^2", signConvention: "inércia rotacional não negativa",
+			coordinates: "deslocamento d do eixo paralelo em relação ao CM", modelValidity: "disco sólido uniforme rígido, eixo paralelo",
+			limitingCase: "d = 0 recupera I_cm = 0.5*M*R^2",
 		})
 }
 
@@ -111,14 +111,14 @@ func rotInertiaPerpAxis(cid string, kp int) generator.Problem {
 	b := rInt(2, 16)
 	Iz := float64(M*(a*a+b*b)) / 12.0
 	ansStr := fmtRound2(Iz)
-	q := fmt.Sprintf("A thin uniform rectangular plate of mass $M = %d\\text{ kg}$ has edge lengths $a = %d\\text{ m}$ along x and $b = %d\\text{ m}$ along y. Using the perpendicular-axis theorem ($I_z = I_x + I_y$ with $I_x = M b^2/12$ and $I_y = M a^2/12$), find $I_z$ in $\\text{kg}\\cdot\\text{m}^2$ through its center perpendicular to the plate. Round to 2 decimal places.", M, a, b)
-	ex := fmt.Sprintf("Summing in-plane moments gives $I_z = \\frac{1}{12} M (a^2 + b^2) = \\frac{1}{12}(%d)(%d^2 + %d^2) = %s\\text{ kg}\\cdot\\text{m}^2$.", M, a, b, ansStr)
+	q := fmt.Sprintf("Uma placa retangular fina e uniforme de massa $M = %d\\text{ kg}$ tem comprimentos de aresta $a = %d\\text{ m}$ ao longo de x e $b = %d\\text{ m}$ ao longo de y. Usando o teorema dos eixos perpendiculares ($I_z = I_x + I_y$ com $I_x = M b^2/12$ e $I_y = M a^2/12$), encontre $I_z$ em $\\text{kg}\\cdot\\text{m}^2$ através do seu centro perpendicular à placa. Arredonde para 2 casas decimais.", M, a, b)
+	ex := fmt.Sprintf("Somando os momentos no plano, obtém-se $I_z = \\frac{1}{12} M (a^2 + b^2) = \\frac{1}{12}(%d)(%d^2 + %d^2) = %s\\text{ kg}\\cdot\\text{m}^2$.", M, a, b, ansStr)
 	return mkProblem(cid, kp, "rot_inertia_perp", q, ansStr, ex,
 		map[string]string{"M": strconv.Itoa(M), "a": strconv.Itoa(a), "b": strconv.Itoa(b)},
 		physicsMeta{
-			unit: "kg*m^2", dimension: "M*L^2", signConvention: "nonnegative moment of inertia",
-			coordinates: "Cartesian axes centered on thin xy-lamina", modelValidity: "zero-thickness planar lamina",
-			limitingCase: "b -> 0 recovers thin rod moment M*a^2/12",
+			unit: "kg*m^2", dimension: "M*L^2", signConvention: "momento de inércia não negativo",
+			coordinates: "eixos cartesianos centrados na lâmina fina xy", modelValidity: "lâmina plana de espessura desprezível",
+			limitingCase: "b -> 0 recupera o momento da haste fina M*a^2/12",
 		})
 }
 
@@ -131,14 +131,14 @@ func rotRollFixedAxis(cid string, kp int) generator.Problem {
 	g := 10.0
 	acc := float64(m) * g / (float64(m) + 0.5*float64(M))
 	ansStr := fmtRound2(acc)
-	q := fmt.Sprintf("A hanging block of mass $m = %d\\text{ kg}$ unwinds a massless cord wrapped around a uniform solid-cylinder flywheel of mass $M = %d\\text{ kg}$ and radius $R = %d\\text{ m}$ ($I = \\frac{1}{2} M R^2$, frictionless axle, $g = 10\\text{ m/s}^2$). Find the downward acceleration $a$ of the block in $\\text{m/s}^2$. Round to 2 decimal places.", m, M, R)
-	ex := fmt.Sprintf("Combining $mg - T = ma$, $TR = I(a/R) = \\frac{1}{2} M R a$ yields $a = m g / (m + M/2) = %d(10)/(%d + %.1f) = %s\\text{ m/s}^2$.", m, m, 0.5*float64(M), ansStr)
+	q := fmt.Sprintf("Um bloco suspenso de massa $m = %d\\text{ kg}$ desenrola um cordão sem massa enrolado em um volante de cilindro sólido uniforme de massa $M = %d\\text{ kg}$ e raio $R = %d\\text{ m}$ ($I = \\frac{1}{2} M R^2$, eixo sem atrito, $g = 10\\text{ m/s}^2$). Encontre a aceleração descendente $a$ do bloco em $\\text{m/s}^2$. Arredonde para 2 casas decimais.", m, M, R)
+	ex := fmt.Sprintf("Combinando $mg - T = ma$, $TR = I(a/R) = \\frac{1}{2} M R a$ obtém-se $a = m g / (m + M/2) = %d(10)/(%d + %.1f) = %s\\text{ m/s}^2$.", m, m, 0.5*float64(M), ansStr)
 	return mkProblem(cid, kp, "rot_roll_flywheel", q, ansStr, ex,
 		map[string]string{"m": strconv.Itoa(m), "M": strconv.Itoa(M), "R": strconv.Itoa(R), "g": "10"},
 		physicsMeta{
-			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+a downward for hanging mass",
-			coordinates: "1D drop coupled to cylinder angle via a = R*alpha", modelValidity: "no cord slip on cylinder, frictionless axle",
-			limitingCase: "M -> 0 recovers free fall a = g",
+			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+a para baixo para a massa suspensa",
+			coordinates: "queda 1D acoplada ao ângulo do cilindro via a = R*alpha", modelValidity: "sem escorregamento do cordão no cilindro, eixo sem atrito",
+			limitingCase: "M -> 0 recupera a queda livre a = g",
 		})
 }
 
@@ -151,10 +151,10 @@ func rotRollEnergySpeed(cid string, kp int) generator.Problem {
 		label string
 	}
 	shapes := []shape{
-		{"solid sphere", 2, 5, "2/5"},
-		{"solid cylinder", 1, 2, "1/2"},
-		{"hollow spherical shell", 2, 3, "2/3"},
-		{"thin hoop", 1, 1, "1"},
+		{"esfera sólida", 2, 5, "2/5"},
+		{"cilindro sólido", 1, 2, "1/2"},
+		{"casca esférica oca", 2, 3, "2/3"},
+		{"aro fino", 1, 1, "1"},
 	}
 	sh := shapes[rInt(0, len(shapes)-1)]
 	M := rInt(2, 30)
@@ -163,14 +163,14 @@ func rotRollEnergySpeed(cid string, kp int) generator.Problem {
 	beta := float64(sh.bNum) / float64(sh.bDen)
 	v := math.Sqrt(2.0 * g * float64(h) / (1.0 + beta))
 	ansStr := fmtRound2(v)
-	q := fmt.Sprintf("A uniform %s of mass $M = %d\\text{ kg}$ ($I_{\\text{cm}} = (%s) M R^2$) starts from rest and rolls without slipping down a ramp through vertical height $h = %d\\text{ m}$ ($g = 10\\text{ m/s}^2$). Find its center-of-mass speed $v_{\\text{cm}}$ at the bottom in m/s. Round to 2 decimal places.", sh.name, M, sh.label, h)
-	ex := fmt.Sprintf("Energy conservation $M g h = \\frac{1}{2} M (1 + \\beta) v_{\\text{cm}}^2$ with $\\beta = %s$ gives $v_{\\text{cm}} = \\sqrt{2(10)(%d)/(1 + %s)} = %s\\text{ m/s}$.", sh.label, h, sh.label, ansStr)
+	q := fmt.Sprintf("Um %s uniforme de massa $M = %d\\text{ kg}$ ($I_{\\text{cm}} = (%s) M R^2$) parte do repouso e rola sem deslizar por uma rampa através de uma altura vertical $h = %d\\text{ m}$ ($g = 10\\text{ m/s}^2$). Encontre sua velocidade do centro de massa $v_{\\text{cm}}$ na base em m/s. Arredonde para 2 casas decimais.", sh.name, M, sh.label, h)
+	ex := fmt.Sprintf("A conservação de energia $M g h = \\frac{1}{2} M (1 + \\beta) v_{\\text{cm}}^2$ com $\\beta = %s$ dá $v_{\\text{cm}} = \\sqrt{2(10)(%d)/(1 + %s)} = %s\\text{ m/s}$.", sh.label, h, sh.label, ansStr)
 	return mkProblem(cid, kp, "rot_roll_speed", q, ansStr, ex,
 		map[string]string{"M": strconv.Itoa(M), "h": strconv.Itoa(h), "b_num": strconv.Itoa(sh.bNum), "b_den": strconv.Itoa(sh.bDen), "g": "10"},
 		physicsMeta{
-			unit: "m/s", dimension: "L*T^-1", signConvention: "positive bottom translational speed",
-			coordinates: "vertical drop h and rolling contact v_cm = R*omega", modelValidity: "pure rolling without slipping, static friction does zero work",
-			limitingCase: "beta -> 0 recovers frictionless sliding sqrt(2gh)",
+			unit: "m/s", dimension: "L*T^-1", signConvention: "velocidade translacional positiva na base",
+			coordinates: "queda vertical h e contato de rolamento v_cm = R*omega", modelValidity: "rolamento puro sem deslizamento, atrito estático realiza trabalho nulo",
+			limitingCase: "beta -> 0 recupera o deslizamento sem atrito sqrt(2gh)",
 		})
 }
 
@@ -183,10 +183,10 @@ func rotRollInclineAcc(cid string, kp int) generator.Problem {
 		label string
 	}
 	shapes := []shape{
-		{"solid sphere", 2, 5, "2/5"},
-		{"solid cylinder", 1, 2, "1/2"},
-		{"hollow spherical shell", 2, 3, "2/3"},
-		{"thin hoop", 1, 1, "1"},
+		{"esfera sólida", 2, 5, "2/5"},
+		{"cilindro sólido", 1, 2, "1/2"},
+		{"casca esférica oca", 2, 3, "2/3"},
+		{"aro fino", 1, 1, "1"},
 	}
 	sh := shapes[rInt(0, len(shapes)-1)]
 	M := rInt(3, 40)
@@ -196,14 +196,14 @@ func rotRollInclineAcc(cid string, kp int) generator.Problem {
 	rad := float64(deg) * math.Pi / 180.0
 	fs := (beta / (1.0 + beta)) * float64(M) * g * math.Sin(rad)
 	ansStr := fmtRound2(fs)
-	q := fmt.Sprintf("A uniform %s of mass $M = %d\\text{ kg}$ ($I_{\\text{cm}} = (%s) M R^2$) rolls without slipping down a rough plane inclined at $\\theta = %d^\\circ$ ($g = 10\\text{ m/s}^2$). Find the static friction force $f_s$ in newtons acting up the ramp. Round to 2 decimal places.", sh.name, M, sh.label, deg)
-	ex := fmt.Sprintf("Solving $M g\\sin\\theta - f_s = M a$ with $f_s = \\beta M a$ yields $f_s = \\frac{\\beta}{1 + \\beta} M g\\sin\\theta = \\frac{%s}{1 + %s}(%d)(10)\\sin(%d^\\circ) = %s\\text{ N}$.", sh.label, sh.label, M, deg, ansStr)
+	q := fmt.Sprintf("Um %s uniforme de massa $M = %d\\text{ kg}$ ($I_{\\text{cm}} = (%s) M R^2$) rola sem deslizar por um plano rugoso inclinado em $\\theta = %d^\\circ$ ($g = 10\\text{ m/s}^2$). Encontre a força de atrito estático $f_s$ em newtons atuando rampa acima. Arredonde para 2 casas decimais.", sh.name, M, sh.label, deg)
+	ex := fmt.Sprintf("Resolvendo $M g\\sin\\theta - f_s = M a$ com $f_s = \\beta M a$ obtém-se $f_s = \\frac{\\beta}{1 + \\beta} M g\\sin\\theta = \\frac{%s}{1 + %s}(%d)(10)\\sin(%d^\\circ) = %s\\text{ N}$.", sh.label, sh.label, M, deg, ansStr)
 	return mkProblem(cid, kp, "rot_roll_friction", q, ansStr, ex,
 		map[string]string{"M": strconv.Itoa(M), "deg": strconv.Itoa(deg), "b_num": strconv.Itoa(sh.bNum), "b_den": strconv.Itoa(sh.bDen), "g": "10"},
 		physicsMeta{
-			unit: "N", dimension: "M*L*T^-2", signConvention: "positive static friction directed up the ramp",
-			coordinates: "rotated ramp coordinates with a_cm = R*alpha", modelValidity: "pure rolling without slipping (mu_s >= beta/(1+beta) tan theta)",
-			limitingCase: "theta -> 0 gives f_s -> 0",
+			unit: "N", dimension: "M*L*T^-2", signConvention: "atrito estático positivo direcionado rampa acima",
+			coordinates: "coordenadas da rampa rotacionadas com a_cm = R*alpha", modelValidity: "rolamento puro sem deslizamento (mu_s >= beta/(1+beta) tan theta)",
+			limitingCase: "theta -> 0 dá f_s -> 0",
 		})
 }
 
@@ -217,14 +217,14 @@ func rotTensorEntries(cid string, kp int) generator.Problem {
 	x2 := rNonZero(-9, 10)
 	y2 := rNonZero(-9, 10)
 	ixy := -(m1*x1*y1 + m2*x2*y2)
-	q := fmt.Sprintf("Two point masses are rigidly mounted in the xy-plane: $m_1 = %d\\text{ kg}$ at $(%d, %d, 0)\\text{ m}$ and $m_2 = %d\\text{ kg}$ at $(%d, %d, 0)\\text{ m}$. What is the off-diagonal product of inertia $I_{xy}$ in $\\text{kg}\\cdot\\text{m}^2$? (enter a number)", m1, x1, y1, m2, x2, y2)
-	ex := fmt.Sprintf("By definition, $I_{xy} = -\\sum m_\\alpha x_\\alpha y_\\alpha = -(%d(%d)(%d) + %d(%d)(%d)) = %d\\text{ kg}\\cdot\\text{m}^2$.", m1, x1, y1, m2, x2, y2, ixy)
+	q := fmt.Sprintf("Duas massas pontuais estão rigidamente fixadas no plano xy: $m_1 = %d\\text{ kg}$ em $(%d, %d, 0)\\text{ m}$ e $m_2 = %d\\text{ kg}$ em $(%d, %d, 0)\\text{ m}$. Qual é o produto de inércia fora da diagonal $I_{xy}$ em $\\text{kg}\\cdot\\text{m}^2$? (insira um número)", m1, x1, y1, m2, x2, y2)
+	ex := fmt.Sprintf("Por definição, $I_{xy} = -\\sum m_\\alpha x_\\alpha y_\\alpha = -(%d(%d)(%d) + %d(%d)(%d)) = %d\\text{ kg}\\cdot\\text{m}^2$.", m1, x1, y1, m2, x2, y2, ixy)
 	return mkProblem(cid, kp, "rot_tensor_ixy", q, strconv.Itoa(ixy), ex,
 		map[string]string{"m1": strconv.Itoa(m1), "x1": strconv.Itoa(x1), "y1": strconv.Itoa(y1), "m2": strconv.Itoa(m2), "x2": strconv.Itoa(x2), "y2": strconv.Itoa(y2)},
 		physicsMeta{
-			unit: "kg*m^2", dimension: "M*L^2", signConvention: "I_xy = -sum m*x*y (signed)",
-			coordinates: "body-fixed Cartesian (x, y, z)", modelValidity: "discrete rigid point-mass assembly",
-			limitingCase: "symmetric mass pairs across x=0 or y=0 give I_xy = 0",
+			unit: "kg*m^2", dimension: "M*L^2", signConvention: "I_xy = -soma m*x*y (com sinal)",
+			coordinates: "cartesiano fixo no corpo (x, y, z)", modelValidity: "conjunto discreto de massas pontuais de corpo rígido",
+			limitingCase: "pares de massas simétricos em relação a x=0 ou y=0 dão I_xy = 0",
 		})
 }
 
@@ -241,14 +241,14 @@ func rotTensorPrincipal(cid string, kp int) generator.Problem {
 	disc := math.Sqrt(float64((ixx-iyy)*(ixx-iyy) + 4*ixy*ixy))
 	lamMax := 0.5 * (tr + disc)
 	ansStr := fmtRound2(lamMax)
-	q := fmt.Sprintf("The upper-left xy-block of a planar rigid body's inertia tensor has $I_{xx} = %d\\text{ kg}\\cdot\\text{m}^2$, $I_{yy} = %d\\text{ kg}\\cdot\\text{m}^2$ and $I_{xy} = %d\\text{ kg}\\cdot\\text{m}^2$ (with $I_{xz} = I_{yz} = 0$). Find the larger in-plane principal moment of inertia in $\\text{kg}\\cdot\\text{m}^2$. Round to 2 decimal places.", ixx, iyy, ixy)
-	ex := fmt.Sprintf("Eigenvalues of the symmetric 2 by 2 block are $\\frac{I_{xx}+I_{yy}}{2} \\pm \\frac{1}{2}\\sqrt{(I_{xx}-I_{yy})^2 + 4 I_{xy}^2}$, giving larger principal moment %s $\\text{kg}\\cdot\\text{m}^2$.", ansStr)
+	q := fmt.Sprintf("O bloco xy superior esquerdo do tensor de inércia de um corpo rígido plano tem $I_{xx} = %d\\text{ kg}\\cdot\\text{m}^2$, $I_{yy} = %d\\text{ kg}\\cdot\\text{m}^2$ e $I_{xy} = %d\\text{ kg}\\cdot\\text{m}^2$ (com $I_{xz} = I_{yz} = 0$). Encontre o maior momento principal de inércia no plano em $\\text{kg}\\cdot\\text{m}^2$. Arredonde para 2 casas decimais.", ixx, iyy, ixy)
+	ex := fmt.Sprintf("Os autovalores do bloco simétrico 2 por 2 são $\\frac{I_{xx}+I_{yy}}{2} \\pm \\frac{1}{2}\\sqrt{(I_{xx}-I_{yy})^2 + 4 I_{xy}^2}$, dando o maior momento principal %s $\\text{kg}\\cdot\\text{m}^2$.", ansStr)
 	return mkProblem(cid, kp, "rot_tensor_eigmax", q, ansStr, ex,
 		map[string]string{"ixx": strconv.Itoa(ixx), "iyy": strconv.Itoa(iyy), "ixy": strconv.Itoa(ixy)},
 		physicsMeta{
-			unit: "kg*m^2", dimension: "M*L^2", signConvention: "positive principal eigenvalue",
-			coordinates: "body-fixed principal-axis diagonalization", modelValidity: "real symmetric positive-semidefinite inertia tensor",
-			limitingCase: "I_xy = 0 gives max(I_xx, I_yy)",
+			unit: "kg*m^2", dimension: "M*L^2", signConvention: "autovalor principal positivo",
+			coordinates: "diagonalização por eixos principais fixos no corpo", modelValidity: "tensor de inércia real simétrico semidefinido positivo",
+			limitingCase: "I_xy = 0 dá max(I_xx, I_yy)",
 		})
 }
 
@@ -262,14 +262,14 @@ func rotTensorEnergy(cid string, kp int) generator.Problem {
 	w3 := rInt(1, 10)
 	K := 0.5 * float64(I1*w1*w1+I2*w2*w2+I3*w3*w3)
 	ansStr := fmtRound2(K)
-	q := fmt.Sprintf("A rigid body with principal moments $I_1 = %d\\text{ kg}\\cdot\\text{m}^2$, $I_2 = %d\\text{ kg}\\cdot\\text{m}^2$ and $I_3 = %d\\text{ kg}\\cdot\\text{m}^2$ rotates with body-frame angular velocity $\\boldsymbol{\\omega} = (%d, %d, %d)\\text{ rad/s}$. Find its rotational kinetic energy $K_{\\text{rot}}$ in joules. Round to 2 decimal places.", I1, I2, I3, w1, w2, w3)
-	ex := fmt.Sprintf("In principal coordinates, $K_{\\text{rot}} = \\frac{1}{2}(I_1\\omega_1^2 + I_2\\omega_2^2 + I_3\\omega_3^2) = \\frac{1}{2}(%d(%d)^2 + %d(%d)^2 + %d(%d)^2) = %s\\text{ J}$.", I1, w1, I2, w2, I3, w3, ansStr)
+	q := fmt.Sprintf("Um corpo rígido com momentos principais $I_1 = %d\\text{ kg}\\cdot\\text{m}^2$, $I_2 = %d\\text{ kg}\\cdot\\text{m}^2$ e $I_3 = %d\\text{ kg}\\cdot\\text{m}^2$ gira com velocidade angular no referencial do corpo $\\boldsymbol{\\omega} = (%d, %d, %d)\\text{ rad/s}$. Encontre sua energia cinética de rotação $K_{\\text{rot}}$ em joules. Arredonde para 2 casas decimais.", I1, I2, I3, w1, w2, w3)
+	ex := fmt.Sprintf("Em coordenadas principais, $K_{\\text{rot}} = \\frac{1}{2}(I_1\\omega_1^2 + I_2\\omega_2^2 + I_3\\omega_3^2) = \\frac{1}{2}(%d(%d)^2 + %d(%d)^2 + %d(%d)^2) = %s\\text{ J}$.", I1, w1, I2, w2, I3, w3, ansStr)
 	return mkProblem(cid, kp, "rot_tensor_ke", q, ansStr, ex,
 		map[string]string{"I1": strconv.Itoa(I1), "I2": strconv.Itoa(I2), "I3": strconv.Itoa(I3), "w1": strconv.Itoa(w1), "w2": strconv.Itoa(w2), "w3": strconv.Itoa(w3)},
 		physicsMeta{
-			unit: "J", dimension: "M*L^2*T^-2", signConvention: "nonnegative rotational kinetic energy",
-			coordinates: "principal-axis body frame (e1, e2, e3)", modelValidity: "rigid body rotating about fixed point or CM",
-			limitingCase: "pure spin about axis 3 gives 1/2 I3 w3^2",
+			unit: "J", dimension: "M*L^2*T^-2", signConvention: "energia cinética de rotação não negativa",
+			coordinates: "referencial do corpo nos eixos principais (e1, e2, e3)", modelValidity: "corpo rígido girando em torno de ponto fixo ou do CM",
+			limitingCase: "rotação pura em torno do eixo 3 dá 1/2 I3 w3^2",
 		})
 }
 
@@ -287,14 +287,14 @@ func rotEulerSymPrecess(cid string, kp int) generator.Problem {
 	w3 := rInt(2, 30)
 	omegaP := (float64(I3-I1) / float64(I1)) * float64(w3)
 	ansStr := fmtRound2(omegaP)
-	q := fmt.Sprintf("A torque-free symmetric top ($I_1 = I_2 = %d\\text{ kg}\\cdot\\text{m}^2$, $I_3 = %d\\text{ kg}\\cdot\\text{m}^2$) spins with constant axial component $\\omega_3 = %d\\text{ rad/s}$. Find the body-frame precession angular frequency $\\Omega_p = \\frac{I_3 - I_1}{I_1}\\omega_3$ in rad/s. Round to 2 decimal places.", I1, I3, w3)
-	ex := fmt.Sprintf("Substituting into Euler's symmetric-top precession formula gives $\\Omega_p = \\frac{%d - %d}{%d}(%d) = %s\\text{ rad/s}$.", I3, I1, I1, w3, ansStr)
+	q := fmt.Sprintf("Um pião simétrico livre de torque ($I_1 = I_2 = %d\\text{ kg}\\cdot\\text{m}^2$, $I_3 = %d\\text{ kg}\\cdot\\text{m}^2$) gira com componente axial constante $\\omega_3 = %d\\text{ rad/s}$. Encontre a frequência angular de precessão no referencial do corpo $\\Omega_p = \\frac{I_3 - I_1}{I_1}\\omega_3$ em rad/s. Arredonde para 2 casas decimais.", I1, I3, w3)
+	ex := fmt.Sprintf("Substituindo na fórmula de precessão do pião simétrico de Euler, obtém-se $\\Omega_p = \\frac{%d - %d}{%d}(%d) = %s\\text{ rad/s}$.", I3, I1, I1, w3, ansStr)
 	return mkProblem(cid, kp, "rot_euler_precess", q, ansStr, ex,
 		map[string]string{"I1": strconv.Itoa(I1), "I3": strconv.Itoa(I3), "w3": strconv.Itoa(w3)},
 		physicsMeta{
-			unit: "rad/s", dimension: "T^-1", signConvention: "signed body-frame precession rate around e3",
-			coordinates: "principal-axis body frame (e1, e2, e3)", modelValidity: "torque-free symmetric top (I1 = I2, I3 <= 2*I1)",
-			limitingCase: "spherical top I3 = I1 gives Omega_p = 0",
+			unit: "rad/s", dimension: "T^-1", signConvention: "taxa de precessão com sinal no referencial do corpo em torno de e3",
+			coordinates: "referencial do corpo nos eixos principais (e1, e2, e3)", modelValidity: "pião simétrico livre de torque (I1 = I2, I3 <= 2*I1)",
+			limitingCase: "pião esférico I3 = I1 dá Omega_p = 0",
 		})
 }
 
@@ -307,14 +307,14 @@ func rotEulerFreeAccel(cid string, kp int) generator.Problem {
 	w3 := rInt(1, 14)
 	w1Dot := float64((I2-I3)*w2*w3) / float64(I1)
 	ansStr := fmtRound2(w1Dot)
-	q := fmt.Sprintf("An asymmetric rigid body with principal moments $I_1 = %d\\text{ kg}\\cdot\\text{m}^2$, $I_2 = %d\\text{ kg}\\cdot\\text{m}^2$ and $I_3 = %d\\text{ kg}\\cdot\\text{m}^2$ tumbles torque-free. At an instant when $\\omega_2 = %d\\text{ rad/s}$ and $\\omega_3 = %d\\text{ rad/s}$, find $\\dot{\\omega}_1$ in $\\text{rad/s}^2$. Round to 2 decimal places.", I1, I2, I3, w2, w3)
-	ex := fmt.Sprintf("Euler's first torque-free equation gives $\\dot{\\omega}_1 = \\frac{I_2 - I_3}{I_1}\\omega_2\\omega_3 = \\frac{%d - %d}{%d}(%d)(%d) = %s\\text{ rad/s}^2$.", I2, I3, I1, w2, w3, ansStr)
+	q := fmt.Sprintf("Um corpo rígido assimétrico com momentos principais $I_1 = %d\\text{ kg}\\cdot\\text{m}^2$, $I_2 = %d\\text{ kg}\\cdot\\text{m}^2$ e $I_3 = %d\\text{ kg}\\cdot\\text{m}^2$ gira livre de torque. Em um instante em que $\\omega_2 = %d\\text{ rad/s}$ e $\\omega_3 = %d\\text{ rad/s}$, encontre $\\dot{\\omega}_1$ em $\\text{rad/s}^2$. Arredonde para 2 casas decimais.", I1, I2, I3, w2, w3)
+	ex := fmt.Sprintf("A primeira equação de Euler livre de torque dá $\\dot{\\omega}_1 = \\frac{I_2 - I_3}{I_1}\\omega_2\\omega_3 = \\frac{%d - %d}{%d}(%d)(%d) = %s\\text{ rad/s}^2$.", I2, I3, I1, w2, w3, ansStr)
 	return mkProblem(cid, kp, "rot_euler_w1dot", q, ansStr, ex,
 		map[string]string{"I1": strconv.Itoa(I1), "I2": strconv.Itoa(I2), "I3": strconv.Itoa(I3), "w2": strconv.Itoa(w2), "w3": strconv.Itoa(w3)},
 		physicsMeta{
-			unit: "rad/s^2", dimension: "T^-2", signConvention: "component along principal axis 1",
-			coordinates: "principal-axis body frame (e1, e2, e3)", modelValidity: "torque-free rigid body, I1 < I2 < I3 <= I1 + I2",
-			limitingCase: "I2 = I3 or w2*w3 = 0 gives w1_dot = 0",
+			unit: "rad/s^2", dimension: "T^-2", signConvention: "componente ao longo do eixo principal 1",
+			coordinates: "referencial do corpo nos eixos principais (e1, e2, e3)", modelValidity: "corpo rígido livre de torque, I1 < I2 < I3 <= I1 + I2",
+			limitingCase: "I2 = I3 ou w2*w3 = 0 dá w1_dot = 0",
 		})
 }
 
@@ -329,14 +329,14 @@ func rotEulerBearingTorque(cid string, kp int) generator.Problem {
 	w1 := rInt(1, 14)
 	w3 := rInt(1, 14)
 	tau2 := (I1 - I3) * w3 * w1
-	q := fmt.Sprintf("Bearings force an asymmetric rotor ($I_1 = %d\\text{ kg}\\cdot\\text{m}^2$, $I_2 = %d\\text{ kg}\\cdot\\text{m}^2$, $I_3 = %d\\text{ kg}\\cdot\\text{m}^2$) to spin at constant body-frame angular velocity with $\\omega_1 = %d\\text{ rad/s}$ and $\\omega_3 = %d\\text{ rad/s}$ ($\\dot{\\boldsymbol{\\omega}} = \\mathbf{0}$). What steady external torque component $\\tau_2$ in $\\text{N}\\cdot\\text{m}$ must the bearings supply? (enter a number)", I1, I2, I3, w1, w3)
-	ex := fmt.Sprintf("With $\\dot{\\omega}_2 = 0$, Euler's second equation gives $\\tau_2 = -(I_3 - I_1)\\omega_3\\omega_1 = (%d - %d)(%d)(%d) = %d\\text{ N}\\cdot\\text{m}$.", I1, I3, w3, w1, tau2)
+	q := fmt.Sprintf("Os mancais forçam um rotor assimétrico ($I_1 = %d\\text{ kg}\\cdot\\text{m}^2$, $I_2 = %d\\text{ kg}\\cdot\\text{m}^2$, $I_3 = %d\\text{ kg}\\cdot\\text{m}^2$) a girar com velocidade angular constante no referencial do corpo com $\\omega_1 = %d\\text{ rad/s}$ e $\\omega_3 = %d\\text{ rad/s}$ ($\\dot{\\boldsymbol{\\omega}} = \\mathbf{0}$). Qual componente de torque externo constante $\\tau_2$ em $\\text{N}\\cdot\\text{m}$ os mancais devem fornecer? (insira um número)", I1, I2, I3, w1, w3)
+	ex := fmt.Sprintf("Com $\\dot{\\omega}_2 = 0$, a segunda equação de Euler dá $\\tau_2 = -(I_3 - I_1)\\omega_3\\omega_1 = (%d - %d)(%d)(%d) = %d\\text{ N}\\cdot\\text{m}$.", I1, I3, w3, w1, tau2)
 	return mkProblem(cid, kp, "rot_euler_tau2", q, strconv.Itoa(tau2), ex,
 		map[string]string{"I1": strconv.Itoa(I1), "I2": strconv.Itoa(I2), "I3": strconv.Itoa(I3), "w1": strconv.Itoa(w1), "w3": strconv.Itoa(w3)},
 		physicsMeta{
-			unit: "N*m", dimension: "M*L^2*T^-2", signConvention: "torque component along principal axis 2",
-			coordinates: "principal-axis body frame (e1, e2, e3)", modelValidity: "constant angular velocity forced by rigid bearings",
-			limitingCase: "spinning along a single principal axis gives tau_2 = 0",
+			unit: "N*m", dimension: "M*L^2*T^-2", signConvention: "componente de torque ao longo do eixo principal 2",
+			coordinates: "referencial do corpo nos eixos principais (e1, e2, e3)", modelValidity: "velocidade angular constante forçada por mancais rígidos",
+			limitingCase: "girar em torno de um único eixo principal dá tau_2 = 0",
 		})
 }
 
@@ -348,14 +348,14 @@ func rotNonInertCentrifugal(cid string, kp int) generator.Problem {
 	g := 10.0
 	dz := float64(w*w*R*R) / (2.0 * g)
 	ansStr := fmtRound2(dz)
-	q := fmt.Sprintf("A cylindrical tank of radius $R = %d\\text{ m}$ filled with water spins steadily about its vertical axis at $\\Omega = %d\\text{ rad/s}$ ($g = 10\\text{ m/s}^2$). Find the equilibrium height difference $\\Delta z = z(R) - z(0)$ in meters between the water at the rim and at the center. Round to 2 decimal places.", R, w)
-	ex := fmt.Sprintf("In the co-rotating frame, the equipotential surface satisfies $g z - \\frac{1}{2}\\Omega^2 r^2 = \\text{const}$, so $\\Delta z = \\Omega^2 R^2/(2g) = (%d)^2(%d)^2/20 = %s\\text{ m}$.", w, R, ansStr)
+	q := fmt.Sprintf("Um tanque cilíndrico de raio $R = %d\\text{ m}$ cheio de água gira de forma constante em torno de seu eixo vertical a $\\Omega = %d\\text{ rad/s}$ ($g = 10\\text{ m/s}^2$). Encontre a diferença de altura de equilíbrio $\\Delta z = z(R) - z(0)$ em metros entre a água na borda e no centro. Arredonde para 2 casas decimais.", R, w)
+	ex := fmt.Sprintf("No referencial que gira junto, a superfície equipotencial satisfaz $g z - \\frac{1}{2}\\Omega^2 r^2 = \\text{const}$, então $\\Delta z = \\Omega^2 R^2/(2g) = (%d)^2(%d)^2/20 = %s\\text{ m}$.", w, R, ansStr)
 	return mkProblem(cid, kp, "rot_noninert_bucket", q, ansStr, ex,
 		map[string]string{"R": strconv.Itoa(R), "Omega": strconv.Itoa(w), "g": "10"},
 		physicsMeta{
-			unit: "m", dimension: "L", signConvention: "+z vertically upward",
-			coordinates: "cylindrical co-rotating frame (r, z)", modelValidity: "steady rigid-body fluid rotation, incompressible fluid",
-			limitingCase: "Omega = 0 gives flat surface Delta z = 0",
+			unit: "m", dimension: "L", signConvention: "+z verticalmente para cima",
+			coordinates: "referencial cilíndrico corrotante (r, z)", modelValidity: "rotação estacionária de fluido como corpo rígido, fluido incompressível",
+			limitingCase: "Omega = 0 dá superfície plana Delta z = 0",
 		})
 }
 
@@ -367,14 +367,14 @@ func rotNonInertCoriolisEuler(cid string, kp int) generator.Problem {
 	vr := rNonZero(-20, 25)
 	r := rInt(1, 15) // stated for completeness (does not enter Coriolis force!)
 	fCorY := -2 * m * w * vr
-	q := fmt.Sprintf("A horizontal turntable rotates steadily counterclockwise about $+z$ at $\\Omega = %d\\text{ rad/s}$. A puck of mass $m = %d\\text{ kg}$ at position $(%d, 0, 0)\\text{ m}$ slides along the rotating x-axis with velocity $v_x' = %d\\text{ m/s}$. What is the y-component of the Coriolis force $F_{\\text{Cor},y}$ in newtons in the turntable frame? (enter a number)", w, m, r, vr)
-	ex := fmt.Sprintf("Using $\\mathbf{F}_{\\text{Cor}} = -2 m (\\boldsymbol{\\Omega} \\times \\mathbf{v}')$, with $\\hat{\\mathbf{k}}\\times\\hat{\\mathbf{i}} = \\hat{\\mathbf{j}}$, $F_{\\text{Cor},y} = -2(%d)(%d)(%d) = %d\\text{ N}$.", m, w, vr, fCorY)
+	q := fmt.Sprintf("Um prato giratório horizontal gira de forma estacionária no sentido anti-horário em torno de $+z$ com $\\Omega = %d\\text{ rad/s}$. Um disco de massa $m = %d\\text{ kg}$ na posição $(%d, 0, 0)\\text{ m}$ desliza ao longo do eixo x em rotação com velocidade $v_x' = %d\\text{ m/s}$. Qual é a componente y da força de Coriolis $F_{\\text{Cor},y}$ em newtons no referencial do prato giratório? (insira um número)", w, m, r, vr)
+	ex := fmt.Sprintf("Usando $\\mathbf{F}_{\\text{Cor}} = -2 m (\\boldsymbol{\\Omega} \\times \\mathbf{v}')$, com $\\hat{\\mathbf{k}}\\times\\hat{\\mathbf{i}} = \\hat{\\mathbf{j}}$, $F_{\\text{Cor},y} = -2(%d)(%d)(%d) = %d\\text{ N}$.", m, w, vr, fCorY)
 	return mkProblem(cid, kp, "rot_noninert_coriolis", q, strconv.Itoa(fCorY), ex,
 		map[string]string{"Omega": strconv.Itoa(w), "m": strconv.Itoa(m), "r": strconv.Itoa(r), "vx": strconv.Itoa(vr)},
 		physicsMeta{
-			unit: "N", dimension: "M*L*T^-2", signConvention: "+y counterclockwise tangent in rotating frame",
-			coordinates: "rotating Cartesian frame (x', y', z')", modelValidity: "constant angular velocity Omega along +z",
-			limitingCase: "vx' = 0 gives zero Coriolis force",
+			unit: "N", dimension: "M*L*T^-2", signConvention: "+y tangente anti-horária no referencial em rotação",
+			coordinates: "referencial cartesiano em rotação (x', y', z')", modelValidity: "velocidade angular constante Omega ao longo de +z",
+			limitingCase: "vx' = 0 dá força de Coriolis nula",
 		})
 }
 
@@ -389,14 +389,14 @@ func rotNonInertEffPot(cid string, kp int) generator.Problem {
 	g := 10.0
 	hEq := float64(R) - g/float64(w*w)
 	ansStr := fmtRound2(hEq)
-	q := fmt.Sprintf("A bead of mass $m = %d\\text{ kg}$ slides on a frictionless vertical circular hoop of radius $R = %d\\text{ m}$ spinning about its vertical diameter at $\\Omega = %d\\text{ rad/s}$ ($g = 10\\text{ m/s}^2$). Find the stable equilibrium height $h_{\\text{eq}} = R(1 - \\cos\\theta)$ in meters above the bottom of the hoop. Round to 2 decimal places.", m, R, w)
-	ex := fmt.Sprintf("Minimizing $U_{\\text{eff}}(\\theta) = m g R(1 - \\cos\\theta) - \\frac{1}{2}m\\Omega^2 R^2\\sin^2\\theta$ gives $\\cos\\theta = g/(\\Omega^2 R)$. Thus $h_{\\text{eq}} = R - g/\\Omega^2 = %d - 10/%d^2 = %s\\text{ m}$.", R, w, ansStr)
+	q := fmt.Sprintf("Uma conta de massa $m = %d\\text{ kg}$ desliza em um aro circular vertical sem atrito de raio $R = %d\\text{ m}$ que gira em torno de seu diâmetro vertical com $\\Omega = %d\\text{ rad/s}$ ($g = 10\\text{ m/s}^2$). Encontre a altura de equilíbrio estável $h_{\\text{eq}} = R(1 - \\cos\\theta)$ em metros acima da parte inferior do aro. Arredonde para 2 casas decimais.", m, R, w)
+	ex := fmt.Sprintf("Minimizar $U_{\\text{eff}}(\\theta) = m g R(1 - \\cos\\theta) - \\frac{1}{2}m\\Omega^2 R^2\\sin^2\\theta$ dá $\\cos\\theta = g/(\\Omega^2 R)$. Assim, $h_{\\text{eq}} = R - g/\\Omega^2 = %d - 10/%d^2 = %s\\text{ m}$.", R, w, ansStr)
 	return mkProblem(cid, kp, "rot_noninert_hoop", q, ansStr, ex,
 		map[string]string{"m": strconv.Itoa(m), "R": strconv.Itoa(R), "Omega": strconv.Itoa(w), "g": "10"},
 		physicsMeta{
-			unit: "m", dimension: "L", signConvention: "height above lowest point of hoop",
-			coordinates: "polar hoop angle theta in co-rotating frame", modelValidity: "Omega^2 > g/R (supercritical bifurcation)",
-			limitingCase: "Omega -> sqrt(g/R)+ gives h_eq -> 0; Omega -> infinity gives h_eq -> R (equator)",
+			unit: "m", dimension: "L", signConvention: "altura acima do ponto mais baixo do aro",
+			coordinates: "ângulo polar do aro theta no referencial corrotante", modelValidity: "Omega^2 > g/R (bifurcação supercrítica)",
+			limitingCase: "Omega -> sqrt(g/R)+ dá h_eq -> 0; Omega -> infinito dá h_eq -> R (equador)",
 		})
 }
 
@@ -411,14 +411,14 @@ func rotCorHorizDeflect(cid string, kp int) generator.Problem {
 	rad := float64(deg) * math.Pi / 180.0
 	ds := om * float64(v0*t*t) * math.Sin(rad)
 	ansStr := fmtRound2(ds)
-	q := fmt.Sprintf("On a planet rotating at $\\Omega = %.4f\\text{ rad/s}$, a horizontal projectile flies at speed $v_0 = %d\\text{ m/s}$ for $t = %d\\text{ s}$ at northern latitude $\\lambda = %d^\\circ$. Find the first-order lateral Coriolis deflection $\\Delta s = \\Omega v_0 t^2 \\sin\\lambda$ in meters. Round to 2 decimal places.", om, v0, t, deg)
-	ex := fmt.Sprintf("Substituting $\\Omega = %.4f\\text{ rad/s}$, $v_0 = %d\\text{ m/s}$, $t = %d\\text{ s}$ and $\\lambda = %d^\\circ$ yields $\\Delta s = %.4f(%d)(%d)^2\\sin(%d^\\circ) = %s\\text{ m}$.", om, v0, t, deg, om, v0, t, deg, ansStr)
+	q := fmt.Sprintf("Em um planeta girando com $\\Omega = %.4f\\text{ rad/s}$, um projétil horizontal voa com velocidade $v_0 = %d\\text{ m/s}$ por $t = %d\\text{ s}$ na latitude norte $\\lambda = %d^\\circ$. Encontre o desvio lateral de Coriolis de primeira ordem $\\Delta s = \\Omega v_0 t^2 \\sin\\lambda$ em metros. Arredonde para 2 casas decimais.", om, v0, t, deg)
+	ex := fmt.Sprintf("Substituindo $\\Omega = %.4f\\text{ rad/s}$, $v_0 = %d\\text{ m/s}$, $t = %d\\text{ s}$ e $\\lambda = %d^\\circ$ obtém-se $\\Delta s = %.4f(%d)(%d)^2\\sin(%d^\\circ) = %s\\text{ m}$.", om, v0, t, deg, om, v0, t, deg, ansStr)
 	return mkProblem(cid, kp, "rot_cor_horiz", q, ansStr, ex,
 		map[string]string{"Omega": fmt.Sprintf("%.4f", om), "v0": strconv.Itoa(v0), "t": strconv.Itoa(t), "deg": strconv.Itoa(deg)},
 		physicsMeta{
-			unit: "m", dimension: "L", signConvention: "positive rightward deflection in Northern Hemisphere",
-			coordinates: "local tangent plane (East, North, Up)", modelValidity: "first-order in Omega (Omega*t << 1), zero drag",
-			limitingCase: "lambda = 0 (equator) gives Delta s = 0",
+			unit: "m", dimension: "L", signConvention: "desvio positivo para a direita no Hemisfério Norte",
+			coordinates: "plano tangente local (Leste, Norte, Cima)", modelValidity: "primeira ordem em Omega (Omega*t << 1), sem arrasto",
+			limitingCase: "lambda = 0 (equador) dá Delta s = 0",
 		})
 }
 
@@ -433,14 +433,14 @@ func rotCorDropEast(cid string, kp int) generator.Problem {
 	rad := float64(deg) * math.Pi / 180.0
 	dx := (1.0 / 3.0) * om * g * float64(t*t*t) * math.Cos(rad)
 	ansStr := fmtRound2(dx)
-	q := fmt.Sprintf("On a planet with rotation rate $\\Omega = %.4f\\text{ rad/s}$ and gravity $g = 10\\text{ m/s}^2$, a stone falls freely from rest for $t = %d\\text{ s}$ at latitude $\\lambda = %d^\\circ$ (neglect air drag). Find its eastward Coriolis deflection $\\Delta x = \\frac{1}{3}\\Omega g t^3\\cos\\lambda$ in meters. Round to 2 decimal places.", om, t, deg)
-	ex := fmt.Sprintf("Evaluating $\\Delta x = \\frac{1}{3}(%.4f)(10)(%d)^3\\cos(%d^\\circ)$ gives %s m eastward.", om, t, deg, ansStr)
+	q := fmt.Sprintf("Em um planeta com taxa de rotação $\\Omega = %.4f\\text{ rad/s}$ e gravidade $g = 10\\text{ m/s}^2$, uma pedra cai livremente a partir do repouso por $t = %d\\text{ s}$ na latitude $\\lambda = %d^\\circ$ (despreze o arrasto do ar). Encontre seu desvio de Coriolis para o leste $\\Delta x = \\frac{1}{3}\\Omega g t^3\\cos\\lambda$ em metros. Arredonde para 2 casas decimais.", om, t, deg)
+	ex := fmt.Sprintf("Calcular $\\Delta x = \\frac{1}{3}(%.4f)(10)(%d)^3\\cos(%d^\\circ)$ dá %s m para o leste.", om, t, deg, ansStr)
 	return mkProblem(cid, kp, "rot_cor_drop_east", q, ansStr, ex,
 		map[string]string{"Omega": fmt.Sprintf("%.4f", om), "t": strconv.Itoa(t), "deg": strconv.Itoa(deg), "g": "10"},
 		physicsMeta{
-			unit: "m", dimension: "L", signConvention: "+x eastward",
-			coordinates: "local tangent plane (East, North, Up)", modelValidity: "first-order in Omega, vacuum free fall",
-			limitingCase: "lambda = 90 deg (pole) gives Delta x = 0; lambda = 0 (equator) maximizes Delta x",
+			unit: "m", dimension: "L", signConvention: "+x para o leste",
+			coordinates: "plano tangente local (Leste, Norte, Cima)", modelValidity: "primeira ordem em Omega, queda livre no vácuo",
+			limitingCase: "lambda = 90 graus (polo) dá Delta x = 0; lambda = 0 (equador) maximiza Delta x",
 		})
 }
 
@@ -453,14 +453,14 @@ func rotCorFoucault(cid string, kp int) generator.Problem {
 	rad := float64(deg) * math.Pi / 180.0
 	dPhi := (360.0 / float64(tDay)) * float64(H) * math.Sin(rad)
 	ansStr := fmtRound2(dPhi)
-	q := fmt.Sprintf("On a planet with sidereal rotation period $T_{\\text{sid}} = %d\\text{ h}$, a Foucault pendulum swings at northern latitude $\\lambda = %d^\\circ$. Through how many degrees does its plane of oscillation precess in $t = %d\\text{ h}$? Round to 2 decimal places.", tDay, deg, H)
-	ex := fmt.Sprintf("The precession rate is $(360^\\circ / T_{\\text{sid}})\\sin\\lambda$, so over %d h the plane turns by $(360/%d)(%d)\\sin(%d^\\circ) = %s^\\circ$.", H, tDay, H, deg, ansStr)
+	q := fmt.Sprintf("Em um planeta com período de rotação sideral $T_{\\text{sid}} = %d\\text{ h}$, um pêndulo de Foucault oscila na latitude norte $\\lambda = %d^\\circ$. Em quantos graus seu plano de oscilação precessa em $t = %d\\text{ h}$? Arredonde para 2 casas decimais.", tDay, deg, H)
+	ex := fmt.Sprintf("A taxa de precessão é $(360^\\circ / T_{\\text{sid}})\\sin\\lambda$, então em %d h o plano gira $(360/%d)(%d)\\sin(%d^\\circ) = %s^\\circ$.", H, tDay, H, deg, ansStr)
 	return mkProblem(cid, kp, "rot_cor_foucault", q, ansStr, ex,
 		map[string]string{"t_sid": strconv.Itoa(tDay), "deg": strconv.Itoa(deg), "t": strconv.Itoa(H)},
 		physicsMeta{
-			unit: "deg", dimension: "1", signConvention: "clockwise precession angle in Northern Hemisphere",
-			coordinates: "local horizontal swing plane at latitude lambda", modelValidity: "small pendulum amplitude, omega_0 >> Omega",
-			limitingCase: "lambda = 0 gives 0 deg; lambda = 90 deg turns 360 deg per sidereal day",
+			unit: "deg", dimension: "1", signConvention: "ângulo de precessão no sentido horário no Hemisfério Norte",
+			coordinates: "plano de oscilação horizontal local na latitude lambda", modelValidity: "pequena amplitude do pêndulo, omega_0 >> Omega",
+			limitingCase: "lambda = 0 dá 0 graus; lambda = 90 graus gira 360 graus por dia sideral",
 		})
 }
 
@@ -472,14 +472,14 @@ func rotGravInverseSq(cid string, kp int) generator.Problem {
 	h := rInt(1, 20) * 500  // km
 	gAlt := float64(g0) * math.Pow(float64(R)/float64(R+h), 2)
 	ansStr := fmtRound2(gAlt)
-	q := fmt.Sprintf("A spherical planet has radius $R = %d\\text{ km}$ and surface gravitational field $g_0 = %d\\text{ m/s}^2$. Find the gravitational field magnitude in $\\text{m/s}^2$ at altitude $h = %d\\text{ km}$ above its surface. Round to 2 decimal places.", R, g0, h)
-	ex := fmt.Sprintf("Distance from the planet center is $r = R + h = %d\\text{ km}$. By the inverse-square law, $g(r) = g_0(R/r)^2 = %d(%d/%d)^2 = %s\\text{ m/s}^2$.", R+h, g0, R, R+h, ansStr)
+	q := fmt.Sprintf("Um planeta esférico tem raio $R = %d\\text{ km}$ e campo gravitacional na superfície $g_0 = %d\\text{ m/s}^2$. Encontre o módulo do campo gravitacional em $\\text{m/s}^2$ na altitude $h = %d\\text{ km}$ acima de sua superfície. Arredonde para 2 casas decimais.", R, g0, h)
+	ex := fmt.Sprintf("A distância do centro do planeta é $r = R + h = %d\\text{ km}$. Pela lei do inverso do quadrado, $g(r) = g_0(R/r)^2 = %d(%d/%d)^2 = %s\\text{ m/s}^2$.", R+h, g0, R, R+h, ansStr)
 	return mkProblem(cid, kp, "rot_grav_alt", q, ansStr, ex,
 		map[string]string{"R": strconv.Itoa(R), "g0": strconv.Itoa(g0), "h": strconv.Itoa(h)},
 		physicsMeta{
-			unit: "m/s^2", dimension: "L*T^-2", signConvention: "radially inward field magnitude",
-			coordinates: "spherical radial coordinate r = R + h", modelValidity: "spherically symmetric planet, exterior region r >= R",
-			limitingCase: "h = 0 recovers g0; h -> infinity gives g -> 0",
+			unit: "m/s^2", dimension: "L*T^-2", signConvention: "módulo do campo radialmente para dentro",
+			coordinates: "coordenada radial esférica r = R + h", modelValidity: "planeta com simetria esférica, região exterior r >= R",
+			limitingCase: "h = 0 recupera g0; h -> infinito dá g -> 0",
 		})
 }
 
@@ -495,14 +495,14 @@ func rotGravGaussInside(cid string, kp int) generator.Problem {
 	d = rInt(200, R-200)
 	gIn := float64(g0) * float64(R-d) / float64(R)
 	ansStr := fmtRound2(gIn)
-	q := fmt.Sprintf("A uniform solid spherical planet has radius $R = %d\\text{ km}$ and surface gravity $g_0 = %d\\text{ m/s}^2$. Using Gauss's law for gravity, find the gravitational field magnitude in $\\text{m/s}^2$ at depth $d = %d\\text{ km}$ below the surface. Round to 2 decimal places.", R, g0, d)
-	ex := fmt.Sprintf("Inside a uniform sphere at $r = R - d = %d\\text{ km}$, enclosed mass scales as $(r/R)^3$, so $g(r) = g_0(r/R) = %d(%d/%d) = %s\\text{ m/s}^2$.", R-d, g0, R-d, R, ansStr)
+	q := fmt.Sprintf("Um planeta esférico sólido uniforme tem raio $R = %d\\text{ km}$ e gravidade na superfície $g_0 = %d\\text{ m/s}^2$. Usando a lei de Gauss para a gravidade, encontre o módulo do campo gravitacional em $\\text{m/s}^2$ a uma profundidade $d = %d\\text{ km}$ abaixo da superfície. Arredonde para 2 casas decimais.", R, g0, d)
+	ex := fmt.Sprintf("Dentro de uma esfera uniforme em $r = R - d = %d\\text{ km}$, a massa envolvida escala como $(r/R)^3$, então $g(r) = g_0(r/R) = %d(%d/%d) = %s\\text{ m/s}^2$.", R-d, g0, R-d, R, ansStr)
 	return mkProblem(cid, kp, "rot_grav_inside", q, ansStr, ex,
 		map[string]string{"R": strconv.Itoa(R), "g0": strconv.Itoa(g0), "d": strconv.Itoa(d)},
 		physicsMeta{
-			unit: "m/s^2", dimension: "L*T^-2", signConvention: "radially inward field magnitude",
-			coordinates: "spherical radial coordinate r = R - d", modelValidity: "uniform-density solid sphere, 0 <= d <= R",
-			limitingCase: "d = R (center) gives g = 0; d = 0 gives g = g0",
+			unit: "m/s^2", dimension: "L*T^-2", signConvention: "módulo do campo radialmente para dentro",
+			coordinates: "coordenada radial esférica r = R - d", modelValidity: "esfera sólida de densidade uniforme, 0 <= d <= R",
+			limitingCase: "d = R (centro) dá g = 0; d = 0 dá g = g0",
 		})
 }
 
@@ -513,14 +513,14 @@ func rotGravEscapeSpeed(cid string, kp int) generator.Problem {
 	Rkm := rInt(1200, 12000)
 	vEsc := math.Sqrt(2.0 * float64(g0) * float64(Rkm) * 1000.0)
 	ansStr := fmtRound2(vEsc)
-	q := fmt.Sprintf("A spherical moon has radius $R = %d\\text{ km}$ and surface gravitational acceleration $g_0 = %d\\text{ m/s}^2$. Find the surface escape speed $v_{\\text{esc}}$ in m/s (neglecting rotation and atmosphere). Round to 2 decimal places.", Rkm, g0)
-	ex := fmt.Sprintf("Converting $R = %d\\text{ m}$, escape speed is $v_{\\text{esc}} = \\sqrt{2 g_0 R} = \\sqrt{2(%d)(%d)} = %s\\text{ m/s}$.", Rkm*1000, g0, Rkm*1000, ansStr)
+	q := fmt.Sprintf("Uma lua esférica tem raio $R = %d\\text{ km}$ e aceleração gravitacional na superfície $g_0 = %d\\text{ m/s}^2$. Encontre a velocidade de escape na superfície $v_{\\text{esc}}$ em m/s (desprezando rotação e atmosfera). Arredonde para 2 casas decimais.", Rkm, g0)
+	ex := fmt.Sprintf("Convertendo $R = %d\\text{ m}$, a velocidade de escape é $v_{\\text{esc}} = \\sqrt{2 g_0 R} = \\sqrt{2(%d)(%d)} = %s\\text{ m/s}$.", Rkm*1000, g0, Rkm*1000, ansStr)
 	return mkProblem(cid, kp, "rot_grav_vesc", q, ansStr, ex,
 		map[string]string{"R_km": strconv.Itoa(Rkm), "g0": strconv.Itoa(g0)},
 		physicsMeta{
-			unit: "m/s", dimension: "L*T^-1", signConvention: "nonnegative escape speed magnitude",
-			coordinates: "spherical radial coordinate r >= R", modelValidity: "isolated spherical body, v_esc << c, zero drag",
-			limitingCase: "v_esc = sqrt(2) * v_circular at surface",
+			unit: "m/s", dimension: "L*T^-1", signConvention: "módulo da velocidade de escape não negativo",
+			coordinates: "coordenada radial esférica r >= R", modelValidity: "corpo esférico isolado, v_esc << c, arrasto nulo",
+			limitingCase: "v_esc = sqrt(2) * v_circular na superfície",
 		})
 }
 
@@ -531,14 +531,14 @@ func rotCentralReducedMass(cid string, kp int) generator.Problem {
 	m2 := rInt(2, 85)
 	mu := float64(m1*m2) / float64(m1+m2)
 	ansStr := fmtRound2(mu)
-	q := fmt.Sprintf("Two isolated bodies of masses $m_1 = %d\\text{ kg}$ and $m_2 = %d\\text{ kg}$ interact solely via a central force depending on their separation $r$. Find the reduced mass $\\mu$ in kilograms of the equivalent one-body radial problem. Round to 2 decimal places.", m1, m2)
-	ex := fmt.Sprintf("Reduced mass is $\\mu = \\frac{m_1 m_2}{m_1 + m_2} = \\frac{(%d)(%d)}{%d + %d} = %s\\text{ kg}$.", m1, m2, m1, m2, ansStr)
+	q := fmt.Sprintf("Dois corpos isolados de massas $m_1 = %d\\text{ kg}$ e $m_2 = %d\\text{ kg}$ interagem apenas por uma força central que depende da separação $r$. Encontre a massa reduzida $\\mu$ em quilogramas do problema radial equivalente de um corpo. Arredonde para 2 casas decimais.", m1, m2)
+	ex := fmt.Sprintf("A massa reduzida é $\\mu = \\frac{m_1 m_2}{m_1 + m_2} = \\frac{(%d)(%d)}{%d + %d} = %s\\text{ kg}$.", m1, m2, m1, m2, ansStr)
 	return mkProblem(cid, kp, "rot_cent_mu", q, ansStr, ex,
 		map[string]string{"m1": strconv.Itoa(m1), "m2": strconv.Itoa(m2)},
 		physicsMeta{
-			unit: "kg", dimension: "M", signConvention: "positive reduced mass < min(m1, m2)",
-			coordinates: "relative separation r = r1 - r2", modelValidity: "isolated two-body central interaction",
-			limitingCase: "m2 >> m1 gives mu -> m1; m1 = m2 gives mu = m1/2",
+			unit: "kg", dimension: "M", signConvention: "massa reduzida positiva < min(m1, m2)",
+			coordinates: "separação relativa r = r1 - r2", modelValidity: "interação central de dois corpos isolados",
+			limitingCase: "m2 >> m1 dá mu -> m1; m1 = m2 dá mu = m1/2",
 		})
 }
 
@@ -550,14 +550,14 @@ func rotCentralEffPot(cid string, kp int) generator.Problem {
 	r := rInt(1, 12)
 	uEff := -float64(k)/float64(r) + float64(L*L)/(2.0*float64(mu*r*r))
 	ansStr := fmtRound2(uEff)
-	q := fmt.Sprintf("A particle of reduced mass $\\mu = %d\\text{ kg}$ moves in an attractive inverse-square potential $U(r) = -%d/r$ (joules, $r$ in meters) with conserved angular momentum $L = %d\\text{ kg}\\cdot\\text{m}^2/\\text{s}$. Evaluate the effective potential $U_{\\text{eff}}(r)$ in joules at $r = %d\\text{ m}$. Round to 2 decimal places.", mu, k, L, r)
-	ex := fmt.Sprintf("Adding the centrifugal barrier gives $U_{\\text{eff}}(%d) = -\\frac{%d}{%d} + \\frac{%d^2}{2(%d)(%d)^2} = %s\\text{ J}$.", r, k, r, L, mu, r, ansStr)
+	q := fmt.Sprintf("Uma partícula de massa reduzida $\\mu = %d\\text{ kg}$ se move em um potencial atrativo de inverso do quadrado $U(r) = -%d/r$ (joules, $r$ em metros) com momento angular conservado $L = %d\\text{ kg}\\cdot\\text{m}^2/\\text{s}$. Calcule o potencial efetivo $U_{\\text{eff}}(r)$ em joules em $r = %d\\text{ m}$. Arredonde para 2 casas decimais.", mu, k, L, r)
+	ex := fmt.Sprintf("Somando a barreira centrífuga, obtém-se $U_{\\text{eff}}(%d) = -\\frac{%d}{%d} + \\frac{%d^2}{2(%d)(%d)^2} = %s\\text{ J}$.", r, k, r, L, mu, r, ansStr)
 	return mkProblem(cid, kp, "rot_cent_ueff", q, ansStr, ex,
 		map[string]string{"mu": strconv.Itoa(mu), "k": strconv.Itoa(k), "L": strconv.Itoa(L), "r": strconv.Itoa(r)},
 		physicsMeta{
-			unit: "J", dimension: "M*L^2*T^-2", signConvention: "U -> 0 as r -> infinity",
-			coordinates: "1D reduced radial coordinate r > 0", modelValidity: "planar central-force motion, conserved L",
-			limitingCase: "L = 0 removes centrifugal barrier; r -> 0 makes U_eff -> +infinity for L > 0",
+			unit: "J", dimension: "M*L^2*T^-2", signConvention: "U -> 0 quando r -> infinito",
+			coordinates: "coordenada radial reduzida 1D r > 0", modelValidity: "movimento plano sob força central, L conservado",
+			limitingCase: "L = 0 remove a barreira centrífuga; r -> 0 faz U_eff -> +infinito para L > 0",
 		})
 }
 
@@ -573,14 +573,14 @@ func rotCentralStability(cid string, kp int) generator.Problem {
 	r0 := rInt(2, 25)
 	wRad := float64(wTheta) * math.Sqrt(float64(n+3))
 	ansStr := fmtRound2(wRad)
-	q := fmt.Sprintf("A particle orbits in a stable circular orbit of radius $r_0 = %d\\text{ m}$ at angular speed $\\dot{\\theta} = %d\\text{ rad/s}$ under an attractive power-law central force $F(r) = -C r^{%d}$ ($C > 0$). Find the radial oscillation angular frequency $\\omega_r = \\dot{\\theta}\\sqrt{n + 3}$ in rad/s for small radial perturbations. Round to 2 decimal places.", r0, wTheta, n)
-	ex := fmt.Sprintf("For $F(r) = -C r^n$ with $n = %d > -3$, $U_{\\text{eff}}''(r_0) = (n + 3)\\mu\\dot{\\theta}^2$, giving $\\omega_r = %d\\sqrt{%d + 3} = %s\\text{ rad/s}$.", n, wTheta, n, ansStr)
+	q := fmt.Sprintf("Uma partícula orbita em uma órbita circular estável de raio $r_0 = %d\\text{ m}$ com velocidade angular $\\dot{\\theta} = %d\\text{ rad/s}$ sob uma força central atrativa de lei de potência $F(r) = -C r^{%d}$ ($C > 0$). Encontre a frequência angular de oscilação radial $\\omega_r = \\dot{\\theta}\\sqrt{n + 3}$ em rad/s para pequenas perturbações radiais. Arredonde para 2 casas decimais.", r0, wTheta, n)
+	ex := fmt.Sprintf("Para $F(r) = -C r^n$ com $n = %d > -3$, $U_{\\text{eff}}''(r_0) = (n + 3)\\mu\\dot{\\theta}^2$, o que dá $\\omega_r = %d\\sqrt{%d + 3} = %s\\text{ rad/s}$.", n, wTheta, n, ansStr)
 	return mkProblem(cid, kp, "rot_cent_epicyclic", q, ansStr, ex,
 		map[string]string{"r0": strconv.Itoa(r0), "w_theta": strconv.Itoa(wTheta), "n": strconv.Itoa(n)},
 		physicsMeta{
-			unit: "rad/s", dimension: "T^-1", signConvention: "positive radial oscillation frequency",
-			coordinates: "polar (r, theta) around circular radius r0", modelValidity: "small radial perturbations, stability condition n > -3",
-			limitingCase: "n = -2 (Kepler) gives omega_r = theta_dot; n = 1 (Hooke) gives omega_r = 2*theta_dot",
+			unit: "rad/s", dimension: "T^-1", signConvention: "frequência de oscilação radial positiva",
+			coordinates: "polar (r, theta) em torno do raio circular r0", modelValidity: "pequenas perturbações radiais, condição de estabilidade n > -3",
+			limitingCase: "n = -2 (Kepler) dá omega_r = theta_dot; n = 1 (Hooke) dá omega_r = 2*theta_dot",
 		})
 }
 
@@ -595,14 +595,14 @@ func rotKeplerThirdLaw(cid string, kp int) generator.Problem {
 	}
 	t2 := float64(t1) * math.Pow(float64(a2)/float64(a1), 1.5)
 	ansStr := fmtRound2(t2)
-	q := fmt.Sprintf("Planet 1 orbits a star with semi-major axis $a_1 = %d\\text{ AU}$ and orbital period $T_1 = %d\\text{ yr}$. Planet 2 orbits the same star with semi-major axis $a_2 = %d\\text{ AU}$. Use Kepler's third law to find $T_2$ in years. Round to 2 decimal places.", a1, t1, a2)
-	ex := fmt.Sprintf("By Kepler's third law, $T_2 = T_1(a_2/a_1)^{3/2} = %d(%d/%d)^{3/2} = %s\\text{ yr}$.", t1, a2, a1, ansStr)
+	q := fmt.Sprintf("O Planeta 1 orbita uma estrela com semieixo maior $a_1 = %d\\text{ AU}$ e período orbital $T_1 = %d\\text{ yr}$. O Planeta 2 orbita a mesma estrela com semieixo maior $a_2 = %d\\text{ AU}$. Use a terceira lei de Kepler para encontrar $T_2$ em anos. Arredonde para 2 casas decimais.", a1, t1, a2)
+	ex := fmt.Sprintf("Pela terceira lei de Kepler, $T_2 = T_1(a_2/a_1)^{3/2} = %d(%d/%d)^{3/2} = %s\\text{ yr}$.", t1, a2, a1, ansStr)
 	return mkProblem(cid, kp, "rot_kep_third", q, ansStr, ex,
 		map[string]string{"a1": strconv.Itoa(a1), "t1": strconv.Itoa(t1), "a2": strconv.Itoa(a2)},
 		physicsMeta{
-			unit: "yr", dimension: "T", signConvention: "positive orbital period",
-			coordinates: "heliocentric Keplerian orbital elements (a, T)", modelValidity: "test-mass planets m << M_star, inverse-square gravity",
-			limitingCase: "a2 = a1 recovers T2 = T1",
+			unit: "yr", dimension: "T", signConvention: "período orbital positivo",
+			coordinates: "elementos orbitais keplerianos heliocêntricos (a, T)", modelValidity: "planetas de massa de teste m << M_estrela, gravidade do inverso do quadrado",
+			limitingCase: "a2 = a1 recupera T2 = T1",
 		})
 }
 
@@ -618,14 +618,14 @@ func rotKeplerVisViva(cid string, kp int) generator.Problem {
 	}
 	v := math.Sqrt(float64(muKm) * (2.0/float64(rKm) - 1.0/float64(aKm)))
 	ansStr := fmtRound2(v)
-	q := fmt.Sprintf("A spacecraft orbits a planet with gravitational parameter $\\mu_G = %d\\text{ km}^3/\\text{s}^2$ on an ellipse of semi-major axis $a = %d\\text{ km}$. Use the vis-viva equation to find its orbital speed $v$ in km/s when at distance $r = %d\\text{ km}$ from the planet center. Round to 2 decimal places.", muKm, aKm, rKm)
-	ex := fmt.Sprintf("By the vis-viva equation, $v = \\sqrt{\\mu_G(2/r - 1/a)} = \\sqrt{%d(2/%d - 1/%d)} = %s\\text{ km/s}$.", muKm, rKm, aKm, ansStr)
+	q := fmt.Sprintf("Uma espaçonave orbita um planeta com parâmetro gravitacional $\\mu_G = %d\\text{ km}^3/\\text{s}^2$ em uma elipse de semieixo maior $a = %d\\text{ km}$. Use a equação vis-viva para encontrar sua velocidade orbital $v$ em km/s quando estiver a uma distância $r = %d\\text{ km}$ do centro do planeta. Arredonde para 2 casas decimais.", muKm, aKm, rKm)
+	ex := fmt.Sprintf("Pela equação vis-viva, $v = \\sqrt{\\mu_G(2/r - 1/a)} = \\sqrt{%d(2/%d - 1/%d)} = %s\\text{ km/s}$.", muKm, rKm, aKm, ansStr)
 	return mkProblem(cid, kp, "rot_kep_visviva", q, ansStr, ex,
 		map[string]string{"mu_km": strconv.Itoa(muKm), "a_km": strconv.Itoa(aKm), "r_km": strconv.Itoa(rKm)},
 		physicsMeta{
-			unit: "km/s", dimension: "L*T^-1", signConvention: "positive orbital speed",
-			coordinates: "planet-centered polar radius r and semi-major axis a", modelValidity: "two-body Keplerian ellipse (0 < r < 2a)",
-			limitingCase: "r = a gives circular speed sqrt(mu_G/a)",
+			unit: "km/s", dimension: "L*T^-1", signConvention: "velocidade orbital positiva",
+			coordinates: "raio polar centrado no planeta r e semieixo maior a", modelValidity: "elipse kepleriana de dois corpos (0 < r < 2a)",
+			limitingCase: "r = a fornece a velocidade circular sqrt(mu_G/a)",
 		})
 }
 
@@ -636,13 +636,13 @@ func rotKeplerApsidesHohmann(cid string, kp int) generator.Problem {
 	vp := rInt(5, 35) // km/s
 	va := float64(vp*rp) / float64(ra)
 	ansStr := fmtRound2(va)
-	q := fmt.Sprintf("An asteroid orbits a star with periapsis distance $r_p = %d\\text{ km}$ and apoapsis distance $r_a = %d\\text{ km}$. If its speed at periapsis is $v_p = %d\\text{ km/s}$, find its speed $v_a$ at apoapsis in km/s. Round to 2 decimal places.", rp, ra, vp)
-	ex := fmt.Sprintf("Angular momentum conservation (Kepler's second law) gives $r_p v_p = r_a v_a$, so $v_a = %d(%d/%d) = %s\\text{ km/s}$.", vp, rp, ra, ansStr)
+	q := fmt.Sprintf("Um asteroide orbita uma estrela com distância de periapsis $r_p = %d\\text{ km}$ e distância de apoapsis $r_a = %d\\text{ km}$. Se sua velocidade na periapsis é $v_p = %d\\text{ km/s}$, encontre sua velocidade $v_a$ na apoapsis em km/s. Arredonde para 2 casas decimais.", rp, ra, vp)
+	ex := fmt.Sprintf("A conservação do momento angular (segunda lei de Kepler) fornece $r_p v_p = r_a v_a$, então $v_a = %d(%d/%d) = %s\\text{ km/s}$.", vp, rp, ra, ansStr)
 	return mkProblem(cid, kp, "rot_kep_apsides", q, ansStr, ex,
 		map[string]string{"rp": strconv.Itoa(rp), "ra": strconv.Itoa(ra), "vp": strconv.Itoa(vp)},
 		physicsMeta{
-			unit: "km/s", dimension: "L*T^-1", signConvention: "positive tangential speed at apoapsis",
-			coordinates: "elliptical orbit apsides (r_p, r_a)", modelValidity: "isolated two-body central force, radial velocity zero at apsides",
-			limitingCase: "r_a = r_p (circle) gives v_a = v_p",
+			unit: "km/s", dimension: "L*T^-1", signConvention: "velocidade tangencial positiva na apoapsis",
+			coordinates: "apsides de órbita elíptica (r_p, r_a)", modelValidity: "força central de dois corpos isolados, velocidade radial zero nas apsides",
+			limitingCase: "r_a = r_p (círculo) fornece v_a = v_p",
 		})
 }

@@ -35,9 +35,9 @@ func genEpidemiology(kind string, kp int) generator.Problem {
 		N := S + I + R
 		val := (float64(beta) / 100.0) * float64(S) * float64(I) / float64(N)
 		ans := fmt2(val)
-		q := fmt.Sprintf("A closed SIR population of N = %d has S = %d susceptible, I = %d infectious and R = %d recovered individuals. With transmission coefficient beta = %d percent per day, what is the daily incidence beta S I/N? Round to two decimal places.", N, S, I, R, beta)
-		ex := fmt.Sprintf("The flow rate is $(%d/100)\\cdot %d\\cdot %d/%d = %s$ new infections per day.", beta, S, I, N, ans)
-		return emit(kind, kp, q, ans, ex, "new infections per day", "count per time", "mass-action SIR transmission in a closed homogeneously mixed population", "I = 0 stops transmission completely", map[string]int{"beta": beta, "S": S, "I": I, "R": R, "N": N})
+		q := fmt.Sprintf("Uma população SIR fechada de N = %d tem S = %d suscetíveis, I = %d infecciosos e R = %d recuperados. Com coeficiente de transmissão beta = %d por cento por dia, qual é a incidência diária beta S I/N? Arredonde para duas casas decimais.", N, S, I, R, beta)
+		ex := fmt.Sprintf("A taxa de fluxo é $(%d/100)\\cdot %d\\cdot %d/%d = %s$ novas infecções por dia.", beta, S, I, N, ans)
+		return emit(kind, kp, q, ans, ex, "novas infecções por dia", "contagem por tempo", "transmissão SIR por ação de massas em uma população fechada homogeneamente misturada", "I = 0 interrompe a transmissão completamente", map[string]int{"beta": beta, "S": S, "I": I, "R": R, "N": N})
 
 	case "sir_net_dI":
 		beta := limit(20, 100)
@@ -48,45 +48,45 @@ func genEpidemiology(kind string, kp int) generator.Problem {
 		N := S + I + R
 		val := (float64(beta)/100.0)*float64(S)*float64(I)/float64(N) - (float64(gamma)/100.0)*float64(I)
 		ans := fmt2(val)
-		q := fmt.Sprintf("In an SIR model with beta = %d percent per day and recovery rate gamma = %d percent per day, the state has N = %d, S = %d, I = %d and R = %d. What is dI/dt = beta S I/N - gamma I? Round to two decimal places.", beta, gamma, N, S, I, R)
-		ex := fmt.Sprintf("Subtracting recovery from incidence gives $(%d/100)(%d)(%d)/%d - (%d/100)(%d) = %s$ infectious individuals per day.", beta, S, I, N, gamma, I, ans)
-		return emit(kind, kp, q, ans, ex, "infectious individuals per day", "count per time", "SIR infected-class balance with no demography", "dI/dt = 0 marks the epidemic peak", map[string]int{"beta": beta, "gamma": gamma, "S": S, "I": I, "R": R, "N": N})
+		q := fmt.Sprintf("Em um modelo SIR com beta = %d por cento ao dia e taxa de recuperação gama = %d por cento ao dia, o estado tem N = %d, S = %d, I = %d e R = %d. Qual é dI/dt = beta S I/N - gama I? Arredonde para duas casas decimais.", beta, gamma, N, S, I, R)
+		ex := fmt.Sprintf("Subtraindo a recuperação da incidência, obtém-se $(%d/100)(%d)(%d)/%d - (%d/100)(%d) = %s$ indivíduos infecciosos por dia.", beta, S, I, N, gamma, I, ans)
+		return emit(kind, kp, q, ans, ex, "indivíduos infecciosos por dia", "contagem por tempo", "balanço da classe de infectados do SIR sem demografia", "dI/dt = 0 marca o pico da epidemia", map[string]int{"beta": beta, "gamma": gamma, "S": S, "I": I, "R": R, "N": N})
 
 	case "sir_peak_susceptible":
 		beta := limit(20, 100)
 		gamma := limit(5, beta-1)
 		val := 100.0 * float64(gamma) / float64(beta)
 		ans := fmt2(val)
-		q := fmt.Sprintf("An SIR epidemic has transmission coefficient beta = %d percent per day and recovery rate gamma = %d percent per day. At the peak of the infected curve, what percentage of the population is susceptible? Round to two decimal places.", beta, gamma)
-		ex := fmt.Sprintf("At the peak $dI/dt=0$, so $\\beta S/N=\\gamma$ and $S/N=\\gamma/\\beta=%d/%d$, which is %s percent.", gamma, beta, ans)
-		return emit(kind, kp, q, ans, ex, "percent susceptible", "dimensionless", "SIR epidemic peak condition where infected growth rate is zero", "if gamma >= beta the infected curve never peaks upward", map[string]int{"beta": beta, "gamma": gamma})
+		q := fmt.Sprintf("Uma epidemia SIR tem coeficiente de transmissão beta = %d por cento ao dia e taxa de recuperação gama = %d por cento ao dia. No pico da curva de infectados, qual porcentagem da população é suscetível? Arredonde para duas casas decimais.", beta, gamma)
+		ex := fmt.Sprintf("No pico $dI/dt=0$, então $\\beta S/N=\\gamma$ e $S/N=\\gamma/\\beta=%d/%d$, que é %s por cento.", gamma, beta, ans)
+		return emit(kind, kp, q, ans, ex, "por cento suscetível", "dimensionless", "condição de pico da epidemia SIR em que a taxa de crescimento dos infectados é zero", "se gama >= beta a curva de infectados nunca atinge um pico para cima", map[string]int{"beta": beta, "gamma": gamma})
 
 	case "r0_basic":
 		beta := limit(20, 100)
 		gamma := limit(5, beta-1)
 		val := float64(beta) / float64(gamma)
 		ans := fmt2(val)
-		q := fmt.Sprintf("An SIR pathogen has transmission coefficient beta = %d percent per day and recovery rate gamma = %d percent per day. What is the basic reproduction number R0 = beta/gamma? Round to two decimal places.", beta, gamma)
-		ex := fmt.Sprintf("The ratio of transmission to recovery gives $R_0=(%d/100)/(%d/100)=%d/%d=%s$.", beta, gamma, beta, gamma, ans)
-		return emit(kind, kp, q, ans, ex, "secondary infections per case", "dimensionless", "SIR model with exponentially distributed infectious period", "R0 = 1 is the epidemic threshold", map[string]int{"beta": beta, "gamma": gamma})
+		q := fmt.Sprintf("Um patógeno SIR tem coeficiente de transmissão beta = %d por cento ao dia e taxa de recuperação gama = %d por cento ao dia. Qual é o número básico de reprodução R0 = beta/gama? Arredonde para duas casas decimais.", beta, gamma)
+		ex := fmt.Sprintf("A razão entre transmissão e recuperação dá $R_0=(%d/100)/(%d/100)=%d/%d=%s$.", beta, gamma, beta, gamma, ans)
+		return emit(kind, kp, q, ans, ex, "infecções secundárias por caso", "dimensionless", "modelo SIR com período infeccioso distribuído exponencialmente", "R0 = 1 é o limiar epidêmico", map[string]int{"beta": beta, "gamma": gamma})
 
 	case "r0_growth_rate":
 		beta := limit(20, 100)
 		gamma := limit(5, beta-1)
 		val := float64(beta-gamma) / 100.0
 		ans := fmt4(val)
-		q := fmt.Sprintf("For an SIR pathogen with beta = %d percent per day and gamma = %d percent per day, what is the early exponential growth rate r = beta - gamma of the infected class? Give four decimal places.", beta, gamma)
-		ex := fmt.Sprintf("Linearizing near the disease-free state gives $r=(%d-%d)/100=%s$ per day.", beta, gamma, ans)
-		return emit(kind, kp, q, ans, ex, "per day", "inverse time", "early SIR growth while almost everyone is susceptible", "r = 0 occurs exactly at R0 = 1", map[string]int{"beta": beta, "gamma": gamma})
+		q := fmt.Sprintf("Para um patógeno SIR com beta = %d por cento ao dia e gama = %d por cento ao dia, qual é a taxa de crescimento exponencial inicial r = beta - gama da classe de infectados? Dê quatro casas decimais.", beta, gamma)
+		ex := fmt.Sprintf("Linearizando próximo ao estado livre da doença, obtém-se $r=(%d-%d)/100=%s$ por dia.", beta, gamma, ans)
+		return emit(kind, kp, q, ans, ex, "por dia", "tempo inverso", "crescimento inicial do SIR enquanto quase todos são suscetíveis", "r = 0 ocorre exatamente em R0 = 1", map[string]int{"beta": beta, "gamma": gamma})
 
 	case "r0_threshold_s":
 		beta := limit(20, 100)
 		gamma := limit(5, beta-1)
 		val := 100.0 * float64(gamma) / float64(beta)
 		ans := fmt2(val)
-		q := fmt.Sprintf("An SIR pathogen has beta = %d percent per day and gamma = %d percent per day. What susceptible percentage is the epidemic threshold S critical/N = 1/R0? Round to two decimal places.", beta, gamma)
-		ex := fmt.Sprintf("The threshold satisfies $S/N=1/R_0=\\gamma/\\beta=%d/%d$, which is %s percent susceptible.", gamma, beta, ans)
-		return emit(kind, kp, q, ans, ex, "percent susceptible", "dimensionless", "herd-immunity threshold of the SIR model", "below this susceptible share each case produces fewer than one new infection", map[string]int{"beta": beta, "gamma": gamma})
+		q := fmt.Sprintf("Um patógeno SIR tem beta = %d por cento ao dia e gama = %d por cento ao dia. Qual porcentagem de suscetíveis é o limiar epidêmico S crítico/N = 1/R0? Arredonde para duas casas decimais.", beta, gamma)
+		ex := fmt.Sprintf("O limiar satisfaz $S/N=1/R_0=\\gamma/\\beta=%d/%d$, que é %s por cento suscetível.", gamma, beta, ans)
+		return emit(kind, kp, q, ans, ex, "por cento suscetível", "dimensionless", "limiar de imunidade de rebanho do modelo SIR", "abaixo dessa fração de suscetíveis cada caso produz menos de uma nova infecção", map[string]int{"beta": beta, "gamma": gamma})
 
 	case "final_size_residual_s":
 		R0pct := limit(150, 500)
@@ -95,9 +95,9 @@ func genEpidemiology(kind string, kp int) generator.Problem {
 		z := float64(zpct) / 100.0
 		val := 100.0 * math.Exp(-R0*z)
 		ans := fmt2(val)
-		q := fmt.Sprintf("In an SIR epidemic with R0 = %d percent and final infected fraction z = %d percent, what percentage of the population remains susceptible according to s infinity = exp(-R0 z)? Round to two decimal places.", R0pct, zpct)
-		ex := fmt.Sprintf("Substituting gives $s_\\infty=e^{-(%d/100)(%d/100)}=%s$, so %s percent remain susceptible.", R0pct, zpct, fmt4(math.Exp(-R0*z)), ans)
-		return emit(kind, kp, q, ans, ex, "percent susceptible", "dimensionless", "final-size balance between susceptibles and cumulative infections", "larger R0 or attack rate leaves fewer susceptibles", map[string]int{"R0": R0pct, "z": zpct})
+		q := fmt.Sprintf("Em uma epidemia SIR com R0 = %d por cento e fração final de infectados z = %d por cento, qual porcentagem da população permanece suscetível de acordo com s infinito = exp(-R0 z)? Arredonde para duas casas decimais.", R0pct, zpct)
+		ex := fmt.Sprintf("Substituindo, obtém-se $s_\\infty=e^{-(%d/100)(%d/100)}=%s$, então %s por cento permanecem suscetíveis.", R0pct, zpct, fmt4(math.Exp(-R0*z)), ans)
+		return emit(kind, kp, q, ans, ex, "por cento suscetível", "dimensionless", "balanço de tamanho final entre suscetíveis e infecções acumuladas", "R0 ou taxa de ataque maior deixa menos suscetíveis", map[string]int{"R0": R0pct, "z": zpct})
 
 	case "final_size_peak":
 		var R0pct, s0pct int
@@ -122,9 +122,9 @@ func genEpidemiology(kind string, kp int) generator.Problem {
 		}
 		val := 100.0 * Ipeak
 		ans := fmt2(val)
-		q := fmt.Sprintf("An SIR epidemic starts with susceptible fraction s0 = %d percent and has R0 = %d percent. What is the peak infectious prevalence I peak = s0 - 1/R0 - (1/R0) ln(R0 s0), in percent of the population? Round to two decimal places.", s0pct, R0pct)
-		ex := fmt.Sprintf("At the peak $s=1/R_0$; integrating $dI/ds=-1+1/(R_0 s)$ gives $I_{peak}=%s-1/%s-(1/%s)\\ln(%s\\cdot %s)=%s$, or %s percent.", fmt2(float64(s0pct)/100), fmt2(float64(R0pct)/100), fmt2(float64(R0pct)/100), fmt2(float64(R0pct)/100), fmt2(float64(s0pct)/100), fmt4(Ipeak), ans)
-		return emit(kind, kp, q, ans, ex, "percent of population", "dimensionless", "SIR epidemic with initial susceptible fraction below one and negligible initial infected", "the peak coincides with the threshold susceptible fraction 1/R0", map[string]int{"R0": R0pct, "s0": s0pct})
+		q := fmt.Sprintf("Uma epidemia SIR começa com fração de suscetíveis s0 = %d por cento e tem R0 = %d por cento. Qual é a prevalência infecciosa de pico I pico = s0 - 1/R0 - (1/R0) ln(R0 s0), em porcentagem da população? Arredonde para duas casas decimais.", s0pct, R0pct)
+		ex := fmt.Sprintf("No pico $s=1/R_0$; integrando $dI/ds=-1+1/(R_0 s)$ obtém-se $I_{peak}=%s-1/%s-(1/%s)\\ln(%s\\cdot %s)=%s$, ou %s por cento.", fmt2(float64(s0pct)/100), fmt2(float64(R0pct)/100), fmt2(float64(R0pct)/100), fmt2(float64(R0pct)/100), fmt2(float64(s0pct)/100), fmt4(Ipeak), ans)
+		return emit(kind, kp, q, ans, ex, "por cento da população", "dimensionless", "epidemia SIR com fração inicial de suscetíveis abaixo de um e infectados iniciais desprezíveis", "o pico coincide com a fração de suscetíveis limiar 1/R0", map[string]int{"R0": R0pct, "s0": s0pct})
 
 	case "final_size_z":
 		var R0pct, s0pct int
@@ -148,17 +148,17 @@ func genEpidemiology(kind string, kp int) generator.Problem {
 		}
 		val := 100.0 * z
 		ans := fmt2(val)
-		q := fmt.Sprintf("An SIR epidemic has R0 = %d percent and begins with susceptible fraction s0 = %d percent. Solving the final-size equation z = s0(1 - exp(-R0 z)) for the positive attack rate z, what percentage of the population is infected? Round to two decimal places.", R0pct, s0pct)
-		ex := fmt.Sprintf("The nontrivial root of $z=s_0(1-e^{-R_0 z})$ with $R_0=%s$ and $s_0=%s$ is $z=%s$, which is %s percent.", fmt2(float64(R0pct)/100), fmt2(float64(s0pct)/100), fmt4(z), ans)
-		return emit(kind, kp, q, ans, ex, "percent infected", "dimensionless", "SIR final-size relation over a complete epidemic wave", "R0*s0 at or below one yields zero final size", map[string]int{"R0": R0pct, "s0": s0pct})
+		q := fmt.Sprintf("Uma epidemia SIR tem R0 = %d por cento e começa com fração de suscetíveis s0 = %d por cento. Resolvendo a equação de tamanho final z = s0(1 - exp(-R0 z)) para a taxa de ataque positiva z, qual porcentagem da população é infectada? Arredonde para duas casas decimais.", R0pct, s0pct)
+		ex := fmt.Sprintf("A raiz não trivial de $z=s_0(1-e^{-R_0 z})$ com $R_0=%s$ e $s_0=%s$ é $z=%s$, que é %s por cento.", fmt2(float64(R0pct)/100), fmt2(float64(s0pct)/100), fmt4(z), ans)
+		return emit(kind, kp, q, ans, ex, "por cento infectados", "dimensionless", "relação de tamanho final SIR ao longo de uma onda epidêmica completa", "R0*s0 menor ou igual a um resulta em tamanho final zero", map[string]int{"R0": R0pct, "s0": s0pct})
 
 	case "herd_threshold":
 		R0pct := limit(105, 1000)
 		val := 100.0 - 10000.0/float64(R0pct)
 		ans := fmt2(val)
-		q := fmt.Sprintf("A pathogen has basic reproduction number R0 = %d percent. What percentage of the population must be immune to reach the herd-immunity threshold 1 - 1/R0? Round to two decimal places.", R0pct)
-		ex := fmt.Sprintf("With $R_0=%s$, the threshold is $1-1/R_0=1-%s=1-100/%d$, which is %s percent.", fmt2(float64(R0pct)/100), fmt2(float64(R0pct)/100), R0pct, ans)
-		return emit(kind, kp, q, ans, ex, "percent immune", "dimensionless", "perfectly immunizing infection in a homogeneously mixed population", "R0 near one requires almost no immunity; larger R0 raises the threshold", map[string]int{"R0": R0pct})
+		q := fmt.Sprintf("Um patógeno tem número básico de reprodução R0 = %d por cento. Qual porcentagem da população deve estar imune para atingir o limiar de imunidade de rebanho 1 - 1/R0? Arredonde para duas casas decimais.", R0pct)
+		ex := fmt.Sprintf("Com $R_0=%s$, o limiar é $1-1/R_0=1-%s=1-100/%d$, que é %s por cento.", fmt2(float64(R0pct)/100), fmt2(float64(R0pct)/100), R0pct, ans)
+		return emit(kind, kp, q, ans, ex, "por cento imunes", "dimensionless", "infecção com imunização perfeita em uma população homogeneamente misturada", "R0 próximo de um exige quase nenhuma imunidade; R0 maior eleva o limiar", map[string]int{"R0": R0pct})
 
 	case "herd_vaccine_cov":
 		var R0pct, effpct int
@@ -176,9 +176,9 @@ func genEpidemiology(kind string, kp int) generator.Problem {
 			pct = 50
 		}
 		ans := fmt2(pct)
-		q := fmt.Sprintf("A vaccine has efficacy %d percent against a pathogen with R0 = %d percent. What percentage of the population must be vaccinated to push the effective reproduction number to one? Round to two decimal places.", effpct, R0pct)
-		ex := fmt.Sprintf("Requiring $R_0(1-e p)=1$ gives $p=(1-1/R_0)/e=[1-100/%d]/(%d/100)$, which is %s percent.", R0pct, effpct, ans)
-		return emit(kind, kp, q, ans, ex, "percent vaccinated", "dimensionless", "leaky or all-or-nothing vaccine with constant efficacy in a homogeneous population", "perfect efficacy recovers the classical herd-immunity threshold", map[string]int{"R0": R0pct, "eff": effpct})
+		q := fmt.Sprintf("Uma vacina tem eficácia de %d por cento contra um patógeno com R0 = %d por cento. Qual porcentagem da população deve ser vacinada para levar o número de reprodução efetivo a um? Arredonde para duas casas decimais.", effpct, R0pct)
+		ex := fmt.Sprintf("Exigir $R_0(1-e p)=1$ dá $p=(1-1/R_0)/e=[1-100/%d]/(%d/100)$, que é %s por cento.", R0pct, effpct, ans)
+		return emit(kind, kp, q, ans, ex, "por cento vacinados", "dimensionless", "vacina com falha parcial (leaky) ou do tipo tudo-ou-nada com eficácia constante em uma população homogênea", "eficácia perfeita recupera o limiar clássico de imunidade de rebanho", map[string]int{"R0": R0pct, "eff": effpct})
 
 	case "herd_effective_r":
 		R0pct := limit(120, 600)
@@ -187,9 +187,9 @@ func genEpidemiology(kind string, kp int) generator.Problem {
 		R0 := float64(R0pct) / 100.0
 		val := R0 * (1.0 - (float64(eff)/100.0)*(float64(cov)/100.0))
 		ans := fmt2(val)
-		q := fmt.Sprintf("A pathogen has R0 = %d percent. Vaccination coverage is %d percent and vaccine efficacy is %d percent. What is the effective reproduction number R0(1 - e p)? Round to two decimal places.", R0pct, cov, eff)
-		ex := fmt.Sprintf("Substituting gives $%s(1-(%d/100)(%d/100))=%s$. The epidemic still grows when this value exceeds one.", fmt2(R0), eff, cov, ans)
-		return emit(kind, kp, q, ans, ex, "effective secondary infections per case", "dimensionless", "homogeneous leaky vaccine with random mixing", "full coverage with full efficacy drives Re to zero", map[string]int{"R0": R0pct, "cov": cov, "eff": eff})
+		q := fmt.Sprintf("Um patógeno tem R0 = %d por cento. A cobertura vacinal é de %d por cento e a eficácia da vacina é de %d por cento. Qual é o número de reprodução efetivo R0(1 - e p)? Arredonde para duas casas decimais.", R0pct, cov, eff)
+		ex := fmt.Sprintf("Substituindo, obtém-se $%s(1-(%d/100)(%d/100))=%s$. A epidemia ainda cresce quando esse valor excede um.", fmt2(R0), eff, cov, ans)
+		return emit(kind, kp, q, ans, ex, "infecções secundárias efetivas por caso", "dimensionless", "vacina homogênea com falha parcial (leaky) e mistura aleatória", "cobertura total com eficácia total leva Re a zero", map[string]int{"R0": R0pct, "cov": cov, "eff": eff})
 
 	case "sis_prevalence":
 		beta := limit(20, 100)
@@ -197,9 +197,9 @@ func genEpidemiology(kind string, kp int) generator.Problem {
 		N := limit(100, 10000)
 		val := 100.0 * (1.0 - float64(gamma)/float64(beta))
 		ans := fmt2(val)
-		q := fmt.Sprintf("An SIS infection in a population of %d has transmission rate beta = %d percent per day and recovery rate gamma = %d percent per day. What percentage of the population is infectious at the endemic equilibrium 1 - gamma/beta? Round to two decimal places.", N, beta, gamma)
-		ex := fmt.Sprintf("Setting $\\beta I(1-I/N)=\\gamma I$ gives $I^*/N=1-\\gamma/\\beta=1-%d/%d$, which is %s percent; the population size %d cancels from the fraction.", gamma, beta, ans, N)
-		return emit(kind, kp, q, ans, ex, "percent infectious", "dimensionless", "SIS model with homogeneous mixing and no immunity", "gamma reaching beta eliminates the endemic state", map[string]int{"beta": beta, "gamma": gamma, "N": N})
+		q := fmt.Sprintf("Uma infecção SIS em uma população de %d tem taxa de transmissão beta = %d por cento por dia e taxa de recuperação gama = %d por cento por dia. Qual porcentagem da população está infecciosa no equilíbrio endêmico 1 - gama/beta? Arredonde para duas casas decimais.", N, beta, gamma)
+		ex := fmt.Sprintf("Igualando $\\beta I(1-I/N)=\\gamma I$, obtém-se $I^*/N=1-\\gamma/\\beta=1-%d/%d$, que é %s por cento; o tamanho da população %d se cancela na fração.", gamma, beta, ans, N)
+		return emit(kind, kp, q, ans, ex, "por cento infecciosos", "dimensionless", "modelo SIS com mistura homogênea e sem imunidade", "gama atingindo beta elimina o estado endêmico", map[string]int{"beta": beta, "gamma": gamma, "N": N})
 
 	case "sis_infected_count":
 		beta := limit(20, 100)
@@ -207,9 +207,9 @@ func genEpidemiology(kind string, kp int) generator.Problem {
 		N := limit(100, 10000)
 		val := float64(N) * (1.0 - float64(gamma)/float64(beta))
 		ans := fmt2(val)
-		q := fmt.Sprintf("An SIS model in a population of N = %d has beta = %d percent per day and recovery gamma = %d percent per day. How many individuals are infectious at the endemic equilibrium N(1 - gamma/beta)? Round to two decimal places.", N, beta, gamma)
-		ex := fmt.Sprintf("Multiplying the endemic fraction by N gives $%d(1-%d/%d)=%s$ infectious individuals.", N, gamma, beta, ans)
-		return emit(kind, kp, q, ans, ex, "individuals", "count", "SIS endemic equilibrium with constant population size", "no endemic infection exists when gamma >= beta", map[string]int{"beta": beta, "gamma": gamma, "N": N})
+		q := fmt.Sprintf("Um modelo SIS em uma população de N = %d tem beta = %d por cento por dia e recuperação gama = %d por cento por dia. Quantos indivíduos estão infecciosos no equilíbrio endêmico N(1 - gama/beta)? Arredonde para duas casas decimais.", N, beta, gamma)
+		ex := fmt.Sprintf("Multiplicando a fração endêmica por N, obtém-se $%d(1-%d/%d)=%s$ indivíduos infecciosos.", N, gamma, beta, ans)
+		return emit(kind, kp, q, ans, ex, "individuals", "count", "equilíbrio endêmico SIS com tamanho populacional constante", "não existe infecção endêmica quando gama >= beta", map[string]int{"beta": beta, "gamma": gamma, "N": N})
 
 	case "sis_net_growth":
 		beta := limit(20, 100)
@@ -218,36 +218,36 @@ func genEpidemiology(kind string, kp int) generator.Problem {
 		I := limit(1, N-1)
 		val := (float64(beta)/100.0)*float64(I)*(1.0-float64(I)/float64(N)) - (float64(gamma)/100.0)*float64(I)
 		ans := fmt2(val)
-		q := fmt.Sprintf("An SIS model with beta = %d percent per day, gamma = %d percent per day and population N = %d currently has %d infectious individuals. What is dI/dt = beta I(1 - I/N) - gamma I? Round to two decimal places.", beta, gamma, N, I)
-		ex := fmt.Sprintf("Evaluating gives $(%d/100)(%d)(1-%d/%d)-(%d/100)(%d)=%s$ individuals per day.", beta, I, I, N, gamma, I, ans)
-		return emit(kind, kp, q, ans, ex, "infectious individuals per day", "count per time", "quadratic SIS incidence with recovery", "growth is zero at the endemic prevalence and at zero", map[string]int{"beta": beta, "gamma": gamma, "N": N, "I": I})
+		q := fmt.Sprintf("Um modelo SIS com beta = %d por cento por dia, gama = %d por cento por dia e população N = %d tem atualmente %d indivíduos infecciosos. Qual é dI/dt = beta I(1 - I/N) - gama I? Arredonde para duas casas decimais.", beta, gamma, N, I)
+		ex := fmt.Sprintf("Avaliando, obtém-se $(%d/100)(%d)(1-%d/%d)-(%d/100)(%d)=%s$ indivíduos por dia.", beta, I, I, N, gamma, I, ans)
+		return emit(kind, kp, q, ans, ex, "indivíduos infecciosos por dia", "contagem por tempo", "incidência SIS quadrática com recuperação", "o crescimento é zero na prevalência endêmica e em zero", map[string]int{"beta": beta, "gamma": gamma, "N": N, "I": I})
 
 	case "seir_serial_interval":
 		sigma := limit(10, 100)
 		gamma := limit(10, 100)
 		val := 100.0/float64(sigma) + 100.0/float64(gamma)
 		ans := fmt2(val)
-		q := fmt.Sprintf("An SEIR model has incubation rate sigma = %d percent per day and recovery rate gamma = %d percent per day. Assuming independent exponential latent and infectious periods, what is the mean serial interval 1/sigma + 1/gamma in days? Round to two decimal places.", sigma, gamma)
-		ex := fmt.Sprintf("The mean latent time is $100/%d$ days and the mean infectious time is $100/%d$ days; their sum is %s days.", sigma, gamma, ans)
-		return emit(kind, kp, q, ans, ex, "days", "time", "SEIR model with independent exponential latent and infectious stages", "very fast stages shrink the serial interval toward zero", map[string]int{"sigma": sigma, "gamma": gamma})
+		q := fmt.Sprintf("Um modelo SEIR tem taxa de incubação sigma = %d por cento por dia e taxa de recuperação gama = %d por cento por dia. Assumindo períodos latente e infeccioso exponenciais independentes, qual é o intervalo serial médio 1/sigma + 1/gama em dias? Arredonde para duas casas decimais.", sigma, gamma)
+		ex := fmt.Sprintf("O tempo latente médio é $100/%d$ dias e o tempo infeccioso médio é $100/%d$ dias; a soma deles é %s dias.", sigma, gamma, ans)
+		return emit(kind, kp, q, ans, ex, "days", "time", "Modelo SEIR com estágios latente e infeccioso exponenciais independentes", "estágios muito rápidos reduzem o intervalo serial para perto de zero", map[string]int{"sigma": sigma, "gamma": gamma})
 
 	case "seir_latent_survival":
 		sigma := limit(10, 100)
 		t := limit(1, 20)
 		val := 100.0 * math.Exp(-(float64(sigma)/100.0)*float64(t))
 		ans := fmt2(val)
-		q := fmt.Sprintf("In an SEIR model the incubation rate is sigma = %d percent per day. What percentage of newly exposed individuals are still in the latent class after %d days? Round to two decimal places.", sigma, t)
-		ex := fmt.Sprintf("Exponential residence in E gives survival $e^{-\\sigma t}=e^{-(%d/100)(%d)}$, which is %s percent.", sigma, t, ans)
-		return emit(kind, kp, q, ans, ex, "percent still latent", "dimensionless", "exponential latent period in the SEIR model", "at t = 0 all exposed individuals remain latent", map[string]int{"sigma": sigma, "t": t})
+		q := fmt.Sprintf("Em um modelo SEIR, a taxa de incubação é sigma = %d por cento ao dia. Qual porcentagem de indivíduos recém-expostos ainda está na classe latente após %d dias? Arredonde para duas casas decimais.", sigma, t)
+		ex := fmt.Sprintf("A permanência exponencial em E dá sobrevivência $e^{-\\sigma t}=e^{-(%d/100)(%d)}$, que é %s por cento.", sigma, t, ans)
+		return emit(kind, kp, q, ans, ex, "por cento ainda latentes", "dimensionless", "período latente exponencial no modelo SEIR", "em t = 0 todos os indivíduos expostos permanecem latentes", map[string]int{"sigma": sigma, "t": t})
 
 	case "seir_beta_from_R0":
 		R0 := limit(2, 8)
 		gamma := limit(10, 100)
 		val := float64(R0 * gamma)
 		ans := fmt2(val)
-		q := fmt.Sprintf("An SEIR pathogen has R0 = %d and mean infectious period corresponding to recovery rate gamma = %d percent per day. What is the transmission coefficient beta = R0 gamma expressed in percent per day? Round to two decimal places.", R0, gamma)
-		ex := fmt.Sprintf("Rearranging $R_0=\\beta/\\gamma$ gives $\\beta=%d\\cdot %d$ percent per day = %s percent per day.", R0, gamma, ans)
-		return emit(kind, kp, q, ans, ex, "percent per day", "inverse time", "SEIR transmission with exponential infectious period", "for fixed R0 a longer infectious period lowers beta", map[string]int{"R0": R0, "gamma": gamma})
+		q := fmt.Sprintf("Um patógeno SEIR tem R0 = %d e período infeccioso médio correspondente à taxa de recuperação gama = %d por cento ao dia. Qual é o coeficiente de transmissão beta = R0 gama expresso em por cento ao dia? Arredonde para duas casas decimais.", R0, gamma)
+		ex := fmt.Sprintf("Reorganizando $R_0=\\beta/\\gamma$ obtém-se $\\beta=%d\\cdot %d$ por cento ao dia = %s por cento ao dia.", R0, gamma, ans)
+		return emit(kind, kp, q, ans, ex, "por cento ao dia", "tempo inverso", "transmissão SEIR com período infeccioso exponencial", "para R0 fixo, um período infeccioso mais longo diminui beta", map[string]int{"R0": R0, "gamma": gamma})
 
 	case "vital_R0":
 		gamma := limit(1, 20)
@@ -255,9 +255,9 @@ func genEpidemiology(kind string, kp int) generator.Problem {
 		beta := limit(gamma+mu+10, 150)
 		val := float64(beta) / float64(gamma+mu)
 		ans := fmt2(val)
-		q := fmt.Sprintf("An SIR model with births and deaths has transmission rate beta = %d percent per day, recovery rate gamma = %d percent per day and per-capita birth-death rate mu = %d percent per day. What is R0 = beta/(gamma + mu)? Round to two decimal places.", beta, gamma, mu)
-		ex := fmt.Sprintf("Demographic removal adds to recovery, so $R_0=%d/(%d+%d)=%s$.", beta, gamma, mu, ans)
-		return emit(kind, kp, q, ans, ex, "secondary infections per case", "dimensionless", "SIR with equal per-capita birth and death rates keeping population size constant", "demographic turnover lowers R0 at fixed beta", map[string]int{"beta": beta, "gamma": gamma, "mu": mu})
+		q := fmt.Sprintf("Um modelo SIR com nascimentos e mortes tem taxa de transmissão beta = %d por cento ao dia, taxa de recuperação gama = %d por cento ao dia e taxa per capita de natalidade-mortalidade mu = %d por cento ao dia. Qual é R0 = beta/(gama + mu)? Arredonde para duas casas decimais.", beta, gamma, mu)
+		ex := fmt.Sprintf("A remoção demográfica soma-se à recuperação, então $R_0=%d/(%d+%d)=%s$.", beta, gamma, mu, ans)
+		return emit(kind, kp, q, ans, ex, "infecções secundárias por caso", "dimensionless", "SIR com taxas per capita de natalidade e mortalidade iguais mantendo o tamanho populacional constante", "a renovação demográfica diminui R0 com beta fixo", map[string]int{"beta": beta, "gamma": gamma, "mu": mu})
 
 	case "vital_endemic_I":
 		var beta, gamma, mu int
@@ -278,9 +278,9 @@ func genEpidemiology(kind string, kp int) generator.Problem {
 		}
 		pct := 100.0 * Ival
 		ans := fmt2(pct)
-		q := fmt.Sprintf("An SIR model with births, deaths and recovery has beta = %d percent per day, gamma = %d percent per day and mu = %d percent per day. What percentage of the population is infectious at the endemic equilibrium I* = (mu/beta)(R0 - 1)? Round to two decimal places.", beta, gamma, mu)
-		ex := fmt.Sprintf("With $R_0=%d/(%d+%d)=%s$, $I^*=(%d/%d)(R_0-1)=%s$, giving %s percent infectious.", beta, gamma, mu, fmt2(float64(beta)/float64(gamma+mu)), mu, beta, fmt4(Ival), ans)
-		return emit(kind, kp, q, ans, ex, "percent infectious", "dimensionless", "endemic equilibrium of SIR with demographic turnover", "R0 at or below one removes the endemic state", map[string]int{"beta": beta, "gamma": gamma, "mu": mu})
+		q := fmt.Sprintf("Um modelo SIR com nascimentos, mortes e recuperação tem beta = %d por cento ao dia, gama = %d por cento ao dia e mu = %d por cento ao dia. Qual porcentagem da população está infecciosa no equilíbrio endêmico I* = (mu/beta)(R0 - 1)? Arredonde para duas casas decimais.", beta, gamma, mu)
+		ex := fmt.Sprintf("Com $R_0=%d/(%d+%d)=%s$, $I^*=(%d/%d)(R_0-1)=%s$, resultando em %s por cento de infecciosos.", beta, gamma, mu, fmt2(float64(beta)/float64(gamma+mu)), mu, beta, fmt4(Ival), ans)
+		return emit(kind, kp, q, ans, ex, "por cento infecciosos", "dimensionless", "equilíbrio endêmico do SIR com renovação demográfica", "R0 igual ou abaixo de um elimina o estado endêmico", map[string]int{"beta": beta, "gamma": gamma, "mu": mu})
 
 	case "vital_damping":
 		gamma := limit(1, 20)
@@ -289,9 +289,9 @@ func genEpidemiology(kind string, kp int) generator.Problem {
 		R0 := float64(beta) / float64(gamma+mu)
 		val := (float64(mu) / 100.0) * R0 / 2.0
 		ans := fmt4(val)
-		q := fmt.Sprintf("In an SIR model with births and deaths, beta = %d percent per day, gamma = %d percent per day and mu = %d percent per day. The real part of the endemic oscillation eigenvalues is -mu R0/2. What is the damping rate mu R0/2 per day? Give four decimal places.", beta, gamma, mu)
-		ex := fmt.Sprintf("Using $R_0=%s$ and $\\mu=%d/100$, the damping rate is $\\mu R_0/2=%s$ per day.", fmt2(R0), mu, ans)
-		return emit(kind, kp, q, ans, ex, "per day", "inverse time", "linearized damped oscillations around the endemic equilibrium", "larger demographic turnover damps endemic cycles faster", map[string]int{"beta": beta, "gamma": gamma, "mu": mu})
+		q := fmt.Sprintf("Em um modelo SIR com nascimentos e mortes, beta = %d por cento ao dia, gama = %d por cento ao dia e mu = %d por cento ao dia. A parte real dos autovalores de oscilação endêmica é -mu R0/2. Qual é a taxa de amortecimento mu R0/2 por dia? Dê quatro casas decimais.", beta, gamma, mu)
+		ex := fmt.Sprintf("Usando $R_0=%s$ e $\\mu=%d/100$, a taxa de amortecimento é $\\mu R_0/2=%s$ por dia.", fmt2(R0), mu, ans)
+		return emit(kind, kp, q, ans, ex, "por dia", "tempo inverso", "oscilações amortecidas linearizadas em torno do equilíbrio endêmico", "maior renovação demográfica amortece os ciclos endêmicos mais rapidamente", map[string]int{"beta": beta, "gamma": gamma, "mu": mu})
 
 	case "ngm_spectral":
 		k11 := limit(1, 20)
@@ -299,9 +299,9 @@ func genEpidemiology(kind string, kp int) generator.Problem {
 		k21 := limit(1, 20)
 		val := (float64(k11) + math.Sqrt(float64(k11*k11)+4.0*float64(k12*k21))) / 2.0
 		ans := fmt2(val)
-		q := fmt.Sprintf("A structured population has next-generation matrix [[%d, %d], [%d, 0]]. What is its spectral radius (dominant eigenvalue)? Round to two decimal places.", k11, k12, k21)
-		ex := fmt.Sprintf("Solving $\\lambda^2-%d\\lambda-%d\\cdot %d=0$ gives the positive root $\\lambda=[%d+\\sqrt{%d^2+4\\cdot %d\\cdot %d}]/2=%s$.", k11, k12, k21, k11, k11, k12, k21, ans)
-		return emit(kind, kp, q, ans, ex, "offspring per generation", "dimensionless", "next-generation matrix for a two-stage structured population", "spectral radius below one predicts decline", map[string]int{"k11": k11, "k12": k12, "k21": k21})
+		q := fmt.Sprintf("Uma população estruturada tem matriz de próxima geração [[%d, %d], [%d, 0]]. Qual é o seu raio espectral (autovalor dominante)? Arredonde para duas casas decimais.", k11, k12, k21)
+		ex := fmt.Sprintf("Resolvendo $\\lambda^2-%d\\lambda-%d\\cdot %d=0$ obtém-se a raiz positiva $\\lambda=[%d+\\sqrt{%d^2+4\\cdot %d\\cdot %d}]/2=%s$.", k11, k12, k21, k11, k11, k12, k21, ans)
+		return emit(kind, kp, q, ans, ex, "descendentes por geração", "dimensionless", "matriz de próxima geração para uma população estruturada em dois estágios", "raio espectral abaixo de um prevê declínio", map[string]int{"k11": k11, "k12": k12, "k21": k21})
 
 	case "ngm_next_stage1":
 		k11 := limit(1, 20)
@@ -310,18 +310,18 @@ func genEpidemiology(kind string, kp int) generator.Problem {
 		I2 := limit(1, 100)
 		val := float64(k11*I1 + k12*I2)
 		ans := fmt2(val)
-		q := fmt.Sprintf("A next-generation matrix has first-row entries %d and %d. If the current stage counts are %d and %d, what is the expected number of stage-1 infections in the next generation k11 I1 + k12 I2? Round to two decimal places.", k11, k12, I1, I2)
-		ex := fmt.Sprintf("Matrix multiplication gives $%d\\cdot %d + %d\\cdot %d = %s$ stage-1 infections.", k11, I1, k12, I2, ans)
-		return emit(kind, kp, q, ans, ex, "stage-1 infections", "count", "linear next-generation mapping of stage infectivity", "zero current infections produce zero future stage-1 infections", map[string]int{"k11": k11, "k12": k12, "I1": I1, "I2": I2})
+		q := fmt.Sprintf("Uma matriz de próxima geração tem entradas da primeira linha %d e %d. Se as contagens atuais dos estágios são %d e %d, qual é o número esperado de infecções do estágio 1 na próxima geração k11 I1 + k12 I2? Arredonde para duas casas decimais.", k11, k12, I1, I2)
+		ex := fmt.Sprintf("A multiplicação de matrizes dá $%d\\cdot %d + %d\\cdot %d = %s$ infecções do estágio 1.", k11, I1, k12, I2, ans)
+		return emit(kind, kp, q, ans, ex, "infecções do estágio 1", "count", "mapeamento linear de próxima geração da infectividade dos estágios", "zero infecções atuais produzem zero infecções futuras do estágio 1", map[string]int{"k11": k11, "k12": k12, "I1": I1, "I2": I2})
 
 	case "ngm_two_type_R0":
 		k12 := limit(1, 50)
 		k21 := limit(1, 50)
 		val := math.Sqrt(float64(k12 * k21))
 		ans := fmt2(val)
-		q := fmt.Sprintf("A two-type host-pathogen system has next-generation matrix [[0, %d], [%d, 0]]. What is the basic reproduction number, the spectral radius of the matrix? Round to two decimal places.", k12, k21)
-		ex := fmt.Sprintf("The eigenvalues satisfy $\\lambda^2=%d\\cdot %d$, so the spectral radius is $\\sqrt{%d}=%s$.", k12, k21, k12*k21, ans)
-		return emit(kind, kp, q, ans, ex, "secondary infections per generation pair", "dimensionless", "alternating two-type transmission with no same-type offspring", "if either transmission route vanishes the spectral radius is zero", map[string]int{"k12": k12, "k21": k21})
+		q := fmt.Sprintf("Um sistema hospedeiro-patógeno de dois tipos tem matriz de próxima geração [[0, %d], [%d, 0]]. Qual é o número básico de reprodução, o raio espectral da matriz? Arredonde para duas casas decimais.", k12, k21)
+		ex := fmt.Sprintf("Os autovalores satisfazem $\\lambda^2=%d\\cdot %d$, então o raio espectral é $\\sqrt{%d}=%s$.", k12, k21, k12*k21, ans)
+		return emit(kind, kp, q, ans, ex, "infecções secundárias por par de gerações", "dimensionless", "transmissão alternada de dois tipos sem descendentes do mesmo tipo", "se qualquer via de transmissão se anula, o raio espectral é zero", map[string]int{"k12": k12, "k21": k21})
 
 	case "vector_R0":
 		var m, a, b, c, mu, r, tau int
@@ -340,9 +340,9 @@ func genEpidemiology(kind string, kp int) generator.Problem {
 			}
 		}
 		ans := fmt2(R0)
-		q := fmt.Sprintf("A Ross-Macdonald vector-borne pathogen has vector-to-host ratio %d, biting rate %d per day, transmission probabilities %d percent and %d percent, vector mortality %d percent per day, host recovery %d percent per day and extrinsic incubation period %d days. What is R0 = sqrt(m a squared b c exp(-mu tau)/(r mu))? Round to two decimal places.", m, a, b, c, mu, r, tau)
-		ex := fmt.Sprintf("Substituting the decimal rates $b=%d/100$, $c=%d/100$, $\\mu=%d/100$, $r=%d/100$ and survival $e^{-\\mu\\tau}$ gives $R_0=%s$.", b, c, mu, r, ans)
-		return emit(kind, kp, q, ans, ex, "secondary human infections per human", "dimensionless", "Ross-Macdonald vector transmission with fixed extrinsic incubation period", "higher vector mortality shortens infectious life and lowers R0", map[string]int{"m": m, "a": a, "b": b, "c": c, "mu": mu, "r": r, "tau": tau})
+		q := fmt.Sprintf("Um patógeno transmitido por vetor de Ross-Macdonald tem razão vetor-hospedeiro %d, taxa de picada %d por dia, probabilidades de transmissão %d por cento e %d por cento, mortalidade do vetor %d por cento por dia, recuperação do hospedeiro %d por cento por dia e período de incubação extrínseca %d dias. Qual é R0 = sqrt(m a ao quadrado b c exp(-mu tau)/(r mu))? Arredonde para duas casas decimais.", m, a, b, c, mu, r, tau)
+		ex := fmt.Sprintf("Substituindo as taxas decimais $b=%d/100$, $c=%d/100$, $\\mu=%d/100$, $r=%d/100$ e a sobrevivência $e^{-\\mu\\tau}$ obtém-se $R_0=%s$.", b, c, mu, r, ans)
+		return emit(kind, kp, q, ans, ex, "infecções humanas secundárias por humano", "dimensionless", "transmissão vetorial de Ross-Macdonald com período de incubação extrínseca fixo", "maior mortalidade do vetor encurta a vida infecciosa e reduz R0", map[string]int{"m": m, "a": a, "b": b, "c": c, "mu": mu, "r": r, "tau": tau})
 
 	case "vector_capacity":
 		m := limit(1, 20)
@@ -353,9 +353,9 @@ func genEpidemiology(kind string, kp int) generator.Problem {
 		tau := limit(1, 14)
 		val := float64(m*a*a) * (float64(b) / 100.0) * (float64(c) / 100.0) * math.Exp(-(float64(mu)/100.0)*float64(tau)) / (float64(mu) / 100.0)
 		ans := fmt4(val)
-		q := fmt.Sprintf("A mosquito population has vector-to-host ratio %d, biting rate %d per day, transmission probabilities %d percent and %d percent, mortality %d percent per day and extrinsic incubation period %d days. What is the vectorial capacity m a squared b c exp(-mu tau)/mu in infectious bites per human per day? Give four decimal places.", m, a, b, c, mu, tau)
-		ex := fmt.Sprintf("Dividing by host recovery leaves $C=m a^2 b c e^{-\\mu\\tau}/\\mu=%s$ per human per day.", ans)
-		return emit(kind, kp, q, ans, ex, "infectious bites per human per day", "inverse time", "Ross-Macdonald vectorial capacity before including host recovery", "increasing mortality reduces both lifespan and incubation survival", map[string]int{"m": m, "a": a, "b": b, "c": c, "mu": mu, "tau": tau})
+		q := fmt.Sprintf("Uma população de mosquitos tem razão vetor-hospedeiro %d, taxa de picada %d por dia, probabilidades de transmissão %d por cento e %d por cento, mortalidade %d por cento por dia e período de incubação extrínseca %d dias. Qual é a capacidade vetorial m a ao quadrado b c exp(-mu tau)/mu em picadas infecciosas por humano por dia? Dê quatro casas decimais.", m, a, b, c, mu, tau)
+		ex := fmt.Sprintf("Dividindo pela recuperação do hospedeiro obtém-se $C=m a^2 b c e^{-\\mu\\tau}/\\mu=%s$ por humano por dia.", ans)
+		return emit(kind, kp, q, ans, ex, "picadas infecciosas por humano por dia", "tempo inverso", "capacidade vetorial de Ross-Macdonald antes de incluir a recuperação do hospedeiro", "aumentar a mortalidade reduz tanto o tempo de vida quanto a sobrevivência à incubação", map[string]int{"m": m, "a": a, "b": b, "c": c, "mu": mu, "tau": tau})
 
 	case "vector_critical_m":
 		a := limit(1, 5)
@@ -366,26 +366,26 @@ func genEpidemiology(kind string, kp int) generator.Problem {
 		tau := limit(1, 14)
 		val := float64(r*mu) / (float64(a*a*b*c) * math.Exp(-(float64(mu)/100.0)*float64(tau)))
 		ans := fmt2(val)
-		q := fmt.Sprintf("A vector-borne pathogen has biting rate %d per day, transmission probabilities %d percent and %d percent, vector mortality %d percent per day, host recovery %d percent per day and extrinsic incubation %d days. What vector-to-host ratio m is needed for R0 = 1, namely r mu/[a squared b c exp(-mu tau)]? Round to two decimal places.", a, b, c, mu, r, tau)
-		ex := fmt.Sprintf("Setting $R_0^2=m a^2 b c e^{-\\mu\\tau}/(r\\mu)=1$ gives $m_c=%s$.", ans)
-		return emit(kind, kp, q, ans, ex, "vectors per host", "ratio", "threshold vector density for sustained Ross-Macdonald transmission", "faster recovery or higher mortality raises the vector density required for persistence", map[string]int{"a": a, "b": b, "c": c, "mu": mu, "r": r, "tau": tau})
+		q := fmt.Sprintf("Um patógeno transmitido por vetor tem taxa de picada %d por dia, probabilidades de transmissão %d por cento e %d por cento, mortalidade do vetor %d por cento por dia, recuperação do hospedeiro %d por cento por dia e incubação extrínseca %d dias. Qual razão vetor-hospedeiro m é necessária para R0 = 1, ou seja, r mu/[a ao quadrado b c exp(-mu tau)]? Arredonde para duas casas decimais.", a, b, c, mu, r, tau)
+		ex := fmt.Sprintf("Igualando $R_0^2=m a^2 b c e^{-\\mu\\tau}/(r\\mu)=1$ obtém-se $m_c=%s$.", ans)
+		return emit(kind, kp, q, ans, ex, "vetores por hospedeiro", "ratio", "densidade limiar de vetores para transmissão sustentada de Ross-Macdonald", "recuperação mais rápida ou maior mortalidade elevam a densidade de vetores necessária para a persistência", map[string]int{"a": a, "b": b, "c": c, "mu": mu, "r": r, "tau": tau})
 
 	case "branching_extinct":
 		R0pct := limit(105, 600)
 		R0 := float64(R0pct) / 100.0
 		val := 100.0 / R0
 		ans := fmt2(val)
-		q := fmt.Sprintf("An outbreak branching process has geometric offspring distribution with mean R0 = %d percent. What percentage extinction probability is predicted by q = 1/R0? Round to two decimal places.", R0pct)
-		ex := fmt.Sprintf("The geometric PGF $G(s)=1/(1+R_0-R_0 s)$ has smallest fixed point $q=1/R_0=100/%d$, which is %s percent.", R0pct, ans)
-		return emit(kind, kp, q, ans, ex, "percent extinction", "dimensionless", "Galton-Watson branching process with geometric offspring and supercritical R0", "R0 approaching one sends extinction probability to 100 percent", map[string]int{"R0": R0pct})
+		q := fmt.Sprintf("Um processo de ramificação de surto tem distribuição geométrica de descendentes com média R0 = %d por cento. Qual porcentagem de probabilidade de extinção é prevista por q = 1/R0? Arredonde para duas casas decimais.", R0pct)
+		ex := fmt.Sprintf("A FGP geométrica $G(s)=1/(1+R_0-R_0 s)$ tem menor ponto fixo $q=1/R_0=100/%d$, que é %s por cento.", R0pct, ans)
+		return emit(kind, kp, q, ans, ex, "por cento de extinção", "dimensionless", "processo de ramificação de Galton-Watson com descendentes geométricos e R0 supercrítico", "R0 tendendo a um leva a probabilidade de extinção a 100 por cento", map[string]int{"R0": R0pct})
 
 	case "branching_no_offspring":
 		R0pct := limit(50, 500)
 		val := 10000.0 / float64(100+R0pct)
 		ans := fmt2(val)
-		q := fmt.Sprintf("A branching-process outbreak has geometric offspring distribution with mean R0 = %d percent. What is the percentage probability that a single case produces no secondary cases, 1/(1+R0)? Round to two decimal places.", R0pct)
-		ex := fmt.Sprintf("For a geometric distribution with mean $R_0=%d/100$, $P(0)=1/(1+R_0)=100/(100+%d)=%s$ percent.", R0pct, R0pct, ans)
-		return emit(kind, kp, q, ans, ex, "percent probability", "dimensionless", "geometric offspring distribution parameterized by its mean", "larger R0 lowers the probability of immediate extinction", map[string]int{"R0": R0pct})
+		q := fmt.Sprintf("Um surto de processo de ramificação tem distribuição geométrica de descendentes com média R0 = %d por cento. Qual é a porcentagem de probabilidade de que um único caso não produza casos secundários, 1/(1+R0)? Arredonde para duas casas decimais.", R0pct)
+		ex := fmt.Sprintf("Para uma distribuição geométrica com média $R_0=%d/100$, $P(0)=1/(1+R_0)=100/(100+%d)=%s$ por cento.", R0pct, R0pct, ans)
+		return emit(kind, kp, q, ans, ex, "por cento de probabilidade", "dimensionless", "distribuição geométrica de descendentes parametrizada pela sua média", "R0 maior reduz a probabilidade de extinção imediata", map[string]int{"R0": R0pct})
 
 	case "branching_exactly_k":
 		R0pct := limit(50, 300)
@@ -394,11 +394,11 @@ func genEpidemiology(kind string, kp int) generator.Problem {
 		p0 := 1.0 / (1.0 + R0)
 		val := 100.0 * p0 * math.Pow(R0*p0, float64(k))
 		ans := fmt2(val)
-		q := fmt.Sprintf("A branching process has geometric offspring distribution with mean R0 = %d percent. What percentage probability does it assign to exactly %d offspring, (1/(1+R0))(R0/(1+R0)) to the k? Round to two decimal places.", R0pct, k)
-		ex := fmt.Sprintf("With $p=1/(1+R_0)=%s$, $P(k)=(1-p)p^k=%s\\cdot %s^{%d}$, which is %s percent.", fmt4(p0), fmt4(p0), fmt4(R0*p0), k, ans)
-		return emit(kind, kp, q, ans, ex, "percent probability", "dimensionless", "geometric offspring distribution in a branching process", "summing all k gives 100 percent", map[string]int{"R0": R0pct, "k": k})
+		q := fmt.Sprintf("Um processo de ramificação tem distribuição geométrica de descendentes com média R0 = %d por cento. Qual porcentagem de probabilidade ele atribui a exatamente %d descendentes, (1/(1+R0))(R0/(1+R0)) elevado a k? Arredonde para duas casas decimais.", R0pct, k)
+		ex := fmt.Sprintf("Com $p=1/(1+R_0)=%s$, $P(k)=(1-p)p^k=%s\\cdot %s^{%d}$, que é %s por cento.", fmt4(p0), fmt4(p0), fmt4(R0*p0), k, ans)
+		return emit(kind, kp, q, ans, ex, "por cento de probabilidade", "dimensionless", "distribuição geométrica de descendentes em um processo de ramificação", "somar todos os k dá 100 por cento", map[string]int{"R0": R0pct, "k": k})
 	}
-	return emit(kind, kp, "Unhandled epidemiology family.", "0", "No model is attached to this family.", "none", "none", "unknown", "unknown", nil)
+	return emit(kind, kp, "Família de epidemiologia não tratada.", "0", "Nenhum modelo está associado a esta família.", "nenhum", "nenhum", "unknown", "unknown", nil)
 }
 
 func vectorR0(m, a, b, c, mu, r, tau int) float64 {

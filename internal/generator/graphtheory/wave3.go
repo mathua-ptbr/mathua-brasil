@@ -59,7 +59,7 @@ func (g *w3GraphGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	case "dominating_set":
 		return w3DominatingSet(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w3G(o int, q, a, ex string, facts map[string]string) generator.Problem {
@@ -182,15 +182,15 @@ func w3DFS(kp int) generator.Problem {
 	w3GI(f, "finish", fin[target])
 	switch kp {
 	case 1:
-		return w3G(kp, fmt.Sprintf("A depth-first search starts at vertex 0 and visits neighbours in increasing order. The graph has vertices 0..%d and edges %s. What is the discovery time of vertex %d? (enter a number)", g.n-1, g.label(), target), strconv.Itoa(disc[target]),
-			fmt.Sprintf("The clock increments on entry. Vertex %d is discovered at time %d.", target, disc[target]), f)
+		return w3G(kp, fmt.Sprintf("Uma busca em profundidade começa no vértice 0 e visita os vizinhos em ordem crescente. O grafo tem vértices 0..%d e arestas %s. Qual é o tempo de descoberta do vértice %d? (digite um número)", g.n-1, g.label(), target), strconv.Itoa(disc[target]),
+			fmt.Sprintf("O relógio incrementa na entrada. O vértice %d é descoberto no tempo %d.", target, disc[target]), f)
 	case 2:
 		p := parent[target]
-		return w3G(kp, fmt.Sprintf("For the same DFS on vertices 0..%d with edges %s starting at 0, what is the parent of vertex %d? (enter -1 if it is the root)", g.n-1, g.label(), target), strconv.Itoa(p),
-			fmt.Sprintf("The DFS tree records the vertex from which %d was first reached. Its parent is %d.", target, p), f)
+		return w3G(kp, fmt.Sprintf("Para a mesma DFS nos vértices 0..%d com arestas %s começando em 0, qual é o pai do vértice %d? (digite -1 se for a raiz)", g.n-1, g.label(), target), strconv.Itoa(p),
+			fmt.Sprintf("A árvore DFS registra o vértice a partir do qual %d foi alcançado pela primeira vez. Seu pai é %d.", target, p), f)
 	default:
-		return w3G(kp, fmt.Sprintf("For the same DFS on vertices 0..%d with edges %s starting at 0, what is the finish time of vertex %d? (enter a number)", g.n-1, g.label(), target), strconv.Itoa(fin[target]),
-			fmt.Sprintf("A vertex finishes after every vertex reachable from it has finished. The finish time of %d is %d.", target, fin[target]), f)
+		return w3G(kp, fmt.Sprintf("Para a mesma DFS nos vértices 0..%d com arestas %s começando em 0, qual é o tempo de término do vértice %d? (digite um número)", g.n-1, g.label(), target), strconv.Itoa(fin[target]),
+			fmt.Sprintf("Um vértice termina depois que todos os vértices alcançáveis a partir dele terminarem. O tempo de término de %d é %d.", target, fin[target]), f)
 	}
 }
 
@@ -226,12 +226,12 @@ func w3BFS(kp int) generator.Problem {
 	w3GI(f, "distance", dist[target])
 	w3GI(f, "at_distance", dist[target])
 	for i, v := range order {
-		w3GI(f, fmt.Sprintf("order_%d", v), i+1)
+		w3GI(f, fmt.Sprintf("ordem_%d", v), i+1)
 	}
 	switch kp {
 	case 1:
-		return w3G(kp, fmt.Sprintf("A breadth-first search starts at vertex 0. The graph has vertices 0..%d and edges %s. What is the distance from 0 to vertex %d? (enter a number)", g.n-1, g.label(), target), strconv.Itoa(dist[target]),
-			fmt.Sprintf("BFS explores in layers. The distance from 0 to %d is %d.", target, dist[target]), f)
+		return w3G(kp, fmt.Sprintf("Uma busca em largura começa no vértice 0. O grafo tem vértices 0..%d e arestas %s. Qual é a distância de 0 ao vértice %d? (digite um número)", g.n-1, g.label(), target), strconv.Itoa(dist[target]),
+			fmt.Sprintf("A BFS explora em camadas. A distância de 0 a %d é %d.", target, dist[target]), f)
 	case 2:
 		count := 0
 		for _, d := range dist {
@@ -240,11 +240,11 @@ func w3BFS(kp int) generator.Problem {
 			}
 		}
 		if count == 1 {
-			return w3G(kp, fmt.Sprintf("For the same BFS on vertices 0..%d with edges %s starting at 0, how many vertices are at the same distance as vertex %d?", g.n-1, g.label(), target), "1",
-				fmt.Sprintf("Vertex %d is the only vertex at distance %d.", target, dist[target]), f)
+			return w3G(kp, fmt.Sprintf("Para a mesma BFS nos vértices 0..%d com arestas %s começando em 0, quantos vértices estão à mesma distância que o vértice %d?", g.n-1, g.label(), target), "1",
+				fmt.Sprintf("O vértice %d é o único vértice à distância %d.", target, dist[target]), f)
 		}
-		return w3G(kp, fmt.Sprintf("For the same BFS on vertices 0..%d with edges %s starting at 0, how many vertices are at the same distance as vertex %d?", g.n-1, g.label(), target), strconv.Itoa(count),
-			fmt.Sprintf("The vertices at distance %d are counted in the BFS layer. There are %d.", dist[target], count), f)
+		return w3G(kp, fmt.Sprintf("Para a mesma BFS nos vértices 0..%d com arestas %s começando em 0, quantos vértices estão à mesma distância que o vértice %d?", g.n-1, g.label(), target), strconv.Itoa(count),
+			fmt.Sprintf("Os vértices à distância %d são contados na camada da BFS. Há %d.", dist[target], count), f)
 	default:
 		pos := 0
 		for i, v := range order {
@@ -253,8 +253,8 @@ func w3BFS(kp int) generator.Problem {
 				break
 			}
 		}
-		return w3G(kp, fmt.Sprintf("For the same BFS on vertices 0..%d with edges %s starting at 0, what is the 1-based position of vertex %d in the BFS visit order?", g.n-1, g.label(), target), strconv.Itoa(pos),
-			fmt.Sprintf("BFS visits vertices in nondecreasing distance and increasing neighbour order. Vertex %d is visited at position %d.", target, pos), f)
+		return w3G(kp, fmt.Sprintf("Para a mesma BFS nos vértices 0..%d com arestas %s começando em 0, qual é a posição (começando em 1) do vértice %d na ordem de visita da BFS?", g.n-1, g.label(), target), strconv.Itoa(pos),
+			fmt.Sprintf("A BFS visita os vértices em distância não decrescente e ordem crescente de vizinhos. O vértice %d é visitado na posição %d.", target, pos), f)
 	}
 }
 
@@ -292,8 +292,8 @@ func w3BellmanFord(kp int) generator.Problem {
 			is = 1
 		}
 		w3GI(f, "negative_cycle", is)
-		return w3G(kp, fmt.Sprintf("Run Bellman-Ford on the directed graph with vertices 0..%d and edges %s. Does it contain a negative-weight cycle reachable from 0? Enter 1 for yes and 0 for no.", n-1, g.label()), strconv.Itoa(is),
-			fmt.Sprintf("Relax every edge %d times. A further improvement on pass %d would prove a negative cycle. The answer is %d.", n, n, is), f)
+		return w3G(kp, fmt.Sprintf("Execute Bellman-Ford no grafo direcionado com vértices 0..%d e arestas %s. Ele contém um ciclo de peso negativo alcançável a partir de 0? Digite 1 para sim e 0 para não.", n-1, g.label()), strconv.Itoa(is),
+			fmt.Sprintf("Relaxe cada aresta %d vezes. Uma melhoria adicional na passagem %d provaria um ciclo negativo. A resposta é %d.", n, n, is), f)
 	}
 	target := w3GR(1, n-1)
 	pathLen := 0
@@ -304,11 +304,11 @@ func w3BellmanFord(kp int) generator.Problem {
 	w3GI(f, "distance", dist[target])
 	w3GI(f, "path_edges", pathLen)
 	if kp == 1 {
-		return w3G(kp, fmt.Sprintf("Run Bellman-Ford from vertex 0 on the directed graph with vertices 0..%d and edges %s. What is the shortest distance to vertex %d?", n-1, g.label(), target), strconv.Itoa(dist[target]),
-			fmt.Sprintf("Relax the edges repeatedly. The shortest distance from 0 to %d is %d.", target, dist[target]), f)
+		return w3G(kp, fmt.Sprintf("Execute Bellman-Ford a partir do vértice 0 no grafo direcionado com vértices 0..%d e arestas %s. Qual é a menor distância até o vértice %d?", n-1, g.label(), target), strconv.Itoa(dist[target]),
+			fmt.Sprintf("Relaxe as arestas repetidamente. A menor distância de 0 até %d é %d.", target, dist[target]), f)
 	}
-	return w3G(kp, fmt.Sprintf("For the directed graph with vertices 0..%d and edges %s, how many edges does the Bellman-Ford shortest path from 0 to vertex %d use?", n-1, g.label(), target), strconv.Itoa(pathLen),
-		fmt.Sprintf("Follow the predecessor pointers from %d back to 0. The path uses %d edges.", target, pathLen), f)
+	return w3G(kp, fmt.Sprintf("Para o grafo direcionado com vértices 0..%d e arestas %s, quantas arestas o caminho mais curto de Bellman-Ford de 0 até o vértice %d usa?", n-1, g.label(), target), strconv.Itoa(pathLen),
+		fmt.Sprintf("Siga os ponteiros de predecessor de %d de volta até 0. O caminho usa %d arestas.", target, pathLen), f)
 }
 
 func w3FloydWarshall(kp int) generator.Problem {
@@ -377,8 +377,8 @@ func w3FloydWarshall(kp int) generator.Problem {
 		if ans >= inf {
 			ans = -1
 		}
-		return w3G(kp, fmt.Sprintf("Use Floyd-Warshall on the directed graph with vertices 0..%d and edges %s. What is the shortest distance from %d to %d? (enter -1 if unreachable)", n-1, g.label(), i, j), strconv.Itoa(ans),
-			fmt.Sprintf("After considering intermediate vertices in order, the shortest distance from %d to %d is %d.", i, j, ans), f)
+		return w3G(kp, fmt.Sprintf("Use Floyd-Warshall no grafo direcionado com vértices 0..%d e arestas %s. Qual é a menor distância de %d até %d? (digite -1 se for inalcançável)", n-1, g.label(), i, j), strconv.Itoa(ans),
+			fmt.Sprintf("Após considerar os vértices intermediários em ordem, a menor distância de %d até %d é %d.", i, j, ans), f)
 	case 2:
 		diam := 0
 		for i := 0; i < n; i++ {
@@ -388,8 +388,8 @@ func w3FloydWarshall(kp int) generator.Problem {
 				}
 			}
 		}
-		return w3G(kp, fmt.Sprintf("For the same directed graph with vertices 0..%d and edges %s, what is the diameter (the largest finite shortest-path distance between distinct vertices)?", n-1, g.label()), strconv.Itoa(diam),
-			fmt.Sprintf("Take the maximum of the finite shortest-path distances. The diameter is %d.", diam), f)
+		return w3G(kp, fmt.Sprintf("Para o mesmo grafo direcionado com vértices 0..%d e arestas %s, qual é o diâmetro (a maior distância finita de caminho mais curto entre vértices distintos)?", n-1, g.label()), strconv.Itoa(diam),
+			fmt.Sprintf("Tome o máximo das distâncias finitas de caminho mais curto. O diâmetro é %d.", diam), f)
 	default:
 		count := 0
 		for i := 0; i < n; i++ {
@@ -399,8 +399,8 @@ func w3FloydWarshall(kp int) generator.Problem {
 				}
 			}
 		}
-		return w3G(kp, fmt.Sprintf("For the same directed graph with vertices 0..%d and edges %s, how many ordered pairs of distinct vertices have a finite shortest path?", n-1, g.label()), strconv.Itoa(count),
-			fmt.Sprintf("Count the finite off-diagonal entries of the Floyd-Warshall matrix. There are %d.", count), f)
+		return w3G(kp, fmt.Sprintf("Para o mesmo grafo direcionado com vértices 0..%d e arestas %s, quantos pares ordenados de vértices distintos têm um caminho mais curto finito?", n-1, g.label()), strconv.Itoa(count),
+			fmt.Sprintf("Conte as entradas finitas fora da diagonal da matriz de Floyd-Warshall. Há %d.", count), f)
 	}
 }
 
@@ -422,7 +422,7 @@ func w3UnionFind(kp int) generator.Problem {
 	var ops []string
 	for k := 0; k < 4; k++ {
 		a, b := w3GR(0, n-1), w3GR(0, n-1)
-		ops = append(ops, fmt.Sprintf("union(%d,%d)", a, b))
+		ops = append(ops, fmt.Sprintf("união(%d,%d)", a, b))
 		ra, rb := find(a), find(b)
 		if ra != rb {
 			if size[ra] < size[rb] {
@@ -449,14 +449,14 @@ func w3UnionFind(kp int) generator.Problem {
 	w3GI(f, "size", size[root])
 	switch kp {
 	case 1:
-		return w3G(kp, fmt.Sprintf("A disjoint-set structure starts with %d singleton sets. Apply %s. How many components remain? (enter a number)", n, strings.Join(ops, ", ")), strconv.Itoa(comps),
-			fmt.Sprintf("Each successful union reduces the component count by one. After the operations, %d components remain.", comps), f)
+		return w3G(kp, fmt.Sprintf("Uma estrutura de conjuntos disjuntos começa com %d conjuntos unitários. Aplique %s. Quantos componentes restam? (digite um número)", n, strings.Join(ops, ", ")), strconv.Itoa(comps),
+			fmt.Sprintf("Cada união bem-sucedida reduz a contagem de componentes em um. Após as operações, restam %d componentes.", comps), f)
 	case 2:
-		return w3G(kp, fmt.Sprintf("After the unions %s on vertices 0..%d, what is the representative (root) of vertex %d?", strings.Join(ops, ", "), n-1, target), strconv.Itoa(root),
-			fmt.Sprintf("Follow parent pointers from %d until a self-parent is reached. The root is %d.", target, root), f)
+		return w3G(kp, fmt.Sprintf("Após as uniões %s nos vértices 0..%d, qual é o representante (raiz) do vértice %d?", strings.Join(ops, ", "), n-1, target), strconv.Itoa(root),
+			fmt.Sprintf("Siga os ponteiros de pai a partir de %d até alcançar um pai de si mesmo. A raiz é %d.", target, root), f)
 	default:
-		return w3G(kp, fmt.Sprintf("After the unions %s on vertices 0..%d, what is the size of the component containing vertex %d?", strings.Join(ops, ", "), n-1, target), strconv.Itoa(size[root]),
-			fmt.Sprintf("The component rooted at %d contains %d vertices.", root, size[root]), f)
+		return w3G(kp, fmt.Sprintf("Após as uniões %s nos vértices 0..%d, qual é o tamanho do componente que contém o vértice %d?", strings.Join(ops, ", "), n-1, target), strconv.Itoa(size[root]),
+			fmt.Sprintf("O componente com raiz em %d contém %d vértices.", root, size[root]), f)
 	}
 }
 
@@ -496,16 +496,16 @@ func w3Assignment(kp int) generator.Problem {
 	}
 	w3GI(f, "minimum", best)
 	for i := 0; i < 3; i++ {
-		w3GI(f, fmt.Sprintf("assign_%d", i+1), bestPerm[i]+1)
+		w3GI(f, fmt.Sprintf("atribuir_%d", i+1), bestPerm[i]+1)
 	}
 	f["matrix"] = fmt.Sprintf("[[%d,%d,%d],[%d,%d,%d],[%d,%d,%d]]", cost[0][0], cost[0][1], cost[0][2], cost[1][0], cost[1][1], cost[1][2], cost[2][0], cost[2][1], cost[2][2])
 	switch kp {
 	case 1:
-		return w3G(kp, fmt.Sprintf("For the 3x3 assignment cost matrix %s, what is the minimum total cost of a perfect matching? (enter a number)", f["matrix"]), strconv.Itoa(best),
-			fmt.Sprintf("Check all six permutations of the three columns. The minimum total cost is %d.", best), f)
+		return w3G(kp, fmt.Sprintf("Para a matriz de custo de atribuição 3x3 %s, qual é o custo total mínimo de um emparelhamento perfeito? (digite um número)", f["matrix"]), strconv.Itoa(best),
+			fmt.Sprintf("Verifique todas as seis permutações das três colunas. O custo total mínimo é %d.", best), f)
 	case 2:
-		return w3G(kp, fmt.Sprintf("For the assignment matrix %s, in an optimal matching, which column is assigned to row 1? (enter 1, 2 or 3)", f["matrix"]), strconv.Itoa(bestPerm[0]+1),
-			fmt.Sprintf("An optimal assignment gives row 1 column %d.", bestPerm[0]+1), f)
+		return w3G(kp, fmt.Sprintf("Para a matriz de atribuição %s, em um emparelhamento ótimo, qual coluna é atribuída à linha 1? (digite 1, 2 ou 3)", f["matrix"]), strconv.Itoa(bestPerm[0]+1),
+			fmt.Sprintf("Uma atribuição ótima dá à linha 1 a coluna %d.", bestPerm[0]+1), f)
 	default:
 		p := perms[rand.Intn(len(perms))]
 		total := cost[0][p[0]] + cost[1][p[1]] + cost[2][p[2]]
@@ -514,8 +514,8 @@ func w3Assignment(kp int) generator.Problem {
 			ok = 1
 		}
 		f["candidate"] = fmt.Sprintf("%d,%d,%d", p[0]+1, p[1]+1, p[2]+1)
-		return w3G(kp, fmt.Sprintf("For the assignment matrix %s, is the assignment (row1,row2,row3) = (%d,%d,%d) optimal? Enter 1 for yes and 0 for no.", f["matrix"], p[0]+1, p[1]+1, p[2]+1), strconv.Itoa(ok),
-			fmt.Sprintf("Its cost is %d, while the optimum is %d, so the answer is %d.", total, best, ok), f)
+		return w3G(kp, fmt.Sprintf("Para a matriz de atribuição %s, a atribuição (linha1,linha2,linha3) = (%d,%d,%d) é ótima? Digite 1 para sim e 0 para não.", f["matrix"], p[0]+1, p[1]+1, p[2]+1), strconv.Itoa(ok),
+			fmt.Sprintf("Seu custo é %d, enquanto o ótimo é %d, então a resposta é %d.", total, best, ok), f)
 	}
 }
 
@@ -561,16 +561,16 @@ func w3StableMatching(kp int) generator.Problem {
 		next[m]++
 		proposals++
 		if matchW[w] == -1 {
-			trace = append(trace, fmt.Sprintf("man %d proposes to woman %d and is accepted", m+1, w+1))
+			trace = append(trace, fmt.Sprintf("homem %d propõe à mulher %d e é aceito", m+1, w+1))
 			matchM[m], matchW[w] = w, m
 		} else if rankW[w][m] < rankW[w][matchW[w]] {
 			old := matchW[w]
-			trace = append(trace, fmt.Sprintf("man %d proposes to woman %d and replaces man %d", m+1, w+1, old+1))
+			trace = append(trace, fmt.Sprintf("homem %d propõe à mulher %d e substitui o homem %d", m+1, w+1, old+1))
 			matchM[old] = -1
 			queue = append(queue, old)
 			matchM[m], matchW[w] = w, m
 		} else {
-			trace = append(trace, fmt.Sprintf("man %d proposes to woman %d and is rejected", m+1, w+1))
+			trace = append(trace, fmt.Sprintf("homem %d propõe à mulher %d e é rejeitado", m+1, w+1))
 			queue = append(queue, m)
 		}
 	}
@@ -580,17 +580,17 @@ func w3StableMatching(kp int) generator.Problem {
 	f["women"] = fmt.Sprintf("%v", women)
 	w3GI(f, "proposals", proposals)
 	for i := 0; i < n; i++ {
-		w3GI(f, fmt.Sprintf("partner_%d", i+1), matchM[i]+1)
+		w3GI(f, fmt.Sprintf("parceiro_%d", i+1), matchM[i]+1)
 	}
 	switch kp {
 	case 1:
 		i := w3GR(0, n-1)
 		w3GI(f, "asked_man", i+1)
-		return w3G(kp, fmt.Sprintf("Run man-proposing Gale-Shapley with %d men and %d women. The men's preferences are %v and the women's are %v (columns list men in preference order). Who is the partner of man %d? (enter 1..%d)", n, n, men, women, i+1, n), strconv.Itoa(matchM[i]+1),
-			fmt.Sprintf("Trace the proposals. Man %d ends with woman %d.", i+1, matchM[i]+1), f)
+		return w3G(kp, fmt.Sprintf("Execute Gale-Shapley com proposta dos homens com %d homens e %d mulheres. As preferências dos homens são %v e as das mulheres são %v (as colunas listam os homens em ordem de preferência). Quem é a parceira do homem %d? (digite 1..%d)", n, n, men, women, i+1, n), strconv.Itoa(matchM[i]+1),
+			fmt.Sprintf("Trace as propostas. O homem %d termina com a mulher %d.", i+1, matchM[i]+1), f)
 	case 2:
-		return w3G(kp, fmt.Sprintf("For the stable-matching instance with %d men and %d women, men's preferences %v and women's preferences %v, how many proposals are made before the algorithm stops, counting every proposal including rejected ones?", n, n, men, women), strconv.Itoa(proposals),
-			fmt.Sprintf("Count every proposal, including rejected ones. %s. The algorithm makes %d proposals.", strings.Join(trace, "; "), proposals), f)
+		return w3G(kp, fmt.Sprintf("Para a instância de emparelhamento estável com %d homens e %d mulheres, preferências dos homens %v e preferências das mulheres %v, quantas propostas são feitas antes de o algoritmo parar, contando toda proposta, incluindo as rejeitadas?", n, n, men, women), strconv.Itoa(proposals),
+			fmt.Sprintf("Conte toda proposta, incluindo as rejeitadas. %s. O algoritmo faz %d propostas.", strings.Join(trace, "; "), proposals), f)
 	default:
 		i, j := w3GR(0, n-1), w3GR(0, n-1)
 		w3GI(f, "asked_man", i+1)
@@ -599,8 +599,8 @@ func w3StableMatching(kp int) generator.Problem {
 		if matchM[i] == j {
 			ok = 1
 		}
-		return w3G(kp, fmt.Sprintf("For the stable matching with men's preferences %v and women's preferences %v, is man %d matched with woman %d? Enter 1 for yes and 0 for no.", men, women, i+1, j+1), strconv.Itoa(ok),
-			fmt.Sprintf("The stable matching gives man %d partner %d, so the answer is %d.", i+1, matchM[i]+1, ok), f)
+		return w3G(kp, fmt.Sprintf("Para o emparelhamento estável com preferências dos homens %v e preferências das mulheres %v, o homem %d está emparelhado com a mulher %d? Digite 1 para sim e 0 para não.", men, women, i+1, j+1), strconv.Itoa(ok),
+			fmt.Sprintf("O emparelhamento estável dá ao homem %d a parceira %d, então a resposta é %d.", i+1, matchM[i]+1, ok), f)
 	}
 }
 
@@ -654,8 +654,8 @@ func w3Clique(kp int) generator.Problem {
 	w3GI(f, "max_cliques", count)
 	switch kp {
 	case 1:
-		return w3G(kp, fmt.Sprintf("For the graph with vertices 0..%d and edges %s, what is the clique number? (enter a number)", n-1, g.label()), strconv.Itoa(best),
-			fmt.Sprintf("The largest set of pairwise adjacent vertices has size %d.", best), f)
+		return w3G(kp, fmt.Sprintf("Para o grafo com vértices 0..%d e arestas %s, qual é o número de clique? (digite um número)", n-1, g.label()), strconv.Itoa(best),
+			fmt.Sprintf("O maior conjunto de vértices dois a dois adjacentes tem tamanho %d.", best), f)
 	case 2:
 		size := w3GR(2, 4)
 		sub := rand.Perm(n)[:size]
@@ -664,11 +664,11 @@ func w3Clique(kp int) generator.Problem {
 			ok = 1
 		}
 		f["subset"] = fmt.Sprintf("%v", sub)
-		return w3G(kp, fmt.Sprintf("For the graph with edges %s, is the vertex set %v a clique? Enter 1 for yes and 0 for no.", g.label(), sub), strconv.Itoa(ok),
-			fmt.Sprintf("Check every pair in the set. The answer is %d.", ok), f)
+		return w3G(kp, fmt.Sprintf("Para o grafo com arestas %s, o conjunto de vértices %v é uma clique? Digite 1 para sim e 0 para não.", g.label(), sub), strconv.Itoa(ok),
+			fmt.Sprintf("Verifique cada par no conjunto. A resposta é %d.", ok), f)
 	default:
-		return w3G(kp, fmt.Sprintf("For the graph with vertices 0..%d and edges %s, how many maximum cliques are there?", n-1, g.label()), strconv.Itoa(count),
-			fmt.Sprintf("Enumerate all cliques and count those of size %d. There are %d.", best, count), f)
+		return w3G(kp, fmt.Sprintf("Para o grafo com vértices 0..%d e arestas %s, quantas cliques máximas existem?", n-1, g.label()), strconv.Itoa(count),
+			fmt.Sprintf("Enumere todas as cliques e conte as de tamanho %d. Existem %d.", best, count), f)
 	}
 }
 
@@ -722,8 +722,8 @@ func w3DominatingSet(kp int) generator.Problem {
 	w3GI(f, "domination_number", best)
 	switch kp {
 	case 1:
-		return w3G(kp, fmt.Sprintf("For the graph with vertices 0..%d and edges %s, what is the domination number? (enter a number)", n-1, g.label()), strconv.Itoa(best),
-			fmt.Sprintf("Find the smallest set whose closed neighbourhood is all vertices. Its size is %d.", best), f)
+		return w3G(kp, fmt.Sprintf("Para o grafo com vértices 0..%d e arestas %s, qual é o número de dominação? (digite um número)", n-1, g.label()), strconv.Itoa(best),
+			fmt.Sprintf("Encontre o menor conjunto cuja vizinhança fechada é todos os vértices. Seu tamanho é %d.", best), f)
 	case 2:
 		size := w3GR(1, 3)
 		sub := rand.Perm(n)[:size]
@@ -732,8 +732,8 @@ func w3DominatingSet(kp int) generator.Problem {
 			ok = 1
 		}
 		f["subset"] = fmt.Sprintf("%v", sub)
-		return w3G(kp, fmt.Sprintf("For the graph with edges %s, does the set %v dominate the graph? Enter 1 for yes and 0 for no.", g.label(), sub), strconv.Itoa(ok),
-			fmt.Sprintf("Take the union of the closed neighbourhoods of the set. The answer is %d.", ok), f)
+		return w3G(kp, fmt.Sprintf("Para o grafo com arestas %s, o conjunto %v domina o grafo? Digite 1 para sim e 0 para não.", g.label(), sub), strconv.Itoa(ok),
+			fmt.Sprintf("Tome a união das vizinhanças fechadas do conjunto. A resposta é %d.", ok), f)
 	default:
 		v := w3GR(0, n-1)
 		minWith := n + 1
@@ -752,7 +752,7 @@ func w3DominatingSet(kp int) generator.Problem {
 			}
 		}
 		f["vertex"] = strconv.Itoa(v)
-		return w3G(kp, fmt.Sprintf("For the graph with edges %s, what is the smallest size of a dominating set that contains vertex %d?", g.label(), v), strconv.Itoa(minWith),
-			fmt.Sprintf("Restrict the search to sets containing %d. The smallest has size %d.", v, minWith), f)
+		return w3G(kp, fmt.Sprintf("Para o grafo com arestas %s, qual é o menor tamanho de um conjunto dominante que contém o vértice %d?", g.label(), v), strconv.Itoa(minWith),
+			fmt.Sprintf("Restrinja a busca a conjuntos que contêm %d. O menor tem tamanho %d.", v, minWith), f)
 	}
 }

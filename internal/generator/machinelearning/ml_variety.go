@@ -33,40 +33,40 @@ func (g *confusionMatrixGen) Generate(ctx generator.GeneratorContext) generator.
 	}
 	asks := []ask{
 		{
-			question: "How many cases are there in total?",
+			question: "Quantos casos existem no total?",
 			key:      "total",
 			answer:   tp + fp + fn + tn,
-			reason:   fmt.Sprintf("Every case is one of the four cells: %d + %d + %d + %d = %d.", tp, fp, fn, tn, tp+fp+fn+tn),
+			reason:   fmt.Sprintf("Cada caso é uma das quatro células: %d + %d + %d + %d = %d.", tp, fp, fn, tn, tp+fp+fn+tn),
 		},
 		{
-			question: "How many actual positives are there?",
+			question: "Quantos positivos reais existem?",
 			key:      "actual_pos",
 			answer:   tp + fn,
-			reason:   fmt.Sprintf("Actual positives are the true positives plus the false negatives: %d + %d = %d.", tp, fn, tp+fn),
+			reason:   fmt.Sprintf("Os positivos reais são os verdadeiros positivos mais os falsos negativos: %d + %d = %d.", tp, fn, tp+fn),
 		},
 		{
-			question: "How many cases did the classifier predict positive?",
+			question: "Quantos casos o classificador previu como positivos?",
 			key:      "predicted_pos",
 			answer:   tp + fp,
-			reason:   fmt.Sprintf("Predicted positives are the true positives plus the false positives: %d + %d = %d.", tp, fp, tp+fp),
+			reason:   fmt.Sprintf("As previsões positivas são os verdadeiros positivos mais os falsos positivos: %d + %d = %d.", tp, fp, tp+fp),
 		},
 		{
-			question: "How many predictions were correct?",
+			question: "Quantas previsões estavam corretas?",
 			key:      "correct",
 			answer:   tp + tn,
-			reason:   fmt.Sprintf("Correct predictions are the true positives plus the true negatives: %d + %d = %d.", tp, tn, tp+tn),
+			reason:   fmt.Sprintf("As previsões corretas são os verdadeiros positivos mais os verdadeiros negativos: %d + %d = %d.", tp, tn, tp+tn),
 		},
 		{
-			question: "How many actual negatives are there?",
+			question: "Quantos negativos reais existem?",
 			key:      "actual_neg",
 			answer:   fp + tn,
-			reason:   fmt.Sprintf("Actual negatives are the false positives plus the true negatives: %d + %d = %d.", fp, tn, fp+tn),
+			reason:   fmt.Sprintf("Os negativos reais são os falsos positivos mais os verdadeiros negativos: %d + %d = %d.", fp, tn, fp+tn),
 		},
 	}
 	a := asks[rand.Intn(len(asks))]
 	return generator.Problem{
 		Question: fmt.Sprintf(
-			"A classifier gives TP = %d, FP = %d, FN = %d and TN = %d. %s (enter a number)",
+			"Um classificador apresenta VP = %d, FP = %d, FN = %d e VN = %d. %s (digite um número)",
 			tp, fp, fn, tn, a.question),
 		Answer:      strconv.Itoa(a.answer),
 		Explanation: a.reason,
@@ -86,7 +86,7 @@ func (g *scalingGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	x := mean + z*sd
 	return generator.Problem{
 		Question: fmt.Sprintf(
-			"A feature value is %d, the training mean is %d and the training standard deviation is %d. What is the standardized value (x - mean) / sd? (enter a number)",
+			"Um valor de atributo é %d, a média de treino é %d e o desvio padrão de treino é %d. Qual é o valor padronizado (x - média) / dp? (digite um número)",
 			x, mean, sd),
 		Answer:      strconv.Itoa(z),
 		Explanation: fmt.Sprintf("(%d - %d)/%d = %d/%d = %d.", x, mean, sd, x-mean, sd, z),

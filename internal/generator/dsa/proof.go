@@ -80,14 +80,14 @@ func counterexampleProblem(prompt string, candidates []string, verdicts []proof.
 func lowerBoundProofProblem() generator.Problem {
 	if rand.Intn(2) == 0 {
 		return assumptionProblem(
-			"Select the assumptions needed for the Omega(n log n) worst-case lower bound on comparison sorting.",
+			"Selecione as hipóteses necessárias para o limite inferior de pior caso Omega(n log n) na ordenação por comparação.",
 			[]string{
-				"The algorithm learns the key order only through pairwise comparisons.",
-				"The n keys are distinct.",
-				"The algorithm is deterministic.",
-				"The algorithm sorts in place.",
-				"The algorithm is stable.",
-				"Every comparison takes constant time.",
+				"O algoritmo aprende a ordem das chaves apenas por meio de comparações aos pares.",
+				"As n chaves são distintas.",
+				"O algoritmo é determinístico.",
+				"O algoritmo ordena no local.",
+				"O algoritmo é estável.",
+				"Toda comparação leva tempo constante.",
 			},
 			[]proof.AssumptionRole{
 				proof.RoleNecessary,
@@ -97,17 +97,17 @@ func lowerBoundProofProblem() generator.Problem {
 				proof.RoleIrrelevant,
 				proof.RoleSufficient,
 			},
-			"The decision-tree argument needs the comparison model and distinct keys, so those two are necessary. Determinism, in-place operation and stability do not change the leaf count. Constant-time comparisons are stronger than the count needs, which makes them sufficient but unnecessary.")
+			"O argumento da árvore de decisão precisa do modelo de comparação e de chaves distintas, então essas duas são necessárias. Determinismo, operação no local e estabilidade não alteram a contagem de folhas. Comparações em tempo constante são mais fortes do que a contagem exige, o que as torna suficientes, mas não necessárias.")
 	}
 	return assumptionProblem(
-		"Select the assumptions needed for the statement that a comparison decision tree with n! inputs has height at least ceil(log2(n!)).",
+		"Selecione as hipóteses necessárias para a afirmação de que uma árvore de decisão por comparação com n! entradas tem altura pelo menos ceil(log2(n!)).",
 		[]string{
-			"Each comparison has exactly two outcomes.",
-			"Each input permutation must reach a distinct leaf.",
-			"The decision tree is balanced.",
-			"Every leaf has the same depth.",
-			"The algorithm is stable.",
-			"The keys are distinct integers.",
+			"Cada comparação tem exatamente dois resultados.",
+			"Cada permutação de entrada deve chegar a uma folha distinta.",
+			"A árvore de decisão é balanceada.",
+			"Toda folha tem a mesma profundidade.",
+			"O algoritmo é estável.",
+			"As chaves são inteiros distintos.",
 		},
 		[]proof.AssumptionRole{
 			proof.RoleNecessary,
@@ -117,21 +117,21 @@ func lowerBoundProofProblem() generator.Problem {
 			proof.RoleIrrelevant,
 			proof.RoleSufficient,
 		},
-		"A binary comparison has two outcomes and distinct permutations cannot share a leaf, so those two assumptions are necessary. Balance, equal leaf depth and stability are irrelevant to the counting argument. Distinct integers are stronger than distinct keys, so they are sufficient but unnecessary.")
+		"Uma comparação binária tem dois resultados e permutações distintas não podem compartilhar uma folha, então essas duas hipóteses são necessárias. Balanceamento, profundidade igual das folhas e estabilidade são irrelevantes para o argumento de contagem. Inteiros distintos são mais fortes do que chaves distintas, então são suficientes, mas não necessárias.")
 }
 
 func dijkstraProofProblem() generator.Problem {
 	if rand.Intn(2) == 0 {
 		return assumptionProblem(
-			"Select the assumptions needed for Dijkstra's algorithm to return correct shortest distances from a single source.",
+			"Selecione as hipóteses necessárias para o algoritmo de Dijkstra retornar as distâncias mais curtas corretas a partir de uma única fonte.",
 			[]string{
-				"Every edge weight is nonnegative.",
-				"Every vertex is reachable from the source.",
-				"The graph is connected.",
-				"All edge weights are positive integers.",
-				"The graph is undirected.",
-				"All edge weights are distinct.",
-				"The source has at least one outgoing edge.",
+				"Todo peso de aresta é não negativo.",
+				"Todo vértice é alcançável a partir da fonte.",
+				"O grafo é conexo.",
+				"Todos os pesos das arestas são inteiros positivos.",
+				"O grafo é não direcionado.",
+				"Todos os pesos das arestas são distintos.",
+				"A fonte tem pelo menos uma aresta de saída.",
 			},
 			[]proof.AssumptionRole{
 				proof.RoleNecessary,
@@ -142,15 +142,15 @@ func dijkstraProofProblem() generator.Problem {
 				proof.RoleIrrelevant,
 				proof.RoleIrrelevant,
 			},
-			"Nonnegative weights are the hypothesis that makes a settled distance final, so that assumption is necessary. Connectivity and reachability are not needed because unreachable vertices keep distance infinity. Positive integers are stronger than nonnegative weights, so they are sufficient but unnecessary. Undirectedness, distinct weights and an outgoing source edge are irrelevant.")
+			"Pesos não negativos são a hipótese que torna uma distância fixada definitiva, então essa hipótese é necessária. Conectividade e alcançabilidade não são necessárias porque vértices inalcançáveis mantêm distância infinita. Inteiros positivos são mais fortes do que pesos não negativos, então são suficientes, mas não necessários. Não direcionamento, pesos distintos e uma aresta de saída da fonte são irrelevantes.")
 	}
 	return counterexampleProblem(
-		"A claim says that Dijkstra returns correct shortest distances on every directed graph with a single source, even when some edge weights are negative. Which candidate is a counterexample to that claim?",
+		"Uma afirmação diz que Dijkstra retorna as distâncias mais curtas corretas em todo grafo direcionado com uma única fonte, mesmo quando alguns pesos de arestas são negativos. Qual candidato é um contraexemplo para essa afirmação?",
 		[]string{
-			"Source s. Edges s->a weight 1, a->b weight -2, s->b weight 0.",
-			"Source s. Edges s->a weight 2, a->b weight 3.",
-			"Source s. Edges s->a weight 1 and b->c weight -2, with b and c unreachable from s.",
-			"Source s. Edges s->a weight -1, a->b weight 2.",
+			"Fonte s. Arestas s->a peso 1, a->b peso -2, s->b peso 0.",
+			"Fonte s. Arestas s->a peso 2, a->b peso 3.",
+			"Fonte s. Arestas s->a peso 1 e b->c peso -2, com b e c inalcançáveis a partir de s.",
+			"Fonte s. Arestas s->a peso -1, a->b peso 2.",
 		},
 		[]proof.CandidateVerdict{
 			{ID: "c1", HypothesesHold: true, ConclusionHolds: false},
@@ -158,5 +158,5 @@ func dijkstraProofProblem() generator.Problem {
 			{ID: "c3", HypothesesHold: true, ConclusionHolds: true},
 			{ID: "c4", HypothesesHold: true, ConclusionHolds: true},
 		},
-		"The first graph is a counterexample. Dijkstra settles b with distance 0 before it settles a with distance 1, then the edge a->b would improve b to -1 after b is already settled, so the returned distance is wrong. The second graph has no negative edge. In the third graph the negative edge is unreachable, so reachable distances are correct. In the fourth graph the negative edge leaves the source and Dijkstra still relaxes it before a is settled.")
+		"O primeiro grafo é um contraexemplo. Dijkstra fixa b com distância 0 antes de fixar a com distância 1, então a aresta a->b melhoraria b para -1 depois que b já está fixado, de modo que a distância retornada está errada. O segundo grafo não tem aresta negativa. No terceiro grafo a aresta negativa é inalcançável, então as distâncias alcançáveis estão corretas. No quarto grafo a aresta negativa sai da fonte e Dijkstra ainda a relaxa antes que a seja fixado.")
 }

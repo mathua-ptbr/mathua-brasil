@@ -79,7 +79,7 @@ func (g *dsaGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	case "mst":
 		return mstProblem(kp)
 	default:
-		return generator.Problem{Question: "Unknown DSA generator", Answer: "0", Explanation: "No family was selected."}
+		return generator.Problem{Question: "Gerador de DSA desconhecido", Answer: "0", Explanation: "Nenhuma família foi selecionada."}
 	}
 }
 

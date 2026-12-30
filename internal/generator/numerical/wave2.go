@@ -35,15 +35,15 @@ func (g *aitkenGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	switch kp {
 	case 1:
 		answer = a
-		question = fmt.Sprintf("Three iterates are \\(x_0 = %d\\), \\(x_1 = %d\\) and \\(x_2 = %d\\). What limit does Aitken's Δ² method estimate? (enter a number)", x0, x1, x2)
-		explanation = fmt.Sprintf("The errors shrink by a factor of 1/2, so Aitken acceleration removes the geometric tail and gives \\(x_0 - (Δx_0)^2/Δ^2x_0 = %d\\).", a)
+		question = fmt.Sprintf("Três iterados são \\(x_0 = %d\\), \\(x_1 = %d\\) e \\(x_2 = %d\\). Qual limite o método Δ² de Aitken estima? (digite um número)", x0, x1, x2)
+		explanation = fmt.Sprintf("Os erros diminuem por um fator de 1/2, então a aceleração de Aitken remove a cauda geométrica e dá \\(x_0 - (Δx_0)^2/Δ^2x_0 = %d\\).", a)
 	case 2:
 		answer = b
-		question = fmt.Sprintf("Three iterates are \\(x_0 = %d\\), \\(x_1 = %d\\) and \\(x_2 = %d\\). Aitken's method estimates the limit %d. By how much does it correct \\(x_0\\)? (enter a number)", x0, x1, x2, a)
-		explanation = fmt.Sprintf("The estimate is %d, so the correction from \\(x_0 = %d\\) is %d.", a, x0, b)
+		question = fmt.Sprintf("Três iterados são \\(x_0 = %d\\), \\(x_1 = %d\\) e \\(x_2 = %d\\). O método de Aitken estima o limite %d. De quanto ele corrige \\(x_0\\)? (digite um número)", x0, x1, x2, a)
+		explanation = fmt.Sprintf("A estimativa é %d, então a correção a partir de \\(x_0 = %d\\) é %d.", a, x0, b)
 	default:
 		answer = b / 4
-		question = fmt.Sprintf("For the iterates \\(x_0 = %d\\), \\(x_1 = %d\\) and \\(x_2 = %d\\), what is \\(Δ^2x_0 = x_2 - 2x_1 + x_0\\)? (enter a number)", x0, x1, x2)
+		question = fmt.Sprintf("Para os iterados \\(x_0 = %d\\), \\(x_1 = %d\\) e \\(x_2 = %d\\), qual é \\(Δ^2x_0 = x_2 - 2x_1 + x_0\\)? (digite um número)", x0, x1, x2)
 		explanation = fmt.Sprintf("\\(Δ^2x_0 = %d - 2(%d) + %d = %d\\).", x2, x1, x0, b/4)
 	}
 
@@ -81,16 +81,16 @@ func (g *mullerGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	switch kp {
 	case 1:
 		answer = aa
-		question = fmt.Sprintf("Muller's method fits a quadratic through \\((-1, %d)\\), \\((0, %d)\\) and \\((1, %d)\\). What is its leading coefficient? (enter a number)", y0, y1, y2)
-		explanation = fmt.Sprintf("Write the quadratic as \\(ax^2 + bx + c\\). From the three values, \\(a = (%d + %d - 2·%d)/2 = %d\\).", y0, y2, y1, aa)
+		question = fmt.Sprintf("O método de Muller ajusta uma quadrática passando por \\((-1, %d)\\), \\((0, %d)\\) e \\((1, %d)\\). Qual é seu coeficiente líder? (digite um número)", y0, y1, y2)
+		explanation = fmt.Sprintf("Escreva a quadrática como \\(ax^2 + bx + c\\). A partir dos três valores, \\(a = (%d + %d - 2·%d)/2 = %d\\).", y0, y2, y1, aa)
 	case 2:
 		answer = 4*aa + 2*bb + cc
-		question = fmt.Sprintf("Muller's method fits a quadratic through \\((-1, %d)\\), \\((0, %d)\\) and \\((1, %d)\\). What is the value of that quadratic at x = 2? (enter a number)", y0, y1, y2)
-		explanation = fmt.Sprintf("The quadratic is \\(%dx^2%s + %d\\). At \\(x = 2\\) it equals %d.", aa, signedXTerm(bb), cc, answer)
+		question = fmt.Sprintf("O método de Muller ajusta uma quadrática passando por \\((-1, %d)\\), \\((0, %d)\\) e \\((1, %d)\\). Qual é o valor dessa quadrática em x = 2? (digite um número)", y0, y1, y2)
+		explanation = fmt.Sprintf("A quadrática é \\(%dx^2%s + %d\\). Em \\(x = 2\\) ela vale %d.", aa, signedXTerm(bb), cc, answer)
 	default:
 		answer = bb*bb - 4*aa*cc
-		question = fmt.Sprintf("Muller's method fits a quadratic through \\((-1, %d)\\), \\((0, %d)\\) and \\((1, %d)\\). What is its discriminant? (enter a number)", y0, y1, y2)
-		explanation = fmt.Sprintf("The quadratic is \\(%dx^2%s + %d\\), so the discriminant is \\(%d^2 - 4(%d)(%d) = %d\\).", aa, signedXTerm(bb), cc, bb, aa, cc, answer)
+		question = fmt.Sprintf("O método de Muller ajusta uma quadrática passando por \\((-1, %d)\\), \\((0, %d)\\) e \\((1, %d)\\). Qual é seu discriminante? (digite um número)", y0, y1, y2)
+		explanation = fmt.Sprintf("A quadrática é \\(%dx^2%s + %d\\), então o discriminante é \\(%d^2 - 4(%d)(%d) = %d\\).", aa, signedXTerm(bb), cc, bb, aa, cc, answer)
 	}
 
 	return generator.Problem{
@@ -122,16 +122,16 @@ func (g *barycentricGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	switch kp {
 	case 1:
 		answer = factorial(k) * factorial(n-k)
-		question = fmt.Sprintf("Interpolation uses the equally spaced nodes \\(x_i = i\\) for i = 0, 1, ..., %d. What is the absolute value of the denominator in the barycentric weight for node %d? (enter a number)", n, k)
-		explanation = fmt.Sprintf("The weight is \\(1/∏_{j≠%d}(x_%d - x_j)\\). For equally spaced nodes its absolute denominator is \\(%d!·%d! = %d\\).", k, k, k, n-k, answer)
+		question = fmt.Sprintf("A interpolação usa os nós igualmente espaçados \\(x_i = i\\) para i = 0, 1, ..., %d. Qual é o valor absoluto do denominador no peso baricêntrico para o nó %d? (digite um número)", n, k)
+		explanation = fmt.Sprintf("O peso é \\(1/∏_{j≠%d}(x_%d - x_j)\\). Para nós igualmente espaçados, seu denominador absoluto é \\(%d!·%d! = %d\\).", k, k, k, n-k, answer)
 	case 2:
 		answer = ys[k]
-		question = fmt.Sprintf("Barycentric interpolation uses nodes 0, 1, ..., %d with values %s. What value does the interpolant take at node %d? (enter a number)", n, intList(ys), k)
-		explanation = fmt.Sprintf("An interpolant passes through every data point, so at \\(x_%d = %d\\) its value is exactly %d.", k, k, ys[k])
+		question = fmt.Sprintf("A interpolação baricêntrica usa os nós 0, 1, ..., %d com valores %s. Que valor o interpolante assume no nó %d? (digite um número)", n, intList(ys), k)
+		explanation = fmt.Sprintf("Um interpolante passa por todos os pontos de dados, então em \\(x_%d = %d\\) seu valor é exatamente %d.", k, k, ys[k])
 	default:
 		answer = n + 1
-		question = fmt.Sprintf("How many interpolation nodes are needed to determine a polynomial of degree %d uniquely? (enter a number)", n)
-		explanation = fmt.Sprintf("A polynomial of degree %d has %d coefficients, so it needs %d nodes.", n, n+1, n+1)
+		question = fmt.Sprintf("Quantos nós de interpolação são necessários para determinar unicamente um polinômio de grau %d? (digite um número)", n)
+		explanation = fmt.Sprintf("Um polinômio de grau %d tem %d coeficientes, então precisa de %d nós.", n, n+1, n+1)
 	}
 
 	return generator.Problem{
@@ -177,16 +177,16 @@ func (g *rungeGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	switch kp {
 	case 1:
 		answer = n + 1
-		question = fmt.Sprintf("Runge's example uses %d equally spaced subintervals on [-1, 1]. How many interpolation nodes are there? (enter a number)", n)
-		explanation = fmt.Sprintf("Each subinterval contributes one new node after the first, so %d subintervals give %d nodes.", n, n+1)
+		question = fmt.Sprintf("O exemplo de Runge usa %d subintervalos igualmente espaçados em [-1, 1]. Quantos nós de interpolação existem? (digite um número)", n)
+		explanation = fmt.Sprintf("Cada subintervalo contribui com um novo nó após o primeiro, então %d subintervalos fornecem %d nós.", n, n+1)
 	case 2:
 		answer = n - 1
-		question = fmt.Sprintf("An interpolating polynomial uses %d equally spaced nodes on [-1, 1], including both endpoints. How many nodes lie strictly inside the interval? (enter a number)", n+1)
-		explanation = fmt.Sprintf("The two endpoints are excluded, leaving \\(%d - 2 = %d\\) interior nodes.", n+1, n-1)
+		question = fmt.Sprintf("Um polinômio interpolador usa %d nós igualmente espaçados em [-1, 1], incluindo ambos os extremos. Quantos nós ficam estritamente dentro do intervalo? (digite um número)", n+1)
+		explanation = fmt.Sprintf("Os dois extremos são excluídos, restando \\(%d - 2 = %d\\) nós interiores.", n+1, n-1)
 	default:
 		answer = 1
-		question = fmt.Sprintf("For Runge's function on [-1, 1] with %d equally spaced nodes, the interpolation error oscillates most strongly near which location? Enter 1 for the endpoints and 0 for the center.", n+1)
-		explanation = "Equally spaced nodes cluster near the center and leave the endpoints poorly resolved, so the largest oscillations appear near the endpoints."
+		question = fmt.Sprintf("Para a função de Runge em [-1, 1] com %d nós igualmente espaçados, o erro de interpolação oscila mais fortemente perto de qual local? Digite 1 para os extremos e 0 para o centro.", n+1)
+		explanation = "Nós igualmente espaçados se agrupam perto do centro e deixam os extremos mal resolvidos, então as maiores oscilações aparecem perto dos extremos."
 	}
 
 	return generator.Problem{
@@ -218,16 +218,16 @@ func (g *piecewiseLinearGen) Generate(ctx generator.GeneratorContext) generator.
 	switch kp {
 	case 1:
 		answer = y0 + step*j/2
-		question = fmt.Sprintf("A piecewise linear interpolant passes through \\((%d, %d)\\) and \\((%d, %d)\\). What is its value at the midpoint x = %d? (enter a number)", x0, y0, x1, y1, x0+step/2)
-		explanation = fmt.Sprintf("The midpoint value is the average of the endpoint values: \\((%d + %d)/2 = %d\\).", y0, y1, answer)
+		question = fmt.Sprintf("Um interpolante linear por partes passa por \\((%d, %d)\\) e \\((%d, %d)\\). Qual é seu valor no ponto médio x = %d? (digite um número)", x0, y0, x1, y1, x0+step/2)
+		explanation = fmt.Sprintf("O valor no ponto médio é a média dos valores nos extremos: \\((%d + %d)/2 = %d\\).", y0, y1, answer)
 	case 2:
 		answer = j
-		question = fmt.Sprintf("A piecewise linear interpolant passes through \\((%d, %d)\\) and \\((%d, %d)\\). What is its slope on that interval? (enter a number)", x0, y0, x1, y1)
-		explanation = fmt.Sprintf("The slope is \\((%d - (%d))/(%d - %d) = %d\\).", y1, y0, x1, x0, j)
+		question = fmt.Sprintf("Um interpolante linear por partes passa por \\((%d, %d)\\) e \\((%d, %d)\\). Qual é sua inclinação nesse intervalo? (digite um número)", x0, y0, x1, y1)
+		explanation = fmt.Sprintf("A inclinação é \\((%d - (%d))/(%d - %d) = %d\\).", y1, y0, x1, x0, j)
 	default:
 		answer = x0
-		question = fmt.Sprintf("A piecewise linear interpolant has nodes at x = %d and x = %d. A query point x = %d lies between them. What is the left endpoint of its interval? (enter a number)", x0, x1, x0+1)
-		explanation = fmt.Sprintf("The point %d lies in \\([%d, %d]\\), so the left endpoint is %d.", x0+1, x0, x1, x0)
+		question = fmt.Sprintf("Um interpolante linear por partes tem nós em x = %d e x = %d. Um ponto de consulta x = %d fica entre eles. Qual é o extremo esquerdo de seu intervalo? (digite um número)", x0, x1, x0+1)
+		explanation = fmt.Sprintf("O ponto %d está em \\([%d, %d]\\), então o extremo esquerdo é %d.", x0+1, x0, x1, x0)
 	}
 
 	return generator.Problem{
@@ -259,18 +259,18 @@ func (g *booleGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	switch kp {
 	case 1:
 		answer = weighted
-		question = fmt.Sprintf("Boole's rule uses the weights 7, 32, 12, 32, 7. For the values \\(f_0 = %d\\), \\(f_1 = %d\\), \\(f_2 = %d\\), \\(f_3 = %d\\) and \\(f_4 = %d\\), what is the weighted sum? (enter a number)", f[0], f[1], f[2], f[3], f[4])
-		explanation = fmt.Sprintf("The weighted sum is 7(%d) + 32(%d) + 12(%d) + 32(%d) + 7(%d) = %d.", f[0], f[1], f[2], f[3], f[4], weighted)
+		question = fmt.Sprintf("A regra de Boole usa os pesos 7, 32, 12, 32, 7. Para os valores \\(f_0 = %d\\), \\(f_1 = %d\\), \\(f_2 = %d\\), \\(f_3 = %d\\) e \\(f_4 = %d\\), qual é a soma ponderada? (digite um número)", f[0], f[1], f[2], f[3], f[4])
+		explanation = fmt.Sprintf("A soma ponderada é 7(%d) + 32(%d) + 12(%d) + 32(%d) + 7(%d) = %d.", f[0], f[1], f[2], f[3], f[4], weighted)
 	case 2:
 		answer = 2 * weighted
-		question = fmt.Sprintf("Apply Boole's rule with step h = 45 to the values \\(f_0 = %d\\), \\(f_1 = %d\\), \\(f_2 = %d\\), \\(f_3 = %d\\) and \\(f_4 = %d\\). What is the integral estimate? (enter a number)", f[0], f[1], f[2], f[3], f[4])
-		explanation = fmt.Sprintf("The rule is \\((2h/45)(7f_0 + 32f_1 + 12f_2 + 32f_3 + 7f_4)\\). With h = 45 the factor is 2, and the weighted sum is %d, so the estimate is %d.", weighted, 2*weighted)
+		question = fmt.Sprintf("Aplique a regra de Boole com passo h = 45 aos valores \\(f_0 = %d\\), \\(f_1 = %d\\), \\(f_2 = %d\\), \\(f_3 = %d\\) e \\(f_4 = %d\\). Qual é a estimativa da integral? (digite um número)", f[0], f[1], f[2], f[3], f[4])
+		explanation = fmt.Sprintf("A regra é \\((2h/45)(7f_0 + 32f_1 + 12f_2 + 32f_3 + 7f_4)\\). Com h = 45 o fator é 2, e a soma ponderada é %d, então a estimativa é %d.", weighted, 2*weighted)
 	default:
 		m := rand.Intn(5) + 1
 		panels = m
 		answer = 4*m + 1
-		question = fmt.Sprintf("Boole's rule is applied to %d panels, each made of four subintervals. How many function values are needed? (enter a number)", m)
-		explanation = fmt.Sprintf("Neighbouring panels share endpoints, so %d panels need \\(4(%d) + 1 = %d\\) values.", m, m, 4*m+1)
+		question = fmt.Sprintf("A regra de Boole é aplicada a %d painéis, cada um formado por quatro subintervalos. Quantos valores da função são necessários? (digite um número)", m)
+		explanation = fmt.Sprintf("Painéis vizinhos compartilham extremos, então %d painéis precisam de \\(4(%d) + 1 = %d\\) valores.", m, m, 4*m+1)
 	}
 
 	return generator.Problem{
@@ -299,18 +299,18 @@ func (g *gaussKronrodGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	switch kp {
 	case 1:
 		answer = 15
-		question = fmt.Sprintf("A 7-15 Gauss-Kronrod rule is applied on \\([%d, %d]\\). How many nodes does the Kronrod rule use? (enter a number)", left, right)
-		explanation = "The Kronrod extension of the 7-point Gauss rule has 15 nodes, arranged symmetrically about the midpoint."
+		question = fmt.Sprintf("Uma regra de Gauss-Kronrod 7-15 é aplicada em \\([%d, %d]\\). Quantos nós a regra de Kronrod usa? (digite um número)", left, right)
+		explanation = "A extensão de Kronrod da regra de Gauss de 7 pontos tem 15 nós, dispostos simetricamente em relação ao ponto médio."
 	case 2:
 		answer = 7
-		question = fmt.Sprintf("A 7-15 Gauss-Kronrod pair is applied on \\([%d, %d]\\). How many of the 15 nodes belong to the embedded Gauss rule? (enter a number)", left, right)
-		explanation = "The embedded rule is the original 7-point Gauss rule. Its nodes are a subset of the 15 Kronrod nodes, so 8 nodes are new."
+		question = fmt.Sprintf("Um par de Gauss-Kronrod 7-15 é aplicado em \\([%d, %d]\\). Quantos dos 15 nós pertencem à regra de Gauss embutida? (digite um número)", left, right)
+		explanation = "A regra embutida é a regra de Gauss de 7 pontos original. Seus nós são um subconjunto dos 15 nós de Kronrod, então 8 nós são novos."
 	default:
 		n := rand.Intn(6) + 1
 		panels = n
 		answer = 15 * n
-		question = fmt.Sprintf("A composite 7-15 Gauss-Kronrod rule uses %d panels on \\([%d, %d]\\). How many function evaluations are needed in total? (enter a number)", n, left, right)
-		explanation = fmt.Sprintf("Each panel evaluates the function at its 15 nodes, so %d panels need \\(15 × %d = %d\\) evaluations.", n, n, 15*n)
+		question = fmt.Sprintf("Uma regra composta de Gauss-Kronrod 7-15 usa %d painéis em \\([%d, %d]\\). Quantas avaliações da função são necessárias no total? (digite um número)", n, left, right)
+		explanation = fmt.Sprintf("Cada painel avalia a função em seus 15 nós, então %d painéis precisam de \\(15 × %d = %d\\) avaliações.", n, n, 15*n)
 	}
 
 	return generator.Problem{
@@ -356,11 +356,11 @@ func (g *gaussJordanGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		asked = "y"
 	default:
 		answer = a*d - b*c
-		asked = "the determinant of the coefficient matrix"
+		asked = "o determinante da matriz de coeficientes"
 	}
-	question = fmt.Sprintf("Use Gauss-Jordan elimination on \\(%s\\) and \\(%s\\). What is %s? (enter a number)",
+	question = fmt.Sprintf("Use a eliminação de Gauss-Jordan em \\(%s\\) e \\(%s\\). Qual é %s? (digite um número)",
 		formatSystemRow(a, b, e), formatSystemRow(c, d, f), asked)
-	explanation = fmt.Sprintf("Elimination gives the reduced system \\(x = %d\\), \\(y = %d\\). The coefficient determinant is \\((%d)(%d) - (%d)(%d) = %d\\).",
+	explanation = fmt.Sprintf("A eliminação fornece o sistema reduzido \\(x = %d\\), \\(y = %d\\). O determinante dos coeficientes é \\((%d)(%d) - (%d)(%d) = %d\\).",
 		x, y, a, d, b, c, a*d-b*c)
 
 	return generator.Problem{
@@ -443,9 +443,9 @@ func (g *thomasGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		asked = "x3"
 	}
 
-	question := fmt.Sprintf("The tridiagonal system has equations \\(%dx_1 + %dx_2 = %d\\), \\(%dx_1 + %dx_2 + %dx_3 = %d\\) and \\(%dx_2 + %dx_3 = %d\\). Use the Thomas algorithm. What is %s? (enter a number)",
+	question := fmt.Sprintf("O sistema tridiagonal tem as equações \\(%dx_1 + %dx_2 = %d\\), \\(%dx_1 + %dx_2 + %dx_3 = %d\\) e \\(%dx_2 + %dx_3 = %d\\). Use o algoritmo de Thomas. Qual é %s? (digite um número)",
 		diag, off, d1, off, diag, off, d2, off, diag, d3, asked)
-	explanation := fmt.Sprintf("Forward elimination followed by back substitution gives \\(x_1 = %d\\), \\(x_2 = %d\\) and \\(x_3 = %d\\).", x1, x2, x3)
+	explanation := fmt.Sprintf("A eliminação progressiva seguida da substituição regressiva fornece \\(x_1 = %d\\), \\(x_2 = %d\\) e \\(x_3 = %d\\).", x1, x2, x3)
 
 	return generator.Problem{
 		Question:    question,
@@ -491,18 +491,18 @@ func (g *matrixConditionGen) Generate(ctx generator.GeneratorContext) generator.
 	switch kp {
 	case 1:
 		answer = cond2
-		question = fmt.Sprintf("For the diagonal matrix \\(A = \\operatorname{diag}(%d, %d)\\), what is the 2-norm condition number? (enter a number)", vals[0], vals[2])
-		explanation = fmt.Sprintf("For a diagonal matrix the condition number is the largest diagonal entry divided by the smallest: \\(%d/%d = %d\\).", vals[2], vals[0], cond2)
+		question = fmt.Sprintf("Para a matriz diagonal \\(A = \\operatorname{diag}(%d, %d)\\), qual é o número de condição na norma 2? (digite um número)", vals[0], vals[2])
+		explanation = fmt.Sprintf("Para uma matriz diagonal o número de condição é a maior entrada diagonal dividida pela menor: \\(%d/%d = %d\\).", vals[2], vals[0], cond2)
 	case 2:
 		answer = cond3
-		question = fmt.Sprintf("For the diagonal matrix \\(A = \\operatorname{diag}(%d, %d, %d)\\), what is the 2-norm condition number? (enter a number)", vals[0], vals[1], vals[2])
-		explanation = fmt.Sprintf("The largest and smallest diagonal entries are %d and %d, so the condition number is \\(%d/%d = %d\\).", vals[2], vals[0], vals[2], vals[0], cond3)
+		question = fmt.Sprintf("Para a matriz diagonal \\(A = \\operatorname{diag}(%d, %d, %d)\\), qual é o número de condição na norma 2? (digite um número)", vals[0], vals[1], vals[2])
+		explanation = fmt.Sprintf("As maiores e menores entradas diagonais são %d e %d, então o número de condição é \\(%d/%d = %d\\).", vals[2], vals[0], vals[2], vals[0], cond3)
 	default:
 		k := rand.Intn(7) + 1
 		condExp = k
 		answer = k
-		question = fmt.Sprintf("A matrix has 2-norm condition number \\(10^{%d}\\). About how many decimal digits of accuracy can be lost when solving a system with it? (enter a number)", k)
-		explanation = fmt.Sprintf("A condition number of \\(10^{%d}\\) can amplify relative error by that factor, which corresponds to about %d lost decimal digits.", k, k)
+		question = fmt.Sprintf("Uma matriz tem número de condição na norma 2 igual a \\(10^{%d}\\). Aproximadamente quantos dígitos decimais de precisão podem ser perdidos ao resolver um sistema com ela? (digite um número)", k)
+		explanation = fmt.Sprintf("Um número de condição de \\(10^{%d}\\) pode amplificar o erro relativo por esse fator, o que corresponde a cerca de %d dígitos decimais perdidos.", k, k)
 	}
 
 	return generator.Problem{
@@ -562,16 +562,16 @@ func (g *inversePowerGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	switch kp {
 	case 1:
 		answer = vals[0]
-		question = fmt.Sprintf("Inverse power iteration with shift 0 is applied to \\(A = \\operatorname{diag}(%d, %d, %d)\\). Which eigenvalue does it converge to? (enter a number)", vals[0], vals[1], vals[2])
-		explanation = fmt.Sprintf("Inverse iteration with shift 0 converges to the eigenvalue of smallest magnitude. The entries are %d, %d and %d, so the answer is %d.", vals[0], vals[1], vals[2], vals[0])
+		question = fmt.Sprintf("A iteração inversa de potências com deslocamento 0 é aplicada a \\(A = \\operatorname{diag}(%d, %d, %d)\\). Para qual autovalor ela converge? (digite um número)", vals[0], vals[1], vals[2])
+		explanation = fmt.Sprintf("A iteração inversa com deslocamento 0 converge para o autovalor de menor módulo. As entradas são %d, %d e %d, então a resposta é %d.", vals[0], vals[1], vals[2], vals[0])
 	case 2:
 		answer = closest
-		question = fmt.Sprintf("Inverse power iteration with shift \\(σ = %d\\) is applied to \\(A = \\operatorname{diag}(%d, %d, %d)\\). Which eigenvalue does it converge to? (enter a number)", shift, vals[0], vals[1], vals[2])
-		explanation = fmt.Sprintf("The method converges to the eigenvalue closest to %d. The distances are %d, %d and %d, so the closest eigenvalue is %d.", shift, absInt(vals[0]-shift), absInt(vals[1]-shift), absInt(vals[2]-shift), closest)
+		question = fmt.Sprintf("A iteração inversa de potências com deslocamento \\(σ = %d\\) é aplicada a \\(A = \\operatorname{diag}(%d, %d, %d)\\). Para qual autovalor ela converge? (digite um número)", shift, vals[0], vals[1], vals[2])
+		explanation = fmt.Sprintf("O método converge para o autovalor mais próximo de %d. As distâncias são %d, %d e %d, então o autovalor mais próximo é %d.", shift, absInt(vals[0]-shift), absInt(vals[1]-shift), absInt(vals[2]-shift), closest)
 	default:
 		answer = vals[2]
-		question = fmt.Sprintf("The power method is applied to \\(A = \\operatorname{diag}(%d, %d, %d)\\). Which eigenvalue does it converge to? (enter a number)", vals[0], vals[1], vals[2])
-		explanation = fmt.Sprintf("The power method converges to the eigenvalue of largest magnitude, which is %d.", vals[2])
+		question = fmt.Sprintf("O método das potências é aplicado a \\(A = \\operatorname{diag}(%d, %d, %d)\\). Para qual autovalor ele converge? (digite um número)", vals[0], vals[1], vals[2])
+		explanation = fmt.Sprintf("O método das potências converge para o autovalor de maior módulo, que é %d.", vals[2])
 	}
 
 	return generator.Problem{
@@ -612,16 +612,16 @@ func (g *dftGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	switch kp {
 	case 1:
 		answer = sum
-		question = fmt.Sprintf("A length-%d signal is \\(x = (%s)\\). What is the DFT coefficient \\(X_0\\)? (enter a number)", n, intList(x))
-		explanation = fmt.Sprintf("\\(X_0\\) is the sum of the samples: %d.", sum)
+		question = fmt.Sprintf("Um sinal de comprimento %d é \\(x = (%s)\\). Qual é o coeficiente da DFT \\(X_0\\)? (digite um número)", n, intList(x))
+		explanation = fmt.Sprintf("\\(X_0\\) é a soma das amostras: %d.", sum)
 	case 2:
 		answer = alt
-		question = fmt.Sprintf("A length-%d signal is \\(x = (%s)\\). What is the DFT coefficient \\(X_{%d}\\)? (enter a number)", n, intList(x), n/2)
-		explanation = fmt.Sprintf("At \\(k = %d\\) the exponential alternates sign, so \\(X_{%d}\\) is the alternating sum %d.", n/2, n/2, alt)
+		question = fmt.Sprintf("Um sinal de comprimento %d é \\(x = (%s)\\). Qual é o coeficiente da DFT \\(X_{%d}\\)? (digite um número)", n, intList(x), n/2)
+		explanation = fmt.Sprintf("Em \\(k = %d\\) a exponencial alterna de sinal, então \\(X_{%d}\\) é a soma alternada %d.", n/2, n/2, alt)
 	default:
 		answer = n * n
-		question = fmt.Sprintf("A direct DFT of length %d is computed without the FFT. How many complex multiplications does the direct sum require? (enter a number)", n)
-		explanation = fmt.Sprintf("Each of the %d outputs sums %d terms, so the direct computation uses \\(%d × %d = %d\\) complex multiplications.", n, n, n, n, n*n)
+		question = fmt.Sprintf("Uma DFT direta de comprimento %d é calculada sem a FFT. Quantas multiplicações complexas a soma direta exige? (digite um número)", n)
+		explanation = fmt.Sprintf("Cada uma das %d saídas soma %d termos, então o cálculo direto usa \\(%d × %d = %d\\) multiplicações complexas.", n, n, n, n, n*n)
 	}
 
 	return generator.Problem{
@@ -650,16 +650,16 @@ func (g *aliasingGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	switch kp {
 	case 1:
 		answer = fs / 2
-		question = fmt.Sprintf("A signal is sampled at %d Hz. What is the Nyquist frequency? (enter a number)", fs)
-		explanation = fmt.Sprintf("The Nyquist frequency is half the sampling rate: \\(%d/2 = %d\\) Hz.", fs, fs/2)
+		question = fmt.Sprintf("Um sinal é amostrado a %d Hz. Qual é a frequência de Nyquist? (digite um número)", fs)
+		explanation = fmt.Sprintf("A frequência de Nyquist é metade da taxa de amostragem: \\(%d/2 = %d\\) Hz.", fs, fs/2)
 	case 2:
 		answer = alias
-		question = fmt.Sprintf("A %d Hz sinusoid is sampled at %d Hz. What alias frequency is observed? (enter a number)", f, fs)
-		explanation = fmt.Sprintf("The sampled frequency is \\(|%d - %d| = %d\\) Hz, which lies below Nyquist.", f, fs, alias)
+		question = fmt.Sprintf("Uma senoide de %d Hz é amostrada a %d Hz. Qual frequência de alias é observada? (digite um número)", f, fs)
+		explanation = fmt.Sprintf("A frequência amostrada é \\(|%d - %d| = %d\\) Hz, que fica abaixo de Nyquist.", f, fs, alias)
 	default:
 		answer = 2 * f
-		question = fmt.Sprintf("A signal contains a %d Hz component. What is the minimum sampling rate that avoids aliasing it? (enter a number)", f)
-		explanation = fmt.Sprintf("The sampling rate must exceed twice the highest frequency: \\(2 × %d = %d\\) Hz.", f, 2*f)
+		question = fmt.Sprintf("Um sinal contém uma componente de %d Hz. Qual é a taxa de amostragem mínima que evita o alias dela? (digite um número)", f)
+		explanation = fmt.Sprintf("A taxa de amostragem deve exceder o dobro da maior frequência: \\(2 × %d = %d\\) Hz.", f, 2*f)
 	}
 
 	return generator.Problem{
@@ -688,18 +688,18 @@ func (g *padeGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	switch kp {
 	case 1:
 		answer = m + n + 1
-		question = fmt.Sprintf("A Padé approximant of type \\([%d/%d]\\) is built. How many free coefficients does it have in total? (enter a number)", m, n)
-		explanation = fmt.Sprintf("The numerator has %d coefficients and the denominator has %d, with one normalization, so \\(%d + %d + 1 = %d\\) are free.", m+1, n+1, m, n, m+n+1)
+		question = fmt.Sprintf("Um aproximante de Padé do tipo \\([%d/%d]\\) é construído. Quantos coeficientes livres ele tem no total? (digite um número)", m, n)
+		explanation = fmt.Sprintf("O numerador tem %d coeficientes e o denominador tem %d, com uma normalização, então \\(%d + %d + 1 = %d\\) são livres.", m+1, n+1, m, n, m+n+1)
 	case 2:
 		answer = m + n
-		question = fmt.Sprintf("A Padé approximant of type \\([%d/%d]\\) is matched to a Taylor series at 0. Through what degree does it match? (enter a number)", m, n)
-		explanation = fmt.Sprintf("The \\([%d/%d]\\) Padé approximant matches the Taylor series through degree \\(%d + %d = %d\\).", m, n, m, n, m+n)
+		question = fmt.Sprintf("Um aproximante de Padé do tipo \\([%d/%d]\\) é ajustado a uma série de Taylor em 0. Até que grau ele coincide? (digite um número)", m, n)
+		explanation = fmt.Sprintf("O aproximante de Padé \\([%d/%d]\\) coincide com a série de Taylor até o grau \\(%d + %d = %d\\).", m, n, m, n, m+n)
 	default:
 		x := 2 * (rand.Intn(9) + 1)
 		padeX = x
 		answer = 1 + x/2
-		question = fmt.Sprintf("The \\([1/1]\\) Padé approximant of \\(e^x\\) is \\((1 + x/2)/(1 - x/2)\\). What is its numerator at x = %d? (enter a number)", x)
-		explanation = fmt.Sprintf("The numerator is \\(1 + %d/2 = %d\\).", x, answer)
+		question = fmt.Sprintf("O aproximante de Padé \\([1/1]\\) de \\(e^x\\) é \\((1 + x/2)/(1 - x/2)\\). Qual é o seu numerador em x = %d? (digite um número)", x)
+		explanation = fmt.Sprintf("O numerador é \\(1 + %d/2 = %d\\).", x, answer)
 	}
 
 	return generator.Problem{
@@ -727,16 +727,16 @@ func (g *numDiffGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	switch kp {
 	case 1:
 		answer = 2*x + h
-		question = fmt.Sprintf("For \\(f(x) = x^2\\), what is the forward difference \\((f(%d + %d) - f(%d))/%d\\)? (enter a number)", x, h, x, h)
-		explanation = fmt.Sprintf("\\(f(%d) = %d\\) and \\(f(%d) = %d\\), so the quotient is \\((%d - %d)/%d = %d\\).", x, x*x, x+h, (x+h)*(x+h), (x+h)*(x+h), x*x, h, answer)
+		question = fmt.Sprintf("Para \\(f(x) = x^2\\), qual é a diferença avançada \\((f(%d + %d) - f(%d))/%d\\)? (digite um número)", x, h, x, h)
+		explanation = fmt.Sprintf("\\(f(%d) = %d\\) e \\(f(%d) = %d\\), então o quociente é \\((%d - %d)/%d = %d\\).", x, x*x, x+h, (x+h)*(x+h), (x+h)*(x+h), x*x, h, answer)
 	case 2:
 		answer = 2 * x
-		question = fmt.Sprintf("For \\(f(x) = x^2\\), what is the central difference \\((f(%d + %d) - f(%d - %d))/(2·%d)\\)? (enter a number)", x, h, x, h, h)
-		explanation = fmt.Sprintf("The central difference of \\(x^2\\) is exact: \\(((%d)^2 - (%d)^2)/(2·%d) = %d\\).", x+h, x-h, h, answer)
+		question = fmt.Sprintf("Para \\(f(x) = x^2\\), qual é a diferença central \\((f(%d + %d) - f(%d - %d))/(2·%d)\\)? (digite um número)", x, h, x, h, h)
+		explanation = fmt.Sprintf("A diferença central de \\(x^2\\) é exata: \\(((%d)^2 - (%d)^2)/(2·%d) = %d\\).", x+h, x-h, h, answer)
 	default:
 		answer = 2 * h * h
-		question = fmt.Sprintf("For \\(f(x) = x^2\\), what is the second difference \\(f(%d + %d) - 2f(%d) + f(%d - %d)\\)? (enter a number)", x, h, x, x, h)
-		explanation = fmt.Sprintf("The second difference of \\(x^2\\) with step %d is \\(2·%d^2 = %d\\).", h, h, answer)
+		question = fmt.Sprintf("Para \\(f(x) = x^2\\), qual é a segunda diferença \\(f(%d + %d) - 2f(%d) + f(%d - %d)\\)? (digite um número)", x, h, x, x, h)
+		explanation = fmt.Sprintf("A segunda diferença de \\(x^2\\) com passo %d é \\(2·%d^2 = %d\\).", h, h, answer)
 	}
 
 	return generator.Problem{
@@ -767,17 +767,17 @@ func (g *richardsonGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	switch kp {
 	case 1:
 		answer = t
-		question = fmt.Sprintf("Two approximations with error \\(O(h^2)\\) are \\(D(h) = %d\\) and \\(D(h/2) = %d\\). What is the Richardson extrapolated value? (enter a number)", d1, d2)
-		explanation = fmt.Sprintf("For second-order error, \\(D_{ext} = (4D(h/2) - D(h))/3 = (4·%d - %d)/3 = %d\\).", d2, d1, t)
+		question = fmt.Sprintf("Duas aproximações com erro \\(O(h^2)\\) são \\(D(h) = %d\\) e \\(D(h/2) = %d\\). Qual é o valor extrapolado de Richardson? (digite um número)", d1, d2)
+		explanation = fmt.Sprintf("Para erro de segunda ordem, \\(D_{ext} = (4D(h/2) - D(h))/3 = (4·%d - %d)/3 = %d\\).", d2, d1, t)
 	case 2:
 		answer = d2 - d1
-		question = fmt.Sprintf("Two approximations with error \\(O(h^2)\\) are \\(D(h) = %d\\) and \\(D(h/2) = %d\\). What is \\(D(h/2) - D(h)\\)? (enter a number)", d1, d2)
-		explanation = fmt.Sprintf("Subtract the approximations: \\(%d - %d = %d\\). The error term has shrunk by a factor of four.", d2, d1, answer)
+		question = fmt.Sprintf("Duas aproximações com erro \\(O(h^2)\\) são \\(D(h) = %d\\) e \\(D(h/2) = %d\\). Quanto é \\(D(h/2) - D(h)\\)? (digite um número)", d1, d2)
+		explanation = fmt.Sprintf("Subtraia as aproximações: \\(%d - %d = %d\\). O termo de erro diminuiu por um fator de quatro.", d2, d1, answer)
 	default:
 		p = rand.Intn(7) + 2
 		answer = 1 << p
-		question = fmt.Sprintf("Richardson extrapolation combines two approximations whose error is \\(O(h^{%d})\\). By what factor does the error shrink when h is halved? (enter a number)", p)
-		explanation = fmt.Sprintf("The error scales as \\((h/2)^{%d}/h^{%d} = 1/2^{%d}\\), so the correction uses the factor \\(2^{%d} = %d\\).", p, p, p, p, answer)
+		question = fmt.Sprintf("A extrapolação de Richardson combina duas aproximações cujo erro é \\(O(h^{%d})\\). Por qual fator o erro diminui quando h é reduzido à metade? (digite um número)", p)
+		explanation = fmt.Sprintf("O erro escala como \\((h/2)^{%d}/h^{%d} = 1/2^{%d}\\), então a correção usa o fator \\(2^{%d} = %d\\).", p, p, p, p, answer)
 	}
 
 	return generator.Problem{
@@ -810,16 +810,16 @@ func (g *lineSearchGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	switch kp {
 	case 1:
 		answer = alpha
-		question = fmt.Sprintf("An exact line search minimizes \\(f(x) = (x - %d)^2\\) from \\(x_0 = %d\\) along the direction \\(d = %d\\). What step length α is optimal? (enter a number)", center, x0, dir)
-		explanation = fmt.Sprintf("The derivative at \\(x_0\\) is \\(2(%d - %d)\\). Setting \\(x_0 + αd = %d\\) gives \\(α = %d\\).", x0, center, center, alpha)
+		question = fmt.Sprintf("Uma busca linear exata minimiza \\(f(x) = (x - %d)^2\\) a partir de \\(x_0 = %d\\) ao longo da direção \\(d = %d\\). Qual passo α é ótimo? (digite um número)", center, x0, dir)
+		explanation = fmt.Sprintf("A derivada em \\(x_0\\) é \\(2(%d - %d)\\). Igualando \\(x_0 + αd = %d\\), obtém-se \\(α = %d\\).", x0, center, center, alpha)
 	case 2:
 		answer = center
-		question = fmt.Sprintf("An exact line search minimizes \\(f(x) = (x - %d)^2\\) from \\(x_0 = %d\\) along \\(d = %d\\). At what x does it stop? (enter a number)", center, x0, dir)
-		explanation = fmt.Sprintf("The minimum of \\(f\\) is at \\(x = %d\\), and the step reaches it exactly.", center)
+		question = fmt.Sprintf("Uma busca linear exata minimiza \\(f(x) = (x - %d)^2\\) a partir de \\(x_0 = %d\\) ao longo de \\(d = %d\\). Em qual x ela para? (digite um número)", center, x0, dir)
+		explanation = fmt.Sprintf("O mínimo de \\(f\\) está em \\(x = %d\\), e o passo o alcança exatamente.", center)
 	default:
 		answer = 2
-		question = fmt.Sprintf("A line search for \\(f(x) = (x - %d)^2\\) starts at \\(x_0 = %d\\). The strong Wolfe conditions combine an Armijo sufficient-decrease condition and a curvature condition. How many inequalities is that? (enter a number)", center, x0)
-		explanation = "The strong Wolfe conditions are two inequalities: sufficient decrease, and a bound on the magnitude of the directional derivative."
+		question = fmt.Sprintf("Uma busca linear para \\(f(x) = (x - %d)^2\\) começa em \\(x_0 = %d\\). As condições fortes de Wolfe combinam uma condição de decréscimo suficiente de Armijo e uma condição de curvatura. Quantas desigualdades são? (digite um número)", center, x0)
+		explanation = "As condições fortes de Wolfe são duas desigualdades: decréscimo suficiente e um limite para o módulo da derivada direcional."
 	}
 
 	return generator.Problem{

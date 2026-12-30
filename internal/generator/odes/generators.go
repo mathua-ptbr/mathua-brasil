@@ -69,10 +69,10 @@ func (g *conceptGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 			derivStr = fmt.Sprintf("y^{(%d)}", n)
 		}
 		return generator.Problem{
-			Question: fmt.Sprintf("What is the order of the differential equation \\(%s + %dy' + %dy = 0\\)?", derivStr, a, b),
+			Question: fmt.Sprintf("Qual é a ordem da equação diferencial \\(%s + %dy' + %dy = 0\\)?", derivStr, a, b),
 			Answer:   fmt.Sprintf("%d", n),
 			Explanation: fmt.Sprintf(
-				"The order of a differential equation is the order of the highest derivative appearing in the equation. Here the highest derivative is \\(%s\\), so the order is %d.",
+				"A ordem de uma equação diferencial é a ordem da derivada mais alta que aparece na equação. Aqui a derivada mais alta é \\(%s\\), então a ordem é %d.",
 				derivStr, n,
 			),
 		}
@@ -89,10 +89,10 @@ func (g *conceptGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 			derivStr = "y'''"
 		}
 		return generator.Problem{
-			Question: fmt.Sprintf("What is the degree (the power of the highest-order derivative) of the differential equation \\((%s)^{%d} + %dy = 0\\)?", derivStr, deg, a),
+			Question: fmt.Sprintf("Qual é o grau (a potência da derivada de ordem mais alta) da equação diferencial \\((%s)^{%d} + %dy = 0\\)?", derivStr, deg, a),
 			Answer:   fmt.Sprintf("%d", deg),
 			Explanation: fmt.Sprintf(
-				"The degree of a differential equation is the exponent of the highest-order derivative when written in polynomial form. The highest-order derivative is \\(%s\\) raised to power %d, giving degree %d.",
+				"O grau de uma equação diferencial é o expoente da derivada de ordem mais alta quando escrita na forma polinomial. A derivada de ordem mais alta é \\(%s\\) elevada à potência %d, o que dá grau %d.",
 				derivStr, deg, deg,
 			),
 		}
@@ -101,10 +101,10 @@ func (g *conceptGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		// Number of essential arbitrary constants in n-th order ODE general solution
 		n := smallInt(1, 6+int(ctx.Difficulty*3))
 		return generator.Problem{
-			Question: fmt.Sprintf("How many essential arbitrary constants appear in the general solution of a linear ordinary differential equation of order %d?", n),
+			Question: fmt.Sprintf("Quantas constantes arbitrárias essenciais aparecem na solução geral de uma equação diferencial ordinária linear de ordem %d?", n),
 			Answer:   fmt.Sprintf("%d", n),
 			Explanation: fmt.Sprintf(
-				"An ordinary differential equation of order %d requires %d successive integrations to solve, introducing exactly %d essential arbitrary constants in its general solution.",
+				"Uma equação diferencial ordinária de ordem %d exige %d integrações sucessivas para ser resolvida, introduzindo exatamente %d constantes arbitrárias essenciais em sua solução geral.",
 				n, n, n,
 			),
 		}
@@ -114,10 +114,10 @@ func (g *conceptGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		k := smallInt(2, 6)
 		c := smallInt(2, 8)
 		return generator.Problem{
-			Question: fmt.Sprintf("What is the order of the differential equation \\(\\frac{d^{%d}y}{dx^{%d}} + %dy = 0\\)?", k, k, c),
+			Question: fmt.Sprintf("Qual é a ordem da equação diferencial \\(\\frac{d^{%d}y}{dx^{%d}} + %dy = 0\\)?", k, k, c),
 			Answer:   fmt.Sprintf("%d", k),
 			Explanation: fmt.Sprintf(
-				"In Leibniz notation, \\(\\frac{d^{%d}y}{dx^{%d}}\\) denotes the %d-th derivative of \\(y\\) with respect to \\(x\\). Therefore the equation has order %d.",
+				"Na notação de Leibniz, \\(\\frac{d^{%d}y}{dx^{%d}}\\) denota a %d-ésima derivada de \\(y\\) em relação a \\(x\\). Portanto, a equação tem ordem %d.",
 				k, k, k, k,
 			),
 		}
@@ -127,10 +127,10 @@ func (g *conceptGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		n := smallInt(2, 6)
 		a := smallInt(2, 7)
 		return generator.Problem{
-			Question: fmt.Sprintf("Converting the scalar %d-th order differential equation \\(y^{(%d)} + %dy = 0\\) into an equivalent system of first-order differential equations produces a state vector of what dimension?", n, n, a),
+			Question: fmt.Sprintf("Converter a equação diferencial escalar de ordem %d \\(y^{(%d)} + %dy = 0\\) em um sistema equivalente de equações diferenciais de primeira ordem produz um vetor de estado de qual dimensão?", n, n, a),
 			Answer:   fmt.Sprintf("%d", n),
 			Explanation: fmt.Sprintf(
-				"Defining state variables \\(x_1 = y, x_2 = y', \\dots, x_%d = y^{(%d)}\\) converts the %d-th order scalar ODE into a first-order system with a state vector of dimension %d.",
+				"Definir as variáveis de estado \\(x_1 = y, x_2 = y', \\dots, x_%d = y^{(%d)}\\) converte a EDO escalar de ordem %d em um sistema de primeira ordem com um vetor de estado de dimensão %d.",
 				n, n-1, n, n,
 			),
 		}
@@ -149,10 +149,10 @@ func (g *separableGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		x1 := smallInt(1, 4)
 		val := a*x1*x1 + y0*y0
 		return generator.Problem{
-			Question: fmt.Sprintf("Solve the separable initial value problem \\(y \\frac{dy}{dx} = %d x\\) with \\(y(0) = %d\\) (for \\(y > 0\\)). What is the value of \\([y(%d)]^2\\)?", a, y0, x1),
+			Question: fmt.Sprintf("Resolva o problema de valor inicial separável \\(y \\frac{dy}{dx} = %d x\\) com \\(y(0) = %d\\) (para \\(y > 0\\)). Qual é o valor de \\([y(%d)]^2\\)?", a, y0, x1),
 			Answer:   fmt.Sprintf("%d", val),
 			Explanation: fmt.Sprintf(
-				"Separating variables gives \\(y dy = %d x dx\\). Integrating both sides yields \\(\\frac{y^2}{2} = \\frac{%d x^2}{2} + C\\), so \\(y^2 = %d x^2 + 2C\\). Using initial condition \\(y(0) = %d\\) gives \\(2C = (%d)^2 = %d\\). Thus \\(y(x)^2 = %d x^2 + %d\\). Evaluating at \\(x = %d\\) gives %d.",
+				"Separar as variáveis dá \\(y dy = %d x dx\\). Integrar ambos os lados resulta em \\(\\frac{y^2}{2} = \\frac{%d x^2}{2} + C\\), logo \\(y^2 = %d x^2 + 2C\\). Usando a condição inicial \\(y(0) = %d\\), obtém-se \\(2C = (%d)^2 = %d\\). Assim, \\(y(x)^2 = %d x^2 + %d\\). Avaliando em \\(x = %d\\), obtém-se %d.",
 				a, a, a, y0, y0, y0*y0, a, y0*y0, x1, val,
 			),
 		}
@@ -164,10 +164,10 @@ func (g *separableGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		y0 := smallInt(1, 6)
 		coeff := 2 * alpha
 		return generator.Problem{
-			Question: fmt.Sprintf("The separable initial value problem \\(\\frac{dy}{dx} = (%d x + %d) y\\) with \\(y(0) = %d\\) has solution of the form \\(y(x) = A \\exp(%d x^2 + %d x)\\). What is the value of the coefficient \\(A\\)?", coeff, b, y0, alpha, b),
+			Question: fmt.Sprintf("O problema de valor inicial separável \\(\\frac{dy}{dx} = (%d x + %d) y\\) com \\(y(0) = %d\\) tem solução da forma \\(y(x) = A \\exp(%d x^2 + %d x)\\). Qual é o valor do coeficiente \\(A\\)?", coeff, b, y0, alpha, b),
 			Answer:   fmt.Sprintf("%d", y0),
 			Explanation: fmt.Sprintf(
-				"Separating variables yields \\(\\frac{dy}{y} = (%d x + %d) dx\\). Integrating gives \\(\\ln|y| = %d x^2 + %d x + C\\), so \\(y(x) = A \\exp(%d x^2 + %d x)\\) where \\(A = e^C\\). Applying initial condition \\(y(0) = %d\\) gives %d.",
+				"Separar as variáveis resulta em \\(\\frac{dy}{y} = (%d x + %d) dx\\). Integrar dá \\(\\ln|y| = %d x^2 + %d x + C\\), logo \\(y(x) = A \\exp(%d x^2 + %d x)\\), em que \\(A = e^C\\). Aplicar a condição inicial \\(y(0) = %d\\) dá %d.",
 				coeff, b, alpha, b, alpha, b, y0, y0,
 			),
 		}
@@ -183,10 +183,10 @@ func (g *separableGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		bCoeff := 2 * beta
 		val := alpha*x1*x1*x1 + beta*x1*x1 + c*x1 + y0
 		return generator.Problem{
-			Question: fmt.Sprintf("Solve the separable initial value problem \\(\\frac{dy}{dx} = %d x^2 + %d x + %d\\) with \\(y(0) = %d\\). What is the value of \\(y(%d)\\)?", aCoeff, bCoeff, c, y0, x1),
+			Question: fmt.Sprintf("Resolva o problema de valor inicial separável \\(\\frac{dy}{dx} = %d x^2 + %d x + %d\\) com \\(y(0) = %d\\). Qual é o valor de \\(y(%d)\\)?", aCoeff, bCoeff, c, y0, x1),
 			Answer:   fmt.Sprintf("%d", val),
 			Explanation: fmt.Sprintf(
-				"Separating variables gives \\(dy = (%d x^2 + %d x + %d) dx\\). Integrating both sides yields \\(y(x) = %d x^3 + %d x^2 + %d x + C\\). Applying \\(y(0) = %d\\) gives \\(C = %d\\). Evaluating at \\(x = %d\\) gives %d.",
+				"Separar as variáveis dá \\(dy = (%d x^2 + %d x + %d) dx\\). Integrar ambos os lados resulta em \\(y(x) = %d x^3 + %d x^2 + %d x + C\\). Aplicar \\(y(0) = %d\\) dá \\(C = %d\\). Avaliar em \\(x = %d\\) dá %d.",
 				aCoeff, bCoeff, c, alpha, beta, c, y0, y0, x1, val,
 			),
 		}
@@ -197,10 +197,10 @@ func (g *separableGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		k := smallInt(2, 6+int(ctx.Difficulty*2))
 		a := b * k
 		return generator.Problem{
-			Question: fmt.Sprintf("For the autonomous separable differential equation \\(\\frac{dy}{dx} = %d y - %d y^2\\), what is the non-zero equilibrium solution \\(y\\)?", a, b),
+			Question: fmt.Sprintf("Para a equação diferencial autônoma separável \\(\\frac{dy}{dx} = %d y - %d y^2\\), qual é a solução de equilíbrio não nula \\(y\\)?", a, b),
 			Answer:   fmt.Sprintf("%d", k),
 			Explanation: fmt.Sprintf(
-				"Equilibrium solutions occur where the derivative vanishes: \\(\\frac{dy}{dx} = y(%d - %d y) = 0\\). Setting the non-zero factor to zero yields \\(%d - %d y = 0\\), so \\(y = \\frac{%d}{%d} = %d\\).",
+				"As soluções de equilíbrio ocorrem onde a derivada se anula: \\(\\frac{dy}{dx} = y(%d - %d y) = 0\\). Igualar o fator não nulo a zero resulta em \\(%d - %d y = 0\\), logo \\(y = \\frac{%d}{%d} = %d\\).",
 				a, b, a, b, a, b, k,
 			),
 		}
@@ -212,10 +212,10 @@ func (g *separableGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		x1 := smallInt(1, 3)
 		val := 3*a*x1 + y0*y0*y0
 		return generator.Problem{
-			Question: fmt.Sprintf("Solve the separable differential equation \\(y^2 \\frac{dy}{dx} = %d\\) subject to initial condition \\(y(0) = %d\\). What is the value of \\([y(%d)]^3\\)?", a, y0, x1),
+			Question: fmt.Sprintf("Resolva a equação diferencial separável \\(y^2 \\frac{dy}{dx} = %d\\) sujeita à condição inicial \\(y(0) = %d\\). Qual é o valor de \\([y(%d)]^3\\)?", a, y0, x1),
 			Answer:   fmt.Sprintf("%d", val),
 			Explanation: fmt.Sprintf(
-				"Separating variables gives \\(y^2 dy = %d dx\\). Integrating both sides gives \\(\\frac{y^3}{3} = %d x + C\\), so \\(y^3 = %d x + 3C\\). With \\(y(0) = %d\\), we find \\(3C = (%d)^3 = %d\\), yielding \\(y(x)^3 = %d x + %d\\). Evaluating at \\(x = %d\\) gives %d.",
+				"Separar as variáveis dá \\(y^2 dy = %d dx\\). Integrar ambos os lados dá \\(\\frac{y^3}{3} = %d x + C\\), logo \\(y^3 = %d x + 3C\\). Com \\(y(0) = %d\\), encontramos \\(3C = (%d)^3 = %d\\), resultando em \\(y(x)^3 = %d x + %d\\). Avaliar em \\(x = %d\\) dá %d.",
 				a, a, 3*a, y0, y0, y0*y0*y0, 3*a, y0*y0*y0, x1, val,
 			),
 		}
@@ -238,7 +238,7 @@ func (g *linearFirstGen) Generate(ctx generator.GeneratorContext) generator.Prob
 				val *= x0
 			}
 			ansStr := fmt.Sprintf("%d", val)
-			q := fmt.Sprintf("For the first-order linear differential equation \\(y' + \\frac{%d}{x}y = x^2\\) (with \\(x > 0\\)), what is the value of the integrating factor \\(I(x) = \\exp\\left(\\int P(x)dx\\right)\\) evaluated at \\(x = %d\\)?", a, x0)
+			q := fmt.Sprintf("Para a equação diferencial linear de primeira ordem \\(y' + \\frac{%d}{x}y = x^2\\) (com \\(x > 0\\)), qual é o valor do fator integrante \\(I(x) = \\exp\\left(\\int P(x)dx\\right)\\) avaliado em \\(x = %d\\)?", a, x0)
 			if strings.Contains(q, ansStr) {
 				continue
 			}
@@ -246,7 +246,7 @@ func (g *linearFirstGen) Generate(ctx generator.GeneratorContext) generator.Prob
 				Question: q,
 				Answer:   ansStr,
 				Explanation: fmt.Sprintf(
-					"The coefficient is \\(P(x) = \\frac{%d}{x}\\). The integrating factor is \\(I(x) = \\exp\\left(\\int \\frac{%d}{x} dx\\right) = \\exp(%d \\ln x) = x^{%d}\\). Evaluating at \\(x = %d\\) gives %d.",
+					"O coeficiente é \\(P(x) = \\frac{%d}{x}\\). O fator integrante é \\(I(x) = \\exp\\left(\\int \\frac{%d}{x} dx\\right) = \\exp(%d \\ln x) = x^{%d}\\). Avaliar em \\(x = %d\\) dá %d.",
 					a, a, a, a, x0, val,
 				),
 			}
@@ -262,7 +262,7 @@ func (g *linearFirstGen) Generate(ctx generator.GeneratorContext) generator.Prob
 				continue
 			}
 			ansStr := fmt.Sprintf("%d", constC)
-			q := fmt.Sprintf("For the first-order linear initial value problem \\(y' + %d y = %d\\) with \\(y(0) = %d\\), what is the value of the integration constant \\(C\\) in the general solution \\(y(x) = y_p + C e^{-%d x}\\)?", a, b, y0, a)
+			q := fmt.Sprintf("Para o problema de valor inicial linear de primeira ordem \\(y' + %d y = %d\\) com \\(y(0) = %d\\), qual é o valor da constante de integração \\(C\\) na solução geral \\(y(x) = y_p + C e^{-%d x}\\)?", a, b, y0, a)
 			if strings.Contains(q, ansStr) || strings.Contains(q, strings.TrimPrefix(ansStr, "-")) {
 				continue
 			}
@@ -270,7 +270,7 @@ func (g *linearFirstGen) Generate(ctx generator.GeneratorContext) generator.Prob
 				Question: q,
 				Answer:   ansStr,
 				Explanation: fmt.Sprintf(
-					"The differential equation has particular solution \\(y_p = \\frac{%d}{%d} = %d\\) and homogeneous solution \\(y_h = C e^{-%d x}\\). Setting \\(x = 0\\) gives \\(y(0) = %d + C = %d\\), so \\(C = %d - %d = %d\\).",
+					"A equação diferencial tem solução particular \\(y_p = \\frac{%d}{%d} = %d\\) e solução homogênea \\(y_h = C e^{-%d x}\\). Fazer \\(x = 0\\) dá \\(y(0) = %d + C = %d\\), logo \\(C = %d - %d = %d\\).",
 					b, a, k, a, k, y0, y0, k, constC,
 				),
 			}
@@ -281,7 +281,7 @@ func (g *linearFirstGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			k := smallInt(1, 8+int(ctx.Difficulty*3))
 			b := a * k
 			ansStr := fmt.Sprintf("%d", k)
-			q := fmt.Sprintf("For the stable first-order linear differential equation \\(y' + %d y = %d\\), what is the long-term equilibrium limit \\(\\lim_{x \\to \\infty} y(x)\\)?", a, b)
+			q := fmt.Sprintf("Para a equação diferencial linear de primeira ordem estável \\(y' + %d y = %d\\), qual é o limite de equilíbrio de longo prazo \\(\\lim_{x \\to \\infty} y(x)\\)?", a, b)
 			if strings.Contains(q, ansStr) {
 				continue
 			}
@@ -289,7 +289,7 @@ func (g *linearFirstGen) Generate(ctx generator.GeneratorContext) generator.Prob
 				Question: q,
 				Answer:   ansStr,
 				Explanation: fmt.Sprintf(
-					"The general solution is \\(y(x) = %d + C e^{-%d x}\\). Because the damping coefficient %d is positive, the transient exponential term \\(C e^{-%d x} \\to 0\\) as \\(x \\to \\infty\\). Thus the steady-state equilibrium limit is %d.",
+					"A solução geral é \\(y(x) = %d + C e^{-%d x}\\). Como o coeficiente de amortecimento %d é positivo, o termo exponencial transiente \\(C e^{-%d x} \\to 0\\) quando \\(x \\to \\infty\\). Assim, o limite de equilíbrio estacionário é %d.",
 					k, a, a, a, k,
 				),
 			}
@@ -305,7 +305,7 @@ func (g *linearFirstGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			}
 			val := y0 * xPow
 			ansStr := fmt.Sprintf("%d", val)
-			q := fmt.Sprintf("Solve the initial value problem \\(x y' - %d y = 0\\) with \\(y(1) = %d\\) for \\(x > 0\\). What is the value of \\(y(%d)\\)?", k, y0, x1)
+			q := fmt.Sprintf("Resolva o problema de valor inicial \\(x y' - %d y = 0\\) com \\(y(1) = %d\\) para \\(x > 0\\). Qual é o valor de \\(y(%d)\\)?", k, y0, x1)
 			if strings.Contains(q, ansStr) {
 				continue
 			}
@@ -313,7 +313,7 @@ func (g *linearFirstGen) Generate(ctx generator.GeneratorContext) generator.Prob
 				Question: q,
 				Answer:   ansStr,
 				Explanation: fmt.Sprintf(
-					"Separating variables yields \\(\\frac{dy}{y} = \\frac{%d}{x} dx\\), giving \\(\\ln|y| = %d \\ln x + C\\) and general solution \\(y(x) = C x^{%d}\\). Applying initial condition \\(y(1) = %d\\) yields \\(C(1)^{%d} = %d\\), so \\(y(x) = %d x^{%d}\\). Evaluating at \\(x = %d\\) gives %d.",
+					"Separar as variáveis resulta em \\(\\frac{dy}{y} = \\frac{%d}{x} dx\\), dando \\(\\ln|y| = %d \\ln x + C\\) e solução geral \\(y(x) = C x^{%d}\\). Aplicar a condição inicial \\(y(1) = %d\\) resulta em \\(C(1)^{%d} = %d\\), logo \\(y(x) = %d x^{%d}\\). Avaliar em \\(x = %d\\) dá %d.",
 					k, k, k, y0, k, y0, y0, k, x1, val,
 				),
 			}
@@ -326,7 +326,7 @@ func (g *linearFirstGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			m := smallInt(1, 5)
 			c := k + a*m
 			ansStr := fmt.Sprintf("%d", m)
-			q := fmt.Sprintf("The differential equation \\(y' + %d y = %d x + %d\\) possesses a linear particular solution of the form \\(y_p(x) = A x + B\\). What is the value of the constant coefficient \\(B\\)?", a, b, c)
+			q := fmt.Sprintf("A equação diferencial \\(y' + %d y = %d x + %d\\) possui uma solução particular linear da forma \\(y_p(x) = A x + B\\). Qual é o valor do coeficiente constante \\(B\\)?", a, b, c)
 			if strings.Contains(q, ansStr) {
 				continue
 			}
@@ -334,7 +334,7 @@ func (g *linearFirstGen) Generate(ctx generator.GeneratorContext) generator.Prob
 				Question: q,
 				Answer:   ansStr,
 				Explanation: fmt.Sprintf(
-					"Substituting \\(y_p = A x + B\\) into the differential equation gives \\(A + %d(A x + B) = %d A x + (A + %d B) = %d x + %d\\). Equating coefficients of \\(x\\) yields \\(%d A = %d\\), so \\(A = %d\\). Equating constant terms gives \\(%d + %d B = %d\\), so \\(%d B = %d\\), which yields \\(B = %d\\).",
+					"Substituir \\(y_p = A x + B\\) na equação diferencial dá \\(A + %d(A x + B) = %d A x + (A + %d B) = %d x + %d\\). Igualar os coeficientes de \\(x\\) resulta em \\(%d A = %d\\), logo \\(A = %d\\). Igualar os termos constantes dá \\(%d + %d B = %d\\), logo \\(%d B = %d\\), o que resulta em \\(B = %d\\).",
 					a, a, a, b, c, a, b, k, k, a, c, a, c-k, m,
 				),
 			}
@@ -357,7 +357,7 @@ func (g *exactGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			d := smallInt(1, 8)
 			kVal := 3 * c
 			ansStr := fmt.Sprintf("%d", kVal)
-			q := fmt.Sprintf("What value of the constant \\(k\\) makes the differential equation \\((k x^2 y + %d x) dx + (%d x^3 + %d y) dy = 0\\) exact?", b, c, d)
+			q := fmt.Sprintf("Qual valor da constante \\(k\\) torna a equação diferencial \\((k x^2 y + %d x) dx + (%d x^3 + %d y) dy = 0\\) exata?", b, c, d)
 			if strings.Contains(q, ansStr) {
 				continue
 			}
@@ -365,7 +365,7 @@ func (g *exactGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 				Question: q,
 				Answer:   ansStr,
 				Explanation: fmt.Sprintf(
-					"A first-order differential equation \\(M dx + N dy = 0\\) is exact when \\(\\frac{\\partial M}{\\partial y} = \\frac{\\partial N}{\\partial x}\\). Here \\(\\frac{\\partial M}{\\partial y} = k x^2\\) and \\(\\frac{\\partial N}{\\partial x} = 3(%d) x^2 = %d x^2\\). Equating partial derivatives gives \\(k = %d\\).",
+					"Uma equação diferencial de primeira ordem \\(M dx + N dy = 0\\) é exata quando \\(\\frac{\\partial M}{\\partial y} = \\frac{\\partial N}{\\partial x}\\). Aqui \\(\\frac{\\partial M}{\\partial y} = k x^2\\) e \\(\\frac{\\partial N}{\\partial x} = 3(%d) x^2 = %d x^2\\). Igualar as derivadas parciais dá \\(k = %d\\).",
 					c, kVal, kVal,
 				),
 			}
@@ -378,7 +378,7 @@ func (g *exactGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			y0 := smallInt(1, 3)
 			val := 2 * a * x0 * y0
 			ansStr := fmt.Sprintf("%d", val)
-			q := fmt.Sprintf("For the differential equation \\(M dx + N dy = 0\\) with \\(M(x, y) = %d x y^2 + %d x^2\\), what is the value of the partial derivative \\(\\frac{\\partial M}{\\partial y}\\) evaluated at the point \\((%d, %d)\\)?", a, b, x0, y0)
+			q := fmt.Sprintf("Para a equação diferencial \\(M dx + N dy = 0\\) com \\(M(x, y) = %d x y^2 + %d x^2\\), qual é o valor da derivada parcial \\(\\frac{\\partial M}{\\partial y}\\) avaliada no ponto \\((%d, %d)\\)?", a, b, x0, y0)
 			if strings.Contains(q, ansStr) {
 				continue
 			}
@@ -386,7 +386,7 @@ func (g *exactGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 				Question: q,
 				Answer:   ansStr,
 				Explanation: fmt.Sprintf(
-					"Differentiating \\(M(x, y) = %d x y^2 + %d x^2\\) with respect to \\(y\\) treats \\(x\\) as constant, giving \\(\\frac{\\partial M}{\\partial y} = 2(%d) x y = %d x y\\). Evaluating at \\((%d, %d)\\) gives \\(%d(%d)(%d) = %d\\).",
+					"Derivar \\(M(x, y) = %d x y^2 + %d x^2\\) em relação a \\(y\\) trata \\(x\\) como constante, dando \\(\\frac{\\partial M}{\\partial y} = 2(%d) x y = %d x y\\). Avaliar em \\((%d, %d)\\) dá \\(%d(%d)(%d) = %d\\).",
 					a, b, a, 2*a, x0, y0, 2*a, x0, y0, val,
 				),
 			}
@@ -400,7 +400,7 @@ func (g *exactGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			y0 := smallInt(1, 3)
 			val := a*x0*x0*y0 + b*x0*x0 + c*y0*y0
 			ansStr := fmt.Sprintf("%d", val)
-			q := fmt.Sprintf("The exact differential equation \\((%d x y + %d x) dx + (%d x^2 + %d y) dy = 0\\) possesses a potential function \\(\\Psi(x, y)\\) such that \\(d\\Psi = M dx + N dy\\) and \\(\\Psi(0, 0) = 0\\). Evaluate \\(\\Psi(%d, %d)\\).", 2*a, 2*b, a, 2*c, x0, y0)
+			q := fmt.Sprintf("A equação diferencial exata \\((%d x y + %d x) dx + (%d x^2 + %d y) dy = 0\\) possui uma função potencial \\(\\Psi(x, y)\\) tal que \\(d\\Psi = M dx + N dy\\) e \\(\\Psi(0, 0) = 0\\). Calcule \\(\\Psi(%d, %d)\\).", 2*a, 2*b, a, 2*c, x0, y0)
 			if strings.Contains(q, ansStr) {
 				continue
 			}
@@ -408,7 +408,7 @@ func (g *exactGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 				Question: q,
 				Answer:   ansStr,
 				Explanation: fmt.Sprintf(
-					"Integrating \\(M(x, y)\\) with respect to \\(x\\) yields \\(\\Psi(x, y) = %d x^2 y + %d x^2 + g(y)\\). Differentiating with respect to \\(y\\) gives \\(\\frac{\\partial \\Psi}{\\partial y} = %d x^2 + g'(y) = %d x^2 + %d y\\), meaning \\(g'(y) = %d y\\) and \\(g(y) = %d y^2\\). With \\(\\Psi(0,0)=0\\), the potential function is \\(\\Psi(x, y) = %d x^2 y + %d x^2 + %d y^2\\). Evaluating at \\((%d, %d)\\) gives %d.",
+					"Integrar \\(M(x, y)\\) em relação a \\(x\\) resulta em \\(\\Psi(x, y) = %d x^2 y + %d x^2 + g(y)\\). Derivar em relação a \\(y\\) dá \\(\\frac{\\partial \\Psi}{\\partial y} = %d x^2 + g'(y) = %d x^2 + %d y\\), ou seja, \\(g'(y) = %d y\\) e \\(g(y) = %d y^2\\). Com \\(\\Psi(0,0)=0\\), a função potencial é \\(\\Psi(x, y) = %d x^2 y + %d x^2 + %d y^2\\). Avaliar em \\((%d, %d)\\) dá %d.",
 					a, b, a, a, 2*c, 2*c, c, a, b, c, x0, y0, val,
 				),
 			}
@@ -418,7 +418,7 @@ func (g *exactGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			p := smallInt(2, 5+int(ctx.Difficulty*2))
 			coeff := p + 1
 			ansStr := fmt.Sprintf("%d", p)
-			q := fmt.Sprintf("The differential equation \\((%d y) dx + x dy = 0\\) is not exact, but multiplying by an integrating factor of the form \\(\\mu(x) = x^p\\) transforms it into an exact equation. What is the value of the exponent \\(p\\)?", coeff)
+			q := fmt.Sprintf("A equação diferencial \\((%d y) dx + x dy = 0\\) não é exata, mas multiplicá-la por um fator integrante da forma \\(\\mu(x) = x^p\\) a transforma em uma equação exata. Qual é o valor do expoente \\(p\\)?", coeff)
 			if strings.Contains(q, ansStr) {
 				continue
 			}
@@ -426,7 +426,7 @@ func (g *exactGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 				Question: q,
 				Answer:   ansStr,
 				Explanation: fmt.Sprintf(
-					"Computing \\(\\frac{1}{N}\\left(\\frac{\\partial M}{\\partial y} - \\frac{\\partial N}{\\partial x}\\right) = \\frac{%d - 1}{x} = \\frac{%d}{x}\\). The integrating factor is \\(\\mu(x) = \\exp\\left(\\int \\frac{%d}{x} dx\\right) = x^{%d}\\), giving exponent \\(p = %d\\).",
+					"Calcular \\(\\frac{1}{N}\\left(\\frac{\\partial M}{\\partial y} - \\frac{\\partial N}{\\partial x}\\right) = \\frac{%d - 1}{x} = \\frac{%d}{x}\\). O fator integrante é \\(\\mu(x) = \\exp\\left(\\int \\frac{%d}{x} dx\\right) = x^{%d}\\), dando expoente \\(p = %d\\).",
 					coeff, p, p, p, p,
 				),
 			}
@@ -440,7 +440,7 @@ func (g *exactGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			y0 := smallInt(1, 3)
 			constC := a*x0*x0 + b*x0*y0 + c*y0*y0
 			ansStr := fmt.Sprintf("%d", constC)
-			q := fmt.Sprintf("The exact differential equation \\((%d x + %d y) dx + (%d x + %d y) dy = 0\\) has first integral \\(%d x^2 + %d x y + %d y^2 = C\\). Given the initial condition \\(y(%d) = %d\\), what is the value of the constant \\(C\\)?", 2*a, b, b, 2*c, a, b, c, x0, y0)
+			q := fmt.Sprintf("A equação diferencial exata \\((%d x + %d y) dx + (%d x + %d y) dy = 0\\) tem primeira integral \\(%d x^2 + %d x y + %d y^2 = C\\). Dada a condição inicial \\(y(%d) = %d\\), qual é o valor da constante \\(C\\)?", 2*a, b, b, 2*c, a, b, c, x0, y0)
 			if strings.Contains(q, ansStr) {
 				continue
 			}
@@ -448,7 +448,7 @@ func (g *exactGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 				Question: q,
 				Answer:   ansStr,
 				Explanation: fmt.Sprintf(
-					"Substituting the initial condition \\(x = %d\\) and \\(y = %d\\) into the first integral yields \\(C = %d(%d)^2 + %d(%d)(%d) + %d(%d)^2 = %d + %d + %d = %d\\).",
+					"Substituir a condição inicial \\(x = %d\\) e \\(y = %d\\) na primeira integral resulta em \\(C = %d(%d)^2 + %d(%d)(%d) + %d(%d)^2 = %d + %d + %d = %d\\).",
 					x0, y0, a, x0, b, x0, y0, c, y0, a*x0*x0, b*x0*y0, c*y0*y0, constC,
 				),
 			}
@@ -460,7 +460,7 @@ type homogeneousGen struct{}
 
 func (g *homogeneousGen) AnswerFormat() generator.AnswerFormat {
 	return generator.AnswerFormat{
-		Hint:      "Select the option or enter the answer",
+		Hint:      "Selecione a opção ou insira a resposta",
 		InputMode: "text",
 	}
 }
@@ -489,12 +489,12 @@ func (g *homogeneousGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			sumR := r1 + r2
 			prodR := r1 * r2
 			ansStr := fmt.Sprintf("%d", r2)
-			q := fmt.Sprintf("What is the larger characteristic root \\(r\\) of the differential equation \\(y'' - %d y' + %d y = 0\\)?", sumR, prodR)
+			q := fmt.Sprintf("Qual é a maior raiz característica \\(r\\) da equação diferencial \\(y'' - %d y' + %d y = 0\\)?", sumR, prodR)
 			if strings.Contains(q, ansStr) {
 				continue
 			}
 			ex := fmt.Sprintf(
-				"The characteristic equation is \\(r^2 - %d r + %d = (r - %d)(r - %d) = 0\\). The roots are \\(r = %d\\) and \\(r = %d\\), so the larger root is %d.",
+				"A equação característica é \\(r^2 - %d r + %d = (r - %d)(r - %d) = 0\\). As raízes são \\(r = %d\\) e \\(r = %d\\), logo a maior raiz é %d.",
 				sumR, prodR, r1, r2, r1, r2, r2,
 			)
 			return generator.Problem{
@@ -522,11 +522,11 @@ func (g *homogeneousGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			choices := []string{correct, dist1, dist2, dist3}
 			rand.Shuffle(len(choices), func(i, j int) { choices[i], choices[j] = choices[j], choices[i] })
 
-			q := fmt.Sprintf("Which expression is the general solution of the differential equation \\(y'' - %d y' + %d y = 0\\)?\n\nA) %s\n\nB) %s\n\nC) %s\n\nD) %s",
+			q := fmt.Sprintf("Qual expressão é a solução geral da equação diferencial \\(y'' - %d y' + %d y = 0\\)?\n\nA) %s\n\nB) %s\n\nC) %s\n\nD) %s",
 				bCoeff, cSq, choices[0], choices[1], choices[2], choices[3])
 
 			ex := fmt.Sprintf(
-				"The characteristic equation is \\(r^2 - %d r + %d = (r - %d)^2 = 0\\), giving repeated root \\(r = %d\\). For a repeated real root, the linearly independent solutions are \\(e^{%d x}\\) and \\(x e^{%d x}\\), yielding general solution %s.",
+				"A equação característica é \\(r^2 - %d r + %d = (r - %d)^2 = 0\\), dando raiz repetida \\(r = %d\\). Para uma raiz real repetida, as soluções linearmente independentes são \\(e^{%d x}\\) e \\(x e^{%d x}\\), resultando na solução geral %s.",
 				bCoeff, cSq, r0, r0, r0, r0, correct,
 			)
 			return generator.Problem{
@@ -547,12 +547,12 @@ func (g *homogeneousGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			cVal := alpha*alpha + beta*beta
 			discNeg := 4 * beta * beta
 			ansStr := fmt.Sprintf("%d", beta)
-			q := fmt.Sprintf("The underdamped differential equation \\(y'' + %d y' + %d y = 0\\) has complex characteristic roots \\(r = -\\alpha \\pm i \\beta\\). What is the oscillatory angular frequency \\(\\beta\\)?", bCoeff, cVal)
+			q := fmt.Sprintf("A equação diferencial subamortecida \\(y'' + %d y' + %d y = 0\\) tem raízes características complexas \\(r = -\\alpha \\pm i \\beta\\). Qual é a frequência angular oscilatória \\(\\beta\\)?", bCoeff, cVal)
 			if strings.Contains(q, ansStr) {
 				continue
 			}
 			ex := fmt.Sprintf(
-				"The characteristic equation is \\(r^2 + %d r + %d = 0\\). By the quadratic formula, \\(r = \\frac{-%d \\pm \\sqrt{(%d)^2 - 4(%d)}}{2} = \\frac{-%d \\pm \\sqrt{-%d}}{2} = -%d \\pm %d i\\). Thus the angular frequency is %d.",
+				"A equação característica é \\(r^2 + %d r + %d = 0\\). Pela fórmula quadrática, \\(r = \\frac{-%d \\pm \\sqrt{(%d)^2 - 4(%d)}}{2} = \\frac{-%d \\pm \\sqrt{-%d}}{2} = -%d \\pm %d i\\). Assim, a frequência angular é %d.",
 				bCoeff, cVal, bCoeff, bCoeff, cVal, bCoeff, discNeg, alpha, beta, beta,
 			)
 			return generator.Problem{
@@ -576,11 +576,11 @@ func (g *homogeneousGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			choices := []string{correct, dist1, dist2, dist3}
 			rand.Shuffle(len(choices), func(i, j int) { choices[i], choices[j] = choices[j], choices[i] })
 
-			q := fmt.Sprintf("Which expression is the general solution of the differential equation \\(y'' - %d y' + %d y = 0\\)?\n\nA) %s\n\nB) %s\n\nC) %s\n\nD) %s",
+			q := fmt.Sprintf("Qual expressão é a solução geral da equação diferencial \\(y'' - %d y' + %d y = 0\\)?\n\nA) %s\n\nB) %s\n\nC) %s\n\nD) %s",
 				sumR, prodR, choices[0], choices[1], choices[2], choices[3])
 
 			ex := fmt.Sprintf(
-				"The characteristic equation is \\(r^2 - %d r + %d = (r - %d)(r - %d) = 0\\), with distinct real roots \\(r_1 = %d\\) and \\(r_2 = %d\\). Therefore the general solution is %s.",
+				"A equação característica é \\(r^2 - %d r + %d = (r - %d)(r - %d) = 0\\), com raízes reais distintas \\(r_1 = %d\\) e \\(r_2 = %d\\). Portanto, a solução geral é %s.",
 				sumR, prodR, r1, r2, r1, r2, correct,
 			)
 			return generator.Problem{
@@ -624,7 +624,7 @@ func (g *homogeneousGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			omegaSq := omega * omega
 			v0 := omega * p.k
 			ansStr := fmt.Sprintf("%d", p.a)
-			q := fmt.Sprintf("The undamped oscillator \\(y'' + %d y = 0\\) satisfies initial displacement \\(y(0) = %d\\) and velocity \\(y'(0) = %d\\). What is the amplitude \\(A\\) of the resulting motion \\(y(t) = A \\cos(\\omega t - \\phi)\\)?", omegaSq, p.y0, v0)
+			q := fmt.Sprintf("O oscilador não amortecido \\(y'' + %d y = 0\\) satisfaz deslocamento inicial \\(y(0) = %d\\) e velocidade \\(y'(0) = %d\\). Qual é a amplitude \\(A\\) do movimento resultante \\(y(t) = A \\cos(\\omega t - \\phi)\\)?", omegaSq, p.y0, v0)
 			if strings.Contains(q, ansStr) {
 				continue
 			}
@@ -632,7 +632,7 @@ func (g *homogeneousGen) Generate(ctx generator.GeneratorContext) generator.Prob
 				Question: q,
 				Answer:   ansStr,
 				Explanation: fmt.Sprintf(
-					"The natural frequency is \\(\\omega = \\sqrt{%d} = %d\\). The solution is \\(y(t) = %d \\cos(%d t) + %d \\sin(%d t)\\). The amplitude is \\(A = \\sqrt{(%d)^2 + (%d)^2} = \\sqrt{%d + %d} = \\sqrt{%d} = %d\\).",
+					"A frequência natural é \\(\\omega = \\sqrt{%d} = %d\\). A solução é \\(y(t) = %d \\cos(%d t) + %d \\sin(%d t)\\). A amplitude é \\(A = \\sqrt{(%d)^2 + (%d)^2} = \\sqrt{%d + %d} = \\sqrt{%d} = %d\\).",
 					omegaSq, omega, p.y0, omega, p.k, omega, p.y0, p.k, p.y0*p.y0, p.k*p.k, p.a*p.a, p.a,
 				),
 			}
@@ -654,10 +654,10 @@ func (g *nonhomogeneousGen) Generate(ctx generator.GeneratorContext) generator.P
 			m := smallInt(1, 7+int(ctx.Difficulty*3))
 			kVal := c * m
 			prob = generator.Problem{
-				Question: fmt.Sprintf("Find the constant particular solution \\(y_p\\) for the differential equation \\(y'' + %dy' + %dy = %d\\).", b, c, kVal),
+				Question: fmt.Sprintf("Encontre a solução particular constante \\(y_p\\) para a equação diferencial \\(y'' + %dy' + %dy = %d\\).", b, c, kVal),
 				Answer:   fmt.Sprintf("%d", m),
 				Explanation: fmt.Sprintf(
-					"For a constant particular solution \\(y_p = A\\), the derivatives vanish: \\(y_p' = 0\\) and \\(y_p'' = 0\\). Substituting gives \\(0 + 0 + %d A = %d\\), which yields \\(A = \\frac{%d}{%d} = %d\\).",
+					"Para uma solução particular constante \\(y_p = A\\), as derivadas se anulam: \\(y_p' = 0\\) e \\(y_p'' = 0\\). Substituindo, obtém-se \\(0 + 0 + %d A = %d\\), o que resulta em \\(A = \\frac{%d}{%d} = %d\\).",
 					c, kVal, kVal, c, m,
 				),
 			}
@@ -668,10 +668,10 @@ func (g *nonhomogeneousGen) Generate(ctx generator.GeneratorContext) generator.P
 			a := smallInt(1, 4)
 			b := a * omega0 * omega0
 			prob = generator.Problem{
-				Question: fmt.Sprintf("At what driving angular frequency \\(\\omega\\) does pure resonance occur for the driven undamped oscillator \\(%d y'' + %d y = \\cos(\\omega t)\\)?", a, b),
+				Question: fmt.Sprintf("Em qual frequência angular de excitação \\(\\omega\\) ocorre ressonância pura para o oscilador não amortecido forçado \\(%d y'' + %d y = \\cos(\\omega t)\\)?", a, b),
 				Answer:   fmt.Sprintf("%d", omega0),
 				Explanation: fmt.Sprintf(
-					"Pure resonance occurs when the driving frequency matches the natural frequency \\(\\omega_0 = \\sqrt{\\frac{%d}{%d}} = %d\\).",
+					"A ressonância pura ocorre quando a frequência de excitação coincide com a frequência natural \\(\\omega_0 = \\sqrt{\\frac{%d}{%d}} = %d\\).",
 					b, a, omega0,
 				),
 			}
@@ -686,10 +686,10 @@ func (g *nonhomogeneousGen) Generate(ctx generator.GeneratorContext) generator.P
 			denom := bSq - aSq
 			kVal := m * denom
 			prob = generator.Problem{
-				Question: fmt.Sprintf("The differential equation \\(y'' - %d y = %d e^{%d x}\\) has a particular solution of the form \\(y_p(x) = A e^{%d x}\\). What is the value of the amplitude coefficient \\(A\\)?", aSq, kVal, b, b),
+				Question: fmt.Sprintf("A equação diferencial \\(y'' - %d y = %d e^{%d x}\\) tem uma solução particular da forma \\(y_p(x) = A e^{%d x}\\). Qual é o valor do coeficiente de amplitude \\(A\\)?", aSq, kVal, b, b),
 				Answer:   fmt.Sprintf("%d", m),
 				Explanation: fmt.Sprintf(
-					"Computing derivatives gives \\(y_p' = %d A e^{%d x}\\) and \\(y_p'' = %d A e^{%d x}\\). Substituting into the differential equation yields \\((%d - %d) A e^{%d x} = %d A e^{%d x} = %d e^{%d x}\\). Solving for \\(A\\) gives \\(A = \\frac{%d}{%d} = %d\\).",
+					"Calculando as derivadas, obtém-se \\(y_p' = %d A e^{%d x}\\) e \\(y_p'' = %d A e^{%d x}\\). Substituindo na equação diferencial, obtém-se \\((%d - %d) A e^{%d x} = %d A e^{%d x} = %d e^{%d x}\\). Resolvendo para \\(A\\), obtém-se \\(A = \\frac{%d}{%d} = %d\\).",
 					b, b, bSq, b, bSq, aSq, b, denom, b, kVal, b, kVal, denom, m,
 				),
 			}
@@ -700,10 +700,10 @@ func (g *nonhomogeneousGen) Generate(ctx generator.GeneratorContext) generator.P
 			m := smallInt(1, 6)
 			kVal := c * m
 			prob = generator.Problem{
-				Question: fmt.Sprintf("The differential equation \\(y'' + %d y = %d x\\) has a particular solution \\(y_p(x) = A_1 x + A_0\\). What is the value of the linear coefficient \\(A_1\\)?", c, kVal),
+				Question: fmt.Sprintf("A equação diferencial \\(y'' + %d y = %d x\\) tem uma solução particular \\(y_p(x) = A_1 x + A_0\\). Qual é o valor do coeficiente linear \\(A_1\\)?", c, kVal),
 				Answer:   fmt.Sprintf("%d", m),
 				Explanation: fmt.Sprintf(
-					"For \\(y_p(x) = A_1 x + A_0\\), the second derivative is \\(y_p'' = 0\\). Substituting into the differential equation gives \\(0 + %d(A_1 x + A_0) = %d A_1 x + %d A_0 = %d x\\). Equating linear coefficients yields \\(%d A_1 = %d\\), so \\(A_1 = %d\\).",
+					"Para \\(y_p(x) = A_1 x + A_0\\), a segunda derivada é \\(y_p'' = 0\\). Substituindo na equação diferencial, obtém-se \\(0 + %d(A_1 x + A_0) = %d A_1 x + %d A_0 = %d x\\). Igualando os coeficientes lineares, obtém-se \\(%d A_1 = %d\\), logo \\(A_1 = %d\\).",
 					c, c, c, kVal, c, kVal, m,
 				),
 			}
@@ -720,10 +720,10 @@ func (g *nonhomogeneousGen) Generate(ctx generator.GeneratorContext) generator.P
 			kVal := m * omegaSq
 			constC1 := y0 - m
 			prob = generator.Problem{
-				Question: fmt.Sprintf("For the initial value problem \\(y'' + %d y = %d\\) with initial conditions \\(y(0) = %d\\) and \\(y'(0) = 0\\), the general solution is \\(y(x) = C_1 \\cos(%d x) + y_p\\) where \\(y_p\\) is a constant particular solution. What is the value of the constant \\(C_1\\)?", omegaSq, kVal, y0, omega),
+				Question: fmt.Sprintf("Para o problema de valor inicial \\(y'' + %d y = %d\\) com condições iniciais \\(y(0) = %d\\) e \\(y'(0) = 0\\), a solução geral é \\(y(x) = C_1 \\cos(%d x) + y_p\\), em que \\(y_p\\) é uma solução particular constante. Qual é o valor da constante \\(C_1\\)?", omegaSq, kVal, y0, omega),
 				Answer:   fmt.Sprintf("%d", constC1),
 				Explanation: fmt.Sprintf(
-					"The constant particular solution is \\(y_p = \\frac{%d}{%d} = %d\\). The general solution with zero initial velocity is \\(y(x) = C_1 \\cos(%d x) + %d\\). Applying initial condition \\(y(0) = C_1 + %d = %d\\) yields \\(C_1 = %d - %d = %d\\).",
+					"A solução particular constante é \\(y_p = \\frac{%d}{%d} = %d\\). A solução geral com velocidade inicial nula é \\(y(x) = C_1 \\cos(%d x) + %d\\). Aplicando a condição inicial \\(y(0) = C_1 + %d = %d\\), obtém-se \\(C_1 = %d - %d = %d\\).",
 					kVal, omegaSq, m, omega, m, m, y0, y0, m, constC1,
 				),
 			}
@@ -737,9 +737,9 @@ func (g *nonhomogeneousGen) Generate(ctx generator.GeneratorContext) generator.P
 	}
 	// Fallback that is provably free of read-off
 	return generator.Problem{
-		Question:    "Find the constant particular solution \\(y_p\\) for the differential equation \\(y'' + 4y' + 3y = 21\\).",
+		Question:    "Encontre a solução particular constante \\(y_p\\) para a equação diferencial \\(y'' + 4y' + 3y = 21\\).",
 		Answer:      "7",
-		Explanation: "Setting derivatives to 0 gives 3*y_p = 21, hence y_p = 7.",
+		Explanation: "Igualando as derivadas a 0, obtém-se 3*y_p = 21, logo y_p = 7.",
 	}
 }
 
@@ -755,27 +755,27 @@ func (g *laplaceGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		s0 := a + d
 		k := m * d
 		return generator.Problem{
-			Question:    fmt.Sprintf("Evaluate the Laplace transform \\(\\mathcal{L}\\{%d e^{%d t}\\}(s)\\) at \\(s = %d\\).", k, a, s0),
+			Question:    fmt.Sprintf("Calcule a transformada de Laplace \\(\\mathcal{L}\\{%d e^{%d t}\\}(s)\\) em \\(s = %d\\).", k, a, s0),
 			Answer:      fmt.Sprintf("%d", m),
-			Explanation: fmt.Sprintf("The Laplace transform is \\(\\mathcal{L}\\{e^{at}\\}(s) = 1/(s - a)\\). Thus \\(\\mathcal{L}\\{%d e^{%d t}\\}(s) = %d / (s - %d)\\). At \\(s = %d\\), the value is %d / %d = %d.", k, a, k, a, s0, k, d, m),
+			Explanation: fmt.Sprintf("A transformada de Laplace é \\(\\mathcal{L}\\{e^{at}\\}(s) = 1/(s - a)\\). Assim, \\(\\mathcal{L}\\{%d e^{%d t}\\}(s) = %d / (s - %d)\\). Em \\(s = %d\\), o valor é %d / %d = %d.", k, a, k, a, s0, k, d, m),
 		}
 	case 1:
 		s0 := smallInt(2, 4)
 		m := smallInt(1, 4+int(ctx.Difficulty*3))
 		k := m * s0 * s0
 		return generator.Problem{
-			Question:    fmt.Sprintf("Evaluate the Laplace transform \\(\\mathcal{L}\\{%d t\\}(s)\\) at \\(s = %d\\).", k, s0),
+			Question:    fmt.Sprintf("Calcule a transformada de Laplace \\(\\mathcal{L}\\{%d t\\}(s)\\) em \\(s = %d\\).", k, s0),
 			Answer:      fmt.Sprintf("%d", m),
-			Explanation: fmt.Sprintf("The Laplace transform of \\(t\\) is \\(\\mathcal{L}\\{t\\}(s) = 1/s^2\\). Thus \\(\\mathcal{L}\\{%d t\\}(%d) = %d / %d^2 = %d\\).", k, s0, k, s0, m),
+			Explanation: fmt.Sprintf("A transformada de Laplace de \\(t\\) é \\(\\mathcal{L}\\{t\\}(s) = 1/s^2\\). Assim, \\(\\mathcal{L}\\{%d t\\}(%d) = %d / %d^2 = %d\\).", k, s0, k, s0, m),
 		}
 	case 2:
 		s0 := smallInt(2, 5)
 		m := smallInt(2, 6+int(ctx.Difficulty*4))
 		k := m * s0
 		return generator.Problem{
-			Question:    fmt.Sprintf("Evaluate the Laplace transform \\(\\mathcal{L}\\{%d\\}(s)\\) at \\(s = %d\\).", k, s0),
+			Question:    fmt.Sprintf("Calcule a transformada de Laplace \\(\\mathcal{L}\\{%d\\}(s)\\) em \\(s = %d\\).", k, s0),
 			Answer:      fmt.Sprintf("%d", m),
-			Explanation: fmt.Sprintf("The Laplace transform of a constant \\(k\\) is \\(k/s\\). Evaluating at \\(s = %d\\) gives %d / %d = %d.", s0, k, s0, m),
+			Explanation: fmt.Sprintf("A transformada de Laplace de uma constante \\(k\\) é \\(k/s\\). Calculando em \\(s = %d\\), obtém-se %d / %d = %d.", s0, k, s0, m),
 		}
 	case 3:
 		a := smallInt(1, 3)
@@ -784,9 +784,9 @@ func (g *laplaceGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		s0 := a + d
 		k := m * d * d
 		return generator.Problem{
-			Question:    fmt.Sprintf("By the first shifting theorem, evaluate \\(\\mathcal{L}\\{%d t e^{%d t}\\}(s)\\) at \\(s = %d\\).", k, a, s0),
+			Question:    fmt.Sprintf("Pelo primeiro teorema do deslocamento, calcule \\(\\mathcal{L}\\{%d t e^{%d t}\\}(s)\\) em \\(s = %d\\).", k, a, s0),
 			Answer:      fmt.Sprintf("%d", m),
-			Explanation: fmt.Sprintf("By the first shifting theorem, \\(\\mathcal{L}\\{t e^{at}\\}(s) = 1/(s - a)^2\\). For \\(s = %d\\) and \\(a = %d\\), \\(s - a = %d\\). Thus \\(\\mathcal{L}\\{%d t e^{%d t}\\}(%d) = %d / (%d)^2 = %d\\).", s0, a, d, k, a, s0, k, d, m),
+			Explanation: fmt.Sprintf("Pelo primeiro teorema do deslocamento, \\(\\mathcal{L}\\{t e^{at}\\}(s) = 1/(s - a)^2\\). Para \\(s = %d\\) e \\(a = %d\\), \\(s - a = %d\\). Assim, \\(\\mathcal{L}\\{%d t e^{%d t}\\}(%d) = %d / (%d)^2 = %d\\).", s0, a, d, k, a, s0, k, d, m),
 		}
 	default:
 		s0 := smallInt(2, 5)
@@ -794,9 +794,9 @@ func (g *laplaceGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		y0 := smallInt(1, 5)
 		ans := s0*Y0 - y0
 		return generator.Problem{
-			Question:    fmt.Sprintf("Given \\(y(0) = %d\\) and \\(Y(%d) = %d\\), compute the value of \\(\\mathcal{L}\\{y'\\}(%d) = s Y(s) - y(0)\\).", y0, s0, Y0, s0),
+			Question:    fmt.Sprintf("Dados \\(y(0) = %d\\) e \\(Y(%d) = %d\\), calcule o valor de \\(\\mathcal{L}\\{y'\\}(%d) = s Y(s) - y(0)\\).", y0, s0, Y0, s0),
 			Answer:      fmt.Sprintf("%d", ans),
-			Explanation: fmt.Sprintf("By the derivative property of the Laplace transform, \\(\\mathcal{L}\\{y'\\}(s) = s Y(s) - y(0)\\). Substituting \\(s = %d\\), \\(Y(%d) = %d\\) and \\(y(0) = %d\\) gives (%d)(%d) - %d = %d.", s0, s0, Y0, y0, s0, Y0, y0, ans),
+			Explanation: fmt.Sprintf("Pela propriedade da derivada da transformada de Laplace, \\(\\mathcal{L}\\{y'\\}(s) = s Y(s) - y(0)\\). Substituindo \\(s = %d\\), \\(Y(%d) = %d\\) e \\(y(0) = %d\\), obtém-se (%d)(%d) - %d = %d.", s0, s0, Y0, y0, s0, Y0, y0, ans),
 		}
 	}
 }
@@ -814,10 +814,10 @@ func (g *systemsGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		d := smallInt(1, 6)
 		tr := a + d
 		return generator.Problem{
-			Question: fmt.Sprintf("For the linear system of differential equations \\(x' = %d x + %d y\\) and \\(y' = %d x + %d y\\), what is the trace \\(\\operatorname{tr}(A)\\) of the coefficient matrix \\(A\\)?", a, b, c, d),
+			Question: fmt.Sprintf("Para o sistema linear de equações diferenciais \\(x' = %d x + %d y\\) e \\(y' = %d x + %d y\\), qual é o traço \\(\\operatorname{tr}(A)\\) da matriz de coeficientes \\(A\\)?", a, b, c, d),
 			Answer:   fmt.Sprintf("%d", tr),
 			Explanation: fmt.Sprintf(
-				"The coefficient matrix is \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\). The trace is the sum of the diagonal entries: \\(\\operatorname{tr}(A) = %d + %d = %d\\).",
+				"A matriz de coeficientes é \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\). O traço é a soma das entradas da diagonal: \\(\\operatorname{tr}(A) = %d + %d = %d\\).",
 				a, b, c, d, a, d, tr,
 			),
 		}
@@ -830,10 +830,10 @@ func (g *systemsGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		d := smallInt(1, 5)
 		detA := a*d - b*c
 		return generator.Problem{
-			Question: fmt.Sprintf("For the linear system \\(x' = %d x + %d y\\) and \\(y' = %d x + %d y\\), what is the determinant \\(\\det(A)\\) of the coefficient matrix \\(A\\)?", a, b, c, d),
+			Question: fmt.Sprintf("Para o sistema linear \\(x' = %d x + %d y\\) e \\(y' = %d x + %d y\\), qual é o determinante \\(\\det(A)\\) da matriz de coeficientes \\(A\\)?", a, b, c, d),
 			Answer:   fmt.Sprintf("%d", detA),
 			Explanation: fmt.Sprintf(
-				"The coefficient matrix is \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\). Its determinant is \\(\\det(A) = (%d)(%d) - (%d)(%d) = %d - %d = %d\\).",
+				"A matriz de coeficientes é \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\). Seu determinante é \\(\\det(A) = (%d)(%d) - (%d)(%d) = %d - %d = %d\\).",
 				a, b, c, d, a, d, b, c, a*d, b*c, detA,
 			),
 		}
@@ -845,10 +845,10 @@ func (g *systemsGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		b := smallInt(1, 6)
 		maxL := l2
 		return generator.Problem{
-			Question: fmt.Sprintf("For the coupled system \\(x' = %d x + %d y\\) and \\(y' = %d y\\), what is the largest eigenvalue \\(\\lambda_{\\max}\\) of the system matrix?", l1, b, l2),
+			Question: fmt.Sprintf("Para o sistema acoplado \\(x' = %d x + %d y\\) e \\(y' = %d y\\), qual é o maior autovalor \\(\\lambda_{\\max}\\) da matriz do sistema?", l1, b, l2),
 			Answer:   fmt.Sprintf("%d", maxL),
 			Explanation: fmt.Sprintf(
-				"The coefficient matrix \\(A = \\begin{pmatrix} %d & %d \\\\ 0 & %d \\end{pmatrix}\\) is upper triangular, so its eigenvalues are the diagonal entries %d and %d. The largest eigenvalue is %d.",
+				"A matriz de coeficientes \\(A = \\begin{pmatrix} %d & %d \\\\ 0 & %d \\end{pmatrix}\\) é triangular superior, então seus autovalores são as entradas da diagonal %d e %d. O maior autovalor é %d.",
 				l1, b, l2, l1, l2, maxL,
 			),
 		}
@@ -863,10 +863,10 @@ func (g *systemsGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		vy := b * y0
 		vSq := vx*vx + vy*vy
 		return generator.Problem{
-			Question: fmt.Sprintf("For the system \\(x' = %d x\\) and \\(y' = %d y\\) with initial conditions \\(x(0) = %d\\) and \\(y(0) = %d\\), what is the squared initial speed \\([x'(0)]^2 + [y'(0)]^2\\)?", a, b, x0, y0),
+			Question: fmt.Sprintf("Para o sistema \\(x' = %d x\\) e \\(y' = %d y\\) com condições iniciais \\(x(0) = %d\\) e \\(y(0) = %d\\), qual é o quadrado da velocidade inicial \\([x'(0)]^2 + [y'(0)]^2\\)?", a, b, x0, y0),
 			Answer:   fmt.Sprintf("%d", vSq),
 			Explanation: fmt.Sprintf(
-				"At \\(t = 0\\), the velocity components are \\(x'(0) = %d(%d) = %d\\) and \\(y'(0) = %d(%d) = %d\\). The squared initial speed is \\((%d)^2 + (%d)^2 = %d + %d = %d\\).",
+				"Em \\(t = 0\\), as componentes da velocidade são \\(x'(0) = %d(%d) = %d\\) e \\(y'(0) = %d(%d) = %d\\). O quadrado da velocidade inicial é \\((%d)^2 + (%d)^2 = %d + %d = %d\\).",
 				a, x0, vx, b, y0, vy, vx, vy, vx*vx, vy*vy, vSq,
 			),
 		}
@@ -881,10 +881,10 @@ func (g *systemsGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		detA := a*d - b*c
 		disc := tau*tau - 4*detA
 		return generator.Problem{
-			Question: fmt.Sprintf("For the planar linear system with coefficient matrix \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\), what is the discriminant \\(D = \\tau^2 - 4\\Delta\\) that classifies the phase portrait?", a, b, c, d),
+			Question: fmt.Sprintf("Para o sistema linear plano com matriz de coeficientes \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\), qual é o discriminante \\(D = \\tau^2 - 4\\Delta\\) que classifica o retrato de fase?", a, b, c, d),
 			Answer:   fmt.Sprintf("%d", disc),
 			Explanation: fmt.Sprintf(
-				"The trace is \\(\\tau = %d + %d = %d\\) and determinant is \\(\\Delta = (%d)(%d) - (%d)(%d) = %d - %d = %d\\). The discriminant is \\(D = \\tau^2 - 4\\Delta = (%d)^2 - 4(%d) = %d - %d = %d\\).",
+				"O traço é \\(\\tau = %d + %d = %d\\) e o determinante é \\(\\Delta = (%d)(%d) - (%d)(%d) = %d - %d = %d\\). O discriminante é \\(D = \\tau^2 - 4\\Delta = (%d)^2 - 4(%d) = %d - %d = %d\\).",
 				a, d, tau, a, d, b, c, a*d, b*c, detA, tau, detA, tau*tau, 4*detA, disc,
 			),
 		}
@@ -902,10 +902,10 @@ func (g *variationParamsGen) Generate(ctx generator.GeneratorContext) generator.
 		b := a + smallInt(1, 4)
 		w0 := b - a
 		return generator.Problem{
-			Question: fmt.Sprintf("For the fundamental solutions \\(y_1(x) = e^{%d x}\\) and \\(y_2(x) = e^{%d x}\\), what is the value of the Wronskian \\(W(y_1, y_2)\\) evaluated at \\(x = 0\\)?", a, b),
+			Question: fmt.Sprintf("Para as soluções fundamentais \\(y_1(x) = e^{%d x}\\) e \\(y_2(x) = e^{%d x}\\), qual é o valor do wronskiano \\(W(y_1, y_2)\\) calculado em \\(x = 0\\)?", a, b),
 			Answer:   fmt.Sprintf("%d", w0),
 			Explanation: fmt.Sprintf(
-				"The Wronskian is \\(W(x) = y_1 y_2' - y_1' y_2 = e^{%d x}(%d e^{%d x}) - (%d e^{%d x})e^{%d x} = (%d - %d)e^{%d x} = %d e^{%d x}\\). Evaluating at \\(x = 0\\) yields %d.",
+				"O wronskiano é \\(W(x) = y_1 y_2' - y_1' y_2 = e^{%d x}(%d e^{%d x}) - (%d e^{%d x})e^{%d x} = (%d - %d)e^{%d x} = %d e^{%d x}\\). Calculando em \\(x = 0\\), obtém-se %d.",
 				a, b, b, a, a, b, b, a, a+b, w0, a+b, w0,
 			),
 		}
@@ -915,10 +915,10 @@ func (g *variationParamsGen) Generate(ctx generator.GeneratorContext) generator.
 		omega := smallInt(2, 8+int(ctx.Difficulty*2))
 		omegaSq := omega * omega
 		return generator.Problem{
-			Question: fmt.Sprintf("For the differential equation \\(y'' + %d y = g(x)\\), the homogeneous basis is \\(y_1(x) = \\cos(%d x)\\) and \\(y_2(x) = \\sin(%d x)\\). What is the constant value of their Wronskian \\(W(y_1, y_2)\\)?", omegaSq, omega, omega),
+			Question: fmt.Sprintf("Para a equação diferencial \\(y'' + %d y = g(x)\\), a base homogênea é \\(y_1(x) = \\cos(%d x)\\) e \\(y_2(x) = \\sin(%d x)\\). Qual é o valor constante do wronskiano \\(W(y_1, y_2)\\)?", omegaSq, omega, omega),
 			Answer:   fmt.Sprintf("%d", omega),
 			Explanation: fmt.Sprintf(
-				"Computing the Wronskian yields \\(W(x) = y_1 y_2' - y_1' y_2 = \\cos(%d x)(%d \\cos(%d x)) - (-%d \\sin(%d x))\\sin(%d x) = %d(\\cos^2(%d x) + \\sin^2(%d x)) = %d\\).",
+				"Calcular o wronskiano resulta em \\(W(x) = y_1 y_2' - y_1' y_2 = \\cos(%d x)(%d \\cos(%d x)) - (-%d \\sin(%d x))\\sin(%d x) = %d(\\cos^2(%d x) + \\sin^2(%d x)) = %d\\).",
 				omega, omega, omega, omega, omega, omega, omega, omega, omega, omega,
 			),
 		}
@@ -930,10 +930,10 @@ func (g *variationParamsGen) Generate(ctx generator.GeneratorContext) generator.
 		kVal := m * omega
 		omegaSq := omega * omega
 		return generator.Problem{
-			Question: fmt.Sprintf("In applying variation of parameters to \\(y'' + %d y = %d \\sec(%d x)\\) with \\(y_1 = \\cos(%d x)\\), \\(y_2 = \\sin(%d x)\\) and Wronskian \\(W = %d\\), what is the constant value of the derivative \\(u_2'(x) = \\frac{y_1(x) g(x)}{W(x)}\\)?", omegaSq, kVal, omega, omega, omega, omega),
+			Question: fmt.Sprintf("Ao aplicar a variação dos parâmetros a \\(y'' + %d y = %d \\sec(%d x)\\) com \\(y_1 = \\cos(%d x)\\), \\(y_2 = \\sin(%d x)\\) e wronskiano \\(W = %d\\), qual é o valor constante da derivada \\(u_2'(x) = \\frac{y_1(x) g(x)}{W(x)}\\)?", omegaSq, kVal, omega, omega, omega, omega),
 			Answer:   fmt.Sprintf("%d", m),
 			Explanation: fmt.Sprintf(
-				"Substituting gives \\(u_2'(x) = \\frac{\\cos(%d x) \\cdot %d \\sec(%d x)}{%d} = \\frac{%d}{%d} = %d\\), because \\(\\cos(%d x)\\sec(%d x) = 1\\).",
+				"Substituindo, obtém-se \\(u_2'(x) = \\frac{\\cos(%d x) \\cdot %d \\sec(%d x)}{%d} = \\frac{%d}{%d} = %d\\), pois \\(\\cos(%d x)\\sec(%d x) = 1\\).",
 				omega, kVal, omega, omega, kVal, omega, m, omega, omega,
 			),
 		}
@@ -945,10 +945,10 @@ func (g *variationParamsGen) Generate(ctx generator.GeneratorContext) generator.
 		omegaSq := omega * omega
 		kVal := m * omegaSq
 		return generator.Problem{
-			Question: fmt.Sprintf("For the differential equation \\(y'' + %d y = %d\\), variation of parameters gives a particular solution \\(y_p(x)\\). What is the value of \\(y_p(0)\\)?", omegaSq, kVal),
+			Question: fmt.Sprintf("Para a equação diferencial \\(y'' + %d y = %d\\), a variação dos parâmetros fornece uma solução particular \\(y_p(x)\\). Qual é o valor de \\(y_p(0)\\)?", omegaSq, kVal),
 			Answer:   fmt.Sprintf("%d", m),
 			Explanation: fmt.Sprintf(
-				"The homogeneous solutions are \\(y_1 = \\cos(%d x)\\) and \\(y_2 = \\sin(%d x)\\) with Wronskian \\(W = %d\\). The particular solution is \\(y_p = \\frac{%d}{%d} = %d\\), so \\(y_p(0) = %d\\).",
+				"As soluções homogêneas são \\(y_1 = \\cos(%d x)\\) e \\(y_2 = \\sin(%d x)\\) com wronskiano \\(W = %d\\). A solução particular é \\(y_p = \\frac{%d}{%d} = %d\\), logo \\(y_p(0) = %d\\).",
 				omega, omega, omega, kVal, omegaSq, m, m,
 			),
 		}
@@ -958,10 +958,10 @@ func (g *variationParamsGen) Generate(ctx generator.GeneratorContext) generator.
 		x0 := smallInt(2, 7)
 		ans := x0 * x0
 		return generator.Problem{
-			Question: fmt.Sprintf("For the differential equation with fundamental solutions \\(y_1(x) = x\\) and \\(y_2(x) = x^2\\) (for \\(x > 0\\)), what is the value of the Wronskian \\(W(y_1, y_2)\\) evaluated at \\(x = %d\\)?", x0),
+			Question: fmt.Sprintf("Para a equação diferencial com soluções fundamentais \\(y_1(x) = x\\) e \\(y_2(x) = x^2\\) (para \\(x > 0\\)), qual é o valor do wronskiano \\(W(y_1, y_2)\\) calculado em \\(x = %d\\)?", x0),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"The Wronskian is \\(W(x) = y_1 y_2' - y_1' y_2 = x(2x) - (1)(x^2) = 2x^2 - x^2 = x^2\\). Evaluating at \\(x = %d\\) yields %d.",
+				"O wronskiano é \\(W(x) = y_1 y_2' - y_1' y_2 = x(2x) - (1)(x^2) = 2x^2 - x^2 = x^2\\). Calculando em \\(x = %d\\), obtém-se %d.",
 				x0, ans,
 			),
 		}
@@ -980,9 +980,9 @@ func (g *convolutionGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		tVal := smallInt(1, 3+int(ctx.Difficulty*2))
 		ans := k * b * tVal * tVal
 		return generator.Problem{
-			Question:    fmt.Sprintf("Compute the convolution value \\((f * g)(%d)\\) where \\(f(t) = %d\\) and \\(g(t) = %d t\\).", tVal, a, b),
+			Question:    fmt.Sprintf("Calcule o valor da convolução \\((f * g)(%d)\\) onde \\(f(t) = %d\\) e \\(g(t) = %d t\\).", tVal, a, b),
 			Answer:      fmt.Sprintf("%d", ans),
-			Explanation: fmt.Sprintf("The continuous convolution is \\((f * g)(t) = \\int_0^t f(\\tau) g(t - \\tau) d\\tau = \\int_0^t %d \\cdot %d (t - \\tau) d\\tau = %d \\left[ t\\tau - \\frac{\\tau^2}{2} \\right]_0^t = %d \\cdot \\frac{t^2}{2}\\). Evaluating at \\(t = %d\\) gives %d.", a, b, a*b, a*b, tVal, ans),
+			Explanation: fmt.Sprintf("A convolução contínua é \\((f * g)(t) = \\int_0^t f(\\tau) g(t - \\tau) d\\tau = \\int_0^t %d \\cdot %d (t - \\tau) d\\tau = %d \\left[ t\\tau - \\frac{\\tau^2}{2} \\right]_0^t = %d \\cdot \\frac{t^2}{2}\\). Calculando em \\(t = %d\\), obtém-se %d.", a, b, a*b, a*b, tVal, ans),
 		}
 	case 1:
 		k := smallInt(1, 3+int(ctx.Difficulty*2))
@@ -991,9 +991,9 @@ func (g *convolutionGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		tVal := smallInt(1, 3+int(ctx.Difficulty*2))
 		ans := k * b * tVal * tVal
 		return generator.Problem{
-			Question:    fmt.Sprintf("Compute the convolution value \\((f * g)(%d)\\) where \\(f(t) = %d t\\) and \\(g(t) = %d\\).", tVal, a, b),
+			Question:    fmt.Sprintf("Calcule o valor da convolução \\((f * g)(%d)\\) onde \\(f(t) = %d t\\) e \\(g(t) = %d\\).", tVal, a, b),
 			Answer:      fmt.Sprintf("%d", ans),
-			Explanation: fmt.Sprintf("The convolution integral is \\((f * g)(t) = \\int_0^t a \\tau \\cdot b d\\tau = %d \\int_0^t \\tau d\\tau = %d \\frac{t^2}{2}\\). Evaluating at \\(t = %d\\) gives %d.", a*b, a*b, tVal, ans),
+			Explanation: fmt.Sprintf("A integral de convolução é \\((f * g)(t) = \\int_0^t a \\tau \\cdot b d\\tau = %d \\int_0^t \\tau d\\tau = %d \\frac{t^2}{2}\\). Calculando em \\(t = %d\\), obtém-se %d.", a*b, a*b, tVal, ans),
 		}
 	case 2:
 		a := smallInt(2, 5+int(ctx.Difficulty*3))
@@ -1001,9 +1001,9 @@ func (g *convolutionGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		tVal := smallInt(2, 6+int(ctx.Difficulty*4))
 		ans := a * b * tVal
 		return generator.Problem{
-			Question:    fmt.Sprintf("Compute the convolution \\((f * g)(%d)\\) where \\(f(t) = %d\\) and \\(g(t) = %d\\).", tVal, a, b),
+			Question:    fmt.Sprintf("Calcule a convolução \\((f * g)(%d)\\) onde \\(f(t) = %d\\) e \\(g(t) = %d\\).", tVal, a, b),
 			Answer:      fmt.Sprintf("%d", ans),
-			Explanation: fmt.Sprintf("The convolution of two constant functions is \\((f * g)(t) = \\int_0^t %d \\cdot %d d\\tau = %d t\\). At \\(t = %d\\), the value is %d.", a, b, a*b, tVal, ans),
+			Explanation: fmt.Sprintf("A convolução de duas funções constantes é \\((f * g)(t) = \\int_0^t %d \\cdot %d d\\tau = %d t\\). Em \\(t = %d\\), o valor é %d.", a, b, a*b, tVal, ans),
 		}
 	case 3:
 		k := smallInt(1, 2+int(ctx.Difficulty*2))
@@ -1012,9 +1012,9 @@ func (g *convolutionGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		tVal := smallInt(1, 3)
 		ans := k * m * tVal * tVal * tVal
 		return generator.Problem{
-			Question:    fmt.Sprintf("Compute the convolution value \\((f * g)(%d)\\) where \\(f(t) = %d t\\) and \\(g(t) = %d t\\).", tVal, a, m),
+			Question:    fmt.Sprintf("Calcule o valor da convolução \\((f * g)(%d)\\) onde \\(f(t) = %d t\\) e \\(g(t) = %d t\\).", tVal, a, m),
 			Answer:      fmt.Sprintf("%d", ans),
-			Explanation: fmt.Sprintf("The convolution integral is \\((f * g)(t) = \\int_0^t %d \\tau \\cdot %d (t - \\tau) d\\tau = %d \\left[ \\frac{t \\tau^2}{2} - \\frac{\\tau^3}{3} \\right]_0^t = %d \\frac{t^3}{6} = %d t^3\\). Evaluating at \\(t = %d\\) gives %d.", a, m, a*m, a*m, k*m, tVal, ans),
+			Explanation: fmt.Sprintf("A integral de convolução é \\((f * g)(t) = \\int_0^t %d \\tau \\cdot %d (t - \\tau) d\\tau = %d \\left[ \\frac{t \\tau^2}{2} - \\frac{\\tau^3}{3} \\right]_0^t = %d \\frac{t^3}{6} = %d t^3\\). Calculando em \\(t = %d\\), obtém-se %d.", a, m, a*m, a*m, k*m, tVal, ans),
 		}
 	default:
 		k := smallInt(1, 2+int(ctx.Difficulty*2))
@@ -1023,9 +1023,9 @@ func (g *convolutionGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		tVal := smallInt(1, 3)
 		ans := k * m * tVal * tVal * tVal
 		return generator.Problem{
-			Question:    fmt.Sprintf("Compute the convolution value \\((f * g)(%d)\\) where \\(f(t) = %d t^2\\) and \\(g(t) = %d\\).", tVal, a, m),
+			Question:    fmt.Sprintf("Calcule o valor da convolução \\((f * g)(%d)\\) onde \\(f(t) = %d t^2\\) e \\(g(t) = %d\\).", tVal, a, m),
 			Answer:      fmt.Sprintf("%d", ans),
-			Explanation: fmt.Sprintf("The convolution integral is \\((f * g)(t) = \\int_0^t %d \\tau^2 \\cdot %d d\\tau = %d \\left[ \\frac{\\tau^3}{3} \\right]_0^t = %d t^3\\). Evaluating at \\(t = %d\\) gives %d.", a, m, a*m, k*m, tVal, ans),
+			Explanation: fmt.Sprintf("A integral de convolução é \\((f * g)(t) = \\int_0^t %d \\tau^2 \\cdot %d d\\tau = %d \\left[ \\frac{\\tau^3}{3} \\right]_0^t = %d t^3\\). Calculando em \\(t = %d\\), obtém-se %d.", a, m, a*m, k*m, tVal, ans),
 		}
 	}
 }
@@ -1042,9 +1042,9 @@ func (g *linearPhaseGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		c := smallInt(-4, 4)
 		ans := a*d - b*c
 		return generator.Problem{
-			Question:    fmt.Sprintf("For the planar linear autonomous system \\(x' = Ax\\) with \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\), compute the determinant \\(\\det(A)\\).", a, b, c, d),
+			Question:    fmt.Sprintf("Para o sistema linear autônomo planar \\(x' = Ax\\) com \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\), calcule o determinante \\(\\det(A)\\).", a, b, c, d),
 			Answer:      fmt.Sprintf("%d", ans),
-			Explanation: fmt.Sprintf("The determinant of matrix \\(A\\) is \\(\\det(A) = (%d)(%d) - (%d)(%d) = %d\\).", a, d, b, c, ans),
+			Explanation: fmt.Sprintf("O determinante da matriz \\(A\\) é \\(\\det(A) = (%d)(%d) - (%d)(%d) = %d\\).", a, d, b, c, ans),
 		}
 	case 1:
 		a := smallInt(-6, 6)
@@ -1053,9 +1053,9 @@ func (g *linearPhaseGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		b := smallInt(-4, 4)
 		c := smallInt(-4, 4)
 		return generator.Problem{
-			Question:    fmt.Sprintf("For the planar linear system \\(x' = Ax\\) with \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\), compute the trace \\(\\operatorname{tr}(A)\\).", a, b, c, d),
+			Question:    fmt.Sprintf("Para o sistema linear planar \\(x' = Ax\\) com \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\), calcule o traço \\(\\operatorname{tr}(A)\\).", a, b, c, d),
 			Answer:      fmt.Sprintf("%d", ans),
-			Explanation: fmt.Sprintf("The trace is the sum of diagonal elements: \\(\\operatorname{tr}(A) = %d + (%d) = %d\\).", a, d, ans),
+			Explanation: fmt.Sprintf("O traço é a soma dos elementos da diagonal: \\(\\operatorname{tr}(A) = %d + (%d) = %d\\).", a, d, ans),
 		}
 	case 2:
 		a := smallInt(-4, 4)
@@ -1066,9 +1066,9 @@ func (g *linearPhaseGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		delta := a*d - b*c
 		ans := tau*tau - 4*delta
 		return generator.Problem{
-			Question:    fmt.Sprintf("For the planar linear autonomous system \\(x' = Ax\\) with \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\), compute the characteristic discriminant \\(\\mathcal{D} = \\tau^2 - 4\\Delta\\), where \\(\\tau = \\operatorname{tr}(A)\\) and \\(\\Delta = \\det(A)\\).", a, b, c, d),
+			Question:    fmt.Sprintf("Para o sistema linear autônomo planar \\(x' = Ax\\) com \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\), calcule o discriminante característico \\(\\mathcal{D} = \\tau^2 - 4\\Delta\\), onde \\(\\tau = \\operatorname{tr}(A)\\) e \\(\\Delta = \\det(A)\\).", a, b, c, d),
 			Answer:      fmt.Sprintf("%d", ans),
-			Explanation: fmt.Sprintf("The trace is \\(\\tau = %d\\) and the determinant is \\(\\Delta = %d\\). The discriminant is \\(\\tau^2 - 4\\Delta = (%d)^2 - 4(%d) = %d\\).", tau, delta, tau, delta, ans),
+			Explanation: fmt.Sprintf("O traço é \\(\\tau = %d\\) e o determinante é \\(\\Delta = %d\\). O discriminante é \\(\\tau^2 - 4\\Delta = (%d)^2 - 4(%d) = %d\\).", tau, delta, tau, delta, ans),
 		}
 	case 3:
 		l1 := smallInt(-6, 6)
@@ -1079,9 +1079,9 @@ func (g *linearPhaseGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		b := smallInt(1, 5)
 		ans := max(l1, l2)
 		return generator.Problem{
-			Question:    fmt.Sprintf("For the planar system \\(x' = \\begin{pmatrix} %d & %d \\\\ 0 & %d \\end{pmatrix} x\\), what is the larger eigenvalue \\(\\lambda_{\\max}\\)?", l1, b, l2),
+			Question:    fmt.Sprintf("Para o sistema planar \\(x' = \\begin{pmatrix} %d & %d \\\\ 0 & %d \\end{pmatrix} x\\), qual é o maior autovalor \\(\\lambda_{\\max}\\)?", l1, b, l2),
 			Answer:      fmt.Sprintf("%d", ans),
-			Explanation: fmt.Sprintf("For an upper triangular matrix, the eigenvalues are the diagonal entries %d and %d. The larger eigenvalue is %d.", l1, l2, ans),
+			Explanation: fmt.Sprintf("Para uma matriz triangular superior, os autovalores são as entradas da diagonal %d e %d. O maior autovalor é %d.", l1, l2, ans),
 		}
 	default:
 		d := smallInt(-6, 6)
@@ -1092,9 +1092,9 @@ func (g *linearPhaseGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		c := smallInt(-4, 4)
 		ans := -d
 		return generator.Problem{
-			Question:    fmt.Sprintf("For the planar system \\(x' = \\begin{pmatrix} k & %d \\\\ %d & %d \\end{pmatrix} x\\), find the parameter value \\(k\\) that yields zero trace \\(\\operatorname{tr}(A) = 0\\).", b, c, d),
+			Question:    fmt.Sprintf("Para o sistema planar \\(x' = \\begin{pmatrix} k & %d \\\\ %d & %d \\end{pmatrix} x\\), encontre o valor do parâmetro \\(k\\) que resulta em traço nulo \\(\\operatorname{tr}(A) = 0\\).", b, c, d),
 			Answer:      fmt.Sprintf("%d", ans),
-			Explanation: fmt.Sprintf("The trace is \\(\\operatorname{tr}(A) = k + (%d) = 0\\), which yields \\(k = %d\\).", d, ans),
+			Explanation: fmt.Sprintf("O traço é \\(\\operatorname{tr}(A) = k + (%d) = 0\\), o que resulta em \\(k = %d\\).", d, ans),
 		}
 	}
 }
@@ -1111,7 +1111,7 @@ func (g *eulerGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	y1 := y0 + h*y0
 	_ = x0
 	return generator.Problem{
-		Question:    fmt.Sprintf("Use one step of Euler's method with \\(h=%.1f\\) for \\(y'=y\\), \\(y(0)=%.0f\\). Estimate \\(y(%.1f)\\).", h, y0, h),
+		Question:    fmt.Sprintf("Use um passo do método de Euler com \\(h=%.1f\\) para \\(y'=y\\), \\(y(0)=%.0f\\). Estime \\(y(%.1f)\\).", h, y0, h),
 		Answer:      fmt.Sprintf("%.4f", y1),
 		Explanation: fmt.Sprintf("Euler: \\(y_1 = y_0 + h f(x_0,y_0) = %.0f + %.1f\\cdot%.0f = %.4f\\).", y0, h, y0, y1),
 	}
@@ -1127,10 +1127,10 @@ func (g *rk4Gen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		n := smallInt(2, 6+int(ctx.Difficulty*10))
 		ans := 4 * n
 		return generator.Problem{
-			Question: fmt.Sprintf("How many stage function evaluations does the classic 4th-order Runge-Kutta method (RK4) require across %d steps?", n),
+			Question: fmt.Sprintf("Quantas avaliações da função de estágio o método clássico de Runge-Kutta de 4ª ordem (RK4) requer ao longo de %d passos?", n),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"Each step of classic RK4 evaluates the slope at 4 stages (k_1, k_2, k_3 and k_4). For %d steps, the total number of evaluations is 4 * %d = %d.",
+				"Cada passo do RK4 clássico avalia a inclinação em 4 estágios (k_1, k_2, k_3 e k_4). Para %d passos, o número total de avaliações é 4 * %d = %d.",
 				n, n, ans,
 			),
 		}
@@ -1142,12 +1142,12 @@ func (g *rk4Gen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		ans := k * k * k * k
 		return generator.Problem{
 			Question: fmt.Sprintf(
-				"If the step size \\(h\\) in the fourth-order Runge-Kutta method (RK4) is reduced by a factor of %d, by what theoretical factor is the global truncation error reduced?",
+				"Se o tamanho do passo \\(h\\) no método de Runge-Kutta de quarta ordem (RK4) for reduzido por um fator de %d, por qual fator teórico o erro de truncamento global é reduzido?",
 				k,
 			),
 			Answer: fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"RK4 has a global truncation error of \\(\\mathcal{O}(h^4)\\). Dividing the step size by %d reduces the global error by a factor of \\(%d^4 = %d\\).",
+				"O RK4 tem erro de truncamento global \\(\\mathcal{O}(h^4)\\). Dividir o tamanho do passo por %d reduz o erro global por um fator de \\(%d^4 = %d\\).",
 				k, k, ans,
 			),
 		}
@@ -1161,12 +1161,12 @@ func (g *rk4Gen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		k1 := a*x0 + b*y0
 		return generator.Problem{
 			Question: fmt.Sprintf(
-				"For the initial value problem \\(y' = %dx + %dy\\) with \\(y(%d) = %d\\), compute the first stage slope \\(k_1\\) in the classic RK4 method.",
+				"Para o problema de valor inicial \\(y' = %dx + %dy\\) com \\(y(%d) = %d\\), calcule a inclinação do primeiro estágio \\(k_1\\) no método RK4 clássico.",
 				a, b, x0, y0,
 			),
 			Answer: fmt.Sprintf("%d", k1),
 			Explanation: fmt.Sprintf(
-				"In the classic RK4 method, the first stage slope is evaluated at the initial point: \\(k_1 = f(x_0, y_0) = %d(%d) + %d(%d) = %d\\).",
+				"No método RK4 clássico, a inclinação do primeiro estágio é avaliada no ponto inicial: \\(k_1 = f(x_0, y_0) = %d(%d) + %d(%d) = %d\\).",
 				a, x0, b, y0, k1,
 			),
 		}
@@ -1175,23 +1175,23 @@ func (g *rk4Gen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		// Truncation error order
 		if rand.Float64() < 0.5 {
 			return generator.Problem{
-				Question:    "What is the integer order \\(p\\) of the global truncation error \\(\\mathcal{O}(h^p)\\) for the classic Runge-Kutta method?",
+				Question:    "Qual é a ordem inteira \\(p\\) do erro de truncamento global \\(\\mathcal{O}(h^p)\\) para o método clássico de Runge-Kutta?",
 				Answer:      "4",
-				Explanation: "The classic fourth-order Runge-Kutta method achieves a global truncation error of order \\(\\mathcal{O}(h^4)\\).",
+				Explanation: "O método clássico de Runge-Kutta de quarta ordem atinge um erro de truncamento global de ordem \\(\\mathcal{O}(h^4)\\).",
 			}
 		}
 		return generator.Problem{
-			Question:    "What is the integer order \\(p\\) of the local truncation error \\(\\mathcal{O}(h^p)\\) for the classic fourth-order Runge-Kutta method?",
+			Question:    "Qual é a ordem inteira \\(p\\) do erro de truncamento local \\(\\mathcal{O}(h^p)\\) para o método clássico de Runge-Kutta de quarta ordem?",
 			Answer:      "5",
-			Explanation: "Classic RK4 has local truncation error \\(\\mathcal{O}(h^5)\\), which accumulates over \\(\\mathcal{O}(1/h)\\) steps to produce a global error of \\(\\mathcal{O}(h^4)\\).",
+			Explanation: "O RK4 clássico tem erro de truncamento local \\(\\mathcal{O}(h^5)\\), que se acumula ao longo de \\(\\mathcal{O}(1/h)\\) passos para produzir um erro global de \\(\\mathcal{O}(h^4)\\).",
 		}
 
 	default:
 		// Sum of intermediate stage weights in butcher increment
 		return generator.Problem{
-			Question:    "In the classic RK4 increment formula \\(\\frac{h}{6}(k_1 + w_2 k_2 + w_3 k_3 + k_4)\\), what is the sum of the inner weights \\(w_2 + w_3\\)?",
+			Question:    "Na fórmula clássica de incremento do RK4 \\(\\frac{h}{6}(k_1 + w_2 k_2 + w_3 k_3 + k_4)\\), qual é a soma dos pesos internos \\(w_2 + w_3\\)?",
 			Answer:      "4",
-			Explanation: "The classic RK4 butcher tableau weights the mid-point slopes at 2 each (\\(w_2 = 2\\) and \\(w_3 = 2\\)), so \\(w_2 + w_3 = 2 + 2 = 4\\).",
+			Explanation: "O tableau de Butcher clássico do RK4 pondera as inclinações do ponto médio com 2 cada (\\(w_2 = 2\\) e \\(w_3 = 2\\)), então \\(w_2 + w_3 = 2 + 2 = 4\\).",
 		}
 	}
 }
@@ -1206,16 +1206,16 @@ func (g *stabilityGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		mus := []int{-3, -2, -1, 1, 2, 4}
 		mu := mus[rand.Intn(len(mus))]
 		count := 0
-		reason := fmt.Sprintf("Because %d < 0, no real solution exists and there are 0 real equilibria.", mu)
+		reason := fmt.Sprintf("Como %d < 0, não existe solução real e há 0 equilíbrios reais.", mu)
 		if mu > 0 {
 			count = 2
-			reason = fmt.Sprintf("Because %d > 0, there are 2 real equilibria at \\(\\pm\\sqrt{%d}\\).", mu, mu)
+			reason = fmt.Sprintf("Como %d > 0, há 2 equilíbrios reais em \\(\\pm\\sqrt{%d}\\).", mu, mu)
 		}
 		return generator.Problem{
-			Question: fmt.Sprintf("For the autonomous differential equation \\(x' = %d - x^2\\), how many real equilibrium points exist?", mu),
+			Question: fmt.Sprintf("Para a equação diferencial autônoma \\(x' = %d - x^2\\), quantos pontos de equilíbrio reais existem?", mu),
 			Answer:   fmt.Sprintf("%d", count),
 			Explanation: fmt.Sprintf(
-				"Setting \\(x' = 0\\) gives \\(x^2 = %d\\). %s",
+				"Fazendo \\(x' = 0\\), obtém-se \\(x^2 = %d\\). %s",
 				mu, reason,
 			),
 		}
@@ -1224,10 +1224,10 @@ func (g *stabilityGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		// Value of non-zero equilibrium point
 		a := smallInt(2, 6+int(ctx.Difficulty*4))
 		return generator.Problem{
-			Question: fmt.Sprintf("Find the non-zero equilibrium point \\(x^*\\) of the flow equation \\(x' = %dx - x^2\\).", a),
+			Question: fmt.Sprintf("Encontre o ponto de equilíbrio não nulo \\(x^*\\) da equação de fluxo \\(x' = %dx - x^2\\).", a),
 			Answer:   fmt.Sprintf("%d", a),
 			Explanation: fmt.Sprintf(
-				"Setting \\(x' = x(%d - x) = 0\\) yields equilibria at \\(x = 0\\) and \\(x = %d\\). The non-zero equilibrium is %d.",
+				"Fazendo \\(x' = x(%d - x) = 0\\), obtêm-se equilíbrios em \\(x = 0\\) e \\(x = %d\\). O equilíbrio não nulo é %d.",
 				a, a, a,
 			),
 		}
@@ -1236,10 +1236,10 @@ func (g *stabilityGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		// Linearized derivative at stable equilibrium
 		a := smallInt(2, 6+int(ctx.Difficulty*4))
 		return generator.Problem{
-			Question: fmt.Sprintf("For the flow \\(x' = %dx - x^2\\), evaluate the derivative \\(f'(x^*)\\) at the stable equilibrium \\(x^* = %d\\).", a, a),
+			Question: fmt.Sprintf("Para o fluxo \\(x' = %dx - x^2\\), avalie a derivada \\(f'(x^*)\\) no equilíbrio estável \\(x^* = %d\\).", a, a),
 			Answer:   fmt.Sprintf("%d", -a),
 			Explanation: fmt.Sprintf(
-				"The flow function is \\(f(x) = %dx - x^2\\) with derivative \\(f'(x) = %d - 2x\\). At \\(x^* = %d\\), \\(f'(%d) = %d - 2(%d) = %d\\). The negative derivative confirms asymptotic stability.",
+				"A função de fluxo é \\(f(x) = %dx - x^2\\) com derivada \\(f'(x) = %d - 2x\\). Em \\(x^* = %d\\), \\(f'(%d) = %d - 2(%d) = %d\\). A derivada negativa confirma a estabilidade assintótica.",
 				a, a, a, a, a, a, -a,
 			),
 		}
@@ -1248,10 +1248,10 @@ func (g *stabilityGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		// Number of asymptotically stable equilibria
 		a := smallInt(2, 6+int(ctx.Difficulty*4))
 		return generator.Problem{
-			Question: fmt.Sprintf("How many asymptotically stable equilibrium points does the differential equation \\(x' = %dx - x^2\\) possess?", a),
+			Question: fmt.Sprintf("Quantos pontos de equilíbrio assintoticamente estáveis a equação diferencial \\(x' = %dx - x^2\\) possui?", a),
 			Answer:   "1",
 			Explanation: fmt.Sprintf(
-				"The equilibria are \\(x = 0\\) and \\(x = %d\\). The derivative \\(f'(x) = %d - 2x\\) gives \\(f'(0) = %d > 0\\) (unstable) and \\(f'(%d) = -%d < 0\\) (stable), so exactly 1 equilibrium is asymptotically stable.",
+				"Os equilíbrios são \\(x = 0\\) e \\(x = %d\\). A derivada \\(f'(x) = %d - 2x\\) dá \\(f'(0) = %d > 0\\) (instável) e \\(f'(%d) = -%d < 0\\) (estável), então exatamente 1 equilíbrio é assintoticamente estável.",
 				a, a, a, a, a,
 			),
 		}
@@ -1262,10 +1262,10 @@ func (g *stabilityGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		q := smallInt(1, 5)
 		tr := -(p + q)
 		return generator.Problem{
-			Question: fmt.Sprintf("For the 2D linear system \\(x' = -%dx\\) and \\(y' = -%dy\\) governing decay to the origin, what is the trace of the system matrix \\(A\\)?", p, q),
+			Question: fmt.Sprintf("Para o sistema linear 2D \\(x' = -%dx\\) e \\(y' = -%dy\\) que governa a decadência até a origem, qual é o traço da matriz do sistema \\(A\\)?", p, q),
 			Answer:   fmt.Sprintf("%d", tr),
 			Explanation: fmt.Sprintf(
-				"The system matrix is diagonal with eigenvalues \\(\\lambda_1 = -%d\\) and \\(\\lambda_2 = -%d\\). The trace is the sum of the eigenvalues: \\(\\operatorname{tr}(A) = -%d + (-%d) = %d\\).",
+				"A matriz do sistema é diagonal com autovalores \\(\\lambda_1 = -%d\\) e \\(\\lambda_2 = -%d\\). O traço é a soma dos autovalores: \\(\\operatorname{tr}(A) = -%d + (-%d) = %d\\).",
 				p, q, p, q, tr,
 			),
 		}
@@ -1281,10 +1281,10 @@ func (g *characteristicsGen) Generate(ctx generator.GeneratorContext) generator.
 		// Propagation speed dx/dt for transport equation u_t + c u_x = 0
 		c := smallInt(2, 6+int(ctx.Difficulty*4))
 		return generator.Problem{
-			Question: fmt.Sprintf("For the first-order linear PDE \\(u_t + %du_x = 0\\), what is the characteristic propagation speed \\(\\frac{dx}{dt}\\)?", c),
+			Question: fmt.Sprintf("Para a EDP linear de primeira ordem \\(u_t + %du_x = 0\\), qual é a velocidade de propagação característica \\(\\frac{dx}{dt}\\)?", c),
 			Answer:   fmt.Sprintf("%d", c),
 			Explanation: fmt.Sprintf(
-				"The characteristic equations for the advection equation \\(u_t + %du_x = 0\\) are \\(\\frac{dt}{1} = \\frac{dx}{%d} = \\frac{du}{0}\\). Along the characteristic curves, \\(\\frac{dx}{dt} = %d\\).",
+				"As equações características para a equação de advecção \\(u_t + %du_x = 0\\) são \\(\\frac{dt}{1} = \\frac{dx}{%d} = \\frac{du}{0}\\). Ao longo das curvas características, \\(\\frac{dx}{dt} = %d\\).",
 				c, c, c,
 			),
 		}
@@ -1297,10 +1297,10 @@ func (g *characteristicsGen) Generate(ctx generator.GeneratorContext) generator.
 		x0 := c*t0 + delta
 		ans := delta * delta
 		return generator.Problem{
-			Question: fmt.Sprintf("Consider the transport equation \\(u_t + %du_x = 0\\) with initial profile \\(u(x, 0) = x^2\\). Evaluate \\(u(%d, %d)\\).", c, x0, t0),
+			Question: fmt.Sprintf("Considere a equação de transporte \\(u_t + %du_x = 0\\) com perfil inicial \\(u(x, 0) = x^2\\). Avalie \\(u(%d, %d)\\).", c, x0, t0),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"Along the characteristic curves \\(x - %dt = C\\), the solution is constant: \\(u(x, t) = u(x - %dt, 0) = (x - %dt)^2\\). Substituting \\((x, t) = (%d, %d)\\) gives \\(u(%d, %d) = (%d - %d \\cdot %d)^2 = %d^2 = %d\\).",
+				"Ao longo das curvas características \\(x - %dt = C\\), a solução é constante: \\(u(x, t) = u(x - %dt, 0) = (x - %dt)^2\\). Substituindo \\((x, t) = (%d, %d)\\), obtém-se \\(u(%d, %d) = (%d - %d \\cdot %d)^2 = %d^2 = %d\\).",
 				c, c, c, x0, t0, x0, t0, x0, c, t0, delta, ans,
 			),
 		}
@@ -1315,10 +1315,10 @@ func (g *characteristicsGen) Generate(ctx generator.GeneratorContext) generator.
 		xBase := x0 - c*t0
 		ans := m*xBase + k
 		return generator.Problem{
-			Question: fmt.Sprintf("For the advection equation \\(u_t + %du_x = 0\\) with initial condition \\(u(x, 0) = %dx + %d\\), evaluate \\(u(%d, %d)\\).", c, m, k, x0, t0),
+			Question: fmt.Sprintf("Para a equação de advecção \\(u_t + %du_x = 0\\) com condição inicial \\(u(x, 0) = %dx + %d\\), avalie \\(u(%d, %d)\\).", c, m, k, x0, t0),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"The general solution is \\(u(x, t) = u(x - %dt, 0) = %d(x - %dt) + %d\\). Evaluating at \\((x, t) = (%d, %d)\\) yields \\(u(%d, %d) = %d(%d - %d \\cdot %d) + %d = %d(%d) + %d = %d\\).",
+				"A solução geral é \\(u(x, t) = u(x - %dt, 0) = %d(x - %dt) + %d\\). Avaliando em \\((x, t) = (%d, %d)\\), obtém-se \\(u(%d, %d) = %d(%d - %d \\cdot %d) + %d = %d(%d) + %d = %d\\).",
 				c, m, c, k, x0, t0, x0, t0, m, x0, c, t0, k, m, xBase, k, ans,
 			),
 		}
@@ -1330,10 +1330,10 @@ func (g *characteristicsGen) Generate(ctx generator.GeneratorContext) generator.
 		xOrigin := smallInt(1, 10)
 		x1 := xOrigin + c*t1
 		return generator.Problem{
-			Question: fmt.Sprintf("A characteristic curve for the PDE \\(u_t + %du_x = 0\\) passes through the point \\((x, t) = (%d, %d)\\). At what coordinate \\(x\\) does this characteristic curve intersect the initial axis \\(t = 0\\)?", c, x1, t1),
+			Question: fmt.Sprintf("Uma curva característica da EDP \\(u_t + %du_x = 0\\) passa pelo ponto \\((x, t) = (%d, %d)\\). Em qual coordenada \\(x\\) essa curva característica intersecta o eixo inicial \\(t = 0\\)?", c, x1, t1),
 			Answer:   fmt.Sprintf("%d", xOrigin),
 			Explanation: fmt.Sprintf(
-				"The characteristic curves satisfy \\(\\frac{dx}{dt} = %d\\), which integrates to \\(x - %dt = x_0\\). Using the point \\((%d, %d)\\), the initial position is \\(x_0 = %d - %d \\cdot %d = %d\\).",
+				"As curvas características satisfazem \\(\\frac{dx}{dt} = %d\\), que integra para \\(x - %dt = x_0\\). Usando o ponto \\((%d, %d)\\), a posição inicial é \\(x_0 = %d - %d \\cdot %d = %d\\).",
 				c, c, x1, t1, x1, c, t1, xOrigin,
 			),
 		}
@@ -1346,10 +1346,10 @@ func (g *characteristicsGen) Generate(ctx generator.GeneratorContext) generator.
 		x0 := smallInt(1, 12)
 		ans := k * t0
 		return generator.Problem{
-			Question: fmt.Sprintf("Consider the inhomogeneous transport equation \\(u_t + %du_x = %d\\) with initial condition \\(u(x, 0) = 0\\). What is the value of \\(u(%d, %d)\\)?", c, k, x0, t0),
+			Question: fmt.Sprintf("Considere a equação de transporte não homogênea \\(u_t + %du_x = %d\\) com condição inicial \\(u(x, 0) = 0\\). Qual é o valor de \\(u(%d, %d)\\)?", c, k, x0, t0),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"Along the characteristics \\(\\frac{dx}{dt} = %d\\), the transport equation simplifies to \\(\\frac{du}{dt} = %d\\). Integrating from \\(t = 0\\) with \\(u(x - %dt, 0) = 0\\) yields \\(u(x, t) = %dt\\). Evaluating at \\(t = %d\\) gives \\(u(%d, %d) = %d \\cdot %d = %d\\).",
+				"Ao longo das características \\(\\frac{dx}{dt} = %d\\), a equação de transporte se simplifica para \\(\\frac{du}{dt} = %d\\). Integrando a partir de \\(t = 0\\) com \\(u(x - %dt, 0) = 0\\), obtém-se \\(u(x, t) = %dt\\). Avaliando em \\(t = %d\\), obtém-se \\(u(%d, %d) = %d \\cdot %d = %d\\).",
 				c, k, c, k, t0, x0, t0, k, t0, ans,
 			),
 		}
@@ -1367,10 +1367,10 @@ func (g *fourierGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		w := smallInt(1, 4)
 		pw := k - w*w
 		return generator.Problem{
-			Question: fmt.Sprintf("Applying the Fourier transform to \\(y'' + %dy = f(t)\\) produces the algebraic relation \\(P(\\omega) \\hat{y}(\\omega) = \\hat{f}(\\omega)\\), where \\(P(\\omega) = %d - \\omega^2\\). Evaluate \\(P(%d)\\).", k, k, w),
+			Question: fmt.Sprintf("Aplicando a transformada de Fourier a \\(y'' + %dy = f(t)\\), obtém-se a relação algébrica \\(P(\\omega) \\hat{y}(\\omega) = \\hat{f}(\\omega)\\), onde \\(P(\\omega) = %d - \\omega^2\\). Avalie \\(P(%d)\\).", k, k, w),
 			Answer:   fmt.Sprintf("%d", pw),
 			Explanation: fmt.Sprintf(
-				"The Fourier transform replaces \\(\\frac{d^2}{dt^2}\\) with \\((i\\omega)^2 = -\\omega^2\\). Therefore \\(P(\\omega) = %d - \\omega^2\\). At \\(\\omega = %d\\), \\(P(%d) = %d - %d^2 = %d - %d = %d\\).",
+				"A transformada de Fourier substitui \\(\\frac{d^2}{dt^2}\\) por \\((i\\omega)^2 = -\\omega^2\\). Portanto, \\(P(\\omega) = %d - \\omega^2\\). Em \\(\\omega = %d\\), \\(P(%d) = %d - %d^2 = %d - %d = %d\\).",
 				k, w, w, k, w, k, w*w, pw,
 			),
 		}
@@ -1381,10 +1381,10 @@ func (g *fourierGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		w := smallInt(1, 8)
 		denom := w*w + a*a
 		return generator.Problem{
-			Question: fmt.Sprintf("For the relaxation system \\(y' + %dy = f(t)\\), the squared denominator of the frequency response function is \\(D(\\omega) = \\omega^2 + %d^2\\). Evaluate \\(D(%d)\\).", a, a, w),
+			Question: fmt.Sprintf("Para o sistema de relaxação \\(y' + %dy = f(t)\\), o quadrado do denominador da função de resposta em frequência é \\(D(\\omega) = \\omega^2 + %d^2\\). Avalie \\(D(%d)\\).", a, a, w),
 			Answer:   fmt.Sprintf("%d", denom),
 			Explanation: fmt.Sprintf(
-				"The Fourier transform of the operator is \\(i\\omega + %d\\). The squared denominator is \\(|i\\omega + %d|^2 = \\omega^2 + %d^2 = \\omega^2 + %d\\). Evaluating at \\(\\omega = %d\\) gives \\(%d^2 + %d = %d + %d = %d\\).",
+				"A transformada de Fourier do operador é \\(i\\omega + %d\\). O quadrado do denominador é \\(|i\\omega + %d|^2 = \\omega^2 + %d^2 = \\omega^2 + %d\\). Avaliando em \\(\\omega = %d\\), obtém-se \\(%d^2 + %d = %d + %d = %d\\).",
 				a, a, a, a*a, w, w, a*a, w*w, a*a, denom,
 			),
 		}
@@ -1394,10 +1394,10 @@ func (g *fourierGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		w0 := smallInt(2, 9)
 		k := w0 * w0
 		return generator.Problem{
-			Question: fmt.Sprintf("At what positive angular frequency \\(\\omega > 0\\) does the undamped oscillator \\(y'' + %dy = f(t)\\) experience resonance?", k),
+			Question: fmt.Sprintf("Em qual frequência angular positiva \\(\\omega > 0\\) o oscilador não amortecido \\(y'' + %dy = f(t)\\) entra em ressonância?", k),
 			Answer:   fmt.Sprintf("%d", w0),
 			Explanation: fmt.Sprintf(
-				"The Fourier transform gives \\((-\\omega^2 + %d)\\hat{y}(\\omega) = \\hat{f}(\\omega)\\). Resonance occurs when the transfer denominator vanishes: \\(\\omega^2 = %d\\), giving \\(\\omega = %d\\).",
+				"A transformada de Fourier dá \\((-\\omega^2 + %d)\\hat{y}(\\omega) = \\hat{f}(\\omega)\\). A ressonância ocorre quando o denominador da função de transferência se anula: \\(\\omega^2 = %d\\), resultando em \\(\\omega = %d\\).",
 				k, k, w0,
 			),
 		}
@@ -1409,10 +1409,10 @@ func (g *fourierGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		w4 := w * w * w * w
 		ans := w4 + c
 		return generator.Problem{
-			Question: fmt.Sprintf("For the fourth-order differential equation \\(y^{(4)} + %dy = f(t)\\), the Fourier transform yields \\((\\omega^4 + %d)\\hat{y}(\\omega) = \\hat{f}(\\omega)\\). Evaluate \\(\\omega^4 + %d\\) at \\(\\omega = %d\\).", c, c, c, w),
+			Question: fmt.Sprintf("Para a equação diferencial de quarta ordem \\(y^{(4)} + %dy = f(t)\\), a transformada de Fourier fornece \\((\\omega^4 + %d)\\hat{y}(\\omega) = \\hat{f}(\\omega)\\). Avalie \\(\\omega^4 + %d\\) em \\(\\omega = %d\\).", c, c, c, w),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"Because \\((i\\omega)^4 = i^4 \\omega^4 = \\omega^4\\), the operator multiplier is \\(\\omega^4 + %d\\). Substituting \\(\\omega = %d\\) gives \\(%d^4 + %d = %d + %d = %d\\).",
+				"Como \\((i\\omega)^4 = i^4 \\omega^4 = \\omega^4\\), o multiplicador do operador é \\(\\omega^4 + %d\\). Substituindo \\(\\omega = %d\\), obtemos \\(%d^4 + %d = %d + %d = %d\\).",
 				c, w, w, c, w4, c, ans,
 			),
 		}
@@ -1421,10 +1421,10 @@ func (g *fourierGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		// Plancherel total energy
 		energy := smallInt(5, 50)
 		return generator.Problem{
-			Question: fmt.Sprintf("A signal \\(y(t)\\) has total time-domain energy \\(\\int_{-\\infty}^\\infty |y(t)|^2 dt = %d\\). What is the total spectral energy \\(\\frac{1}{2\\pi}\\int_{-\\infty}^\\infty |\\hat{y}(\\omega)|^2 d\\omega\\)?", energy),
+			Question: fmt.Sprintf("Um sinal \\(y(t)\\) tem energia total no domínio do tempo \\(\\int_{-\\infty}^\\infty |y(t)|^2 dt = %d\\). Qual é a energia espectral total \\(\\frac{1}{2\\pi}\\int_{-\\infty}^\\infty |\\hat{y}(\\omega)|^2 d\\omega\\)?", energy),
 			Answer:   fmt.Sprintf("%d", energy),
 			Explanation: fmt.Sprintf(
-				"By Plancherel's theorem for the Fourier transform, the total energy in the time domain is identical to the total energy in the frequency domain: \\(\\frac{1}{2\\pi}\\int_{-\\infty}^\\infty |\\hat{y}(\\omega)|^2 d\\omega = \\int_{-\\infty}^\\infty |y(t)|^2 dt = %d\\).",
+				"Pelo teorema de Plancherel para a transformada de Fourier, a energia total no domínio do tempo é idêntica à energia total no domínio da frequência: \\(\\frac{1}{2\\pi}\\int_{-\\infty}^\\infty |\\hat{y}(\\omega)|^2 d\\omega = \\int_{-\\infty}^\\infty |y(t)|^2 dt = %d\\).",
 				energy,
 			),
 		}
@@ -1441,16 +1441,16 @@ func (g *bifurcationGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		mus := []int{-4, -3, -2, -1, 1, 2, 3, 5}
 		mu := mus[rand.Intn(len(mus))]
 		count := 1
-		reason := fmt.Sprintf("Because \\(\\mu = %d < 0\\), the equation \\(x(\\mu - x^2) = 0\\) has only the origin \\(x = 0\\) as a real solution (1 real equilibrium).", mu)
+		reason := fmt.Sprintf("Como \\(\\mu = %d < 0\\), a equação \\(x(\\mu - x^2) = 0\\) tem apenas a origem \\(x = 0\\) como solução real (1 equilíbrio real).", mu)
 		if mu > 0 {
 			count = 3
-			reason = fmt.Sprintf("Because \\(\\mu = %d > 0\\), the equation \\(x(\\mu - x^2) = 0\\) yields three real equilibria at \\(x = 0\\) and \\(x = \\pm\\sqrt{%d}\\).", mu, mu)
+			reason = fmt.Sprintf("Como \\(\\mu = %d > 0\\), a equação \\(x(\\mu - x^2) = 0\\) fornece três equilíbrios reais em \\(x = 0\\) e \\(x = \\pm\\sqrt{%d}\\).", mu, mu)
 		}
 		return generator.Problem{
-			Question: fmt.Sprintf("For the pitchfork bifurcation system \\(x' = %dx - x^3\\), how many real equilibrium points exist?", mu),
+			Question: fmt.Sprintf("Para o sistema de bifurcação de forquilha \\(x' = %dx - x^3\\), quantos pontos de equilíbrio reais existem?", mu),
 			Answer:   fmt.Sprintf("%d", count),
 			Explanation: fmt.Sprintf(
-				"Setting \\(x' = x(%d - x^2) = 0\\) gives equilibria. %s",
+				"Fazendo \\(x' = x(%d - x^2) = 0\\), obtemos os equilíbrios. %s",
 				mu, reason,
 			),
 		}
@@ -1459,10 +1459,10 @@ func (g *bifurcationGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		// Non-zero equilibrium point in transcritical bifurcation x' = ax - x^2
 		a := smallInt(2, 6+int(ctx.Difficulty*4))
 		return generator.Problem{
-			Question: fmt.Sprintf("In the transcritical bifurcation system \\(x' = %dx - x^2\\), find the value of the non-zero equilibrium point \\(x^*\\).", a),
+			Question: fmt.Sprintf("No sistema de bifurcação transcrítica \\(x' = %dx - x^2\\), encontre o valor do ponto de equilíbrio não nulo \\(x^*\\).", a),
 			Answer:   fmt.Sprintf("%d", a),
 			Explanation: fmt.Sprintf(
-				"Factoring \\(x' = x(%d - x) = 0\\) gives the trivial equilibrium \\(x = 0\\) and the non-zero branch \\(x^* = %d\\).",
+				"Fatorando \\(x' = x(%d - x) = 0\\), obtemos o equilíbrio trivial \\(x = 0\\) e o ramo não nulo \\(x^* = %d\\).",
 				a, a,
 			),
 		}
@@ -1471,10 +1471,10 @@ func (g *bifurcationGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		// Linearized derivative at the non-zero equilibrium of transcritical flow
 		a := smallInt(2, 6+int(ctx.Difficulty*4))
 		return generator.Problem{
-			Question: fmt.Sprintf("For the transcritical flow \\(x' = %dx - x^2\\), evaluate the linearized derivative \\(f'(x^*)\\) at the non-zero equilibrium \\(x^* = %d\\).", a, a),
+			Question: fmt.Sprintf("Para o fluxo transcrítico \\(x' = %dx - x^2\\), avalie a derivada linearizada \\(f'(x^*)\\) no equilíbrio não nulo \\(x^* = %d\\).", a, a),
 			Answer:   fmt.Sprintf("%d", -a),
 			Explanation: fmt.Sprintf(
-				"The flow function \\(f(x) = %dx - x^2\\) has derivative \\(f'(x) = %d - 2x\\). At \\(x^* = %d\\), \\(f'(%d) = %d - 2(%d) = %d\\). The negative derivative indicates exchange of stability.",
+				"A função de fluxo \\(f(x) = %dx - x^2\\) tem derivada \\(f'(x) = %d - 2x\\). Em \\(x^* = %d\\), \\(f'(%d) = %d - 2(%d) = %d\\). A derivada negativa indica troca de estabilidade.",
 				a, a, a, a, a, a, -a,
 			),
 		}
@@ -1485,10 +1485,10 @@ func (g *bifurcationGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		twoK := 2 * k
 		rc := -(k * k)
 		return generator.Problem{
-			Question: fmt.Sprintf("At what critical parameter value \\(r_c\\) does a saddle-node bifurcation occur for \\(x' = r + %dx - x^2\\)?", twoK),
+			Question: fmt.Sprintf("Em que valor crítico do parâmetro \\(r_c\\) ocorre uma bifurcação sela-nó para \\(x' = r + %dx - x^2\\)?", twoK),
 			Answer:   fmt.Sprintf("%d", rc),
 			Explanation: fmt.Sprintf(
-				"Rewriting \\(f(x) = r + %dx - x^2 = r + %d - (x - %d)^2\\), equilibria satisfy \\((x - %d)^2 = r + %d\\). Real solutions appear when the discriminant \\(r + %d = 0\\), yielding critical parameter \\(r_c = %d\\).",
+				"Reescrevendo \\(f(x) = r + %dx - x^2 = r + %d - (x - %d)^2\\), os equilíbrios satisfazem \\((x - %d)^2 = r + %d\\). Soluções reais aparecem quando o discriminante \\(r + %d = 0\\), resultando no parâmetro crítico \\(r_c = %d\\).",
 				twoK, k*k, k, k, k*k, k*k, rc,
 			),
 		}
@@ -1497,10 +1497,10 @@ func (g *bifurcationGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		// Squared amplitude of non-trivial equilibria in pitchfork bifurcation
 		k := smallInt(2, 9)
 		return generator.Problem{
-			Question: fmt.Sprintf("In the supercritical pitchfork bifurcation \\(x' = %dx - x^3\\), what is the squared magnitude \\((x^*)^2\\) of the non-trivial equilibrium points?", k),
+			Question: fmt.Sprintf("Na bifurcação de forquilha supercrítica \\(x' = %dx - x^3\\), qual é o quadrado do módulo \\((x^*)^2\\) dos pontos de equilíbrio não triviais?", k),
 			Answer:   fmt.Sprintf("%d", k),
 			Explanation: fmt.Sprintf(
-				"Setting \\(x' = x(%d - x^2) = 0\\) for non-zero equilibria gives \\(x^2 = %d\\). Therefore \\((x^*)^2 = %d\\).",
+				"Fazendo \\(x' = x(%d - x^2) = 0\\) para equilíbrios não nulos, obtemos \\(x^2 = %d\\). Portanto, \\((x^*)^2 = %d\\).",
 				k, k, k,
 			),
 		}
@@ -1517,10 +1517,10 @@ func (g *waveGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		c := smallInt(2, 6+int(ctx.Difficulty*4))
 		c2 := c * c
 		return generator.Problem{
-			Question: fmt.Sprintf("For the one-dimensional wave equation \\(u_{tt} = %du_{xx}\\), what is the propagation speed \\(c > 0\\) of traveling wave disturbances?", c2),
+			Question: fmt.Sprintf("Para a equação da onda unidimensional \\(u_{tt} = %du_{xx}\\), qual é a velocidade de propagação \\(c > 0\\) das perturbações de onda viajante?", c2),
 			Answer:   fmt.Sprintf("%d", c),
 			Explanation: fmt.Sprintf(
-				"The wave equation is written as \\(u_{tt} = c^2 u_{xx}\\). Setting \\(c^2 = %d\\) gives the positive wave speed \\(c = \\sqrt{%d} = %d\\).",
+				"A equação da onda é escrita como \\(u_{tt} = c^2 u_{xx}\\). Fazendo \\(c^2 = %d\\), obtemos a velocidade de onda positiva \\(c = \\sqrt{%d} = %d\\).",
 				c2, c2, c,
 			),
 		}
@@ -1532,10 +1532,10 @@ func (g *waveGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		t0 := smallInt(1, 4)
 		ans := x0*x0 + c*c*t0*t0
 		return generator.Problem{
-			Question: fmt.Sprintf("Consider the wave equation \\(u_{tt} = %du_{xx}\\) with initial conditions \\(u(x, 0) = x^2\\) and \\(u_t(x, 0) = 0\\). Evaluate \\(u(%d, %d)\\).", c*c, x0, t0),
+			Question: fmt.Sprintf("Considere a equação da onda \\(u_{tt} = %du_{xx}\\) com condições iniciais \\(u(x, 0) = x^2\\) e \\(u_t(x, 0) = 0\\). Avalie \\(u(%d, %d)\\).", c*c, x0, t0),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"By d'Alembert's formula with zero initial velocity, \\(u(x, t) = \\frac{1}{2}[(x - %dt)^2 + (x + %dt)^2] = x^2 + %dt^2\\). Substituting \\((x, t) = (%d, %d)\\) gives \\(u(%d, %d) = %d^2 + %d(%d^2) = %d + %d = %d\\).",
+				"Pela fórmula de d'Alembert com velocidade inicial nula, \\(u(x, t) = \\frac{1}{2}[(x - %dt)^2 + (x + %dt)^2] = x^2 + %dt^2\\). Substituindo \\((x, t) = (%d, %d)\\), obtemos \\(u(%d, %d) = %d^2 + %d(%d^2) = %d + %d = %d\\).",
 				c, c, c*c, x0, t0, x0, t0, x0, c*c, t0, x0*x0, c*c*t0*t0, ans,
 			),
 		}
@@ -1548,10 +1548,10 @@ func (g *waveGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		t0 := smallInt(1, 5)
 		ans := v0 * t0
 		return generator.Problem{
-			Question: fmt.Sprintf("Consider the wave equation \\(u_{tt} = %du_{xx}\\) with initial conditions \\(u(x, 0) = 0\\) and constant initial velocity \\(u_t(x, 0) = %d\\). Evaluate \\(u(%d, %d)\\).", c*c, v0, x0, t0),
+			Question: fmt.Sprintf("Considere a equação da onda \\(u_{tt} = %du_{xx}\\) com condições iniciais \\(u(x, 0) = 0\\) e velocidade inicial constante \\(u_t(x, 0) = %d\\). Avalie \\(u(%d, %d)\\).", c*c, v0, x0, t0),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"Applying d'Alembert's velocity integral: \\(u(x, t) = \\frac{1}{2(%d)}\\int_{x - %dt}^{x + %dt} %d\\,ds = \\frac{%d}{2(%d)}(2 \\cdot %dt) = %dt\\). At \\(t = %d\\), \\(u(%d, %d) = %d \\cdot %d = %d\\).",
+				"Aplicando a integral de velocidade de d'Alembert: \\(u(x, t) = \\frac{1}{2(%d)}\\int_{x - %dt}^{x + %dt} %d\\,ds = \\frac{%d}{2(%d)}(2 \\cdot %dt) = %dt\\). Em \\(t = %d\\), \\(u(%d, %d) = %d \\cdot %d = %d\\).",
 				c, c, c, v0, v0, c, c, v0, t0, x0, t0, v0, t0, ans,
 			),
 		}
@@ -1562,10 +1562,10 @@ func (g *waveGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		t0 := smallInt(2, 5)
 		length := 2 * c * t0
 		return generator.Problem{
-			Question: fmt.Sprintf("For the wave equation \\(u_{tt} = %du_{xx}\\), what is the length of the domain of dependence interval \\([x - ct, x + ct]\\) on the initial axis at time \\(t = %d\\)?", c*c, t0),
+			Question: fmt.Sprintf("Para a equação da onda \\(u_{tt} = %du_{xx}\\), qual é o comprimento do intervalo do domínio de dependência \\([x - ct, x + ct]\\) no eixo inicial no instante \\(t = %d\\)?", c*c, t0),
 			Answer:   fmt.Sprintf("%d", length),
 			Explanation: fmt.Sprintf(
-				"The domain of dependence on the line \\(t = 0\\) for a point \\((x, t)\\) is the interval \\([x - ct, x + ct]\\). With wave velocity \\(c = %d\\) and time \\(t = %d\\), the length of this interval is \\(2ct = 2(%d)(%d) = %d\\).",
+				"O domínio de dependência na reta \\(t = 0\\) para um ponto \\((x, t)\\) é o intervalo \\([x - ct, x + ct]\\). Com velocidade de onda \\(c = %d\\) e tempo \\(t = %d\\), o comprimento desse intervalo é \\(2ct = 2(%d)(%d) = %d\\).",
 				c, t0, c, t0, length,
 			),
 		}
@@ -1579,10 +1579,10 @@ func (g *waveGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		t0 := smallInt(1, 4)
 		ans := m*x0 + k
 		return generator.Problem{
-			Question: fmt.Sprintf("Consider the wave equation \\(u_{tt} = %du_{xx}\\) with initial conditions \\(u(x, 0) = %dx + %d\\) and \\(u_t(x, 0) = 0\\). Evaluate \\(u(%d, %d)\\).", c*c, m, k, x0, t0),
+			Question: fmt.Sprintf("Considere a equação da onda \\(u_{tt} = %du_{xx}\\) com condições iniciais \\(u(x, 0) = %dx + %d\\) e \\(u_t(x, 0) = 0\\). Avalie \\(u(%d, %d)\\).", c*c, m, k, x0, t0),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"Using d'Alembert's formula with zero initial velocity gives \\(u(x, t) = \\frac{1}{2}[(%d(x - %dt) + %d) + (%d(x + %dt) + %d)] = %dx + %d\\). At \\((x, t) = (%d, %d)\\), \\(u(%d, %d) = %d(%d) + %d = %d\\).",
+				"Usando a fórmula de d'Alembert com velocidade inicial nula, obtemos \\(u(x, t) = \\frac{1}{2}[(%d(x - %dt) + %d) + (%d(x + %dt) + %d)] = %dx + %d\\). Em \\((x, t) = (%d, %d)\\), \\(u(%d, %d) = %d(%d) + %d = %d\\).",
 				m, c, k, m, c, k, m, k, x0, t0, x0, t0, m, x0, k, ans,
 			),
 		}
@@ -1599,10 +1599,10 @@ func (g *heatGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		n := smallInt(1, 5+int(ctx.Difficulty*4))
 		ans := n * n
 		return generator.Problem{
-			Question: fmt.Sprintf("For the heat equation on the spatial domain \\([0, \\pi]\\) with Dirichlet boundary conditions \\(u(0, t) = u(\\pi, t) = 0\\), what is the spatial eigenvalue \\(\\lambda_%d\\) corresponding to eigenfunction \\(\\sin(%dx)\\)?", n, n),
+			Question: fmt.Sprintf("Para a equação do calor no domínio espacial \\([0, \\pi]\\) com condições de contorno de Dirichlet \\(u(0, t) = u(\\pi, t) = 0\\), qual é o autovalor espacial \\(\\lambda_%d\\) correspondente à autofunção \\(\\sin(%dx)\\)?", n, n),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"The spatial eigenvalue problem is \\(X'' + \\lambda X = 0\\) with \\(X(0) = X(\\pi) = 0\\). The eigenfunctions are \\(X_n(x) = \\sin(nx)\\) with eigenvalues \\(\\lambda_n = n^2\\). For \\(n = %d\\), \\(\\lambda_%d = %d^2 = %d\\).",
+				"O problema de autovalores espacial é \\(X'' + \\lambda X = 0\\) com \\(X(0) = X(\\pi) = 0\\). As autofunções são \\(X_n(x) = \\sin(nx)\\) com autovalores \\(\\lambda_n = n^2\\). Para \\(n = %d\\), \\(\\lambda_%d = %d^2 = %d\\).",
 				n, n, n, ans,
 			),
 		}
@@ -1614,10 +1614,10 @@ func (g *heatGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		lambda := n * n
 		beta := alpha * lambda
 		return generator.Problem{
-			Question: fmt.Sprintf("For the diffusion equation \\(u_t = %du_{xx}\\) on \\([0, \\pi]\\) with Dirichlet ends, what is the exponential decay rate \\(\\beta\\) in the temporal factor \\(e^{-\\beta t}\\) for harmonic mode \\(n = %d\\)?", alpha, n),
+			Question: fmt.Sprintf("Para a equação de difusão \\(u_t = %du_{xx}\\) em \\([0, \\pi]\\) com extremidades de Dirichlet, qual é a taxa de decaimento exponencial \\(\\beta\\) no fator temporal \\(e^{-\\beta t}\\) para o modo harmônico \\(n = %d\\)?", alpha, n),
 			Answer:   fmt.Sprintf("%d", beta),
 			Explanation: fmt.Sprintf(
-				"Separation of variables gives \\(T'(t) = -\\alpha \\lambda_n T(t)\\). On \\([0, \\pi]\\), the \\(n = %d\\) spatial eigenvalue is \\(\\lambda_%d = %d^2 = %d\\). The decay rate is \\(\\beta = %d \\cdot %d = %d\\).",
+				"A separação de variáveis fornece \\(T'(t) = -\\alpha \\lambda_n T(t)\\). Em \\([0, \\pi]\\), o autovalor espacial \\(n = %d\\) é \\(\\lambda_%d = %d^2 = %d\\). A taxa de decaimento é \\(\\beta = %d \\cdot %d = %d\\).",
 				n, n, n, lambda, alpha, lambda, beta,
 			),
 		}
@@ -1631,10 +1631,10 @@ func (g *heatGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		x0 := smallInt(1, L-1)
 		ans := T0 + s*x0
 		return generator.Problem{
-			Question: fmt.Sprintf("A conductive rod of length \\(L = %d\\) satisfies the steady-state equation \\(u_{xx} = 0\\) with boundary temperatures \\(u(0) = %d\\) and \\(u(%d) = %d\\). Evaluate the temperature \\(u(%d)\\).", L, T0, L, TL, x0),
+			Question: fmt.Sprintf("Uma barra condutora de comprimento \\(L = %d\\) satisfaz a equação de regime estacionário \\(u_{xx} = 0\\) com temperaturas de contorno \\(u(0) = %d\\) e \\(u(%d) = %d\\). Avalie a temperatura \\(u(%d)\\).", L, T0, L, TL, x0),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"Steady-state heat distribution satisfies \\(u_{xx} = 0\\), producing the linear profile \\(u(x) = T_0 + \\frac{T_L - T_0}{L}x = %d + \\frac{%d - %d}{%d}x = %d + %dx\\). At \\(x = %d\\), \\(u(%d) = %d + %d(%d) = %d\\).",
+				"A distribuição de calor em regime estacionário satisfaz \\(u_{xx} = 0\\), produzindo o perfil linear \\(u(x) = T_0 + \\frac{T_L - T_0}{L}x = %d + \\frac{%d - %d}{%d}x = %d + %dx\\). Em \\(x = %d\\), \\(u(%d) = %d + %d(%d) = %d\\).",
 				T0, TL, T0, L, T0, s, x0, x0, T0, s, x0, ans,
 			),
 		}
@@ -1644,10 +1644,10 @@ func (g *heatGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		n := smallInt(2, 8)
 		nodalCount := n - 1
 		return generator.Problem{
-			Question: fmt.Sprintf("How many interior nodal points (coordinates where \\(u(x, t) = 0\\) strictly inside the open interval \\(0 < x < \\pi\\)) does the spatial harmonic \\(\\sin(%dx)\\) possess?", n),
+			Question: fmt.Sprintf("Quantos pontos nodais interiores (coordenadas onde \\(u(x, t) = 0\\) estritamente dentro do intervalo aberto \\(0 < x < \\pi\\)) possui o harmônico espacial \\(\\sin(%dx)\\)?", n),
 			Answer:   fmt.Sprintf("%d", nodalCount),
 			Explanation: fmt.Sprintf(
-				"The eigenfunction \\(\\sin(%dx) = 0\\) occurs when \\(%dx = k\\pi\\) for integer \\(k\\). Inside the open domain \\(0 < x < \\pi\\), valid indices are \\(k = 1, 2, \\dots, %d\\). There are %d interior nodal points.",
+				"A autofunção \\(\\sin(%dx) = 0\\) ocorre quando \\(%dx = k\\pi\\) para \\(k\\) inteiro. Dentro do domínio aberto \\(0 < x < \\pi\\), os índices válidos são \\(k = 1, 2, \\dots, %d\\). Há %d pontos nodais interiores.",
 				n, n, nodalCount, nodalCount,
 			),
 		}
@@ -1658,10 +1658,10 @@ func (g *heatGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		tMax := smallInt(5, 15)
 		M := smallInt(40, 95)
 		return generator.Problem{
-			Question: fmt.Sprintf("A heat diffusion process on the region \\([0, %d] \\times [0, %d]\\) has temperatures bounded by \\(M = %d\\) along the initial and spatial boundaries. By the maximum principle, what is the maximum possible temperature in the interior?", L, tMax, M),
+			Question: fmt.Sprintf("Um processo de difusão de calor na região \\([0, %d] \\times [0, %d]\\) tem temperaturas limitadas por \\(M = %d\\) ao longo das fronteiras inicial e espacial. Pelo princípio do máximo, qual é a temperatura máxima possível no interior?", L, tMax, M),
 			Answer:   fmt.Sprintf("%d", M),
 			Explanation: fmt.Sprintf(
-				"By the weak maximum principle for parabolic equations, the maximum of \\(u(x, t)\\) across a space-time domain is achieved on the parabolic boundary. Therefore the maximum interior temperature cannot exceed the boundary upper bound of %d.",
+				"Pelo princípio do máximo fraco para equações parabólicas, o máximo de \\(u(x, t)\\) em um domínio do espaço-tempo é atingido na fronteira parabólica. Portanto, a temperatura máxima no interior não pode exceder o limite superior de contorno de %d.",
 				M,
 			),
 		}
@@ -1686,10 +1686,10 @@ func (g *greenFunctionGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		}
 		ans := mn * (L - mx)
 		return generator.Problem{
-			Question: fmt.Sprintf("For the boundary value problem \\(-y'' = f(x)\\) on \\([0, %d]\\) with Dirichlet conditions \\(y(0) = y(%d) = 0\\), the Green's function satisfies \\(L \\cdot G(x, \\xi) = \\min(x, \\xi)(L - \\max(x, \\xi))\\). Evaluate the integer quantity \\(%d \\cdot G(%d, %d)\\).", L, L, L, x, xi),
+			Question: fmt.Sprintf("Para o problema de contorno \\(-y'' = f(x)\\) em \\([0, %d]\\) com condições de Dirichlet \\(y(0) = y(%d) = 0\\), a função de Green satisfaz \\(L \\cdot G(x, \\xi) = \\min(x, \\xi)(L - \\max(x, \\xi))\\). Avalie a quantidade inteira \\(%d \\cdot G(%d, %d)\\).", L, L, L, x, xi),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"For \\(-y'' = f(x)\\) on \\([0, %d]\\), \\(G(x, \\xi) = \\frac{\\min(x, \\xi)(%d - \\max(x, \\xi))}{%d}\\). With \\(x = %d\\) and \\(\\xi = %d\\), the minimum is %d and the maximum is %d. Thus \\(%d \\cdot G(%d, %d) = %d(%d - %d) = %d \\cdot %d = %d\\).",
+				"Para \\(-y'' = f(x)\\) em \\([0, %d]\\), \\(G(x, \\xi) = \\frac{\\min(x, \\xi)(%d - \\max(x, \\xi))}{%d}\\). Com \\(x = %d\\) e \\(\\xi = %d\\), o mínimo é %d e o máximo é %d. Assim, \\(%d \\cdot G(%d, %d) = %d(%d - %d) = %d \\cdot %d = %d\\).",
 				L, L, L, x, xi, mn, mx, L, x, xi, mn, L, mx, mn, L-mx, ans,
 			),
 		}
@@ -1697,9 +1697,9 @@ func (g *greenFunctionGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	case 1:
 		// Derivative jump discontinuity magnitude
 		return generator.Problem{
-			Question:    "For the differential operator \\(L[y] = y''\\) governed by \\(y''(x) = \\delta(x - \\xi)\\), what is the jump discontinuity magnitude \\(\\left|\\left.\\frac{dG}{dx}\\right|_{x=\\xi^+} - \\left.\\frac{dG}{dx}\\right|_{x=\\xi^-}\\right|\\) across the point source \\(x = \\xi\\)?",
+			Question:    "Para o operador diferencial \\(L[y] = y''\\) regido por \\(y''(x) = \\delta(x - \\xi)\\), qual é a magnitude da descontinuidade de salto \\(\\left|\\left.\\frac{dG}{dx}\\right|_{x=\\xi^+} - \\left.\\frac{dG}{dx}\\right|_{x=\\xi^-}\\right|\\) através da fonte pontual \\(x = \\xi\\)?",
 			Answer:      "1",
-			Explanation: "Integrating the equation \\(G''(x, \\xi) = \\delta(x - \\xi)\\) over the infinitesimal interval \\((\\xi - \\epsilon, \\xi + \\epsilon)\\) yields \\(G'(\\xi^+) - G'(\\xi^-) = \\int_{\\xi-\\epsilon}^{\\xi+\\epsilon} \\delta(x-\\xi)\\,dx = 1\\). The jump magnitude is exactly 1.",
+			Explanation: "Integrando a equação \\(G''(x, \\xi) = \\delta(x - \\xi)\\) no intervalo infinitesimal \\((\\xi - \\epsilon, \\xi + \\epsilon)\\) obtém-se \\(G'(\\xi^+) - G'(\\xi^-) = \\int_{\\xi-\\epsilon}^{\\xi+\\epsilon} \\delta(x-\\xi)\\,dx = 1\\). A magnitude do salto é exatamente 1.",
 		}
 
 	case 2:
@@ -1710,10 +1710,10 @@ func (g *greenFunctionGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		k := 2 * c
 		ans := c * m * m
 		return generator.Problem{
-			Question: fmt.Sprintf("A structural rod governed by \\(-y'' = %d\\) on \\([0, %d]\\) with boundary values \\(y(0) = y(%d) = 0\\) has deflection given by \\(y(x) = \\int_0^{%d} G(x, \\xi)(%d)\\,d\\xi\\). Evaluate the midpoint deflection \\(y(%d)\\).", k, L, L, L, k, m),
+			Question: fmt.Sprintf("Uma haste estrutural regida por \\(-y'' = %d\\) em \\([0, %d]\\) com valores de contorno \\(y(0) = y(%d) = 0\\) tem deflexão dada por \\(y(x) = \\int_0^{%d} G(x, \\xi)(%d)\\,d\\xi\\). Avalie a deflexão no ponto médio \\(y(%d)\\).", k, L, L, L, k, m),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"Integrating \\(-y'' = %d\\) twice with \\(y(0) = y(%d) = 0\\) yields \\(y(x) = \\frac{%d}{2}x(%d - x) = %d x(%d - x)\\). Evaluating at the midpoint \\(x = %d\\) gives \\(y(%d) = %d(%d)(%d - %d) = %d(%d)(%d) = %d\\).",
+				"Integrando \\(-y'' = %d\\) duas vezes com \\(y(0) = y(%d) = 0\\) obtém-se \\(y(x) = \\frac{%d}{2}x(%d - x) = %d x(%d - x)\\). Avaliando no ponto médio \\(x = %d\\) resulta \\(y(%d) = %d(%d)(%d - %d) = %d(%d)(%d) = %d\\).",
 				k, L, k, L, c, L, m, m, c, m, L, m, c, m, m, ans,
 			),
 		}
@@ -1724,10 +1724,10 @@ func (g *greenFunctionGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		k := smallInt(2, 9)
 		t0 := smallInt(1, 5)
 		return generator.Problem{
-			Question: fmt.Sprintf("For the relaxation system \\(y' + %dy = %d \\delta(t - %d)\\) with initial rest state \\(y(0) = 0\\), what is the response value \\(y(%d^+)\\) immediately after the impulse?", a, k, t0, t0),
+			Question: fmt.Sprintf("Para o sistema de relaxação \\(y' + %dy = %d \\delta(t - %d)\\) com estado inicial de repouso \\(y(0) = 0\\), qual é o valor da resposta \\(y(%d^+)\\) imediatamente após o impulso?", a, k, t0, t0),
 			Answer:   fmt.Sprintf("%d", k),
 			Explanation: fmt.Sprintf(
-				"Integrating \\(y' + %dy = %d\\delta(t - %d)\\) across the impulse yields a jump of \\(y(%d^+) - y(%d^-) = %d\\). Because the system is initially at rest with \\(y(%d^-) = 0\\), the post-impulse state is \\(y(%d^+) = %d\\).",
+				"Integrando \\(y' + %dy = %d\\delta(t - %d)\\) através do impulso obtém-se um salto de \\(y(%d^+) - y(%d^-) = %d\\). Como o sistema está inicialmente em repouso com \\(y(%d^-) = 0\\), o estado pós-impulso é \\(y(%d^+) = %d\\).",
 				a, k, t0, t0, t0, k, t0, t0, k,
 			),
 		}
@@ -1738,10 +1738,10 @@ func (g *greenFunctionGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		xi1 := smallInt(5, 9)
 		val := smallInt(2, 25)
 		return generator.Problem{
-			Question: fmt.Sprintf("A self-adjoint boundary value problem has symmetric Green's function \\(G(x, \\xi)\\). If \\(G(%d, %d) = %d\\), what is the value of \\(G(%d, %d)\\)?", x1, xi1, val, xi1, x1),
+			Question: fmt.Sprintf("Um problema de contorno auto-adjunto tem função de Green simétrica \\(G(x, \\xi)\\). Se \\(G(%d, %d) = %d\\), qual é o valor de \\(G(%d, %d)\\)?", x1, xi1, val, xi1, x1),
 			Answer:   fmt.Sprintf("%d", val),
 			Explanation: fmt.Sprintf(
-				"By the reciprocity theorem for self-adjoint differential operators, the Green's function is symmetric: \\(G(x, \\xi) = G(\\xi, x)\\). Therefore \\(G(%d, %d) = G(%d, %d) = %d\\).",
+				"Pelo teorema da reciprocidade para operadores diferenciais auto-adjuntos, a função de Green é simétrica: \\(G(x, \\xi) = G(\\xi, x)\\). Portanto, \\(G(%d, %d) = G(%d, %d) = %d\\).",
 				xi1, x1, x1, xi1, val,
 			),
 		}
@@ -1758,10 +1758,10 @@ func (g *sturmLiouvilleGen) Generate(ctx generator.GeneratorContext) generator.P
 		n := smallInt(1, 5+int(ctx.Difficulty*4))
 		ans := n * n
 		return generator.Problem{
-			Question: fmt.Sprintf("For the regular Sturm-Liouville eigenvalue problem \\(-y'' = \\lambda y\\) on \\([0, \\pi]\\) with Dirichlet boundary conditions \\(y(0) = y(\\pi) = 0\\), what is the eigenvalue \\(\\lambda_%d\\)?", n),
+			Question: fmt.Sprintf("Para o problema regular de autovalores de Sturm-Liouville \\(-y'' = \\lambda y\\) em \\([0, \\pi]\\) com condições de contorno de Dirichlet \\(y(0) = y(\\pi) = 0\\), qual é o autovalor \\(\\lambda_%d\\)?", n),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"The eigenfunctions are \\(y_n(x) = \\sin(nx)\\), yielding eigenvalues \\(\\lambda_n = n^2\\). For harmonic mode \\(n = %d\\), \\(\\lambda_%d = %d^2 = %d\\).",
+				"As autofunções são \\(y_n(x) = \\sin(nx)\\), resultando nos autovalores \\(\\lambda_n = n^2\\). Para o modo harmônico \\(n = %d\\), \\(\\lambda_%d = %d^2 = %d\\).",
 				n, n, n, ans,
 			),
 		}
@@ -1769,9 +1769,9 @@ func (g *sturmLiouvilleGen) Generate(ctx generator.GeneratorContext) generator.P
 	case 1:
 		// Neumann boundary condition principal eigenvalue lambda_0 = 0
 		return generator.Problem{
-			Question:    "For the regular Sturm-Liouville problem \\(-y'' = \\lambda y\\) on \\([0, \\pi]\\) with homogeneous Neumann boundary conditions \\(y'(0) = y'(\\pi) = 0\\), what is the principal (smallest) eigenvalue \\(\\lambda_0\\)?",
+			Question:    "Para o problema regular de Sturm-Liouville \\(-y'' = \\lambda y\\) em \\([0, \\pi]\\) com condições de contorno homogêneas de Neumann \\(y'(0) = y'(\\pi) = 0\\), qual é o autovalor principal (o menor) \\(\\lambda_0\\)?",
 			Answer:      "0",
-			Explanation: "With Neumann boundary conditions \\(y'(0) = y'(\\pi) = 0\\), the constant function \\(y_0(x) = 1\\) satisfies \\(-y_0'' = 0 = 0 \\cdot y_0\\), giving the smallest eigenvalue \\(\\lambda_0 = 0\\).",
+			Explanation: "Com condições de contorno de Neumann \\(y'(0) = y'(\\pi) = 0\\), a função constante \\(y_0(x) = 1\\) satisfaz \\(-y_0'' = 0 = 0 \\cdot y_0\\), fornecendo o menor autovalor \\(\\lambda_0 = 0\\).",
 		}
 
 	case 2:
@@ -1779,10 +1779,10 @@ func (g *sturmLiouvilleGen) Generate(ctx generator.GeneratorContext) generator.P
 		m := smallInt(1, 4)
 		n := m + smallInt(1, 4)
 		return generator.Problem{
-			Question: fmt.Sprintf("Two distinct eigenfunctions \\(y_{%d}(x) = \\sin(%dx)\\) and \\(y_{%d}(x) = \\sin(%dx)\\) solve the Sturm-Liouville problem on \\([0, \\pi]\\) with unit weight. Evaluate the inner product integral \\(\\int_0^\\pi \\sin(%dx)\\sin(%dx)\\,dx\\).", m, m, n, n, m, n),
+			Question: fmt.Sprintf("Duas autofunções distintas \\(y_{%d}(x) = \\sin(%dx)\\) e \\(y_{%d}(x) = \\sin(%dx)\\) resolvem o problema de Sturm-Liouville em \\([0, \\pi]\\) com peso unitário. Avalie a integral do produto interno \\(\\int_0^\\pi \\sin(%dx)\\sin(%dx)\\,dx\\).", m, m, n, n, m, n),
 			Answer:   "0",
 			Explanation: fmt.Sprintf(
-				"Eigenfunctions corresponding to distinct eigenvalues of a regular self-adjoint Sturm-Liouville problem are strictly orthogonal with respect to the weight function: \\(\\int_0^\\pi \\sin(%dx)\\sin(%dx)\\,dx = 0\\).",
+				"Autofunções correspondentes a autovalores distintos de um problema regular auto-adjunto de Sturm-Liouville são estritamente ortogonais em relação à função peso: \\(\\int_0^\\pi \\sin(%dx)\\sin(%dx)\\,dx = 0\\).",
 				m, n,
 			),
 		}
@@ -1792,10 +1792,10 @@ func (g *sturmLiouvilleGen) Generate(ctx generator.GeneratorContext) generator.P
 		n := smallInt(2, 9)
 		zeros := n - 1
 		return generator.Problem{
-			Question: fmt.Sprintf("By the Sturm oscillation theorem, how many interior zeros in the open interval \\((0, \\pi)\\) does the \\(n = %d\\)-th eigenfunction of a regular Sturm-Liouville problem possess?", n),
+			Question: fmt.Sprintf("Pelo teorema da oscilação de Sturm, quantos zeros interiores no intervalo aberto \\((0, \\pi)\\) possui a \\(n = %d\\)-ésima autofunção de um problema regular de Sturm-Liouville?", n),
 			Answer:   fmt.Sprintf("%d", zeros),
 			Explanation: fmt.Sprintf(
-				"The Sturm oscillation theorem establishes that the eigenfunction corresponding to the \\(n\\)-th eigenvalue (ordered \\(\\lambda_1 < \\lambda_2 < \\dots\\)) has exactly \\(n - 1\\) zeros in the interior of the domain. For \\(n = %d\\), there are \\(%d - 1 = %d\\) interior zeros.",
+				"O teorema da oscilação de Sturm estabelece que a autofunção correspondente ao \\(n\\)-ésimo autovalor (ordenados \\(\\lambda_1 < \\lambda_2 < \\dots\\)) tem exatamente \\(n - 1\\) zeros no interior do domínio. Para \\(n = %d\\), há \\(%d - 1 = %d\\) zeros interiores.",
 				n, n, zeros,
 			),
 		}
@@ -1805,10 +1805,10 @@ func (g *sturmLiouvilleGen) Generate(ctx generator.GeneratorContext) generator.P
 		k := smallInt(2, 6)
 		ans := k * k
 		return generator.Problem{
-			Question: fmt.Sprintf("For the Dirichlet Sturm-Liouville problem \\(-y'' = \\lambda y\\) on the interval \\([0, \\pi/%d]\\) with \\(y(0) = y(\\pi/%d) = 0\\), what is the first eigenvalue \\(\\lambda_1\\)?", k, k),
+			Question: fmt.Sprintf("Para o problema de Sturm-Liouville de Dirichlet \\(-y'' = \\lambda y\\) no intervalo \\([0, \\pi/%d]\\) com \\(y(0) = y(\\pi/%d) = 0\\), qual é o primeiro autovalor \\(\\lambda_1\\)?", k, k),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"The boundary condition \\(y(\\pi/%d) = \\sin(\\sqrt{\\lambda}\\pi/%d) = 0\\) requires \\(\\sqrt{\\lambda}\\pi/%d = n\\pi\\), giving \\(\\sqrt{\\lambda} = n(%d)\\). For \\(n = 1\\), \\(\\lambda_1 = %d^2 = %d\\).",
+				"A condição de contorno \\(y(\\pi/%d) = \\sin(\\sqrt{\\lambda}\\pi/%d) = 0\\) exige \\(\\sqrt{\\lambda}\\pi/%d = n\\pi\\), resultando em \\(\\sqrt{\\lambda} = n(%d)\\). Para \\(n = 1\\), \\(\\lambda_1 = %d^2 = %d\\).",
 				k, k, k, k, k, ans,
 			),
 		}
@@ -1829,10 +1829,10 @@ func (g *boundaryValueGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		x0 := smallInt(1, L-1)
 		ans := y0 + m*x0
 		return generator.Problem{
-			Question: fmt.Sprintf("Consider the two-point boundary value problem \\(y'' = 0\\) on \\([0, %d]\\) with boundary values \\(y(0) = %d\\) and \\(y(%d) = %d\\). Evaluate \\(y(%d)\\).", L, y0, L, yL, x0),
+			Question: fmt.Sprintf("Considere o problema de contorno de dois pontos \\(y'' = 0\\) em \\([0, %d]\\) com valores de contorno \\(y(0) = %d\\) e \\(y(%d) = %d\\). Avalie \\(y(%d)\\).", L, y0, L, yL, x0),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"Integrating \\(y'' = 0\\) twice yields the linear solution \\(y(x) = C_1 x + C_2\\). From \\(y(0) = %d\\), \\(C_2 = %d\\). From \\(y(%d) = %d\\), \\(C_1(%d) + %d = %d\\), giving \\(C_1 = %d\\). Thus \\(y(x) = %dx + %d\\). At \\(x = %d\\), \\(y(%d) = %d(%d) + %d = %d\\).",
+				"Integrando \\(y'' = 0\\) duas vezes obtém-se a solução linear \\(y(x) = C_1 x + C_2\\). De \\(y(0) = %d\\), \\(C_2 = %d\\). De \\(y(%d) = %d\\), \\(C_1(%d) + %d = %d\\), resultando em \\(C_1 = %d\\). Assim, \\(y(x) = %dx + %d\\). Em \\(x = %d\\), \\(y(%d) = %d(%d) + %d = %d\\).",
 				y0, y0, L, yL, L, y0, yL, m, m, y0, x0, x0, m, x0, y0, ans,
 			),
 		}
@@ -1845,10 +1845,10 @@ func (g *boundaryValueGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		k := 2 * c
 		ans := -c * m * m
 		return generator.Problem{
-			Question: fmt.Sprintf("For the two-point boundary value problem \\(y'' = %d\\) on \\([0, %d]\\) with Dirichlet conditions \\(y(0) = y(%d) = 0\\), evaluate the midpoint value \\(y(%d)\\).", k, L, L, m),
+			Question: fmt.Sprintf("Para o problema de contorno de dois pontos \\(y'' = %d\\) em \\([0, %d]\\) com condições de Dirichlet \\(y(0) = y(%d) = 0\\), avalie o valor no ponto médio \\(y(%d)\\).", k, L, L, m),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"Integrating \\(y'' = %d\\) gives \\(y(x) = %d x^2 + C_1 x + C_2\\). From \\(y(0) = 0\\), \\(C_2 = 0\\). From \\(y(%d) = 0\\), \\(%d(%d^2) + C_1(%d) = 0\\), yielding \\(C_1 = -%d(%d) = -%d\\). Thus \\(y(x) = %d x(x - %d)\\). At \\(x = %d\\), \\(y(%d) = %d(%d)(%d - %d) = %d\\).",
+				"Integrando \\(y'' = %d\\) obtém-se \\(y(x) = %d x^2 + C_1 x + C_2\\). De \\(y(0) = 0\\), \\(C_2 = 0\\). De \\(y(%d) = 0\\), \\(%d(%d^2) + C_1(%d) = 0\\), resultando em \\(C_1 = -%d(%d) = -%d\\). Assim, \\(y(x) = %d x(x - %d)\\). Em \\(x = %d\\), \\(y(%d) = %d(%d)(%d - %d) = %d\\).",
 				k, c, L, c, L, L, c, L, c*L, c, L, m, m, c, m, m, L, ans,
 			),
 		}
@@ -1857,10 +1857,10 @@ func (g *boundaryValueGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		// Resonant frequency non-uniqueness mode omega = n
 		n := smallInt(1, 8)
 		return generator.Problem{
-			Question: fmt.Sprintf("For what positive integer \\(\\omega > 0\\) does the boundary value problem \\(y'' + \\omega^2 y = 0\\) on \\([0, \\pi]\\) with \\(y(0) = y(\\pi) = 0\\) possess non-trivial solutions for harmonic mode \\(n = %d\\)?", n),
+			Question: fmt.Sprintf("Para qual inteiro positivo \\(\\omega > 0\\) o problema de contorno \\(y'' + \\omega^2 y = 0\\) em \\([0, \\pi]\\) com \\(y(0) = y(\\pi) = 0\\) possui soluções não triviais para o modo harmônico \\(n = %d\\)?", n),
 			Answer:   fmt.Sprintf("%d", n),
 			Explanation: fmt.Sprintf(
-				"The general solution is \\(y(x) = A\\cos(\\omega x) + B\\sin(\\omega x)\\). The boundary condition \\(y(0) = 0\\) sets \\(A = 0\\). Then \\(y(\\pi) = B\\sin(\\omega\\pi) = 0\\) requires \\(\\omega\\pi = n\\pi\\) for non-zero solutions. Thus \\(\\omega = n = %d\\).",
+				"A solução geral é \\(y(x) = A\\cos(\\omega x) + B\\sin(\\omega x)\\). A condição de contorno \\(y(0) = 0\\) impõe \\(A = 0\\). Então \\(y(\\pi) = B\\sin(\\omega\\pi) = 0\\) exige \\(\\omega\\pi = n\\pi\\) para soluções não nulas. Assim, \\(\\omega = n = %d\\).",
 				n,
 			),
 		}
@@ -1873,10 +1873,10 @@ func (g *boundaryValueGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		x0 := smallInt(1, L-1)
 		ans := s*x0 + y0
 		return generator.Problem{
-			Question: fmt.Sprintf("Consider the mixed boundary value problem \\(y'' = 0\\) on \\([0, %d]\\) with Dirichlet condition \\(y(0) = %d\\) and Neumann condition \\(y'(%d) = %d\\). Evaluate \\(y(%d)\\).", L, y0, L, s, x0),
+			Question: fmt.Sprintf("Considere o problema de contorno misto \\(y'' = 0\\) em \\([0, %d]\\) com condição de Dirichlet \\(y(0) = %d\\) e condição de Neumann \\(y'(%d) = %d\\). Avalie \\(y(%d)\\).", L, y0, L, s, x0),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"Integrating \\(y'' = 0\\) gives \\(y'(x) = C_1\\). From \\(y'(%d) = %d\\), \\(C_1 = %d\\). Integrating again gives \\(y(x) = %dx + C_2\\). With \\(y(0) = %d\\), \\(C_2 = %d\\). Thus \\(y(x) = %dx + %d\\). At \\(x = %d\\), \\(y(%d) = %d(%d) + %d = %d\\).",
+				"Integrando \\(y'' = 0\\) obtém-se \\(y'(x) = C_1\\). De \\(y'(%d) = %d\\), \\(C_1 = %d\\). Integrando novamente obtém-se \\(y(x) = %dx + C_2\\). Com \\(y(0) = %d\\), \\(C_2 = %d\\). Assim, \\(y(x) = %dx + %d\\). Em \\(x = %d\\), \\(y(%d) = %d(%d) + %d = %d\\).",
 				L, s, s, s, y0, y0, s, y0, x0, x0, s, x0, y0, ans,
 			),
 		}
@@ -1885,10 +1885,10 @@ func (g *boundaryValueGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		// Positive definite BVP solution count = 1
 		k2 := smallInt(1, 9)
 		return generator.Problem{
-			Question: fmt.Sprintf("For the homogeneous boundary value problem \\(y'' - %dy = 0\\) on \\([0, 1]\\) with boundary conditions \\(y(0) = 0\\) and \\(y(1) = 0\\), how many solutions exist?", k2),
+			Question: fmt.Sprintf("Para o problema de contorno homogêneo \\(y'' - %dy = 0\\) em \\([0, 1]\\) com condições de contorno \\(y(0) = 0\\) e \\(y(1) = 0\\), quantas soluções existem?", k2),
 			Answer:   "1",
 			Explanation: fmt.Sprintf(
-				"Because the operator \\(-y'' + %dy\\) is strictly positive definite, the boundary value problem has trivial kernel. The only solution is the zero solution \\(y(x) = 0\\), meaning exactly 1 solution exists.",
+				"Como o operador \\(-y'' + %dy\\) é estritamente positivo definido, o problema de contorno tem núcleo trivial. A única solução é a solução nula \\(y(x) = 0\\), ou seja, existe exatamente 1 solução.",
 				k2,
 			),
 		}
@@ -1906,10 +1906,10 @@ func (g *lyapunovGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		x0 := smallInt(1, 4)
 		ans := -2 * k * x0 * x0
 		return generator.Problem{
-			Question: fmt.Sprintf("For the dynamical system \\(x' = -%dx\\) with candidate Lyapunov function \\(V(x) = x^2\\), evaluate the orbital time derivative \\(\\dot{V}(%d)\\).", k, x0),
+			Question: fmt.Sprintf("Para o sistema dinâmico \\(x' = -%dx\\) com função de Lyapunov candidata \\(V(x) = x^2\\), avalie a derivada temporal orbital \\(\\dot{V}(%d)\\).", k, x0),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"The orbital derivative is \\(\\dot{V}(x) = \\frac{dV}{dx}x' = 2x(-%dx) = -%dx^2\\). Evaluating at \\(x = %d\\) yields \\(\\dot{V}(%d) = -%d(%d^2) = -%d(%d) = %d\\).",
+				"A derivada orbital é \\(\\dot{V}(x) = \\frac{dV}{dx}x' = 2x(-%dx) = -%dx^2\\). Avaliando em \\(x = %d\\) obtém-se \\(\\dot{V}(%d) = -%d(%d^2) = -%d(%d) = %d\\).",
 				k, 2*k, x0, x0, 2*k, x0, 2*k, x0*x0, ans,
 			),
 		}
@@ -1922,10 +1922,10 @@ func (g *lyapunovGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		y0 := smallInt(1, 3)
 		ans := -2*a*x0*x0 - 2*b*y0*y0
 		return generator.Problem{
-			Question: fmt.Sprintf("For the 2D linear system \\(x' = -%dx\\) and \\(y' = -%dy\\) with Lyapunov function \\(V(x, y) = x^2 + y^2\\), evaluate the orbital time derivative \\(\\dot{V}(%d, %d)\\).", a, b, x0, y0),
+			Question: fmt.Sprintf("Para o sistema linear 2D \\(x' = -%dx\\) e \\(y' = -%dy\\) com função de Lyapunov \\(V(x, y) = x^2 + y^2\\), avalie a derivada temporal orbital \\(\\dot{V}(%d, %d)\\).", a, b, x0, y0),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"The orbital time derivative is \\(\\dot{V} = \\nabla V \\cdot (x', y') = 2x(-%dx) + 2y(-%dy) = -%dx^2 - %dy^2\\). Substituting \\((x, y) = (%d, %d)\\) gives \\(\\dot{V}(%d, %d) = -%d(%d^2) - %d(%d^2) = -%d(%d) - %d(%d) = %d\\).",
+				"A derivada temporal orbital é \\(\\dot{V} = \\nabla V \\cdot (x', y') = 2x(-%dx) + 2y(-%dy) = -%dx^2 - %dy^2\\). Substituindo \\((x, y) = (%d, %d)\\) obtém-se \\(\\dot{V}(%d, %d) = -%d(%d^2) - %d(%d^2) = -%d(%d) - %d(%d) = %d\\).",
 				a, b, 2*a, 2*b, x0, y0, x0, y0, 2*a, x0, 2*b, y0, 2*a, x0*x0, 2*b, y0*y0, ans,
 			),
 		}
@@ -1936,10 +1936,10 @@ func (g *lyapunovGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		r := smallInt(2, 5)
 		a := b * r * r
 		return generator.Problem{
-			Question: fmt.Sprintf("For the nonlinear system \\(x' = -%dx + %dx^3\\) with Lyapunov function \\(V(x) = x^2\\), the origin is strictly asymptotically stable on the symmetric open interval \\((-r, r)\\) where \\(\\dot{V}(x) < 0\\) for \\(x \\ne 0\\). What is the positive radius \\(r > 0\\)?", a, b),
+			Question: fmt.Sprintf("Para o sistema não linear \\(x' = -%dx + %dx^3\\) com função de Lyapunov \\(V(x) = x^2\\), a origem é estritamente assintoticamente estável no intervalo aberto simétrico \\((-r, r)\\) onde \\(\\dot{V}(x) < 0\\) para \\(x \\ne 0\\). Qual é o raio positivo \\(r > 0\\)?", a, b),
 			Answer:   fmt.Sprintf("%d", r),
 			Explanation: fmt.Sprintf(
-				"The orbital derivative is \\(\\dot{V}(x) = 2x(-%dx + %dx^3) = 2x^2(%dx^2 - %d)\\). For \\(x \\ne 0\\), strict negativity \\(\\dot{V}(x) < 0\\) requires \\(%dx^2 - %d < 0\\), which simplifies to \\(x^2 < %d\\), or \\(|x| < %d\\). Thus the basin radius is \\(r = %d\\).",
+				"A derivada orbital é \\(\\dot{V}(x) = 2x(-%dx + %dx^3) = 2x^2(%dx^2 - %d)\\). Para \\(x \\ne 0\\), a negatividade estrita \\(\\dot{V}(x) < 0\\) exige \\(%dx^2 - %d < 0\\), o que simplifica para \\(x^2 < %d\\), ou \\(|x| < %d\\). Assim, o raio da bacia é \\(r = %d\\).",
 				a, b, b, a, b, a, r*r, r, r,
 			),
 		}
@@ -1952,10 +1952,10 @@ func (g *lyapunovGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		y0 := smallInt(1, 4)
 		ans := a*x0*x0 + b*y0*y0
 		return generator.Problem{
-			Question: fmt.Sprintf("Given the positive definite Lyapunov energy function \\(V(x, y) = %dx^2 + %dy^2\\), evaluate the energy level \\(V(%d, %d)\\).", a, b, x0, y0),
+			Question: fmt.Sprintf("Dada a função de energia de Lyapunov definida positiva \\(V(x, y) = %dx^2 + %dy^2\\), avalie o nível de energia \\(V(%d, %d)\\).", a, b, x0, y0),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"Substituting the coordinates \\((x, y) = (%d, %d)\\) into the quadratic form gives \\(V(%d, %d) = %d(%d^2) + %d(%d^2) = %d(%d) + %d(%d) = %d + %d = %d\\).",
+				"Substituindo as coordenadas \\((x, y) = (%d, %d)\\) na forma quadrática, obtém-se \\(V(%d, %d) = %d(%d^2) + %d(%d^2) = %d(%d) + %d(%d) = %d + %d = %d\\).",
 				x0, y0, x0, y0, a, x0, b, y0, a, x0*x0, b, y0*y0, a*x0*x0, b*y0*y0, ans,
 			),
 		}
@@ -1966,10 +1966,10 @@ func (g *lyapunovGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		x0 := smallInt(1, 5)
 		y0 := smallInt(1, 5)
 		return generator.Problem{
-			Question: fmt.Sprintf("For the undamped harmonic oscillator \\(x' = y\\) and \\(y' = -%dx\\) with total mechanical energy \\(E(x, y) = \\frac{%d}{2}x^2 + \\frac{1}{2}y^2\\), evaluate the orbital time derivative \\(\\dot{E}(%d, %d)\\).", k, k, x0, y0),
+			Question: fmt.Sprintf("Para o oscilador harmônico não amortecido \\(x' = y\\) e \\(y' = -%dx\\) com energia mecânica total \\(E(x, y) = \\frac{%d}{2}x^2 + \\frac{1}{2}y^2\\), avalie a derivada temporal orbital \\(\\dot{E}(%d, %d)\\).", k, k, x0, y0),
 			Answer:   "0",
 			Explanation: fmt.Sprintf(
-				"Calculating the orbital derivative along trajectories: \\(\\dot{E} = \\frac{\\partial E}{\\partial x}x' + \\frac{\\partial E}{\\partial y}y' = (%dx)(y) + (y)(-%dx) = %dxy - %dxy = 0\\). Total energy is conserved along orbits, so \\(\\dot{E} = 0\\).",
+				"Calculando a derivada orbital ao longo das trajetórias: \\(\\dot{E} = \\frac{\\partial E}{\\partial x}x' + \\frac{\\partial E}{\\partial y}y' = (%dx)(y) + (y)(-%dx) = %dxy - %dxy = 0\\). A energia total é conservada ao longo das órbitas, logo \\(\\dot{E} = 0\\).",
 				k, k, k, k,
 			),
 		}
@@ -1988,10 +1988,10 @@ func (g *laplaceEqGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		y0 := smallInt(1, 5)
 		v := smallInt(3, 25)
 		return generator.Problem{
-			Question: fmt.Sprintf("A function \\(u(x, y)\\) is harmonic on a disk of radius \\(R = %d\\) centered at \\((%d, %d)\\). If its average boundary value satisfies \\(\\frac{1}{2\\pi R}\\oint_{\\partial B} u\\,ds = %d\\), what is the center value \\(u(%d, %d)\\)?", R, x0, y0, v, x0, y0),
+			Question: fmt.Sprintf("Uma função \\(u(x, y)\\) é harmônica em um disco de raio \\(R = %d\\) centrado em \\((%d, %d)\\). Se seu valor médio na fronteira satisfaz \\(\\frac{1}{2\\pi R}\\oint_{\\partial B} u\\,ds = %d\\), qual é o valor no centro \\(u(%d, %d)\\)?", R, x0, y0, v, x0, y0),
 			Answer:   fmt.Sprintf("%d", v),
 			Explanation: fmt.Sprintf(
-				"By the Gauss Mean Value Property for harmonic functions, the value at the center of a disk equals the average over its boundary circle: \\(u(%d, %d) = \\frac{1}{2\\pi R}\\oint_{\\partial B} u\\,ds = %d\\).",
+				"Pela propriedade do valor médio de Gauss para funções harmônicas, o valor no centro de um disco é igual à média sobre sua circunferência de fronteira: \\(u(%d, %d) = \\frac{1}{2\\pi R}\\oint_{\\partial B} u\\,ds = %d\\).",
 				x0, y0, v,
 			),
 		}
@@ -2001,10 +2001,10 @@ func (g *laplaceEqGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		a := smallInt(1, 5)
 		b := -3 * a
 		return generator.Problem{
-			Question: fmt.Sprintf("For what integer coefficient \\(b\\) is the polynomial \\(u(x, y) = %dx^3 + bx y^2\\) a harmonic function (\\(\\Delta u = 0\\))?", a),
+			Question: fmt.Sprintf("Para qual coeficiente inteiro \\(b\\) o polinômio \\(u(x, y) = %dx^3 + bx y^2\\) é uma função harmônica (\\(\\Delta u = 0\\))?", a),
 			Answer:   fmt.Sprintf("%d", b),
 			Explanation: fmt.Sprintf(
-				"Calculating second partial derivatives: \\(u_{xx} = 6(%d)x = %dx\\) and \\(u_{yy} = 2bx\\). Requiring \\(\\Delta u = u_{xx} + u_{yy} = %dx + 2bx = 0\\) yields \\(2b = -%d\\), so \\(b = %d\\).",
+				"Calculando as derivadas parciais segundas: \\(u_{xx} = 6(%d)x = %dx\\) e \\(u_{yy} = 2bx\\). Exigindo \\(\\Delta u = u_{xx} + u_{yy} = %dx + 2bx = 0\\), obtém-se \\(2b = -%d\\), logo \\(b = %d\\).",
 				a, 6*a, 6*a, 6*a, b,
 			),
 		}
@@ -2015,10 +2015,10 @@ func (g *laplaceEqGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		y0 := smallInt(1, x0-1)
 		ans := x0*x0 - y0*y0
 		return generator.Problem{
-			Question: fmt.Sprintf("Evaluate the harmonic polynomial \\(u(x, y) = x^2 - y^2\\) at the point \\((%d, %d)\\).", x0, y0),
+			Question: fmt.Sprintf("Avalie o polinômio harmônico \\(u(x, y) = x^2 - y^2\\) no ponto \\((%d, %d)\\).", x0, y0),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"The polynomial is harmonic because \\(\\Delta u = u_{xx} + u_{yy} = 2 - 2 = 0\\). Evaluating at \\((%d, %d)\\) gives \\(u(%d, %d) = %d^2 - %d^2 = %d - %d = %d\\).",
+				"O polinômio é harmônico porque \\(\\Delta u = u_{xx} + u_{yy} = 2 - 2 = 0\\). Avaliando em \\((%d, %d)\\), obtém-se \\(u(%d, %d) = %d^2 - %d^2 = %d - %d = %d\\).",
 				x0, y0, x0, y0, x0, y0, x0*x0, y0*y0, ans,
 			),
 		}
@@ -2027,10 +2027,10 @@ func (g *laplaceEqGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		// Elliptic maximum principle interior bound
 		M := smallInt(15, 60)
 		return generator.Problem{
-			Question: fmt.Sprintf("A harmonic function \\(u(x, y)\\) on the unit square satisfies boundary temperatures bounded by \\(u \\le %d\\). By the maximum principle, what is the maximum possible temperature at the interior center \\((0.5, 0.5)\\)?", M),
+			Question: fmt.Sprintf("Uma função harmônica \\(u(x, y)\\) no quadrado unitário satisfaz temperaturas de fronteira limitadas por \\(u \\le %d\\). Pelo princípio do máximo, qual é a temperatura máxima possível no centro interior \\((0.5, 0.5)\\)?", M),
 			Answer:   fmt.Sprintf("%d", M),
 			Explanation: fmt.Sprintf(
-				"By the strong maximum principle for elliptic equations, a non-constant harmonic function achieves its maximum strictly on the boundary. Therefore the interior temperature cannot exceed the boundary upper bound of %d.",
+				"Pelo princípio do máximo forte para equações elípticas, uma função harmônica não constante atinge seu máximo estritamente na fronteira. Portanto, a temperatura interior não pode exceder o limite superior de fronteira de %d.",
 				M,
 			),
 		}
@@ -2038,9 +2038,9 @@ func (g *laplaceEqGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	default:
 		// Total outward normal flux of harmonic function vanishes
 		return generator.Problem{
-			Question:    "For a smooth harmonic function \\(u(x, y)\\) on a bounded planar domain \\(\\Omega\\), evaluate the total outward boundary normal flux \\(\\oint_{\\partial \\Omega} \\frac{\\partial u}{\\partial n}\\,ds\\).",
+			Question:    "Para uma função harmônica suave \\(u(x, y)\\) em um domínio plano limitado \\(\\Omega\\), avalie o fluxo normal total de fronteira para fora \\(\\oint_{\\partial \\Omega} \\frac{\\partial u}{\\partial n}\\,ds\\).",
 			Answer:      "0",
-			Explanation: "By Green's first identity (the divergence theorem), \\(\\oint_{\\partial \\Omega} \\frac{\\partial u}{\\partial n}\\,ds = \\iint_\\Omega \\Delta u\\,dA\\). Because \\(u\\) is harmonic (\\(\\Delta u = 0\\)), the integral vanishes identically, yielding 0.",
+			Explanation: "Pela primeira identidade de Green (o teorema da divergência), \\(\\oint_{\\partial \\Omega} \\frac{\\partial u}{\\partial n}\\,ds = \\iint_\\Omega \\Delta u\\,dA\\). Como \\(u\\) é harmônica (\\(\\Delta u = 0\\)), a integral se anula identicamente, resultando em 0.",
 		}
 	}
 }
@@ -2055,10 +2055,10 @@ func (g *volterraGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		y0 := smallInt(2, 20)
 		c := smallInt(1, 9)
 		return generator.Problem{
-			Question: fmt.Sprintf("Consider the Volterra integral equation of the second kind \\(y(x) = %d + %dx + \\int_0^x (x - t)y(t)\\,dt\\). Evaluate the initial value \\(y(0)\\).", y0, c),
+			Question: fmt.Sprintf("Considere a equação integral de Volterra de segunda espécie \\(y(x) = %d + %dx + \\int_0^x (x - t)y(t)\\,dt\\). Avalie o valor inicial \\(y(0)\\).", y0, c),
 			Answer:   fmt.Sprintf("%d", y0),
 			Explanation: fmt.Sprintf(
-				"Evaluating at the lower integration limit \\(x = 0\\), the definite integral \\(\\int_0^0 (0 - t)y(t)\\,dt = 0\\). Therefore \\(y(0) = %d + %d(0) + 0 = %d\\).",
+				"Avaliando no limite inferior de integração \\(x = 0\\), a integral definida \\(\\int_0^0 (0 - t)y(t)\\,dt = 0\\). Portanto, \\(y(0) = %d + %d(0) + 0 = %d\\).",
 				y0, c, y0,
 			),
 		}
@@ -2070,10 +2070,10 @@ func (g *volterraGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		k := smallInt(1, 6)
 		ans := m + c*k
 		return generator.Problem{
-			Question: fmt.Sprintf("For the Volterra integral equation \\(y(x) = %d + %dx + \\int_0^x %dy(t)\\,dt\\), evaluate the derivative value \\(y'(0)\\).", k, m, c),
+			Question: fmt.Sprintf("Para a equação integral de Volterra \\(y(x) = %d + %dx + \\int_0^x %dy(t)\\,dt\\), avalie o valor da derivada \\(y'(0)\\).", k, m, c),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"Differentiating both sides with respect to \\(x\\) via the Leibniz integral rule gives \\(y'(x) = %d + %dy(x)\\). Evaluating at \\(x = 0\\) with \\(y(0) = %d\\) yields \\(y'(0) = %d + %d(%d) = %d + %d = %d\\).",
+				"Diferenciando ambos os lados em relação a \\(x\\) pela regra integral de Leibniz, obtém-se \\(y'(x) = %d + %dy(x)\\). Avaliando em \\(x = 0\\) com \\(y(0) = %d\\), obtém-se \\(y'(0) = %d + %d(%d) = %d + %d = %d\\).",
 				m, c, k, m, c, k, m, c*k, ans,
 			),
 		}
@@ -2086,10 +2086,10 @@ func (g *volterraGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		x0 := smallInt(1, 6)
 		ans := (a+c)*x0 + b
 		return generator.Problem{
-			Question: fmt.Sprintf("For the integral equation \\(y(x) = %dx + %d + \\int_0^x %d\\,dt\\), evaluate \\(y(%d)\\).", a, b, c, x0),
+			Question: fmt.Sprintf("Para a equação integral \\(y(x) = %dx + %d + \\int_0^x %d\\,dt\\), avalie \\(y(%d)\\).", a, b, c, x0),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"Evaluating the definite integral gives \\(\\int_0^x %d\\,dt = %dx\\). Thus \\(y(x) = %dx + %d + %dx = %dx + %d\\). Substituting \\(x = %d\\) yields \\(y(%d) = %d(%d) + %d = %d + %d = %d\\).",
+				"Avaliando a integral definida, obtém-se \\(\\int_0^x %d\\,dt = %dx\\). Assim, \\(y(x) = %dx + %d + %dx = %dx + %d\\). Substituindo \\(x = %d\\), obtém-se \\(y(%d) = %d(%d) + %d = %d + %d = %d\\).",
 				c, c, a, b, c, a+c, b, x0, x0, a+c, x0, b, (a+c)*x0, b, ans,
 			),
 		}
@@ -2099,10 +2099,10 @@ func (g *volterraGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		y0 := smallInt(1, 9)
 		k := smallInt(2, 8)
 		return generator.Problem{
-			Question: fmt.Sprintf("Differentiating the Volterra integral equation \\(y(x) = %d + \\int_0^x %dy(t)\\,dt\\) converts it into the initial value problem \\(y' = ay\\) with \\(y(0) = %d\\). What is the value of coefficient \\(a\\)?", y0, k, y0),
+			Question: fmt.Sprintf("Diferenciar a equação integral de Volterra \\(y(x) = %d + \\int_0^x %dy(t)\\,dt\\) a converte no problema de valor inicial \\(y' = ay\\) com \\(y(0) = %d\\). Qual é o valor do coeficiente \\(a\\)?", y0, k, y0),
 			Answer:   fmt.Sprintf("%d", k),
 			Explanation: fmt.Sprintf(
-				"By the fundamental theorem of calculus, differentiating \\(y(x) = %d + \\int_0^x %dy(t)\\,dt\\) yields \\(y'(x) = %dy(x)\\). Therefore the growth coefficient is \\(a = %d\\).",
+				"Pelo teorema fundamental do cálculo, diferenciar \\(y(x) = %d + \\int_0^x %dy(t)\\,dt\\) resulta em \\(y'(x) = %dy(x)\\). Portanto, o coeficiente de crescimento é \\(a = %d\\).",
 				y0, k, k, k,
 			),
 		}
@@ -2113,10 +2113,10 @@ func (g *volterraGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		c := smallInt(2, 6)
 		ans := c * k
 		return generator.Problem{
-			Question: fmt.Sprintf("Consider the Volterra integral equation with displacement kernel \\(y(x) = %d + \\int_0^x %d(x - t)y(t)\\,dt\\). Evaluate the second derivative \\(y''(0)\\).", k, c),
+			Question: fmt.Sprintf("Considere a equação integral de Volterra com núcleo de deslocamento \\(y(x) = %d + \\int_0^x %d(x - t)y(t)\\,dt\\). Avalie a derivada segunda \\(y''(0)\\).", k, c),
 			Answer:   fmt.Sprintf("%d", ans),
 			Explanation: fmt.Sprintf(
-				"Differentiating twice with respect to \\(x\\) via the Leibniz rule: \\(y'(x) = %d\\int_0^x y(t)\\,dt\\) and \\(y''(x) = %dy(x)\\). At \\(x = 0\\), the integral equation gives \\(y(0) = %d\\). Therefore \\(y''(0) = %dy(0) = %d(%d) = %d\\).",
+				"Diferenciando duas vezes em relação a \\(x\\) pela regra de Leibniz: \\(y'(x) = %d\\int_0^x y(t)\\,dt\\) e \\(y''(x) = %dy(x)\\). Em \\(x = 0\\), a equação integral fornece \\(y(0) = %d\\). Portanto, \\(y''(0) = %dy(0) = %d(%d) = %d\\).",
 				c, c, k, c, c, k, ans,
 			),
 		}

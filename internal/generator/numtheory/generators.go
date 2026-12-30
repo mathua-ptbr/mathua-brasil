@@ -62,9 +62,9 @@ func (g *divisibilityGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	q := 2 + rand.Intn(scale*12-1)
 	a := d * q
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is %d / %d? (enter a number)", a, d),
+		Question:    fmt.Sprintf("Quanto é %d / %d? (digite um número)", a, d),
 		Answer:      fmt.Sprintf("%d", q),
-		Explanation: fmt.Sprintf("%d / %d = %d because %d = %d x %d.", a, d, q, a, d, q),
+		Explanation: fmt.Sprintf("%d / %d = %d porque %d = %d x %d.", a, d, q, a, d, q),
 		Facts:       map[string]string{"a": fmt.Sprintf("%d", a), "d": fmt.Sprintf("%d", d), "quotient": fmt.Sprintf("%d", q)},
 	}
 }
@@ -77,9 +77,9 @@ func (g *gcdEuclideanGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	b := rand.Intn(max(1, scale*37)) + 12
 	gcd := mathutil.GCD(a, b)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Find the GCD of %d and %d using the Euclidean algorithm.", a, b),
+		Question:    fmt.Sprintf("Encontre o MDC de %d e %d usando o algoritmo de Euclides.", a, b),
 		Answer:      fmt.Sprintf("%d", gcd),
-		Explanation: fmt.Sprintf("GCD(%d, %d) = %d (computed via Euclidean algorithm).", a, b, gcd),
+		Explanation: fmt.Sprintf("MDC(%d, %d) = %d (calculado pelo algoritmo de Euclides).", a, b, gcd),
 	}
 }
 
@@ -91,9 +91,9 @@ func (g *modularGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	m := rand.Intn(max(1, scale*16)) + 2
 	ans := a % m
 	return generator.Problem{
-		Question:    fmt.Sprintf("Compute \\(%d \\bmod %d\\).", a, m),
+		Question:    fmt.Sprintf("Calcule \\(%d \\bmod %d\\).", a, m),
 		Answer:      fmt.Sprintf("%d", ans),
-		Explanation: fmt.Sprintf("%d mod %d = %d because %d = %d x %d + %d.", a, m, ans, a, m, a/m, ans),
+		Explanation: fmt.Sprintf("%d mod %d = %d porque %d = %d x %d + %d.", a, m, ans, a, m, a/m, ans),
 	}
 }
 
@@ -104,9 +104,9 @@ func (g *congruenceGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	a := rand.Intn(500)
 	r := ((a % m) + m) % m
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is the least residue of %d mod %d? (enter a number)", a, m),
+		Question:    fmt.Sprintf("Qual é o menor resíduo de %d mod %d? (digite um número)", a, m),
 		Answer:      fmt.Sprintf("%d", r),
-		Explanation: fmt.Sprintf("%d = %d x %d + %d, so the least residue is %d.", a, m, (a-r)/m, r, r),
+		Explanation: fmt.Sprintf("%d = %d x %d + %d, então o menor resíduo é %d.", a, m, (a-r)/m, r, r),
 		Facts:       map[string]string{"a": fmt.Sprintf("%d", a), "m": fmt.Sprintf("%d", m), "residue": fmt.Sprintf("%d", r)},
 	}
 }
@@ -119,15 +119,15 @@ func (g *fermatLittleGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	a := rand.Intn(p-2) + 2
 	if rand.Intn(2) == 0 {
 		return generator.Problem{
-			Question:    fmt.Sprintf("By Fermat's little theorem, what is \\(%d^{%d} \\bmod %d\\)?", a, p-1, p),
+			Question:    fmt.Sprintf("Pelo pequeno teorema de Fermat, quanto é \\(%d^{%d} \\bmod %d\\)?", a, p-1, p),
 			Answer:      "1",
-			Explanation: fmt.Sprintf("Fermat: \\(a^{p-1} \\equiv 1 \\pmod{p}\\) for \\(a\\) coprime to \\(p=%d\\).", p),
+			Explanation: fmt.Sprintf("Fermat: \\(a^{p-1} \\equiv 1 \\pmod{p}\\) para \\(a\\) coprimo com \\(p=%d\\).", p),
 		}
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("By Fermat's little theorem, what is \\(%d^{%d} \\bmod %d\\)?", a, p, p),
+		Question:    fmt.Sprintf("Pelo pequeno teorema de Fermat, quanto é \\(%d^{%d} \\bmod %d\\)?", a, p, p),
 		Answer:      fmt.Sprintf("%d", a),
-		Explanation: fmt.Sprintf("Multiply Fermat by \\(a\\): \\(a^{p} \\equiv a \\pmod{%d}\\), so the answer is %d.", p, a),
+		Explanation: fmt.Sprintf("Multiplique Fermat por \\(a\\): \\(a^{p} \\equiv a \\pmod{%d}\\), então a resposta é %d.", p, a),
 	}
 }
 
@@ -143,9 +143,9 @@ func (g *eulerPhiGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		}
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is \\(\\varphi(%d)\\) (Euler's totient)?", n),
+		Question:    fmt.Sprintf("Quanto é \\(\\varphi(%d)\\) (função totiente de Euler)?", n),
 		Answer:      fmt.Sprintf("%d", phi),
-		Explanation: fmt.Sprintf("\\(\\varphi(%d) = %d\\) (numbers \\(1 \\ldots %d\\) coprime to %d).", n, phi, n, n),
+		Explanation: fmt.Sprintf("\\(\\varphi(%d) = %d\\) (números \\(1 \\ldots %d\\) coprimos com %d).", n, phi, n, n),
 	}
 }
 
@@ -157,9 +157,9 @@ func (g *diophantineGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	y := 1 + rand.Intn(scale*10)
 	c := 3*x + 5*y
 	return generator.Problem{
-		Question:    fmt.Sprintf("A solution of 3x + 5y = %d has x = %d. What is y? (enter a number)", c, x),
+		Question:    fmt.Sprintf("Uma solução de 3x + 5y = %d tem x = %d. Qual é o valor de y? (digite um número)", c, x),
 		Answer:      fmt.Sprintf("%d", y),
-		Explanation: fmt.Sprintf("Substitute x = %d: 3 x %d + 5y = %d, so 5y = %d and y = %d.", x, x, c, c-3*x, y),
+		Explanation: fmt.Sprintf("Substitua x = %d: 3 x %d + 5y = %d, então 5y = %d e y = %d.", x, x, c, c-3*x, y),
 		Facts:       map[string]string{"c": fmt.Sprintf("%d", c), "x": fmt.Sprintf("%d", x), "y": fmt.Sprintf("%d", y)},
 	}
 }
@@ -175,7 +175,7 @@ func (g *cryptoGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	}
 	n := p * q
 	return generator.Problem{
-		Question:    fmt.Sprintf("In RSA, if \\(p=%d\\) and \\(q=%d\\), what is \\(n\\)?", p, q),
+		Question:    fmt.Sprintf("No RSA, se \\(p=%d\\) e \\(q=%d\\), qual é o valor de \\(n\\)?", p, q),
 		Answer:      fmt.Sprintf("%d", n),
 		Explanation: fmt.Sprintf("n = p x q = %d x %d = %d.", p, q, n),
 	}
@@ -189,9 +189,9 @@ func (g *bezoutGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	b := rand.Intn(max(1, scale*12)) + 6
 	gcd := mathutil.GCD(a, b)
 	return generator.Problem{
-		Question:    fmt.Sprintf("By B\\u00e9zout's identity, the smallest positive integer of the form \\(%d x + %d y\\) is \\(\\gcd(%d,%d)\\). What is it?", a, b, a, b),
+		Question:    fmt.Sprintf("Pela identidade de Bézout, o menor inteiro positivo da forma \\(%d x + %d y\\) é \\(\\gcd(%d,%d)\\). Qual é ele?", a, b, a, b),
 		Answer:      fmt.Sprintf("%d", gcd),
-		Explanation: fmt.Sprintf("The set \\(\\{%d x + %d y\\}\\) contains exactly the multiples of \\(\\gcd(%d,%d)=%d\\).", a, b, a, b, gcd),
+		Explanation: fmt.Sprintf("O conjunto \\(\\{%d x + %d y\\}\\) contém exatamente os múltiplos de \\(\\gcd(%d,%d)=%d\\).", a, b, a, b, gcd),
 	}
 }
 
@@ -216,9 +216,9 @@ func (g *crtGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		}
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("Find the smallest \\(x \\ge 0\\) with \\(x \\equiv %d \\pmod{%d}\\) and \\(x \\equiv %d \\pmod{%d}\\).", r1, m1, r2, m2),
+		Question:    fmt.Sprintf("Encontre o menor \\(x \\ge 0\\) com \\(x \\equiv %d \\pmod{%d}\\) e \\(x \\equiv %d \\pmod{%d}\\).", r1, m1, r2, m2),
 		Answer:      fmt.Sprintf("%d", sol),
-		Explanation: fmt.Sprintf("Search \\(0 \\le x < %d\\): \\(x=%d\\) satisfies both congruences.", M, sol),
+		Explanation: fmt.Sprintf("Pesquise \\(0 \\le x < %d\\): \\(x=%d\\) satisfaz ambas as congruências.", M, sol),
 	}
 }
 
@@ -236,7 +236,7 @@ func (g *wilsonGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		fact = (fact * i) % p
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("By Wilson's theorem, what is \\((%d-1)! \\bmod %d\\)? (p=%d is prime)", p, p, p),
+		Question:    fmt.Sprintf("Pelo teorema de Wilson, qual é o valor de \\((%d-1)! \\bmod %d\\)? (p=%d é primo)", p, p, p),
 		Answer:      fmt.Sprintf("%d", fact),
 		Explanation: fmt.Sprintf("Wilson: \\((p-1)! \\equiv -1 \\equiv %d \\pmod{%d}\\).", p-1, p),
 	}
@@ -266,9 +266,9 @@ func (g *primeInfGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	}
 	n := prod + 1
 	return generator.Problem{
-		Question:    fmt.Sprintf("Euclid's construction starts from the primes \\(%s\\). Multiply them and add 1. What is \\(N\\)? (enter a number)", joinProd(chosen)),
+		Question:    fmt.Sprintf("A construção de Euclides começa com os primos \\(%s\\). Multiplique-os e some 1. Qual é o valor de \\(N\\)? (digite um número)", joinProd(chosen)),
 		Answer:      fmt.Sprintf("%d", n),
-		Explanation: fmt.Sprintf("The primes are \\(%s\\). Their product is %d, and adding 1 gives \\(N = %d\\).", joinProd(chosen), prod, n),
+		Explanation: fmt.Sprintf("Os primos são \\(%s\\). O produto deles é %d, e somando 1 obtemos \\(N = %d\\).", joinProd(chosen), prod, n),
 		Facts:       map[string]string{"product": fmt.Sprintf("%d", prod), "N": fmt.Sprintf("%d", n)},
 	}
 }

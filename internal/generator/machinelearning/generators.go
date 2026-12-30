@@ -47,54 +47,54 @@ func (g *backpropGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	}
 	entries := []entry{
 		{
-			"In backpropagation, which rule from calculus is used to compute gradients through multiple layers?",
-			"chain rule",
-			"Backpropagation applies the chain rule to compute the gradient of the loss with respect to each weight.",
+			"Na retropropagação, qual regra do cálculo é usada para calcular gradientes através de múltiplas camadas?",
+			"regra da cadeia",
+			"A retropropagação aplica a regra da cadeia para calcular o gradiente da perda em relação a cada peso.",
 		},
 		{
-			"The forward pass computes the ____ given input data.",
+			"A passagem direta calcula a ____ dados os dados de entrada.",
 			"output",
-			"The forward pass propagates input through each layer to compute the network's output or prediction.",
+			"A passagem direta propaga a entrada por cada camada para calcular a saída ou previsão da rede.",
 		},
 		{
-			"The backward pass computes the ____ of the loss with respect to each weight.",
+			"A passagem reversa calcula o ____ da perda em relação a cada peso.",
 			"gradient",
-			"The backward pass uses the chain rule to compute how much each weight contributed to the error.",
+			"A passagem reversa usa a regra da cadeia para calcular o quanto cada peso contribuiu para o erro.",
 		},
 		{
-			"What optimization algorithm uses gradients computed by backpropagation to update weights?",
-			"gradient descent",
-			"Gradient descent updates weights in the opposite direction of the gradient to minimize the loss.",
+			"Qual algoritmo de otimização usa os gradientes calculados pela retropropagação para atualizar os pesos?",
+			"descida do gradiente",
+			"A descida do gradiente atualiza os pesos na direção oposta ao gradiente para minimizar a perda.",
 		},
 		{
-			"In a neural network with sigmoid activation, the derivative at x=0 is σ(0)(1-σ(0)). What is it? (enter a number)",
+			"Em uma rede neural com ativação sigmoide, a derivada em x=0 é σ(0)(1-σ(0)). Qual é o valor? (digite um número)",
 			"0.25",
-			"The derivative of the sigmoid function is \\(\\sigma(x)(1-\\sigma(x))\\); at x=0: 0.5·0.5=0.25, which makes backpropagation efficient.",
+			"A derivada da função sigmoide é \\(\\sigma(x)(1-\\sigma(x))\\); em x=0: 0,5·0,5=0,25, o que torna a retropropagação eficiente.",
 		},
 		{
-			"What does the learning rate control in gradient descent with backpropagation?",
-			"step size",
-			"The learning rate determines how large a step is taken in the direction of the negative gradient.",
+			"O que a taxa de aprendizado controla na descida do gradiente com retropropagação?",
+			"tamanho do passo",
+			"A taxa de aprendizado determina o quão grande é o passo dado na direção do gradiente negativo.",
 		},
 		{
-			"Backpropagation is an application of the ____ rule from multivariable calculus.",
+			"A retropropagação é uma aplicação da regra da ____ do cálculo multivariável.",
 			"chain",
-			"The multivariable chain rule allows computing how changes in each weight affect the final loss.",
+			"A regra da cadeia multivariável permite calcular como as mudanças em cada peso afetam a perda final.",
 		},
 		{
-			"What is the name of the problem where gradients become very small in deep networks, making learning slow?",
-			"vanishing gradient",
-			"Vanishing gradients occur when gradients get progressively smaller as they are backpropagated through many layers.",
+			"Qual é o nome do problema em que os gradientes se tornam muito pequenos em redes profundas, tornando o aprendizado lento?",
+			"gradiente desvanecente",
+			"Gradientes desvanecentes ocorrem quando os gradientes ficam progressivamente menores à medida que são retropropagados por muitas camadas.",
 		},
 		{
-			"Which activation function helps mitigate the vanishing gradient problem compared to sigmoid?",
+			"Qual função de ativação ajuda a mitigar o problema do gradiente desvanecente em comparação com a sigmoide?",
 			"ReLU",
-			"ReLU (Rectified Linear Unit) has derivative 1 for positive inputs, helping gradients flow through deep networks.",
+			"A ReLU (Unidade Linear Retificada) tem derivada 1 para entradas positivas, ajudando os gradientes a fluir por redes profundas.",
 		},
 		{
-			"In backpropagation, each layer's gradient is computed from the gradient of the layer that comes ____ it in the forward pass. (type one word)",
+			"Na retropropagação, o gradiente de cada camada é calculado a partir do gradiente da camada que vem ____ dela na passagem direta. (digite uma palavra)",
 			"after",
-			"Each layer's gradient is computed from the gradient of the layer that comes after it in the forward pass, so error information flows backward from the output.",
+			"O gradiente de cada camada é calculado a partir do gradiente da camada que vem depois dela na passagem direta, então a informação do erro flui para trás a partir da saída.",
 		},
 	}
 	e := entries[rand.Intn(len(entries))]
@@ -115,10 +115,10 @@ func (g *perceptronGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		exp      string
 	}
 	entries := []entry{
-		{"What does a perceptron compute? (weighted sum + activation / convolution)", "weighted sum + activation", "A perceptron computes a weighted sum of inputs plus bias, then applies an activation function."},
-		{"A perceptron with weights [0.5, -0.5] and bias 0, inputs [1,1] gives weighted sum?", "0", "0.5*1 + (-0.5)*1 + 0 = 0."},
-		{"Perceptron activation is typically a ____ function.", "step (or sign)", "Original perceptron uses a step function to output 0 or 1."},
-		{"Is a single perceptron able to solve XOR? (yes/no)", "no", "XOR is not linearly separable, so a single perceptron cannot solve it; needs a multilayer network."},
+		{"O que um perceptron calcula? (soma ponderada + ativação / convolução)", "soma ponderada + ativação", "Um perceptron calcula uma soma ponderada das entradas mais o viés, e então aplica uma função de ativação."},
+		{"Um perceptron com pesos [0,5, -0,5] e viés 0, entradas [1,1] dá soma ponderada?", "0", "0.5*1 + (-0.5)*1 + 0 = 0."},
+		{"A ativação do perceptron é tipicamente uma função ____.", "degrau (ou sinal)", "O perceptron original usa uma função degrau para produzir 0 ou 1."},
+		{"Um único perceptron é capaz de resolver o XOR? (sim/não)", "não", "XOR não é linearmente separável, então um único perceptron não consegue resolvê-lo; precisa de uma rede multicamadas."},
 	}
 	e := entries[rand.Intn(len(entries))]
 	return generator.Problem{Question: e.question, Answer: e.answer, Explanation: e.exp}
@@ -133,10 +133,10 @@ func (g *mseGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		exp      string
 	}
 	entries := []entry{
-		{"Mean squared error between prediction 2 and target 3 is?", "1", "MSE = (2-3)^2 = 1. Mean over one sample is 1."},
-		{"MSE between predictions [0,1] and targets [1,1] is?", "0.5", "((0-1)^2 + (1-1)^2)/2 = (1+0)/2 = 0.5."},
-		{"MSE is appropriate for ____ tasks.", "regression", "Mean squared error measures distance for continuous regression targets."},
-		{"Derivative of MSE (1/2)(y-t)^2 w.r.t y is?", "y - t", "d/dy 1/2(y-t)^2 = y-t."},
+		{"O erro quadrático médio entre a previsão 2 e o alvo 3 é?", "1", "MSE = (2-3)^2 = 1. A média sobre uma amostra é 1."},
+		{"O MSE entre as previsões [0,1] e os alvos [1,1] é?", "0.5", "((0-1)^2 + (1-1)^2)/2 = (1+0)/2 = 0.5."},
+		{"O MSE é apropriado para tarefas de ____.", "regression", "O erro quadrático médio mede a distância para alvos contínuos de regressão."},
+		{"A derivada do MSE (1/2)(y-t)^2 em relação a y é?", "y - t", "d/dy 1/2(y-t)^2 = y-t."},
 	}
 	e := entries[rand.Intn(len(entries))]
 	return generator.Problem{Question: e.question, Answer: e.answer, Explanation: e.exp}
@@ -151,10 +151,10 @@ func (g *forwardPassGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		exp      string
 	}
 	entries := []entry{
-		{"In a forward pass, what is computed layer by layer?", "activations (or outputs)", "Forward pass propagates input through each layer's weights and activation to compute the output."},
-		{"Forward pass of a linear layer with W=[[1,0],[0,1]] and x=[2,3] gives?", "[2,3]", "Identity matrix leaves the input unchanged: Wx = x."},
-		{"What operation follows the weighted sum in each neuron?", "activation", "After computing the weighted sum plus bias, an activation function is applied."},
-		{"Is forward pass done before or after backpropagation? (before/after)", "before", "Forward pass computes predictions; backpropagation then computes gradients."},
+		{"Em uma passagem direta, o que é calculado camada por camada?", "ativações (ou saídas)", "A passagem direta propaga a entrada pelos pesos e pela ativação de cada camada para calcular a saída."},
+		{"A passagem direta de uma camada linear com W=[[1,0],[0,1]] e x=[2,3] resulta em?", "[2,3]", "A matriz identidade deixa a entrada inalterada: Wx = x."},
+		{"Qual operação segue a soma ponderada em cada neurônio?", "activation", "Após calcular a soma ponderada mais o viés, aplica-se uma função de ativação."},
+		{"A passagem direta é feita antes ou depois da retropropagação? (antes/depois)", "before", "A passagem direta calcula as previsões; a retropropagação então calcula os gradientes."},
 	}
 	e := entries[rand.Intn(len(entries))]
 	return generator.Problem{Question: e.question, Answer: e.answer, Explanation: e.exp}
@@ -169,10 +169,10 @@ func (g *gradientDescentGen) Generate(ctx generator.GeneratorContext) generator.
 		exp      string
 	}
 	entries := []entry{
-		{"Gradient descent updates weights in the direction of the ____ gradient.", "negative (or opposite)", "Weights are moved opposite to the gradient to minimize loss."},
-		{"What does learning rate control in gradient descent?", "step size", "Learning rate scales the gradient step; too large diverges, too small is slow."},
-		{"With gradient 2 and learning rate 0.1, what is the weight update magnitude?", "0.2", "Update = learning_rate * gradient = 0.1*2 = 0.2."},
-		{"What variant of gradient descent uses a single sample per update?", "stochastic (or SGD)", "Stochastic gradient descent updates after each sample, while batch uses the whole dataset."},
+		{"O gradiente descendente atualiza os pesos na direção do gradiente ____.", "negativo (ou oposto)", "Os pesos são movidos no sentido oposto ao do gradiente para minimizar a perda."},
+		{"O que a taxa de aprendizado controla no gradiente descendente?", "tamanho do passo", "A taxa de aprendizado escala o passo do gradiente; muito grande diverge, muito pequena é lenta."},
+		{"Com gradiente 2 e taxa de aprendizado 0,1, qual é a magnitude da atualização do peso?", "0.2", "Atualização = taxa_de_aprendizado * gradiente = 0,1*2 = 0,2."},
+		{"Qual variante do gradiente descendente usa uma única amostra por atualização?", "estocástico (ou SGD)", "O gradiente descendente estocástico atualiza após cada amostra, enquanto o em lote usa todo o conjunto de dados."},
 	}
 	e := entries[rand.Intn(len(entries))]
 	return generator.Problem{Question: e.question, Answer: e.answer, Explanation: e.exp}
@@ -182,7 +182,7 @@ type regularizationGen struct{}
 
 func (g *regularizationGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	type entry struct{ question, answer, exp string }
-	entries := []entry{{"L2 regularization adds λ||w||² to the loss. What does λ control? (regularization strength)", "regularization strength", "λ trades off."}, {"Does L2 regularization shrink weights toward zero? (yes/no)", "yes", "Gradient 2λw pulls."}, {"What is the gradient of λ||w||² w.r.t w? (2λw)", "2λw", "d/dw λw² = 2λw."}, {"Is regularization used to reduce overfitting? (yes/no)", "yes", "Penalizing large weights."}}
+	entries := []entry{{"A regularização L2 adiciona λ||w||² à perda. O que λ controla? (força da regularização)", "força da regularização", "λ faz o equilíbrio."}, {"A regularização L2 encolhe os pesos em direção a zero? (sim/não)", "sim", "O gradiente 2λw puxa."}, {"Qual é o gradiente de λ||w||² em relação a w? (2λw)", "2λw", "d/dw λw² = 2λw."}, {"A regularização é usada para reduzir o overfitting? (sim/não)", "sim", "Penalizar pesos grandes."}}
 	e := entries[rand.Intn(len(entries))]
 	return generator.Problem{Question: e.question, Answer: e.answer, Explanation: e.exp}
 }
@@ -191,7 +191,7 @@ type validationGen struct{}
 
 func (g *validationGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	type entry struct{ question, answer, exp string }
-	entries := []entry{{"What is the purpose of a validation set?", "tune hyperparameters (or model selection)", "Validation for hyperparams."}, {"k-fold cross-validation with k=5 splits data into how many folds?", "5", "k folds."}, {"Should the test set be used for hyperparameter tuning? (yes/no)", "no", "Leakage."}, {"Does cross-validation give a more reliable estimate than a single split? (yes/no)", "yes", "Averaging."}}
+	entries := []entry{{"Qual é o propósito de um conjunto de validação?", "ajustar hiperparâmetros (ou seleção de modelo)", "Validação para hiperparâmetros."}, {"A validação cruzada k-fold com k=5 divide os dados em quantas partições?", "5", "k partições."}, {"O conjunto de teste deve ser usado para ajustar hiperparâmetros? (sim/não)", "não", "Vazamento."}, {"A validação cruzada fornece uma estimativa mais confiável do que uma única divisão? (sim/não)", "sim", "Média."}}
 	e := entries[rand.Intn(len(entries))]
 	return generator.Problem{Question: e.question, Answer: e.answer, Explanation: e.exp}
 }
@@ -200,7 +200,7 @@ type momentumGen struct{}
 
 func (g *momentumGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	type entry struct{ question, answer, exp string }
-	entries := []entry{{"Momentum update: v_{t+1}=β v_t + g_t. What does β control? (momentum / decay)", "momentum", "β controls persistence."}, {"Adam combines momentum and ____ scaling.", "adaptive (or RMSProp)", "Adaptive."}, {"Does momentum help escape shallow local minima? (yes/no)", "yes", "Velocity carries."}, {"With β=0.9, the effective memory horizon is roughly how many steps? (10)", "10", "Horizon ≈1/(1-β)."}}
+	entries := []entry{{"Atualização do momento: v_{t+1}=β v_t + g_t. O que β controla? (momento / decaimento)", "momentum", "β controla a persistência."}, {"Adam combina momento e escala ____.", "adaptativa (ou RMSProp)", "Adaptativa."}, {"O momento ajuda a escapar de mínimos locais rasos? (sim/não)", "sim", "A velocidade carrega."}, {"Com β=0.9, o horizonte de memória efetivo é de aproximadamente quantos passos? (10)", "10", "Horizonte ≈1/(1-β)."}}
 	e := entries[rand.Intn(len(entries))]
 	return generator.Problem{Question: e.question, Answer: e.answer, Explanation: e.exp}
 }
@@ -216,8 +216,8 @@ type cnnGen struct{}
 func (g *cnnGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	scale := int(1 + ctx.Difficulty*4)
 	type entry struct{ question, answer, exp string }
-	easy := []entry{{"CNNs use ____ layers to detect local patterns.", "convolutional", "Convolutions."}, {"Does weight sharing in CNNs reduce parameters vs fully connected? (yes/no)", "yes", "Same filter reused."}, {"What operation follows convolution in a CNN block? (activation + pooling)", "activation", "After convolution activation."}}
-	hard := []entry{{"For a 5x5 input, 3x3 filter, stride 1, no padding, what is output size? (3x3)", "3x3", "(5-3)/1+1=3."}, {"Does max-pooling provide translation invariance? (yes/no)", "yes", "Robust to shifts."}, {"Are CNNs especially suited for image data? (yes/no)", "yes", "Local connectivity."}}
+	easy := []entry{{"CNNs usam camadas ____ para detectar padrões locais.", "convolutional", "Convoluções."}, {"O compartilhamento de pesos em CNNs reduz parâmetros em comparação com camadas totalmente conectadas? (sim/não)", "sim", "O mesmo filtro é reutilizado."}, {"Qual operação segue a convolução em um bloco de CNN? (ativação + pooling)", "activation", "Após a convolução, ativação."}}
+	hard := []entry{{"Para uma entrada 5x5, filtro 3x3, stride 1, sem padding, qual é o tamanho da saída? (3x3)", "3x3", "(5-3)/1+1=3."}, {"O max-pooling fornece invariância à translação? (sim/não)", "sim", "Robusto a deslocamentos."}, {"As CNNs são especialmente adequadas para dados de imagem? (sim/não)", "sim", "Conectividade local."}}
 	pool := easy
 	if scale > 3 {
 		pool = append(easy, hard...)

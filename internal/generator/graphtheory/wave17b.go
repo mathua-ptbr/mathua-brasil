@@ -122,23 +122,23 @@ func w17Choosability(kp int) generator.Problem {
 	case 1:
 		n := w17N(3, 12)
 		return w17P(kp,
-			fmt.Sprintf("What is the choosability of the complete graph K_%d?", n),
+			fmt.Sprintf("Qual é a escolhabilidade do grafo completo K_%d?", n),
 			n,
-			"All lists may be identical, so the choosability equals the chromatic number n.",
+			"Todas as listas podem ser idênticas, então a escolhabilidade é igual ao número cromático n.",
 			map[string]string{"n": strconv.Itoa(n)})
 	case 2:
 		k := w17N(2, 8)
 		return w17P(kp,
-			fmt.Sprintf("What is the choosability of the even cycle C_%d?", 2*k),
+			fmt.Sprintf("Qual é a escolhabilidade do ciclo par C_%d?", 2*k),
 			2,
-			"Two colours always suffice from two-element lists around an even cycle.",
+			"Duas cores sempre bastam a partir de listas de dois elementos em um ciclo par.",
 			map[string]string{"k": strconv.Itoa(k)})
 	default:
 		k := w17N(2, 8)
 		return w17P(kp,
-			fmt.Sprintf("What is the choosability of the odd cycle C_%d?", 2*k+1),
+			fmt.Sprintf("Qual é a escolhabilidade do ciclo ímpar C_%d?", 2*k+1),
 			3,
-			"Two-element lists can fail on an odd cycle, and three colours always suffice.",
+			"Listas de dois elementos podem falhar em um ciclo ímpar, e três cores sempre bastam.",
 			map[string]string{"k": strconv.Itoa(k)})
 	}
 }
@@ -148,23 +148,23 @@ func w17Grundy(kp int) generator.Problem {
 	case 1:
 		n := w17N(3, 12)
 		return w17P(kp,
-			fmt.Sprintf("What is the Grundy number of the complete graph K_%d?", n),
+			fmt.Sprintf("Qual é o número de Grundy do grafo completo K_%d?", n),
 			n,
-			"Whatever the order, each vertex sees every earlier colour, so a new colour is used every time.",
+			"Qualquer que seja a ordem, cada vértice vê todas as cores anteriores, então uma nova cor é usada a cada vez.",
 			map[string]string{"n": strconv.Itoa(n)})
 	case 2:
 		n := w17N(3, 16)
 		return w17P(kp,
-			fmt.Sprintf("What is the Grundy number of a path on %d vertices?", n),
+			fmt.Sprintf("Qual é o número de Grundy de um caminho com %d vértices?", n),
 			2,
-			"An order that visits one internal vertex before its neighbours can force two colours, and no order forces a third.",
+			"Uma ordem que visita um vértice interno antes de seus vizinhos pode forçar duas cores, e nenhuma ordem força uma terceira.",
 			map[string]string{"n": strconv.Itoa(n)})
 	default:
 		n := w17N(4, 12)
 		return w17P(kp,
-			fmt.Sprintf("What is the Grundy number of K_%d with one edge deleted?", n),
+			fmt.Sprintf("Qual é o número de Grundy de K_%d com uma aresta removida?", n),
 			n-1,
-			"A greedy order can force n-1 colours, and the missing edge prevents the last one.",
+			"Uma ordem gulosa pode forçar n-1 cores, e a aresta ausente impede a última.",
 			map[string]string{"n": strconv.Itoa(n)})
 	}
 }
@@ -174,23 +174,23 @@ func w17Achromatic(kp int) generator.Problem {
 	case 1:
 		n := w17N(3, 12)
 		return w17P(kp,
-			fmt.Sprintf("What is the achromatic number of the complete graph K_%d?", n),
+			fmt.Sprintf("Qual é o número acromático do grafo completo K_%d?", n),
 			n,
-			"Every colour class is a single vertex, and every pair of classes meets in an edge.",
+			"Cada classe de cor é um único vértice, e todo par de classes se encontra em uma aresta.",
 			map[string]string{"n": strconv.Itoa(n)})
 	case 2:
 		n := w17N(4, 20)
 		return w17P(kp,
-			fmt.Sprintf("What is the achromatic number of a path on %d vertices?", n),
+			fmt.Sprintf("Qual é o número acromático de um caminho com %d vértices?", n),
 			(n+1)/2,
-			"Pair vertices into colour classes of size at most two, and every pair of classes can be arranged to meet in an edge.",
+			"Emparelhe os vértices em classes de cor de tamanho no máximo dois, e todo par de classes pode ser arranjado para se encontrar em uma aresta.",
 			map[string]string{"n": strconv.Itoa(n)})
 	default:
 		n := w17N(3, 14)
 		return w17P(kp,
-			fmt.Sprintf("What is the achromatic number of the star K(1,%d)?", n),
+			fmt.Sprintf("Qual é o número acromático da estrela K(1,%d)?", n),
 			2,
-			"The centre and one leaf form one class, the remaining leaves another, and the two classes are joined by an edge.",
+			"O centro e uma folha formam uma classe, as folhas restantes outra, e as duas classes são ligadas por uma aresta.",
 			map[string]string{"n": strconv.Itoa(n)})
 	}
 }
@@ -200,24 +200,24 @@ func w17Fractional(kp int) generator.Problem {
 	case 1:
 		n := w17N(3, 12)
 		return w17P(kp,
-			fmt.Sprintf("What is the fractional chromatic number of the complete graph K_%d?", n),
+			fmt.Sprintf("Qual é o número cromático fracionário do grafo completo K_%d?", n),
 			n,
-			"Every independent set is a single vertex, so covering each vertex costs one unit.",
+			"Todo conjunto independente é um único vértice, então cobrir cada vértice custa uma unidade.",
 			map[string]string{"n": strconv.Itoa(n)})
 	case 2:
 		k := w17N(2, 8)
 		return w17P(kp,
-			fmt.Sprintf("The odd cycle C_%d has fractional chromatic number (2k+1)/k. What is the denominator in lowest terms?", 2*k+1),
+			fmt.Sprintf("O ciclo ímpar C_%d tem número cromático fracionário (2k+1)/k. Qual é o denominador na forma irredutível?", 2*k+1),
 			k,
-			"The fraction (2k+1)/k is already reduced because the numerator exceeds twice the denominator by one.",
+			"A fração (2k+1)/k já está reduzida porque o numerador excede o dobro do denominador em uma unidade.",
 			map[string]string{"k": strconv.Itoa(k)})
 	default:
 		m := w17N(2, 10)
 		n := w17N(2, 10)
 		return w17P(kp,
-			fmt.Sprintf("What is the fractional chromatic number of the complete bipartite graph K(%d,%d)?", m, n),
+			fmt.Sprintf("Qual é o número cromático fracionário do grafo bipartido completo K(%d,%d)?", m, n),
 			2,
-			"The two sides are independent sets, and covering both costs exactly two.",
+			"Os dois lados são conjuntos independentes, e cobrir ambos custa exatamente dois.",
 			map[string]string{"m": strconv.Itoa(m), "n": strconv.Itoa(n)})
 	}
 }
@@ -227,23 +227,23 @@ func w17Circular(kp int) generator.Problem {
 	case 1:
 		k := w17N(2, 8)
 		return w17P(kp,
-			fmt.Sprintf("The circular chromatic number of C_%d is (2k+1)/k. What is the numerator?", 2*k+1),
+			fmt.Sprintf("O número cromático circular de C_%d é (2k+1)/k. Qual é o numerador?", 2*k+1),
 			2*k+1,
-			"The circumference is the numerator and the gap is the denominator.",
+			"A circunferência é o numerador e a lacuna é o denominador.",
 			map[string]string{"k": strconv.Itoa(k)})
 	case 2:
 		n := w17N(3, 12)
 		return w17P(kp,
-			fmt.Sprintf("What is the circular chromatic number of the complete graph K_%d?", n),
+			fmt.Sprintf("Qual é o número cromático circular do grafo completo K_%d?", n),
 			n,
-			"Adjacent vertices need every gap, so the ratio reaches the integer chromatic number.",
+			"Vértices adjacentes precisam de todas as lacunas, então a razão atinge o número cromático inteiro.",
 			map[string]string{"n": strconv.Itoa(n)})
 	default:
 		k := w17N(2, 10)
 		return w17P(kp,
-			fmt.Sprintf("What is the circular chromatic number of the even cycle C_%d?", 2*k),
+			fmt.Sprintf("Qual é o número cromático circular do ciclo par C_%d?", 2*k),
 			2,
-			"An even cycle is bipartite and has circular chromatic number two.",
+			"Um ciclo par é bipartido e tem número cromático circular dois.",
 			map[string]string{"k": strconv.Itoa(k)})
 	}
 }
@@ -254,23 +254,23 @@ func w17Defective(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		return w17P(kp,
-			fmt.Sprintf("A graph has maximum degree %d. How many colours does the greedy (k,d)-colouring with defect %d need?", delta, d),
+			fmt.Sprintf("Um grafo tem grau máximo %d. Quantas cores a (k,d)-coloração gulosa com defeito %d precisa?", delta, d),
 			w17CeilDiv(delta+1, d+1),
-			"Choose k so that k(d+1) reaches delta+1.",
+			"Escolha k de modo que k(d+1) atinja delta+1.",
 			map[string]string{"delta": strconv.Itoa(delta), "d": strconv.Itoa(d)})
 	case 2:
 		n := 2 * w17N(3, 12)
 		return w17P(kp,
-			fmt.Sprintf("A defective colouring of %d vertices allows at most %d same-colour neighbours per vertex. What is the largest possible number of monochromatic edges?", n, d),
+			fmt.Sprintf("Uma coloração defeituosa de %d vértices permite no máximo %d vizinhos de mesma cor por vértice. Qual é o maior número possível de arestas monocromáticas?", n, d),
 			n*d/2,
-			"Each colour class has maximum degree d, so it contributes at most n_c d/2 edges, and the sum is nd/2.",
+			"Cada classe de cor tem grau máximo d, então contribui com no máximo n_c d/2 arestas, e a soma é nd/2.",
 			map[string]string{"n": strconv.Itoa(n), "d": strconv.Itoa(d)})
 	default:
 		k := w17N(2, 6)
 		return w17P(kp,
-			fmt.Sprintf("With %d colours and defect %d, what is the largest maximum degree the greedy bound covers?", k, d),
+			fmt.Sprintf("Com %d cores e defeito %d, qual é o maior grau máximo que o limite guloso cobre?", k, d),
 			k*(d+1)-1,
-			"The condition is k(d+1) at least delta+1, so the largest delta is k(d+1)-1.",
+			"A condição é k(d+1) pelo menos delta+1, então o maior delta é k(d+1)-1.",
 			map[string]string{"k": strconv.Itoa(k), "d": strconv.Itoa(d)})
 	}
 }
@@ -280,23 +280,23 @@ func w17Acyclic(kp int) generator.Problem {
 	case 1:
 		n := w17N(4, 20)
 		return w17P(kp,
-			fmt.Sprintf("What is the acyclic chromatic number of a tree on %d vertices?", n),
+			fmt.Sprintf("Qual é o número cromático acíclico de uma árvore com %d vértices?", n),
 			2,
-			"Two colours make every colour class independent, and their union is the whole tree, which is a forest.",
+			"Duas cores tornam cada classe de cor independente, e sua união é a árvore inteira, que é uma floresta.",
 			map[string]string{"n": strconv.Itoa(n)})
 	case 2:
 		n := w17N(3, 12)
 		return w17P(kp,
-			fmt.Sprintf("What is the acyclic chromatic number of the complete graph K_%d?", n),
+			fmt.Sprintf("Qual é o número cromático acíclico do grafo completo K_%d?", n),
 			n,
-			"Any two colour classes meet in at most one edge, so every vertex needs its own colour.",
+			"Quaisquer duas classes de cor se encontram em no máximo uma aresta, então cada vértice precisa de sua própria cor.",
 			map[string]string{"n": strconv.Itoa(n)})
 	default:
 		n := w17N(4, 16)
 		return w17P(kp,
-			fmt.Sprintf("What is the acyclic chromatic number of the cycle C_%d?", n),
+			fmt.Sprintf("Qual é o número cromático acíclico do ciclo C_%d?", n),
 			3,
-			"Two colours make the whole cycle bichromatic, so a third colour is needed to break it.",
+			"Duas cores tornam o ciclo inteiro bicromático, então uma terceira cor é necessária para quebrá-lo.",
 			map[string]string{"n": strconv.Itoa(n)})
 	}
 }
@@ -306,9 +306,9 @@ func w17Total(kp int) generator.Problem {
 	case 1:
 		delta := w17N(2, 10)
 		return w17P(kp,
-			fmt.Sprintf("A graph has maximum degree %d. What is the lower bound on its total chromatic number?", delta),
+			fmt.Sprintf("Um grafo tem grau máximo %d. Qual é o limite inferior do seu número cromático total?", delta),
 			delta+1,
-			"The vertex and its incident edges form a conflict clique of size delta+1.",
+			"O vértice e suas arestas incidentes formam uma clique de conflito de tamanho delta+1.",
 			map[string]string{"delta": strconv.Itoa(delta)})
 	case 2:
 		n := w17N(4, 12)
@@ -317,16 +317,16 @@ func w17Total(kp int) generator.Problem {
 			answer = n + 1
 		}
 		return w17P(kp,
-			fmt.Sprintf("What is the total chromatic number of the complete graph K_%d?", n),
+			fmt.Sprintf("Qual é o número cromático total do grafo completo K_%d?", n),
 			answer,
-			"An odd complete graph reaches n, and an even one needs n+1 because the edge colours cannot be paired.",
+			"Um grafo completo ímpar atinge n, e um par precisa de n+1 porque as cores das arestas não podem ser emparelhadas.",
 			map[string]string{"n": strconv.Itoa(n)})
 	default:
 		n := w17N(3, 16)
 		return w17P(kp,
-			fmt.Sprintf("What is the total chromatic number of a path on %d vertices?", n),
+			fmt.Sprintf("Qual é o número cromático total de um caminho com %d vértices?", n),
 			3,
-			"The two end vertices and their incident edges already force three colours, and three suffice.",
+			"Os dois vértices finais e suas arestas incidentes já forçam três cores, e três são suficientes.",
 			map[string]string{"n": strconv.Itoa(n)})
 	}
 }
@@ -336,23 +336,23 @@ func w17Hadwiger(kp int) generator.Problem {
 	case 1:
 		n := w17N(3, 12)
 		return w17P(kp,
-			fmt.Sprintf("What is the Hadwiger number of the complete graph K_%d?", n),
+			fmt.Sprintf("Qual é o número de Hadwiger do grafo completo K_%d?", n),
 			n,
-			"The graph is already a complete graph, so its largest complete minor is itself.",
+			"O grafo já é um grafo completo, então seu maior menor completo é ele mesmo.",
 			map[string]string{"n": strconv.Itoa(n)})
 	case 2:
 		n := w17N(4, 16)
 		return w17P(kp,
-			fmt.Sprintf("What is the Hadwiger number of the cycle C_%d?", n),
+			fmt.Sprintf("Qual é o número de Hadwiger do ciclo C_%d?", n),
 			3,
-			"Contracting a path leaves a triangle, and no cycle has a K_4 minor.",
+			"Contrair um caminho deixa um triângulo, e nenhum ciclo tem um menor K_4.",
 			map[string]string{"n": strconv.Itoa(n)})
 	default:
 		n := w17N(4, 18)
 		return w17P(kp,
-			fmt.Sprintf("What is the Hadwiger number of a tree on %d vertices?", n),
+			fmt.Sprintf("Qual é o número de Hadwiger de uma árvore com %d vértices?", n),
 			2,
-			"Contracting edges of a tree produces another tree, and the largest complete minor is a single edge.",
+			"Contrair arestas de uma árvore produz outra árvore, e o maior menor completo é uma única aresta.",
 			map[string]string{"n": strconv.Itoa(n)})
 	}
 }
@@ -362,9 +362,9 @@ func w17CompleteColoring(kp int) generator.Problem {
 	case 1:
 		k := w17N(3, 12)
 		return w17P(kp,
-			fmt.Sprintf("A complete colouring has %d colour classes. How many edges between classes are needed at least?", k),
+			fmt.Sprintf("Uma coloração completa tem %d classes de cor. Quantas arestas entre classes são necessárias no mínimo?", k),
 			w17C2(k),
-			"Every pair of classes needs one edge, so count the pairs.",
+			"Cada par de classes precisa de uma aresta, então conte os pares.",
 			map[string]string{"k": strconv.Itoa(k)})
 	case 2:
 		m := w17N(6, 60)
@@ -373,16 +373,16 @@ func w17CompleteColoring(kp int) generator.Problem {
 			k++
 		}
 		return w17P(kp,
-			fmt.Sprintf("A graph has %d edges. What is the largest number of classes a complete colouring can have?", m),
+			fmt.Sprintf("Um grafo tem %d arestas. Qual é o maior número de classes que uma coloração completa pode ter?", m),
 			k,
-			"Each pair of classes needs an edge, so the number of classes is limited by k choose two at most m.",
+			"Cada par de classes precisa de uma aresta, então o número de classes é limitado por k escolha dois no máximo m.",
 			map[string]string{"m": strconv.Itoa(m)})
 	default:
 		k := w17N(3, 12)
 		return w17P(kp,
-			fmt.Sprintf("Refining a colouring to %d classes requires at least how many edges inside the graph?", k),
+			fmt.Sprintf("Refinar uma coloração para %d classes exige pelo menos quantas arestas dentro do grafo?", k),
 			w17C2(k),
-			"Completeness demands one edge for each pair of classes.",
+			"A completude exige uma aresta para cada par de classes.",
 			map[string]string{"k": strconv.Itoa(k)})
 	}
 }
@@ -397,23 +397,23 @@ func w17Incidence(kp int) generator.Problem {
 		n := w17N(3, 12)
 		m := w17N(3, 20)
 		return w17P(kp,
-			fmt.Sprintf("A graph has %d vertices and %d edges. How many entries has its incidence matrix?", n, m),
+			fmt.Sprintf("Um grafo tem %d vértices e %d arestas. Quantas entradas tem sua matriz de incidência?", n, m),
 			n*m,
-			"The incidence matrix has one row per vertex and one column per edge.",
+			"A matriz de incidência tem uma linha por vértice e uma coluna por aresta.",
 			map[string]string{"n": strconv.Itoa(n), "m": strconv.Itoa(m)})
 	case 2:
 		m := w17N(3, 24)
 		return w17P(kp,
-			fmt.Sprintf("A graph has %d edges. How many darts does it have?", m),
+			fmt.Sprintf("Um grafo tem %d arestas. Quantos dardos ele tem?", m),
 			2*m,
-			"Every edge has two darts, one in each direction.",
+			"Cada aresta tem dois dardos, um em cada direção.",
 			map[string]string{"m": strconv.Itoa(m)})
 	default:
 		n := w17N(3, 14)
 		return w17P(kp,
-			fmt.Sprintf("A connected graph has %d vertices. What is the rank of its incidence matrix over the reals?", n),
+			fmt.Sprintf("Um grafo conexo tem %d vértices. Qual é o posto de sua matriz de incidência sobre os reais?", n),
 			n-1,
-			"The incidence matrix of a connected graph has rank n-1, with the all-ones vector in its null space.",
+			"A matriz de incidência de um grafo conexo tem posto n-1, com o vetor de todos uns em seu espaço nulo.",
 			map[string]string{"n": strconv.Itoa(n)})
 	}
 }
@@ -423,23 +423,23 @@ func w17Normalized(kp int) generator.Problem {
 	case 1:
 		n := w17N(3, 14)
 		return w17P(kp,
-			fmt.Sprintf("The normalized Laplacian of a graph on %d vertices has trace n. What is the sum of its eigenvalues?", n),
+			fmt.Sprintf("A laplaciana normalizada de um grafo com %d vértices tem traço n. Qual é a soma de seus autovalores?", n),
 			n,
-			"The trace is the sum of the eigenvalues, and it equals the number of vertices.",
+			"O traço é a soma dos autovalores, e é igual ao número de vértices.",
 			map[string]string{"n": strconv.Itoa(n)})
 	case 2:
 		c := w17N(1, 9)
 		return w17P(kp,
-			fmt.Sprintf("A graph has %d connected components. How many zero eigenvalues has its normalized Laplacian?", c),
+			fmt.Sprintf("Um grafo tem %d componentes conexas. Quantos autovalores nulos tem sua laplaciana normalizada?", c),
 			c,
-			"Each component contributes exactly one zero eigenvalue.",
+			"Cada componente contribui com exatamente um autovalor nulo.",
 			map[string]string{"c": strconv.Itoa(c)})
 	default:
 		n := w17N(3, 14)
 		return w17P(kp,
-			fmt.Sprintf("The complete graph K_%d has second normalized eigenvalue n/(n-1). What is (n-1) times that eigenvalue?", n),
+			fmt.Sprintf("O grafo completo K_%d tem segundo autovalor normalizado n/(n-1). Quanto é (n-1) vezes esse autovalor?", n),
 			n,
-			"Multiply n/(n-1) by n-1 to recover n.",
+			"Multiplique n/(n-1) por n-1 para recuperar n.",
 			map[string]string{"n": strconv.Itoa(n)})
 	}
 }
@@ -449,23 +449,23 @@ func w17Signless(kp int) generator.Problem {
 	case 1:
 		m := w17N(3, 24)
 		return w17P(kp,
-			fmt.Sprintf("A graph has %d edges. What is the trace of its signless Laplacian?", m),
+			fmt.Sprintf("Um grafo tem %d arestas. Qual é o traço de sua laplaciana sem sinal?", m),
 			2*m,
-			"The trace is the degree sum, which is twice the number of edges.",
+			"O traço é a soma dos graus, que é o dobro do número de arestas.",
 			map[string]string{"m": strconv.Itoa(m)})
 	case 2:
 		d := w17N(1, 12)
 		return w17P(kp,
-			fmt.Sprintf("A vertex has degree %d. What is the corresponding row sum of the signless Laplacian?", d),
+			fmt.Sprintf("Um vértice tem grau %d. Qual é a soma correspondente da linha da laplaciana sem sinal?", d),
 			d,
-			"The signless Laplacian is D+A, and each row sums to the degree.",
+			"A laplaciana sem sinal é D+A, e cada linha soma o grau.",
 			map[string]string{"d": strconv.Itoa(d)})
 	default:
 		n := w17N(4, 16)
 		return w17P(kp,
-			fmt.Sprintf("A connected bipartite graph has %d vertices. How many zero eigenvalues has its signless Laplacian?", n),
+			fmt.Sprintf("Um grafo bipartido conexo tem %d vértices. Quantos autovalores nulos tem sua laplaciana sem sinal?", n),
 			1,
-			"Bipartiteness makes the smallest signless eigenvalue zero, and connectivity makes it simple.",
+			"A bipartição faz o menor autovalor sem sinal ser zero, e a conexidade o torna simples.",
 			map[string]string{"n": strconv.Itoa(n)})
 	}
 }
@@ -475,24 +475,24 @@ func w17Interlacing(kp int) generator.Problem {
 	case 1:
 		n := w17N(3, 14)
 		return w17P(kp,
-			fmt.Sprintf("How many adjacency eigenvalues has a graph on %d vertices?", n),
+			fmt.Sprintf("Quantos autovalores de adjacência tem um grafo com %d vértices?", n),
 			n,
-			"The adjacency matrix is n by n, so it has n eigenvalues counted with multiplicity.",
+			"A matriz de adjacência é n por n, então tem n autovalores contados com multiplicidade.",
 			map[string]string{"n": strconv.Itoa(n)})
 	case 2:
 		n := w17N(5, 16)
 		k := w17N(1, n-2)
 		return w17P(kp,
-			fmt.Sprintf("Deleting %d vertices from a graph on %d vertices leaves how many adjacency eigenvalues?", k, n),
+			fmt.Sprintf("Excluir %d vértices de um grafo com %d vértices deixa quantos autovalores de adjacência?", k, n),
 			n-k,
-			"The induced subgraph has one eigenvalue per remaining vertex.",
+			"O subgrafo induzido tem um autovalor por vértice restante.",
 			map[string]string{"n": strconv.Itoa(n), "k": strconv.Itoa(k)})
 	default:
 		k := w17N(1, 8)
 		return w17P(kp,
-			fmt.Sprintf("After deleting %d vertices, the i-th eigenvalue of the subgraph lies between which two indices of the parent spectrum?", k),
+			fmt.Sprintf("Após excluir %d vértices, o i-ésimo autovalor do subgrafo fica entre quais dois índices do espectro do grafo original?", k),
 			k+1,
-			"Interlacing shifts the upper index by k, so lambda_i of the subgraph is at most lambda_(i+k) of the parent.",
+			"O entrelaçamento desloca o índice superior em k, então lambda_i do subgrafo é no máximo lambda_(i+k) do original.",
 			map[string]string{"k": strconv.Itoa(k)})
 	}
 }
@@ -502,23 +502,23 @@ func w17ClosedWalks(kp int) generator.Problem {
 	case 1:
 		m := w17N(3, 24)
 		return w17P(kp,
-			fmt.Sprintf("A graph has %d edges. How many closed walks of length two does it have?", m),
+			fmt.Sprintf("Um grafo tem %d arestas. Quantos passeios fechados de comprimento dois ele tem?", m),
 			2*m,
-			"Every edge supports two closed walks of length two, one starting in each direction.",
+			"Cada aresta sustenta dois passeios fechados de comprimento dois, um começando em cada direção.",
 			map[string]string{"m": strconv.Itoa(m)})
 	case 2:
 		t := w17N(1, 10)
 		return w17P(kp,
-			fmt.Sprintf("A graph has %d triangles. How many closed walks of length three does it have?", t),
+			fmt.Sprintf("Um grafo tem %d triângulos. Quantos passeios fechados de comprimento três ele tem?", t),
 			6*t,
-			"Each triangle supports three starting vertices and two directions.",
+			"Cada triângulo sustenta três vértices iniciais e duas direções.",
 			map[string]string{"t": strconv.Itoa(t)})
 	default:
 		d := w17N(1, 12)
 		return w17P(kp,
-			fmt.Sprintf("A vertex has degree %d. How many walks of length two start at it?", d),
+			fmt.Sprintf("Um vértice tem grau %d. Quantos passeios de comprimento dois começam nele?", d),
 			d,
-			"A two-step walk returns to the starting vertex through one of its d neighbours.",
+			"Um passeio de dois passos retorna ao vértice inicial através de um de seus d vizinhos.",
 			map[string]string{"d": strconv.Itoa(d)})
 	}
 }
@@ -529,25 +529,25 @@ func w17Expander(kp int) generator.Problem {
 		n := 4 * w17N(2, 8)
 		d := 2 * w17N(1, 6)
 		return w17P(kp,
-			fmt.Sprintf("A %d-regular graph on %d vertices has sets S and T of size %d each. What is the expected number of edges between them?", d, n, n/2),
+			fmt.Sprintf("Um grafo %d-regular com %d vértices tem conjuntos S e T de tamanho %d cada. Qual é o número esperado de arestas entre eles?", d, n, n/2),
 			d*n/4,
-			"The expected count is d times the product of the set sizes divided by n.",
+			"A contagem esperada é d vezes o produto dos tamanhos dos conjuntos dividido por n.",
 			map[string]string{"n": strconv.Itoa(n), "d": strconv.Itoa(d)})
 	case 2:
 		lambda := w17N(1, 4)
 		s := w17N(2, 10)
 		return w17P(kp,
-			fmt.Sprintf("Two sets of size %d each meet in at most lambda times the square root of their product of sizes. With lambda %d, what is that bound?", s, lambda),
+			fmt.Sprintf("Dois conjuntos de tamanho %d cada se intersectam em no máximo lambda vezes a raiz quadrada do produto de seus tamanhos. Com lambda %d, qual é esse limite?", s, lambda),
 			lambda*s,
-			"The square root of s squared is s, so the bound is lambda times s.",
+			"A raiz quadrada de s ao quadrado é s, então o limite é lambda vezes s.",
 			map[string]string{"lambda": strconv.Itoa(lambda), "s": strconv.Itoa(s)})
 	default:
 		n := 4 * w17N(2, 8)
 		d := 4 * w17N(1, 5)
 		return w17P(kp,
-			fmt.Sprintf("A %d-regular graph on %d vertices has a set T of %d vertices. How many edges per vertex leave the set in expectation?", d, n, n/4),
+			fmt.Sprintf("Um grafo %d-regular com %d vértices tem um conjunto T de %d vértices. Quantas arestas por vértice saem do conjunto em expectativa?", d, n, n/4),
 			d/4,
-			"The expected degree into T is d times the fraction of vertices in T.",
+			"O grau esperado em T é d vezes a fração de vértices em T.",
 			map[string]string{"n": strconv.Itoa(n), "d": strconv.Itoa(d)})
 	}
 }
@@ -557,24 +557,24 @@ func w17Cheeger(kp int) generator.Problem {
 	case 1:
 		n := 2 * w17N(2, 9)
 		return w17P(kp,
-			fmt.Sprintf("The complete graph K_%d has Cheeger constant n/2. What is twice that constant?", n),
+			fmt.Sprintf("O grafo completo K_%d tem constante de Cheeger n/2. Qual é o dobro dessa constante?", n),
 			n,
-			"Multiply n/2 by two.",
+			"Multiplique n/2 por dois.",
 			map[string]string{"n": strconv.Itoa(n)})
 	case 2:
 		n := 2 * w17N(2, 9)
 		return w17P(kp,
-			fmt.Sprintf("The set realising the Cheeger constant of K_%d has what size?", n),
+			fmt.Sprintf("O conjunto que realiza a constante de Cheeger de K_%d tem qual tamanho?", n),
 			n/2,
-			"Cut off half the vertices, so the smaller side has n/2 vertices.",
+			"Corte metade dos vértices, então o lado menor tem n/2 vértices.",
 			map[string]string{"n": strconv.Itoa(n)})
 	default:
 		k := w17N(1, 8)
 		s := w17N(2, 10)
 		return w17P(kp,
-			fmt.Sprintf("A set of %d vertices has expansion %d. How many boundary edges does it have?", s, k),
+			fmt.Sprintf("Um conjunto de %d vértices tem expansão %d. Quantas arestas de fronteira ele tem?", s, k),
 			k*s,
-			"Expansion is the boundary size divided by the set size, so multiply back.",
+			"A expansão é o tamanho da fronteira dividido pelo tamanho do conjunto, então multiplique de volta.",
 			map[string]string{"k": strconv.Itoa(k), "s": strconv.Itoa(s)})
 	}
 }
@@ -584,23 +584,23 @@ func w17Heat(kp int) generator.Problem {
 	case 1:
 		n := w17N(3, 14)
 		return w17P(kp,
-			fmt.Sprintf("At time zero the heat kernel on a graph with %d vertices has what trace?", n),
+			fmt.Sprintf("No tempo zero, o núcleo de calor em um grafo com %d vértices tem qual traço?", n),
 			n,
-			"The heat kernel is the identity at time zero, whose trace is the number of vertices.",
+			"O núcleo de calor é a identidade no tempo zero, cujo traço é o número de vértices.",
 			map[string]string{"n": strconv.Itoa(n)})
 	case 2:
 		h := w17N(5, 60)
 		return w17P(kp,
-			fmt.Sprintf("A function on a graph has total heat %d. The heat equation conserves total heat. What is the total after a long time?", h),
+			fmt.Sprintf("Uma função em um grafo tem calor total %d. A equação do calor conserva o calor total. Qual é o total após um longo tempo?", h),
 			h,
-			"Diffusion moves heat between vertices but never changes the total.",
+			"A difusão move calor entre vértices, mas nunca altera o total.",
 			map[string]string{"h": strconv.Itoa(h)})
 	default:
 		c := w17N(1, 6)
 		return w17P(kp,
-			fmt.Sprintf("A graph has %d connected components. How many eigenvalues of the Laplacian are zero, and therefore how many stationary heat modes are there?", c),
+			fmt.Sprintf("Um grafo tem %d componentes conexas. Quantos autovalores do laplaciano são zero e, portanto, quantos modos de calor estacionários existem?", c),
 			c,
-			"Each connected component contributes one constant stationary mode.",
+			"Cada componente conexa contribui com um modo estacionário constante.",
 			map[string]string{"c": strconv.Itoa(c)})
 	}
 }
@@ -610,23 +610,23 @@ func w17Distance(kp int) generator.Problem {
 	case 1:
 		n := w17N(3, 14)
 		return w17P(kp,
-			fmt.Sprintf("A graph has %d vertices. How many entries has its distance matrix?", n),
+			fmt.Sprintf("Um grafo tem %d vértices. Quantas entradas tem sua matriz de distâncias?", n),
 			n*n,
-			"The distance matrix is square with one row and one column per vertex.",
+			"A matriz de distâncias é quadrada, com uma linha e uma coluna por vértice.",
 			map[string]string{"n": strconv.Itoa(n)})
 	case 2:
 		n := w17N(3, 20)
 		return w17P(kp,
-			fmt.Sprintf("What is the sum of all pairwise distances on a path with %d vertices?", n),
+			fmt.Sprintf("Qual é a soma de todas as distâncias par a par em um caminho com %d vértices?", n),
 			n*(n*n-1)/6,
-			"The classical path sum is n(n squared minus one) divided by six.",
+			"A soma clássica do caminho é n(n ao quadrado menos um) dividido por seis.",
 			map[string]string{"n": strconv.Itoa(n)})
 	default:
 		n := w17N(4, 24)
 		return w17P(kp,
-			fmt.Sprintf("What is the diameter of a path on %d vertices?", n),
+			fmt.Sprintf("Qual é o diâmetro de um caminho com %d vértices?", n),
 			n-1,
-			"The endpoints are as far apart as possible, at distance n-1.",
+			"Os extremos estão o mais distante possível, à distância n-1.",
 			map[string]string{"n": strconv.Itoa(n)})
 	}
 }
@@ -636,25 +636,25 @@ func w17Energy(kp int) generator.Problem {
 	case 1:
 		n := w17N(3, 14)
 		return w17P(kp,
-			fmt.Sprintf("What is the energy of the complete graph K_%d?", n),
+			fmt.Sprintf("Qual é a energia do grafo completo K_%d?", n),
 			2*(n-1),
-			"The eigenvalues are n-1 once and -1 with multiplicity n-1, so the absolute sum is 2(n-1).",
+			"Os autovalores são n-1 uma vez e -1 com multiplicidade n-1, então a soma dos valores absolutos é 2(n-1).",
 			map[string]string{"n": strconv.Itoa(n)})
 	case 2:
 		a := w17N(2, 6)
 		b := w17N(2, 6)
 		return w17P(kp,
-			fmt.Sprintf("What is the energy of the complete bipartite graph K(%d,%d), whose nonzero eigenvalues are plus and minus the square root of mn?", a*a, b*b),
+			fmt.Sprintf("Qual é a energia do grafo bipartido completo K(%d,%d), cujos autovalores não nulos são mais e menos a raiz quadrada de mn?", a*a, b*b),
 			2*a*b,
-			"The square root of a squared times b squared is ab, and both signs contribute.",
+			"A raiz quadrada de a ao quadrado vezes b ao quadrado é ab, e ambos os sinais contribuem.",
 			map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b)})
 	default:
 		a := w17N(2, 8)
 		b := w17N(2, 8)
 		return w17P(kp,
-			fmt.Sprintf("A graph is the disjoint union of K_%d and K_%d. What is its energy?", a, b),
+			fmt.Sprintf("Um grafo é a união disjunta de K_%d e K_%d. Qual é sua energia?", a, b),
 			2*(a-1)+2*(b-1),
-			"Energy is additive over disjoint unions, and a complete graph contributes twice one less than its order.",
+			"A energia é aditiva sobre uniões disjuntas, e um grafo completo contribui com duas vezes um menos que sua ordem.",
 			map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b)})
 	}
 }
@@ -668,24 +668,24 @@ func w17Rotation(kp int) generator.Problem {
 	case 1:
 		m := w17N(4, 24)
 		return w17P(kp,
-			fmt.Sprintf("A graph has %d edges. How many darts does its rotation system order?", m),
+			fmt.Sprintf("Um grafo tem %d arestas. Quantos dardos seu sistema de rotação ordena?", m),
 			2*m,
-			"Each edge has two darts, and the rotation system orders the darts at every vertex.",
+			"Cada aresta tem dois dardos, e o sistema de rotação ordena os dardos em cada vértice.",
 			map[string]string{"m": strconv.Itoa(m)})
 	case 2:
 		n := w17N(4, 16)
 		m := w17N(n-1, 3*n-6)
 		return w17P(kp,
-			fmt.Sprintf("A connected planar graph has %d vertices and %d edges. How many faces has the embedding?", n, m),
+			fmt.Sprintf("Um grafo planar conexo tem %d vértices e %d arestas. Quantas faces tem o mergulho?", n, m),
 			m-n+2,
-			"Euler's formula for the plane gives faces equal to edges minus vertices plus two.",
+			"A fórmula de Euler para o plano dá faces igual a arestas menos vértices mais dois.",
 			map[string]string{"n": strconv.Itoa(n), "m": strconv.Itoa(m)})
 	default:
 		d := w17N(1, 12)
 		return w17P(kp,
-			fmt.Sprintf("A vertex has degree %d. How many darts leave it in the rotation system?", d),
+			fmt.Sprintf("Um vértice tem grau %d. Quantos dardos saem dele no sistema de rotação?", d),
 			d,
-			"One dart per incident edge, ordered cyclically around the vertex.",
+			"Um dardo por aresta incidente, ordenados ciclicamente ao redor do vértice.",
 			map[string]string{"d": strconv.Itoa(d)})
 	}
 }
@@ -697,25 +697,25 @@ func w17Nonorientable(kp int) generator.Problem {
 		m := w17N(n, 3*n)
 		f := w17N(2, 12)
 		return w17P(kp,
-			fmt.Sprintf("A connected graph on a nonorientable surface has %d vertices, %d edges and %d faces. How many crosscaps does the surface have?", n, m, f),
+			fmt.Sprintf("Um grafo conexo sobre uma superfície não orientável tem %d vértices, %d arestas e %d faces. Quantos crosscaps a superfície tem?", n, m, f),
 			2-n+m-f,
-			"Solve n-m+f=2-k for the number of crosscaps k.",
+			"Resolva n-m+f=2-k para o número de crosscaps k.",
 			map[string]string{"n": strconv.Itoa(n), "m": strconv.Itoa(m), "f": strconv.Itoa(f)})
 	case 2:
 		k := w17N(2, 9)
 		return w17P(kp,
-			fmt.Sprintf("The projective plane has crosscap number 1, and the connected sum of %d projective planes adds the crosscap numbers. What is the crosscap number of the sum?", k),
+			fmt.Sprintf("O plano projetivo tem número de crosscaps 1, e a soma conexa de %d planos projetivos soma os números de crosscaps. Qual é o número de crosscaps da soma?", k),
 			k,
-			"Crosscap numbers add under connected sum, so k copies of the projective plane give crosscap number k.",
+			"Os números de crosscaps se somam na soma conexa, então k cópias do plano projetivo dão número de crosscaps k.",
 			map[string]string{"k": strconv.Itoa(k)})
 	default:
 		k := w17N(1, 3)
 		n := w17N(4, 14)
 		m := w17N(n, 3*n)
 		return w17P(kp,
-			fmt.Sprintf("A connected graph on a surface with %d crosscaps has %d vertices and %d edges. How many faces has the embedding?", k, n, m),
+			fmt.Sprintf("Um grafo conexo sobre uma superfície com %d crosscaps tem %d vértices e %d arestas. Quantas faces tem o mergulho?", k, n, m),
 			m-n+2-k,
-			"Euler's formula on a nonorientable surface gives f = m-n+2-k.",
+			"A fórmula de Euler sobre uma superfície não orientável dá f = m-n+2-k.",
 			map[string]string{"k": strconv.Itoa(k), "n": strconv.Itoa(n), "m": strconv.Itoa(m)})
 	}
 }
@@ -725,23 +725,23 @@ func w17Toroidal(kp int) generator.Problem {
 	case 1:
 		n := w17N(4, 24)
 		return w17P(kp,
-			fmt.Sprintf("A simple toroidal graph has %d vertices. What is the largest possible number of edges?", n),
+			fmt.Sprintf("Um grafo toroidal simples tem %d vértices. Qual é o maior número possível de arestas?", n),
 			3*n,
-			"The torus gives an edge bound of 3n, one more factor of n than the planar bound.",
+			"O toro dá um limite de arestas de 3n, um fator de n a mais que o limite planar.",
 			map[string]string{"n": strconv.Itoa(n)})
 	case 2:
 		n := w17N(4, 20)
 		return w17P(kp,
-			fmt.Sprintf("A triangulation of the torus has %d vertices and meets the bound of 3n edges. How many edges has it?", n),
+			fmt.Sprintf("Uma triangulação do toro tem %d vértices e atinge o limite de 3n arestas. Quantas arestas ela tem?", n),
 			3*n,
-			"A toroidal triangulation spends the full 3n edge budget.",
+			"Uma triangulação toroidal gasta todo o orçamento de 3n arestas.",
 			map[string]string{"n": strconv.Itoa(n)})
 	default:
 		n := w17N(3, 16)
 		return w17P(kp,
-			fmt.Sprintf("A toroidal graph has %d vertices and meets the bound of 3n edges. How many faces has the embedding?", n),
+			fmt.Sprintf("Um grafo toroidal tem %d vértices e atinge o limite de 3n arestas. Quantas faces tem o mergulho?", n),
 			2*n,
-			"Euler's formula on the torus reads n-3n+f=0, so f=2n.",
+			"A fórmula de Euler no toro é n-3n+f=0, então f=2n.",
 			map[string]string{"n": strconv.Itoa(n)})
 	}
 }
@@ -751,23 +751,23 @@ func w17OnePlanar(kp int) generator.Problem {
 	case 1:
 		n := w17N(3, 24)
 		return w17P(kp,
-			fmt.Sprintf("A simple 1-planar graph has %d vertices. What is its maximum number of edges?", n),
+			fmt.Sprintf("Um grafo 1-planar simples tem %d vértices. Qual é o seu número máximo de arestas?", n),
 			4*n-8,
-			"Planarising each crossing adds a degree-four vertex and yields the bound 4n-8.",
+			"Planarizar cada cruzamento adiciona um vértice de grau quatro e produz o limite 4n-8.",
 			map[string]string{"n": strconv.Itoa(n)})
 	case 2:
 		n := w17N(4, 20)
 		return w17P(kp,
-			fmt.Sprintf("For %d vertices, by how much does the 1-planar edge bound exceed the planar bound?", n),
+			fmt.Sprintf("Para %d vértices, em quanto o limite de arestas 1-planar excede o limite planar?", n),
 			n-2,
-			"Subtract 3n-6 from 4n-8 to get n-2.",
+			"Subtraia 3n-6 de 4n-8 para obter n-2.",
 			map[string]string{"n": strconv.Itoa(n)})
 	default:
 		n := w17N(4, 12)
 		return w17P(kp,
-			fmt.Sprintf("How many edges has K_%d, the graph used to test the 1-planar bound?", n),
+			fmt.Sprintf("Quantas arestas tem K_%d, o grafo usado para testar o limite 1-planar?", n),
 			w17C2(n),
-			"Count the pairs of vertices in a complete graph.",
+			"Conte os pares de vértices em um grafo completo.",
 			map[string]string{"n": strconv.Itoa(n)})
 	}
 }
@@ -777,23 +777,23 @@ func w17Book(kp int) generator.Problem {
 	case 1:
 		n := w17N(3, 14)
 		return w17P(kp,
-			fmt.Sprintf("What is the book thickness of the complete graph K_%d?", n),
+			fmt.Sprintf("Qual é a espessura de livro do grafo completo K_%d?", n),
 			w17CeilDiv(n, 2),
-			"The lower bound is half the order rounded up, and the same number of pages suffices.",
+			"O limite inferior é metade da ordem arredondada para cima, e o mesmo número de páginas é suficiente.",
 			map[string]string{"n": strconv.Itoa(n)})
 	case 2:
 		n := w17N(3, 20)
 		return w17P(kp,
-			fmt.Sprintf("What is the book thickness of an outerplanar graph on %d vertices?", n),
+			fmt.Sprintf("Qual é a espessura de livro de um grafo outerplanar com %d vértices?", n),
 			1,
-			"An outerplanar graph fits in one page with every vertex on the spine.",
+			"Um grafo outerplanar cabe em uma página com todos os vértices na lombada.",
 			map[string]string{"n": strconv.Itoa(n)})
 	default:
 		k := w17N(2, 8)
 		return w17P(kp,
-			fmt.Sprintf("For an even order 2k with k=%d, how many pages does K_2k need?", k),
+			fmt.Sprintf("Para uma ordem par 2k com k=%d, quantas páginas K_2k precisa?", k),
 			k,
-			"The book thickness of K_n is half the order rounded up, which is k for even n.",
+			"A espessura de livro de K_n é metade da ordem arredondada para cima, que é k para n par.",
 			map[string]string{"k": strconv.Itoa(k)})
 	}
 }
@@ -803,23 +803,23 @@ func w17Page(kp int) generator.Problem {
 	case 1:
 		n := w17N(3, 20)
 		return w17P(kp,
-			fmt.Sprintf("What is the page number of a path on %d vertices?", n),
+			fmt.Sprintf("Qual é o número de páginas de um caminho com %d vértices?", n),
 			1,
-			"A path is outerplanar, so one page suffices.",
+			"Um caminho é outerplanar, então uma página é suficiente.",
 			map[string]string{"n": strconv.Itoa(n)})
 	case 2:
 		n := w17N(4, 20)
 		return w17P(kp,
-			fmt.Sprintf("What upper bound does the page number of a planar graph on %d vertices satisfy?", n),
+			fmt.Sprintf("Que limite superior o número de páginas de um grafo planar com %d vértices satisfaz?", n),
 			4,
-			"Every planar graph has page number at most four, independent of the order.",
+			"Todo grafo planar tem número de páginas no máximo quatro, independentemente da ordem.",
 			map[string]string{"n": strconv.Itoa(n)})
 	default:
 		n := w17N(3, 14)
 		return w17P(kp,
-			fmt.Sprintf("What is the page number of the complete graph K_%d?", n),
+			fmt.Sprintf("Qual é o número de páginas do grafo completo K_%d?", n),
 			w17CeilDiv(n, 2),
-			"The complete graph needs half its order rounded up in pages.",
+			"O grafo completo precisa de metade da sua ordem arredondada para cima em páginas.",
 			map[string]string{"n": strconv.Itoa(n)})
 	}
 }
@@ -829,23 +829,23 @@ func w17Queue(kp int) generator.Problem {
 	case 1:
 		n := w17N(3, 20)
 		return w17P(kp,
-			fmt.Sprintf("What is the queue number of a path on %d vertices?", n),
+			fmt.Sprintf("Qual é o número de filas de um caminho com %d vértices?", n),
 			1,
-			"A path can be laid out on a line with every edge in a single queue.",
+			"Um caminho pode ser disposto em uma linha com todas as arestas em uma única fila.",
 			map[string]string{"n": strconv.Itoa(n)})
 	case 2:
 		n := w17N(4, 20)
 		return w17P(kp,
-			fmt.Sprintf("What is the queue number of a tree on %d vertices?", n),
+			fmt.Sprintf("Qual é o número de filas de uma árvore com %d vértices?", n),
 			1,
-			"Trees admit a one-queue layout by ordering vertices by a depth-first traversal.",
+			"Árvores admitem um layout de uma fila ordenando os vértices por uma busca em profundidade.",
 			map[string]string{"n": strconv.Itoa(n)})
 	default:
 		n := w17N(3, 14)
 		return w17P(kp,
-			fmt.Sprintf("What is the queue number of the complete graph K_%d?", n),
+			fmt.Sprintf("Qual é o número de filas do grafo completo K_%d?", n),
 			n/2,
-			"The complete graph needs half its order, rounded down, in queues.",
+			"O grafo completo precisa da metade de sua ordem, arredondada para baixo, em filas.",
 			map[string]string{"n": strconv.Itoa(n)})
 	}
 }
@@ -855,23 +855,23 @@ func w17Bandwidth(kp int) generator.Problem {
 	case 1:
 		n := w17N(3, 20)
 		return w17P(kp,
-			fmt.Sprintf("What is the bandwidth of a path on %d vertices?", n),
+			fmt.Sprintf("Qual é a largura de banda de um caminho com %d vértices?", n),
 			1,
-			"Ordering the vertices along the path makes every edge join consecutive positions.",
+			"Ordenar os vértices ao longo do caminho faz com que cada aresta una posições consecutivas.",
 			map[string]string{"n": strconv.Itoa(n)})
 	case 2:
 		n := w17N(3, 20)
 		return w17P(kp,
-			fmt.Sprintf("What is the bandwidth of a cycle on %d vertices?", n),
+			fmt.Sprintf("Qual é a largura de banda de um ciclo com %d vértices?", n),
 			2,
-			"Two opposite arcs around the cycle force some edge to span two positions, and two suffice.",
+			"Dois arcos opostos ao redor do ciclo forçam alguma aresta a abranger duas posições, e dois são suficientes.",
 			map[string]string{"n": strconv.Itoa(n)})
 	default:
 		n := w17N(3, 14)
 		return w17P(kp,
-			fmt.Sprintf("What is the bandwidth of the complete graph K_%d?", n),
+			fmt.Sprintf("Qual é a largura de banda do grafo completo K_%d?", n),
 			n-1,
-			"The first and last vertices are adjacent, so every edge spans at most n-1 positions.",
+			"O primeiro e o último vértices são adjacentes, então cada aresta abrange no máximo n-1 posições.",
 			map[string]string{"n": strconv.Itoa(n)})
 	}
 }
@@ -882,23 +882,23 @@ func w17Separator(kp int) generator.Problem {
 		n := w17N(4, 60)
 		bound := int(math.Ceil(2 * math.Sqrt(2*float64(n))))
 		return w17P(kp,
-			fmt.Sprintf("The planar separator theorem gives a separator of at most 2 times the square root of 2n. For n=%d, what is that bound rounded up?", n),
+			fmt.Sprintf("O teorema do separador planar fornece um separador de no máximo 2 vezes a raiz quadrada de 2n. Para n=%d, qual é esse limite arredondado para cima?", n),
 			bound,
-			"Evaluate 2 sqrt(2n) and round up to an integer.",
+			"Calcule 2 sqrt(2n) e arredonde para cima até um inteiro.",
 			map[string]string{"n": strconv.Itoa(n)})
 	case 2:
 		n := w17N(4, 60)
 		return w17P(kp,
-			fmt.Sprintf("A planar separator leaves components of at most 2n/3 vertices. For n=%d, what is that bound?", n),
+			fmt.Sprintf("Um separador planar deixa componentes com no máximo 2n/3 vértices. Para n=%d, qual é esse limite?", n),
 			2*n/3,
-			"Multiply the order by two and divide by three, rounding down.",
+			"Multiplique a ordem por dois e divida por três, arredondando para baixo.",
 			map[string]string{"n": strconv.Itoa(n)})
 	default:
 		k := w17N(3, 12)
 		return w17P(kp,
-			fmt.Sprintf("A square grid has k by k vertices with k=%d. What separator size does its middle row give?", k),
+			fmt.Sprintf("Uma grade quadrada tem k por k vértices com k=%d. Qual tamanho de separador sua linha do meio fornece?", k),
 			k,
-			"Remove one complete row of the grid, which has k vertices.",
+			"Remova uma linha completa da grade, que tem k vértices.",
 			map[string]string{"k": strconv.Itoa(k)})
 	}
 }
@@ -908,23 +908,23 @@ func w17Apex(kp int) generator.Problem {
 	case 1:
 		n := w17N(5, 16)
 		return w17P(kp,
-			fmt.Sprintf("How many vertices must be deleted from K_%d to leave a planar graph?", n),
+			fmt.Sprintf("Quantos vértices devem ser removidos de K_%d para deixar um grafo planar?", n),
 			n-4,
-			"K_5 is the smallest nonplanar complete graph, so deleting n-4 vertices leaves K_4.",
+			"K_5 é o menor grafo completo não planar, então remover n-4 vértices deixa K_4.",
 			map[string]string{"n": strconv.Itoa(n)})
 	case 2:
 		n := w17N(5, 16)
 		return w17P(kp,
-			fmt.Sprintf("Deleting one vertex from K_%d leaves how many edges?", n),
+			fmt.Sprintf("Remover um vértice de K_%d deixa quantas arestas?", n),
 			w17C2(n-1),
-			"The remaining graph is K_(n-1), which has (n-1)(n-2)/2 edges.",
+			"O grafo restante é K_(n-1), que tem (n-1)(n-2)/2 arestas.",
 			map[string]string{"n": strconv.Itoa(n)})
 	default:
 		n := w17N(5, 20)
 		return w17P(kp,
-			fmt.Sprintf("An apex graph on %d vertices deletes one vertex to become planar. What is its maximum number of edges?", n),
+			fmt.Sprintf("Um grafo ápice com %d vértices remove um vértice para se tornar planar. Qual é o seu número máximo de arestas?", n),
 			3*(n-1)-6,
-			"The remaining planar graph has at most 3(n-1)-6 edges.",
+			"O grafo planar restante tem no máximo 3(n-1)-6 arestas.",
 			map[string]string{"n": strconv.Itoa(n)})
 	}
 }

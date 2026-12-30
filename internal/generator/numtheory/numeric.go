@@ -94,9 +94,9 @@ func (g *divisorCountGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		count *= f.e + 1
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("How many positive divisors does %d have?", n),
+		Question: fmt.Sprintf("Quantos divisores positivos tem o número %d?", n),
 		Answer:   fmt.Sprintf("%d", count),
-		Explanation: fmt.Sprintf("Factorise first: %d = %s. Every divisor is built by choosing an exponent for each prime, so the choices multiply: each exponent here offers one more option than its size, and the product is %d.",
+		Explanation: fmt.Sprintf("Fatore primeiro: %d = %s. Todo divisor é formado escolhendo um expoente para cada primo, então as escolhas se multiplicam: cada expoente aqui oferece uma opção a mais que o seu valor, e o produto é %d.",
 			n, factorString(fs), count),
 		Facts: map[string]string{"count": fmt.Sprintf("%d", count), "n": fmt.Sprintf("%d", n)},
 	}
@@ -118,9 +118,9 @@ func (g *divisorSumGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		sum *= term
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("What is the sum of the positive divisors of %d?", n),
+		Question: fmt.Sprintf("Qual é a soma dos divisores positivos de %d?", n),
 		Answer:   fmt.Sprintf("%d", sum),
-		Explanation: fmt.Sprintf("With %d = %s, each prime contributes the series 1 + p + ... + p^e, and the series multiply: their product is %d. Choosing one term from each series is the same as choosing one divisor.",
+		Explanation: fmt.Sprintf("Com %d = %s, cada primo contribui com a série 1 + p + ... + p^e, e as séries se multiplicam: o produto delas é %d. Escolher um termo de cada série é o mesmo que escolher um divisor.",
 			n, factorString(fs), sum),
 		Facts: map[string]string{"sum": fmt.Sprintf("%d", sum), "n": fmt.Sprintf("%d", n)},
 	}
@@ -137,9 +137,9 @@ func (g *primeExponentGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		exp += n / q
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("What is the exponent of %d in the prime factorisation of %d! ?", p, n),
+		Question: fmt.Sprintf("Qual é o expoente de %d na fatoração em primos de %d! ?", p, n),
 		Answer:   fmt.Sprintf("%d", exp),
-		Explanation: fmt.Sprintf("Count how many multiples of each power of %d are in %d!: the floor of %d/%d, plus the floor of %d/%d^2, and so on until the power exceeds %d. The total is %d, and the floors are counted because a multiple of p^2 contributes two factors of p.",
+		Explanation: fmt.Sprintf("Conte quantos múltiplos de cada potência de %d existem em %d!: o piso de %d/%d, mais o piso de %d/%d^2, e assim por diante até a potência ultrapassar %d. O total é %d, e os pisos são contados porque um múltiplo de p^2 contribui com dois fatores de p.",
 			p, n, n, p, n, p, n, exp),
 		Facts: map[string]string{"exponent": fmt.Sprintf("%d", exp), "prime": fmt.Sprintf("%d", p), "n": fmt.Sprintf("%d", n)},
 	}
@@ -157,9 +157,9 @@ func (g *linearCongruenceGen) Generate(ctx generator.GeneratorContext) generator
 	x := smallInt(0, m-1)
 	b := (a * x) % m
 	return generator.Problem{
-		Question: fmt.Sprintf("Solve the congruence \\\\(%dx \\equiv %d \\pmod{%d}\\\\), giving the least non-negative solution.", a, b, m),
+		Question: fmt.Sprintf("Resolva a congruência \\\\(%dx \\equiv %d \\pmod{%d}\\\\), dando a menor solução não negativa.", a, b, m),
 		Answer:   fmt.Sprintf("%d", x),
-		Explanation: fmt.Sprintf("The coefficient %d is coprime to %d, so it has an inverse modulo %d and the solution is unique. Multiplying both sides by that inverse gives x ≡ %d (mod %d), and that residue is the least non-negative one.",
+		Explanation: fmt.Sprintf("O coeficiente %d é coprimo com %d, então ele tem inverso módulo %d e a solução é única. Multiplicando ambos os lados por esse inverso obtemos x ≡ %d (mod %d), e esse resíduo é o menor não negativo.",
 			a, m, m, x, m),
 		Facts: map[string]string{"solution": fmt.Sprintf("%d", x), "modulus": fmt.Sprintf("%d", m)},
 	}
@@ -181,9 +181,9 @@ func (g *pythagoreanGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	even := 2 * m * n
 	hyp := m*m + n*n
 	return generator.Problem{
-		Question: fmt.Sprintf("Euclid's formula gives a primitive Pythagorean triple from %d and %d. What is its hypotenuse?", m, n),
+		Question: fmt.Sprintf("A fórmula de Euclides gera um terno pitagórico primitivo a partir de %d e %d. Qual é a sua hipotenusa?", m, n),
 		Answer:   fmt.Sprintf("%d", hyp),
-		Explanation: fmt.Sprintf("The formula is (m^2 - n^2, 2mn, m^2 + n^2): here that is (%d, %d, %d), and %d^2 + %d^2 = %d^2. The conditions on m and n -- coprime and of opposite parity -- are what make the triple primitive rather than a multiple of a smaller one.",
+		Explanation: fmt.Sprintf("A fórmula é (m^2 - n^2, 2mn, m^2 + n^2): aqui isso é (%d, %d, %d), e %d^2 + %d^2 = %d^2. As condições sobre m e n -- coprimos e de paridades opostas -- são o que torna o terno primitivo em vez de um múltiplo de um menor.",
 			odd, even, hyp, odd, even, hyp),
 		Facts: map[string]string{"hypotenuse": fmt.Sprintf("%d", hyp), "leg_odd": fmt.Sprintf("%d", odd), "leg_even": fmt.Sprintf("%d", even)},
 	}
@@ -197,9 +197,9 @@ func (g *residueCountGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	p := primes[rand.Intn(len(primes))]
 	count := (p - 1) / 2
 	return generator.Problem{
-		Question: fmt.Sprintf("How many non-zero quadratic residues are there modulo %d?", p),
+		Question: fmt.Sprintf("Quantos resíduos quadráticos não nulos existem módulo %d?", p),
 		Answer:   fmt.Sprintf("%d", count),
-		Explanation: fmt.Sprintf("Squaring pairs the non-zero residues: k and -k have the same square, so the %d non-zero residues fall into %d pairs and each pair gives one square. That is why exactly half the non-zero residues are quadratic, and why the Legendre symbol is defined as it is.",
+		Explanation: fmt.Sprintf("Elevar ao quadrado emparelha os resíduos não nulos: k e -k têm o mesmo quadrado, então os %d resíduos não nulos formam %d pares e cada par dá um quadrado. É por isso que exatamente metade dos resíduos não nulos são quadráticos, e por isso o símbolo de Legendre é definido como é.",
 			p, count),
 		Facts: map[string]string{"count": fmt.Sprintf("%d", count), "prime": fmt.Sprintf("%d", p)},
 	}
@@ -223,9 +223,9 @@ func (g *baseConvertGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	}
 	numeral := b.String()
 	return generator.Problem{
-		Question: fmt.Sprintf("What is the value of the numeral %s in base %d, written in base ten?", numeral, base),
+		Question: fmt.Sprintf("Qual é o valor do numeral %s na base %d, escrito na base dez?", numeral, base),
 		Answer:   fmt.Sprintf("%d", val),
-		Explanation: fmt.Sprintf("The numeral %s in base %d expands as %s = %d. Each digit is a coefficient on a power of the base, the same place-value rule as base ten, with powers of %d instead of powers of ten.",
+		Explanation: fmt.Sprintf("O numeral %s na base %d se expande como %s = %d. Cada dígito é um coeficiente sobre uma potência da base, a mesma regra de valor posicional da base dez, com potências de %d em vez de potências de dez.",
 			numeral, base, baseConvertExpansion(numeral, base), val, base),
 		Facts: map[string]string{"value": fmt.Sprintf("%d", val), "base": fmt.Sprintf("%d", base)},
 	}

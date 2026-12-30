@@ -26,23 +26,23 @@ func (g *backwardErrorGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	case 1:
 		residual := rand.Intn(15) + 1
 		answer = residual
-		question = fmt.Sprintf("A computed root x̂ gives the residual f(x̂) = %d. What is the absolute backward error measured by that residual? (enter a number)", residual)
-		explanation = fmt.Sprintf("The absolute backward error is the size of the residual, so it is %d. It measures how far the data had to move to make x̂ an exact root.", residual)
+		question = fmt.Sprintf("Uma raiz calculada x̂ fornece o resíduo f(x̂) = %d. Qual é o erro reverso absoluto medido por esse resíduo? (insira um número)", residual)
+		explanation = fmt.Sprintf("O erro reverso absoluto é o tamanho do resíduo, então é %d. Ele mede o quanto os dados tiveram que se deslocar para tornar x̂ uma raiz exata.", residual)
 
 	case 2:
 		derivative := rand.Intn(8) + 2
 		forward := rand.Intn(9) + 1
 		residual := derivative * forward
 		answer = forward
-		question = fmt.Sprintf("Near a computed root, the residual is %d and |f'(x̂)| = %d. Using the linear estimate, what is the forward error |x - x̂|? (enter a number)", residual, derivative)
-		explanation = fmt.Sprintf("The linear estimate gives forward error ≈ residual / |f'(x̂)| = %d / %d = %d.", residual, derivative, forward)
+		question = fmt.Sprintf("Perto de uma raiz calculada, o resíduo é %d e |f'(x̂)| = %d. Usando a estimativa linear, qual é o erro direto |x - x̂|? (insira um número)", residual, derivative)
+		explanation = fmt.Sprintf("A estimativa linear fornece erro direto ≈ resíduo / |f'(x̂)| = %d / %d = %d.", residual, derivative, forward)
 
 	default:
 		backward := rand.Intn(5) + 1 // percent
 		condition := []int{100, 200, 400, 500, 1000}[rand.Intn(5)]
 		answer = backward * condition / 100
-		question = fmt.Sprintf("A problem has condition number %d. The relative backward error is %d%%. What relative forward error does the condition number predict, in percent? (enter a number)", condition, backward)
-		explanation = fmt.Sprintf("Forward error ≈ condition number × backward error = %d × %d%% = %d%%.", condition, backward, answer)
+		question = fmt.Sprintf("Um problema tem número de condição %d. O erro reverso relativo é %d%%. Qual erro direto relativo o número de condição prevê, em porcentagem? (insira um número)", condition, backward)
+		explanation = fmt.Sprintf("Erro direto ≈ número de condição × erro reverso = %d × %d%% = %d%%.", condition, backward, answer)
 	}
 
 	return generator.Problem{
@@ -73,16 +73,16 @@ func (g *floatingErrorGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		trueValue := rand.Intn(80) + 20
 		err := rand.Intn(6) + 1
 		answer = err
-		question = fmt.Sprintf("The value %d is approximated by %d. What is the absolute error? (enter a number)", trueValue, trueValue+err)
-		explanation = fmt.Sprintf("Absolute error is |%d - %d| = %d.", trueValue+err, trueValue, err)
+		question = fmt.Sprintf("O valor %d é aproximado por %d. Qual é o erro absoluto? (insira um número)", trueValue, trueValue+err)
+		explanation = fmt.Sprintf("O erro absoluto é |%d - %d| = %d.", trueValue+err, trueValue, err)
 
 	case 2:
 		percent := []int{1, 2, 4, 5, 10}[rand.Intn(5)]
 		trueValue := 100 / percent * (rand.Intn(8) + 2)
 		err := trueValue * percent / 100
 		answer = percent
-		question = fmt.Sprintf("The value %d is approximated by %d. What is the relative error, in percent? (enter a number)", trueValue, trueValue+err)
-		explanation = fmt.Sprintf("Relative error is %d/%d = %d%%.", err, trueValue, percent)
+		question = fmt.Sprintf("O valor %d é aproximado por %d. Qual é o erro relativo, em porcentagem? (insira um número)", trueValue, trueValue+err)
+		explanation = fmt.Sprintf("O erro relativo é %d/%d = %d%%.", err, trueValue, percent)
 
 	default:
 		digits := 4 + rand.Intn(2) // 4..5 digits
@@ -94,8 +94,8 @@ func (g *floatingErrorGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		sig := rand.Intn(3) + 2 // 2..4
 		scale := pow10(digits - sig)
 		answer = ((value + scale/2) / scale) * scale
-		question = fmt.Sprintf("Round %d to %d significant figures. (enter a number)", value, sig)
-		explanation = fmt.Sprintf("Keep the first %d significant digits and round the next digit, giving %d.", sig, answer)
+		question = fmt.Sprintf("Arredonde %d para %d algarismos significativos. (insira um número)", value, sig)
+		explanation = fmt.Sprintf("Mantenha os primeiros %d algarismos significativos e arredonde o próximo algarismo, obtendo %d.", sig, answer)
 	}
 
 	return generator.Problem{
@@ -138,22 +138,22 @@ func (g *brentGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		if steps == 1 {
 			noun = "step"
 		}
-		question = fmt.Sprintf("Brent's method begins with a bracket of width %d. If it takes %d bisection %s, what is the bracket width afterwards? (enter a number)", width, steps, noun)
-		explanation = fmt.Sprintf("Each bisection halves the bracket, so after %d steps the width is %d / 2^%d = %d.", steps, width, steps, answer)
+		question = fmt.Sprintf("O método de Brent começa com um intervalo de largura %d. Se forem realizadas %d bisseções %s, qual é a largura do intervalo depois? (digite um número)", width, steps, noun)
+		explanation = fmt.Sprintf("Cada bisseção divide o intervalo pela metade, então após %d passos a largura é %d / 2^%d = %d.", steps, width, steps, answer)
 
 	case 2:
 		steps := rand.Intn(7) + 1
 		width := (rand.Intn(10) + 1) << steps
 		target := width >> steps
 		answer = steps
-		question = fmt.Sprintf("A bracket has width %d. How many bisection steps are needed to make the width at most %d? (enter a number)", width, target)
-		explanation = fmt.Sprintf("Each step halves the width. After %d steps the width is %d / 2^%d = %d, which is at most the target %d.", steps, width, steps, target, target)
+		question = fmt.Sprintf("Um intervalo tem largura %d. Quantos passos de bisseção são necessários para que a largura seja no máximo %d? (digite um número)", width, target)
+		explanation = fmt.Sprintf("Cada passo divide a largura pela metade. Após %d passos a largura é %d / 2^%d = %d, que é no máximo o alvo %d.", steps, width, steps, target, target)
 
 	default:
 		steps := rand.Intn(7) + 1
 		answer = 1 << steps
-		question = fmt.Sprintf("Brent's bisection fallback halves the bracket at every step. By what factor has the bracket width shrunk after %d steps? (enter a number)", steps)
-		explanation = fmt.Sprintf("Each bisection halves the width, so after %d steps it has shrunk by a factor of 2^%d = %d.", steps, steps, answer)
+		question = fmt.Sprintf("O recuo de bisseção do método de Brent divide o intervalo pela metade a cada passo. Por qual fator a largura do intervalo diminuiu após %d passos? (digite um número)", steps)
+		explanation = fmt.Sprintf("Cada bisseção divide a largura pela metade, então após %d passos ela diminuiu por um fator de 2^%d = %d.", steps, steps, answer)
 	}
 
 	return generator.Problem{

@@ -55,7 +55,7 @@ func (g *mlBridgeGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	case "early_stopping":
 		return mlEarlyStoppingProblem(o)
 	}
-	return mlBridgeProblem(o, "What is 2 + 2? (enter a number)", "4", "Two plus two is four.")
+	return mlBridgeProblem(o, "Quanto é 2 + 2? (digite um número)", "4", "Dois mais dois é quatro.")
 }
 
 func mlBridgeProblem(o int, question, answer, explanation string) generator.Problem {
@@ -94,26 +94,26 @@ func mlSVMarginProblem(o int) generator.Problem {
 		norm := math.Sqrt(float64(t[0]*t[0] + t[1]*t[1]))
 		ans := 2 / norm
 		return mlBridgeProblem(o,
-			fmt.Sprintf("A support vector machine has weight vector w = (%d, %d). What is the width of its margin, 2 divided by the norm of w? (enter a decimal)", t[0], t[1]),
+			fmt.Sprintf("Uma máquina de vetores de suporte tem vetor de pesos w = (%d, %d). Qual é a largura da sua margem, 2 dividido pela norma de w? (digite um decimal)", t[0], t[1]),
 			mlBridgeDecimal(ans, 4),
-			fmt.Sprintf("The norm of w is the square root of %d squared plus %d squared, so the margin width is 2 divided by that norm, about %s.", t[0], t[1], mlBridgeDecimal(ans, 4)))
+			fmt.Sprintf("A norma de w é a raiz quadrada de %d ao quadrado mais %d ao quadrado, então a largura da margem é 2 dividido por essa norma, aproximadamente %s.", t[0], t[1], mlBridgeDecimal(ans, 4)))
 	case 2:
 		a := 1 + rand.Intn(8)
 		b := 1 + rand.Intn(8)
 		ans := a*a + b*b
 		return mlBridgeProblem(o,
-			fmt.Sprintf("For the weight vector w = (%d, %d), what is the squared norm of w? (enter a number)", a, b),
+			fmt.Sprintf("Para o vetor de pesos w = (%d, %d), qual é a norma ao quadrado de w? (digite um número)", a, b),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The squared norm is the sum of squares: %d squared plus %d squared equals %d.", a, b, ans))
+			fmt.Sprintf("A norma ao quadrado é a soma dos quadrados: %d ao quadrado mais %d ao quadrado é igual a %d.", a, b, ans))
 	default:
 		widths := []string{"0.25", "0.4", "0.5", "1", "2", "4"}
 		w := widths[rand.Intn(len(widths))]
 		width, _ := strconv.ParseFloat(w, 64)
 		ans := 2 / width
 		return mlBridgeProblem(o,
-			fmt.Sprintf("A maximum-margin classifier has margin width %s. What is the norm of its weight vector? (enter a decimal)", w),
+			fmt.Sprintf("Um classificador de margem máxima tem largura de margem %s. Qual é a norma do seu vetor de pesos? (digite um decimal)", w),
 			mlBridgeDecimal(ans, 4),
-			fmt.Sprintf("Because the margin width is 2 divided by the norm, the norm is 2 divided by %s, which is %s.", w, mlBridgeDecimal(ans, 4)))
+			fmt.Sprintf("Como a largura da margem é 2 dividido pela norma, a norma é 2 dividido por %s, que é %s.", w, mlBridgeDecimal(ans, 4)))
 	}
 }
 
@@ -127,24 +127,24 @@ func mlSVMKernelProblem(o int) generator.Problem {
 		dot := x1*y1 + x2*y2
 		ans := mlBridgePow(dot+c, d)
 		return mlBridgeProblem(o,
-			fmt.Sprintf("For the polynomial kernel (x dot y + %d)^%d, evaluate it on x = (%d, %d) and y = (%d, %d). (enter a number)", c, d, x1, x2, y1, y2),
+			fmt.Sprintf("Para o kernel polinomial (x escalar y + %d)^%d, avalie-o em x = (%d, %d) e y = (%d, %d). (digite um número)", c, d, x1, x2, y1, y2),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The dot product is %d. Adding %d gives %d, and raising it to the power %d gives %d.", dot, c, dot+c, d, ans))
+			fmt.Sprintf("O produto escalar é %d. Somando %d obtém-se %d, e elevando à potência %d obtém-se %d.", dot, c, dot+c, d, ans))
 	case 2:
 		x1, x2 := 1+rand.Intn(6), 1+rand.Intn(6)
 		y1, y2 := 1+rand.Intn(6), 1+rand.Intn(6)
 		ans := (x1-y1)*(x1-y1) + (x2-y2)*(x2-y2)
 		return mlBridgeProblem(o,
-			fmt.Sprintf("An RBF kernel uses the squared distance between x = (%d, %d) and y = (%d, %d). What is that squared distance? (enter a number)", x1, x2, y1, y2),
+			fmt.Sprintf("Um kernel RBF usa a distância ao quadrado entre x = (%d, %d) e y = (%d, %d). Qual é essa distância ao quadrado? (digite um número)", x1, x2, y1, y2),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Subtract coordinates to get (%d, %d), then add the squares: %d squared plus %d squared equals %d.", x1-y1, x2-y2, x1-y1, x2-y2, ans))
+			fmt.Sprintf("Subtraia as coordenadas para obter (%d, %d), depois some os quadrados: %d ao quadrado mais %d ao quadrado é igual a %d.", x1-y1, x2-y2, x1-y1, x2-y2, ans))
 	default:
 		n := 3 + rand.Intn(10)
 		ans := n * (n + 1) / 2
 		return mlBridgeProblem(o,
-			fmt.Sprintf("How many distinct entries are in the kernel matrix for %d training points? (enter a number)", n),
+			fmt.Sprintf("Quantas entradas distintas há na matriz de kernel para %d pontos de treinamento? (digite um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The matrix is symmetric, so it has n squared entries but only n times n plus one divided by two distinct ones, which is %d.", ans))
+			fmt.Sprintf("A matriz é simétrica, então tem n ao quadrado entradas, mas apenas n vezes n mais um dividido por dois distintas, que é %d.", ans))
 	}
 }
 
@@ -156,26 +156,26 @@ func mlNaiveBayesProblem(o int) generator.Problem {
 		k := 2 + rand.Intn(4)
 		ans := float64(count+1) / float64(n+k)
 		return mlBridgeProblem(o,
-			fmt.Sprintf("A feature value occurs %d times in %d trials and has %d possible values. Using Laplace smoothing, what is the estimated probability? (enter a decimal)", count, n, k),
+			fmt.Sprintf("Um valor de atributo ocorre %d vezes em %d tentativas e tem %d valores possíveis. Usando suavização de Laplace, qual é a probabilidade estimada? (digite um decimal)", count, n, k),
 			mlBridgeDecimal(ans, 4),
-			fmt.Sprintf("Laplace smoothing adds one to the count and %d to the denominator, giving %d divided by %d, about %s.", k, count+1, n+k, mlBridgeDecimal(ans, 4)))
+			fmt.Sprintf("A suavização de Laplace adiciona um à contagem e %d ao denominador, resultando em %d dividido por %d, aproximadamente %s.", k, count+1, n+k, mlBridgeDecimal(ans, 4)))
 	case 2:
 		k := 2 + rand.Intn(3)
 		d := 2 + rand.Intn(5)
 		v := 2 + rand.Intn(4)
 		ans := k * d * v
 		return mlBridgeProblem(o,
-			fmt.Sprintf("A multinomial naive Bayes model has %d classes, %d features and %d values per feature. How many conditional probabilities does it store? (enter a number)", k, d, v),
+			fmt.Sprintf("Um modelo de naive Bayes multinomial tem %d classes, %d atributos e %d valores por atributo. Quantas probabilidades condicionais ele armazena? (digite um número)", k, d, v),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Every class and feature pair needs one probability per value, so the count is %d times %d times %d equals %d.", k, d, v, ans))
+			fmt.Sprintf("Cada par classe e atributo precisa de uma probabilidade por valor, então a contagem é %d vezes %d vezes %d, que é igual a %d.", k, d, v, ans))
 	default:
 		k := 2 + rand.Intn(3)
 		d := 2 + rand.Intn(6)
 		ans := k * (2*d + 1)
 		return mlBridgeProblem(o,
-			fmt.Sprintf("A Bernoulli naive Bayes model has %d classes and %d binary features. How many parameters does it store, including the class priors? (enter a number)", k, d),
+			fmt.Sprintf("Um modelo de naive Bayes de Bernoulli tem %d classes e %d atributos binários. Quantos parâmetros ele armazena, incluindo as probabilidades a priori das classes? (digite um número)", k, d),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Each class stores two probabilities per feature plus one prior, so the total is %d times the quantity 2 times %d plus 1, which is %d.", k, d, ans))
+			fmt.Sprintf("Cada classe armazena duas probabilidades por atributo mais uma probabilidade a priori, então o total é %d vezes a quantidade 2 vezes %d mais 1, que é %d.", k, d, ans))
 	}
 }
 
@@ -187,24 +187,24 @@ func mlBiasVarianceProblem(o int) generator.Problem {
 		noise := float64(1+rand.Intn(3)) / 10
 		ans := b*b + v + noise
 		return mlBridgeProblem(o,
-			fmt.Sprintf("A model has bias %s, variance %s and irreducible noise %s. What is its expected squared error? (enter a decimal)", mlBridgeDecimal(b, 1), mlBridgeDecimal(v, 1), mlBridgeDecimal(noise, 1)),
+			fmt.Sprintf("Um modelo tem viés %s, variância %s e ruído irredutível %s. Qual é o seu erro quadrático esperado? (digite um decimal)", mlBridgeDecimal(b, 1), mlBridgeDecimal(v, 1), mlBridgeDecimal(noise, 1)),
 			mlBridgeDecimal(ans, 4),
-			fmt.Sprintf("The error is squared bias plus variance plus noise: %s squared plus %s plus %s equals %s.", mlBridgeDecimal(b, 1), mlBridgeDecimal(v, 1), mlBridgeDecimal(noise, 1), mlBridgeDecimal(ans, 4)))
+			fmt.Sprintf("O erro é o viés ao quadrado mais a variância mais o ruído: %s ao quadrado mais %s mais %s é igual a %s.", mlBridgeDecimal(b, 1), mlBridgeDecimal(v, 1), mlBridgeDecimal(noise, 1), mlBridgeDecimal(ans, 4)))
 	case 2:
 		b := float64(1+rand.Intn(5)) / 10
 		ans := b * b
 		return mlBridgeProblem(o,
-			fmt.Sprintf("A model has bias %s. What is its squared bias? (enter a decimal)", mlBridgeDecimal(b, 1)),
+			fmt.Sprintf("Um modelo tem viés %s. Qual é o seu viés ao quadrado? (digite um decimal)", mlBridgeDecimal(b, 1)),
 			mlBridgeDecimal(ans, 4),
-			fmt.Sprintf("Squaring the bias gives %s squared, which is %s.", mlBridgeDecimal(b, 1), mlBridgeDecimal(ans, 4)))
+			fmt.Sprintf("Elevar o viés ao quadrado dá %s ao quadrado, que é %s.", mlBridgeDecimal(b, 1), mlBridgeDecimal(ans, 4)))
 	default:
 		v := 1 + rand.Intn(9)
 		n := 2 + rand.Intn(4)
 		ans := float64(v) / float64(n)
 		return mlBridgeProblem(o,
-			fmt.Sprintf("Each of %d independent predictions has variance %d. What is the variance of their average? (enter a decimal)", n, v),
+			fmt.Sprintf("Cada uma de %d previsões independentes tem variância %d. Qual é a variância da sua média? (digite um decimal)", n, v),
 			mlBridgeDecimal(ans, 4),
-			fmt.Sprintf("Averaging divides the variance by the number of predictions, so the result is %d divided by %d, which is %s.", v, n, mlBridgeDecimal(ans, 4)))
+			fmt.Sprintf("A média divide a variância pelo número de previsões, então o resultado é %d dividido por %d, que é %s.", v, n, mlBridgeDecimal(ans, 4)))
 	}
 }
 
@@ -219,26 +219,26 @@ func mlBellmanProblem(o int) generator.Problem {
 		a2 := float64(r2) + 0.5*float64(v2)
 		ans := math.Max(a1, a2)
 		return mlBridgeProblem(o,
-			fmt.Sprintf("A state has two actions. Action one gives reward %d then value %d. Action two gives reward %d then value %d. With discount factor 0.5, what is the optimal value? (enter a decimal)", r1, v1, r2, v2),
+			fmt.Sprintf("Um estado tem duas ações. A ação um dá recompensa %d e depois valor %d. A ação dois dá recompensa %d e depois valor %d. Com fator de desconto 0,5, qual é o valor ótimo? (digite um decimal)", r1, v1, r2, v2),
 			mlBridgeDecimal(ans, 4),
-			fmt.Sprintf("The two action values are %s and %s, and the Bellman optimum is the larger one, %s.", mlBridgeDecimal(a1, 4), mlBridgeDecimal(a2, 4), mlBridgeDecimal(ans, 4)))
+			fmt.Sprintf("Os dois valores das ações são %s e %s, e o ótimo de Bellman é o maior deles, %s.", mlBridgeDecimal(a1, 4), mlBridgeDecimal(a2, 4), mlBridgeDecimal(ans, 4)))
 	case 2:
 		r0 := 1 + rand.Intn(10)
 		r1 := 1 + rand.Intn(10)
 		r2 := 1 + rand.Intn(10)
 		ans := float64(r0) + 0.5*float64(r1) + 0.25*float64(r2)
 		return mlBridgeProblem(o,
-			fmt.Sprintf("A deterministic chain gives rewards %d, then %d, then %d. With discount factor 0.5, what is the value of the first state? (enter a decimal)", r0, r1, r2),
+			fmt.Sprintf("Uma cadeia determinística dá recompensas %d, depois %d, depois %d. Com fator de desconto 0,5, qual é o valor do primeiro estado? (digite um decimal)", r0, r1, r2),
 			mlBridgeDecimal(ans, 4),
-			fmt.Sprintf("Sum the rewards with discount factors one, one half and one quarter to get %s.", mlBridgeDecimal(ans, 4)))
+			fmt.Sprintf("Some as recompensas com fatores de desconto um, um meio e um quarto para obter %s.", mlBridgeDecimal(ans, 4)))
 	default:
 		s := 2 + rand.Intn(9)
 		a := 2 + rand.Intn(8)
 		ans := s * a
 		return mlBridgeProblem(o,
-			fmt.Sprintf("A tabular Markov decision process has %d states and %d actions. How many state-action values does it store? (enter a number)", s, a),
+			fmt.Sprintf("Um processo de decisão de Markov tabular tem %d estados e %d ações. Quantos valores de estado-ação ele armazena? (digite um número)", s, a),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Every state and action pair needs one value, so the table has %d times %d equals %d entries.", s, a, ans))
+			fmt.Sprintf("Cada par estado e ação precisa de um valor, então a tabela tem %d vezes %d igual a %d entradas.", s, a, ans))
 	}
 }
 
@@ -253,26 +253,26 @@ func mlClusterEMProblem(o int) generator.Problem {
 		}
 		ans := float64(p) / float64(p+q)
 		return mlBridgeProblem(o,
-			fmt.Sprintf("Two equally weighted mixture components have densities %d and %d at a point. What is the responsibility of the first component? (enter a decimal)", p, q),
+			fmt.Sprintf("Dois componentes de mistura com pesos iguais têm densidades %d e %d em um ponto. Qual é a responsabilidade do primeiro componente? (digite um decimal)", p, q),
 			mlBridgeDecimal(ans, 4),
-			fmt.Sprintf("The responsibility is the first density divided by the sum, %d divided by %d, which is %s.", p, p+q, mlBridgeDecimal(ans, 4)))
+			fmt.Sprintf("A responsabilidade é a primeira densidade dividida pela soma, %d dividido por %d, que é %s.", p, p+q, mlBridgeDecimal(ans, 4)))
 	case 2:
 		k := 2 + rand.Intn(3)
 		d := 1 + rand.Intn(4)
 		cov := d * (d + 1) / 2
 		ans := k*(d+cov) + (k - 1)
 		return mlBridgeProblem(o,
-			fmt.Sprintf("A Gaussian mixture has %d components in %d dimensions with full covariances. How many free parameters does it have? (enter a number)", k, d),
+			fmt.Sprintf("Uma mistura gaussiana tem %d componentes em %d dimensões com covariâncias completas. Quantos parâmetros livres ela tem? (digite um número)", k, d),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Each component needs %d means, %d covariance entries and a weight. With one weight fixed, the total is %d times %d plus %d, equals %d.", d, cov, k, d+cov, k-1, ans))
+			fmt.Sprintf("Cada componente precisa de %d médias, %d entradas de covariância e um peso. Com um peso fixado, o total é %d vezes %d mais %d, igual a %d.", d, cov, k, d+cov, k-1, ans))
 	default:
 		k := 2 + rand.Intn(4)
 		d := 2 + rand.Intn(4)
 		ans := k * d * (d + 1) / 2
 		return mlBridgeProblem(o,
-			fmt.Sprintf("A Gaussian mixture has %d components in %d dimensions with full covariance matrices. How many covariance entries does it store? (enter a number)", k, d),
+			fmt.Sprintf("Uma mistura gaussiana tem %d componentes em %d dimensões com matrizes de covariância completas. Quantas entradas de covariância ela armazena? (digite um número)", k, d),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Each full covariance has d times d plus one divided by two entries, so the total is %d times %d times %d divided by two, which is %d.", k, d, d+1, ans))
+			fmt.Sprintf("Cada covariância completa tem d vezes d mais um dividido por dois entradas, então o total é %d vezes %d vezes %d dividido por dois, que é %d.", k, d, d+1, ans))
 	}
 }
 
@@ -282,25 +282,25 @@ func mlFeatureSelectionProblem(o int) generator.Problem {
 		d := 2 + rand.Intn(11)
 		ans := 1 << d
 		return mlBridgeProblem(o,
-			fmt.Sprintf("How many feature subsets can be formed from %d features? (enter a number)", d),
+			fmt.Sprintf("Quantos subconjuntos de características podem ser formados a partir de %d características? (digite um número)", d),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Each feature is either included or excluded, so there are 2 to the power %d equals %d subsets.", d, ans))
+			fmt.Sprintf("Cada característica é incluída ou excluída, então há 2 elevado a %d igual a %d subconjuntos.", d, ans))
 	case 2:
 		d := 3 + rand.Intn(13)
 		ans := d * (d - 1) / 2
 		return mlBridgeProblem(o,
-			fmt.Sprintf("How many distinct pairs of features are there among %d features? (enter a number)", d),
+			fmt.Sprintf("Quantos pares distintos de características existem entre %d características? (digite um número)", d),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Choose two of %d without regard to order: %d times %d divided by two equals %d.", d, d, d-1, ans))
+			fmt.Sprintf("Escolha duas de %d sem considerar a ordem: %d vezes %d dividido por dois igual a %d.", d, d, d-1, ans))
 	default:
 		rs := []string{"0", "0.5", "0.75", "0.8", "0.9", "0.95"}
 		r := rs[rand.Intn(len(rs))]
 		rf, _ := strconv.ParseFloat(r, 64)
 		ans := 1 / (1 - rf)
 		return mlBridgeProblem(o,
-			fmt.Sprintf("A feature has squared multiple correlation %s with the other features. What is its variance inflation factor? (enter a decimal)", r),
+			fmt.Sprintf("Uma característica tem correlação múltipla ao quadrado %s com as outras características. Qual é o seu fator de inflação de variância? (digite um decimal)", r),
 			mlBridgeDecimal(ans, 4),
-			fmt.Sprintf("The variance inflation factor is one divided by one minus %s, which is %s.", r, mlBridgeDecimal(ans, 4)))
+			fmt.Sprintf("O fator de inflação de variância é um dividido por um menos %s, que é %s.", r, mlBridgeDecimal(ans, 4)))
 	}
 }
 
@@ -309,24 +309,24 @@ func mlMulticlassProblem(o int) generator.Problem {
 	case 1:
 		k := 3 + rand.Intn(8)
 		return mlBridgeProblem(o,
-			fmt.Sprintf("A one-versus-rest strategy handles %d classes. How many binary classifiers does it train? (enter a number)", k),
+			fmt.Sprintf("Uma estratégia um-contra-todos lida com %d classes. Quantos classificadores binários ela treina? (digite um número)", k),
 			strconv.Itoa(k),
-			fmt.Sprintf("One classifier separates each class from the rest, so %d classes need %d classifiers.", k, k))
+			fmt.Sprintf("Um classificador separa cada classe do restante, então %d classes precisam de %d classificadores.", k, k))
 	case 2:
 		k := 3 + rand.Intn(8)
 		ans := k * (k - 1) / 2
 		return mlBridgeProblem(o,
-			fmt.Sprintf("A one-versus-one strategy handles %d classes. How many binary classifiers does it train? (enter a number)", k),
+			fmt.Sprintf("Uma estratégia um-contra-um lida com %d classes. Quantos classificadores binários ela treina? (digite um número)", k),
 			strconv.Itoa(ans),
-			fmt.Sprintf("There is one classifier per unordered pair of classes, so the count is %d times %d divided by two equals %d.", k, k-1, ans))
+			fmt.Sprintf("Há um classificador por par não ordenado de classes, então a contagem é %d vezes %d dividido por dois igual a %d.", k, k-1, ans))
 	default:
 		n := 4 + rand.Intn(20)
 		k := 3 + rand.Intn(8)
 		ans := n * k
 		return mlBridgeProblem(o,
-			fmt.Sprintf("A softmax model scores %d examples over %d classes. How many scores does it produce? (enter a number)", n, k),
+			fmt.Sprintf("Um modelo softmax pontua %d exemplos em %d classes. Quantas pontuações ele produz? (digite um número)", n, k),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Each example receives one score per class, so the total is %d times %d equals %d.", n, k, ans))
+			fmt.Sprintf("Cada exemplo recebe uma pontuação por classe, então o total é %d vezes %d igual a %d.", n, k, ans))
 	}
 }
 
@@ -338,25 +338,25 @@ func mlNLPEmbeddingProblem(o int) generator.Problem {
 		d := dims[rand.Intn(len(dims))]
 		ans := v * d
 		return mlBridgeProblem(o,
-			fmt.Sprintf("An embedding table covers %d tokens with vectors of dimension %d. How many numbers does it store? (enter a number)", v, d),
+			fmt.Sprintf("Uma tabela de embeddings cobre %d tokens com vetores de dimensão %d. Quantos números ela armazena? (digite um número)", v, d),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Every token has one vector, so the table has %d times %d equals %d entries.", v, d, ans))
+			fmt.Sprintf("Cada token tem um vetor, então a tabela tem %d vezes %d igual a %d entradas.", v, d, ans))
 	case 2:
 		w := 1 + rand.Intn(5)
 		n := 10 + rand.Intn(41)
 		ans := 2 * w * n
 		return mlBridgeProblem(o,
-			fmt.Sprintf("A skip-gram model uses window size %d over %d tokens. About how many centre-context pairs does it form, ignoring edge effects? (enter a number)", w, n),
+			fmt.Sprintf("Um modelo skip-gram usa tamanho de janela %d sobre %d tokens. Aproximadamente quantos pares centro-contexto ele forma, ignorando efeitos de borda? (digite um número)", w, n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Each token pairs with up to %d tokens on each side, so the count is 2 times %d times %d equals %d.", w, w, n, ans))
+			fmt.Sprintf("Cada token forma par com até %d tokens de cada lado, então a contagem é 2 vezes %d vezes %d igual a %d.", w, w, n, ans))
 	default:
 		d1 := 50 + 50*rand.Intn(5)
 		d2 := 50 + 50*rand.Intn(5)
 		ans := d1 + d2
 		return mlBridgeProblem(o,
-			fmt.Sprintf("Two embedding spaces have dimensions %d and %d. After concatenating them, what is the vector dimension? (enter a number)", d1, d2),
+			fmt.Sprintf("Dois espaços de embedding têm dimensões %d e %d. Após concatená-los, qual é a dimensão do vetor? (digite um número)", d1, d2),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Concatenation places the vectors side by side, so the dimensions add: %d plus %d equals %d.", d1, d2, ans))
+			fmt.Sprintf("A concatenação coloca os vetores lado a lado, então as dimensões se somam: %d mais %d igual a %d.", d1, d2, ans))
 	}
 }
 
@@ -367,9 +367,9 @@ func mlEarlyStoppingProblem(o int) generator.Problem {
 		p := 2 + rand.Intn(9)
 		ans := b + p
 		return mlBridgeProblem(o,
-			fmt.Sprintf("The best validation epoch is %d and patience is %d. At which epoch does early stopping trigger? (enter a number)", b, p),
+			fmt.Sprintf("A melhor época de validação é %d e a paciência é %d. Em qual época o early stopping é acionado? (digite um número)", b, p),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Training continues for %d epochs without improvement after epoch %d, so it stops at epoch %d.", p, b, ans))
+			fmt.Sprintf("O treinamento continua por %d épocas sem melhora após a época %d, então ele para na época %d.", p, b, ans))
 	case 2:
 		total := 40 + rand.Intn(61)
 		b := 5 + rand.Intn(26)
@@ -379,14 +379,14 @@ func mlEarlyStoppingProblem(o int) generator.Problem {
 		}
 		ans := total - b - p
 		return mlBridgeProblem(o,
-			fmt.Sprintf("Training is budgeted for %d epochs, the best epoch is %d and patience is %d. How many budgeted epochs are saved? (enter a number)", total, b, p),
+			fmt.Sprintf("O treinamento tem orçamento para %d épocas, a melhor época é %d e a paciência é %d. Quantas épocas orçadas são economizadas? (digite um número)", total, b, p),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Stopping happens at epoch %d, so %d minus %d equals %d epochs of the budget are not run.", b+p, total, b+p, ans))
+			fmt.Sprintf("A parada ocorre na época %d, então %d menos %d igual a %d épocas do orçamento não são executadas.", b+p, total, b+p, ans))
 	default:
 		b := 5 + rand.Intn(31)
 		return mlBridgeProblem(o,
-			fmt.Sprintf("Early stopping selects the epoch with the best validation metric. If that epoch is %d, which checkpoint is restored? (enter the epoch number)", b),
+			fmt.Sprintf("O early stopping seleciona a época com a melhor métrica de validação. Se essa época é %d, qual checkpoint é restaurado? (digite o número da época)", b),
 			strconv.Itoa(b),
-			fmt.Sprintf("The checkpoint from epoch %d is restored because it had the best validation performance.", b))
+			fmt.Sprintf("O checkpoint da época %d é restaurado porque teve o melhor desempenho de validação.", b))
 	}
 }

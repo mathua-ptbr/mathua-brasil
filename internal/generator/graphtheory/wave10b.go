@@ -84,11 +84,11 @@ func (g *w10gFeedbackArcGen) Generate(ctx generator.GeneratorContext) generator.
 	facts["proposed"] = w10gArcString(proposed)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("A directed graph is a disjoint union of %d directed cycles with arcs %s. What is the minimum number of arcs to remove to make it acyclic?", k, w10gArcString(edges)), strconv.Itoa(k), fmt.Sprintf("Each directed cycle needs at least one removed arc, and one per cycle suffices. The minimum is %d.", k), facts)
+		return w10gP(o, fmt.Sprintf("Um grafo direcionado é uma união disjunta de %d ciclos direcionados com arcos %s. Qual é o número mínimo de arcos a remover para torná-lo acíclico?", k, w10gArcString(edges)), strconv.Itoa(k), fmt.Sprintf("Cada ciclo direcionado precisa de pelo menos um arco removido, e um por ciclo é suficiente. O mínimo é %d.", k), facts)
 	case 2:
-		return w10gP(o, fmt.Sprintf("A directed graph is a disjoint union of %d directed cycles with arcs %s. A proposed feedback arc set is %s. How many directed cycles remain?", k, w10gArcString(edges), w10gArcDisplay(proposed)), strconv.Itoa(remainingCycles), fmt.Sprintf("Check each directed cycle for a removed arc. The number left intact is %d.", remainingCycles), facts)
+		return w10gP(o, fmt.Sprintf("Um grafo direcionado é uma união disjunta de %d ciclos direcionados com arcos %s. Um conjunto de retroalimentação de arcos proposto é %s. Quantos ciclos direcionados permanecem?", k, w10gArcString(edges), w10gArcDisplay(proposed)), strconv.Itoa(remainingCycles), fmt.Sprintf("Verifique cada ciclo direcionado em busca de um arco removido. O número que permanece intacto é %d.", remainingCycles), facts)
 	default:
-		return w10gP(o, fmt.Sprintf("A directed graph is a disjoint union of %d directed cycles with %d arcs. After removing one arc from each cycle, how many arcs remain?", k, totalEdges), strconv.Itoa(totalEdges-k), fmt.Sprintf("Remove one arc per cycle: %d - %d = %d.", totalEdges, k, totalEdges-k), facts)
+		return w10gP(o, fmt.Sprintf("Um grafo direcionado é uma união disjunta de %d ciclos direcionados com %d arcos. Após remover um arco de cada ciclo, quantos arcos permanecem?", k, totalEdges), strconv.Itoa(totalEdges-k), fmt.Sprintf("Remova um arco por ciclo: %d - %d = %d.", totalEdges, k, totalEdges-k), facts)
 	}
 }
 
@@ -106,11 +106,11 @@ func (g *w10gArboricityGen) Generate(ctx generator.GeneratorContext) generator.P
 	w10gI(facts, "c", bound)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("A graph has %d vertices and %d edges. What is the arboricity lower bound ceil(m/(n-1))?", n, m), strconv.Itoa(bound), fmt.Sprintf("Divide edges by vertices minus one and round up: %d/%d rounds up to %d.", m, n-1, bound), facts)
+		return w10gP(o, fmt.Sprintf("Um grafo tem %d vértices e %d arestas. Qual é o limite inferior de arboricidade ceil(m/(n-1))?", n, m), strconv.Itoa(bound), fmt.Sprintf("Divida as arestas pelos vértices menos um e arredonde para cima: %d/%d arredonda para %d.", m, n-1, bound), facts)
 	case 2:
-		return w10gP(o, fmt.Sprintf("What is the arboricity of the complete graph K_%d?", n), strconv.Itoa(complete), fmt.Sprintf("The arboricity of K_n is ceil(n/2): ceil(%d/2) = %d.", n, complete), facts)
+		return w10gP(o, fmt.Sprintf("Qual é a arboricidade do grafo completo K_%d?", n), strconv.Itoa(complete), fmt.Sprintf("A arboricidade de K_n é ceil(n/2): ceil(%d/2) = %d.", n, complete), facts)
 	default:
-		return w10gP(o, fmt.Sprintf("A forest on %d vertices has how many edges at most?", n), strconv.Itoa(n-1), fmt.Sprintf("A forest with n vertices has at most n-1 edges: %d - 1 = %d.", n, n-1), facts)
+		return w10gP(o, fmt.Sprintf("Uma floresta com %d vértices tem quantas arestas no máximo?", n), strconv.Itoa(n-1), fmt.Sprintf("Uma floresta com n vértices tem no máximo n-1 arestas: %d - 1 = %d.", n, n-1), facts)
 	}
 }
 
@@ -134,13 +134,13 @@ func (g *w10gThicknessGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	w10gI(facts, "c", bound)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("A graph has %d vertices and %d edges. What is the planar thickness lower bound ceil(m/(3n-6))?", n, m), strconv.Itoa(bound), fmt.Sprintf("Use 3n-6 = %d and round the quotient up to %d.", 3*n-6, bound), facts)
+		return w10gP(o, fmt.Sprintf("Um grafo tem %d vértices e %d arestas. Qual é o limite inferior de espessura planar ceil(m/(3n-6))?", n, m), strconv.Itoa(bound), fmt.Sprintf("Use 3n-6 = %d e arredonde o quociente para cima: %d.", 3*n-6, bound), facts)
 	case 2:
 		claimed := complete + rand.Intn(4)
 		facts["claimed"] = strconv.Itoa(claimed)
-		return w10gP(o, fmt.Sprintf("A claimed decomposition of K_%d uses %d planar layers. What is its thickness?", n, claimed), strconv.Itoa(complete), fmt.Sprintf("For this complete graph the thickness is %d, so the claimed decomposition is not minimal.", complete), facts)
+		return w10gP(o, fmt.Sprintf("Uma decomposição alegada de K_%d usa %d camadas planares. Qual é sua espessura?", n, claimed), strconv.Itoa(complete), fmt.Sprintf("Para este grafo completo a espessura é %d, então a decomposição alegada não é mínima.", complete), facts)
 	default:
-		return w10gP(o, fmt.Sprintf("What is the maximum number of edges in a planar graph with %d vertices?", n), strconv.Itoa(3*n-6), fmt.Sprintf("Use 3n-6 = 3(%d) - 6 = %d.", n, 3*n-6), facts)
+		return w10gP(o, fmt.Sprintf("Qual é o número máximo de arestas em um grafo planar com %d vértices?", n), strconv.Itoa(3*n-6), fmt.Sprintf("Use 3n-6 = 3(%d) - 6 = %d.", n, 3*n-6), facts)
 	}
 }
 
@@ -157,11 +157,11 @@ func (g *w10gCrossingGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	w10gI(facts, "c", claimed)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("A drawing of K_%d is claimed to have %d crossings. What is its crossing number?", n, claimed), strconv.Itoa(cr), fmt.Sprintf("The crossing number of K_%d is %d.", n, cr), facts)
+		return w10gP(o, fmt.Sprintf("Um desenho de K_%d é alegado ter %d cruzamentos. Qual é seu número de cruzamentos?", n, claimed), strconv.Itoa(cr), fmt.Sprintf("O número de cruzamentos de K_%d é %d.", n, cr), facts)
 	case 2:
-		return w10gP(o, fmt.Sprintf("A drawing of K_{3,3} is claimed to have %d crossings. What is its crossing number?", claimed), "1", "K_{3,3} has crossing number 1, so the claimed drawing is not minimal.", facts)
+		return w10gP(o, fmt.Sprintf("Um desenho de K_{3,3} é alegado ter %d cruzamentos. Qual é seu número de cruzamentos?", claimed), "1", "K_{3,3} tem número de cruzamentos 1, então o desenho alegado não é mínimo.", facts)
 	default:
-		return w10gP(o, fmt.Sprintf("A claimed drawing of K_%d has %d crossings. How many crossings above the minimum is that?", n, claimed), strconv.Itoa(claimed-cr), fmt.Sprintf("Subtract the crossing number %d: %d - %d = %d.", cr, claimed, cr, claimed-cr), facts)
+		return w10gP(o, fmt.Sprintf("Um desenho alegado de K_%d tem %d cruzamentos. Quantos cruzamentos acima do mínimo isso representa?", n, claimed), strconv.Itoa(claimed-cr), fmt.Sprintf("Subtraia o número de cruzamentos %d: %d - %d = %d.", cr, claimed, cr, claimed-cr), facts)
 	}
 }
 
@@ -176,10 +176,10 @@ func (g *w10gCliqueCoverGen) Generate(ctx generator.GeneratorContext) generator.
 	w10gI(facts, "b", m)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("What is the minimum clique cover of K_%d?", n), "1", "The whole complete graph is one clique, so the cover number is 1.", facts)
+		return w10gP(o, fmt.Sprintf("Qual é a cobertura mínima por cliques de K_%d?", n), "1", "O grafo completo inteiro é uma clique, então o número de cobertura é 1.", facts)
 	case 2:
-		return w10gP(o, fmt.Sprintf("What is the minimum clique cover of the empty graph on %d vertices?", n), strconv.Itoa(n), "No two vertices are adjacent, so every vertex needs its own clique.", facts)
+		return w10gP(o, fmt.Sprintf("Qual é a cobertura mínima por cliques do grafo vazio com %d vértices?", n), strconv.Itoa(n), "Nenhum par de vértices é adjacente, então cada vértice precisa de sua própria clique.", facts)
 	default:
-		return w10gP(o, fmt.Sprintf("What is the minimum clique cover of the complete bipartite graph K_{%d,%d}?", m, n), "2", "Each side is an independent set, and the complement is two cliques, so the cover number is 2.", facts)
+		return w10gP(o, fmt.Sprintf("Qual é a cobertura mínima por cliques do grafo bipartido completo K_{%d,%d}?", m, n), "2", "Cada lado é um conjunto independente, e o complemento são duas cliques, então o número de cobertura é 2.", facts)
 	}
 }

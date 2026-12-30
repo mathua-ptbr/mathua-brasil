@@ -56,8 +56,8 @@ func (g *absRelErrorGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	relErr := float64(delta) / float64(tVal)
 	ans := decimal6(relErr)
 
-	q := fmt.Sprintf("A quantity has true value %d and is approximated by %d. What is the relative error |approx − true|/|true|? The absolute value makes the result non-negative. (enter a decimal with a decimal point, rounded to 6 decimal places)", tVal, approx)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. The relative error measures the magnitude of approximation error relative to the true quantity: \\(\\text{RelErr} = \\frac{|\\text{approx} - \\text{true}|}{|\\text{true}|}\\).\n\nSubgoal 2: Substitute parameters. Given true value %d and approximation %d, substitute into the formula: \\(\\text{RelErr} = \\frac{|%d - %d|}{|%d|}\\).\n\nSubgoal 3: Evaluate and simplify. Compute the absolute difference \\(|%d - %d| = %d\\) and divide by %d: \\(\\text{RelErr} = \\frac{%d}{%d} = %s\\).",
+	q := fmt.Sprintf("Uma quantidade tem valor verdadeiro %d e é aproximada por %d. Qual é o erro relativo |aprox − verdadeiro|/|verdadeiro|? O valor absoluto torna o resultado não negativo. (insira um decimal com ponto decimal, arredondado para 6 casas decimais)", tVal, approx)
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o cálculo. O erro relativo mede a magnitude do erro de aproximação em relação à quantidade verdadeira: \\(\\text{RelErr} = \\frac{|\\text{aprox} - \\text{verdadeiro}|}{|\\text{verdadeiro}|}\\).\n\nSubobjetivo 2: Substituir os parâmetros. Dado o valor verdadeiro %d e a aproximação %d, substitua na fórmula: \\(\\text{RelErr} = \\frac{|%d - %d|}{|%d|}\\).\n\nSubobjetivo 3: Calcular e simplificar. Calcule a diferença absoluta \\(|%d - %d| = %d\\) e divida por %d: \\(\\text{RelErr} = \\frac{%d}{%d} = %s\\).",
 		tVal, approx, approx, tVal, tVal,
 		approx, tVal, delta, tVal, delta, tVal, ans)
 
@@ -106,8 +106,8 @@ func (g *cancellationGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	}
 
 	ans := decimal6(float64(x+y) / float64(d))
-	q := fmt.Sprintf("The subtraction x − y loses accuracy when x and y are close: the relative error of the difference is amplified by (|x| + |y|)/|x − y| relative to the inputs. For x = %d and y = %d, what is that amplification factor? (enter a decimal)", x, y)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. Subtraction of nearby quantities suffers from catastrophic cancellation, amplifying input errors by the factor \\(\\kappa = \\frac{|x| + |y|}{|x - y|}\\).\n\nSubgoal 2: Substitute parameters. Substitute \\(x = %d\\) and \\(y = %d\\) into the amplification ratio: \\(\\kappa = \\frac{|%d| + |%d|}{|%d - %d|}\\).\n\nSubgoal 3: Evaluate and simplify. Compute the numerator \\(%d + %d = %d\\) and denominator \\(|%d| = %d\\), then divide: \\(\\kappa = \\frac{%d}{%d} = %s\\).",
+	q := fmt.Sprintf("A subtração x − y perde precisão quando x e y são próximos: o erro relativo da diferença é amplificado por (|x| + |y|)/|x − y| em relação às entradas. Para x = %d e y = %d, qual é esse fator de amplificação? (insira um decimal)", x, y)
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o cálculo. A subtração de quantidades próximas sofre de cancelamento catastrófico, amplificando os erros de entrada pelo fator \\(\\kappa = \\frac{|x| + |y|}{|x - y|}\\).\n\nSubobjetivo 2: Substituir os parâmetros. Substitua \\(x = %d\\) e \\(y = %d\\) na razão de amplificação: \\(\\kappa = \\frac{|%d| + |%d|}{|%d - %d|}\\).\n\nSubobjetivo 3: Calcular e simplificar. Calcule o numerador \\(%d + %d = %d\\) e o denominador \\(|%d| = %d\\), depois divida: \\(\\kappa = \\frac{%d}{%d} = %s\\).",
 		x, y, x, y, x, y,
 		x, y, x+y, x-y, d, x+y, d, ans)
 
@@ -134,8 +134,8 @@ func (g *conditioningGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	n := 2 + rand.Intn(maxN-1)
 	ans := decimal6(float64(n))
 
-	q := fmt.Sprintf("The relative condition number of the function x raised to the power n at a point x is |x·f'(x)|/|f(x)|. For f(x) = x^%d, what is that condition number? (enter a decimal)", n)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. The relative condition number of a differentiable function \\(f(x)\\) measures output sensitivity to input perturbation: \\(\\kappa(x) = \\frac{|x f'(x)|}{|f(x)|}\\).\n\nSubgoal 2: Substitute parameters. For monomial \\(f(x) = x^{%d}\\), compute derivative \\(f'(x) = %d x^{%d}\\) and substitute: \\(\\kappa(x) = \\frac{|x \\cdot %d x^{%d}|}{|x^{%d}|}\\).\n\nSubgoal 3: Evaluate and simplify. Multiply in the numerator to obtain \\(%d |x^{%d}|\\) and divide out \\(|x^{%d}|\\): \\(\\kappa(x) = %d\\).",
+	q := fmt.Sprintf("O número de condição relativo da função x elevado à potência n em um ponto x é |x·f'(x)|/|f(x)|. Para f(x) = x^%d, qual é esse número de condição? (insira um decimal)", n)
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o cálculo. O número de condição relativo de uma função diferenciável \\(f(x)\\) mede a sensibilidade da saída a perturbações na entrada: \\(\\kappa(x) = \\frac{|x f'(x)|}{|f(x)|}\\).\n\nSubobjetivo 2: Substituir os parâmetros. Para o monômio \\(f(x) = x^{%d}\\), calcule a derivada \\(f'(x) = %d x^{%d}\\) e substitua: \\(\\kappa(x) = \\frac{|x \\cdot %d x^{%d}|}{|x^{%d}|}\\).\n\nSubobjetivo 3: Calcular e simplificar. Multiplique no numerador para obter \\(%d |x^{%d}|\\) e divida por \\(|x^{%d}|\\): \\(\\kappa(x) = %d\\).",
 		n, n, n-1, n, n-1, n,
 		n, n, n, n)
 
@@ -197,8 +197,8 @@ func (g *bisectionGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		ans = strconv.Itoa(steps)
 	}
 
-	q := fmt.Sprintf("Bisection halves the interval at each step. Starting from an interval of width %s, how many steps are needed to make the width at most %s? (enter a whole number)", wStr, tolStr)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. The bisection method halves the search interval at each iteration, giving width \\(W_k = \\frac{W_0}{2^k}\\) after k steps. Requiring \\(W_k \\le \\epsilon\\) implies \\(2^k \\ge \\frac{W_0}{\\epsilon}\\), so \\(k = \\lceil \\log_2(W_0 / \\epsilon) \\rceil\\).\n\nSubgoal 2: Substitute parameters. Substitute initial width \\(W_0 = %s\\) and tolerance \\(\\epsilon = %s\\): \\(\\frac{W_0}{\\epsilon} = \\frac{%s}{%s} = %s\\).\n\nSubgoal 3: Evaluate and simplify. Take the base-two logarithm \\(\\log_2(%s) = %d\\), which establishes that exactly %d steps are required.",
+	q := fmt.Sprintf("A bissecção divide o intervalo pela metade a cada passo. Partindo de um intervalo de largura %s, quantos passos são necessários para que a largura seja no máximo %s? (insira um número inteiro)", wStr, tolStr)
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o cálculo. O método da bissecção divide o intervalo de busca pela metade a cada iteração, resultando na largura \\(W_k = \\frac{W_0}{2^k}\\) após k passos. Exigir \\(W_k \\le \\epsilon\\) implica \\(2^k \\ge \\frac{W_0}{\\epsilon}\\), logo \\(k = \\lceil \\log_2(W_0 / \\epsilon) \\rceil\\).\n\nSubobjetivo 2: Substituir os parâmetros. Substitua a largura inicial \\(W_0 = %s\\) e a tolerância \\(\\epsilon = %s\\): \\(\\frac{W_0}{\\epsilon} = \\frac{%s}{%s} = %s\\).\n\nSubobjetivo 3: Calcular e simplificar. Calcule o logaritmo na base dois \\(\\log_2(%s) = %d\\), o que estabelece que exatamente %d passos são necessários.",
 		wStr, tolStr, wStr, tolStr, strconv.FormatFloat(w/tol, 'f', -1, 64),
 		strconv.FormatFloat(w/tol, 'f', -1, 64), steps, steps)
 
@@ -245,9 +245,9 @@ func (g *fixedPointGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	}
 	ans := decimal6(x)
 
-	q := fmt.Sprintf("Fixed-point iteration applies x_{k+1} = a + b·x_k with a = %d, b = %d/%d, starting from x_0 = %d. What is x_%d after %d steps? (enter a decimal)",
+	q := fmt.Sprintf("A iteração de ponto fixo aplica x_{k+1} = a + b·x_k com a = %d, b = %d/%d, partindo de x_0 = %d. Qual é x_%d após %d passos? (insira um decimal)",
 		a, bn, bd, x0, n, n)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. Fixed-point iteration generates sequential estimates through the map \\(x_{k+1} = g(x_k)\\), where \\(g(x) = a + b x\\).\n\nSubgoal 2: Substitute parameters. Given affine map \\(g(x) = %d + \\frac{%d}{%d} x\\) and initial estimate \\(x_0 = %d\\), evaluate iterates iteratively.\n\nSubgoal 3: Evaluate and simplify. %s, concluding with \\(x_%d = %s\\).",
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o cálculo. A iteração de ponto fixo gera estimativas sequenciais por meio do mapa \\(x_{k+1} = g(x_k)\\), onde \\(g(x) = a + b x\\).\n\nSubobjetivo 2: Substituir os parâmetros. Dado o mapa afim \\(g(x) = %d + \\frac{%d}{%d} x\\) e a estimativa inicial \\(x_0 = %d\\), calcule as iteradas sucessivamente.\n\nSubobjetivo 3: Calcular e simplificar. %s, concluindo com \\(x_%d = %s\\).",
 		a, bn, bd, x0, strings.Join(steps, ", "), n, ans)
 
 	return generator.Problem{
@@ -293,8 +293,8 @@ func (g *newtonGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		ans = decimal6(x1)
 	}
 
-	q := fmt.Sprintf("One Newton step for f(x) = x² − c is x_1 = (x_0 + c/x_0)/2. For c = %s and x_0 = %s, what is x_1? (enter a decimal)", cStr, x0Str)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. Newton's method for \\(f(x) = x^2 - c\\) simplifies to the Babylonian averaging recurrence \\(x_1 = \\frac{1}{2} \\left(x_0 + \\frac{c}{x_0}\\right)\\).\n\nSubgoal 2: Substitute parameters. Substitute parameter \\(c = %s\\) and initial guess \\(x_0 = %s\\): \\(x_1 = \\frac{1}{2} \\left(%s + \\frac{%s}{%s}\\right)\\).\n\nSubgoal 3: Evaluate and simplify. Compute quotient \\(\\frac{%s}{%s} = %s\\), add %s and divide by 2: \\(x_1 = %s\\).",
+	q := fmt.Sprintf("Um passo de Newton para f(x) = x² − c é x_1 = (x_0 + c/x_0)/2. Para c = %s e x_0 = %s, qual é x_1? (insira um decimal)", cStr, x0Str)
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o cálculo. O método de Newton para \\(f(x) = x^2 - c\\) simplifica-se para a recorrência babilônica de média \\(x_1 = \\frac{1}{2} \\left(x_0 + \\frac{c}{x_0}\\right)\\).\n\nSubobjetivo 2: Substituir os parâmetros. Substitua o parâmetro \\(c = %s\\) e o palpite inicial \\(x_0 = %s\\): \\(x_1 = \\frac{1}{2} \\left(%s + \\frac{%s}{%s}\\right)\\).\n\nSubobjetivo 3: Calcular e simplificar. Calcule o quociente \\(\\frac{%s}{%s} = %s\\), some %s e divida por 2: \\(x_1 = %s\\).",
 		cStr, x0Str, x0Str, cStr, x0Str,
 		cStr, x0Str, decimal6(float64(c)/float64(x0)), x0Str, ans)
 
@@ -335,9 +335,9 @@ func (g *secantGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		ans = decimal6(x2)
 	}
 
-	q := fmt.Sprintf("One step of the secant method for f(x) = x² − c uses x_2 = x_1 − f(x_1)(x_1 − x_0)/(f(x_1) − f(x_0)). For c = %s, x_0 = %s and x_1 = %s, what is x_2? (enter a decimal)",
+	q := fmt.Sprintf("Um passo do método da secante para f(x) = x² − c usa x_2 = x_1 − f(x_1)(x_1 − x_0)/(f(x_1) − f(x_0)). Para c = %s, x_0 = %s e x_1 = %s, qual é x_2? (insira um decimal)",
 		decimal6(c), decimal6(x0), decimal6(x1))
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. The secant method replaces the analytical derivative with the difference quotient across the two previous points: \\(x_2 = x_1 - f(x_1) \\frac{x_1 - x_0}{f(x_1) - f(x_0)}\\).\n\nSubgoal 2: Substitute parameters. For \\(f(x) = x^2 - %s\\), evaluate \\(f(x_0) = f(%s) = %s\\) and \\(f(x_1) = f(%s) = %s\\). Substitute into the secant recurrence: \\(x_2 = %s - (%s) \\frac{%s - %s}{(%s) - (%s)}\\).\n\nSubgoal 3: Evaluate and simplify. Evaluate the finite difference quotient and subtract to obtain \\(x_2 = %s\\).",
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o cálculo. O método da secante substitui a derivada analítica pelo quociente de diferenças entre os dois pontos anteriores: \\(x_2 = x_1 - f(x_1) \\frac{x_1 - x_0}{f(x_1) - f(x_0)}\\).\n\nSubobjetivo 2: Substituir os parâmetros. Para \\(f(x) = x^2 - %s\\), calcule \\(f(x_0) = f(%s) = %s\\) e \\(f(x_1) = f(%s) = %s\\). Substitua na recorrência da secante: \\(x_2 = %s - (%s) \\frac{%s - %s}{(%s) - (%s)}\\).\n\nSubobjetivo 3: Calcular e simplificar. Calcule o quociente de diferenças finitas e subtraia para obter \\(x_2 = %s\\).",
 		decimal6(c), decimal6(x0), decimal6(f(x0)), decimal6(x1), decimal6(f(x1)),
 		decimal6(x1), decimal6(f(x1)), decimal6(x1), decimal6(x0), decimal6(f(x1)), decimal6(f(x0)),
 		ans)
@@ -381,9 +381,9 @@ func (g *orderGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 
 	ans := decimal6(float64(c-b) / float64(b-a))
 
-	q := fmt.Sprintf("The errors of an iterative method satisfy \\(e_{k+2} \\approx e_{k+1}^{p}/e_k^{p-1}\\). From three successive errors of \\(10^{-%d}\\), \\(10^{-%d}\\) and \\(10^{-%d}\\), estimate the order \\(p = \\frac{\\log(e_{k+2}/e_{k+1})}{\\log(e_{k+1}/e_k)}\\). (enter a decimal with a decimal point)",
+	q := fmt.Sprintf("Os erros de um método iterativo satisfazem \\(e_{k+2} \\approx e_{k+1}^{p}/e_k^{p-1}\\). A partir de três erros sucessivos de \\(10^{-%d}\\), \\(10^{-%d}\\) e \\(10^{-%d}\\), estime a ordem \\(p = \\frac{\\log(e_{k+2}/e_{k+1})}{\\log(e_{k+1}/e_k)}\\). (insira um decimal com ponto decimal)",
 		a, b, c)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. The order of convergence p satisfies \\(p = \\frac{\\log(e_{k+2}/e_{k+1})}{\\log(e_{k+1}/e_k)}\\). For error powers \\(e_i = 10^{-a_i}\\), this logarithmic ratio reduces directly to the exponent difference ratio: \\(p = \\frac{c - b}{b - a}\\).\n\nSubgoal 2: Substitute parameters. Substitute exponents \\(a = %d\\), \\(b = %d\\) and \\(c = %d\\): \\(p = \\frac{%d - %d}{%d - %d}\\).\n\nSubgoal 3: Evaluate and simplify. Compute numerator \\(%d - %d = %d\\) and denominator \\(%d - %d = %d\\), then divide: \\(p = \\frac{%d}{%d} = %s\\).",
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o cálculo. A ordem de convergência p satisfaz \\(p = \\frac{\\log(e_{k+2}/e_{k+1})}{\\log(e_{k+1}/e_k)}\\). Para potências de erro \\(e_i = 10^{-a_i}\\), essa razão logarítmica reduz-se diretamente à razão das diferenças dos expoentes: \\(p = \\frac{c - b}{b - a}\\).\n\nSubobjetivo 2: Substituir os parâmetros. Substitua os expoentes \\(a = %d\\), \\(b = %d\\) e \\(c = %d\\): \\(p = \\frac{%d - %d}{%d - %d}\\).\n\nSubobjetivo 3: Calcular e simplificar. Calcule o numerador \\(%d - %d = %d\\) e o denominador \\(%d - %d = %d\\), depois divida: \\(p = \\frac{%d}{%d} = %s\\).",
 		a, b, c, c, b, b, a,
 		c, b, c-b, b, a, b-a, c-b, b-a, ans)
 
@@ -460,9 +460,9 @@ func (g *hornerGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		parts[i] = strconv.Itoa(a)
 	}
 
-	q := fmt.Sprintf("Horner's method evaluates a polynomial by nested multiplication. For the polynomial with coefficients (constant first) %s evaluated at x = %d, what is the value p(x)? (enter a decimal)",
+	q := fmt.Sprintf("O método de Horner avalia um polinômio por multiplicação encaixada. Para o polinômio com coeficientes (constante primeiro) %s avaliado em x = %d, qual é o valor p(x)? (insira um decimal)",
 		strings.Join(parts, ", "), x)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. Horner's nested evaluation computes \\(p(x) = a_n x^n + \\dots + a_1 x + a_0\\) through intermediate values: \\(b_n = a_n\\) and \\(b_k = b_{k+1} x + a_k\\) for \\(k = n-1, \\dots, 0\\), where \\(p(x) = b_0\\).\n\nSubgoal 2: Substitute parameters. For coefficients \\((%s)\\) and evaluation point \\(x = %d\\), compute nested operations sequentially.\n\nSubgoal 3: Evaluate and simplify. %s, which yields final polynomial value \\(p(%d) = %s\\).",
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o cálculo. A avaliação encaixada de Horner calcula \\(p(x) = a_n x^n + \\dots + a_1 x + a_0\\) por meio de valores intermediários: \\(b_n = a_n\\) e \\(b_k = b_{k+1} x + a_k\\) para \\(k = n-1, \\dots, 0\\), onde \\(p(x) = b_0\\).\n\nSubobjetivo 2: Substituir os parâmetros. Para os coeficientes \\((%s)\\) e o ponto de avaliação \\(x = %d\\), calcule as operações encaixadas sequencialmente.\n\nSubobjetivo 3: Calcular e simplificar. %s, o que resulta no valor final do polinômio \\(p(%d) = %s\\).",
 		strings.Join(parts, ", "), x, strings.Join(stepDesc, ", "), x, ans)
 
 	return generator.Problem{
@@ -511,9 +511,9 @@ func (g *lagrangeGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	l1 := -qVal * (qVal - 2)
 	l2 := qVal * (qVal - 1) / 2
 
-	q := fmt.Sprintf("The Lagrange interpolant through the three points (0, %d), (1, %d) and (2, %d) is the quadratic through them. What is the interpolated value at x = %d? (enter a decimal)",
+	q := fmt.Sprintf("O interpolador de Lagrange pelos três pontos (0, %d), (1, %d) e (2, %d) é a quadrática que passa por eles. Qual é o valor interpolado em x = %d? (insira um decimal)",
 		y0, y1, y2, qVal)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. The quadratic Lagrange interpolant through nodes 0, 1 and 2 is \\(P(x) = y_0 L_0(x) + y_1 L_1(x) + y_2 L_2(x)\\), with cardinal basis polynomials \\(L_0(x) = \\frac{(x-1)(x-2)}{2}\\), \\(L_1(x) = -x(x-2)\\) and \\(L_2(x) = \\frac{x(x-1)}{2}\\).\n\nSubgoal 2: Substitute parameters. At query point \\(x = %d\\), evaluate basis weights: \\(L_0(%d) = %d\\), \\(L_1(%d) = %d\\) and \\(L_2(%d) = %d\\).\n\nSubgoal 3: Evaluate and simplify. Multiply each basis weight by its nodal value: \\(P(%d) = (%d)(%d) + (%d)(%d) + (%d)(%d) = %s\\).",
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o cálculo. O interpolador quadrático de Lagrange pelos nós 0, 1 e 2 é \\(P(x) = y_0 L_0(x) + y_1 L_1(x) + y_2 L_2(x)\\), com polinômios de base cardinais \\(L_0(x) = \\frac{(x-1)(x-2)}{2}\\), \\(L_1(x) = -x(x-2)\\) e \\(L_2(x) = \\frac{x(x-1)}{2}\\).\n\nSubobjetivo 2: Substituir os parâmetros. No ponto de consulta \\(x = %d\\), calcule os pesos da base: \\(L_0(%d) = %d\\), \\(L_1(%d) = %d\\) e \\(L_2(%d) = %d\\).\n\nSubobjetivo 3: Calcular e simplificar. Multiplique cada peso da base pelo seu valor nodal: \\(P(%d) = (%d)(%d) + (%d)(%d) + (%d)(%d) = %s\\).",
 		qVal, qVal, l0, qVal, l1, qVal, l2,
 		qVal, y0, l0, y1, l1, y2, l2, ans)
 
@@ -561,9 +561,9 @@ func (g *dividedDiffGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	}
 	ans := decimal6(float64(m))
 
-	q := fmt.Sprintf("The first divided difference of the points (%d, %d) and (%d, %d) is (y_1 − y_0)/(x_1 − x_0). What is it? (enter a decimal)",
+	q := fmt.Sprintf("A primeira diferença dividida dos pontos (%d, %d) e (%d, %d) é (y_1 − y_0)/(x_1 − x_0). Qual é? (insira um decimal)",
 		x0, y0, x1, y1)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. The first divided difference between two distinct points \\((x_0, y_0)\\) and \\((x_1, y_1)\\) measures the average rate of change: \\(f[x_0, x_1] = \\frac{y_1 - y_0}{x_1 - x_0}\\).\n\nSubgoal 2: Substitute parameters. Substitute coordinates \\((%d, %d)\\) and \\((%d, %d)\\): \\(f[x_0, x_1] = \\frac{%d - (%d)}{%d - %d}\\).\n\nSubgoal 3: Evaluate and simplify. Compute numerator \\(%d - (%d) = %d\\) and denominator \\(%d - %d = %d\\), then divide: \\(f[x_0, x_1] = \\frac{%d}{%d} = %s\\).",
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o cálculo. A primeira diferença dividida entre dois pontos distintos \\((x_0, y_0)\\) e \\((x_1, y_1)\\) mede a taxa média de variação: \\(f[x_0, x_1] = \\frac{y_1 - y_0}{x_1 - x_0}\\).\n\nSubobjetivo 2: Substituir os parâmetros. Substitua as coordenadas \\((%d, %d)\\) e \\((%d, %d)\\): \\(f[x_0, x_1] = \\frac{%d - (%d)}{%d - %d}\\).\n\nSubobjetivo 3: Calcular e simplificar. Calcule o numerador \\(%d - (%d) = %d\\) e o denominador \\(%d - %d = %d\\), depois divida: \\(f[x_0, x_1] = \\frac{%d}{%d} = %s\\).",
 		x0, y0, x1, y1, y1, y0, x1, x0,
 		y1, y0, y1-y0, x1, x0, dx, y1-y0, dx, ans)
 

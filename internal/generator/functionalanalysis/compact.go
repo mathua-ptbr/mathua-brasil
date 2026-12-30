@@ -15,22 +15,22 @@ func genCompactOperators(kp int) generator.Problem {
 		a := limit(1, 20)
 		k := limit(1, 20)
 		ans := fmt2(float64(a) / float64(k+1))
-		q := fmt.Sprintf("A compact diagonal operator on $\\ell^2$ has singular values $a/n$ with $a=%d$. Compute the error of its best rank-$k$ approximation at $k=%d$, rounded to two decimal places.", a, k)
-		ex := fmt.Sprintf("The singular values decrease to 0, so the best rank-%d approximation error is the next singular value $a/(k+1)=%d/%d$, which rounds to %s.", k, a, k+1, ans)
+		q := fmt.Sprintf("Um operador diagonal compacto em $\\ell^2$ tem valores singulares $a/n$ com $a=%d$. Calcule o erro de sua melhor aproximação de posto $k$ em $k=%d$, arredondado para duas casas decimais.", a, k)
+		ex := fmt.Sprintf("Os valores singulares decrescem para 0, então o erro da melhor aproximação de posto %d é o próximo valor singular $a/(k+1)=%d/%d$, que arredonda para %s.", k, a, k+1, ans)
 		return mkProblem("compact_diag_approx_error", kp, q, ans, ex, map[string]int{"a": a, "k": k})
 	case 2:
 		a := limit(1, 20)
 		n := limit(2, 20)
 		ans := fmt2(float64(a) / float64(n*n))
-		q := fmt.Sprintf("For the compact diagonal operator with singular values $a/n^2$ and $a=%d$, compute the singular value at index $n=%d$ rounded to two decimal places.", a, n)
-		ex := fmt.Sprintf("The $n$-th singular value is $a/n^2=%d/%d^2=%d/%d$, which rounds to %s.", a, n, a, n*n, ans)
+		q := fmt.Sprintf("Para o operador diagonal compacto com valores singulares $a/n^2$ e $a=%d$, calcule o valor singular no índice $n=%d$ arredondado para duas casas decimais.", a, n)
+		ex := fmt.Sprintf("O $n$-ésimo valor singular é $a/n^2=%d/%d^2=%d/%d$, que arredonda para %s.", a, n, a, n*n, ans)
 		return mkProblem("compact_singular_value", kp, q, ans, ex, map[string]int{"a": a, "n": n})
 	default:
 		a := limit(1, 15)
 		d := limit(3, 35)
 		ans := d - 1
-		q := fmt.Sprintf("A compact diagonal operator has singular values $a/n$ with $a=%d$. Compute the number of singular values strictly greater than the threshold $a/d$ with $d=%d$.", a, d)
-		ex := fmt.Sprintf("The inequality $a/n>a/%d$ is equivalent to $n<%d$. The positive integer indices are $n=1$ through %d, giving %d singular values.", d, d, d-1, ans)
+		q := fmt.Sprintf("Um operador diagonal compacto tem valores singulares $a/n$ com $a=%d$. Calcule o número de valores singulares estritamente maiores que o limiar $a/d$ com $d=%d$.", a, d)
+		ex := fmt.Sprintf("A desigualdade $a/n>a/%d$ é equivalente a $n<%d$. Os índices inteiros positivos são $n=1$ até %d, dando %d valores singulares.", d, d, d-1, ans)
 		return mkProblem("compact_eigenvalue_count", kp, q, fmt.Sprint(ans), ex, map[string]int{"a": a, "d": d})
 	}
 }
@@ -43,16 +43,16 @@ func genFiniteRank(kp int) generator.Problem {
 		r := limit(1, 20)
 		s := limit(1, 20)
 		ans := minInt(r, s)
-		q := fmt.Sprintf("A finite-rank operator $A$ has rank $r=%d$ and a bounded operator $B$ has rank $s=%d$. Compute the sharp universal upper bound $\\min(r,s)$ on the rank of the product $AB$.", r, s)
-		ex := fmt.Sprintf("The image of $AB$ lies in the image of $A$, so $\\operatorname{rank}(AB)\\le \\operatorname{rank}(A)=%d$. The image also lies in the image of $B$ repackaged by $A$, so $\\operatorname{rank}(AB)\\le \\operatorname{rank}(B)=%d$. Hence $\\operatorname{rank}(AB)\\le \\min(%d,%d)=%d$.", r, s, r, s, ans)
+		q := fmt.Sprintf("Um operador de posto finito $A$ tem posto $r=%d$ e um operador limitado $B$ tem posto $s=%d$. Calcule a cota superior universal exata $\\min(r,s)$ para o posto do produto $AB$.", r, s)
+		ex := fmt.Sprintf("A imagem de $AB$ está contida na imagem de $A$, então $\\operatorname{rank}(AB)\\le \\operatorname{rank}(A)=%d$. A imagem também está contida na imagem de $B$ reempacotada por $A$, então $\\operatorname{rank}(AB)\\le \\operatorname{rank}(B)=%d$. Portanto $\\operatorname{rank}(AB)\\le \\min(%d,%d)=%d$.", r, s, r, s, ans)
 		return mkProblem("fr_product_rank_bound", kp, q, fmt.Sprint(ans), ex, map[string]int{"r": r, "s": s})
 	case 2:
 		n := limit(5, 30)
 		r := limit(1, 15)
 		s := limit(1, 15)
 		ans := minInt(n, r+s)
-		q := fmt.Sprintf("On an $n$-dimensional space with $n=%d$, finite-rank operators $A$ and $B$ have ranks $r=%d$ and $s=%d$. Compute the sharp universal upper bound $\\min(n,r+s)$ on $\\operatorname{rank}(A+B)$.", n, r, s)
-		ex := fmt.Sprintf("The image of $A+B$ is contained in the sum of the images, whose dimension is at most $r+s=%d$. It also lies in the ambient space of dimension $n=%d$. Therefore $\\operatorname{rank}(A+B)\\le \\min(%d,%d)=%d$.", r+s, n, r+s, n, ans)
+		q := fmt.Sprintf("Em um espaço $n$-dimensional com $n=%d$, operadores de posto finito $A$ e $B$ têm postos $r=%d$ e $s=%d$. Calcule a cota superior universal exata $\\min(n,r+s)$ para $\\operatorname{rank}(A+B)$.", n, r, s)
+		ex := fmt.Sprintf("A imagem de $A+B$ está contida na soma das imagens, cuja dimensão é no máximo $r+s=%d$. Ela também está contida no espaço ambiente de dimensão $n=%d$. Portanto $\\operatorname{rank}(A+B)\\le \\min(%d,%d)=%d$.", r+s, n, r+s, n, ans)
 		return mkProblem("fr_sum_rank_bound", kp, q, fmt.Sprint(ans), ex, map[string]int{"n": n, "r": r, "s": s})
 	default:
 		sc := limit(1, 12)
@@ -60,8 +60,8 @@ func genFiniteRank(kp int) generator.Problem {
 		t := limit(1, 12)
 		ans := sc * h * t
 		// Ensure the leg values appear explicitly in the stem.
-		q := fmt.Sprintf("The rank-one operator $T(x)=\\langle x,u\\rangle v$ has $u=s\\cdot(p,q)$ with scale $s=%d$ and integer leg pair $p=%d$, $q=%d$; $v$ has length $t=%d$. Compute the operator norm of $T$.", sc, p, qLeg, t)
-		ex := fmt.Sprintf("For a rank-one operator the operator norm is $\\|u\\|\\cdot\\|v\\|$. Here $\\|u\\|=%d\\sqrt{%d^2+%d^2}=%d\\cdot %d=%d$, so the norm is $%d\\cdot %d=%d$.", sc, p, qLeg, sc, h, sc*h, sc*h, t, ans)
+		q := fmt.Sprintf("O operador de posto um $T(x)=\\langle x,u\\rangle v$ tem $u=s\\cdot(p,q)$ com escala $s=%d$ e par de catetos inteiros $p=%d$, $q=%d$; $v$ tem comprimento $t=%d$. Calcule a norma de operador de $T$.", sc, p, qLeg, t)
+		ex := fmt.Sprintf("Para um operador de posto um, a norma de operador é $\\|u\\|\\cdot\\|v\\|$. Aqui $\\|u\\|=%d\\sqrt{%d^2+%d^2}=%d\\cdot %d=%d$, então a norma é $%d\\cdot %d=%d$.", sc, p, qLeg, sc, h, sc*h, sc*h, t, ans)
 		return mkProblem("fr_rank1_norm", kp, q, fmt.Sprint(ans), ex, map[string]int{"s": sc, "p": p, "q": qLeg, "t": t})
 	}
 }
@@ -74,22 +74,22 @@ func genRieszSchauder(kp int) generator.Problem {
 		a := limit(1, 20)
 		d := limit(2, 30)
 		ans := int(math.Floor(math.Sqrt(float64(a*d)) + 1e-9))
-		q := fmt.Sprintf("A compact self-adjoint operator has eigenvalues $a/n^2$ with $a=%d$. Compute the number of eigenvalues with magnitude at least $1/d$ for $d=%d$.", a, d)
-		ex := fmt.Sprintf("The condition $a/n^2\\ge 1/%d$ is equivalent to $n^2\\le %d\\cdot %d=%d$. The number of positive integer solutions is $\\lfloor\\sqrt{%d}\\rfloor=%d$.", d, a, d, a*d, a*d, ans)
+		q := fmt.Sprintf("Um operador compacto autoadjunto tem autovalores $a/n^2$ com $a=%d$. Calcule o número de autovalores com módulo pelo menos $1/d$ para $d=%d$.", a, d)
+		ex := fmt.Sprintf("A condição $a/n^2\\ge 1/%d$ é equivalente a $n^2\\le %d\\cdot %d=%d$. O número de soluções inteiras positivas é $\\lfloor\\sqrt{%d}\\rfloor=%d$.", d, a, d, a*d, a*d, ans)
 		return mkProblem("rs_spectrum_threshold_count", kp, q, fmt.Sprint(ans), ex, map[string]int{"a": a, "d": d})
 	case 2:
 		d := limit(3, 60)
 		ans := d * (d + 1)
-		q := fmt.Sprintf("A compact operator $K$ has nonzero eigenvalues $1/n$. For $\\lambda=1/d$ with $d=%d$ compute the reciprocal of the distance from $\\lambda$ to the nearest nonzero spectral point.", d)
-		ex := fmt.Sprintf("The nearest nonzero eigenvalues to $1/%d$ are $1/(%d-1)$ and $1/(%d+1)$. The closer one is $1/(%d+1)$. The gap is $1/%d-1/(%d+1)=1/(%d\\cdot(%d+1))$, whose reciprocal is $%d\\cdot %d=%d$.", d, d, d, d, d, d+1, d, d, d, d+1, ans)
+		q := fmt.Sprintf("Um operador compacto $K$ tem autovalores não nulos $1/n$. Para $\\lambda=1/d$ com $d=%d$, calcule o recíproco da distância de $\\lambda$ ao ponto espectral não nulo mais próximo.", d)
+		ex := fmt.Sprintf("Os autovalores não nulos mais próximos de $1/%d$ são $1/(%d-1)$ e $1/(%d+1)$. O mais próximo é $1/(%d+1)$. A diferença é $1/%d-1/(%d+1)=1/(%d\\cdot(%d+1))$, cujo recíproco é $%d\\cdot %d=%d$.", d, d, d, d, d, d+1, d, d, d, d+1, ans)
 		return mkProblem("rs_resolvent_gap_reciprocal", kp, q, fmt.Sprint(ans), ex, map[string]int{"d": d})
 	default:
 		a := limit(1, 10)
 		d := limit(1, 18)
 		m := a * d
 		ans := m * (m + 1) / 2
-		q := fmt.Sprintf("A compact self-adjoint operator has eigenvalue $a/n$ with $a=%d$ repeated $n$ times for every positive integer $n$. Compute the total multiplicity of eigenvalues at least $1/d$ for $d=%d$.", a, d)
-		ex := fmt.Sprintf("The value $a/n$ is at least $1/%d$ precisely when $n\\le %d\\cdot %d=%d$. Summing the multiplicities $n$ over $n=1$ through %d gives $%d\\cdot %d/2=%d$.", d, a, d, m, m, m, m+1, ans)
+		q := fmt.Sprintf("Um operador compacto autoadjunto tem autovalor $a/n$ com $a=%d$ repetido $n$ vezes para todo inteiro positivo $n$. Calcule a multiplicidade total dos autovalores pelo menos $1/d$ para $d=%d$.", a, d)
+		ex := fmt.Sprintf("O valor $a/n$ é pelo menos $1/%d$ precisamente quando $n\\le %d\\cdot %d=%d$. Somando as multiplicidades $n$ para $n=1$ até %d obtém-se $%d\\cdot %d/2=%d$.", d, a, d, m, m, m, m+1, ans)
 		return mkProblem("rs_multiplicity_sum", kp, q, fmt.Sprint(ans), ex, map[string]int{"a": a, "d": d})
 	}
 }
@@ -102,22 +102,22 @@ func genEssentialSpectrum(kp int) generator.Problem {
 		c := limit(1, 12)
 		m := limit(1, 20)
 		ans := c * m
-		q := fmt.Sprintf("On $\\ell^2$ consider the diagonal operator $A$ with entries $a+c/n$ where $c=%d$. For the point $a$ compute the smallest index $n$ such that $\\|(A-a)e_n\\|\\le 1/m$ with $m=%d$, producing a Weyl sequence for the essential spectrum.", c, m)
-		ex := fmt.Sprintf("The vector $e_n$ has $\\|(A-a)e_n\\|=c/n=%d/n$. Requiring $%d/n\\le 1/%d$ is equivalent to $n\\ge %d\\cdot %d=%d$, so the smallest index is %d.", c, c, m, c, m, ans, ans)
+		q := fmt.Sprintf("Em $\\ell^2$, considere o operador diagonal $A$ com entradas $a+c/n$, onde $c=%d$. Para o ponto $a$, calcule o menor índice $n$ tal que $\\|(A-a)e_n\\|\\le 1/m$ com $m=%d$, produzindo uma sequência de Weyl para o espectro essencial.", c, m)
+		ex := fmt.Sprintf("O vetor $e_n$ tem $\\|(A-a)e_n\\|=c/n=%d/n$. Exigir $%d/n\\le 1/%d$ é equivalente a $n\\ge %d\\cdot %d=%d$, então o menor índice é %d.", c, c, m, c, m, ans, ans)
 		return mkProblem("es_weyl_min_index", kp, q, fmt.Sprint(ans), ex, map[string]int{"c": c, "m": m})
 	case 2:
 		k := limit(2, 45)
 		r := limit(1, k-1)
 		ans := k - r
-		q := fmt.Sprintf("The essential spectrum of $r$ times the unilateral shift $S$ with $r=%d$ is the circle of radius $r$ in $\\mathbb{C}$. Compute the distance from the real point $k=%d$ to this essential spectrum.", r, k)
-		ex := fmt.Sprintf("The distance from the real point %d to the circle of radius %d centered at 0 is $%d-%d=%d$.", k, r, k, r, ans)
+		q := fmt.Sprintf("O espectro essencial de $r$ vezes o deslocamento unilateral $S$ com $r=%d$ é a circunferência de raio $r$ em $\\mathbb{C}$. Calcule a distância do ponto real $k=%d$ a esse espectro essencial.", r, k)
+		ex := fmt.Sprintf("A distância do ponto real %d à circunferência de raio %d centrada em 0 é $%d-%d=%d$.", k, r, k, r, ans)
 		return mkProblem("es_shift_distance", kp, q, fmt.Sprint(ans), ex, map[string]int{"k": k, "r": r})
 	default:
 		a := limit(1, 12)
 		d := limit(1, 20)
 		ans := a * d
-		q := fmt.Sprintf("A diagonal operator has each value $a/k$ with $a=%d$ repeated infinitely many times for $k=1,2,3$ and so on. Compute the number of points of its essential spectrum that are at least $1/d$ for $d=%d$.", a, d)
-		ex := fmt.Sprintf("Infinite multiplicity places every $a/k$ in the essential spectrum. The condition $a/k\\ge 1/%d$ is equivalent to $k\\le %d\\cdot %d=%d$, so there are %d such points.", d, a, d, ans, ans)
+		q := fmt.Sprintf("Um operador diagonal tem cada valor $a/k$ com $a=%d$ repetido infinitas vezes para $k=1,2,3$ e assim por diante. Calcule o número de pontos de seu espectro essencial que são pelo menos $1/d$ para $d=%d$.", a, d)
+		ex := fmt.Sprintf("A multiplicidade infinita coloca cada $a/k$ no espectro essencial. A condição $a/k\\ge 1/%d$ é equivalente a $k\\le %d\\cdot %d=%d$, então há %d tais pontos.", d, a, d, ans, ans)
 		return mkProblem("es_infinite_mult_count", kp, q, fmt.Sprint(ans), ex, map[string]int{"a": a, "d": d})
 	}
 }
@@ -129,22 +129,22 @@ func genFredholmOperators(kp int) generator.Problem {
 	case 1:
 		k := limit(1, 100)
 		ans := -k
-		q := fmt.Sprintf("The unilateral shift $S$ on $\\ell^2$ is Fredholm of index -1. Compute the Fredholm index of the $k$-th power $S^k$ with $k=%d$.", k)
-		ex := fmt.Sprintf("The index is additive under composition, so $\\operatorname{index}(S^k)=k\\operatorname{index}(S)=%d\\cdot(-1)=%d$.", k, ans)
+		q := fmt.Sprintf("O deslocamento unilateral $S$ em $\\ell^2$ é Fredholm de índice -1. Calcule o índice de Fredholm da $k$-ésima potência $S^k$ com $k=%d$.", k)
+		ex := fmt.Sprintf("O índice é aditivo sob composição, então $\\operatorname{index}(S^k)=k\\operatorname{index}(S)=%d\\cdot(-1)=%d$.", k, ans)
 		return mkProblem("fo_shift_power_index", kp, q, fmt.Sprint(ans), ex, map[string]int{"k": k})
 	case 2:
 		a := limit(0, 40)
 		b := limit(0, 40)
 		ans := b - a
-		q := fmt.Sprintf("On $\\ell^2$ take the direct sum of $a=%d$ copies of the unilateral shift $S$ and $b=%d$ copies of its adjoint $S^*$. Compute the Fredholm index of this direct sum.", a, b)
-		ex := fmt.Sprintf("The index of a direct sum is the sum of indices. Since $S$ has index -1 and $S^*$ has index +1, the total is $-%d+%d=%d$.", a, b, ans)
+		q := fmt.Sprintf("Em $\\ell^2$, tome a soma direta de $a=%d$ cópias do deslocamento unilateral $S$ e $b=%d$ cópias de seu adjunto $S^*$. Calcule o índice de Fredholm dessa soma direta.", a, b)
+		ex := fmt.Sprintf("O índice de uma soma direta é a soma dos índices. Como $S$ tem índice -1 e $S^*$ tem índice +1, o total é $-%d+%d=%d$.", a, b, ans)
 		return mkProblem("fo_direct_sum_index", kp, q, fmt.Sprint(ans), ex, map[string]int{"a": a, "b": b})
 	default:
 		a := limit(-20, 20)
 		b := limit(-20, 20)
 		ans := a + b
-		q := fmt.Sprintf("Fredholm operators $T$ and $S$ have indices $a=%d$ and $b=%d$. By Atkinson's theorem compute the index of the product $TS$.", a, b)
-		ex := fmt.Sprintf("The Fredholm index is additive under composition, so $\\operatorname{index}(TS)=\\operatorname{index}(T)+\\operatorname{index}(S)=%d+%d=%d$.", a, b, ans)
+		q := fmt.Sprintf("Operadores de Fredholm $T$ e $S$ têm índices $a=%d$ e $b=%d$. Pelo teorema de Atkinson, calcule o índice do produto $TS$.", a, b)
+		ex := fmt.Sprintf("O índice de Fredholm é aditivo sob composição, então $\\operatorname{index}(TS)=\\operatorname{index}(T)+\\operatorname{index}(S)=%d+%d=%d$.", a, b, ans)
 		return mkProblem("fo_product_index", kp, q, fmt.Sprint(ans), ex, map[string]int{"a": a, "b": b})
 	}
 }
@@ -157,23 +157,23 @@ func genFredholmIndex(kp int) generator.Problem {
 		a := limit(0, 25)
 		b := limit(0, 25)
 		ans := a - b
-		q := fmt.Sprintf("A Fredholm operator has kernel dimension $a=%d$ and cokernel dimension $b=%d$. Compute its Fredholm index $\\dim\\ker - \\dim\\operatorname{coker}$.", a, b)
-		ex := fmt.Sprintf("The Fredholm index is $\\dim\\ker - \\dim\\operatorname{coker}=%d-%d=%d$.", a, b, ans)
+		q := fmt.Sprintf("Um operador de Fredholm tem dimensão do núcleo $a=%d$ e dimensão do co-núcleo $b=%d$. Calcule seu índice de Fredholm $\\dim\\ker - \\dim\\operatorname{coker}$.", a, b)
+		ex := fmt.Sprintf("O índice de Fredholm é $\\dim\\ker - \\dim\\operatorname{coker}=%d-%d=%d$.", a, b, ans)
 		return mkProblem("fi_kernel_cokernel", kp, q, fmt.Sprint(ans), ex, map[string]int{"a": a, "b": b})
 	case 2:
 		m := limit(3, 25)
 		n := limit(3, 25)
 		r := limit(1, minInt(m, n))
 		ans := m - n
-		q := fmt.Sprintf("A linear operator $T$ from $V$ to $W$ has $\\dim V=m=%d$, $\\dim W=n=%d$ and rank $r=%d$. Compute its Fredholm index.", m, n, r)
-		ex := fmt.Sprintf("The rank-nullity theorem gives $\\dim\\ker T=%d-%d$ and $\\dim\\operatorname{coker} T=%d-%d$. Taking the difference cancels the rank: $(%d-%d)-(%d-%d)=%d-%d=%d$.", m, r, n, r, m, r, n, r, m, n, ans)
+		q := fmt.Sprintf("Um operador linear $T$ de $V$ em $W$ tem $\\dim V=m=%d$, $\\dim W=n=%d$ e posto $r=%d$. Calcule seu índice de Fredholm.", m, n, r)
+		ex := fmt.Sprintf("O teorema do posto e da nulidade dá $\\dim\\ker T=%d-%d$ e $\\dim\\operatorname{coker} T=%d-%d$. Tomando a diferença, o posto se cancela: $(%d-%d)-(%d-%d)=%d-%d=%d$.", m, r, n, r, m, r, n, r, m, n, ans)
 		return mkProblem("fi_dims_rank", kp, q, fmt.Sprint(ans), ex, map[string]int{"m": m, "n": n, "r": r})
 	default:
 		a := limit(2, 25)
 		c := limit(-8, a)
 		ans := a - c
-		q := fmt.Sprintf("A Fredholm operator has kernel dimension $a=%d$ and index $c=%d$. Compute the dimension of its cokernel.", a, c)
-		ex := fmt.Sprintf("The index satisfies $\\operatorname{index}=\\dim\\ker - \\dim\\operatorname{coker}$, so $\\dim\\operatorname{coker}=\\dim\\ker - \\operatorname{index}=%d-%d=%d$.", a, c, ans)
+		q := fmt.Sprintf("Um operador de Fredholm tem dimensão do núcleo $a=%d$ e índice $c=%d$. Calcule a dimensão de seu co-núcleo.", a, c)
+		ex := fmt.Sprintf("O índice satisfaz $\\operatorname{index}=\\dim\\ker - \\dim\\operatorname{coker}$, então $\\dim\\operatorname{coker}=\\dim\\ker - \\operatorname{index}=%d-%d=%d$.", a, c, ans)
 		return mkProblem("fi_nullity_corank", kp, q, fmt.Sprint(ans), ex, map[string]int{"a": a, "c": c})
 	}
 }
@@ -187,15 +187,15 @@ func genHilbertSchmidt(kp int) generator.Problem {
 		b := limit(1, 15)
 		c := limit(1, 15)
 		ans := a*a + b*b + c*c
-		q := fmt.Sprintf("A Hilbert-Schmidt operator has singular values $a=%d$, $b=%d$ and $c=%d$. Compute the square of its Hilbert-Schmidt norm.", a, b, c)
-		ex := fmt.Sprintf("The squared Hilbert-Schmidt norm is the sum of squared singular values: $%d^2+%d^2+%d^2=%d$.", a, b, c, ans)
+		q := fmt.Sprintf("Um operador de Hilbert-Schmidt tem valores singulares $a=%d$, $b=%d$ e $c=%d$. Calcule o quadrado de sua norma de Hilbert-Schmidt.", a, b, c)
+		ex := fmt.Sprintf("O quadrado da norma de Hilbert-Schmidt é a soma dos quadrados dos valores singulares: $%d^2+%d^2+%d^2=%d$.", a, b, c, ans)
 		return mkProblem("hs_diag_sq", kp, q, fmt.Sprint(ans), ex, map[string]int{"a": a, "b": b, "c": c})
 	case 2:
 		s := limit(1, 20)
 		t := limit(1, 20)
 		ans := s * t
-		q := fmt.Sprintf("A bounded operator $S$ has norm $\\|S\\|=%d$ and a Hilbert-Schmidt operator $T$ has Hilbert-Schmidt norm %d. Compute the ideal upper bound $\\|S\\|\\cdot\\|T\\|_{HS}$ on $\\|ST\\|_{HS}$.", s, t)
-		ex := fmt.Sprintf("The Hilbert-Schmidt norm is a two-sided ideal norm submultiplicative against the operator norm, so $\\|ST\\|_{HS}\\le \\|S\\|\\cdot\\|T\\|_{HS}=%d\\cdot %d=%d$.", s, t, ans)
+		q := fmt.Sprintf("Um operador limitado $S$ tem norma $\\|S\\|=%d$ e um operador de Hilbert-Schmidt $T$ tem norma de Hilbert-Schmidt %d. Calcule a cota superior ideal $\\|S\\|\\cdot\\|T\\|_{HS}$ para $\\|ST\\|_{HS}$.", s, t)
+		ex := fmt.Sprintf("A norma de Hilbert-Schmidt é uma norma de ideal bilateral submultiplicativa em relação à norma de operador, então $\\|ST\\|_{HS}\\le \\|S\\|\\cdot\\|T\\|_{HS}=%d\\cdot %d=%d$.", s, t, ans)
 		return mkProblem("hs_ideal_bound", kp, q, fmt.Sprint(ans), ex, map[string]int{"s": s, "t": t})
 	default:
 		a := limit(0, 8)
@@ -203,8 +203,8 @@ func genHilbertSchmidt(kp int) generator.Problem {
 		c := limit(0, 8)
 		d := limit(0, 8)
 		ans := a*a + b*b + c*c + d*d
-		q := fmt.Sprintf("The 2 by 2 matrix $A=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$ has entries $a=%d$, $b=%d$, $c=%d$ and $d=%d$. Compute the square of its Hilbert-Schmidt norm.", a, b, c, d)
-		ex := fmt.Sprintf("The squared Hilbert-Schmidt norm of a matrix is the sum of the squares of all entries: $%d^2+%d^2+%d^2+%d^2=%d$.", a, b, c, d, ans)
+		q := fmt.Sprintf("A matriz 2 por 2 $A=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$ tem entradas $a=%d$, $b=%d$, $c=%d$ e $d=%d$. Calcule o quadrado de sua norma de Hilbert-Schmidt.", a, b, c, d)
+		ex := fmt.Sprintf("O quadrado da norma de Hilbert-Schmidt de uma matriz é a soma dos quadrados de todas as entradas: $%d^2+%d^2+%d^2+%d^2=%d$.", a, b, c, d, ans)
 		return mkProblem("hs_matrix_sq", kp, q, fmt.Sprint(ans), ex, map[string]int{"a": a, "b": b, "c": c, "d": d})
 	}
 }
@@ -218,16 +218,16 @@ func genTraceClass(kp int) generator.Problem {
 		b := limit(1, 20)
 		c := limit(1, 20)
 		ans := a + b + c
-		q := fmt.Sprintf("A trace-class operator has eigenvalues $a=%d$, $b=%d$ and $c=%d$ with no other nonzero spectral values. Compute its trace.", a, b, c)
-		ex := fmt.Sprintf("For a trace-class operator the trace is the sum of its eigenvalues: $%d+%d+%d=%d$.", a, b, c, ans)
+		q := fmt.Sprintf("Um operador de classe traço tem autovalores $a=%d$, $b=%d$ e $c=%d$ sem outros valores espectrais não nulos. Calcule seu traço.", a, b, c)
+		ex := fmt.Sprintf("Para um operador de classe traço, o traço é a soma de seus autovalores: $%d+%d+%d=%d$.", a, b, c, ans)
 		return mkProblem("tc_diag_trace_sum", kp, q, fmt.Sprint(ans), ex, map[string]int{"a": a, "b": b, "c": c})
 	case 2:
 		k := limit(2, 6)
 		m := limit(1, 30)
 		a := (k - 1) * m
 		ans := a * k / (k - 1)
-		q := fmt.Sprintf("A trace-class diagonal operator has singular values $a$, $a/k$, $a/k^2$ and so on with $a=%d$ and $k=%d$. Compute its trace norm, the sum of all singular values.", a, k)
-		ex := fmt.Sprintf("The singular values form a geometric series with ratio $1/%d$, so their sum is $a/(1-1/k)=a k/(k-1)=%d\\cdot %d/%d=%d$.", k, a, k, k-1, ans)
+		q := fmt.Sprintf("Um operador diagonal de classe traço tem valores singulares $a$, $a/k$, $a/k^2$ e assim por diante, com $a=%d$ e $k=%d$. Calcule sua norma de traço, a soma de todos os valores singulares.", a, k)
+		ex := fmt.Sprintf("Os valores singulares formam uma série geométrica de razão $1/%d$, então sua soma é $a/(1-1/k)=a k/(k-1)=%d\\cdot %d/%d=%d$.", k, a, k, k-1, ans)
 		return mkProblem("tc_geometric_trace_norm", kp, q, fmt.Sprint(ans), ex, map[string]int{"a": a, "k": k})
 	default:
 		a := limit(-10, 10)
@@ -235,8 +235,8 @@ func genTraceClass(kp int) generator.Problem {
 		c := limit(-10, 10)
 		d := limit(-10, 10)
 		ans := a*c + b*d
-		q := fmt.Sprintf("The rank-one operator $T(x)=\\langle x,u\\rangle v$ has $u=(%d,%d)$ and $v=(%d,%d)$. Compute the trace of $T$ as a trace-class operator.", a, b, c, d)
-		ex := fmt.Sprintf("The trace of the rank-one operator $u\\otimes v$ is the inner product $\\langle v,u\\rangle=%d\\cdot %d+%d\\cdot %d=%d$.", a, c, b, d, ans)
+		q := fmt.Sprintf("O operador de posto um $T(x)=\\langle x,u\\rangle v$ tem $u=(%d,%d)$ e $v=(%d,%d)$. Calcule o traço de $T$ como operador de classe traço.", a, b, c, d)
+		ex := fmt.Sprintf("O traço do operador de posto um $u\\otimes v$ é o produto interno $\\langle v,u\\rangle=%d\\cdot %d+%d\\cdot %d=%d$.", a, c, b, d, ans)
 		return mkProblem("tc_rank1_trace", kp, q, fmt.Sprint(ans), ex, map[string]int{"a": a, "b": b, "c": c, "d": d})
 	}
 }
@@ -250,22 +250,22 @@ func genSchattenClasses(kp int) generator.Problem {
 		b := limit(1, 25)
 		c := limit(1, 25)
 		ans := maxInt(a, maxInt(b, c))
-		q := fmt.Sprintf("A Schatten-class operator has singular values $a=%d$, $b=%d$ and $c=%d$. Compute its Schatten infinity norm.", a, b, c)
-		ex := fmt.Sprintf("The Schatten infinity norm is the operator norm, the supremum of the singular values: $\\max(%d,%d,%d)=%d$.", a, b, c, ans)
+		q := fmt.Sprintf("Um operador de classe Schatten tem valores singulares $a=%d$, $b=%d$ e $c=%d$. Calcule sua norma Schatten infinito.", a, b, c)
+		ex := fmt.Sprintf("A norma Schatten infinito é a norma de operador, o supremo dos valores singulares: $\\max(%d,%d,%d)=%d$.", a, b, c, ans)
 		return mkProblem("sc_op_norm_max", kp, q, fmt.Sprint(ans), ex, map[string]int{"a": a, "b": b, "c": c})
 	case 2:
 		s := limit(1, 10)
 		p, qLeg, h := pythagoreanLegs()
 		ans := s * h
-		q := fmt.Sprintf("A diagonal operator has singular values $s p$ and $s q$ with scale $s=%d$ and integer legs $p=%d$ and $q=%d$. Compute its Schatten 2-norm.", s, p, qLeg)
-		ex := fmt.Sprintf("The Schatten 2-norm is the square root of the sum of squared singular values: $\\sqrt{(%d\\cdot %d)^2+(%d\\cdot %d)^2}=%d\\sqrt{%d^2+%d^2}=%d\\cdot %d=%d$.", s, p, s, qLeg, s, p, qLeg, s, h, ans)
+		q := fmt.Sprintf("Um operador diagonal tem valores singulares $s p$ e $s q$ com escala $s=%d$ e componentes inteiras $p=%d$ e $q=%d$. Calcule sua norma Schatten 2.", s, p, qLeg)
+		ex := fmt.Sprintf("A norma Schatten 2 é a raiz quadrada da soma dos quadrados dos valores singulares: $\\sqrt{(%d\\cdot %d)^2+(%d\\cdot %d)^2}=%d\\sqrt{%d^2+%d^2}=%d\\cdot %d=%d$.", s, p, s, qLeg, s, p, qLeg, s, h, ans)
 		return mkProblem("sc_hs_norm", kp, q, fmt.Sprint(ans), ex, map[string]int{"s": s, "p": p, "q": qLeg})
 	default:
 		p := limit(2, 8)
 		m := limit(2, 25)
 		ans := fmt2(float64(m*p) / float64(p-1))
-		q := fmt.Sprintf("The conjugate exponent of a Schatten $p$-class with $p=%d$ is $q=p/(p-1)$. Compute $q$ times %d rounded to two decimal places.", p, m)
-		ex := fmt.Sprintf("With $p=%d$ we have $q=%d/%d$. Multiplying by %d gives $%d\\cdot %d/%d$, which rounds to %s.", p, p, p-1, m, m, p, p-1, ans)
+		q := fmt.Sprintf("O expoente conjugado de uma classe Schatten $p$ com $p=%d$ é $q=p/(p-1)$. Calcule $q$ vezes %d arredondado para duas casas decimais.", p, m)
+		ex := fmt.Sprintf("Com $p=%d$ temos $q=%d/%d$. Multiplicando por %d obtemos $%d\\cdot %d/%d$, que arredonda para %s.", p, p, p-1, m, m, p, p-1, ans)
 		return mkProblem("sc_dual_exponent", kp, q, ans, ex, map[string]int{"p": p, "m": m})
 	}
 }
@@ -279,8 +279,8 @@ func genCompactSVD(kp int) generator.Problem {
 		b := limit(-20, 20)
 		c := limit(-20, 20)
 		ans := maxAbs3(a, b, c)
-		q := fmt.Sprintf("A diagonal compact operator has diagonal entries $a=%d$, $b=%d$ and $c=%d$. Compute its largest singular value from the singular value decomposition.", a, b, c)
-		ex := fmt.Sprintf("The singular values of a diagonal operator are the absolute values of its diagonal entries. The largest is $\\max(|%d|,|%d|,|%d|)=%d$.", a, b, c, ans)
+		q := fmt.Sprintf("Um operador compacto diagonal tem entradas diagonais $a=%d$, $b=%d$ e $c=%d$. Calcule seu maior valor singular a partir da decomposição em valores singulares.", a, b, c)
+		ex := fmt.Sprintf("Os valores singulares de um operador diagonal são os valores absolutos de suas entradas diagonais. O maior é $\\max(|%d|,|%d|,|%d|)=%d$.", a, b, c, ans)
 		return mkProblem("svd_max_singular", kp, q, fmt.Sprint(ans), ex, map[string]int{"a": a, "b": b, "c": c})
 	case 2:
 		a := limit(0, 9)
@@ -292,16 +292,16 @@ func genCompactSVD(kp int) generator.Problem {
 				ans++
 			}
 		}
-		q := fmt.Sprintf("A diagonal compact operator has diagonal entries $a=%d$, $b=%d$ and $c=%d$. Compute the number of nonzero singular values, which equals the rank.", a, b, c)
-		ex := fmt.Sprintf("Counting the nonzero entries among %d, %d and %d gives %d, which is the number of nonzero singular values and the rank.", a, b, c, ans)
+		q := fmt.Sprintf("Um operador compacto diagonal tem entradas diagonais $a=%d$, $b=%d$ e $c=%d$. Calcule o número de valores singulares não nulos, que é igual ao posto.", a, b, c)
+		ex := fmt.Sprintf("Contar as entradas não nulas entre %d, %d e %d dá %d, que é o número de valores singulares não nulos e o posto.", a, b, c, ans)
 		return mkProblem("svd_rank_nonzero", kp, q, fmt.Sprint(ans), ex, map[string]int{"a": a, "b": b, "c": c})
 	default:
 		a := limit(-15, 15)
 		b := limit(-15, 15)
 		c := limit(-15, 15)
 		ans := iabs(a) + iabs(b) + iabs(c)
-		q := fmt.Sprintf("A diagonal compact operator has diagonal entries $a=%d$, $b=%d$ and $c=%d$. Compute its nuclear norm, the sum of its singular values.", a, b, c)
-		ex := fmt.Sprintf("The singular values are the absolute values of the diagonal entries, so the nuclear norm is $|%d|+|%d|+|%d|=%d$.", a, b, c, ans)
+		q := fmt.Sprintf("Um operador compacto diagonal tem entradas diagonais $a=%d$, $b=%d$ e $c=%d$. Calcule sua norma nuclear, a soma de seus valores singulares.", a, b, c)
+		ex := fmt.Sprintf("Os valores singulares são os valores absolutos das entradas diagonais, então a norma nuclear é $|%d|+|%d|+|%d|=%d$.", a, b, c, ans)
 		return mkProblem("svd_nuclear_sum", kp, q, fmt.Sprint(ans), ex, map[string]int{"a": a, "b": b, "c": c})
 	}
 }

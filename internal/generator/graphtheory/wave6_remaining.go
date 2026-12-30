@@ -35,7 +35,7 @@ func (g *w6GraphRemainingGen) Generate(ctx generator.GeneratorContext) generator
 	case "split":
 		return w6Split(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w6Interval(kp int) generator.Problem {
@@ -89,11 +89,11 @@ func w6Interval(kp int) generator.Problem {
 				best = len(sub)
 			}
 		}
-		return w6G(kp, fmt.Sprintf("The intervals are %s, where each pair is l,r. What is the clique number of their intersection graph?", intervalText), strconv.Itoa(best),
-			fmt.Sprintf("The largest set of pairwise overlapping intervals has size %d.", best), f)
+		return w6G(kp, fmt.Sprintf("Os intervalos são %s, onde cada par é l,r. Qual é o número de clique do seu grafo de interseção?", intervalText), strconv.Itoa(best),
+			fmt.Sprintf("O maior conjunto de intervalos dois a dois sobrepostos tem tamanho %d.", best), f)
 	case 2:
-		return w6G(kp, fmt.Sprintf("The intervals are %s, where each pair is l,r. How many edges does their intersection graph have?", intervalText), strconv.Itoa(edgeCount),
-			fmt.Sprintf("Count the pairs of intervals that overlap. There are %d such pairs.", edgeCount), f)
+		return w6G(kp, fmt.Sprintf("Os intervalos são %s, onde cada par é l,r. Quantas arestas tem seu grafo de interseção?", intervalText), strconv.Itoa(edgeCount),
+			fmt.Sprintf("Conte os pares de intervalos que se sobrepõem. Existem %d tais pares.", edgeCount), f)
 	default:
 		size := w6GR(2, 4)
 		perm := rand.Perm(n)[:size]
@@ -111,8 +111,8 @@ func w6Interval(kp int) generator.Problem {
 			ok = 1
 		}
 		f["subset"] = w6GJoin(perm)
-		return w6G(kp, fmt.Sprintf("For the intervals %s, is the set %v a clique in the intersection graph? Enter 1 for yes and 0 for no.", intervalText, perm), strconv.Itoa(ok),
-			fmt.Sprintf("Check every pair in the set for overlap. The answer is %d.", ok), f)
+		return w6G(kp, fmt.Sprintf("Para os intervalos %s, o conjunto %v é uma clique no grafo de interseção? Digite 1 para sim e 0 para não.", intervalText, perm), strconv.Itoa(ok),
+			fmt.Sprintf("Verifique cada par no conjunto quanto à sobreposição. A resposta é %d.", ok), f)
 	}
 }
 
@@ -179,8 +179,8 @@ func w6Split(kp int) generator.Problem {
 				best = len(sub)
 			}
 		}
-		return w6G(kp, fmt.Sprintf("For the graph with vertices 0..%d and edges %s, what is the clique number?", n-1, f["edges"]), strconv.Itoa(best),
-			fmt.Sprintf("The largest all-adjacent set has size %d.", best), f)
+		return w6G(kp, fmt.Sprintf("Para o grafo com vértices 0..%d e arestas %s, qual é o número de clique?", n-1, f["edges"]), strconv.Itoa(best),
+			fmt.Sprintf("O maior conjunto totalmente adjacente tem tamanho %d.", best), f)
 	case 2:
 		size := w6GR(2, 3)
 		sub := rand.Perm(n)[:size]
@@ -193,16 +193,16 @@ func w6Split(kp int) generator.Problem {
 			}
 		}
 		f["subset"] = w6GJoin(sub)
-		return w6G(kp, fmt.Sprintf("For the graph with vertices 0..%d and edges %s, is the set %v independent? Enter 1 for yes and 0 for no.", n-1, f["edges"], sub), strconv.Itoa(ok),
-			fmt.Sprintf("Check that no two vertices in the set are joined. The answer is %d.", ok), f)
+		return w6G(kp, fmt.Sprintf("Para o grafo com vértices 0..%d e arestas %s, o conjunto %v é independente? Digite 1 para sim e 0 para não.", n-1, f["edges"], sub), strconv.Itoa(ok),
+			fmt.Sprintf("Verifique que nenhum par de vértices no conjunto está ligado. A resposta é %d.", ok), f)
 	default:
 		isSplit := w6IsSplitGraph(adj)
 		answer := 0
 		if isSplit {
 			answer = 1
 		}
-		return w6G(kp, fmt.Sprintf("For the graph with vertices 0..%d and edges %s, is the graph split? Enter 1 for yes and 0 for no.", n-1, f["edges"]), strconv.Itoa(answer),
-			fmt.Sprintf("A graph is split when its vertices can be partitioned into a clique and an independent set. The answer is %d.", answer), f)
+		return w6G(kp, fmt.Sprintf("Para o grafo com vértices 0..%d e arestas %s, o grafo é dividido? Digite 1 para sim e 0 para não.", n-1, f["edges"]), strconv.Itoa(answer),
+			fmt.Sprintf("Um grafo é dividido quando seus vértices podem ser particionados em uma clique e um conjunto independente. A resposta é %d.", answer), f)
 	}
 }
 

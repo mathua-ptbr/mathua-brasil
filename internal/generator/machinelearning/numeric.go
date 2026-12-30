@@ -63,8 +63,8 @@ func (g *leastSquaresGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	}
 	ans := strconv.Itoa(m)
 
-	q := fmt.Sprintf("Fit a line to the points \\((0,%d)\\), \\((1,%d)\\) and \\((2,%d)\\). What is the least-squares slope?", y0, y1, y2)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. The ordinary least squares slope for points (x_i, y_i) is m = Cov(x, y) / Var(x) = [Σ(x_i - x̄)(y_i - ȳ)] / [Σ(x_i - x̄)^2]. For x-coordinates (0, 1, 2), the mean is x̄ = 1 and variance sum is Σ(x_i - 1)^2 = (-1)^2 + 0^2 + 1^2 = 2. The covariance reduces to (y_2 - y_0) / 2.\n\nSubgoal 2: Substitute parameters. For coordinates (0, %d), (1, %d) and (2, %d), substitute endpoints y_0 = %d and y_2 = %d into the least-squares formula: m = (%d - (%d)) / 2.\n\nSubgoal 3: Evaluate and simplify. Compute difference %d - (%d) = %d. Dividing by 2 yields least-squares slope m = %d / 2 = %d.",
+	q := fmt.Sprintf("Ajuste uma reta aos pontos \\((0,%d)\\), \\((1,%d)\\) e \\((2,%d)\\). Qual é o coeficiente angular por mínimos quadrados?", y0, y1, y2)
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula geral. O coeficiente angular por mínimos quadrados ordinários para pontos (x_i, y_i) é m = Cov(x, y) / Var(x) = [Σ(x_i - x̄)(y_i - ȳ)] / [Σ(x_i - x̄)^2]. Para as coordenadas x (0, 1, 2), a média é x̄ = 1 e a soma das variâncias é Σ(x_i - 1)^2 = (-1)^2 + 0^2 + 1^2 = 2. A covariância se reduz a (y_2 - y_0) / 2.\n\nSubobjetivo 2: Substituir os parâmetros. Para as coordenadas (0, %d), (1, %d) e (2, %d), substitua os extremos y_0 = %d e y_2 = %d na fórmula dos mínimos quadrados: m = (%d - (%d)) / 2.\n\nSubobjetivo 3: Calcular e simplificar. Calcule a diferença %d - (%d) = %d. Dividindo por 2, obtém-se o coeficiente angular por mínimos quadrados m = %d / 2 = %d.",
 		y0, y1, y2, y0, y2, y2, y0, y2, y0, y2-y0, y2-y0, m)
 
 	return generator.Problem{
@@ -101,8 +101,8 @@ func (g *predictGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	}
 	ans := strconv.Itoa(pred)
 
-	q := fmt.Sprintf("A model has been fitted as \\(\\hat{y} = %dx %+d\\). Find the predicted value of \\(\\hat{y}\\) when \\(x = %d\\).", m, b, x)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. Prediction in a fitted univariate linear model ŷ = mx + b is evaluated by directly substituting query point x into the equation.\n\nSubgoal 2: Substitute parameters. Insert slope m = %d, intercept b = %d and query value x = %d: ŷ = %d(%d) %+d.\n\nSubgoal 3: Evaluate and simplify. Multiply and add: ŷ = %d %+d = %d.",
+	q := fmt.Sprintf("Um modelo foi ajustado como \\(\\hat{y} = %dx %+d\\). Encontre o valor previsto de \\(\\hat{y}\\) quando \\(x = %d\\).", m, b, x)
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula geral. A previsão em um modelo linear univariado ajustado ŷ = mx + b é avaliada substituindo diretamente o ponto de consulta x na equação.\n\nSubobjetivo 2: Substituir os parâmetros. Insira o coeficiente angular m = %d, o intercepto b = %d e o valor de consulta x = %d: ŷ = %d(%d) %+d.\n\nSubobjetivo 3: Calcular e simplificar. Multiplique e some: ŷ = %d %+d = %d.",
 		m, b, x, m, x, b, m*x, b, pred)
 
 	return generator.Problem{
@@ -137,8 +137,8 @@ func (g *accuracyGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	fn := incorrect - fp
 	ans := strconv.Itoa(pct)
 
-	q := fmt.Sprintf("A binary classifier has %d true positives, %d true negatives, %d false positives and %d false negatives. What is its accuracy, as a whole percentage?", tp, tn, fp, fn)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. Classification accuracy equals the proportion of correct predictions over total instances: Accuracy = [(TP + TN) / (TP + TN + FP + FN)] · 100%%.\n\nSubgoal 2: Substitute parameters. Substitute TP = %d, TN = %d, FP = %d and FN = %d: Accuracy = [(%d + %d) / (%d + %d + %d + %d)] · 100%%.\n\nSubgoal 3: Evaluate and simplify. Total correct predictions equal %d + %d = %d across %d total samples. Divide to find accuracy: (%d / %d) · 100%% = %d%%.",
+	q := fmt.Sprintf("Um classificador binário tem %d verdadeiros positivos, %d verdadeiros negativos, %d falsos positivos e %d falsos negativos. Qual é a sua acurácia, em porcentagem inteira?", tp, tn, fp, fn)
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula geral. A acurácia de classificação é igual à proporção de previsões corretas em relação ao total de instâncias: Acurácia = [(VP + VN) / (VP + VN + FP + FN)] · 100%%.\n\nSubobjetivo 2: Substituir os parâmetros. Substitua VP = %d, VN = %d, FP = %d e FN = %d: Acurácia = [(%d + %d) / (%d + %d + %d + %d)] · 100%%.\n\nSubobjetivo 3: Calcular e simplificar. O total de previsões corretas é %d + %d = %d em %d amostras totais. Divida para encontrar a acurácia: (%d / %d) · 100%% = %d%%.",
 		tp, tn, fp, fn, tp, tn, tp, tn, fp, fn, tp, tn, correct, total, correct, total, pct)
 
 	return generator.Problem{
@@ -166,8 +166,8 @@ func (g *precisionGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	pct := 100 * tp / total
 	ans := strconv.Itoa(pct)
 
-	q := fmt.Sprintf("A classifier produces %d true positives and %d false positives. What is its precision, as a whole percentage?", tp, fp)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. Precision measures the proportion of positive predictions that are truly positive: Precision = [TP / (TP + FP)] · 100%%.\n\nSubgoal 2: Substitute parameters. Substitute true positives TP = %d and false positives FP = %d: Precision = [%d / (%d + %d)] · 100%%.\n\nSubgoal 3: Evaluate and simplify. Total predicted positives equal %d + %d = %d. Compute precision: (%d / %d) · 100%% = %d%%.",
+	q := fmt.Sprintf("Um classificador produz %d verdadeiros positivos e %d falsos positivos. Qual é a sua precisão, em porcentagem inteira?", tp, fp)
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula geral. A precisão mede a proporção de previsões positivas que são realmente positivas: Precisão = [VP / (VP + FP)] · 100%%.\n\nSubobjetivo 2: Substituir os parâmetros. Substitua os verdadeiros positivos VP = %d e os falsos positivos FP = %d: Precisão = [%d / (%d + %d)] · 100%%.\n\nSubobjetivo 3: Calcular e simplificar. O total de previsões positivas é %d + %d = %d. Calcule a precisão: (%d / %d) · 100%% = %d%%.",
 		tp, fp, tp, tp, fp, tp, fp, total, tp, total, pct)
 
 	return generator.Problem{
@@ -193,8 +193,8 @@ func (g *recallGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	pct := 100 * tp / total
 	ans := strconv.Itoa(pct)
 
-	q := fmt.Sprintf("Of the positive cases in a test set, %d were found and %d were missed. What is the recall, as a whole percentage?", tp, fn)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. Recall measures the proportion of actual positive cases successfully detected: Recall = [TP / (TP + FN)] · 100%%.\n\nSubgoal 2: Substitute parameters. Substitute detected positives TP = %d and missed positives FN = %d: Recall = [%d / (%d + %d)] · 100%%.\n\nSubgoal 3: Evaluate and simplify. Total actual positive cases equal %d + %d = %d. Compute recall: (%d / %d) · 100%% = %d%%.",
+	q := fmt.Sprintf("Dos casos positivos em um conjunto de teste, %d foram encontrados e %d foram perdidos. Qual é a revocação, em porcentagem inteira?", tp, fn)
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula geral. A revocação mede a proporção de casos positivos reais detectados com sucesso: Revocação = [VP / (VP + FN)] · 100%%.\n\nSubobjetivo 2: Substituir os parâmetros. Substitua os positivos detectados VP = %d e os positivos perdidos FN = %d: Revocação = [%d / (%d + %d)] · 100%%.\n\nSubobjetivo 3: Calcular e simplificar. O total de casos positivos reais é %d + %d = %d. Calcule a revocação: (%d / %d) · 100%% = %d%%.",
 		tp, fn, tp, tp, fn, tp, fn, total, tp, total, pct)
 
 	return generator.Problem{
@@ -221,8 +221,8 @@ func (g *ridgePenaltyGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	penalty := lambda * (w1*w1 + w2*w2)
 	ans := strconv.Itoa(penalty)
 
-	q := fmt.Sprintf("A ridge regression has weights %d and %d and penalty strength %d. What is the value of the L2 penalty term \\(\\lambda(w_1^2 + w_2^2)\\)?", w1, w2, lambda)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. The L2 ridge regularization penalty term is defined as R(w) = λ · (w_1^2 + w_2^2).\n\nSubgoal 2: Substitute parameters. Substitute penalty strength λ = %d and weights w_1 = %d and w_2 = %d: R(w) = %d · ((%d)^2 + (%d)^2).\n\nSubgoal 3: Evaluate and simplify. Compute squared weights (%d)^2 + (%d)^2 = %d + %d = %d. Multiply by penalty strength: R(w) = %d · %d = %d.",
+	q := fmt.Sprintf("Uma regressão ridge tem pesos %d e %d e força de penalidade %d. Qual é o valor do termo de penalidade L2 \\(\\lambda(w_1^2 + w_2^2)\\)?", w1, w2, lambda)
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula geral. O termo de penalidade de regularização L2 ridge é definido como R(w) = λ · (w_1^2 + w_2^2).\n\nSubobjetivo 2: Substituir os parâmetros. Substitua a força de penalidade λ = %d e os pesos w_1 = %d e w_2 = %d: R(w) = %d · ((%d)^2 + (%d)^2).\n\nSubobjetivo 3: Calcular e simplificar. Calcule os pesos ao quadrado (%d)^2 + (%d)^2 = %d + %d = %d. Multiplique pela força de penalidade: R(w) = %d · %d = %d.",
 		lambda, w1, w2, lambda, w1, w2, w1, w2, w1*w1, w2*w2, w1*w1+w2*w2, lambda, w1*w1+w2*w2, penalty)
 
 	return generator.Problem{
@@ -256,8 +256,8 @@ func (g *variancePercentGen) Generate(ctx generator.GeneratorContext) generator.
 	lam2 := k * (100 - pct)
 	ans := strconv.Itoa(pct)
 
-	q := fmt.Sprintf("A principal component analysis finds two eigenvalues, %d and %d. What percentage of the total variance is accounted for by the first component?", lam1, lam2)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. In principal component analysis, the percentage of total variance explained by the first component equals Explained Variance = [λ_1 / (λ_1 + λ_2)] · 100%%.\n\nSubgoal 2: Substitute parameters. Insert eigenvalues λ_1 = %d and λ_2 = %d: Explained Variance = [%d / (%d + %d)] · 100%%.\n\nSubgoal 3: Evaluate and simplify. Total variance is %d + %d = %d. Compute percentage: (%d / %d) · 100%% = %d%%.",
+	q := fmt.Sprintf("Uma análise de componentes principais encontra dois autovalores, %d e %d. Qual porcentagem da variância total é explicada pela primeira componente?", lam1, lam2)
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula geral. Na análise de componentes principais, a porcentagem da variância total explicada pela primeira componente é Variância Explicada = [λ_1 / (λ_1 + λ_2)] · 100%%.\n\nSubobjetivo 2: Substituir os parâmetros. Insira os autovalores λ_1 = %d e λ_2 = %d: Variância Explicada = [%d / (%d + %d)] · 100%%.\n\nSubobjetivo 3: Calcular e simplificar. A variância total é %d + %d = %d. Calcule a porcentagem: (%d / %d) · 100%% = %d%%.",
 		lam1, lam2, lam1, lam1, lam2, lam1, lam2, lam1+lam2, lam1, lam1+lam2, pct)
 
 	return generator.Problem{
@@ -295,9 +295,9 @@ func (g *nearestDistanceGen) Generate(ctx generator.GeneratorContext) generator.
 	}
 	ans := strconv.Itoa(best)
 
-	q := fmt.Sprintf("A nearest-neighbour classifier holds the training points \\((%d,%d)\\), \\((%d,%d)\\) and \\((%d,%d)\\). What is the squared distance from the origin to the nearest of them?",
+	q := fmt.Sprintf("Um classificador de vizinho mais próximo possui os pontos de treino \\((%d,%d)\\), \\((%d,%d)\\) e \\((%d,%d)\\). Qual é a distância ao quadrado da origem até o mais próximo deles?",
 		pts[0][0], pts[0][1], pts[1][0], pts[1][1], pts[2][0], pts[2][1])
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. The squared Euclidean distance from the origin (0, 0) to point (x, y) is d^2 = x^2 + y^2. A nearest-neighbour classifier selects the point minimizing this squared distance.\n\nSubgoal 2: Substitute parameters. Compute squared distance to each candidate point: d_1^2 = (%d)^2 + (%d)^2 = %d, d_2^2 = (%d)^2 + (%d)^2 = %d and d_3^2 = (%d)^2 + (%d)^2 = %d.\n\nSubgoal 3: Evaluate and simplify. Comparing squared distances min(%d, %d, %d) yields the minimum value %d at nearest point (%d, %d).",
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula geral. A distância euclidiana ao quadrado da origem (0, 0) até o ponto (x, y) é d^2 = x^2 + y^2. Um classificador de vizinho mais próximo seleciona o ponto que minimiza essa distância ao quadrado.\n\nSubobjetivo 2: Substituir os parâmetros. Calcule a distância ao quadrado até cada ponto candidato: d_1^2 = (%d)^2 + (%d)^2 = %d, d_2^2 = (%d)^2 + (%d)^2 = %d e d_3^2 = (%d)^2 + (%d)^2 = %d.\n\nSubobjetivo 3: Calcular e simplificar. Comparando as distâncias ao quadrado, min(%d, %d, %d) resulta no valor mínimo %d no ponto mais próximo (%d, %d).",
 		pts[0][0], pts[0][1], dists[0], pts[1][0], pts[1][1], dists[1], pts[2][0], pts[2][1], dists[2], dists[0], dists[1], dists[2], best, bx, by)
 
 	return generator.Problem{

@@ -49,7 +49,7 @@ func countMLVerdicts(lead string, pool []mlVerdict) generator.Problem {
 		for i, v := range chosen {
 			parts = append(parts, fmt.Sprintf("(%c) %s", 'a'+i, v.label))
 		}
-		question = fmt.Sprintf("%s %s (enter a number)", lead, strings.Join(parts, "\n"))
+		question = fmt.Sprintf("%s %s (digite um número)", lead, strings.Join(parts, "\n"))
 		if !strings.Contains(question, answer) {
 			break
 		}
@@ -58,226 +58,226 @@ func countMLVerdicts(lead string, pool []mlVerdict) generator.Problem {
 
 	var notes []string
 	for _, v := range chosen {
-		word := "false"
+		word := "falso"
 		if v.yes {
-			word = "true"
+			word = "verdadeiro"
 		}
 		notes = append(notes, fmt.Sprintf("%s: %s, %s", v.label, word, v.note))
 	}
 	return generator.Problem{
 		Question:    question,
 		Answer:      answer,
-		Explanation: fmt.Sprintf("Exactly %d of the 8 statements are true. %s", count, strings.Join(notes, " ")),
+		Explanation: fmt.Sprintf("Exatamente %d das 8 afirmações são verdadeiras. %s", count, strings.Join(notes, " ")),
 		Facts:       map[string]string{"count": answer},
 	}
 }
 
 func crossEntropyProblem() generator.Problem {
-	return countMLVerdicts("How many of these statements about cross-entropy are true?", []mlVerdict{
-		{"For a one-hot label the loss is minus the log of the predicted probability of the true class", true, "the surviving term is -log p"},
-		{"Cross-entropy is non-negative", true, "probabilities lie between 0 and 1"},
-		{"For a Bernoulli label it equals the negative log-likelihood", true, "the two expressions are the same"},
-		{"With softmax its gradient in the logits is predicted minus target", true, "the softmax Jacobian cancels the log"},
-		{"It penalises a confident wrong prediction very strongly", true, "the loss grows without bound as p tends to 0"},
-		{"Binary cross-entropy uses y log p plus (1-y) log(1-p)", true, "the label selects one term"},
-		{"For softmax logits the loss is convex", true, "the log-sum-exp form is convex"},
-		{"Cross-entropy equals KL divergence plus the entropy of the label distribution", true, "a standard decomposition"},
-		{"Cross-entropy is bounded above by 1", false, "it is unbounded as the true-class probability tends to 0"},
-		{"It ignores which class is the true one", false, "only the true-class probability enters"},
-		{"Mean squared error is always the better classification loss", false, "cross-entropy matches the probabilistic output"},
-		{"Its gradient in the logits is predicted plus target", false, "the gradient is predicted minus target"},
-		{"It applies only to regression", false, "it is the standard classification loss"},
-		{"Softmax cross-entropy is not differentiable", false, "it is differentiable everywhere"},
-		{"The loss falls when the true-class probability falls", false, "it rises in that case"},
-		{"Cross-entropy is the same quantity as accuracy", false, "accuracy counts correct labels, the loss scores probabilities"},
+	return countMLVerdicts("Quantas destas afirmações sobre entropia cruzada são verdadeiras?", []mlVerdict{
+		{"Para um rótulo one-hot a perda é menos o log da probabilidade prevista da classe verdadeira", true, "o termo sobrevivente é -log p"},
+		{"A entropia cruzada é não negativa", true, "as probabilidades estão entre 0 e 1"},
+		{"Para um rótulo de Bernoulli ela é igual à log-verossimilhança negativa", true, "as duas expressões são iguais"},
+		{"Com softmax seu gradiente nos logits é previsto menos alvo", true, "o jacobiano do softmax cancela o log"},
+		{"Ela penaliza muito fortemente uma previsão errada com alta confiança", true, "a perda cresce sem limite quando p tende a 0"},
+		{"A entropia cruzada binária usa y log p mais (1-y) log(1-p)", true, "o rótulo seleciona um termo"},
+		{"Para logits de softmax a perda é convexa", true, "a forma log-sum-exp é convexa"},
+		{"A entropia cruzada é igual à divergência KL mais a entropia da distribuição dos rótulos", true, "uma decomposição padrão"},
+		{"A entropia cruzada é limitada superiormente por 1", false, "ela é ilimitada quando a probabilidade da classe verdadeira tende a 0"},
+		{"Ela ignora qual classe é a verdadeira", false, "apenas a probabilidade da classe verdadeira entra"},
+		{"O erro quadrático médio é sempre a melhor perda de classificação", false, "a entropia cruzada corresponde à saída probabilística"},
+		{"Seu gradiente nos logits é o previsto mais o alvo", false, "o gradiente é o previsto menos o alvo"},
+		{"Ela se aplica apenas à regressão", false, "ela é a perda padrão de classificação"},
+		{"A entropia cruzada com softmax não é diferenciável", false, "ela é diferenciável em todos os pontos"},
+		{"A perda cai quando a probabilidade da classe verdadeira cai", false, "ela sobe nesse caso"},
+		{"A entropia cruzada é a mesma quantidade que a acurácia", false, "a acurácia conta rótulos corretos, a perda pontua probabilidades"},
 	})
 }
 
 func overfittingProblem() generator.Problem {
-	return countMLVerdicts("How many of these statements about overfitting are true?", []mlVerdict{
-		{"It shows as low training loss and high validation loss", true, "the gap is the signature"},
-		{"More training data usually reduces it", true, "more evidence constrains the fit"},
-		{"Regularisation usually reduces it", true, "a penalty restricts the hypothesis"},
-		{"A simpler model usually reduces it", true, "lower capacity fits noise less"},
-		{"Early stopping can reduce it", true, "training stops before noise is fitted"},
-		{"It means the model has memorised noise in the training set", true, "noise cannot generalise"},
-		{"A large train-validation gap points to variance", true, "the model is unstable across samples"},
-		{"Cross-validation can detect it", true, "held-out folds expose the gap"},
-		{"It is always a sign of a healthy model", false, "it is a failure to generalise"},
-		{"Validation loss is normally lower than training loss", false, "the reverse gap is the concern"},
-		{"Adding parameters always improves generalisation", false, "capacity can fit noise"},
-		{"Overfitting is the same as high bias", false, "it is high variance"},
-		{"Tuning on the test set is an acceptable remedy", false, "that leaks the test set"},
-		{"Dropout makes generalisation worse", false, "dropout is a regulariser"},
-		{"High training accuracy alone proves generalisation", false, "held-out performance is the test"},
-		{"It cannot occur with a small model", false, "even small models can overfit small data"},
+	return countMLVerdicts("Quantas dessas afirmações sobre overfitting são verdadeiras?", []mlVerdict{
+		{"Ela se manifesta como baixa perda de treino e alta perda de validação", true, "a diferença é a assinatura"},
+		{"Mais dados de treino geralmente a reduzem", true, "mais evidências restringem o ajuste"},
+		{"A regularização geralmente a reduz", true, "uma penalidade restringe a hipótese"},
+		{"Um modelo mais simples geralmente a reduz", true, "menor capacidade ajusta menos o ruído"},
+		{"A parada antecipada pode reduzi-la", true, "o treino para antes que o ruído seja ajustado"},
+		{"Significa que o modelo memorizou ruído no conjunto de treino", true, "o ruído não pode generalizar"},
+		{"Uma grande lacuna entre treino e validação aponta para variância", true, "o modelo é instável entre amostras"},
+		{"A validação cruzada pode detectá-la", true, "as dobras separadas expõem a lacuna"},
+		{"É sempre um sinal de um modelo saudável", false, "é uma falha em generalizar"},
+		{"A perda de validação é normalmente menor que a perda de treino", false, "a lacuna inversa é a preocupação"},
+		{"Adicionar parâmetros sempre melhora a generalização", false, "a capacidade pode ajustar ruído"},
+		{"Overfitting é o mesmo que alto viés", false, "é alta variância"},
+		{"Ajustar no conjunto de teste é um remédio aceitável", false, "isso vaza o conjunto de teste"},
+		{"Dropout piora a generalização", false, "dropout é um regularizador"},
+		{"Alta acurácia de treino sozinha prova generalização", false, "o desempenho em dados separados é o teste"},
+		{"Não pode ocorrer com um modelo pequeno", false, "até modelos pequenos podem sofrer overfitting em dados pequenos"},
 	})
 }
 
 func dropoutProblem() generator.Problem {
-	return countMLVerdicts("How many of these statements about dropout are true?", []mlVerdict{
-		{"It randomly zeroes activations during training", true, "the mask is sampled per pass"},
-		{"Inverted dropout scales survivors by 1/(1-p)", true, "the expected activation is preserved"},
-		{"It is disabled at inference", true, "prediction uses the full network"},
-		{"It acts as a regulariser", true, "it discourages reliance on single units"},
-		{"It reduces co-adaptation of neurons", true, "units cannot rely on fixed partners"},
-		{"It approximates an ensemble of subnetworks", true, "each mask is a shared-weight subnetwork"},
-		{"Here p is the probability of dropping a unit", true, "p is the drop rate"},
-		{"It is applied per activation rather than per layer", true, "each unit gets an independent mask"},
-		{"It is applied at test time", false, "the mask is off at inference"},
-		{"It increases co-adaptation", false, "it does the opposite"},
-		{"It is deterministic", false, "masks are random"},
-		{"Here p is the probability of keeping a unit", false, "the keep probability is 1-p"},
-		{"It replaces batch normalisation", false, "the two mechanisms are different"},
-		{"It is used only on the output layer", false, "it is normally used on hidden layers"},
-		{"It always lowers training loss", false, "training loss usually rises while validation improves"},
-		{"It has no effect on variance", false, "it is a variance-reducing regulariser"},
+	return countMLVerdicts("Quantas dessas afirmações sobre dropout são verdadeiras?", []mlVerdict{
+		{"Ele zera ativações aleatoriamente durante o treino", true, "a máscara é amostrada a cada passagem"},
+		{"O dropout invertido escala os sobreviventes por 1/(1-p)", true, "a ativação esperada é preservada"},
+		{"Ele é desativado na inferência", true, "a predição usa a rede completa"},
+		{"Ele atua como um regularizador", true, "ele desencoraja a dependência de unidades individuais"},
+		{"Ele reduz a coadaptação dos neurônios", true, "as unidades não podem depender de parceiros fixos"},
+		{"Ele aproxima um ensemble de sub-redes", true, "cada máscara é uma sub-rede com pesos compartilhados"},
+		{"Aqui p é a probabilidade de descartar uma unidade", true, "p é a taxa de descarte"},
+		{"É aplicado por ativação em vez de por camada", true, "cada unidade recebe uma máscara independente"},
+		{"É aplicado no momento do teste", false, "a máscara fica desativada na inferência"},
+		{"Aumenta a coadaptação", false, "faz o oposto"},
+		{"É determinístico", false, "as máscaras são aleatórias"},
+		{"Aqui p é a probabilidade de manter uma unidade", false, "a probabilidade de manter é 1-p"},
+		{"Substitui a normalização em lote", false, "os dois mecanismos são diferentes"},
+		{"É usado apenas na camada de saída", false, "normalmente é usado em camadas ocultas"},
+		{"Sempre reduz a perda de treinamento", false, "a perda de treinamento geralmente aumenta enquanto a validação melhora"},
+		{"Não tem efeito sobre a variância", false, "é um regularizador que reduz a variância"},
 	})
 }
 
 func rnnProblem() generator.Problem {
-	return countMLVerdicts("How many of these statements about recurrent networks are true?", []mlVerdict{
-		{"An RNN carries a hidden state across time steps", true, "the state is the memory"},
-		{"It shares weights across time steps", true, "the same recurrent matrix is reused"},
-		{"Vanilla RNNs can suffer from vanishing gradients", true, "repeated multiplication shrinks them"},
-		{"LSTMs use input, forget and output gates", true, "gates control the cell state"},
-		{"Unfolding an RNN gives a deep feedforward computation", true, "each time step becomes a layer"},
-		{"It can process sequences of variable length", true, "the recurrence is applied step by step"},
-		{"Training uses backpropagation through time", true, "the unfolded graph is differentiated"},
-		{"The order of the input sequence matters", true, "the state depends on the order"},
-		{"It has no weight sharing across time", false, "weights are shared"},
-		{"It is a purely feedforward network", false, "the recurrence is the defining feature"},
-		{"Its gradients are always stable", false, "they can vanish or explode"},
-		{"LSTMs have no gates", false, "they have three standard gates"},
-		{"It cannot process sequences", false, "sequences are its purpose"},
-		{"Its hidden state is independent of the past", false, "the state summarises the past"},
-		{"It has no learnable parameters", false, "it has recurrent and input weights"},
-		{"Its training order is irrelevant to the loss", false, "the sequence order changes the computation"},
+	return countMLVerdicts("Quantas dessas afirmações sobre redes recorrentes são verdadeiras?", []mlVerdict{
+		{"Uma RNN carrega um estado oculto ao longo dos passos de tempo", true, "o estado é a memória"},
+		{"Compartilha pesos ao longo dos passos de tempo", true, "a mesma matriz recorrente é reutilizada"},
+		{"RNNs simples podem sofrer com gradientes que desaparecem", true, "a multiplicação repetida os encolhe"},
+		{"LSTMs usam portas de entrada, esquecimento e saída", true, "as portas controlam o estado da célula"},
+		{"Desdobrar uma RNN dá uma computação feedforward profunda", true, "cada passo de tempo se torna uma camada"},
+		{"Pode processar sequências de comprimento variável", true, "a recorrência é aplicada passo a passo"},
+		{"O treinamento usa retropropagação através do tempo", true, "o grafo desdobrado é diferenciado"},
+		{"A ordem da sequência de entrada importa", true, "o estado depende da ordem"},
+		{"Não compartilha pesos ao longo do tempo", false, "os pesos são compartilhados"},
+		{"É uma rede puramente feedforward", false, "a recorrência é a característica definidora"},
+		{"Seus gradientes são sempre estáveis", false, "eles podem desaparecer ou explodir"},
+		{"As LSTMs não têm portas", false, "elas têm três portas padrão"},
+		{"Não consegue processar sequências", false, "sequências são o seu propósito"},
+		{"Seu estado oculto é independente do passado", false, "o estado resume o passado"},
+		{"Não tem parâmetros aprendíveis", false, "tem pesos recorrentes e de entrada"},
+		{"A ordem de treinamento é irrelevante para a perda", false, "a ordem da sequência altera a computação"},
 	})
 }
 
 func batchNormProblem() generator.Problem {
-	return countMLVerdicts("How many of these statements about batch normalisation are true?", []mlVerdict{
-		{"It normalises activations to mean 0 and variance 1", true, "the batch statistics standardise each feature"},
-		{"It has learnable scale gamma and shift beta", true, "the affine step restores capacity"},
-		{"Training uses statistics from the current batch", true, "the batch supplies the moments"},
-		{"Inference uses running averages", true, "population statistics replace batch statistics"},
-		{"It can allow a higher learning rate", true, "it stabilises the optimisation"},
-		{"It is often applied before the activation", true, "a common ordering"},
-		{"It reduces sensitivity to initialisation", true, "the normalisation controls scale"},
-		{"Its behaviour depends on batch size", true, "small batches give noisy moments"},
-		{"Training uses test-set statistics", false, "that would leak the test data"},
-		{"It has no learnable parameters", false, "gamma and beta are learned"},
-		{"It is applied only after softmax", false, "it is used throughout hidden layers"},
-		{"It is always applied after the activation", false, "the usual order is before"},
-		{"It is independent of the batch", false, "batch moments enter training"},
-		{"It replaces dropout", false, "the two are separate regularisers"},
-		{"It cannot be used in convolutional networks", false, "it is standard in CNNs"},
-		{"It removes the need for any activation function", false, "normalisation is not an activation"},
+	return countMLVerdicts("Quantas destas afirmações sobre normalização em lote são verdadeiras?", []mlVerdict{
+		{"Normaliza as ativações para média 0 e variância 1", true, "as estatísticas do lote padronizam cada característica"},
+		{"Tem escala gama e deslocamento beta aprendíveis", true, "a etapa afim restaura a capacidade"},
+		{"O treinamento usa estatísticas do lote atual", true, "o lote fornece os momentos"},
+		{"A inferência usa médias móveis", true, "estatísticas populacionais substituem as estatísticas do lote"},
+		{"Pode permitir uma taxa de aprendizado maior", true, "estabiliza a otimização"},
+		{"Costuma ser aplicada antes da ativação", true, "uma ordenação comum"},
+		{"Reduz a sensibilidade à inicialização", true, "a normalização controla a escala"},
+		{"Seu comportamento depende do tamanho do lote", true, "lotes pequenos geram momentos ruidosos"},
+		{"O treinamento usa estatísticas do conjunto de teste", false, "isso vazaria os dados de teste"},
+		{"Não tem parâmetros aprendíveis", false, "gama e beta são aprendidos"},
+		{"É aplicada apenas após o softmax", false, "é usada em todas as camadas ocultas"},
+		{"É sempre aplicada após a ativação", false, "a ordem usual é antes"},
+		{"É independente do lote", false, "os momentos do lote entram no treinamento"},
+		{"Ela substitui o dropout", false, "os dois são regularizadores separados"},
+		{"Não pode ser usada em redes convolucionais", false, "é padrão em CNNs"},
+		{"Elimina a necessidade de qualquer função de ativação", false, "normalização não é uma ativação"},
 	})
 }
 
 func rocProblem() generator.Problem {
-	return countMLVerdicts("How many of these statements about ROC curves are true?", []mlVerdict{
-		{"The axes are true positive rate and false positive rate", true, "TPR against FPR"},
-		{"An AUC of 0.5 corresponds to random ranking", true, "the diagonal is chance"},
-		{"An AUC of 1 means perfect separation", true, "every positive outranks every negative"},
-		{"The curve sweeps the classification threshold", true, "each threshold gives one point"},
-		{"AUC is invariant to class balance", true, "it ranks within classes"},
-		{"AUC equals the probability that a positive scores above a negative", true, "the ranking interpretation"},
-		{"The diagonal is the chance baseline", true, "no discrimination"},
-		{"Precision-recall is often more informative under imbalance", true, "PR focuses on the positive class"},
-		{"ROC plots precision against recall", false, "that is the PR curve"},
-		{"An AUC of 0 is the worst possible classifier", false, "0 is perfect reversed ranking"},
-		{"The AUC depends on the chosen threshold", false, "it integrates over all thresholds"},
-		{"Higher AUC always means better calibration", false, "AUC measures ranking, not calibration"},
-		{"ROC requires balanced classes", false, "it is defined for any class balance"},
-		{"AUC is the same as accuracy", false, "accuracy uses one threshold"},
-		{"ROC plots the loss against training time", false, "it plots rates"},
-		{"The threshold is fixed at 0.5 while drawing the curve", false, "the threshold varies"},
+	return countMLVerdicts("Quantas destas afirmações sobre curvas ROC são verdadeiras?", []mlVerdict{
+		{"Os eixos são taxa de verdadeiros positivos e taxa de falsos positivos", true, "TPR contra FPR"},
+		{"Uma AUC de 0,5 corresponde a uma ordenação aleatória", true, "a diagonal é o acaso"},
+		{"Uma AUC de 1 significa separação perfeita", true, "todo positivo supera todo negativo"},
+		{"A curva percorre o limiar de classificação", true, "cada limiar fornece um ponto"},
+		{"A AUC é invariante ao balanceamento de classes", true, "ela ordena dentro das classes"},
+		{"A AUC é igual à probabilidade de um positivo pontuar acima de um negativo", true, "a interpretação de ordenação"},
+		{"A diagonal é a linha de base do acaso", true, "nenhuma discriminação"},
+		{"Precisão-revocação costuma ser mais informativa sob desbalanceamento", true, "PR foca na classe positiva"},
+		{"ROC plota precisão contra revocação", false, "essa é a curva PR"},
+		{"Uma AUC de 0 é o pior classificador possível", false, "0 é ordenação perfeitamente invertida"},
+		{"A AUC depende do limiar escolhido", false, "integra sobre todos os limiares"},
+		{"AUC maior sempre significa melhor calibração", false, "AUC mede ordenação, não calibração"},
+		{"ROC exige classes balanceadas", false, "é definida para qualquer balanceamento de classes"},
+		{"AUC é o mesmo que acurácia", false, "a acurácia usa um único limiar"},
+		{"ROC plota a perda em função do tempo de treinamento", false, "plota taxas"},
+		{"O limiar é fixado em 0,5 ao traçar a curva", false, "o limiar varia"},
 	})
 }
 
 func transformerProblem() generator.Problem {
-	return countMLVerdicts("How many of these statements about transformers are true?", []mlVerdict{
-		{"Self-attention compares every token with every other token", true, "all query-key pairs are scored"},
-		{"With n tokens the attention score matrix is n by n", true, "one row per query"},
-		{"Multi-head attention splits the model width across heads", true, "each head has width d_model/h"},
-		{"Positional encoding supplies order information", true, "attention alone is permutation equivariant"},
-		{"Attention costs O(n^2) in sequence length", true, "the score matrix is quadratic"},
-		{"Layer normalisation is used in the block", true, "it stabilises training"},
-		{"Residual connections are used in the block", true, "they carry information across layers"},
-		{"A decoder uses a causal mask", true, "it prevents looking ahead"},
-		{"It is built on a recurrent state", false, "there is no recurrence"},
-		{"Attention is linear in sequence length", false, "the score matrix is quadratic"},
-		{"No positional information is needed", false, "order must be injected"},
-		{"It uses only one attention head", false, "multi-head attention is standard"},
-		{"Attention weights are left unnormalised", false, "softmax normalises them"},
-		{"A decoder may attend to future tokens", false, "the causal mask blocks them"},
-		{"It has no residual connections", false, "residuals are standard"},
-		{"It only accepts a fixed sequence length", false, "variable lengths are padded or packed"},
+	return countMLVerdicts("Quantas destas afirmações sobre transformers são verdadeiras?", []mlVerdict{
+		{"A autoatenção compara cada token com todos os outros tokens", true, "todos os pares consulta-chave são pontuados"},
+		{"Com n tokens, a matriz de pontuações de atenção é n por n", true, "uma linha por consulta"},
+		{"A atenção multi-cabeça divide a largura do modelo entre as cabeças", true, "cada cabeça tem largura d_model/h"},
+		{"A codificação posicional fornece informação de ordem", true, "a atenção sozinha é equivariante a permutações"},
+		{"A atenção custa O(n^2) no comprimento da sequência", true, "a matriz de pontuações é quadrática"},
+		{"A normalização de camada é usada no bloco", true, "ela estabiliza o treinamento"},
+		{"Conexões residuais são usadas no bloco", true, "elas carregam informação entre camadas"},
+		{"Um decodificador usa uma máscara causal", true, "ela impede olhar para frente"},
+		{"É construído sobre um estado recorrente", false, "não há recorrência"},
+		{"A atenção é linear no comprimento da sequência", false, "a matriz de pontuações é quadrática"},
+		{"Nenhuma informação posicional é necessária", false, "a ordem deve ser injetada"},
+		{"Usa apenas uma cabeça de atenção", false, "a atenção multi-cabeça é o padrão"},
+		{"Os pesos de atenção ficam sem normalização", false, "o softmax os normaliza"},
+		{"Um decodificador pode atender a tokens futuros", false, "a máscara causal os bloqueia"},
+		{"Não tem conexões residuais", false, "residuais são padrão"},
+		{"Aceita apenas um comprimento de sequência fixo", false, "comprimentos variáveis são preenchidos ou empacotados"},
 	})
 }
 
 func ganProblem() generator.Problem {
-	return countMLVerdicts("How many of these statements about GANs are true?", []mlVerdict{
-		{"A GAN trains a generator and a discriminator", true, "two competing networks"},
-		{"Training is a minimax game", true, "each player optimises against the other"},
-		{"At the Nash equilibrium the discriminator outputs 0.5", true, "real and fake are indistinguishable"},
-		{"Mode collapse means the generator covers few modes", true, "diversity is lost"},
-		{"Wasserstein GAN uses an earth-mover distance", true, "the critic estimates it"},
-		{"The discriminator supplies a gradient to the generator", true, "the generator learns through D"},
-		{"Training is adversarial", true, "the two losses oppose each other"},
-		{"The discriminator classifies real against fake", true, "that is its task"},
-		{"It trains a single network", false, "there are two networks"},
-		{"The generator outputs class labels", false, "it outputs samples"},
-		{"Training is always stable", false, "instability is common"},
-		{"Mode collapse is a sign of healthy training", false, "it is a failure mode"},
-		{"The discriminator is never trained", false, "it is trained alongside G"},
-		{"A GAN gives an explicit likelihood", false, "it is implicit"},
-		{"The generator has no latent input", false, "it maps noise to samples"},
-		{"The discriminator outputs one of ten classes", false, "it outputs a real-fake score"},
+	return countMLVerdicts("Quantas destas afirmações sobre GANs são verdadeiras?", []mlVerdict{
+		{"Uma GAN treina um gerador e um discriminador", true, "duas redes concorrentes"},
+		{"O treinamento é um jogo minimax", true, "cada jogador otimiza contra o outro"},
+		{"No equilíbrio de Nash o discriminador produz 0,5", true, "real e falso são indistinguíveis"},
+		{"Colapso de modo significa que o gerador cobre poucos modos", true, "a diversidade é perdida"},
+		{"A GAN de Wasserstein usa uma distância de transporte de terra", true, "o crítico a estima"},
+		{"O discriminador fornece um gradiente ao gerador", true, "o gerador aprende através de D"},
+		{"O treinamento é adversarial", true, "as duas perdas se opõem"},
+		{"O discriminador classifica real contra falso", true, "essa é a sua tarefa"},
+		{"Treina uma única rede", false, "há duas redes"},
+		{"O gerador produz rótulos de classe", false, "ele produz amostras"},
+		{"O treinamento é sempre estável", false, "a instabilidade é comum"},
+		{"O colapso de modo é um sinal de treinamento saudável", false, "é um modo de falha"},
+		{"O discriminador nunca é treinado", false, "ele é treinado junto com G"},
+		{"Uma GAN fornece uma verossimilhança explícita", false, "ela é implícita"},
+		{"O gerador não tem entrada latente", false, "ele mapeia ruído para amostras"},
+		{"O discriminador produz uma entre dez classes", false, "ele produz uma pontuação real-falso"},
 	})
 }
 
 func adamProblem() generator.Problem {
-	return countMLVerdicts("How many of these statements about Adam are true?", []mlVerdict{
-		{"It maintains first and second moment estimates", true, "mean and squared gradient"},
-		{"It applies bias correction to both moments", true, "the initial zeros are corrected"},
-		{"The defaults are beta1 0.9 and beta2 0.999", true, "standard settings"},
-		{"It adapts the step size per parameter", true, "each weight has its own rate"},
-		{"It combines momentum with RMSProp scaling", true, "a hybrid method"},
-		{"The update is eta times m-hat over the square root of v-hat plus epsilon", true, "the Adam rule"},
-		{"It is an adaptive optimiser", true, "the effective rate varies"},
-		{"With beta 0.9 the memory horizon is about 10 steps", true, "1/(1-beta)"},
-		{"It uses one global step size", false, "the rate is per parameter"},
-		{"It skips bias correction", false, "bias correction is central"},
-		{"It tracks only the first moment", false, "it tracks both moments"},
-		{"The default beta1 is 0.999", false, "that is beta2"},
-		{"It requires a convex loss", false, "it is used for nonconvex networks"},
-		{"It is exactly stochastic gradient descent", false, "it is adaptive"},
-		{"The second moment is the raw gradient", false, "it is the squared gradient average"},
-		{"It has no epsilon term", false, "epsilon stabilises the division"},
+	return countMLVerdicts("Quantas dessas afirmações sobre o Adam são verdadeiras?", []mlVerdict{
+		{"Ele mantém estimativas do primeiro e do segundo momento", true, "média e gradiente ao quadrado"},
+		{"Ele aplica correção de viés a ambos os momentos", true, "os zeros iniciais são corrigidos"},
+		{"Os padrões são beta1 0,9 e beta2 0,999", true, "configurações padrão"},
+		{"Ele adapta o tamanho do passo por parâmetro", true, "cada peso tem sua própria taxa"},
+		{"Ele combina momento com o escalonamento do RMSProp", true, "um método híbrido"},
+		{"A atualização é eta vezes m-chapéu sobre a raiz quadrada de v-chapéu mais épsilon", true, "a regra do Adam"},
+		{"É um otimizador adaptativo", true, "a taxa efetiva varia"},
+		{"Com beta 0,9 o horizonte de memória é de cerca de 10 passos", true, "1/(1-beta)"},
+		{"Ele usa um único tamanho de passo global", false, "a taxa é por parâmetro"},
+		{"Ele ignora a correção de viés", false, "a correção de viés é central"},
+		{"Ele rastreia apenas o primeiro momento", false, "ele rastreia ambos os momentos"},
+		{"O beta1 padrão é 0,999", false, "esse é o beta2"},
+		{"Ele exige uma perda convexa", false, "ele é usado para redes não convexas"},
+		{"É exatamente o gradiente descendente estocástico", false, "ele é adaptativo"},
+		{"O segundo momento é o gradiente bruto", false, "é a média dos gradientes ao quadrado"},
+		{"Não tem termo épsilon", false, "o épsilon estabiliza a divisão"},
 	})
 }
 
 func augmentationProblem() generator.Problem {
-	return countMLVerdicts("How many of these statements about data augmentation are true?", []mlVerdict{
-		{"It increases the variety of the training data", true, "transforms create new views"},
-		{"It usually reduces overfitting", true, "more variety constrains the fit"},
-		{"It is applied during training", true, "test data stays clean"},
-		{"Mixup and cutout are augmentation methods", true, "both create altered samples"},
-		{"It can approximate invariance to a transform", true, "the model sees transformed copies"},
-		{"It acts as a regulariser", true, "it restricts what the model can rely on"},
-		{"It uses label-preserving transforms", true, "the label must remain correct"},
-		{"It can improve robustness", true, "more varied inputs are covered"},
-		{"It is applied at test time", false, "that would change the evaluation"},
-		{"It replaces the model", false, "it changes the data"},
-		{"It guarantees higher accuracy", false, "no method guarantees it"},
-		{"It increases overfitting", false, "it normally reduces it"},
-		{"It only ever uses horizontal flips", false, "many transforms exist"},
-		{"It may change labels arbitrarily", false, "transforms must preserve the label"},
-		{"It has no regularisation effect", false, "it is a regulariser"},
-		{"It makes the dataset smaller", false, "it expands the effective data"},
+	return countMLVerdicts("Quantas dessas afirmações sobre aumento de dados são verdadeiras?", []mlVerdict{
+		{"Aumenta a variedade dos dados de treinamento", true, "as transformações criam novas visões"},
+		{"Geralmente reduz o sobreajuste", true, "mais variedade restringe o ajuste"},
+		{"É aplicado durante o treinamento", true, "os dados de teste permanecem limpos"},
+		{"Mixup e cutout são métodos de aumento de dados", true, "ambos criam amostras alteradas"},
+		{"Pode aproximar a invariância a uma transformação", true, "o modelo vê cópias transformadas"},
+		{"Ele atua como um regularizador", true, "restringe aquilo em que o modelo pode se basear"},
+		{"Usa transformações que preservam o rótulo", true, "o rótulo deve permanecer correto"},
+		{"Pode melhorar a robustez", true, "entradas mais variadas são cobertas"},
+		{"É aplicado no momento do teste", false, "isso mudaria a avaliação"},
+		{"Substitui o modelo", false, "altera os dados"},
+		{"Garante maior acurácia", false, "nenhum método garante isso"},
+		{"Aumenta o sobreajuste", false, "normalmente o reduz"},
+		{"Usa apenas espelhamentos horizontais", false, "existem muitas transformações"},
+		{"Pode alterar os rótulos arbitrariamente", false, "as transformações devem preservar o rótulo"},
+		{"Não tem efeito de regularização", false, "é um regularizador"},
+		{"Torna o conjunto de dados menor", false, "expande os dados efetivos"},
 	})
 }

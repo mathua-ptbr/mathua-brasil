@@ -21,16 +21,16 @@ func (g *lpStandardFormGen) Generate(ctx generator.GeneratorContext) generator.P
 	case 1:
 		a, b, x, y := limit(1, 6), limit(1, 6), limit(1, 6), limit(1, 6)
 		c := a*x + b*y + limit(1, 9)
-		return at(kp, fmt.Sprintf("The constraint %d x + %d y ≤ %d is rewritten in standard form with a slack variable s. At (x, y) = (%d, %d), enter s.", a, b, c, x, y), c-a*x-b*y,
-			fmt.Sprintf("The slack is c - ax - by = %d - %d - %d = %d.", c, a*x, b*y, c-a*x-b*y))
+		return at(kp, fmt.Sprintf("A restrição %d x + %d y ≤ %d é reescrita na forma padrão com uma variável de folga s. Em (x, y) = (%d, %d), informe s.", a, b, c, x, y), c-a*x-b*y,
+			fmt.Sprintf("A folga é c - ax - by = %d - %d - %d = %d.", c, a*x, b*y, c-a*x-b*y))
 	case 2:
 		vars, ineq := limit(2, 6), limit(1, 5)
-		return at(kp, fmt.Sprintf("A linear program has %d decision variables and %d inequality constraints. Converting to standard form adds one slack variable per inequality. Enter the number of variables in the standard form.", vars, ineq), vars+ineq,
-			fmt.Sprintf("%d decision variables plus %d slack variables gives %d variables.", vars, ineq, vars+ineq))
+		return at(kp, fmt.Sprintf("Um programa linear tem %d variáveis de decisão e %d restrições de desigualdade. Converter para a forma padrão adiciona uma variável de folga por desigualdade. Informe o número de variáveis na forma padrão.", vars, ineq), vars+ineq,
+			fmt.Sprintf("%d variáveis de decisão mais %d variáveis de folga resultam em %d variáveis.", vars, ineq, vars+ineq))
 	default:
 		n, m := limit(6, 20), limit(2, 4)
-		return at(kp, fmt.Sprintf("A standard-form linear program has %d variables and %d equality constraints, with a full-rank constraint matrix. Enter the number of nonbasic variables.", n, m), n-m,
-			fmt.Sprintf("A basic solution sets n - m variables to zero, so %d - %d = %d variables are nonbasic.", n, m, n-m))
+		return at(kp, fmt.Sprintf("Um programa linear na forma padrão tem %d variáveis e %d restrições de igualdade, com matriz de restrições de posto completo. Informe o número de variáveis não básicas.", n, m), n-m,
+			fmt.Sprintf("Uma solução básica define n - m variáveis como zero, então %d - %d = %d variáveis são não básicas.", n, m, n-m))
 	}
 }
 
@@ -47,17 +47,17 @@ func (g *basicSolutionGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		a, c, d := limit(1, 4), limit(1, 3), limit(1, 4)
 		x, y := limit(1, 9), limit(1, 9)
 		b1, b2 := a*x, c*x+d*y
-		return at(kp, fmt.Sprintf("A basis produces the equations %d x = %d and %d x + %d y = %d. Enter the basic variable x.", a, b1, c, d, b2), x,
-			fmt.Sprintf("The first equation gives x = %d / %d = %d, and the second then gives y = %d.", b1, a, x, y))
+		return at(kp, fmt.Sprintf("Uma base produz as equações %d x = %d e %d x + %d y = %d. Informe a variável básica x.", a, b1, c, d, b2), x,
+			fmt.Sprintf("A primeira equação dá x = %d / %d = %d, e a segunda então dá y = %d.", b1, a, x, y))
 	case 2:
 		a, b, x, y := limit(2, 6), limit(1, 5), limit(1, 9), limit(1, 9)
 		slack := limit(0, 9)
-		return at(kp, fmt.Sprintf("A basic solution has x = %d and y = %d, and the constraint is %d x + %d y ≤ %d. Enter its slack.", x, y, a, b, a*x+b*y+slack), slack,
-			fmt.Sprintf("ax + by = %d·%d + %d·%d = %d, so the slack is %d - %d = %d.", a, x, b, y, a*x+b*y, a*x+b*y+slack, a*x+b*y, slack))
+		return at(kp, fmt.Sprintf("Uma solução básica tem x = %d e y = %d, e a restrição é %d x + %d y ≤ %d. Informe sua folga.", x, y, a, b, a*x+b*y+slack), slack,
+			fmt.Sprintf("ax + by = %d·%d + %d·%d = %d, então a folga é %d - %d = %d.", a, x, b, y, a*x+b*y, a*x+b*y+slack, a*x+b*y, slack))
 	default:
 		n, m := limit(4, 13), limit(2, 4)
-		return at(kp, fmt.Sprintf("A standard-form LP has %d variables and %d constraints. Enter the number of bases, that is the number of ways to choose %d basic columns.", n, m, m), binomial(n, m),
-			fmt.Sprintf("Choosing %d columns from %d gives %d bases.", m, n, binomial(n, m)))
+		return at(kp, fmt.Sprintf("Um PL na forma padrão tem %d variáveis e %d restrições. Informe o número de bases, ou seja, o número de maneiras de escolher %d colunas básicas.", n, m, m), binomial(n, m),
+			fmt.Sprintf("Escolher %d colunas entre %d dá %d bases.", m, n, binomial(n, m)))
 	}
 }
 
@@ -72,16 +72,16 @@ func (g *simplexPivotGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	switch kp {
 	case 1:
 		worst := -limit(1, 9)
-		return at(kp, fmt.Sprintf("The reduced costs of three entering candidates are %d, %d and %d. Enter the most negative reduced cost, which the pivoting rule selects.", worst, worst+limit(0, 4), worst+limit(0, 6)), worst,
-			fmt.Sprintf("The most negative coefficient is %d, so that column enters the basis.", worst))
+		return at(kp, fmt.Sprintf("Os custos reduzidos de três candidatos a entrar são %d, %d e %d. Informe o custo reduzido mais negativo, que a regra de pivoteamento seleciona.", worst, worst+limit(0, 4), worst+limit(0, 6)), worst,
+			fmt.Sprintf("O coeficiente mais negativo é %d, então essa coluna entra na base.", worst))
 	case 2:
 		a, b, val := limit(1, 4), limit(1, 5), limit(1, 9)
-		return at(kp, fmt.Sprintf("In a ratio test the row has entries %d and %d, and the right-hand side is %d. Enter the ratio for the first entry, rounded down.", a, b, val), val/a,
-			fmt.Sprintf("The ratio is %d / %d, which rounds down to %d.", val, a, val/a))
+		return at(kp, fmt.Sprintf("Em um teste de razão, a linha tem entradas %d e %d, e o lado direito é %d. Insira a razão para a primeira entrada, arredondada para baixo.", a, b, val), val/a,
+			fmt.Sprintf("A razão é %d / %d, que arredonda para baixo como %d.", val, a, val/a))
 	default:
 		pivot, factor, entry := limit(2, 6), limit(1, 4), limit(1, 9)
-		return at(kp, fmt.Sprintf("A pivot divides its row by %d. Another row is updated as new = old - %d·pivot_row. Its current entry in the pivot column is %d, so new = old - %d·1. Enter the new entry when old = %d.", pivot, factor, factor, factor, entry), entry-factor,
-			fmt.Sprintf("The update is %d - %d·1 = %d.", entry, factor, entry-factor))
+		return at(kp, fmt.Sprintf("Um pivô divide sua linha por %d. Outra linha é atualizada como nova = antiga - %d·linha_pivô. Sua entrada atual na coluna do pivô é %d, então nova = antiga - %d·1. Insira a nova entrada quando antiga = %d.", pivot, factor, factor, factor, entry), entry-factor,
+			fmt.Sprintf("A atualização é %d - %d·1 = %d.", entry, factor, entry-factor))
 	}
 }
 
@@ -96,16 +96,16 @@ func (g *lpDualGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	switch kp {
 	case 1:
 		b := limit(2, 20)
-		return at(kp, fmt.Sprintf("A primal maximization has the right-hand side b = (%d, %d). Its dual minimizes bᵀy. Enter the coefficient of y1 in the dual objective.", b, limit(2, 20)), b,
-			fmt.Sprintf("The dual objective is %d y1 + ... so the coefficient of y1 is %d.", b, b))
+		return at(kp, fmt.Sprintf("Um problema primal de maximização tem o lado direito b = (%d, %d). Seu dual minimiza bᵀy. Insira o coeficiente de y1 na função objetivo dual.", b, limit(2, 20)), b,
+			fmt.Sprintf("A função objetivo dual é %d y1 + ... então o coeficiente de y1 é %d.", b, b))
 	case 2:
 		m := limit(3, 30)
-		return at(kp, fmt.Sprintf("A primal problem has %d inequality constraints. Enter the number of dual variables.", m), m,
-			fmt.Sprintf("One dual variable belongs to each primal constraint, so there are %d.", m))
+		return at(kp, fmt.Sprintf("Um problema primal tem %d restrições de desigualdade. Insira o número de variáveis duais.", m), m,
+			fmt.Sprintf("Cada variável dual pertence a uma restrição primal, então há %d.", m))
 	default:
 		n, m := limit(2, 6), limit(7, 20)
-		return at(kp, fmt.Sprintf("A primal problem has %d variables and %d constraints. Enter the number of dual variables minus the number of primal variables.", n, m), m-n,
-			fmt.Sprintf("The dual has %d variables, so %d - %d = %d.", m, m, n, m-n))
+		return at(kp, fmt.Sprintf("Um problema primal tem %d variáveis e %d restrições. Insira o número de variáveis duais menos o número de variáveis primais.", n, m), m-n,
+			fmt.Sprintf("O dual tem %d variáveis, então %d - %d = %d.", m, m, n, m-n))
 	}
 }
 
@@ -120,17 +120,17 @@ func (g *dualFunctionGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	switch kp {
 	case 1:
 		c, y, a, x, b := limit(2, 9), limit(1, 5), limit(1, 3), limit(1, 8), limit(1, 9)
-		return at(kp, fmt.Sprintf("For L(x, y) = %d x - %d(%d x - %d) with x = %d, enter L.", c, y, a, b, x), c*x-y*(a*x-b),
+		return at(kp, fmt.Sprintf("Para L(x, y) = %d x - %d(%d x - %d) com x = %d, insira L.", c, y, a, b, x), c*x-y*(a*x-b),
 			fmt.Sprintf("L = %d·%d - %d(%d·%d - %d) = %d.", c, x, y, a, x, b, c*x-y*(a*x-b)))
 	case 2:
 		c, b := limit(2, 9), limit(1, 20)
 		y := c
-		return at(kp, fmt.Sprintf("The Lagrangian is %d x - y(x - %d) over x ≥ 0. At the dual-optimal y = %d the x coefficient vanishes and the dual value is y b. Enter that value.", c, b, y), y*b,
-			fmt.Sprintf("With y = %d the value is %d·%d = %d.", y, y, b, y*b))
+		return at(kp, fmt.Sprintf("O lagrangiano é %d x - y(x - %d) sobre x ≥ 0. No y dual-ótimo = %d o coeficiente de x se anula e o valor dual é y b. Insira esse valor.", c, b, y), y*b,
+			fmt.Sprintf("Com y = %d o valor é %d·%d = %d.", y, y, b, y*b))
 	default:
 		p, d := limit(10, 60), limit(1, 9)
-		return at(kp, fmt.Sprintf("A primal feasible value is %d and a dual feasible value is %d. Enter the duality gap p - d.", p, p-d), d,
-			fmt.Sprintf("The gap is %d - %d = %d, which weak duality keeps nonnegative.", p, p-d, d))
+		return at(kp, fmt.Sprintf("Um valor primal viável é %d e um valor dual viável é %d. Insira a lacuna de dualidade p - d.", p, p-d), d,
+			fmt.Sprintf("A lacuna é %d - %d = %d, que a dualidade fraca mantém não negativa.", p, p-d, d))
 	}
 }
 
@@ -145,18 +145,18 @@ func (g *weakDualityGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	switch kp {
 	case 1:
 		p, d := limit(20, 90), limit(1, 15)
-		return at(kp, fmt.Sprintf("A primal feasible objective is %d and a dual feasible objective is %d. Enter the gap.", p, p-d), d,
-			fmt.Sprintf("%d - %d = %d, and weak duality says the gap cannot be negative.", p, p-d, d))
+		return at(kp, fmt.Sprintf("Um objetivo primal viável é %d e um objetivo dual viável é %d. Insira a lacuna.", p, p-d), d,
+			fmt.Sprintf("%d - %d = %d, e a dualidade fraca diz que a lacuna não pode ser negativa.", p, p-d, d))
 	case 2:
 		a := limit(1, 4)
 		c := a*limit(1, 5) + limit(0, 4)
 		y := limit(1, c/a)
-		return at(kp, fmt.Sprintf("A dual-feasible y has Aᵀy ≤ c. For a column with a = %d, y = %d and c = %d, enter the reduced cost c - a y.", a, y, c), c-a*y,
-			fmt.Sprintf("The reduced cost is %d - %d·%d = %d, which dual feasibility keeps nonnegative.", c, a, y, c-a*y))
+		return at(kp, fmt.Sprintf("Um y dual-viável tem Aᵀy ≤ c. Para uma coluna com a = %d, y = %d e c = %d, insira o custo reduzido c - a y.", a, y, c), c-a*y,
+			fmt.Sprintf("O custo reduzido é %d - %d·%d = %d, que a viabilidade dual mantém não negativo.", c, a, y, c-a*y))
 	default:
 		p, d := limit(30, 80), limit(2, 20)
-		return at(kp, fmt.Sprintf("For a minimization, a dual feasible lower bound is %d and a primal feasible value is %d. Enter the gap.", d, d+p), p,
-			fmt.Sprintf("The gap is %d - %d = %d.", d+p, d, p))
+		return at(kp, fmt.Sprintf("Para uma minimização, um limite inferior dual viável é %d e um valor primal viável é %d. Insira a lacuna.", d, d+p), p,
+			fmt.Sprintf("A lacuna é %d - %d = %d.", d+p, d, p))
 	}
 }
 
@@ -171,16 +171,16 @@ func (g *strongDualityGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	switch kp {
 	case 1:
 		opt := limit(10, 80)
-		return at(kp, fmt.Sprintf("A convex problem satisfies Slater's condition. Its dual optimum is %d and strong duality holds. Enter the primal optimum.", opt), opt,
-			fmt.Sprintf("Strong duality makes the two optima equal, so the primal optimum is %d.", opt))
+		return at(kp, fmt.Sprintf("Um problema convexo satisfaz a condição de Slater. Seu ótimo dual é %d e a dualidade forte vale. Insira o ótimo primal.", opt), opt,
+			fmt.Sprintf("A dualidade forte faz os dois ótimos serem iguais, então o ótimo primal é %d.", opt))
 	case 2:
 		y, b := limit(1, 6), limit(2, 20)
-		return at(kp, fmt.Sprintf("At a primal-dual optimum the multiplier y = %d is positive and the constraint is a x - %d ≤ 0. Complementary slackness forces it tight. Enter a x.", y, b), b,
-			fmt.Sprintf("A positive multiplier forces zero slack, so a x = %d.", b))
+		return at(kp, fmt.Sprintf("Em um ótimo primal-dual o multiplicador y = %d é positivo e a restrição é a x - %d ≤ 0. A folga complementar força que ela seja ativa. Insira a x.", y, b), b,
+			fmt.Sprintf("Um multiplicador positivo força folga zero, então a x = %d.", b))
 	default:
 		p, d := limit(20, 60), limit(1, 8)
-		return at(kp, fmt.Sprintf("A primal value is %d and a dual value is %d. Enter the gap as a percentage of the primal value, rounded down.", p, p-d), d*100/p,
-			fmt.Sprintf("The gap is %d, which is %d percent of %d.", d, d*100/p, p))
+		return at(kp, fmt.Sprintf("Um valor primal é %d e um valor dual é %d. Insira a lacuna como porcentagem do valor primal, arredondada para baixo.", p, p-d), d*100/p,
+			fmt.Sprintf("A lacuna é %d, que é %d por cento de %d.", d, d*100/p, p))
 	}
 }
 
@@ -195,17 +195,17 @@ func (g *complementarySlacknessGen) Generate(ctx generator.GeneratorContext) gen
 	switch kp {
 	case 1:
 		slack, mult := limit(0, 6), limit(1, 5)
-		return at(kp, fmt.Sprintf("At a candidate point a constraint has slack %d and multiplier %d. Enter the product multiplier·slack, which complementary slackness requires to be zero at an optimum.", slack, mult), mult*slack,
-			fmt.Sprintf("The product is %d·%d = %d. At an optimum it must vanish, so a nonzero product rejects the candidate.", mult, slack, mult*slack))
+		return at(kp, fmt.Sprintf("Em um ponto candidato uma restrição tem folga %d e multiplicador %d. Insira o produto multiplicador·folga, que a folga complementar exige ser zero em um ótimo.", slack, mult), mult*slack,
+			fmt.Sprintf("O produto é %d·%d = %d. Em um ótimo ele deve se anular, então um produto não nulo rejeita o candidato.", mult, slack, mult*slack))
 	case 2:
 		tight, slack := limit(1, 6), limit(1, 9)
-		return at(kp, fmt.Sprintf("At a candidate optimum one constraint is tight with multiplier %d and another has positive slack %d. Complementary slackness forces the second multiplier to zero. Enter the sum of the two multipliers.", tight, slack), tight,
-			fmt.Sprintf("The tight constraint contributes %d and the slack constraint contributes 0, so the sum is %d.", tight, tight))
+		return at(kp, fmt.Sprintf("Em um ótimo candidato uma restrição é ativa com multiplicador %d e outra tem folga positiva %d. A folga complementar força o segundo multiplicador a zero. Insira a soma dos dois multiplicadores.", tight, slack), tight,
+			fmt.Sprintf("A restrição ativa contribui com %d e a restrição com folga contribui com 0, então a soma é %d.", tight, tight))
 	default:
 		a, y, x, slack := limit(1, 4), limit(1, 5), limit(1, 6), limit(0, 9)
 		b := a*x + slack
-		return at(kp, fmt.Sprintf("A multiplier is y = %d, the constraint is %d x ≤ %d and x = %d. Enter y·(%d - %d x).", y, a, b, x, b, a), y*slack,
-			fmt.Sprintf("The slack is %d - %d·%d = %d, so the complementary term is %d·%d = %d.", b, a, x, slack, y, slack, y*slack))
+		return at(kp, fmt.Sprintf("Um multiplicador é y = %d, a restrição é %d x ≤ %d e x = %d. Insira y·(%d - %d x).", y, a, b, x, b, a), y*slack,
+			fmt.Sprintf("A folga é %d - %d·%d = %d, então o termo complementar é %d·%d = %d.", b, a, x, slack, y, slack, y*slack))
 	}
 }
 
@@ -220,16 +220,16 @@ func (g *shadowPriceGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	switch kp {
 	case 1:
 		opt, price, delta := limit(20, 70), limit(1, 6), limit(1, 5)
-		return at(kp, fmt.Sprintf("A constraint has shadow price %d and its right-hand side rises by %d. Enter the new optimal objective when the old optimum was %d.", price, delta, opt), opt+price*delta,
-			fmt.Sprintf("The objective rises by %d·%d = %d, so the new value is %d.", price, delta, price*delta, opt+price*delta))
+		return at(kp, fmt.Sprintf("Uma restrição tem preço sombra %d e seu lado direito aumenta em %d. Insira o novo objetivo ótimo quando o ótimo antigo era %d.", price, delta, opt), opt+price*delta,
+			fmt.Sprintf("O objetivo aumenta em %d·%d = %d, então o novo valor é %d.", price, delta, price*delta, opt+price*delta))
 	case 2:
 		opt, price, delta := limit(15, 60), limit(1, 5), limit(1, 4)
-		return at(kp, fmt.Sprintf("A right-hand side falls by %d and its shadow price is %d. Enter the change in the optimal objective, using a negative number for a decrease, when the old optimum was %d.", delta, price, opt), -price*delta,
-			fmt.Sprintf("The change is -%d·%d = %d, giving an objective of %d.", price, delta, -price*delta, opt-price*delta))
+		return at(kp, fmt.Sprintf("Um lado direito diminui em %d e seu preço-sombra é %d. Informe a variação do objetivo ótimo, usando um número negativo para uma diminuição, quando o ótimo antigo era %d.", delta, price, opt), -price*delta,
+			fmt.Sprintf("A variação é -%d·%d = %d, resultando em um objetivo de %d.", price, delta, -price*delta, opt-price*delta))
 	default:
 		p1, p2 := limit(2, 9), limit(1, 8)
-		return at(kp, fmt.Sprintf("One constraint has shadow price %d and another has shadow price %d. Enter the difference of the larger minus the smaller.", p1, p2), absInt(p1-p2),
-			fmt.Sprintf("The larger price is %d, the smaller is %d and the difference is %d.", maxInt(p1, p2), minInt(p1, p2), absInt(p1-p2)))
+		return at(kp, fmt.Sprintf("Uma restrição tem preço-sombra %d e outra tem preço-sombra %d. Informe a diferença do maior menos o menor.", p1, p2), absInt(p1-p2),
+			fmt.Sprintf("O maior preço é %d, o menor é %d e a diferença é %d.", maxInt(p1, p2), minInt(p1, p2), absInt(p1-p2)))
 	}
 }
 
@@ -244,17 +244,17 @@ func (g *lpSensitivityGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	switch kp {
 	case 1:
 		low, high := limit(1, 9), limit(10, 20)
-		return at(kp, fmt.Sprintf("The allowable range for a right-hand side is [%d, %d]. Enter its width.", low, high), high-low,
-			fmt.Sprintf("The width is %d - %d = %d.", high, low, high-low))
+		return at(kp, fmt.Sprintf("O intervalo admissível para um lado direito é [%d, %d]. Informe sua largura.", low, high), high-low,
+			fmt.Sprintf("A largura é %d - %d = %d.", high, low, high-low))
 	case 2:
 		c, a, y := limit(2, 8), limit(1, 4), limit(1, 5)
 		newC := c + limit(1, 6)
-		return at(kp, fmt.Sprintf("A reduced cost is c - a y with c = %d, a = %d and y = %d. After c rises to %d, enter the new reduced cost.", c, a, y, newC), newC-a*y,
-			fmt.Sprintf("The new reduced cost is %d - %d·%d = %d. A negative value would make the variable enter the basis.", newC, a, y, newC-a*y))
+		return at(kp, fmt.Sprintf("Um custo reduzido é c - a y com c = %d, a = %d e y = %d. Depois que c aumenta para %d, informe o novo custo reduzido.", c, a, y, newC), newC-a*y,
+			fmt.Sprintf("O novo custo reduzido é %d - %d·%d = %d. Um valor negativo faria a variável entrar na base.", newC, a, y, newC-a*y))
 	default:
 		opt, price, delta := limit(10, 50), limit(1, 5), limit(1, 4)
-		return at(kp, fmt.Sprintf("A coefficient change raises the optimal objective by shadow price %d times a right-hand change of %d. Enter the new optimum when the old optimum was %d.", price, delta, opt), opt+price*delta,
-			fmt.Sprintf("The rise is %d·%d = %d, so the new optimum is %d.", price, delta, price*delta, opt+price*delta))
+		return at(kp, fmt.Sprintf("Uma mudança de coeficiente aumenta o objetivo ótimo em preço-sombra %d vezes uma variação do lado direito de %d. Informe o novo ótimo quando o ótimo antigo era %d.", price, delta, opt), opt+price*delta,
+			fmt.Sprintf("O aumento é %d·%d = %d, então o novo ótimo é %d.", price, delta, price*delta, opt+price*delta))
 	}
 }
 
@@ -269,17 +269,17 @@ func (g *kktGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	switch kp {
 	case 1:
 		gradF, mult, gradG := limit(2, 12), limit(1, 5), limit(1, 6)
-		return at(kp, fmt.Sprintf("A candidate has gradient of the objective equal to %d and multiplier %d times a constraint gradient of %d. Enter the stationarity residual grad f + mult·grad g.", gradF, mult, gradG), gradF+mult*gradG,
-			fmt.Sprintf("The residual is %d + %d·%d = %d; KKT needs it to be zero.", gradF, mult, gradG, gradF+mult*gradG))
+		return at(kp, fmt.Sprintf("Um candidato tem gradiente do objetivo igual a %d e multiplicador %d vezes um gradiente de restrição de %d. Informe o resíduo de estacionariedade grad f + mult·grad g.", gradF, mult, gradG), gradF+mult*gradG,
+			fmt.Sprintf("O resíduo é %d + %d·%d = %d; as condições KKT exigem que ele seja zero.", gradF, mult, gradG, gradF+mult*gradG))
 	case 2:
 		a, k := limit(2, 9), limit(1, 9)
 		lambda := k * a
-		return at(kp, fmt.Sprintf("Stationarity for a KKT candidate reads %d x + %d = 0, where the second term is a multiplier times a constraint gradient. Enter the integer solution x.", a, lambda), -k,
-			fmt.Sprintf("Solving %d x = -%d gives x = %d.", a, lambda, -k))
+		return at(kp, fmt.Sprintf("A estacionariedade para um candidato KKT é %d x + %d = 0, onde o segundo termo é um multiplicador vezes um gradiente de restrição. Informe a solução inteira x.", a, lambda), -k,
+			fmt.Sprintf("Resolvendo %d x = -%d obtém-se x = %d.", a, lambda, -k))
 	default:
 		mult, slack := limit(1, 5), limit(0, 6)
-		return at(kp, fmt.Sprintf("A KKT candidate has multiplier %d and the matching constraint slack %d. Enter the complementary product.", mult, slack), mult*slack,
-			fmt.Sprintf("The product is %d·%d = %d. At an optimum complementary slackness forces it to zero, so a positive product tells you this candidate fails the condition.", mult, slack, mult*slack))
+		return at(kp, fmt.Sprintf("Um candidato KKT tem multiplicador %d e a folga da restrição correspondente %d. Informe o produto complementar.", mult, slack), mult*slack,
+			fmt.Sprintf("O produto é %d·%d = %d. Em um ótimo, a folga complementar o força a zero, então um produto positivo indica que este candidato falha na condição.", mult, slack, mult*slack))
 	}
 }
 
@@ -294,18 +294,18 @@ func (g *slaterGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	switch kp {
 	case 1:
 		a := limit(3, 40)
-		return at(kp, fmt.Sprintf("A constraint is x < %d and x must be an integer. Enter the largest integer x that satisfies it strictly.", a), a-1,
-			fmt.Sprintf("The largest integer below %d is %d.", a, a-1))
+		return at(kp, fmt.Sprintf("Uma restrição é x < %d e x deve ser um inteiro. Informe o maior inteiro x que a satisfaz estritamente.", a), a-1,
+			fmt.Sprintf("O maior inteiro abaixo de %d é %d.", a, a-1))
 	case 2:
 		a, x := limit(2, 15), limit(1, 5)
-		return at(kp, fmt.Sprintf("A constraint is %d - x > 0 and the candidate is x = %d. Enter its strict feasibility margin.", a, x), a-x,
-			fmt.Sprintf("The margin is %d - %d = %d; a positive value means the point is strictly feasible.", a, x, a-x))
+		return at(kp, fmt.Sprintf("Uma restrição é %d - x > 0 e o candidato é x = %d. Informe sua margem de viabilidade estrita.", a, x), a-x,
+			fmt.Sprintf("A margem é %d - %d = %d; um valor positivo significa que o ponto é estritamente viável.", a, x, a-x))
 	default:
 		left, gap := limit(1, 9), limit(1, 5)
 		right := left + 2*gap
 		mid := left + gap
-		return at(kp, fmt.Sprintf("A convex feasible set contains the two points %d and %d. Enter the integer midpoint of the two endpoints, which is strictly interior.", left, right), mid,
-			fmt.Sprintf("The midpoint is (%d + %d)/2 = %d, which lies strictly between the endpoints.", left, right, mid))
+		return at(kp, fmt.Sprintf("Um conjunto viável convexo contém os dois pontos %d e %d. Informe o ponto médio inteiro dos dois extremos, que é estritamente interior.", left, right), mid,
+			fmt.Sprintf("O ponto médio é (%d + %d)/2 = %d, que está estritamente entre os extremos.", left, right, mid))
 	}
 }
 

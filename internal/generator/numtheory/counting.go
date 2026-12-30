@@ -57,20 +57,20 @@ func countNTVerdicts(lead string, pool []ntVerdict) generator.Problem {
 		notes := make([]string, len(chosen))
 		for i, v := range chosen {
 			parts[i] = fmt.Sprintf("(%c) %s", rune('a'+i), v.label)
-			verdict := "false"
+			verdict := "falso"
 			if v.yes {
-				verdict = "true"
+				verdict = "verdadeiro"
 			}
 			notes[i] = fmt.Sprintf("%s: %s, %s", v.label, verdict, v.note)
 		}
-		question := fmt.Sprintf("%s %s (enter a number)", lead, strings.Join(parts, " "))
+		question := fmt.Sprintf("%s %s (digite um número)", lead, strings.Join(parts, " "))
 		if strings.Contains(question, strconv.Itoa(count)) {
 			continue
 		}
 		return generator.Problem{
 			Question:    question,
 			Answer:      strconv.Itoa(count),
-			Explanation: fmt.Sprintf("Exactly %d of the 8 statements are true. %s", count, strings.Join(notes, " ")),
+			Explanation: fmt.Sprintf("Exatamente %d das 8 afirmações são verdadeiras. %s", count, strings.Join(notes, " ")),
 			Facts:       map[string]string{"count": strconv.Itoa(count)},
 		}
 	}
@@ -85,259 +85,259 @@ func countNTVerdicts(lead string, pool []ntVerdict) generator.Problem {
 		parts[i] = fmt.Sprintf("(%c) %s", rune('a'+i), v.label)
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("%s %s (enter a number)", lead, strings.Join(parts, " ")),
+		Question:    fmt.Sprintf("%s %s (digite um número)", lead, strings.Join(parts, " ")),
 		Answer:      strconv.Itoa(count),
-		Explanation: "Exactly 4 of the 8 statements are true.",
+		Explanation: "Exatamente 4 das 8 afirmações são verdadeiras.",
 		Facts:       map[string]string{"count": strconv.Itoa(count)},
 	}
 }
 
 func quadraticReciprocityProblem() generator.Problem {
-	return countNTVerdicts("How many of these statements about quadratic reciprocity are true?", []ntVerdict{
-		{"For odd primes p and q, (p/q)(q/p) = (-1)^((p-1)(q-1)/4)", true, "the sign depends on the two primes modulo 4"},
-		{"(2/p) = (-1)^((p^2-1)/8)", true, "the supplementary law for 2"},
-		{"The Legendre symbol is multiplicative in its numerator", true, "(ab/p) = (a/p)(b/p)"},
-		{"(1/p) = 1 for every odd prime p", true, "1 is always a square"},
-		{"(-1/p) = (-1)^((p-1)/2)", true, "minus one is a square exactly for p = 1 mod 4"},
-		{"The law of quadratic reciprocity applies to odd primes", true, "the hypothesis rules out 2"},
-		{"The Legendre symbol takes only the values 1 and -1", false, "it is 0 when p divides the numerator"},
-		{"Quadratic reciprocity determines (a/p) without any sign", false, "the sign is the whole content of the law"},
-		{"(a/p) = 0 for every a", false, "it is zero only when p divides a"},
-		{"The law includes p = 2 as an ordinary odd prime", false, "2 needs the separate supplementary law"},
-		{"The Legendre symbol can be any integer", false, "its values are -1, 0 and 1"},
-		{"(-1/p) = 1 for every odd prime p", false, "it is -1 for p = 3 mod 4"},
-		{"The symbol is multiplicative in the denominator only", false, "it is multiplicative in the numerator"},
-		{"(p/q) equals p/q as a rational number", false, "the symbol is a square-class indicator"},
+	return countNTVerdicts("Quantas dessas afirmações sobre reciprocidade quadrática são verdadeiras?", []ntVerdict{
+		{"Para primos ímpares p e q, (p/q)(q/p) = (-1)^((p-1)(q-1)/4)", true, "o sinal depende dos dois primos módulo 4"},
+		{"(2/p) = (-1)^((p^2-1)/8)", true, "a lei suplementar para 2"},
+		{"O símbolo de Legendre é multiplicativo em seu numerador", true, "(ab/p) = (a/p)(b/p)"},
+		{"(1/p) = 1 para todo primo ímpar p", true, "1 é sempre um quadrado"},
+		{"(-1/p) = (-1)^((p-1)/2)", true, "menos um é um quadrado exatamente para p = 1 mod 4"},
+		{"A lei de reciprocidade quadrática se aplica a primos ímpares", true, "a hipótese exclui 2"},
+		{"O símbolo de Legendre assume apenas os valores 1 e -1", false, "é 0 quando p divide o numerador"},
+		{"A reciprocidade quadrática determina (a/p) sem qualquer sinal", false, "o sinal é todo o conteúdo da lei"},
+		{"(a/p) = 0 para todo a", false, "é zero apenas quando p divide a"},
+		{"A lei inclui p = 2 como um primo ímpar comum", false, "2 precisa da lei suplementar separada"},
+		{"O símbolo de Legendre pode ser qualquer inteiro", false, "seus valores são -1, 0 e 1"},
+		{"(-1/p) = 1 para todo primo ímpar p", false, "é -1 para p = 3 mod 4"},
+		{"O símbolo é multiplicativo apenas no denominador", false, "é multiplicativo no numerador"},
+		{"(p/q) é igual a p/q como número racional", false, "o símbolo é um indicador de classe quadrática"},
 	})
 }
 
 func primitiveRootProblem() generator.Problem {
-	return countNTVerdicts("How many of these statements about primitive roots are true?", []ntVerdict{
-		{"Every prime p has a primitive root modulo p", true, "the group of units is cyclic"},
-		{"There are phi(p-1) primitive roots modulo a prime p", true, "each generator of the cyclic unit group"},
-		{"A primitive root modulo n has order phi(n)", true, "it generates the whole unit group"},
-		{"Powers of a primitive root give every unit modulo n", true, "that is what generating means"},
-		{"Primitive roots modulo n exist exactly for n = 2, 4, p^k and 2p^k", true, "the classification of cyclic unit groups"},
-		{"2 is a primitive root modulo 3", true, "2 has order 2 = phi(3)"},
-		{"3 is a primitive root modulo 7", true, "its powers run through all six units"},
-		{"The order of a primitive root divides phi(n)", true, "it equals phi(n), so it divides it"},
-		{"Every modulus has a primitive root", false, "8 has none"},
-		{"A modulus has exactly one primitive root", false, "there are phi(phi(n)) of them when they exist"},
-		{"The order of a primitive root modulo p is p", false, "the order is p-1"},
-		{"2 is a primitive root modulo 7", false, "2^3 = 1, so its order is 3"},
-		{"Every nonzero residue is a primitive root", false, "only generators of the unit group are"},
-		{"8 has a primitive root", false, "the unit group of 8 is not cyclic"},
-		{"A primitive root has order phi(n) + 1", false, "the order is phi(n)"},
-		{"There are phi(n) primitive roots modulo n", false, "the count is phi(phi(n))"},
+	return countNTVerdicts("Quantas dessas afirmações sobre raízes primitivas são verdadeiras?", []ntVerdict{
+		{"Todo primo p tem uma raiz primitiva módulo p", true, "o grupo das unidades é cíclico"},
+		{"Existem phi(p-1) raízes primitivas módulo um primo p", true, "cada gerador do grupo cíclico das unidades"},
+		{"Uma raiz primitiva módulo n tem ordem phi(n)", true, "ela gera todo o grupo das unidades"},
+		{"As potências de uma raiz primitiva dão todas as unidades módulo n", true, "é isso que gerar significa"},
+		{"Existem raízes primitivas módulo n exatamente para n = 2, 4, p^k e 2p^k", true, "a classificação dos grupos cíclicos das unidades"},
+		{"2 é uma raiz primitiva módulo 3", true, "2 tem ordem 2 = phi(3)"},
+		{"3 é uma raiz primitiva módulo 7", true, "suas potências percorrem todas as seis unidades"},
+		{"A ordem de uma raiz primitiva divide phi(n)", true, "ela é igual a phi(n), então o divide"},
+		{"Todo módulo tem uma raiz primitiva", false, "8 não tem nenhuma"},
+		{"Um módulo tem exatamente uma raiz primitiva", false, "existem phi(phi(n)) delas quando existem"},
+		{"A ordem de uma raiz primitiva módulo p é p", false, "a ordem é p-1"},
+		{"2 é uma raiz primitiva módulo 7", false, "2^3 = 1, então sua ordem é 3"},
+		{"Todo resíduo não nulo é uma raiz primitiva", false, "apenas os geradores do grupo de unidades são"},
+		{"8 tem uma raiz primitiva", false, "o grupo de unidades de 8 não é cíclico"},
+		{"Uma raiz primitiva tem ordem phi(n) + 1", false, "a ordem é phi(n)"},
+		{"Existem phi(n) raízes primitivas módulo n", false, "a contagem é phi(phi(n))"},
 	})
 }
 
 func primeNumberTheoremProblem() generator.Problem {
-	return countNTVerdicts("How many of these statements about the prime number theorem are true?", []ntVerdict{
-		{"pi(x) is asymptotic to x/log x", true, "the defining statement of the theorem"},
-		{"The n-th prime is asymptotic to n log n", true, "an equivalent form"},
-		{"The density of primes near x is about 1/log x", true, "the local reading of the theorem"},
-		{"Chebyshev function psi(x) is asymptotic to x", true, "the standard equivalent form"},
-		{"Chebyshev proved explicit upper and lower bounds of the right order", true, "his bounds sandwich pi(x) by constants times x/log x"},
-		{"The error term is smaller under the Riemann hypothesis", true, "RH gives a square-root error"},
-		{"pi(10^6) is 78498", true, "the exact count below one million"},
-		{"The prime number theorem is equivalent to psi(x) ~ x", true, "a standard equivalence"},
-		{"pi(x) is asymptotic to x", false, "the count is x/log x, not x"},
-		{"The density of primes is constant", false, "it falls like 1/log x"},
-		{"The n-th prime is asymptotic to n^2", false, "it is n log n"},
-		{"The Riemann zeta function has no zeros anywhere", false, "it has trivial and nontrivial zeros"},
-		{"The theorem says there are finitely many primes", false, "there are infinitely many"},
-		{"There is an exact elementary formula for pi(x)", false, "no such simple closed formula is known"},
-		{"pi(x) is asymptotic to log x", false, "that is far too small"},
-		{"The Riemann hypothesis has been proved", false, "it remains open"},
+	return countNTVerdicts("Quantas destas afirmações sobre o teorema dos números primos são verdadeiras?", []ntVerdict{
+		{"pi(x) é assintótico a x/log x", true, "a afirmação que define o teorema"},
+		{"O n-ésimo primo é assintótico a n log n", true, "uma forma equivalente"},
+		{"A densidade de primos perto de x é cerca de 1/log x", true, "a leitura local do teorema"},
+		{"A função de Chebyshev psi(x) é assintótica a x", true, "a forma equivalente padrão"},
+		{"Chebyshev provou cotas superiores e inferiores explícitas da ordem correta", true, "suas cotas enquadram pi(x) entre constantes vezes x/log x"},
+		{"O termo de erro é menor sob a hipótese de Riemann", true, "RH dá um erro de raiz quadrada"},
+		{"pi(10^6) é 78498", true, "a contagem exata abaixo de um milhão"},
+		{"O teorema dos números primos é equivalente a psi(x) ~ x", true, "uma equivalência padrão"},
+		{"pi(x) é assintótico a x", false, "a contagem é x/log x, não x"},
+		{"A densidade de primos é constante", false, "ela cai como 1/log x"},
+		{"O n-ésimo primo é assintótico a n^2", false, "é n log n"},
+		{"A função zeta de Riemann não tem zeros em lugar algum", false, "ela tem zeros triviais e não triviais"},
+		{"O teorema diz que há finitos primos", false, "há infinitos"},
+		{"Existe uma fórmula elementar exata para pi(x)", false, "nenhuma fórmula fechada simples desse tipo é conhecida"},
+		{"pi(x) é assintótico a log x", false, "isso é pequeno demais"},
+		{"A hipótese de Riemann foi provada", false, "ela permanece em aberto"},
 	})
 }
 
 func sieveProblem() generator.Problem {
-	return countNTVerdicts("How many of these statements about sieves are true?", []ntVerdict{
-		{"The sieve of Eratosthenes marks multiples of each prime", true, "the marks are the composites"},
-		{"To sieve up to n it is enough to use primes at most sqrt(n)", true, "a composite below n has a small factor"},
-		{"The sieve of Eratosthenes uses about n log log n operations", true, "the classical complexity estimate"},
-		{"A segmented sieve handles ranges too large for memory", true, "it processes blocks"},
-		{"Wheel sieves skip numbers divisible by small primes", true, "they reduce the candidate set"},
-		{"A sieve finds all primes up to its limit", true, "the unmarked numbers are prime"},
-		{"A basic sieve uses O(n) memory", true, "one bit per candidate"},
-		{"The sieve can be restricted to an interval", true, "segmented variants do exactly that"},
-		{"A sieve tests every number by trial division", false, "it marks multiples instead"},
-		{"A sieve can only find even primes", false, "it finds all primes"},
-		{"A sieve needs a primality test for every candidate", false, "marking replaces individual tests"},
-		{"Every sieve runs in exactly O(n^2) time", false, "the classical sieve is faster"},
-		{"A sieve finds composites but not primes", false, "the unmarked entries are the primes"},
-		{"A sieve cannot be segmented", false, "segmented sieves are standard"},
-		{"A sieve requires factoring every number", false, "it avoids factoring"},
-		{"A sieve marks the primes and leaves the composites", false, "it is the other way round"},
+	return countNTVerdicts("Quantas dessas afirmações sobre crivos são verdadeiras?", []ntVerdict{
+		{"O crivo de Eratóstenes marca os múltiplos de cada primo", true, "as marcas são os compostos"},
+		{"Para crivar até n basta usar primos no máximo sqrt(n)", true, "um composto abaixo de n tem um fator pequeno"},
+		{"O crivo de Eratóstenes usa cerca de n log log n operações", true, "a estimativa clássica de complexidade"},
+		{"Um crivo segmentado lida com intervalos grandes demais para a memória", true, "ele processa blocos"},
+		{"Crivos de roda pulam números divisíveis por primos pequenos", true, "eles reduzem o conjunto de candidatos"},
+		{"Um crivo encontra todos os primos até seu limite", true, "os números não marcados são primos"},
+		{"Um crivo básico usa O(n) de memória", true, "um bit por candidato"},
+		{"O crivo pode ser restrito a um intervalo", true, "as variantes segmentadas fazem exatamente isso"},
+		{"Um crivo testa cada número por divisão por tentativa", false, "ele marca múltiplos em vez disso"},
+		{"Um crivo só consegue encontrar primos pares", false, "ele encontra todos os primos"},
+		{"Um crivo precisa de um teste de primalidade para cada candidato", false, "a marcação substitui os testes individuais"},
+		{"Todo crivo roda em exatamente O(n^2) de tempo", false, "o crivo clássico é mais rápido"},
+		{"Um crivo encontra compostos, mas não primos", false, "as entradas não marcadas são os primos"},
+		{"Um crivo não pode ser segmentado", false, "crivos segmentados são padrão"},
+		{"Um crivo exige fatorar cada número", false, "ele evita a fatoração"},
+		{"Um crivo marca os primos e deixa os compostos", false, "é o contrário"},
 	})
 }
 
 func zetaProblem() generator.Problem {
-	return countNTVerdicts("How many of these statements about the Riemann zeta function are true?", []ntVerdict{
-		{"For Re(s) > 1, zeta(s) is the sum of n^(-s)", true, "the Dirichlet series converges there"},
-		{"The Euler product expresses zeta as a product over primes", true, "the arithmetic form of the series"},
-		{"Zeta has an analytic continuation with a pole at s = 1", true, "the only pole"},
-		{"The trivial zeros are at -2, -4, -6 and so on", true, "from the gamma factor"},
-		{"The critical strip is 0 < Re(s) < 1", true, "where nontrivial zeros live"},
-		{"The Riemann hypothesis places nontrivial zeros on Re(s) = 1/2", true, "the conjecture"},
-		{"zeta(2) = pi^2/6", true, "the Basel problem"},
-		{"Zeta satisfies a functional equation relating s and 1-s", true, "the completed zeta function is symmetric"},
-		{"The Dirichlet series converges for every s with Re(s) > 0", false, "it needs Re(s) > 1"},
-		{"Zeta has a pole at s = 0", false, "the pole is at 1"},
-		{"Zeta has no zeros at all", false, "it has trivial and nontrivial zeros"},
-		{"Every zero of zeta is real", false, "the nontrivial zeros are complex"},
-		{"zeta(1) = 0", false, "the pole at 1 is not a zero"},
-		{"The Euler product holds for every complex s", false, "it needs Re(s) > 1"},
-		{"zeta(3) is rational", false, "it is irrational"},
-		{"The Riemann hypothesis has been proved", false, "it is still open"},
+	return countNTVerdicts("Quantas destas afirmações sobre a função zeta de Riemann são verdadeiras?", []ntVerdict{
+		{"Para Re(s) > 1, zeta(s) é a soma de n^(-s)", true, "a série de Dirichlet converge aí"},
+		{"O produto de Euler expressa zeta como um produto sobre os primos", true, "a forma aritmética da série"},
+		{"Zeta tem uma continuação analítica com um polo em s = 1", true, "o único polo"},
+		{"Os zeros triviais estão em -2, -4, -6 e assim por diante", true, "a partir do fator gama"},
+		{"A faixa crítica é 0 < Re(s) < 1", true, "onde vivem os zeros não triviais"},
+		{"A hipótese de Riemann coloca os zeros não triviais em Re(s) = 1/2", true, "a conjectura"},
+		{"zeta(2) = pi^2/6", true, "o problema de Basileia"},
+		{"Zeta satisfaz uma equação funcional relacionando s e 1-s", true, "a função zeta completada é simétrica"},
+		{"A série de Dirichlet converge para todo s com Re(s) > 0", false, "ela precisa de Re(s) > 1"},
+		{"Zeta tem um polo em s = 0", false, "o polo está em 1"},
+		{"Zeta não tem zero algum", false, "ela tem zeros triviais e não triviais"},
+		{"Todo zero de zeta é real", false, "os zeros não triviais são complexos"},
+		{"zeta(1) = 0", false, "o polo em 1 não é um zero"},
+		{"O produto de Euler vale para todo s complexo", false, "ela precisa de Re(s) > 1"},
+		{"zeta(3) é racional", false, "é irracional"},
+		{"A hipótese de Riemann foi provada", false, "ainda está em aberto"},
 	})
 }
 
 func classNumberProblem() generator.Problem {
-	return countNTVerdicts("How many of these statements about class numbers are true?", []ntVerdict{
-		{"The class number measures the size of the ideal class group", true, "it is the group order"},
-		{"Class number 1 means unique factorisation", true, "the ring is a UFD"},
-		{"Only finitely many imaginary quadratic fields have class number 1", true, "the Heegner list"},
-		{"The class number formula relates h to L-functions and regulators", true, "the analytic class number formula"},
-		{"A class number above 1 means factorisation need not be unique", true, "nonprincipal ideals appear"},
-		{"The ideal class group is abelian", true, "ideals commute"},
-		{"The Heegner numbers give the imaginary quadratic class number 1 cases", true, "nine values"},
-		{"A regulator appears in the class number formula for real quadratic fields", true, "the unit group contributes"},
-		{"Every ring of integers has class number 1", false, "many do not"},
-		{"The ideal class group can be nonabelian", false, "it is always abelian"},
-		{"Infinitely many imaginary quadratic fields have class number 1", false, "the list is finite"},
-		{"The class number equals the number of units", false, "it counts ideal classes"},
-		{"A class number of 0 is possible", false, "the group has at least one class"},
-		{"Every ideal class group is cyclic", false, "it can be a product of cyclic groups"},
-		{"The class number is unchanged by every field extension", false, "it can grow"},
-		{"Every class number is prime", false, "composite class numbers occur"},
+	return countNTVerdicts("Quantas dessas afirmações sobre números de classe são verdadeiras?", []ntVerdict{
+		{"O número de classe mede o tamanho do grupo de classes de ideais", true, "é a ordem do grupo"},
+		{"Número de classe 1 significa fatoração única", true, "o anel é um DFU"},
+		{"Apenas finitos corpos quadráticos imaginários têm número de classe 1", true, "a lista de Heegner"},
+		{"A fórmula do número de classe relaciona h a funções L e reguladores", true, "a fórmula analítica do número de classe"},
+		{"Um número de classe maior que 1 significa que a fatoração não precisa ser única", true, "surgem ideais não principais"},
+		{"O grupo de classes de ideais é abeliano", true, "os ideais comutam"},
+		{"Os números de Heegner fornecem os casos de número de classe 1 quadráticos imaginários", true, "nove valores"},
+		{"Um regulador aparece na fórmula do número de classe para corpos quadráticos reais", true, "o grupo de unidades contribui"},
+		{"Todo anel de inteiros tem número de classe 1", false, "muitos não têm"},
+		{"O grupo de classes de ideais pode ser não abeliano", false, "é sempre abeliano"},
+		{"Infinitos corpos quadráticos imaginários têm número de classe 1", false, "a lista é finita"},
+		{"O número de classe é igual ao número de unidades", false, "conta classes de ideais"},
+		{"Um número de classe 0 é possível", false, "o grupo tem pelo menos uma classe"},
+		{"Todo grupo de classes de ideais é cíclico", false, "pode ser um produto de grupos cíclicos"},
+		{"O número de classe não muda com toda extensão de corpo", false, "pode crescer"},
+		{"Todo número de classe é primo", false, "ocorrem números de classe compostos"},
 	})
 }
 
 func chebyshevProblem() generator.Problem {
-	return countNTVerdicts("How many of these statements about Chebyshev bounds are true?", []ntVerdict{
-		{"The Chebyshev function psi(x) is asymptotic to x", true, "equivalent to the prime number theorem"},
-		{"The Chebyshev function theta(x) is asymptotic to x", true, "the sum over primes at most x"},
-		{"Chebyshev bounded pi(x) between constants times x/log x", true, "his elementary sandwich"},
-		{"Bertrand's postulate follows from Chebyshev bounds", true, "a prime in (n, 2n)"},
-		{"psi(x) is the sum of the von Mangoldt function up to x", true, "the definition"},
-		{"theta(x) is the sum of log p over primes p <= x", true, "the definition"},
-		{"Chebyshev bounds are equivalent to the prime number theorem", false, "they give the order, not the limit"},
-		{"Chebyshev proved the prime number theorem", false, "he proved bounds only"},
-		{"theta(x) is asymptotic to x^2", false, "it is asymptotic to x"},
-		{"Bertrand's postulate is false", false, "it is a theorem"},
-		{"psi(x) counts primes without weights", false, "it weights by log p"},
-		{"theta(x) equals pi(x)", false, "theta weights each prime by log p"},
-		{"Chebyshev bounds are exact equalities", false, "they are inequalities"},
-		{"psi(x) equals pi(x) log x for every x", false, "only asymptotically"},
-		{"There are no elementary bounds for pi(x)", false, "Chebyshev gave elementary ones"},
-		{"Bertrand's postulate needs the prime number theorem", false, "it has elementary proofs"},
+	return countNTVerdicts("Quantas dessas afirmações sobre os limitantes de Chebyshev são verdadeiras?", []ntVerdict{
+		{"A função de Chebyshev psi(x) é assintótica a x", true, "equivalente ao teorema dos números primos"},
+		{"A função de Chebyshev theta(x) é assintótica a x", true, "a soma sobre os primos até x"},
+		{"Chebyshev limitou pi(x) entre constantes vezes x/log x", true, "seu sanduíche elementar"},
+		{"O postulado de Bertrand decorre dos limitantes de Chebyshev", true, "um primo em (n, 2n)"},
+		{"psi(x) é a soma da função de von Mangoldt até x", true, "a definição"},
+		{"theta(x) é a soma de log p sobre os primos p <= x", true, "a definição"},
+		{"Os limitantes de Chebyshev são equivalentes ao teorema dos números primos", false, "eles dão a ordem, não o limite"},
+		{"Chebyshev provou o teorema dos números primos", false, "ele provou apenas limitantes"},
+		{"theta(x) é assintótica a x^2", false, "ela é assintótica a x"},
+		{"O postulado de Bertrand é falso", false, "é um teorema"},
+		{"psi(x) conta primos sem pesos", false, "ela pondera por log p"},
+		{"theta(x) é igual a pi(x)", false, "theta pondera cada primo por log p"},
+		{"Os limitantes de Chebyshev são igualdades exatas", false, "são desigualdades"},
+		{"psi(x) é igual a pi(x) log x para todo x", false, "apenas assintoticamente"},
+		{"Não existem limitantes elementares para pi(x)", false, "Chebyshev forneceu limitantes elementares"},
+		{"O postulado de Bertrand precisa do teorema dos números primos", false, "ele tem provas elementares"},
 	})
 }
 
 func continuedFractionsProblem() generator.Problem {
-	return countNTVerdicts("How many of these statements about continued fractions are true?", []ntVerdict{
-		{"A rational number has a finite simple continued fraction", true, "the Euclidean algorithm terminates"},
-		{"Convergents are best rational approximations", true, "no fraction with smaller denominator is closer"},
-		{"sqrt(2) has the continued fraction [1; 2, 2, 2, ...]", true, "the classical periodic expansion"},
-		{"A quadratic irrational has a eventually periodic continued fraction", true, "Lagrange's theorem"},
-		{"Convergents alternate above and below the value", true, "the error changes sign"},
-		{"A convergent p/q satisfies |alpha - p/q| < 1/q^2", true, "the standard accuracy bound"},
-		{"Lagrange proved the periodic continued fraction theorem", true, "for quadratic irrationals"},
-		{"Semiconvergents lie between adjacent convergents", true, "they fill the gaps"},
-		{"Every continued fraction terminates", false, "irrationals give infinite expansions"},
-		{"sqrt(2) has a terminating continued fraction", false, "its expansion is infinite"},
-		{"Convergents are worse approximations than arbitrary fractions", false, "they are best approximations"},
-		{"A continued fraction is periodic exactly for rational numbers", false, "quadratic irrationals are periodic"},
-		{"[1; 2] equals 2/3", false, "it equals 3/2"},
-		{"Every continued fraction converges to an integer", false, "it converges to its real value"},
-		{"Convergent denominators decrease", false, "they increase"},
-		{"Every quadratic irrational has period 1", false, "periods vary"},
+	return countNTVerdicts("Quantas dessas afirmações sobre frações continuadas são verdadeiras?", []ntVerdict{
+		{"Um número racional tem fração continuada simples finita", true, "o algoritmo de Euclides termina"},
+		{"Os convergentes são as melhores aproximações racionais", true, "nenhuma fração com denominador menor é mais próxima"},
+		{"sqrt(2) tem a fração continuada [1; 2, 2, 2, ...]", true, "a expansão periódica clássica"},
+		{"Um irracional quadrático tem fração continuada eventualmente periódica", true, "teorema de Lagrange"},
+		{"Os convergentes alternam acima e abaixo do valor", true, "o erro muda de sinal"},
+		{"Um convergente p/q satisfaz |alpha - p/q| < 1/q^2", true, "o limite de precisão padrão"},
+		{"Lagrange provou o teorema da fração continuada periódica", true, "para irracionais quadráticos"},
+		{"Os semiconvergentes ficam entre convergentes adjacentes", true, "eles preenchem as lacunas"},
+		{"Toda fração continuada termina", false, "irracionais dão expansões infinitas"},
+		{"sqrt(2) tem uma fração continuada finita", false, "sua expansão é infinita"},
+		{"Os convergentes são aproximações piores que frações arbitrárias", false, "eles são as melhores aproximações"},
+		{"Uma fração continuada é periódica exatamente para números racionais", false, "irracionais quadráticos são periódicos"},
+		{"[1; 2] é igual a 2/3", false, "é igual a 3/2"},
+		{"Toda fração continuada converge para um inteiro", false, "ela converge para seu valor real"},
+		{"Os denominadores dos convergentes diminuem", false, "eles aumentam"},
+		{"Todo irracional quadrático tem período 1", false, "os períodos variam"},
 	})
 }
 
 func dirichletProblem() generator.Problem {
-	return countNTVerdicts("How many of these statements about Dirichlet's theorem are true?", []ntVerdict{
-		{"There are infinitely many primes in a mod n when gcd(a,n) = 1", true, "Dirichlet's theorem"},
-		{"Dirichlet used L-functions to prove the theorem", true, "the analytic method"},
-		{"The primes are equidistributed with density 1/phi(n)", true, "among the eligible classes"},
-		{"There are infinitely many primes of the form 4k+1", true, "the class 1 mod 4"},
-		{"There are infinitely many primes of the form 4k+3", true, "the class 3 mod 4"},
-		{"L(1, chi) is nonzero for a nonprincipal character", true, "the key nonvanishing"},
-		{"Character orthogonality isolates a residue class", true, "the standard reduction"},
-		{"The theorem applies to every residue class coprime to the modulus", true, "that is the hypothesis"},
-		{"There are infinitely many primes in every residue class", false, "only the coprime classes"},
-		{"The density of primes in a class is 1/n", false, "it is 1/phi(n)"},
-		{"Only the class 1 mod n has infinitely many primes", false, "every coprime class does"},
-		{"There are finitely many primes of the form 4k+3", false, "there are infinitely many"},
-		{"L(1, chi) = 0 for every nonprincipal character", false, "it is nonzero"},
-		{"Dirichlet's theorem needs n to be prime", false, "any modulus works"},
-		{"Euclid's proof alone covers every residue class", false, "it does not"},
-		{"There are finitely many primes of the form 4k+1", false, "there are infinitely many"},
+	return countNTVerdicts("Quantas dessas afirmações sobre o teorema de Dirichlet são verdadeiras?", []ntVerdict{
+		{"Existem infinitos primos em uma classe a módulo n quando mdc(a,n) = 1", true, "teorema de Dirichlet"},
+		{"Dirichlet usou funções L para provar o teorema", true, "o método analítico"},
+		{"Os primos são equidistribuídos com densidade 1/phi(n)", true, "entre as classes elegíveis"},
+		{"Existem infinitos primos da forma 4k+1", true, "a classe 1 mod 4"},
+		{"Existem infinitos primos da forma 4k+3", true, "a classe 3 mod 4"},
+		{"L(1, chi) é diferente de zero para um caráter não principal", true, "a não anulação fundamental"},
+		{"A ortogonalidade de caracteres isola uma classe residual", true, "a redução padrão"},
+		{"O teorema se aplica a toda classe residual coprima ao módulo", true, "essa é a hipótese"},
+		{"Existem infinitos primos em toda classe residual", false, "apenas as classes coprimas"},
+		{"A densidade de primos em uma classe é 1/n", false, "é 1/phi(n)"},
+		{"Apenas a classe 1 mod n tem infinitos primos", false, "toda classe coprima tem"},
+		{"Existem finitos primos da forma 4k+3", false, "há infinitos"},
+		{"L(1, chi) = 0 para todo caráter não principal", false, "é diferente de zero"},
+		{"O teorema de Dirichlet precisa que n seja primo", false, "qualquer módulo funciona"},
+		{"A prova de Euclides sozinha cobre toda classe residual", false, "não cobre"},
+		{"Existem finitos primos da forma 4k+1", false, "há infinitos"},
 	})
 }
 
 func ellipticCurveProblem() generator.Problem {
-	return countNTVerdicts("How many of these statements about elliptic curves are true?", []ntVerdict{
-		{"y^2 = x^3 + ax + b is nonsingular when its discriminant is nonzero", true, "the defining condition"},
-		{"The points of an elliptic curve form an abelian group", true, "the chord and tangent law"},
-		{"The Mordell-Weil theorem says the group is finitely generated", true, "over a number field"},
-		{"Hasse's bound is |#E(F_p) - (p+1)| <= 2 sqrt(p)", true, "the trace of Frobenius is bounded"},
-		{"An elliptic curve over C is a complex torus", true, "a quotient by a lattice"},
-		{"The rank measures the free part of the Mordell-Weil group", true, "the number of independent generators"},
-		{"Torsion points over Q are classified by Mazur's theorem", true, "fifteen possible groups"},
-		{"The group law has a point at infinity as identity", true, "the identity of the group"},
-		{"A singular curve still has the elliptic curve group law", false, "the group law needs nonsingularity"},
-		{"The elliptic curve group is nonabelian", false, "it is abelian"},
-		{"The Mordell-Weil group is always infinitely generated", false, "it is finitely generated"},
-		{"#E(F_p) always equals p", false, "it is near p+1"},
-		{"A zero discriminant gives a nonsingular curve", false, "zero discriminant means singular"},
-		{"Every elliptic curve over Q has rank 1", false, "ranks vary"},
-		{"An elliptic curve over Q has finitely many rational points", false, "the group can be infinite"},
-		{"The group of points is always cyclic", false, "it can be a product"},
+	return countNTVerdicts("Quantas dessas afirmações sobre curvas elípticas são verdadeiras?", []ntVerdict{
+		{"y^2 = x^3 + ax + b é não singular quando seu discriminante é diferente de zero", true, "a condição que a define"},
+		{"Os pontos de uma curva elíptica formam um grupo abeliano", true, "a lei da corda e da tangente"},
+		{"O teorema de Mordell-Weil diz que o grupo é finitamente gerado", true, "sobre um corpo de números"},
+		{"O limite de Hasse é |#E(F_p) - (p+1)| <= 2 sqrt(p)", true, "o traço de Frobenius é limitado"},
+		{"Uma curva elíptica sobre C é um toro complexo", true, "um quociente por uma rede"},
+		{"O posto mede a parte livre do grupo de Mordell-Weil", true, "o número de geradores independentes"},
+		{"Os pontos de torção sobre Q são classificados pelo teorema de Mazur", true, "quinze grupos possíveis"},
+		{"A lei de grupo tem um ponto no infinito como identidade", true, "a identidade do grupo"},
+		{"Uma curva singular ainda tem a lei de grupo de curva elíptica", false, "a lei de grupo precisa de não singularidade"},
+		{"O grupo da curva elíptica é não abeliano", false, "ele é abeliano"},
+		{"O grupo de Mordell-Weil é sempre infinitamente gerado", false, "ele é finitamente gerado"},
+		{"#E(F_p) sempre é igual a p", false, "ele está próximo de p+1"},
+		{"Um discriminante nulo dá uma curva não singular", false, "discriminante nulo significa singular"},
+		{"Toda curva elíptica sobre Q tem posto 1", false, "os postos variam"},
+		{"Uma curva elíptica sobre Q tem finitos pontos racionais", false, "o grupo pode ser infinito"},
+		{"O grupo de pontos é sempre cíclico", false, "ele pode ser um produto"},
 	})
 }
 
 func millerRabinProblem() generator.Problem {
-	return countNTVerdicts("How many of these statements about Miller-Rabin are true?", []ntVerdict{
-		{"Miller-Rabin is a probabilistic primality test", true, "random bases give a confidence level"},
-		{"A number passing a base is a strong probable prime to that base", true, "the test condition"},
-		{"Composite numbers that pass are called strong pseudoprimes", true, "to the chosen base"},
-		{"Deterministic bases suffice for all 64-bit integers", true, "a known small set covers the range"},
-		{"Carmichael numbers fool Fermat but not Miller-Rabin", true, "the strong test catches them"},
-		{"The error probability falls as 4^(-k) after k rounds", true, "one quarter per random base"},
-		{"The test uses modular exponentiation", true, "the core computation"},
-		{"Most composites are rejected by the first base", true, "witnesses are common"},
-		{"Miller-Rabin is deterministic for every input", false, "random bases make it probabilistic"},
-		{"Miller-Rabin is the same as the Fermat test", false, "it is strictly stronger"},
-		{"The error probability is 1/2 per round", false, "it is at most 1/4"},
-		{"The test needs the factorization of n-1", false, "it only needs n-1 written as 2^s d"},
-		{"The test applies only to even numbers", false, "it tests odd candidates"},
-		{"A pass proves primality for every size", false, "only bounded ranges are deterministic"},
-		{"The test is trial division", false, "it uses exponentiation"},
-		{"Miller-Rabin has no false positives", false, "strong pseudoprimes exist"},
+	return countNTVerdicts("Quantas dessas afirmações sobre Miller-Rabin são verdadeiras?", []ntVerdict{
+		{"Miller-Rabin é um teste de primalidade probabilístico", true, "bases aleatórias dão um nível de confiança"},
+		{"Um número que passa por uma base é um provável primo forte para essa base", true, "a condição do teste"},
+		{"Números compostos que passam são chamados de pseudoprimos fortes", true, "para a base escolhida"},
+		{"Bases determinísticas bastam para todos os inteiros de 64 bits", true, "um pequeno conjunto conhecido cobre o intervalo"},
+		{"Números de Carmichael enganam Fermat, mas não Miller-Rabin", true, "o teste forte os detecta"},
+		{"A probabilidade de erro cai como 4^(-k) após k rodadas", true, "um quarto por base aleatória"},
+		{"O teste usa exponenciação modular", true, "o cálculo central"},
+		{"A maioria dos compostos é rejeitada pela primeira base", true, "as testemunhas são comuns"},
+		{"Miller-Rabin é determinístico para toda entrada", false, "bases aleatórias o tornam probabilístico"},
+		{"Miller-Rabin é o mesmo que o teste de Fermat", false, "ele é estritamente mais forte"},
+		{"A probabilidade de erro é 1/2 por rodada", false, "ela é no máximo 1/4"},
+		{"O teste precisa da fatoração de n-1", false, "ele só precisa de n-1 escrito como 2^s d"},
+		{"O teste se aplica apenas a números pares", false, "ele testa candidatos ímpares"},
+		{"Uma aprovação prova a primalidade para qualquer tamanho", false, "apenas intervalos limitados são determinísticos"},
+		{"O teste é a divisão por tentativa", false, "ele usa exponenciação"},
+		{"Miller-Rabin não tem falsos positivos", false, "existem pseudoprimos fortes"},
 	})
 }
 
 func bertrandProblem() generator.Problem {
-	return countNTVerdicts("How many of these statements about Bertrand's postulate are true?", []ntVerdict{
-		{"For every n > 1 there is a prime between n and 2n", true, "the statement of the postulate"},
-		{"Chebyshev proved the postulate", true, "his bounds imply it"},
-		{"The postulate has elementary proofs", true, "Erdos gave one"},
-		{"It implies pi(2n) - pi(n) >= 1", true, "at least one prime in the interval"},
-		{"There is a prime between 10 and 20", true, "11, 13, 17 and 19"},
-		{"There is a prime between 100 and 200", true, "101 is one"},
-		{"It follows from bounds on theta(x)", true, "the Chebyshev function controls primes"},
-		{"Stronger interval results hold for large n", true, "the prime gap is smaller than n"},
-		{"It guarantees a prime between n and n+1", false, "that interval often has none"},
-		{"It holds only for even n", false, "it holds for every n > 1"},
-		{"It is false for large n", false, "it holds for all n > 1"},
-		{"It requires the prime number theorem", false, "elementary proofs exist"},
-		{"It guarantees exactly one prime in the interval", false, "there may be several"},
-		{"It concerns primes between 2n and 3n", false, "the interval is n to 2n"},
-		{"n+1 is always prime", false, "not in general"},
-		{"Euclid's proof of infinitely many primes implies it", false, "it does not give the interval"},
+	return countNTVerdicts("Quantas dessas afirmações sobre o postulado de Bertrand são verdadeiras?", []ntVerdict{
+		{"Para todo n > 1 existe um primo entre n e 2n", true, "o enunciado do postulado"},
+		{"Chebyshev provou o postulado", true, "suas cotas o implicam"},
+		{"O postulado tem provas elementares", true, "Erdos deu uma"},
+		{"Ele implica pi(2n) - pi(n) >= 1", true, "pelo menos um primo no intervalo"},
+		{"Existe um primo entre 10 e 20", true, "11, 13, 17 e 19"},
+		{"Existe um primo entre 100 e 200", true, "101 é um deles"},
+		{"Segue das cotas sobre theta(x)", true, "a função de Chebyshev controla os primos"},
+		{"Resultados mais fortes de intervalo valem para n grande", true, "o intervalo entre primos é menor que n"},
+		{"Garante um primo entre n e n+1", false, "esse intervalo frequentemente não tem nenhum"},
+		{"Vale apenas para n par", false, "vale para todo n > 1"},
+		{"É falso para n grande", false, "vale para todo n > 1"},
+		{"Requer o teorema dos números primos", false, "existem provas elementares"},
+		{"Garante exatamente um primo no intervalo", false, "pode haver vários"},
+		{"Trata de primos entre 2n e 3n", false, "o intervalo é de n a 2n"},
+		{"n+1 é sempre primo", false, "não em geral"},
+		{"A prova de Euclides de que há infinitos primos implica isso", false, "não fornece o intervalo"},
 	})
 }

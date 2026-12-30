@@ -63,31 +63,31 @@ func (g *groupCenterGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	var c centerCase
 	switch rand.Intn(7) {
 	case 0:
-		c = centerCase{"S_3", 1, "Only the identity commutes with every permutation, so the center of S_3 is trivial."}
+		c = centerCase{"S_3", 1, "Apenas a identidade comuta com toda permutação, então o centro de S_3 é trivial."}
 	case 1:
 		n := 3 + rand.Intn(8)
 		if n%2 == 0 {
-			c = centerCase{fmt.Sprintf("D_%d", n), 2, fmt.Sprintf("The half-turn r^(%d/2) commutes with every rotation and every reflection, and no other nonidentity element does.", n)}
+			c = centerCase{fmt.Sprintf("D_%d", n), 2, fmt.Sprintf("A meia-volta r^(%d/2) comuta com toda rotação e toda reflexão, e nenhum outro elemento diferente da identidade o faz.", n)}
 		} else {
-			c = centerCase{fmt.Sprintf("D_%d", n), 1, fmt.Sprintf("For odd n the dihedral group D_%d has trivial center.", n)}
+			c = centerCase{fmt.Sprintf("D_%d", n), 1, fmt.Sprintf("Para n ímpar, o grupo diedral D_%d tem centro trivial.", n)}
 		}
 	case 2:
 		n := 2 + rand.Intn(11)
-		c = centerCase{fmt.Sprintf("Z_%d", n), n, fmt.Sprintf("Z_%d is cyclic, hence abelian, so every element is central and the center is the whole group.", n)}
+		c = centerCase{fmt.Sprintf("Z_%d", n), n, fmt.Sprintf("Z_%d é cíclico, logo abeliano, então todo elemento é central e o centro é o grupo inteiro.", n)}
 	case 3:
 		n := 3 + rand.Intn(4)
-		c = centerCase{fmt.Sprintf("S_%d", n), 1, fmt.Sprintf("For n >= 3 the center of S_%d is trivial.", n)}
+		c = centerCase{fmt.Sprintf("S_%d", n), 1, fmt.Sprintf("Para n >= 3, o centro de S_%d é trivial.", n)}
 	case 4:
 		p := []int{2, 3, 5}[rand.Intn(3)]
-		c = centerCase{fmt.Sprintf("GL(2,%d)", p), p - 1, fmt.Sprintf("The center of GL(2,%d) is the set of nonzero scalar matrices lambda I, so it has order %d.", p, p-1)}
+		c = centerCase{fmt.Sprintf("GL(2,%d)", p), p - 1, fmt.Sprintf("O centro de GL(2,%d) é o conjunto das matrizes escalares não nulas lambda I, então tem ordem %d.", p, p-1)}
 	case 5:
-		c = centerCase{"Q_8", 2, "Only 1 and -1 commute with every element of the quaternion group, so the center has order 2."}
+		c = centerCase{"Q_8", 2, "Apenas 1 e -1 comutam com todo elemento do grupo dos quatérnios, então o centro tem ordem 2."}
 	default:
-		c = centerCase{"V_4", 4, "V_4 is abelian, so every element is central and the center is the whole group."}
+		c = centerCase{"V_4", 4, "V_4 é abeliano, então todo elemento é central e o centro é o grupo inteiro."}
 	}
 	answer := strconv.Itoa(c.order)
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is the order of the center Z(%s)? (enter a number)", c.group),
+		Question:    fmt.Sprintf("Qual é a ordem do centro Z(%s)? (digite um número)", c.group),
 		Answer:      answer,
 		Explanation: c.reason,
 		Facts:       map[string]string{"group": c.group, "order": answer},
@@ -109,40 +109,40 @@ func (g *automorphismGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	}
 	claims := []claim{
 		{
-			question:    "How many automorphisms does the cyclic group Z_5 have? (enter a number)",
+			question:    "Quantos automorfismos tem o grupo cíclico Z_5? (digite um número)",
 			correct:     "4",
 			distractors: []string{"5", "1", "2"},
-			reason:      "Aut(Z_n) has order phi(n), and phi(5) = 4.",
+			reason:      "Aut(Z_n) tem ordem phi(n), e phi(5) = 4.",
 		},
 		{
-			question:    "How many automorphisms does the cyclic group Z_6 have? (enter a number)",
+			question:    "Quantos automorfismos tem o grupo cíclico Z_6? (digite um número)",
 			correct:     "2",
 			distractors: []string{"6", "1", "4"},
-			reason:      "Aut(Z_n) has order phi(n), and phi(6) = 2.",
+			reason:      "Aut(Z_n) tem ordem phi(n), e phi(6) = 2.",
 		},
 		{
-			question:    "How many automorphisms does the cyclic group Z_2 have? (enter a number)",
+			question:    "Quantos automorfismos tem o grupo cíclico Z_2? (digite um número)",
 			correct:     "1",
 			distractors: []string{"2", "0", "4"},
-			reason:      "The only automorphism of Z_2 fixes the identity and the nonidentity element, so Aut(Z_2) is trivial.",
+			reason:      "O único automorfismo de Z_2 fixa a identidade e o elemento diferente da identidade, então Aut(Z_2) é trivial.",
 		},
 		{
-			question:    "Which group is Aut(Z_3) isomorphic to?",
+			question:    "A qual grupo Aut(Z_3) é isomorfo?",
 			correct:     "Z_2",
-			distractors: []string{"Z_3", "the trivial group", "S_3"},
-			reason:      "Aut(Z_n) is isomorphic to the unit group (Z/nZ)^x, which has order phi(3) = 2.",
+			distractors: []string{"Z_3", "o grupo trivial", "S_3"},
+			reason:      "Aut(Z_n) é isomorfo ao grupo das unidades (Z/nZ)^x, que tem ordem phi(3) = 2.",
 		},
 		{
-			question:    "For a group G, the inner automorphisms form a subgroup isomorphic to which group?",
+			question:    "Para um grupo G, os automorfismos internos formam um subgrupo isomorfo a qual grupo?",
 			correct:     "G/Z(G)",
-			distractors: []string{"the whole group G", "Aut(G)", "Z(G)"},
-			reason:      "Conjugation by g and by h agree exactly when gh^-1 is central, so the kernel of G -> Aut(G) is Z(G) and the image is G/Z(G).",
+			distractors: []string{"o grupo inteiro G", "Aut(G)", "Z(G)"},
+			reason:      "A conjugação por g e por h coincidem exatamente quando gh^-1 é central, então o núcleo de G -> Aut(G) é Z(G) e a imagem é G/Z(G).",
 		},
 		{
-			question:    "Which statement about the inner automorphisms of a group G is true?",
-			correct:     "They form a normal subgroup of Aut(G)",
-			distractors: []string{"They always equal Aut(G)", "They are exactly the automorphisms of order 2", "They form the center of Aut(G)"},
-			reason:      "Inn(G) is closed under composition and is preserved by conjugation by any automorphism, so it is normal in Aut(G).",
+			question:    "Qual afirmação sobre os automorfismos internos de um grupo G é verdadeira?",
+			correct:     "Eles formam um subgrupo normal de Aut(G)",
+			distractors: []string{"Eles sempre são iguais a Aut(G)", "Eles são exatamente os automorfismos de ordem 2", "Eles formam o centro de Aut(G)"},
+			reason:      "Inn(G) é fechado sob composição e é preservado pela conjugação por qualquer automorfismo, então é normal em Aut(G).",
 		},
 	}
 	c := claims[rand.Intn(len(claims))]
@@ -188,17 +188,17 @@ func (g *compositionSeriesGen) Generate(ctx generator.GeneratorContext) generato
 		m /= d
 	}
 	cases := []seriesCase{
-		{fmt.Sprintf("Z_%d", n), omega, fmt.Sprintf("%d factors into %d primes counted with multiplicity, so Z_%d has a composition series of length %d.", n, omega, n, omega)},
-		{"S_3", 2, "S_3 > A_3 > {e} has two factors."},
-		{"S_4", 4, "S_4 > A_4 > V_4 > C_2 > {e} has four factors."},
-		{"S_5", 2, "S_5 > A_5 > {e} has two factors because A_5 is simple."},
-		{"D_4", 3, "D_4 > <r> > <r^2> > {e} has three factors."},
-		{"Q_8", 3, "Q_8 > <i> > <-1> > {e} has three factors."},
-		{"V_4", 2, "V_4 > C_2 > {e} has two factors."},
+		{fmt.Sprintf("Z_%d", n), omega, fmt.Sprintf("%d se fatora em %d primos contados com multiplicidade, então Z_%d tem uma série de composição de comprimento %d.", n, omega, n, omega)},
+		{"S_3", 2, "S_3 > A_3 > {e} tem dois fatores."},
+		{"S_4", 4, "S_4 > A_4 > V_4 > C_2 > {e} tem quatro fatores."},
+		{"S_5", 2, "S_5 > A_5 > {e} tem dois fatores porque A_5 é simples."},
+		{"D_4", 3, "D_4 > <r> > <r^2> > {e} tem três fatores."},
+		{"Q_8", 3, "Q_8 > <i> > <-1> > {e} tem três fatores."},
+		{"V_4", 2, "V_4 > C_2 > {e} tem dois fatores."},
 	}
 	c := cases[rand.Intn(len(cases))]
 	return generator.Problem{
-		Question:    fmt.Sprintf("How many factors does a composition series of %s have? (enter a number)", c.group),
+		Question:    fmt.Sprintf("Quantos fatores tem uma série de composição de %s? (digite um número)", c.group),
 		Answer:      strconv.Itoa(c.length),
 		Explanation: c.reason,
 		Facts:       map[string]string{"group": c.group, "length": strconv.Itoa(c.length)},
@@ -221,9 +221,9 @@ func (g *zeroDivisorGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	}
 	count := n - phi - 1
 	return generator.Problem{
-		Question:    fmt.Sprintf("How many nonzero zero divisors does Z_%d have? (enter a number)", n),
+		Question:    fmt.Sprintf("Quantos divisores de zero não nulos Z_%d tem? (digite um número)", n),
 		Answer:      strconv.Itoa(count),
-		Explanation: fmt.Sprintf("Z_%d has %d units and the zero element, so the other %d nonzero elements are zero divisors.", n, phi, count),
+		Explanation: fmt.Sprintf("Z_%d tem %d unidades e o elemento zero, então os outros %d elementos não nulos são divisores de zero.", n, phi, count),
 		Facts:       map[string]string{"n": strconv.Itoa(n), "count": strconv.Itoa(count)},
 	}
 }
@@ -248,22 +248,22 @@ func (g *integralDomainGen) Generate(ctx generator.GeneratorContext) generator.P
 		reason   string
 	}
 	rings := []ringCase{
-		{"Z_6", false, "2 * 3 = 0 in Z_6"},
-		{"Z_7", true, "Z_7 is a field"},
-		{"Z_8", false, "2 * 4 = 0 in Z_8"},
-		{"Z_10", false, "2 * 5 = 0 in Z_10"},
-		{"Z_12", false, "3 * 4 = 0 in Z_12"},
-		{"M_2(R)", false, "the matrix units E_11 and E_22 multiply to zero"},
-		{"Z[x]", true, "a polynomial ring over an integral domain is an integral domain"},
-		{"Q", true, "Q is a field"},
-		{"R", true, "R is a field"},
-		{"C", true, "C is a field"},
-		{"Z_4", false, "2 * 2 = 0 in Z_4"},
-		{"F_5", true, "F_5 is a field"},
-		{"Z_2[x]", true, "a polynomial ring over a field is an integral domain"},
+		{"Z_6", false, "2 * 3 = 0 em Z_6"},
+		{"Z_7", true, "Z_7 é um corpo"},
+		{"Z_8", false, "2 * 4 = 0 em Z_8"},
+		{"Z_10", false, "2 * 5 = 0 em Z_10"},
+		{"Z_12", false, "3 * 4 = 0 em Z_12"},
+		{"M_2(R)", false, "as unidades matriciais E_11 e E_22 se multiplicam resultando em zero"},
+		{"Z[x]", true, "um anel de polinômios sobre um domínio de integridade é um domínio de integridade"},
+		{"Q", true, "Q é um corpo"},
+		{"R", true, "R é um corpo"},
+		{"C", true, "C é um corpo"},
+		{"Z_4", false, "2 * 2 = 0 em Z_4"},
+		{"F_5", true, "F_5 é um corpo"},
+		{"Z_2[x]", true, "um anel de polinômios sobre um corpo é um domínio de integridade"},
 		{"Z_2 x Z_2", false, "(1,0) * (0,1) = (0,0)"},
-		{"Z[i]", true, "the Gaussian integers sit inside C and have no zero divisors"},
-		{"Z_5[x]", true, "a polynomial ring over a field is an integral domain"},
+		{"Z[i]", true, "os inteiros gaussianos estão contidos em C e não têm divisores de zero"},
+		{"Z_5[x]", true, "um anel de polinômios sobre um corpo é um domínio de integridade"},
 	}
 	idx := rand.Perm(len(rings))[:4]
 	chosen := make([]ringCase, 0, 4)
@@ -279,13 +279,13 @@ func (g *integralDomainGen) Generate(ctx generator.GeneratorContext) generator.P
 	explainParts := make([]string, 0, 4)
 	for _, r := range chosen {
 		if r.isDomain {
-			explainParts = append(explainParts, fmt.Sprintf("%s is an integral domain because %s", r.name, r.reason))
+			explainParts = append(explainParts, fmt.Sprintf("%s é um domínio de integridade porque %s", r.name, r.reason))
 		} else {
-			explainParts = append(explainParts, fmt.Sprintf("%s is not an integral domain because %s", r.name, r.reason))
+			explainParts = append(explainParts, fmt.Sprintf("%s não é um domínio de integridade porque %s", r.name, r.reason))
 		}
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("How many of these rings are integral domains? %s (enter a number)", strings.Join(parts, " ")),
+		Question:    fmt.Sprintf("Quantos desses anéis são domínios de integridade? %s (digite um número)", strings.Join(parts, " ")),
 		Answer:      strconv.Itoa(count),
 		Explanation: strings.Join(explainParts, "; ") + ".",
 		Facts:       map[string]string{"count": strconv.Itoa(count), "rings": strings.Join(parts, " ")},
@@ -310,9 +310,9 @@ func (g *primeIdealGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		factors = append(factors, fmt.Sprintf("(%d)", p))
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("How many %s ideals does Z_%d have? (enter a number)", kind, n),
+		Question:    fmt.Sprintf("Quantos ideais %s Z_%d tem? (digite um número)", kind, n),
 		Answer:      strconv.Itoa(len(primes)),
-		Explanation: fmt.Sprintf("The %s ideals of Z_%d correspond to the distinct prime divisors of %d, namely %s.", kind, n, n, strings.Join(factors, ", ")),
+		Explanation: fmt.Sprintf("Os ideais %s de Z_%d correspondem aos divisores primos distintos de %d, a saber %s.", kind, n, n, strings.Join(factors, ", ")),
 		Facts:       map[string]string{"n": strconv.Itoa(n), "count": strconv.Itoa(len(primes)), "kind": kind},
 	}
 }
@@ -348,34 +348,34 @@ func (g *euclideanGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	}
 	claims := []claim{
 		{
-			question:    "In a Euclidean domain with Euclidean function N, the division algorithm writes a = qb + r with...",
-			correct:     "r = 0 or N(r) < N(b)",
-			distractors: []string{"r = 0 or N(r) < N(a)", "always r = 0", "N(a) < N(b)"},
-			reason:      "The remainder is either zero or strictly smaller than the divisor, measured by N.",
+			question:    "Em um domínio euclidiano com função euclidiana N, o algoritmo da divisão escreve a = qb + r com...",
+			correct:     "r = 0 ou N(r) < N(b)",
+			distractors: []string{"r = 0 ou N(r) < N(a)", "sempre r = 0", "N(a) < N(b)"},
+			reason:      "O resto é zero ou estritamente menor que o divisor, medido por N.",
 		},
 		{
-			question:    "Which of these is a Euclidean domain?",
-			correct:     "the ring of integers Z",
-			distractors: []string{"the polynomial ring Z[x]", "the ring Z[sqrt(-5)]", "the ring of 2x2 real matrices"},
-			reason:      "Z is Euclidean with N equal to the absolute value; Z[x] is not a PID, Z[sqrt(-5)] is not a UFD, and the matrix ring has zero divisors.",
+			question:    "Qual destes é um domínio euclidiano?",
+			correct:     "o anel dos inteiros Z",
+			distractors: []string{"o anel de polinômios Z[x]", "o anel Z[sqrt(-5)]", "o anel das matrizes reais 2x2"},
+			reason:      "Z é euclidiano com N igual ao valor absoluto; Z[x] não é um DIP, Z[sqrt(-5)] não é um DFU, e o anel de matrizes tem divisores de zero.",
 		},
 		{
-			question:    "Euclidean domain implies...",
-			correct:     "principal ideal domain",
-			distractors: []string{"a UFD but not necessarily a PID", "a field", "a ring with zero divisors"},
-			reason:      "The division algorithm produces a single generator for every ideal, so a Euclidean domain is a PID and therefore a UFD.",
+			question:    "Domínio euclidiano implica...",
+			correct:     "domínio de ideais principais",
+			distractors: []string{"um DFU, mas não necessariamente um DIP", "um corpo", "um anel com divisores de zero"},
+			reason:      "O algoritmo da divisão produz um único gerador para todo ideal, então um domínio euclidiano é um DIP e, portanto, um DFU.",
 		},
 		{
-			question:    "On the integers, the standard Euclidean function is...",
-			correct:     "the absolute value",
-			distractors: []string{"the number of prime factors", "the residue mod 2", "the square of the element"},
-			reason:      "N(a) = |a| makes the remainder strictly smaller in absolute value than the divisor.",
+			question:    "Nos inteiros, a função euclidiana padrão é...",
+			correct:     "o valor absoluto",
+			distractors: []string{"o número de fatores primos", "o resto módulo 2", "o quadrado do elemento"},
+			reason:      "N(a) = |a| faz com que o resto seja estritamente menor em valor absoluto que o divisor.",
 		},
 		{
-			question:    "Which chain of implications is correct?",
-			correct:     "Euclidean implies PID implies UFD",
-			distractors: []string{"UFD implies PID implies Euclidean", "PID implies Euclidean implies UFD", "Euclidean implies field implies UFD"},
-			reason:      "Euclidean gives principal ideals, and a PID has unique factorization; the reverse implications fail in general.",
+			question:    "Qual cadeia de implicações é correta?",
+			correct:     "Euclidiano implica DIP implica DFU",
+			distractors: []string{"DFU implica DIP implica Euclidiano", "DIP implica Euclidiano implica DFU", "Euclidiano implica corpo implica DFU"},
+			reason:      "Euclidiano fornece ideais principais, e um DIP tem fatoração única; as implicações reversas falham em geral.",
 		},
 	}
 	c := claims[rand.Intn(len(claims))]
@@ -415,9 +415,9 @@ func (g *submoduleGen) Generate(ctx generator.GeneratorContext) generator.Proble
 			}
 		}
 		return generator.Problem{
-			Question:    fmt.Sprintf("How many submodules does the Z-module Z_%d have? (enter a number)", n),
+			Question:    fmt.Sprintf("Quantos submódulos tem o Z-módulo Z_%d? (digite um número)", n),
 			Answer:      strconv.Itoa(count),
-			Explanation: fmt.Sprintf("Submodules of Z_%d correspond to divisors of %d, and %d has %d divisors.", n, n, n, count),
+			Explanation: fmt.Sprintf("Os submódulos de Z_%d correspondem aos divisores de %d, e %d tem %d divisores.", n, n, n, count),
 			Facts:       map[string]string{"n": strconv.Itoa(n), "count": strconv.Itoa(count)},
 		}
 	case 1:
@@ -431,9 +431,9 @@ func (g *submoduleGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		d := divisors[rand.Intn(len(divisors))]
 		size := n / d
 		return generator.Problem{
-			Question:    fmt.Sprintf("How many elements does the submodule generated by %d in Z_%d have? (enter a number)", d, n),
+			Question:    fmt.Sprintf("Quantos elementos tem o submódulo gerado por %d em Z_%d? (digite um número)", d, n),
 			Answer:      strconv.Itoa(size),
-			Explanation: fmt.Sprintf("The submodule is the set of multiples of %d mod %d, which has %d elements.", d, n, size),
+			Explanation: fmt.Sprintf("O submódulo é o conjunto dos múltiplos de %d módulo %d, que tem %d elementos.", d, n, size),
 			Facts:       map[string]string{"n": strconv.Itoa(n), "d": strconv.Itoa(d), "size": strconv.Itoa(size)},
 		}
 	case 2:
@@ -446,9 +446,9 @@ func (g *submoduleGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		}
 		d := divisors[rand.Intn(len(divisors))]
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is the order of the quotient Z_%d / <%d>? (enter a number)", n, d),
+			Question:    fmt.Sprintf("Qual é a ordem do quociente Z_%d / <%d>? (digite um número)", n, d),
 			Answer:      strconv.Itoa(d),
-			Explanation: fmt.Sprintf("The subgroup <%d> has %d elements, so the quotient has %d / %d = %d elements.", d, n/d, n, n/d, d),
+			Explanation: fmt.Sprintf("O subgrupo <%d> tem %d elementos, então o quociente tem %d / %d = %d elementos.", d, n/d, n, n/d, d),
 			Facts:       map[string]string{"n": strconv.Itoa(n), "d": strconv.Itoa(d), "order": strconv.Itoa(d)},
 		}
 	default:
@@ -467,9 +467,9 @@ func (g *submoduleGen) Generate(ctx generator.GeneratorContext) generator.Proble
 			vecs = append(vecs, fmt.Sprintf("(%s)", strings.Join(parts, ", ")))
 		}
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is the dimension of the subspace of R^%d spanned by %s? (enter a number)", m, joinWithAnd(vecs)),
+			Question:    fmt.Sprintf("Qual é a dimensão do subespaço de R^%d gerado por %s? (digite um número)", m, joinWithAnd(vecs)),
 			Answer:      strconv.Itoa(k),
-			Explanation: fmt.Sprintf("The %d chosen standard basis vectors are linearly independent, so they span a subspace of dimension %d.", k, k),
+			Explanation: fmt.Sprintf("Os %d vetores da base canônica escolhidos são linearmente independentes, então geram um subespaço de dimensão %d.", k, k),
 			Facts:       map[string]string{"m": strconv.Itoa(m), "dimension": strconv.Itoa(k)},
 		}
 	}
@@ -479,7 +479,7 @@ func joinWithAnd(parts []string) string {
 	if len(parts) == 1 {
 		return parts[0]
 	}
-	return strings.Join(parts[:len(parts)-1], ", ") + " and " + parts[len(parts)-1]
+	return strings.Join(parts[:len(parts)-1], ", ") + " e " + parts[len(parts)-1]
 }
 
 // ---------------------------------------------------------------------------
@@ -495,9 +495,9 @@ func (g *moduleHomGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		n := 2 + rand.Intn(11)
 		count := intGCD(m, n)
 		return generator.Problem{
-			Question:    fmt.Sprintf("How many Z-module homomorphisms are there from Z_%d to Z_%d? (enter a number)", m, n),
+			Question:    fmt.Sprintf("Quantos homomorfismos de Z-módulos existem de Z_%d para Z_%d? (digite um número)", m, n),
 			Answer:      strconv.Itoa(count),
-			Explanation: fmt.Sprintf("A homomorphism is fixed by the image a of 1, which must satisfy %d a = 0 in Z_%d; there are gcd(%d, %d) = %d such a.", m, n, m, n, count),
+			Explanation: fmt.Sprintf("Um homomorfismo é determinado pela imagem a de 1, que deve satisfazer %d a = 0 em Z_%d; existem mdc(%d, %d) = %d tais a.", m, n, m, n, count),
 			Facts:       map[string]string{"m": strconv.Itoa(m), "n": strconv.Itoa(n), "count": strconv.Itoa(count)},
 		}
 	case 1:
@@ -505,9 +505,9 @@ func (g *moduleHomGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		n := 1 + rand.Intn(5)
 		dim := m * n
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is the dimension of Hom_R(R^%d, R^%d) as a vector space? (enter a number)", m, n),
+			Question:    fmt.Sprintf("Qual é a dimensão de Hom_R(R^%d, R^%d) como espaço vetorial? (digite um número)", m, n),
 			Answer:      strconv.Itoa(dim),
-			Explanation: fmt.Sprintf("A linear map R^%d to R^%d is an %d by %d matrix, and the space of such matrices has dimension %d.", m, n, m, n, dim),
+			Explanation: fmt.Sprintf("Uma transformação linear de R^%d para R^%d é uma matriz %d por %d, e o espaço de tais matrizes tem dimensão %d.", m, n, m, n, dim),
 			Facts:       map[string]string{"m": strconv.Itoa(m), "n": strconv.Itoa(n), "dim": strconv.Itoa(dim)},
 		}
 	default:
@@ -515,9 +515,9 @@ func (g *moduleHomGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		rank := rand.Intn(m + 1)
 		nullity := m - rank
 		return generator.Problem{
-			Question:    fmt.Sprintf("A linear map from R^%d to R^%d has rank %d. What is the dimension of its kernel? (enter a number)", m, m, rank),
+			Question:    fmt.Sprintf("Uma transformação linear de R^%d para R^%d tem posto %d. Qual é a dimensão do seu núcleo? (digite um número)", m, m, rank),
 			Answer:      strconv.Itoa(nullity),
-			Explanation: fmt.Sprintf("By rank-nullity, dim kernel = %d - %d = %d.", m, rank, nullity),
+			Explanation: fmt.Sprintf("Pelo teorema do núcleo e da imagem, dim núcleo = %d - %d = %d.", m, rank, nullity),
 			Facts:       map[string]string{"m": strconv.Itoa(m), "rank": strconv.Itoa(rank), "nullity": strconv.Itoa(nullity)},
 		}
 	}

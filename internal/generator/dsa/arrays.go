@@ -19,14 +19,14 @@ func arrayInvariantProblem(kp int) generator.Problem {
 		n := pick(6, 10)
 		k := pick(1, n-2)
 		pool := []invariantClaim{
-			{fmt.Sprintf("The first %d entries are sorted.", k+1), true},
-			{fmt.Sprintf("The first %d entries are a permutation of the original first %d entries.", k+1, k+1), true},
-			{fmt.Sprintf("The entries after position %d are unchanged from the input.", k+1), true},
-			{"The number of insertions still to perform is a non-negative integer that decreases.", true},
-			{fmt.Sprintf("Every key in the first %d entries is at most every key in the remaining entries.", k+1), false},
-			{"The whole array is sorted.", false},
-			{fmt.Sprintf("The first %d entries are the %d largest keys of the array.", k+1, k+1), false},
-			{"The entries after the sorted prefix are themselves sorted.", false},
+			{fmt.Sprintf("As primeiras %d entradas estão ordenadas.", k+1), true},
+			{fmt.Sprintf("As primeiras %d entradas são uma permutação das primeiras %d entradas originais.", k+1, k+1), true},
+			{fmt.Sprintf("As entradas após a posição %d permanecem inalteradas em relação à entrada.", k+1), true},
+			{"O número de inserções ainda a realizar é um inteiro não negativo que diminui.", true},
+			{fmt.Sprintf("Toda chave nas primeiras %d entradas é no máximo toda chave nas entradas restantes.", k+1), false},
+			{"O vetor inteiro está ordenado.", false},
+			{fmt.Sprintf("As primeiras %d entradas são as %d maiores chaves do vetor.", k+1, k+1), false},
+			{"As entradas após o prefixo ordenado estão, elas mesmas, ordenadas.", false},
 		}
 		order := rand.Perm(len(pool))
 		chosen := make([]invariantClaim, 0, 4)
@@ -43,16 +43,16 @@ func arrayInvariantProblem(kp int) generator.Problem {
 		}
 		explain := make([]string, 4)
 		for i, c := range chosen {
-			verdict := "false"
+			verdict := "falso"
 			if c.true {
-				verdict = "true"
+				verdict = "verdadeiro"
 			}
-			explain[i] = fmt.Sprintf("(%c) is %s", rune('a'+i), verdict)
+			explain[i] = fmt.Sprintf("(%c) é %s", rune('a'+i), verdict)
 		}
 		return problem(
-			fmt.Sprintf("Insertion sort has completed %d iterations, so the prefix of length %d is sorted. How many of these statements are guaranteed?\n%s", k, k+1, joinLines(lines)),
+			fmt.Sprintf("A ordenação por inserção completou %d iterações, então o prefixo de comprimento %d está ordenado. Quantas dessas afirmações são garantidas?\n%s", k, k+1, joinLines(lines)),
 			num(truths),
-			fmt.Sprintf("Exactly %d are guaranteed: %s. The sorted prefix is a permutation of the same input elements and the suffix has not been touched, but the prefix is not a barrier against smaller keys in the suffix and the suffix is not sorted.", truths, joinStrings(explain, ", ")))
+			fmt.Sprintf("Exatamente %d são garantidas: %s. O prefixo ordenado é uma permutação dos mesmos elementos de entrada e o sufixo não foi tocado, mas o prefixo não é uma barreira contra chaves menores no sufixo e o sufixo não está ordenado.", truths, joinStrings(explain, ", ")))
 
 	case 2:
 		n := pick(5, 8)
@@ -72,9 +72,9 @@ func arrayInvariantProblem(kp int) generator.Problem {
 			after[j+1] = key
 		}
 		return tupleProblem(
-			fmt.Sprintf("Insertion sort starts with %s and performs %d outer iterations. Give the array after those iterations, as values in index order separated by commas.", describeSequence("A", arr), k),
+			fmt.Sprintf("A ordenação por inserção começa com %s e realiza %d iterações externas. Dê o vetor após essas iterações, como valores em ordem de índice separados por vírgulas.", describeSequence("A", arr), k),
 			nums(after),
-			fmt.Sprintf("After %d insertions the first %d entries are sorted and hold the original first %d entries. The remaining entries are unchanged, so the array is [%s].", k, k+1, k+1, nums(after)))
+			fmt.Sprintf("Após %d inserções, as primeiras %d entradas estão ordenadas e contêm as primeiras %d entradas originais. As entradas restantes permanecem inalteradas, então o vetor é [%s].", k, k+1, k+1, nums(after)))
 
 	default:
 		switch rand.Intn(3) {
@@ -82,23 +82,23 @@ func arrayInvariantProblem(kp int) generator.Problem {
 			length := pick(6, 25)
 			answer := length / 2
 			return problem(
-				fmt.Sprintf("A loop starts with i = 1 and j = %d and runs while i < j, increasing i by 1 and decreasing j by 1 each iteration. How many iterations does it perform?", length),
+				fmt.Sprintf("Um laço começa com i = 1 e j = %d e executa enquanto i < j, aumentando i em 1 e diminuindo j em 1 a cada iteração. Quantas iterações ele realiza?", length),
 				num(answer),
-				fmt.Sprintf("The gap j-i starts at %d and falls by 2 each time. It reaches at most 0 after ceil(%d/2) = %d iterations, so the variant bounds the loop.", length-1, length-1, answer))
+				fmt.Sprintf("A diferença j-i começa em %d e cai 2 a cada vez. Ela atinge no máximo 0 após ceil(%d/2) = %d iterações, então a variante limita o laço.", length-1, length-1, answer))
 		case 1:
 			n := pick(9, 60)
 			answer := floorLog2(n)
 			return problem(
-				fmt.Sprintf("A loop runs while n > 1 and replaces n by floor(n/2). Starting from n = %d, how many iterations does it perform?", n),
+				fmt.Sprintf("Um laço executa enquanto n > 1 e substitui n por floor(n/2). Começando de n = %d, quantas iterações ele realiza?", n),
 				num(answer),
-				fmt.Sprintf("The value is halved each time, so it reaches 1 after floor(log2 %d) = %d iterations. The value n is a non-negative integer variant that decreases on every pass.", n, answer))
+				fmt.Sprintf("O valor é dividido pela metade a cada vez, então ele atinge 1 após floor(log2 %d) = %d iterações. O valor n é uma variante inteira não negativa que diminui a cada passagem.", n, answer))
 		default:
 			length := pick(7, 28)
 			answer := ceilDiv(length-1, 3)
 			return problem(
-				fmt.Sprintf("A loop starts with a gap of %d and decreases the gap by 3 each iteration, stopping when the gap is at most 0. How many iterations does it perform?", length-1),
+				fmt.Sprintf("Um laço começa com uma diferença de %d e diminui a diferença em 3 a cada iteração, parando quando a diferença é no máximo 0. Quantas iterações ele realiza?", length-1),
 				num(answer),
-				fmt.Sprintf("The gap falls by 3 per iteration, so the iteration count is ceil(%d/3) = %d. A variant must be non-negative and strictly decrease, and this one does until the loop exits.", length-1, answer))
+				fmt.Sprintf("A diferença cai 3 por iteração, então o número de iterações é ceil(%d/3) = %d. Uma variante deve ser não negativa e estritamente decrescente, e esta é até o laço terminar.", length-1, answer))
 		}
 	}
 }

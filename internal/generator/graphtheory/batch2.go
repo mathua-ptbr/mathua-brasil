@@ -55,29 +55,29 @@ func (g *treewidthGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		n := graphRange(4, 15)
 		kind, ans = "tree", 1
 		facts["n"] = strconv.Itoa(n)
-		question = fmt.Sprintf("What is the treewidth of a tree on %d vertices? (enter a number)", n)
-		reason = fmt.Sprintf("Bags that each hold one edge, chained along the tree, form a tree decomposition of width 1, and the %d edges of the tree force width at least 1.", n-1)
+		question = fmt.Sprintf("Qual é a largura de árvore de uma árvore com %d vértices? (insira um número)", n)
+		reason = fmt.Sprintf("Sacos que contêm cada um uma aresta, encadeados ao longo da árvore, formam uma decomposição em árvore de largura 1, e as %d arestas da árvore forçam largura pelo menos 1.", n-1)
 	}
 	pathClaim := func() {
 		n := graphRange(3, 15)
 		kind, ans = "path", 1
 		facts["n"] = strconv.Itoa(n)
-		question = fmt.Sprintf("What is the treewidth of the path P_%d? (enter a number)", n)
-		reason = fmt.Sprintf("A path is a tree on %d vertices, so chaining one bag per edge gives width 1, and a graph with an edge never has width 0.", n)
+		question = fmt.Sprintf("Qual é a largura de árvore do caminho P_%d? (insira um número)", n)
+		reason = fmt.Sprintf("Um caminho é uma árvore com %d vértices, logo encadear um saco por aresta dá largura 1, e um grafo com uma aresta nunca tem largura 0.", n)
 	}
 	cycleClaim := func() {
 		n := graphRange(3, 15)
 		kind, ans = "cycle", 2
 		facts["n"] = strconv.Itoa(n)
-		question = fmt.Sprintf("What is the treewidth of the cycle C_%d? (enter a number)", n)
-		reason = fmt.Sprintf("The bags {1, 2, 3}, {1, 3, 4} up to {1, %d - 1, %d} hold every edge of C_%d, chain along a path, and keep the bags containing each vertex consecutive, so the width is 2; C_%d is not a forest, so the width cannot be 1.", n, n, n, n)
+		question = fmt.Sprintf("Qual é a largura de árvore do ciclo C_%d? (insira um número)", n)
+		reason = fmt.Sprintf("Os sacos {1, 2, 3}, {1, 3, 4} até {1, %d - 1, %d} contêm todas as arestas de C_%d, encadeiam-se ao longo de um caminho e mantêm consecutivos os sacos que contêm cada vértice, logo a largura é 2; C_%d não é uma floresta, logo a largura não pode ser 1.", n, n, n, n)
 	}
 	completeClaim := func() {
 		n := graphRange(3, 12)
 		kind, ans = "complete", n-1
 		facts["n"] = strconv.Itoa(n)
-		question = fmt.Sprintf("What is the treewidth of the complete graph K_%d? (enter a number)", n)
-		reason = fmt.Sprintf("Every pair of the %d vertices of K_%d is adjacent, so one bag must hold all of them and the width is %d - 1 = %d.", n, n, n, ans)
+		question = fmt.Sprintf("Qual é a largura de árvore do grafo completo K_%d? (insira um número)", n)
+		reason = fmt.Sprintf("Todo par dos %d vértices de K_%d é adjacente, então uma bolsa deve conter todos eles e a largura é %d - 1 = %d.", n, n, n, ans)
 	}
 	gridClaim := func() {
 		r := graphRange(3, 8)
@@ -85,8 +85,8 @@ func (g *treewidthGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		m := graphMin(r, c)
 		kind, ans = "grid", m
 		facts["rows"], facts["cols"] = strconv.Itoa(r), strconv.Itoa(c)
-		question = fmt.Sprintf("What is the treewidth of the %d-by-%d grid graph? (enter a number)", r, c)
-		reason = fmt.Sprintf("An r-by-c grid has treewidth min(r, c), and the bags down one column form a decomposition attaining it, so the treewidth of the %d-by-%d grid is %d.", r, c, ans)
+		question = fmt.Sprintf("Qual é a largura de árvore do grafo grade %d por %d? (digite um número)", r, c)
+		reason = fmt.Sprintf("Uma grade r por c tem largura de árvore min(r, c), e as bolsas ao longo de uma coluna formam uma decomposição que a atinge, então a largura de árvore da grade %d por %d é %d.", r, c, ans)
 	}
 	bipartiteClaim := func() {
 		a := graphRange(2, 6)
@@ -94,8 +94,8 @@ func (g *treewidthGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		m := graphMin(a, b)
 		kind, ans = "bipartite", m
 		facts["a"], facts["b"] = strconv.Itoa(a), strconv.Itoa(b)
-		question = fmt.Sprintf("What is the treewidth of the complete bipartite graph K_{%d,%d}? (enter a number)", a, b)
-		reason = fmt.Sprintf("K_{a,b} has treewidth min(a, b) for positive a and b, and the smaller side of K_{%d,%d} has %d vertices, so the treewidth is %d.", a, b, m, ans)
+		question = fmt.Sprintf("Qual é a largura de árvore do grafo bipartido completo K_{%d,%d}? (digite um número)", a, b)
+		reason = fmt.Sprintf("K_{a,b} tem largura de árvore min(a, b) para a e b positivos, e o lado menor de K_{%d,%d} tem %d vértices, então a largura de árvore é %d.", a, b, m, ans)
 	}
 
 	switch o {
@@ -149,8 +149,8 @@ func (g *genusGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		n := graphRange(3, 15)
 		kind, ans = "cycle", 0
 		facts["n"] = strconv.Itoa(n)
-		question = fmt.Sprintf("What is the genus of the cycle C_%d? (enter a number)", n)
-		reason = fmt.Sprintf("C_%d has a drawing with no crossings in the plane, and the plane is the sphere of genus 0, so its genus is 0.", n)
+		question = fmt.Sprintf("Qual é o gênero do ciclo C_%d? (digite um número)", n)
+		reason = fmt.Sprintf("C_%d tem um desenho sem cruzamentos no plano, e o plano é a esfera de gênero 0, então seu gênero é 0.", n)
 	}
 	planarClaim := func() {
 		v := graphRange(4, 15)
@@ -158,23 +158,23 @@ func (g *genusGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		kind, ans = "planar", 0
 		facts["n"] = strconv.Itoa(v)
 		facts["m"] = strconv.Itoa(e)
-		question = fmt.Sprintf("A connected planar graph has %d vertices and %d edges. What is its genus? (enter a number)", v, e)
-		reason = fmt.Sprintf("The graph is planar, so it embeds in the sphere, whose genus is 0. Its %d edges are within the planar bound 3V - 6 = %d for %d vertices, as a planar graph must be.", e, 3*v-6, v)
+		question = fmt.Sprintf("Um grafo planar conexo tem %d vértices e %d arestas. Qual é o seu gênero? (digite um número)", v, e)
+		reason = fmt.Sprintf("O grafo é planar, então ele se imerge na esfera, cujo gênero é 0. Suas %d arestas estão dentro do limite planar 3V - 6 = %d para %d vértices, como um grafo planar deve estar.", e, 3*v-6, v)
 	}
 	completeClaim := func() {
 		n := graphRange(3, 14)
 		kind, ans = "complete", graphCeil((n-3)*(n-4), 12)
 		facts["n"] = strconv.Itoa(n)
-		question = fmt.Sprintf("What is the genus of the complete graph K_%d? (enter a number)", n)
-		reason = fmt.Sprintf("Ringel's formula gives genus(K_n) = ceil((n-3)(n-4)/12), so K_%d has genus ceil(%d * %d / 12) = %d.", n, n-3, n-4, ans)
+		question = fmt.Sprintf("Qual é o gênero do grafo completo K_%d? (digite um número)", n)
+		reason = fmt.Sprintf("A fórmula de Ringel dá gênero(K_n) = ceil((n-3)(n-4)/12), então K_%d tem gênero ceil(%d * %d / 12) = %d.", n, n-3, n-4, ans)
 	}
 	bipartiteClaim := func() {
 		a := graphRange(2, 7)
 		b := graphRange(2, 8)
 		kind, ans = "bipartite", graphCeil((a-2)*(b-2), 4)
 		facts["a"], facts["b"] = strconv.Itoa(a), strconv.Itoa(b)
-		question = fmt.Sprintf("What is the genus of the complete bipartite graph K_{%d,%d}? (enter a number)", a, b)
-		reason = fmt.Sprintf("Ringel's formula for complete bipartite graphs gives ceil((a-2)(b-2)/4), so K_{%d,%d} has genus ceil(%d * %d / 4) = %d.", a, b, a-2, b-2, ans)
+		question = fmt.Sprintf("Qual é o gênero do grafo bipartido completo K_{%d,%d}? (digite um número)", a, b)
+		reason = fmt.Sprintf("A fórmula de Ringel para grafos bipartidos completos dá ceil((a-2)(b-2)/4), então K_{%d,%d} tem gênero ceil(%d * %d / 4) = %d.", a, b, a-2, b-2, ans)
 	}
 
 	switch o {
@@ -230,14 +230,14 @@ func (g *outerplanarGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	var question, reason string
 	switch o {
 	case 1:
-		question = fmt.Sprintf("A simple graph is outerplanar when it can be drawn in the plane with every vertex on the outer face. What is the maximum number of edges of an outerplanar graph on %d vertices? (enter a number)", n)
-		reason = fmt.Sprintf("A maximal outerplanar graph on n vertices has 2n - 3 edges, so with n = %d the maximum is 2 * %d - 3 = %d.", n, n, ans)
+		question = fmt.Sprintf("Um grafo simples é outerplanar quando pode ser desenhado no plano com todos os vértices na face externa. Qual é o número máximo de arestas de um grafo outerplanar com %d vértices? (digite um número)", n)
+		reason = fmt.Sprintf("Um grafo outerplanar maximal com n vértices tem 2n - 3 arestas, então com n = %d o máximo é 2 * %d - 3 = %d.", n, n, ans)
 	case 2:
-		question = fmt.Sprintf("A triangulated polygon has %d vertices. It uses its %d sides and then adds non-crossing diagonals until no more fit. How many edges does the triangulation have? (enter a number)", n, n)
-		reason = fmt.Sprintf("A triangulation of an n-gon has n sides and n - 3 diagonals, so with n = %d there are %d + %d = %d edges.", n, n, n-3, ans)
+		question = fmt.Sprintf("Um polígono triangulado tem %d vértices. Ele usa seus %d lados e então adiciona diagonais que não se cruzam até que nenhuma mais caiba. Quantas arestas tem a triangulação? (digite um número)", n, n)
+		reason = fmt.Sprintf("Uma triangulação de um n-gono tem n lados e n - 3 diagonais, então com n = %d há %d + %d = %d arestas.", n, n, n-3, ans)
 	default:
-		question = fmt.Sprintf("A maximal outerplanar graph on %d vertices is a triangulated polygon. How many edges does it have? (enter a number)", n)
-		reason = fmt.Sprintf("Adding any edge to a maximal outerplanar graph would break outerplanarity, and the triangulated polygon on %d vertices has 2 * %d - 3 = %d edges.", n, n, ans)
+		question = fmt.Sprintf("Um grafo outerplanar maximal com %d vértices é um polígono triangulado. Quantas arestas ele tem? (digite um número)", n)
+		reason = fmt.Sprintf("Adicionar qualquer aresta a um grafo outerplanar maximal quebraria a outerplanaridade, e o polígono triangulado com %d vértices tem 2 * %d - 3 = %d arestas.", n, n, ans)
 	}
 
 	return graphNumeric(o, question, ans, reason, facts)
@@ -265,11 +265,11 @@ func (g *adjacencyGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		facts["j"] = strconv.Itoa(to + 1)
 		facts["length"] = strconv.Itoa(length)
 		label := graphGraphName(kindName, n)
-		question = fmt.Sprintf("In %s, how many walks of length %d go from vertex %d to vertex %d? (enter a number)", label, length, from+1, to+1)
+		question = fmt.Sprintf("Em %s, quantos passeios de comprimento %d vão do vértice %d ao vértice %d? (digite um número)", label, length, from+1, to+1)
 		if length == 1 {
-			reason = fmt.Sprintf("A walk of length 1 is a single edge, so the count is the (%d,%d) entry of the adjacency matrix of %s_%d, which is %d.", from+1, to+1, symbol, n, ans)
+			reason = fmt.Sprintf("Um passeio de comprimento 1 é uma única aresta, então a contagem é a entrada (%d,%d) da matriz de adjacência de %s_%d, que é %d.", from+1, to+1, symbol, n, ans)
 		} else {
-			reason = fmt.Sprintf("The (%d,%d) entry of A^%d counts the walks of length %d from vertex %d to vertex %d in %s_%d, and adding the counts one step at a time gives %d.", from+1, to+1, length, length, from+1, to+1, symbol, n, ans)
+			reason = fmt.Sprintf("A entrada (%d,%d) de A^%d conta os passeios de comprimento %d do vértice %d ao vértice %d em %s_%d, e somando as contagens um passo de cada vez obtém-se %d.", from+1, to+1, length, length, from+1, to+1, symbol, n, ans)
 		}
 	}
 
@@ -283,8 +283,8 @@ func (g *adjacencyGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		facts["i"] = strconv.Itoa(v + 1)
 		facts["j"] = strconv.Itoa(v + 1)
 		facts["length"] = "2"
-		question = fmt.Sprintf("In %s, how many walks of length 2 start and end at vertex %d? (enter a number)", graphGraphName(kindName, n), v+1)
-		reason = fmt.Sprintf("Each neighbour of vertex %d gives one walk out and back, so the count is its degree, which is also the (%d,%d) entry of A^2 and the sum of row %d of A: %d.", v+1, v+1, v+1, v+1, ans)
+		question = fmt.Sprintf("Em %s, quantos passeios de comprimento 2 começam e terminam no vértice %d? (digite um número)", graphGraphName(kindName, n), v+1)
+		reason = fmt.Sprintf("Cada vizinho do vértice %d dá um passeio de ida e volta, então a contagem é o seu grau, que também é a entrada (%d,%d) de A^2 e a soma da linha %d de A: %d.", v+1, v+1, v+1, v+1, ans)
 	}
 
 	switch o {
@@ -322,11 +322,11 @@ func (g *adjacencyGen) Generate(ctx generator.GeneratorContext) generator.Proble
 func graphGraphName(kindName string, n int) string {
 	switch kindName {
 	case "path":
-		return fmt.Sprintf("the path P_%d", n)
+		return fmt.Sprintf("o caminho P_%d", n)
 	case "cycle":
-		return fmt.Sprintf("the cycle C_%d", n)
+		return fmt.Sprintf("o ciclo C_%d", n)
 	default:
-		return fmt.Sprintf("the complete graph K_%d", n)
+		return fmt.Sprintf("o grafo completo K_%d", n)
 	}
 }
 
@@ -351,29 +351,29 @@ func (g *laplacianGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		n := graphRange(3, 15)
 		kind, ans = "path", 1
 		facts["n"] = strconv.Itoa(n)
-		question = fmt.Sprintf("How many eigenvalues of the Laplacian of the path P_%d equal zero? (enter a number)", n)
-		reason = fmt.Sprintf("P_%d is connected, and a connected graph has exactly one zero Laplacian eigenvalue, so the multiplicity is 1.", n)
+		question = fmt.Sprintf("Quantos autovalores do laplaciano do caminho P_%d são iguais a zero? (digite um número)", n)
+		reason = fmt.Sprintf("P_%d é conexo, e um grafo conexo tem exatamente um autovalor zero do laplaciano, então a multiplicidade é 1.", n)
 	}
 	cycleClaim := func() {
 		n := graphRange(3, 15)
 		kind, ans = "cycle", 1
 		facts["n"] = strconv.Itoa(n)
-		question = fmt.Sprintf("How many eigenvalues of the Laplacian of the cycle C_%d equal zero? (enter a number)", n)
-		reason = fmt.Sprintf("C_%d is connected, so the kernel of its Laplacian is spanned by the all-ones vector and the zero eigenvalue has multiplicity 1.", n)
+		question = fmt.Sprintf("Quantos autovalores do laplaciano do ciclo C_%d são iguais a zero? (digite um número)", n)
+		reason = fmt.Sprintf("C_%d é conexo, então o núcleo do seu laplaciano é gerado pelo vetor de todos os uns e o autovalor zero tem multiplicidade 1.", n)
 	}
 	treeClaim := func() {
 		n := graphRange(4, 15)
 		kind, ans = "tree", 1
 		facts["n"] = strconv.Itoa(n)
-		question = fmt.Sprintf("How many eigenvalues of the Laplacian of a tree on %d vertices equal zero? (enter a number)", n)
-		reason = fmt.Sprintf("Every tree is connected, and on %d vertices the Laplacian has exactly one zero eigenvalue.", n)
+		question = fmt.Sprintf("Quantos autovalores do laplaciano de uma árvore com %d vértices são iguais a zero? (digite um número)", n)
+		reason = fmt.Sprintf("Toda árvore é conexa, e com %d vértices o laplaciano tem exatamente um autovalor zero.", n)
 	}
 	completeClaim := func() {
 		n := graphRange(3, 12)
 		kind, ans = "complete", 1
 		facts["n"] = strconv.Itoa(n)
-		question = fmt.Sprintf("How many eigenvalues of the Laplacian of the complete graph K_%d equal zero? (enter a number)", n)
-		reason = fmt.Sprintf("K_%d is connected with Laplacian eigenvalues 0 and %d repeated %d times, so exactly one eigenvalue is zero.", n, n, n-1)
+		question = fmt.Sprintf("Quantos autovalores do laplaciano do grafo completo K_%d são iguais a zero? (digite um número)", n)
+		reason = fmt.Sprintf("K_%d é conexo com autovalores do laplaciano 0 e %d repetido %d vezes, então exatamente um autovalor é zero.", n, n, n-1)
 	}
 	disjointClaim := func() {
 		k := graphRange(2, 7)
@@ -381,8 +381,8 @@ func (g *laplacianGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		kind, ans = "disjoint", k
 		facts["components"] = strconv.Itoa(k)
 		facts["m"] = strconv.Itoa(m)
-		question = fmt.Sprintf("How many eigenvalues of the Laplacian of %d disjoint copies of the cycle C_%d equal zero? (enter a number)", k, m)
-		reason = fmt.Sprintf("Each connected component contributes exactly one zero eigenvalue, and %d disjoint cycles have %d components, so the multiplicity is %d.", k, k, ans)
+		question = fmt.Sprintf("Quantos autovalores do Laplaciano de %d cópias disjuntas do ciclo C_%d são iguais a zero? (digite um número)", k, m)
+		reason = fmt.Sprintf("Cada componente conexa contribui com exatamente um autovalor zero, e %d ciclos disjuntos têm %d componentes, então a multiplicidade é %d.", k, k, ans)
 	}
 
 	switch o {
@@ -429,30 +429,30 @@ func (g *matrixTreeGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		n := graphRange(3, 15)
 		kind, ans = "cycle", n
 		facts["n"] = strconv.Itoa(n)
-		question = fmt.Sprintf("How many spanning trees does the cycle C_%d have? (enter a number)", n)
-		reason = fmt.Sprintf("Every spanning tree of C_%d is the cycle with one edge deleted, so the %d edges give %d spanning trees.", n, n, ans)
+		question = fmt.Sprintf("Quantas árvores geradoras tem o ciclo C_%d? (digite um número)", n)
+		reason = fmt.Sprintf("Toda árvore geradora de C_%d é o ciclo com uma aresta removida, então as %d arestas dão %d árvores geradoras.", n, n, ans)
 	}
 	pathClaim := func() {
 		n := graphRange(3, 15)
 		kind, ans = "path", 1
 		facts["n"] = strconv.Itoa(n)
-		question = fmt.Sprintf("How many spanning trees does the path P_%d have? (enter a number)", n)
-		reason = fmt.Sprintf("P_%d is already a tree and spans itself, so it has exactly 1 spanning tree.", n)
+		question = fmt.Sprintf("Quantas árvores geradoras tem o caminho P_%d? (digite um número)", n)
+		reason = fmt.Sprintf("P_%d já é uma árvore e gera a si mesmo, então tem exatamente 1 árvore geradora.", n)
 	}
 	completeClaim := func() {
 		n := graphRange(3, 9)
 		kind, ans = "complete", graphIntPow(n, n-2)
 		facts["n"] = strconv.Itoa(n)
-		question = fmt.Sprintf("How many spanning trees does the complete graph K_%d have? (enter a number)", n)
-		reason = fmt.Sprintf("Cayley's formula gives n^(n-2) spanning trees, so K_%d has %d^%d = %d.", n, n, n-2, ans)
+		question = fmt.Sprintf("Quantas árvores geradoras tem o grafo completo K_%d? (digite um número)", n)
+		reason = fmt.Sprintf("A fórmula de Cayley dá n^(n-2) árvores geradoras, então K_%d tem %d^%d = %d.", n, n, n-2, ans)
 	}
 	bipartiteClaim := func() {
 		a := graphRange(2, 6)
 		b := graphRange(2, 7)
 		kind, ans = "bipartite", graphIntPow(a, b-1)*graphIntPow(b, a-1)
 		facts["a"], facts["b"] = strconv.Itoa(a), strconv.Itoa(b)
-		question = fmt.Sprintf("How many spanning trees does the complete bipartite graph K_{%d,%d} have? (enter a number)", a, b)
-		reason = fmt.Sprintf("K_{a,b} has a^(b-1) b^(a-1) spanning trees, so K_{%d,%d} has %d^%d * %d^%d = %d.", a, b, a, b-1, b, a-1, ans)
+		question = fmt.Sprintf("Quantas árvores geradoras tem o grafo bipartido completo K_{%d,%d}? (digite um número)", a, b)
+		reason = fmt.Sprintf("K_{a,b} tem a^(b-1) b^(a-1) árvores geradoras, então K_{%d,%d} tem %d^%d * %d^%d = %d.", a, b, a, b-1, b, a-1, ans)
 	}
 
 	switch o {
@@ -500,29 +500,29 @@ func (g *spectralRadiusGen) Generate(ctx generator.GeneratorContext) generator.P
 		n := graphRange(3, 15)
 		kind, ans = "complete", n-1
 		facts["n"] = strconv.Itoa(n)
-		question = fmt.Sprintf("What is the spectral radius of the complete graph K_%d? (enter a number)", n)
-		reason = fmt.Sprintf("K_%d is %d-regular, and the all-ones vector is an eigenvector of every regular graph with eigenvalue its degree, so the spectral radius is %d.", n, n-1, ans)
+		question = fmt.Sprintf("Qual é o raio espectral do grafo completo K_%d? (digite um número)", n)
+		reason = fmt.Sprintf("K_%d é %d-regular, e o vetor de todos os uns é autovetor de todo grafo regular com autovalor igual ao seu grau, então o raio espectral é %d.", n, n-1, ans)
 	}
 	cycleClaim := func() {
 		n := graphRange(3, 15)
 		kind, ans = "cycle", 2
 		facts["n"] = strconv.Itoa(n)
-		question = fmt.Sprintf("What is the spectral radius of the cycle C_%d? (enter a number)", n)
-		reason = fmt.Sprintf("C_%d is 2-regular, so the all-ones vector is an eigenvector with eigenvalue 2 and the spectral radius is 2.", n)
+		question = fmt.Sprintf("Qual é o raio espectral do ciclo C_%d? (digite um número)", n)
+		reason = fmt.Sprintf("C_%d é 2-regular, então o vetor de todos os uns é autovetor com autovalor 2 e o raio espectral é 2.", n)
 	}
 	bipartiteClaim := func() {
 		d := graphRange(2, 13)
 		kind, ans = "regular", d
 		facts["d"] = strconv.Itoa(d)
-		question = fmt.Sprintf("What is the spectral radius of the complete bipartite graph K_{%d,%d}? (enter a number)", d, d)
-		reason = fmt.Sprintf("K_{%d,%d} is %d-regular, so the all-ones vector is an eigenvector with eigenvalue %d and the spectral radius is %d.", d, d, d, d, ans)
+		question = fmt.Sprintf("Qual é o raio espectral do grafo bipartido completo K_{%d,%d}? (digite um número)", d, d)
+		reason = fmt.Sprintf("K_{%d,%d} é %d-regular, então o vetor de todos os uns é autovetor com autovalor %d e o raio espectral é %d.", d, d, d, d, ans)
 	}
 	hypercubeClaim := func() {
 		d := graphRange(2, 12)
 		kind, ans = "regular", d
 		facts["d"] = strconv.Itoa(d)
-		question = fmt.Sprintf("What is the spectral radius of the %d-dimensional hypercube Q_%d? (enter a number)", d, d)
-		reason = fmt.Sprintf("Q_%d is %d-regular: every vertex flips one of its %d coordinates, so it has %d neighbours and the spectral radius is %d.", d, d, d, d, ans)
+		question = fmt.Sprintf("Qual é o raio espectral do hipercubo %d-dimensional Q_%d? (digite um número)", d, d)
+		reason = fmt.Sprintf("Q_%d é %d-regular: cada vértice troca uma de suas %d coordenadas, então tem %d vizinhos e o raio espectral é %d.", d, d, d, d, ans)
 	}
 
 	switch o {
@@ -570,8 +570,8 @@ func (g *spectralGapGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		n := graphRange(3, 15)
 		kind, ans = "complete", n
 		facts["n"] = strconv.Itoa(n)
-		question = fmt.Sprintf("What is the algebraic connectivity of the complete graph K_%d? (enter a number)", n)
-		reason = fmt.Sprintf("The Laplacian eigenvalues of K_n are 0 and n repeated n - 1 times, so the second-smallest eigenvalue of K_%d is %d.", n, ans)
+		question = fmt.Sprintf("Qual é a conectividade algébrica do grafo completo K_%d? (digite um número)", n)
+		reason = fmt.Sprintf("Os autovalores do Laplaciano de K_n são 0 e n repetido n - 1 vezes, então o segundo menor autovalor de K_%d é %d.", n, ans)
 	}
 	cycleClaim := func() {
 		n := 4
@@ -583,15 +583,15 @@ func (g *spectralGapGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			ans = 2
 		}
 		facts["n"] = strconv.Itoa(n)
-		question = fmt.Sprintf("What is the algebraic connectivity of the cycle C_%d? (enter a number)", n)
-		reason = fmt.Sprintf("For C_n the second-smallest Laplacian eigenvalue is 2 - 2cos(2pi/n), and at n = %d it is %d.", n, ans)
+		question = fmt.Sprintf("Qual é a conectividade algébrica do ciclo C_%d? (digite um número)", n)
+		reason = fmt.Sprintf("Para C_n o segundo menor autovalor do Laplaciano é 2 - 2cos(2pi/n), e em n = %d ele é %d.", n, ans)
 	}
 	starClaim := func() {
 		k := graphRange(3, 14)
 		kind, ans = "star", 1
 		facts["n"] = strconv.Itoa(k)
-		question = fmt.Sprintf("What is the algebraic connectivity of the star K_{1,%d}? (enter a number)", k)
-		reason = fmt.Sprintf("The Laplacian eigenvalues of K_{1,%d} are 0, 1 repeated %d times, and %d, so the second-smallest is 1.", k, k-1, k+1)
+		question = fmt.Sprintf("Qual é a conectividade algébrica da estrela K_{1,%d}? (digite um número)", k)
+		reason = fmt.Sprintf("Os autovalores do Laplaciano de K_{1,%d} são 0, 1 repetido %d vezes, e %d, então o segundo menor é 1.", k, k-1, k+1)
 	}
 	bipartiteClaim := func() {
 		a := graphRange(2, 7)
@@ -599,8 +599,8 @@ func (g *spectralGapGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		m := graphMin(a, b)
 		kind, ans = "bipartite", m
 		facts["a"], facts["b"] = strconv.Itoa(a), strconv.Itoa(b)
-		question = fmt.Sprintf("What is the algebraic connectivity of the complete bipartite graph K_{%d,%d}? (enter a number)", a, b)
-		reason = fmt.Sprintf("The Laplacian eigenvalues of K_{a,b} are 0, a, b and a + b, so the second-smallest is min(a, b) = %d here.", m)
+		question = fmt.Sprintf("Qual é a conectividade algébrica do grafo bipartido completo K_{%d,%d}? (digite um número)", a, b)
+		reason = fmt.Sprintf("Os autovalores do Laplaciano de K_{a,b} são 0, a, b e a + b, então o segundo menor é min(a, b) = %d aqui.", m)
 	}
 
 	switch o {
@@ -633,9 +633,9 @@ func (g *mantelGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	right := n - left
 	answer := strconv.Itoa(max)
 	return generator.Problem{
-		Question: fmt.Sprintf("By Mantel's theorem, what is the maximum number of edges in a triangle-free graph on %d vertices? (enter a number)", n),
+		Question: fmt.Sprintf("Pelo teorema de Mantel, qual é o número máximo de arestas em um grafo sem triângulos com %d vértices? (digite um número)", n),
 		Answer:   answer,
-		Explanation: fmt.Sprintf("The bound is floor(n^2/4), attained by the balanced complete bipartite graph: floor(%d^2/4) = %d, with parts of sizes %d and %d, so %d times %d edges.",
+		Explanation: fmt.Sprintf("O limite é floor(n^2/4), atingido pelo grafo bipartido completo balanceado: floor(%d^2/4) = %d, com partes de tamanhos %d e %d, então %d vezes %d arestas.",
 			n, max, left, right, left, right),
 		Facts: map[string]string{"n": strconv.Itoa(n), "answer": answer},
 	}
@@ -690,8 +690,8 @@ func (g *turanGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		}
 		parts = append(parts, strconv.Itoa(size))
 	}
-	question := fmt.Sprintf("By Turán's theorem, what is the maximum number of edges in a graph on %d vertices that contains no K_%d? (enter a number)", n, r+1)
-	reason := fmt.Sprintf("The Turán graph T_%d(%d) splits the %d vertices into %d parts of sizes %s and joins every pair of vertices in different parts, giving %d edges, and no K_%d-free graph on %d vertices has more.", r, n, n, r, strings.Join(parts, ", "), edges, r+1, n)
+	question := fmt.Sprintf("Pelo teorema de Turán, qual é o número máximo de arestas em um grafo com %d vértices que não contém K_%d? (digite um número)", n, r+1)
+	reason := fmt.Sprintf("O grafo de Turán T_%d(%d) divide os %d vértices em %d partes de tamanhos %s e liga cada par de vértices em partes diferentes, dando %d arestas, e nenhum grafo sem K_%d com %d vértices tem mais.", r, n, n, r, strings.Join(parts, ", "), edges, r+1, n)
 	return graphNumeric(o, question, edges, reason, map[string]string{"n": strconv.Itoa(n), "r": strconv.Itoa(r)})
 }
 
@@ -727,8 +727,8 @@ func (g *ramseyGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		k := graphRange(3, 14)
 		facts["kind"] = "two"
 		facts["a"], facts["b"] = "2", strconv.Itoa(k)
-		question := fmt.Sprintf("What is the Ramsey number R(2,%d), the least n such that every red-blue coloring of the edges of K_n contains a red K_2 or a blue K_%d? (enter a number)", k, k)
-		reason := fmt.Sprintf("R(2,k) = k: a colouring of K_%d with no red edge is entirely blue, and then it contains a blue K_%d, while K_%d can still be coloured all blue without a blue K_%d, so %d is the least such n.", k, k, k-1, k, k)
+		question := fmt.Sprintf("Qual é o número de Ramsey R(2,%d), o menor n tal que toda coloração em vermelho e azul das arestas de K_n contém um K_2 vermelho ou um K_%d azul? (digite um número)", k, k)
+		reason := fmt.Sprintf("R(2,k) = k: uma coloração de K_%d sem aresta vermelha é totalmente azul, e então contém um K_%d azul, enquanto K_%d ainda pode ser colorido todo de azul sem um K_%d azul, então %d é o menor n assim.", k, k, k-1, k, k)
 		return graphNumeric(o, question, k, reason, facts)
 	case 2:
 		// R(a,b) = R(b,a): swapping the two colours turns a red K_a into a blue
@@ -742,8 +742,8 @@ func (g *ramseyGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		answer := graphRamseyValues[pair]
 		facts["kind"] = "exact"
 		facts["a"], facts["b"] = strconv.Itoa(a), strconv.Itoa(b)
-		question := fmt.Sprintf("What is the Ramsey number R(%d,%d), the least n such that every red-blue coloring of the edges of K_n contains a red K_%d or a blue K_%d? (enter a number)", a, b, a, b)
-		reason := fmt.Sprintf("R(%d,%d) = %d: some red-blue colouring of K_%d avoids both a red K_%d and a blue K_%d, and every colouring of K_%d contains one of them, so %d is the least such n. The value is symmetric, R(a,b) = R(b,a), because swapping the two colours exchanges the two cliques.", a, b, answer, answer-1, a, b, answer, answer)
+		question := fmt.Sprintf("Qual é o número de Ramsey R(%d,%d), o menor n tal que toda coloração em vermelho e azul das arestas de K_n contém um K_%d vermelho ou um K_%d azul? (digite um número)", a, b, a, b)
+		reason := fmt.Sprintf("R(%d,%d) = %d: alguma coloração em vermelho e azul de K_%d evita tanto um K_%d vermelho quanto um K_%d azul, e toda coloração de K_%d contém um deles, então %d é o menor n assim. O valor é simétrico, R(a,b) = R(b,a), porque trocar as duas cores troca as duas cliques.", a, b, answer, answer-1, a, b, answer, answer)
 		return graphNumeric(o, question, answer, reason, facts)
 	default:
 		a := graphRange(3, 6)
@@ -751,8 +751,8 @@ func (g *ramseyGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		bound := graphChoose(a+b-2, a-1)
 		facts["kind"] = "bound"
 		facts["a"], facts["b"] = strconv.Itoa(a), strconv.Itoa(b)
-		question := fmt.Sprintf("By the Erdős-Szekeres bound R(a,b) <= C(a+b-2, a-1), what upper bound does it give for R(%d,%d)? (enter a number)", a, b)
-		reason := fmt.Sprintf("Substitute a = %d and b = %d: C(%d + %d - 2, %d - 1) = C(%d, %d) = %d, so R(%d,%d) is at most %d.", a, b, a, b, a, a+b-2, a-1, bound, a, b, bound)
+		question := fmt.Sprintf("Pelo limite de Erdős-Szekeres R(a,b) <= C(a+b-2, a-1), qual limite superior ele dá para R(%d,%d)? (digite um número)", a, b)
+		reason := fmt.Sprintf("Substitua a = %d e b = %d: C(%d + %d - 2, %d - 1) = C(%d, %d) = %d, então R(%d,%d) é no máximo %d.", a, b, a, b, a, a+b-2, a-1, bound, a, b, bound)
 		return graphNumeric(o, question, bound, reason, facts)
 	}
 }
@@ -783,16 +783,16 @@ func (g *mooreBoundGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	switch o {
 	case 1:
 		d = graphRange(1, 14)
-		question = fmt.Sprintf("What is the Moore bound d^2 + 1 on the number of vertices of a graph with maximum degree %d and diameter 2? (enter a number)", d)
-		reason = fmt.Sprintf("Count the vertex itself, its %d neighbours and the at most %d * %d vertices at distance two: 1 + %d + %d = %d.", d, d, d-1, d, d*(d-1), d*d+1)
+		question = fmt.Sprintf("Qual é a cota de Moore d^2 + 1 sobre o número de vértices de um grafo com grau máximo %d e diâmetro 2? (digite um número)", d)
+		reason = fmt.Sprintf("Conte o próprio vértice, seus %d vizinhos e os no máximo %d * %d vértices a distância dois: 1 + %d + %d = %d.", d, d, d-1, d, d*(d-1), d*d+1)
 	case 2:
 		d = graphRange(2, 14)
-		question = fmt.Sprintf("A graph has maximum degree %d and diameter 2. How many vertices can it have at most, by the Moore bound? (enter a number)", d)
-		reason = fmt.Sprintf("At distance 0 there is 1 vertex, at distance 1 at most %d, and at distance 2 at most %d * %d, so the bound is 1 + %d + %d = %d.", d, d, d-1, d, d*(d-1), d*d+1)
+		question = fmt.Sprintf("Um grafo tem grau máximo %d e diâmetro 2. Quantos vértices ele pode ter no máximo, pela cota de Moore? (digite um número)", d)
+		reason = fmt.Sprintf("A distância 0 há 1 vértice, a distância 1 no máximo %d, e a distância 2 no máximo %d * %d, então a cota é 1 + %d + %d = %d.", d, d, d-1, d, d*(d-1), d*d+1)
 	default:
 		d = graphRange(2, 14)
-		question = fmt.Sprintf("What is the Moore bound for a graph of maximum degree %d and diameter 2? A Moore graph is a graph that meets the bound exactly. (enter a number)", d)
-		reason = fmt.Sprintf("The bound counts the vertex itself, its %d neighbours and at most %d * %d vertices at distance two: 1 + %d + %d = %d. A Moore graph meets this bound with equality.", d, d, d-1, d, d*(d-1), d*d+1)
+		question = fmt.Sprintf("Qual é a cota de Moore para um grafo de grau máximo %d e diâmetro 2? Um grafo de Moore é um grafo que atinge a cota exatamente. (digite um número)", d)
+		reason = fmt.Sprintf("A cota conta o próprio vértice, seus %d vizinhos e no máximo %d * %d vértices a distância dois: 1 + %d + %d = %d. Um grafo de Moore atinge essa cota com igualdade.", d, d, d-1, d, d*(d-1), d*d+1)
 	}
 	return graphNumeric(o, question, d*d+1, reason, map[string]string{"d": strconv.Itoa(d)})
 }
@@ -853,8 +853,8 @@ func (g *maxFlowGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		parts = append(parts, fmt.Sprintf("%d->%d (%d)", e[0], e[1], e[2]))
 		specs = append(specs, fmt.Sprintf("%d,%d,%d", e[0], e[1], e[2]))
 	}
-	question := fmt.Sprintf("A network has source 0, sink %d and edges %s. What is the maximum flow? (enter a number)", sink, strings.Join(parts, ", "))
-	reason := fmt.Sprintf("Augmenting along residual paths until none remains sends %d units from source 0 to sink %d, and by the max-flow min-cut theorem no cut of this network has smaller capacity, so the maximum flow is %d.", answer, sink, answer)
+	question := fmt.Sprintf("Uma rede tem fonte 0, sumidouro %d e arestas %s. Qual é o fluxo máximo? (digite um número)", sink, strings.Join(parts, ", "))
+	reason := fmt.Sprintf("Aumentar ao longo de caminhos residuais até que nenhum reste envia %d unidades da fonte 0 ao sumidouro %d, e pelo teorema do fluxo máximo-corte mínimo nenhum corte desta rede tem capacidade menor, então o fluxo máximo é %d.", answer, sink, answer)
 	return graphNumeric(o, question, answer, reason, map[string]string{
 		"nodes": strconv.Itoa(nodes),
 		"edges": strings.Join(specs, ";"),
@@ -880,30 +880,30 @@ func (g *tournamentGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	case 1:
 		n = graphRange(3, 15)
 		kind, answer = "games", n*(n-1)/2
-		question = fmt.Sprintf("A tournament on %d vertices orients every edge of K_%d. How many games does it decide? (enter a number)", n, n)
-		reason = fmt.Sprintf("Every one of the %d games is an edge of K_%d, and K_%d has %d * %d / 2 = %d edges.", answer, n, n, n, n-1, answer)
+		question = fmt.Sprintf("Um torneio em %d vértices orienta cada aresta de K_%d. Quantos jogos ele decide? (digite um número)", n, n)
+		reason = fmt.Sprintf("Cada um dos %d jogos é uma aresta de K_%d, e K_%d tem %d * %d / 2 = %d arestas.", answer, n, n, n, n-1, answer)
 	case 2:
 		if rand.Intn(2) == 0 {
 			n = graphRange(1, 8)
 			kind, answer = "count", graphIntPow(2, n*(n-1)/2)
-			question = fmt.Sprintf("A tournament orients every edge of K_n. How many distinct tournaments are there on %d labeled vertices? (enter a number)", n)
-			reason = fmt.Sprintf("K_%d has %d * %d / 2 = %d games and each is oriented one of two ways, so there are 2^%d = %d tournaments.", n, n, n-1, n*(n-1)/2, n*(n-1)/2, answer)
+			question = fmt.Sprintf("Um torneio orienta cada aresta de K_n. Quantos torneios distintos existem em %d vértices rotulados? (digite um número)", n)
+			reason = fmt.Sprintf("K_%d tem %d * %d / 2 = %d jogos e cada um é orientado de uma de duas maneiras, então há 2^%d = %d torneios.", n, n, n-1, n*(n-1)/2, n*(n-1)/2, answer)
 		} else {
 			n = graphRange(3, 6)
 			kind, answer = "transitive", graphFactorial(n)
-			question = fmt.Sprintf("A tournament is transitive when its vertices can be listed so that every edge points from an earlier vertex to a later one. How many transitive tournaments are there on %d labeled vertices? (enter a number)", n)
-			reason = fmt.Sprintf("A transitive tournament is determined by the linear order of its %d vertices, and no two orders give the same orientation, so there are %d! = %d of them.", n, n, answer)
+			question = fmt.Sprintf("Um torneio é transitivo quando seus vértices podem ser listados de modo que cada aresta aponte de um vértice anterior para um posterior. Quantos torneios transitivos existem em %d vértices rotulados? (digite um número)", n)
+			reason = fmt.Sprintf("Um torneio transitivo é determinado pela ordem linear de seus %d vértices, e duas ordens não dão a mesma orientação, então há %d! = %d deles.", n, n, answer)
 		}
 	default:
 		n = graphRange(3, 15)
 		if rand.Intn(2) == 0 {
 			kind, answer = "scores", n*(n-1)/2
-			question = fmt.Sprintf("A tournament on %d vertices has one out-degree per vertex, called its score. What is the sum of all %d scores? (enter a number)", n, n)
-			reason = fmt.Sprintf("Each of the %d games adds exactly one to exactly one score, so the scores sum to the number of games, %d * %d / 2 = %d.", n*(n-1)/2, n, n-1, answer)
+			question = fmt.Sprintf("Um torneio em %d vértices tem um grau de saída por vértice, chamado de pontuação. Qual é a soma de todas as %d pontuações? (digite um número)", n, n)
+			reason = fmt.Sprintf("Cada um dos %d jogos adiciona exatamente um a exatamente uma pontuação, então as pontuações somam o número de jogos, %d * %d / 2 = %d.", n*(n-1)/2, n, n-1, answer)
 		} else {
 			kind, answer = "path", n-1
-			question = fmt.Sprintf("Every tournament has a Hamiltonian path, a directed path that visits every vertex once. How many edges does such a path have in a tournament on %d vertices? (enter a number)", n)
-			reason = fmt.Sprintf("A path that visits %d vertices once uses one edge between each consecutive pair, so it has %d - 1 = %d edges.", n, n, answer)
+			question = fmt.Sprintf("Todo torneio tem um caminho hamiltoniano, um caminho direcionado que visita cada vértice uma vez. Quantas arestas tem esse caminho em um torneio com %d vértices? (digite um número)", n)
+			reason = fmt.Sprintf("Um caminho que visita %d vértices uma vez usa uma aresta entre cada par consecutivo, então tem %d - 1 = %d arestas.", n, n, answer)
 		}
 	}
 	return graphNumeric(o, question, answer, reason, map[string]string{"n": strconv.Itoa(n), "kind": kind})
@@ -984,10 +984,10 @@ func (g *dagPathsGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	}
 	total = paths[sink]
 	return generator.Problem{
-		Question: fmt.Sprintf("In the DAG with vertices 0..%d and edges %s, how many directed paths go from 0 to %d? (enter a number)", sink, edgeList(parts), sink),
+		Question: fmt.Sprintf("No DAG com vértices 0..%d e arestas %s, quantos caminhos direcionados vão de 0 a %d? (digite um número)", sink, edgeList(parts), sink),
 		Answer:   strconv.Itoa(total),
-		Explanation: "A dynamic program over a topological order adds the path counts of each vertex's predecessors, " +
-			"so every path is counted exactly once.",
+		Explanation: "Uma programação dinâmica sobre uma ordem topológica soma as contagens de caminhos dos predecessores de cada vértice, " +
+			"então cada caminho é contado exatamente uma vez.",
 		Facts: map[string]string{
 			"nodes": strconv.Itoa(nodes), "edges": strings.Join(parts, ";"),
 			"s": "0", "t": strconv.Itoa(sink), "answer": strconv.Itoa(total),

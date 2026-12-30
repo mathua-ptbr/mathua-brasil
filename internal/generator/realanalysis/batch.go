@@ -101,8 +101,8 @@ func (g *sequenceGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		b = rand.Intn(15) + 1
 		d = rand.Intn(15) + 1
 		answer = decimal6(float64(a) / float64(c))
-		question = "The sequence with terms (" + strconv.Itoa(a) + "n + " + strconv.Itoa(b) + ")/(" +
-			strconv.Itoa(c) + "n + " + strconv.Itoa(d) + ") converges as n tends to infinity. What is its limit? (enter a decimal)"
+		question = "A sequência com termos (" + strconv.Itoa(a) + "n + " + strconv.Itoa(b) + ")/(" +
+			strconv.Itoa(c) + "n + " + strconv.Itoa(d) + ") converge quando n tende ao infinito. Qual é o seu limite? (insira um decimal)"
 		if answer != strconv.Itoa(a) && answer != strconv.Itoa(b) && answer != strconv.Itoa(c) && answer != strconv.Itoa(d) && !strings.Contains(question, answer) {
 			break
 		}
@@ -110,7 +110,7 @@ func (g *sequenceGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	return generator.Problem{
 		Question:    question,
 		Answer:      answer,
-		Explanation: "Dividing the numerator and denominator by n, the ratio of the leading coefficients is the limit, because the constant terms become negligible; here that ratio is " + strconv.Itoa(a) + "/" + strconv.Itoa(c) + " = " + answer + ".",
+		Explanation: "Dividindo o numerador e o denominador por n, a razão dos coeficientes principais é o limite, pois os termos constantes se tornam desprezíveis; aqui essa razão é " + strconv.Itoa(a) + "/" + strconv.Itoa(c) + " = " + answer + ".",
 		Facts: map[string]string{
 			"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "d": strconv.Itoa(d), "answer": answer,
 		},

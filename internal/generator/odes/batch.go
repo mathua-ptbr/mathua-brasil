@@ -74,30 +74,30 @@ func (g *cauchyEulerGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		"p": strconv.Itoa(p),
 		"q": strconv.Itoa(q),
 	}
-	stem := fmt.Sprintf("For the Cauchy-Euler equation x^2 y'' + (%d) x y' + (%d) y = 0, substitute y = x^m.", a, b)
+	stem := fmt.Sprintf("Para a equação de Cauchy-Euler x^2 y'' + (%d) x y' + (%d) y = 0, substitua y = x^m.", a, b)
 	characteristic := fmt.Sprintf("m(m-1) + (%d) m + (%d) = 0", a, b)
 	factorised := fmt.Sprintf("(m - (%d))(m - (%d))", p, q)
 	switch o {
 	case 1:
 		facts["ask"] = "larger"
 		return odeBridgeProblem(o,
-			stem+" What is the larger root of "+characteristic+"? (enter a number)",
+			stem+" Qual é a raiz maior de "+characteristic+"? (digite um número)",
 			strconv.Itoa(q),
-			fmt.Sprintf("The characteristic equation is m^2 + (%d) m + (%d) = %s, so the larger root is %d.", a-1, b, factorised, q),
+			fmt.Sprintf("A equação característica é m^2 + (%d) m + (%d) = %s, então a raiz maior é %d.", a-1, b, factorised, q),
 			facts)
 	case 2:
 		facts["ask"] = "smaller"
 		return odeBridgeProblem(o,
-			stem+" What is the smaller root of "+characteristic+"? (enter a number)",
+			stem+" Qual é a raiz menor de "+characteristic+"? (digite um número)",
 			strconv.Itoa(p),
-			fmt.Sprintf("The characteristic equation is m^2 + (%d) m + (%d) = %s, so the smaller root is %d.", a-1, b, factorised, p),
+			fmt.Sprintf("A equação característica é m^2 + (%d) m + (%d) = %s, então a raiz menor é %d.", a-1, b, factorised, p),
 			facts)
 	default:
 		facts["ask"] = "sum"
 		return odeBridgeProblem(o,
-			stem+" The roots are the exponents in y = x^m. What is the sum of the two roots of "+characteristic+"? (enter a number)",
+			stem+" As raízes são os expoentes em y = x^m. Qual é a soma das duas raízes de "+characteristic+"? (digite um número)",
 			strconv.Itoa(p+q),
-			fmt.Sprintf("The characteristic equation is m^2 + (%d) m + (%d) = %s, whose roots %d and %d sum to %d.", a-1, b, factorised, p, q, p+q),
+			fmt.Sprintf("A equação característica é m^2 + (%d) m + (%d) = %s, cujas raízes %d e %d somam %d.", a-1, b, factorised, p, q, p+q),
 			facts)
 	}
 }
@@ -129,9 +129,9 @@ func (g *powerSeriesGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		facts["k"] = strconv.Itoa(k)
 		facts["y0"] = strconv.Itoa(y0)
 		return odeBridgeProblem(o,
-			fmt.Sprintf("For y' = %d y with y(0) = %d, write the solution as a power series sum a_n x^n. What is a_2? (enter a decimal)", k, y0),
+			fmt.Sprintf("Para y' = %d y com y(0) = %d, escreva a solução como uma série de potências soma a_n x^n. Qual é a_2? (digite um decimal)", k, y0),
 			strconv.FormatFloat(answer, 'f', -1, 64),
-			fmt.Sprintf("The solution is %d e^(%d x) = %d sum (%d x)^n/n!, so a_2 = %d times %d squared over 2 = %s.",
+			fmt.Sprintf("A solução é %d e^(%d x) = %d soma (%d x)^n/n!, então a_2 = %d vezes %d ao quadrado sobre 2 = %s.",
 				y0, k, y0, k, y0, k, strconv.FormatFloat(answer, 'f', -1, 64)),
 			facts)
 	case 2:
@@ -141,9 +141,9 @@ func (g *powerSeriesGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		facts["k"] = strconv.Itoa(k)
 		facts["y0"] = "1"
 		return odeBridgeProblem(o,
-			fmt.Sprintf("For y'' + %d y = 0 with y(0) = 1 and y'(0) = 0, the solution is cos(%d x) = sum a_n x^n. What is a_2? (enter a decimal)", k*k, k),
+			fmt.Sprintf("Para y'' + %d y = 0 com y(0) = 1 e y'(0) = 0, a solução é cos(%d x) = soma a_n x^n. Qual é a_2? (digite um decimal)", k*k, k),
 			strconv.FormatFloat(answer, 'f', -1, 64),
-			fmt.Sprintf("The cosine series is 1 - (%d x)^2/2 + ..., so a_2 = -%d/2 = %s.", k, k*k, strconv.FormatFloat(answer, 'f', -1, 64)),
+			fmt.Sprintf("A série do cosseno é 1 - (%d x)^2/2 + ..., então a_2 = -%d/2 = %s.", k, k*k, strconv.FormatFloat(answer, 'f', -1, 64)),
 			facts)
 	default:
 		k := w4OR(1, 12)
@@ -152,9 +152,9 @@ func (g *powerSeriesGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		facts["k"] = strconv.Itoa(k)
 		facts["y0"] = "1"
 		return odeBridgeProblem(o,
-			fmt.Sprintf("For y'' - %d y = 0 with y(0) = 1 and y'(0) = 0, the solution is cosh(%d x) = sum a_n x^n. What is a_2? (enter a decimal)", k*k, k),
+			fmt.Sprintf("Para y'' - %d y = 0 com y(0) = 1 e y'(0) = 0, a solução é cosh(%d x) = soma a_n x^n. Qual é a_2? (digite um decimal)", k*k, k),
 			strconv.FormatFloat(answer, 'f', -1, 64),
-			fmt.Sprintf("The cosh series is 1 + (%d x)^2/2 + ..., so a_2 = %d/2 = %s.", k, k*k, strconv.FormatFloat(answer, 'f', -1, 64)),
+			fmt.Sprintf("A série do cosh é 1 + (%d x)^2/2 + ..., então a_2 = %d/2 = %s.", k, k*k, strconv.FormatFloat(answer, 'f', -1, 64)),
 			facts)
 	}
 }
@@ -232,10 +232,10 @@ func (g *springGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	amplitude := v0 / omega
 	answer := y0*cosine + amplitude*sine
 	return odeBridgeProblem(o,
-		fmt.Sprintf("Solve y'' + %d y = 0 with y(0) = %d and y'(0) = %d. What is y(%s)? (enter a number)",
+		fmt.Sprintf("Resolva y'' + %d y = 0 com y(0) = %d e y'(0) = %d. Qual é y(%s)? (digite um número)",
 			omega*omega, y0, v0, label),
 		strconv.Itoa(answer),
-		fmt.Sprintf("The solution is %d cos(%d t) + (%d) sin(%d t). At t = %s the cosine equals %d and the sine equals %d, so y = %d.",
+		fmt.Sprintf("A solução é %d cos(%d t) + (%d) sin(%d t). Em t = %s o cosseno vale %d e o seno vale %d, então y = %d.",
 			y0, omega, amplitude, omega, label, cosine, sine, answer),
 		map[string]string{
 			"omega2": strconv.Itoa(omega * omega),
@@ -269,27 +269,27 @@ func (g *mixingGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	switch o {
 	case 1:
 		return odeBridgeProblem(o,
-			fmt.Sprintf("A tank holds %d litres of water. Brine with %s kg/L enters at %d L/min and the well-mixed solution leaves at the same rate. What is the limiting amount of salt in the tank? (enter a number)",
+			fmt.Sprintf("Um tanque contém %d litros de água. Salmoura com %s kg/L entra a %d L/min e a solução bem misturada sai na mesma vazão. Qual é a quantidade limite de sal no tanque? (digite um número)",
 				volume, odeDecimal(float64(hundredths)/100), rate),
 			strconv.Itoa(answer),
-			fmt.Sprintf("At equilibrium inflow equals outflow: %d times %s equals %d times Q over %d, so Q = %d times %s = %d.",
+			fmt.Sprintf("No equilíbrio a entrada é igual à saída: %d vezes %s é igual a %d vezes Q sobre %d, então Q = %d vezes %s = %d.",
 				rate, odeDecimal(float64(hundredths)/100), rate, volume, volume, odeDecimal(float64(hundredths)/100), answer),
 			facts)
 	case 2:
 		initial := w4OR(1, 30)
 		return odeBridgeProblem(o,
-			fmt.Sprintf("A tank holds %d litres and starts with %d kg of salt dissolved in it. Brine with %s kg/L enters at %d L/min and the well-mixed solution leaves at the same rate. What is the limiting amount of salt in the tank? (enter a number)",
+			fmt.Sprintf("Um tanque contém %d litros e começa com %d kg de sal dissolvido. Salmoura com %s kg/L entra a %d L/min e a solução bem misturada sai na mesma vazão. Qual é a quantidade limite de sal no tanque? (digite um número)",
 				volume, initial, odeDecimal(float64(hundredths)/100), rate),
 			strconv.Itoa(answer),
-			fmt.Sprintf("The initial %d kg washes out or grows towards the equilibrium, which depends only on the inflow: Q = %d times %s = %d.",
+			fmt.Sprintf("Os %d kg iniciais são lavados ou crescem em direção ao equilíbrio, que depende apenas da entrada: Q = %d vezes %s = %d.",
 				initial, volume, odeDecimal(float64(hundredths)/100), answer),
 			facts)
 	default:
 		return odeBridgeProblem(o,
-			fmt.Sprintf("Brine with %d grams per litre enters a %d-litre tank at %d L/min and the well-mixed solution leaves at the same rate. What is the limiting amount of salt in the tank, in kilograms? (enter a number)",
+			fmt.Sprintf("Salmoura com %d gramas por litro entra em um tanque de %d litros a %d L/min e a solução bem misturada sai na mesma vazão. Qual é a quantidade limite de sal no tanque, em quilogramas? (digite um número)",
 				grams, volume, rate),
 			strconv.Itoa(answer),
-			fmt.Sprintf("%d grams per litre is %s kg/L, so the equilibrium is Q = %d times %s = %d kg.",
+			fmt.Sprintf("%d gramas por litro é %s kg/L, então o equilíbrio é Q = %d vezes %s = %d kg.",
 				grams, odeDecimal(float64(hundredths)/100), volume, odeDecimal(float64(hundredths)/100), answer),
 			facts)
 	}
@@ -315,28 +315,28 @@ func (g *predatorPreyGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		"a": strconv.Itoa(a), "b": strconv.Itoa(b),
 		"c": strconv.Itoa(c), "d": strconv.Itoa(d),
 	}
-	system := fmt.Sprintf("For the Lotka-Volterra system x' = ax - bxy, y' = -cy + dxy with a = %d, b = %d, c = %d and d = %d", a, b, c, d)
+	system := fmt.Sprintf("Para o sistema de Lotka-Volterra x' = ax - bxy, y' = -cy + dxy com a = %d, b = %d, c = %d e d = %d", a, b, c, d)
 	switch o {
 	case 1:
 		facts["ask"] = "x"
 		return odeBridgeProblem(o,
-			system+", what is the x-coordinate c/d of the nonzero equilibrium? (enter a number)",
+			system+", qual é a coordenada x c/d do equilíbrio não nulo? (digite um número)",
 			strconv.Itoa(xStar),
-			fmt.Sprintf("Setting y' = 0 gives x = c/d = %d/%d = %d.", c, d, xStar),
+			fmt.Sprintf("Fazendo y' = 0 obtém-se x = c/d = %d/%d = %d.", c, d, xStar),
 			facts)
 	case 2:
 		facts["ask"] = "y"
 		return odeBridgeProblem(o,
-			system+", what is the y-coordinate a/b of the nonzero equilibrium? (enter a number)",
+			system+", qual é a coordenada y a/b do equilíbrio não nulo? (digite um número)",
 			strconv.Itoa(yStar),
-			fmt.Sprintf("Setting x' = 0 gives y = a/b = %d/%d = %d.", a, b, yStar),
+			fmt.Sprintf("Fazendo x' = 0 obtém-se y = a/b = %d/%d = %d.", a, b, yStar),
 			facts)
 	default:
 		facts["ask"] = "x"
 		return odeBridgeProblem(o,
-			system+", the nonzero equilibrium is the coexistence state. What is the prey population there? (enter a number)",
+			system+", o equilíbrio não nulo é o estado de coexistência. Qual é a população de presas nesse ponto? (digite um número)",
 			strconv.Itoa(xStar),
-			fmt.Sprintf("At coexistence y' = 0, so the prey population is x = c/d = %d/%d = %d.", c, d, xStar),
+			fmt.Sprintf("Na coexistência y' = 0, então a população de presas é x = c/d = %d/%d = %d.", c, d, xStar),
 			facts)
 	}
 }
@@ -376,10 +376,10 @@ func (g *heunGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		"y": "y", "double": "2y", "square": "y^2", "tplusy": "t + y",
 	}[name]
 	return generator.Problem{
-		Question: fmt.Sprintf("Use one step of Heun's method with h = %s to estimate y(%s) for y' = %s with y(%s) = %s. (enter a decimal)",
+		Question: fmt.Sprintf("Use um passo do método de Heun com h = %s para estimar y(%s) para y' = %s com y(%s) = %s. (digite um decimal)",
 			trimFloat(h), trimFloat(t0+h), symbol, trimFloat(t0), trimFloat(y0)),
 		Answer: answer,
-		Explanation: fmt.Sprintf("The predictor is %s. The slopes at the start and at the predictor are %s and %s, so the corrector is %s.",
+		Explanation: fmt.Sprintf("O preditor é %s. As inclinações no início e no preditor são %s e %s, então o corretor é %s.",
 			trimFloat(predictor), trimFloat(slope(t0, y0)), trimFloat(slope(t0+h, predictor)), answer),
 		Facts: map[string]string{
 			"function": name,

@@ -54,11 +54,11 @@ func (g *w10gRMSPropGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	facts["u2"] = w10gF(u2)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("RMSProp has learning rate %d, decay 0.5, zero initial accumulator and first gradient %d. What is the first update size?", eta, g1), w10gF(u1), fmt.Sprintf("The accumulator is %s and its square root is %.3f. The update is %d x %d / %.3f = %s.", w10gF(v1), math.Sqrt(v1), eta, g1, math.Sqrt(v1), w10gF(u1)), facts)
+		return w10gP(o, fmt.Sprintf("O RMSProp tem taxa de aprendizado %d, decaimento 0.5, acumulador inicial zero e primeiro gradiente %d. Qual é o tamanho da primeira atualização?", eta, g1), w10gF(u1), fmt.Sprintf("O acumulador é %s e sua raiz quadrada é %.3f. A atualização é %d x %d / %.3f = %s.", w10gF(v1), math.Sqrt(v1), eta, g1, math.Sqrt(v1), w10gF(u1)), facts)
 	case 2:
-		return w10gP(o, fmt.Sprintf("An RMSProp run has decay 0.5, first gradient %d and second gradient %d. What is the accumulator after the second step?", g1, g2), w10gF(v2), fmt.Sprintf("Update the decayed average: 0.5 x %d^2 + 0.5 x %s = %s.", g2, w10gF(v1), w10gF(v2)), facts)
+		return w10gP(o, fmt.Sprintf("Uma execução do RMSProp tem decaimento 0.5, primeiro gradiente %d e segundo gradiente %d. Qual é o acumulador após o segundo passo?", g1, g2), w10gF(v2), fmt.Sprintf("Atualize a média com decaimento: 0.5 x %d^2 + 0.5 x %s = %s.", g2, w10gF(v1), w10gF(v2)), facts)
 	default:
-		return w10gP(o, fmt.Sprintf("An RMSProp run has first update %s and second update %s. How much smaller is the second update?", w10gF(u1), w10gF(u2)), w10gF(u1-u2), fmt.Sprintf("Subtract: %s - %s = %s.", w10gF(u1), w10gF(u2), w10gF(u1-u2)), facts)
+		return w10gP(o, fmt.Sprintf("Uma execução do RMSProp tem primeira atualização %s e segunda atualização %s. Quanto menor é a segunda atualização?", w10gF(u1), w10gF(u2)), w10gF(u1-u2), fmt.Sprintf("Subtraia: %s - %s = %s.", w10gF(u1), w10gF(u2), w10gF(u1-u2)), facts)
 	}
 }
 
@@ -83,11 +83,11 @@ func (g *w10gAdamWGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	w10gI(facts, "grad", grad)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("AdamW has weight w = %d, learning rate %d and weight decay %d%%. What is the decoupled weight-decay term?", w0, eta, lambda), strconv.Itoa(decay), fmt.Sprintf("Multiply w by the learning rate and decay rate: %d x %d x %d/100 = %d.", w0, eta, lambda, decay), facts)
+		return w10gP(o, fmt.Sprintf("AdamW tem peso w = %d, taxa de aprendizado %d e decaimento de peso %d%%. Qual é o termo de decaimento de peso desacoplado?", w0, eta, lambda), strconv.Itoa(decay), fmt.Sprintf("Multiplique w pela taxa de aprendizado e pela taxa de decaimento: %d x %d x %d/100 = %d.", w0, eta, lambda, decay), facts)
 	case 2:
-		return w10gP(o, fmt.Sprintf("An AdamW step has learning rate %d and adaptive gradient term %d. What is the Adam adaptive update before weight decay?", eta, grad), strconv.Itoa(adaptive), fmt.Sprintf("Multiply the learning rate by the adaptive term: %d x %d = %d.", eta, grad, adaptive), facts)
+		return w10gP(o, fmt.Sprintf("Um passo do AdamW tem taxa de aprendizado %d e termo de gradiente adaptativo %d. Qual é a atualização adaptativa do Adam antes do decaimento de peso?", eta, grad), strconv.Itoa(adaptive), fmt.Sprintf("Multiplique a taxa de aprendizado pelo termo adaptativo: %d x %d = %d.", eta, grad, adaptive), facts)
 	default:
-		return w10gP(o, fmt.Sprintf("AdamW starts at w = %d with learning rate %d, adaptive term %d and weight decay %d%%. What is the new weight?", w0, eta, grad, lambda), strconv.Itoa(newW), fmt.Sprintf("Subtract the adaptive step %d and the decay term %d: %d - %d - %d = %d.", adaptive, decay, w0, adaptive, decay, newW), facts)
+		return w10gP(o, fmt.Sprintf("O AdamW começa em w = %d com taxa de aprendizado %d, termo adaptativo %d e decaimento de peso %d%%. Qual é o novo peso?", w0, eta, grad, lambda), strconv.Itoa(newW), fmt.Sprintf("Subtraia o passo adaptativo %d e o termo de decaimento %d: %d - %d - %d = %d.", adaptive, decay, w0, adaptive, decay, newW), facts)
 	}
 }
 
@@ -129,9 +129,9 @@ func (g *w10gStackingGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	facts["target"] = strconv.Itoa(target)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("A stacking ensemble has base predictions %d and %d, meta-weights %d and %d and bias %d. What is the meta-feature?", p1, p2, w1, w2, b), strconv.Itoa(meta), fmt.Sprintf("Combine the weighted predictions: %d x %d + %d x %d + %d = %d.", w1, p1, w2, p2, b, meta), facts)
+		return w10gP(o, fmt.Sprintf("Um ensemble de empilhamento tem previsões base %d e %d, meta-pesos %d e %d e viés %d. Qual é a meta-característica?", p1, p2, w1, w2, b), strconv.Itoa(meta), fmt.Sprintf("Combine as previsões ponderadas: %d x %d + %d x %d + %d = %d.", w1, p1, w2, p2, b, meta), facts)
 	case 2:
-		return w10gP(o, fmt.Sprintf("A stacking ensemble has base predictions %d and %d, meta-weights %d and %d and bias %d. What is the meta-prediction minus the first base prediction?", p1, p2, w1, w2, b), strconv.Itoa(meta-p1), fmt.Sprintf("The meta-prediction is %d, so the difference is %d - %d = %d.", meta, meta, p1, meta-p1), facts)
+		return w10gP(o, fmt.Sprintf("Um ensemble de empilhamento tem previsões base %d e %d, meta-pesos %d e %d e viés %d. Qual é a meta-previsão menos a primeira previsão base?", p1, p2, w1, w2, b), strconv.Itoa(meta-p1), fmt.Sprintf("A meta-previsão é %d, então a diferença é %d - %d = %d.", meta, meta, p1, meta-p1), facts)
 	default:
 		e1 := p1 - target
 		if e1 < 0 {
@@ -145,7 +145,7 @@ func (g *w10gStackingGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		if e2 < e1 {
 			better = 2
 		}
-		return w10gP(o, fmt.Sprintf("With target %d, base model 1 predicts %d and base model 2 predicts %d. Which model has the smaller absolute error (1 or 2)?", target, p1, p2), strconv.Itoa(better), fmt.Sprintf("The absolute errors are %d and %d, so model %d is closer.", e1, e2, better), facts)
+		return w10gP(o, fmt.Sprintf("Com alvo %d, o modelo base 1 prevê %d e o modelo base 2 prevê %d. Qual modelo tem o menor erro absoluto (1 ou 2)?", target, p1, p2), strconv.Itoa(better), fmt.Sprintf("Os erros absolutos são %d e %d, então o modelo %d está mais próximo.", e1, e2, better), facts)
 	}
 }
 
@@ -178,15 +178,15 @@ func (g *w10gVotingGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	w10gI(facts, "c", margin)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("Five classifiers vote %v. How many votes does label 1 receive?", votes), strconv.Itoa(ones), fmt.Sprintf("Count the votes equal to 1: %d.", ones), facts)
+		return w10gP(o, fmt.Sprintf("Cinco classificadores votam %v. Quantos votos o rótulo 1 recebe?", votes), strconv.Itoa(ones), fmt.Sprintf("Conte os votos iguais a 1: %d.", ones), facts)
 	case 2:
-		return w10gP(o, fmt.Sprintf("Five classifiers vote %v. What is the majority label (0 or 1)?", votes), strconv.Itoa(majority), fmt.Sprintf("Label 1 has %d votes and label 0 has %d, so the majority is %d.", ones, zeros, majority), facts)
+		return w10gP(o, fmt.Sprintf("Cinco classificadores votam %v. Qual é o rótulo majoritário (0 ou 1)?", votes), strconv.Itoa(majority), fmt.Sprintf("O rótulo 1 tem %d votos e o rótulo 0 tem %d, então a maioria é %d.", ones, zeros, majority), facts)
 	default:
 		hi, lo := ones, zeros
 		if lo > hi {
 			hi, lo = lo, hi
 		}
-		return w10gP(o, fmt.Sprintf("Five classifiers vote %v. What is the winning margin in votes?", votes), strconv.Itoa(margin), fmt.Sprintf("The margin is %d - %d = %d.", hi, lo, margin), facts)
+		return w10gP(o, fmt.Sprintf("Cinco classificadores votam %v. Qual é a margem de vitória em votos?", votes), strconv.Itoa(margin), fmt.Sprintf("A margem é %d - %d = %d.", hi, lo, margin), facts)
 	}
 }
 
@@ -234,11 +234,11 @@ func (g *w10gSpectralGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	w10gI(facts, "node", node)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("A Fiedler vector is (%d, %d, %d, %d). How many entries are negative?", vals[0], vals[1], vals[2], vals[3]), strconv.Itoa(negative), fmt.Sprintf("Count the negative entries: %d.", negative), facts)
+		return w10gP(o, fmt.Sprintf("Um vetor de Fiedler é (%d, %d, %d, %d). Quantas entradas são negativas?", vals[0], vals[1], vals[2], vals[3]), strconv.Itoa(negative), fmt.Sprintf("Conte as entradas negativas: %d.", negative), facts)
 	case 2:
-		return w10gP(o, fmt.Sprintf("A Fiedler vector is (%d, %d, %d, %d). Using the sign, which cluster contains node %d (1 for negative, 2 for positive)?", vals[0], vals[1], vals[2], vals[3], node), strconv.Itoa(cluster), fmt.Sprintf("The entry is %d, so the node is in cluster %d.", vals[node], cluster), facts)
+		return w10gP(o, fmt.Sprintf("Um vetor de Fiedler é (%d, %d, %d, %d). Usando o sinal, qual agrupamento contém o nó %d (1 para negativo, 2 para positivo)?", vals[0], vals[1], vals[2], vals[3], node), strconv.Itoa(cluster), fmt.Sprintf("A entrada é %d, então o nó está no agrupamento %d.", vals[node], cluster), facts)
 	default:
-		return w10gP(o, fmt.Sprintf("A Fiedler vector is (%d, %d, %d, %d) on the path 0-1-2-3. How many path edges cross the sign split?", vals[0], vals[1], vals[2], vals[3]), strconv.Itoa(cross), fmt.Sprintf("Check adjacent signs; %d edge(s) cross.", cross), facts)
+		return w10gP(o, fmt.Sprintf("Um vetor de Fiedler é (%d, %d, %d, %d) no caminho 0-1-2-3. Quantas arestas do caminho cruzam a divisão de sinais?", vals[0], vals[1], vals[2], vals[3]), strconv.Itoa(cross), fmt.Sprintf("Verifique os sinais adjacentes; %d aresta(s) cruzam.", cross), facts)
 	}
 }
 
@@ -268,11 +268,11 @@ func (g *w10gHingeGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	w10gI(facts, "sub", sub)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("A hinge-loss example has label y = %d and score f = %d. What is the hinge loss max(0, 1 - yf)?", y, f), strconv.Itoa(loss), fmt.Sprintf("The margin is %d, so the loss is max(0, 1 - (%d)) = %d.", margin, margin, loss), facts)
+		return w10gP(o, fmt.Sprintf("Um exemplo de perda hinge tem rótulo y = %d e escore f = %d. Qual é a perda hinge max(0, 1 - yf)?", y, f), strconv.Itoa(loss), fmt.Sprintf("A margem é %d, então a perda é max(0, 1 - (%d)) = %d.", margin, margin, loss), facts)
 	case 2:
-		return w10gP(o, fmt.Sprintf("A classifier has label y = %d and score f = %d. What is the margin yf?", y, f), strconv.Itoa(margin), fmt.Sprintf("Multiply label by score: (%d)(%d) = %d.", y, f, margin), facts)
+		return w10gP(o, fmt.Sprintf("Um classificador tem rótulo y = %d e escore f = %d. Qual é a margem yf?", y, f), strconv.Itoa(margin), fmt.Sprintf("Multiplique o rótulo pelo escore: (%d)(%d) = %d.", y, f, margin), facts)
 	default:
-		return w10gP(o, fmt.Sprintf("A hinge-loss example has label y = %d and score f = %d. What is the subgradient with respect to f?", y, f), strconv.Itoa(sub), fmt.Sprintf("The margin is %d. The subgradient is -y = %d when the margin is below 1 and 0 otherwise, so here it is %d.", margin, -y, sub), facts)
+		return w10gP(o, fmt.Sprintf("Um exemplo de perda hinge tem rótulo y = %d e escore f = %d. Qual é o subgradiente em relação a f?", y, f), strconv.Itoa(sub), fmt.Sprintf("A margem é %d. O subgradiente é -y = %d quando a margem é menor que 1 e 0 caso contrário, então aqui é %d.", margin, -y, sub), facts)
 	}
 }
 
@@ -313,10 +313,10 @@ func (g *w10gHuberGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	facts["diff"] = w10gF(diff)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("A Huber loss has threshold delta = %d and residual %d, which is within the threshold. What is the loss?", delta, r), w10gF(loss), fmt.Sprintf("Below the threshold the loss is 0.5r^2 = 0.5 x %d^2 = %s.", r, w10gF(loss)), facts)
+		return w10gP(o, fmt.Sprintf("Uma perda de Huber tem limiar delta = %d e resíduo %d, que está dentro do limiar. Qual é a perda?", delta, r), w10gF(loss), fmt.Sprintf("Abaixo do limiar a perda é 0.5r^2 = 0.5 x %d^2 = %s.", r, w10gF(loss)), facts)
 	case 2:
-		return w10gP(o, fmt.Sprintf("A Huber loss has threshold delta = %d and residual %d, which is beyond the threshold. What is the loss?", delta, r), w10gF(loss), fmt.Sprintf("Above the threshold the loss is delta(|r| - delta/2) = %d(%d - %d) = %s.", delta, abs, delta/2, w10gF(loss)), facts)
+		return w10gP(o, fmt.Sprintf("Uma perda de Huber tem limiar delta = %d e resíduo %d, que está além do limiar. Qual é a perda?", delta, r), w10gF(loss), fmt.Sprintf("Acima do limiar a perda é delta(|r| - delta/2) = %d(%d - %d) = %s.", delta, abs, delta/2, w10gF(loss)), facts)
 	default:
-		return w10gP(o, fmt.Sprintf("For residual %d, how much larger is the squared-error loss than the Huber loss with delta = %d?", r, delta), w10gF(diff), fmt.Sprintf("The squared loss is %s and the Huber loss is %s, so the difference is %s.", w10gF(mse), w10gF(loss), w10gF(diff)), facts)
+		return w10gP(o, fmt.Sprintf("Para o resíduo %d, quanto a perda de erro quadrático é maior que a perda de Huber com delta = %d?", r, delta), w10gF(diff), fmt.Sprintf("A perda quadrática é %s e a perda de Huber é %s, então a diferença é %s.", w10gF(mse), w10gF(loss), w10gF(diff)), facts)
 	}
 }

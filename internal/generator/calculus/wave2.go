@@ -34,17 +34,17 @@ func (g *conjugateLimitGen) Generate(ctx generator.GeneratorContext) generator.P
 	switch kp {
 	case 1:
 		answer = m
-		question = fmt.Sprintf("The limit \\(\\lim_{x→%d}(\\sqrt{x + %d} - %d)/(x - %d)\\) equals \\(1/(2m)\\). What is m? (enter a number)", a, k, m, a)
-		explanation = fmt.Sprintf("Multiply by the conjugate. The limit is \\(1/(2\\sqrt{%d}) = 1/(2·%d)\\), so \\(m = %d\\).", m*m, m, m)
+		question = fmt.Sprintf("O limite \\(\\lim_{x→%d}(\\sqrt{x + %d} - %d)/(x - %d)\\) é igual a \\(1/(2m)\\). Qual é m? (digite um número)", a, k, m, a)
+		explanation = fmt.Sprintf("Multiplique pelo conjugado. O limite é \\(1/(2\\sqrt{%d}) = 1/(2·%d)\\), então \\(m = %d\\).", m*m, m, m)
 	case 2:
 		answer = 2 * m
-		question = fmt.Sprintf("Evaluate \\(\\lim_{x→%d}(\\sqrt{x + %d} - %d)/(x - %d)\\) in the form \\(1/k\\). What is k? (enter a number)", a, k, m, a)
-		explanation = fmt.Sprintf("After multiplying by the conjugate, the limit is \\(1/(2·%d) = 1/%d\\), so \\(k = %d\\).", m, 2*m, 2*m)
+		question = fmt.Sprintf("Calcule \\(\\lim_{x→%d}(\\sqrt{x + %d} - %d)/(x - %d)\\) na forma \\(1/k\\). Qual é k? (digite um número)", a, k, m, a)
+		explanation = fmt.Sprintf("Após multiplicar pelo conjugado, o limite é \\(1/(2·%d) = 1/%d\\), então \\(k = %d\\).", m, 2*m, 2*m)
 	default:
 		base = rand.Intn(5) + 2
 		answer = 2 * base
-		question = fmt.Sprintf("Evaluate \\(\\lim_{x→%d}(x - %d)/(\\sqrt{x} - %d)\\). (enter a number)", base*base, base*base, base)
-		explanation = fmt.Sprintf("Factor \\(x - %d = (\\sqrt{x} - %d)(\\sqrt{x} + %d)\\). The quotient tends to \\(2·%d = %d\\).", base*base, base, base, base, answer)
+		question = fmt.Sprintf("Calcule \\(\\lim_{x→%d}(x - %d)/(\\sqrt{x} - %d)\\). (digite um número)", base*base, base*base, base)
+		explanation = fmt.Sprintf("Fatore \\(x - %d = (\\sqrt{x} - %d)(\\sqrt{x} + %d)\\). O quociente tende a \\(2·%d = %d\\).", base*base, base, base, base, answer)
 	}
 
 	return generator.Problem{
@@ -72,35 +72,35 @@ func (g *complexFractionLimitGen) Generate(ctx generator.GeneratorContext) gener
 	switch kp {
 	case 1:
 		if rand.Intn(2) == 0 {
-			question = fmt.Sprintf("Evaluate \\(\\lim_{x→%d}(1/x - 1/%d)/(x - %d)\\). The limit is \\(-1/k\\). What is k? (enter a number)", a, a, a)
-			explanation = fmt.Sprintf("Combine the fractions: \\((1/x - 1/%d)/(x - %d) = -1/(%d x)\\), whose limit is \\(-1/%d\\).", a, a, a, a*a)
+			question = fmt.Sprintf("Calcule \\(\\lim_{x→%d}(1/x - 1/%d)/(x - %d)\\). O limite é \\(-1/k\\). Qual é o valor de k? (digite um número)", a, a, a)
+			explanation = fmt.Sprintf("Combine as frações: \\((1/x - 1/%d)/(x - %d) = -1/(%d x)\\), cujo limite é \\(-1/%d\\).", a, a, a, a*a)
 		} else {
 			// A squared reciprocal has a steeper singular part, so the limit is
 			// -2/a^3. The denominator a is even, which keeps k = a^3/2 whole.
 			b = 2 * randRange(ctx.Difficulty, 1, 10)
 			answer = b * b * b / 2
-			question = fmt.Sprintf("Evaluate \\(\\lim_{x→%d}(1/x^2 - 1/%d^2)/(x - %d)\\). The limit is \\(-1/k\\). What is k? (enter a number)", b, b, b)
-			explanation = fmt.Sprintf("Factor \\(1/x^2 - 1/%d^2 = -(x - %d)(x + %d)/(%d^2x^2)\\). After cancelling \\(x - %d\\) the limit is \\(-2/%d^3 = -1/%d\\).", b, b, b, b, b, b, answer)
+			question = fmt.Sprintf("Calcule \\(\\lim_{x→%d}(1/x^2 - 1/%d^2)/(x - %d)\\). O limite é \\(-1/k\\). Qual é o valor de k? (digite um número)", b, b, b)
+			explanation = fmt.Sprintf("Fatore \\(1/x^2 - 1/%d^2 = -(x - %d)(x + %d)/(%d^2x^2)\\). Após cancelar \\(x - %d\\), o limite é \\(-2/%d^3 = -1/%d\\).", b, b, b, b, b, b, answer)
 		}
 	case 2:
 		if rand.Intn(2) == 0 {
-			question = fmt.Sprintf("Evaluate \\(\\lim_{x→0}(1/(x + %d) - 1/%d)/x\\). The limit is \\(-1/k\\). What is k? (enter a number)", a, a)
-			explanation = fmt.Sprintf("Combine the numerator over \\(%d(x + %d)\\), then divide by x. The limit is \\(-1/%d\\).", a, a, a*a)
+			question = fmt.Sprintf("Calcule \\(\\lim_{x→0}(1/(x + %d) - 1/%d)/x\\). O limite é \\(-1/k\\). Qual é o valor de k? (digite um número)", a, a)
+			explanation = fmt.Sprintf("Combine o numerador sobre \\(%d(x + %d)\\) e depois divida por x. O limite é \\(-1/%d\\).", a, a, a*a)
 		} else {
 			b = 2 * randRange(ctx.Difficulty, 1, 10)
 			answer = b * b * b / 2
-			question = fmt.Sprintf("Evaluate \\(\\lim_{x→0}(1/(x + %d)^2 - 1/%d^2)/x\\). The limit is \\(-1/k\\). What is k? (enter a number)", b, b)
-			explanation = fmt.Sprintf("The numerator is \\(-%d(2x + %d)/(%d^2(x + %d)^2)\\). Dividing by x leaves \\(-2/%d^3 = -1/%d\\) in the limit.", b, b, b, b, b, answer)
+			question = fmt.Sprintf("Calcule \\(\\lim_{x→0}(1/(x + %d)^2 - 1/%d^2)/x\\). O limite é \\(-1/k\\). Qual é o valor de k? (digite um número)", b, b)
+			explanation = fmt.Sprintf("O numerador é \\(-%d(2x + %d)/(%d^2(x + %d)^2)\\). Dividindo por x, resta \\(-2/%d^3 = -1/%d\\) no limite.", b, b, b, b, b, answer)
 		}
 	default:
 		if rand.Intn(2) == 0 {
-			question = fmt.Sprintf("Evaluate \\(\\lim_{x→0}(1/(x - %d) + 1/%d)/x\\). The limit is \\(-1/k\\). What is k? (enter a number)", a, a)
-			explanation = fmt.Sprintf("The numerator is \\(x/(%d(x - %d))\\). Dividing by x leaves \\(1/(%d(x - %d))\\), whose limit is \\(-1/%d\\).", a, a, a, a, a*a)
+			question = fmt.Sprintf("Calcule \\(\\lim_{x→0}(1/(x - %d) + 1/%d)/x\\). O limite é \\(-1/k\\). Qual é o valor de k? (digite um número)", a, a)
+			explanation = fmt.Sprintf("O numerador é \\(x/(%d(x - %d))\\). Dividindo por x, resta \\(1/(%d(x - %d))\\), cujo limite é \\(-1/%d\\).", a, a, a, a, a*a)
 		} else {
 			// The mirror-image difference quotient is positive, so the sign in
 			// the question changes but the denominator k is still a squared.
-			question = fmt.Sprintf("Evaluate \\(\\lim_{x→0}(1/(%d - x) - 1/%d)/x\\). The limit is \\(1/k\\). What is k? (enter a number)", a, a)
-			explanation = fmt.Sprintf("The numerator is \\(x/(%d(%d - x))\\). Dividing by x leaves \\(1/(%d(%d - x))\\), whose limit is \\(1/%d\\).", a, a, a, a, a*a)
+			question = fmt.Sprintf("Calcule \\(\\lim_{x→0}(1/(%d - x) - 1/%d)/x\\). O limite é \\(1/k\\). Qual é o valor de k? (digite um número)", a, a)
+			explanation = fmt.Sprintf("O numerador é \\(x/(%d(%d - x))\\). Dividindo por x, resta \\(1/(%d(%d - x))\\), cujo limite é \\(1/%d\\).", a, a, a, a, a*a)
 		}
 	}
 
@@ -139,11 +139,11 @@ func (g *absoluteValueLimitGen) Generate(ctx generator.GeneratorContext) generat
 		if mirrored {
 			form = "|x - %d|/(%d - x)"
 		}
-		question = fmt.Sprintf("For \\(f(x) = "+form+"\\), what is the left-hand limit as \\(x → %d\\)? (enter a number)", a, a, a)
+		question = fmt.Sprintf("Para \\(f(x) = "+form+"\\), qual é o limite lateral à esquerda quando \\(x → %d\\)? (digite um número)", a, a, a)
 		if mirrored {
-			explanation = fmt.Sprintf("For \\(x < %d\\), \\(|x - %d| = %d - x\\), so the quotient is 1 throughout the left side.", a, a, a)
+			explanation = fmt.Sprintf("Para \\(x < %d\\), \\(|x - %d| = %d - x\\), então o quociente é 1 em todo o lado esquerdo.", a, a, a)
 		} else {
-			explanation = fmt.Sprintf("For \\(x < %d\\), \\(|x - %d| = -(x - %d)\\), so the quotient is -1 throughout the left side.", a, a, a)
+			explanation = fmt.Sprintf("Para \\(x < %d\\), \\(|x - %d| = -(x - %d)\\), então o quociente é -1 em todo o lado esquerdo.", a, a, a)
 		}
 	case 2:
 		answer = 1
@@ -154,32 +154,32 @@ func (g *absoluteValueLimitGen) Generate(ctx generator.GeneratorContext) generat
 		if mirrored {
 			form = "|x - %d|/(%d - x)"
 		}
-		question = fmt.Sprintf("For \\(f(x) = "+form+"\\), what is the right-hand limit as \\(x → %d\\)? (enter a number)", a, a, a)
+		question = fmt.Sprintf("Para \\(f(x) = "+form+"\\), qual é o limite lateral à direita quando \\(x → %d\\)? (digite um número)", a, a, a)
 		if mirrored {
-			explanation = fmt.Sprintf("For \\(x > %d\\), \\(|x - %d| = x - %d\\), so the quotient is -1 throughout the right side.", a, a, a)
+			explanation = fmt.Sprintf("Para \\(x > %d\\), \\(|x - %d| = x - %d\\), então o quociente é -1 em todo o lado direito.", a, a, a)
 		} else {
-			explanation = fmt.Sprintf("For \\(x > %d\\), \\(|x - %d| = x - %d\\), so the quotient is 1 throughout the right side.", a, a, a)
+			explanation = fmt.Sprintf("Para \\(x > %d\\), \\(|x - %d| = x - %d\\), então o quociente é 1 em todo o lado direito.", a, a, a)
 		}
 	default:
 		switch rand.Intn(3) {
 		case 0:
 			form = "jump"
-			question = fmt.Sprintf("For \\(f(x) = |x - %d|/(x - %d)\\), does the two-sided limit as \\(x → %d\\) exist? Enter 1 for yes and 0 for no.", a, a, a)
-			explanation = "The left limit is -1 and the right limit is 1. They disagree, so the two-sided limit does not exist."
+			question = fmt.Sprintf("Para \\(f(x) = |x - %d|/(x - %d)\\), o limite bilateral quando \\(x → %d\\) existe? Digite 1 para sim e 0 para não.", a, a, a)
+			explanation = "O limite à esquerda é -1 e o limite à direita é 1. Eles são diferentes, então o limite bilateral não existe."
 		case 1:
 			// The absolute value itself is continuous, so this limit exists even
 			// though the quotient above jumps.
 			answer = 0
 			form = "continuous"
-			question = fmt.Sprintf("For \\(f(x) = |x - %d|\\), what is the two-sided limit as \\(x → %d\\)? (enter a number)", a, a)
-			explanation = fmt.Sprintf("The absolute value is continuous at \\(x = %d\\), so the limit is \\(f(%d) = 0\\).", a, a)
+			question = fmt.Sprintf("Para \\(f(x) = |x - %d|\\), qual é o limite bilateral quando \\(x → %d\\)? (digite um número)", a, a)
+			explanation = fmt.Sprintf("O valor absoluto é contínuo em \\(x = %d\\), então o limite é \\(f(%d) = 0\\).", a, a)
 		default:
 			// Away from the corner the ratio of the two absolute values is
 			// identically one, so the hole does not affect the limit.
 			answer = 1
 			form = "ratio"
-			question = fmt.Sprintf("For \\(f(x) = |x - %d|/|x - %d|\\) with \\(x \\ne %d\\), what is the two-sided limit as \\(x → %d\\)? (enter a number)", a, a, a, a)
-			explanation = "For every point other than the corner both absolute values agree, so the quotient is 1 and the limit is 1."
+			question = fmt.Sprintf("Para \\(f(x) = |x - %d|/|x - %d|\\) com \\(x \\ne %d\\), qual é o limite bilateral quando \\(x → %d\\)? (digite um número)", a, a, a, a)
+			explanation = "Em todo ponto diferente do vértice, os dois valores absolutos coincidem, então o quociente é 1 e o limite é 1."
 		}
 	}
 
@@ -208,35 +208,35 @@ func (g *normalLineGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	switch kp {
 	case 1:
 		if rand.Intn(2) == 0 {
-			question = fmt.Sprintf("For \\(f(x) = x^2\\), what is the slope of the tangent line at \\(x = %d\\)? (enter a number)", a)
-			explanation = fmt.Sprintf("\\(f'(x) = 2x\\), so at \\(x = %d\\) the tangent slope is %d.", a, 2*a)
+			question = fmt.Sprintf("Para \\(f(x) = x^2\\), qual é o coeficiente angular da reta tangente em \\(x = %d\\)? (digite um número)", a)
+			explanation = fmt.Sprintf("\\(f'(x) = 2x\\), então em \\(x = %d\\) o coeficiente angular da tangente é %d.", a, 2*a)
 		} else {
 			fn = "x^3"
 			answer = 3 * a * a
-			question = fmt.Sprintf("For \\(f(x) = x^3\\), what is the slope of the tangent line at \\(x = %d\\)? (enter a number)", a)
-			explanation = fmt.Sprintf("\\(f'(x) = 3x^2\\), so at \\(x = %d\\) the tangent slope is \\(3·%d^2 = %d\\).", a, a, answer)
+			question = fmt.Sprintf("Para \\(f(x) = x^3\\), qual é o coeficiente angular da reta tangente em \\(x = %d\\)? (digite um número)", a)
+			explanation = fmt.Sprintf("\\(f'(x) = 3x^2\\), então em \\(x = %d\\) o coeficiente angular da tangente é \\(3·%d^2 = %d\\).", a, a, answer)
 		}
 	case 2:
 		if rand.Intn(2) == 0 {
-			question = fmt.Sprintf("For \\(f(x) = x^2\\) at \\(x = %d\\), the normal line has slope \\(-1/k\\). What is k? (enter a number)", a)
-			explanation = fmt.Sprintf("The tangent slope is \\(2·%d = %d\\). The normal slope is the negative reciprocal, \\(-1/%d\\), so \\(k = %d\\).", a, 2*a, 2*a, 2*a)
+			question = fmt.Sprintf("Para \\(f(x) = x^2\\) em \\(x = %d\\), a reta normal tem coeficiente angular \\(-1/k\\). Qual é o valor de k? (digite um número)", a)
+			explanation = fmt.Sprintf("O coeficiente angular da tangente é \\(2·%d = %d\\). O coeficiente angular da normal é o oposto do inverso, \\(-1/%d\\), então \\(k = %d\\).", a, 2*a, 2*a, 2*a)
 		} else {
 			fn = "x^2+x"
 			answer = 2*a + 1
-			question = fmt.Sprintf("For \\(f(x) = x^2 + x\\) at \\(x = %d\\), the normal line has slope \\(-1/k\\). What is k? (enter a number)", a)
-			explanation = fmt.Sprintf("\\(f'(x) = 2x + 1\\), so the tangent slope at \\(x = %d\\) is \\(2·%d + 1 = %d\\). The normal slope is \\(-1/%d\\).", a, a, answer, answer)
+			question = fmt.Sprintf("Para \\(f(x) = x^2 + x\\) em \\(x = %d\\), a reta normal tem coeficiente angular \\(-1/k\\). Qual é o valor de k? (digite um número)", a)
+			explanation = fmt.Sprintf("\\(f'(x) = 2x + 1\\), então o coeficiente angular da tangente em \\(x = %d\\) é \\(2·%d + 1 = %d\\). O coeficiente angular da normal é \\(-1/%d\\).", a, a, answer, answer)
 		}
 	default:
 		if rand.Intn(2) == 0 {
 			fn = "x^3"
 			answer = 3 * a * a
-			question = fmt.Sprintf("For \\(f(x) = x^3\\) at \\(x = %d\\), the normal line has slope \\(-1/k\\). What is k? (enter a number)", a)
-			explanation = fmt.Sprintf("\\(f'(x) = 3x^2\\), so the tangent slope at \\(x = %d\\) is \\(3·%d^2 = %d\\). The normal slope is \\(-1/%d\\).", a, a, answer, answer)
+			question = fmt.Sprintf("Para \\(f(x) = x^3\\) em \\(x = %d\\), a reta normal tem coeficiente angular \\(-1/k\\). Qual é o valor de k? (digite um número)", a)
+			explanation = fmt.Sprintf("\\(f'(x) = 3x^2\\), então o coeficiente angular da tangente em \\(x = %d\\) é \\(3·%d^2 = %d\\). O coeficiente angular da normal é \\(-1/%d\\).", a, a, answer, answer)
 		} else {
 			fn = "x^4"
 			answer = 4 * a * a * a
-			question = fmt.Sprintf("For \\(f(x) = x^4\\) at \\(x = %d\\), the normal line has slope \\(-1/k\\). What is k? (enter a number)", a)
-			explanation = fmt.Sprintf("\\(f'(x) = 4x^3\\), so the tangent slope at \\(x = %d\\) is \\(4·%d^3 = %d\\). The normal slope is \\(-1/%d\\).", a, a, answer, answer)
+			question = fmt.Sprintf("Para \\(f(x) = x^4\\) em \\(x = %d\\), a reta normal tem coeficiente angular \\(-1/k\\). Qual é o valor de k? (digite um número)", a)
+			explanation = fmt.Sprintf("\\(f'(x) = 4x^3\\), então o coeficiente angular da reta tangente em \\(x = %d\\) é \\(4·%d^3 = %d\\). O coeficiente angular da reta normal é \\(-1/%d\\).", a, a, answer, answer)
 		}
 	}
 
@@ -272,19 +272,19 @@ func (g *piecewiseDerivativeGen) Generate(ctx generator.GeneratorContext) genera
 	switch kp {
 	case 1:
 		answer = a
-		question = fmt.Sprintf("For \\(f(x) = %s\\) when \\(x < %d\\), and \\(f(x) = %s\\) when \\(x ≥ %d\\), what is the left-hand derivative at \\(x = %d\\)? (enter a number)",
+		question = fmt.Sprintf("Para \\(f(x) = %s\\) quando \\(x < %d\\), e \\(f(x) = %s\\) quando \\(x ≥ %d\\), qual é a derivada à esquerda em \\(x = %d\\)? (digite um número)",
 			formatCalcLine(a, b), boundary, formatCalcLine(c, d), boundary, boundary)
-		explanation = fmt.Sprintf("The left branch has slope %d, so the left-hand derivative is %d.", a, a)
+		explanation = fmt.Sprintf("O ramo da esquerda tem coeficiente angular %d, então a derivada à esquerda é %d.", a, a)
 	case 2:
 		answer = c
-		question = fmt.Sprintf("For \\(f(x) = %s\\) when \\(x < %d\\), and \\(f(x) = %s\\) when \\(x ≥ %d\\), what is the right-hand derivative at \\(x = %d\\)? (enter a number)",
+		question = fmt.Sprintf("Para \\(f(x) = %s\\) quando \\(x < %d\\), e \\(f(x) = %s\\) quando \\(x ≥ %d\\), qual é a derivada à direita em \\(x = %d\\)? (digite um número)",
 			formatCalcLine(a, b), boundary, formatCalcLine(c, d), boundary, boundary)
-		explanation = fmt.Sprintf("The right branch has slope %d, so the right-hand derivative is %d.", c, c)
+		explanation = fmt.Sprintf("O ramo da direita tem coeficiente angular %d, então a derivada à direita é %d.", c, c)
 	case 3:
 		answer = b
-		question = fmt.Sprintf("For \\(f(x) = %s\\) when \\(x < %d\\), and \\(f(x) = %s + c\\) when \\(x ≥ %d\\), what value of c makes f differentiable at \\(x = %d\\)? (enter a number)",
+		question = fmt.Sprintf("Para \\(f(x) = %s\\) quando \\(x < %d\\), e \\(f(x) = %s + c\\) quando \\(x ≥ %d\\), qual valor de c torna f diferenciável em \\(x = %d\\)? (digite um número)",
 			formatCalcLine(a, b), boundary, formatCalcLine(a, 0), boundary, boundary)
-		explanation = fmt.Sprintf("At \\(x = %d\\) the branches must meet: \\(%d·%d + (%d) = %d·%d + c\\), so c = %d. Their slopes are already both %d.", boundary, a, boundary, b, a, boundary, b, a)
+		explanation = fmt.Sprintf("Em \\(x = %d\\) os ramos devem se encontrar: \\(%d·%d + (%d) = %d·%d + c\\), então c = %d. Seus coeficientes angulares já são ambos %d.", boundary, a, boundary, b, a, boundary, b, a)
 	}
 
 	return generator.Problem{
@@ -314,11 +314,11 @@ func (g *fenceOptimizationGen) Generate(ctx generator.GeneratorContext) generato
 	width := k
 	length := 2 * k
 	area := 2 * k * k
-	layout := "A rectangular pen is built against a river, so only three sides need fence."
+	layout := "Um cercado retangular é construído junto a um rio, então apenas três lados precisam de cerca."
 	if divided {
 		length = k
 		area = k * k
-		layout = "A rectangular pen is built against a river with one internal fence parallel to the river, splitting it into two equal strips."
+		layout = "Um cercado retangular é construído junto a um rio com uma cerca interna paralela ao rio, dividindo-o em duas faixas iguais."
 	}
 
 	var question, explanation string
@@ -326,20 +326,20 @@ func (g *fenceOptimizationGen) Generate(ctx generator.GeneratorContext) generato
 	switch kp {
 	case 1:
 		answer = width
-		question = fmt.Sprintf("%s The fence is %d meters long. What width perpendicular to the river maximizes the area? (enter a number)", layout, perimeter)
-		explanation = fmt.Sprintf("If the two sides perpendicular to the river are x, the fenced parallel run is \\(%d - 2x\\). Area \\(A = x(%d - 2x)\\) is maximized at \\(x = %d/4 = %d\\).", perimeter, perimeter, perimeter, width)
+		question = fmt.Sprintf("%s A cerca tem %d metros de comprimento. Qual largura perpendicular ao rio maximiza a área? (digite um número)", layout, perimeter)
+		explanation = fmt.Sprintf("Se os dois lados perpendiculares ao rio são x, o trecho cercado paralelo ao rio é \\(%d - 2x\\). A área \\(A = x(%d - 2x)\\) é maximizada em \\(x = %d/4 = %d\\).", perimeter, perimeter, perimeter, width)
 	case 2:
 		answer = length
-		question = fmt.Sprintf("%s The fence is %d meters long. At the maximum area, what is the length of the side parallel to the river? (enter a number)", layout, perimeter)
+		question = fmt.Sprintf("%s A cerca tem %d metros de comprimento. Na área máxima, qual é o comprimento do lado paralelo ao rio? (digite um número)", layout, perimeter)
 		if divided {
-			explanation = fmt.Sprintf("The optimal perpendicular width is \\(%d/4 = %d\\), and the parallel run is also %d because the two fenced parallel sides share the budget equally.", perimeter, width, length)
+			explanation = fmt.Sprintf("A largura perpendicular ótima é \\(%d/4 = %d\\), e o trecho paralelo também é %d porque os dois lados paralelos cercados dividem o orçamento igualmente.", perimeter, width, length)
 		} else {
-			explanation = fmt.Sprintf("The optimal perpendicular width is \\(%d/4 = %d\\), so the parallel side is \\(%d - 2(%d) = %d\\).", perimeter, width, perimeter, width, length)
+			explanation = fmt.Sprintf("A largura perpendicular ótima é \\(%d/4 = %d\\), então o lado paralelo é \\(%d - 2(%d) = %d\\).", perimeter, width, perimeter, width, length)
 		}
 	default:
 		answer = area
-		question = fmt.Sprintf("%s The fence is %d meters long. What is the maximum area? (enter a number)", layout, perimeter)
-		explanation = fmt.Sprintf("The optimum has width %d and length %d, so the maximum area is \\(%d × %d = %d\\).", width, length, width, length, area)
+		question = fmt.Sprintf("%s A cerca tem %d metros de comprimento. Qual é a área máxima? (digite um número)", layout, perimeter)
+		explanation = fmt.Sprintf("O ótimo tem largura %d e comprimento %d, então a área máxima é \\(%d × %d = %d\\).", width, length, width, length, area)
 	}
 
 	return generator.Problem{
@@ -371,16 +371,16 @@ func (g *revenueOptimizationGen) Generate(ctx generator.GeneratorContext) genera
 	switch kp {
 	case 1:
 		answer = price
-		question = fmt.Sprintf("Demand is \\(q = %s\\), where p is the price. What price maximizes revenue? (enter a number)", demandText(intercept, b))
-		explanation = fmt.Sprintf("Revenue is \\(R = p(%d - %dp)\\). Its derivative is zero at \\(p = %d/(2·%d) = %d\\).", intercept, b, intercept, b, price)
+		question = fmt.Sprintf("A demanda é \\(q = %s\\), onde p é o preço. Qual preço maximiza a receita? (digite um número)", demandText(intercept, b))
+		explanation = fmt.Sprintf("A receita é \\(R = p(%d - %dp)\\). Sua derivada é zero em \\(p = %d/(2·%d) = %d\\).", intercept, b, intercept, b, price)
 	case 2:
 		answer = quantity
-		question = fmt.Sprintf("Demand is \\(q = %s\\). At the revenue-maximizing price, what quantity is sold? (enter a number)", demandText(intercept, b))
-		explanation = fmt.Sprintf("The optimal price is %d, so \\(q = %d - %d(%d) = %d\\).", price, intercept, b, price, quantity)
+		question = fmt.Sprintf("A demanda é \\(q = %s\\). No preço que maximiza a receita, qual quantidade é vendida? (digite um número)", demandText(intercept, b))
+		explanation = fmt.Sprintf("O preço ótimo é %d, então \\(q = %d - %d(%d) = %d\\).", price, intercept, b, price, quantity)
 	default:
 		answer = revenue
-		question = fmt.Sprintf("Demand is \\(q = %s\\). What is the maximum revenue? (enter a number)", demandText(intercept, b))
-		explanation = fmt.Sprintf("At the optimal price %d the quantity is %d, so revenue is \\(%d × %d = %d\\).", price, quantity, price, quantity, revenue)
+		question = fmt.Sprintf("A demanda é \\(q = %s\\). Qual é a receita máxima? (digite um número)", demandText(intercept, b))
+		explanation = fmt.Sprintf("No preço ótimo %d a quantidade é %d, então a receita é \\(%d × %d = %d\\).", price, quantity, price, quantity, revenue)
 	}
 
 	return generator.Problem{
@@ -424,23 +424,23 @@ func (g *ladderRateGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	case 1:
 		rate := t.x * factor
 		answer = t.y * factor
-		question = fmt.Sprintf("A %d-foot ladder leans against a wall with its base %d feet from the wall. The top slides down at %d feet per second. How fast is the base moving away from the wall? (enter a number)", t.l, t.x, rate)
-		explanation = fmt.Sprintf("With \\(x^2 + y^2 = %d^2\\), differentiating gives \\(x dx/dt + y dy/dt = 0\\). Here \\(y = %d\\) and \\(dy/dt = -%d\\), so \\(dx/dt = \\) %d feet per second.", t.l, t.y, rate, answer)
+		question = fmt.Sprintf("Uma escada de %d pés se apoia em uma parede com sua base a %d pés da parede. O topo desliza para baixo a %d pés por segundo. Com que velocidade a base se afasta da parede? (digite um número)", t.l, t.x, rate)
+		explanation = fmt.Sprintf("Com \\(x^2 + y^2 = %d^2\\), derivando obtém-se \\(x dx/dt + y dy/dt = 0\\). Aqui \\(y = %d\\) e \\(dy/dt = -%d\\), então \\(dx/dt = \\) %d pés por segundo.", t.l, t.y, rate, answer)
 	case 2:
 		if rand.Intn(2) == 0 {
 			answer = 1
-			question = fmt.Sprintf("A %d-foot ladder leans with its base %d feet from the wall and top %d feet up. The top descends while the base stays on the floor. Enter 1 if the base moves away from the wall and -1 if it moves toward the wall.", t.l, t.x, t.y)
-			explanation = "As the top descends, the base must move away from the wall to keep the ladder length constant, so the sign is positive."
+			question = fmt.Sprintf("Uma escada de %d pés se apoia com sua base a %d pés da parede e o topo a %d pés de altura. O topo desce enquanto a base permanece no chão. Digite 1 se a base se afasta da parede e -1 se ela se aproxima da parede.", t.l, t.x, t.y)
+			explanation = "À medida que o topo desce, a base deve se afastar da parede para manter o comprimento da escada constante, então o sinal é positivo."
 		} else {
 			answer = -1
-			question = fmt.Sprintf("A %d-foot ladder leans with its base %d feet from the wall and top %d feet up. The top is pushed upward while the base stays on the floor. Enter 1 if the base moves away from the wall and -1 if it moves toward the wall.", t.l, t.x, t.y)
-			explanation = "As the top rises, the base must move toward the wall to keep the ladder length constant, so the sign is negative."
+			question = fmt.Sprintf("Uma escada de %d pés se apoia com sua base a %d pés da parede e o topo a %d pés de altura. O topo é empurrado para cima enquanto a base permanece no chão. Digite 1 se a base se afasta da parede e -1 se ela se aproxima da parede.", t.l, t.x, t.y)
+			explanation = "À medida que o topo sobe, a base deve se aproximar da parede para manter o comprimento da escada constante, então o sinal é negativo."
 		}
 	default:
 		rate := t.y * factor
 		answer = t.x * factor
-		question = fmt.Sprintf("A %d-foot ladder has its base %d feet from the wall and moves outward at %d feet per second. How fast is the top sliding down? (enter a number)", t.l, t.x, rate)
-		explanation = fmt.Sprintf("\\(x^2 + y^2 = %d^2\\) gives \\(x dx/dt + y dy/dt = 0\\). With \\(y = %d\\) and \\(dx/dt = %d\\), the top moves at %d feet per second.", t.l, t.y, rate, answer)
+		question = fmt.Sprintf("Uma escada de %d pés tem sua base a %d pés da parede e se move para fora a %d pés por segundo. Com que velocidade o topo desliza para baixo? (digite um número)", t.l, t.x, rate)
+		explanation = fmt.Sprintf("\\(x^2 + y^2 = %d^2\\) dá \\(x dx/dt + y dy/dt = 0\\). Com \\(y = %d\\) e \\(dx/dt = %d\\), o topo se move a %d pés por segundo.", t.l, t.y, rate, answer)
 	}
 
 	facts := map[string]string{"x": strconv.Itoa(t.x), "y": strconv.Itoa(t.y), "ladder": strconv.Itoa(t.l), "factor": strconv.Itoa(factor)}
@@ -477,7 +477,7 @@ func (g *coneRateGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	c := h * h * dh / (ratio * ratio)
 	relation := "half"
 	if ratio == 3 {
-		relation = "one third"
+		relation = "um terço"
 	}
 
 	var question, explanation string
@@ -485,16 +485,16 @@ func (g *coneRateGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	switch kp {
 	case 1:
 		answer = dh
-		question = fmt.Sprintf("Water flows into a cone at %dπ cubic units per minute. The water's surface radius is %s its depth. When the depth is %d, how fast is the depth rising? (enter a number)", c, relation, h)
-		explanation = fmt.Sprintf("With \\(r = h/%d\\), \\(V = πh^3/%d\\) and \\(dV/dt = (πh^2/%d) dh/dt\\). Thus \\(%dπ = (π·%d/%d) dh/dt\\), so \\(dh/dt = %d\\).", ratio, 3*ratio*ratio, ratio*ratio, c, h*h, ratio*ratio, dh)
+		question = fmt.Sprintf("A água flui para um cone a %dπ unidades cúbicas por minuto. O raio da superfície da água é %s sua profundidade. Quando a profundidade é %d, com que velocidade a profundidade sobe? (digite um número)", c, relation, h)
+		explanation = fmt.Sprintf("Com \\(r = h/%d\\), \\(V = πh^3/%d\\) e \\(dV/dt = (πh^2/%d) dh/dt\\). Assim \\(%dπ = (π·%d/%d) dh/dt\\), então \\(dh/dt = %d\\).", ratio, 3*ratio*ratio, ratio*ratio, c, h*h, ratio*ratio, dh)
 	case 2:
 		answer = c
-		question = fmt.Sprintf("A conical tank has surface radius %s its depth. When the depth is %d and rising at %d units per minute, at what rate is water entering, in units of π cubic units per minute? (enter the coefficient of π)", relation, h, dh)
-		explanation = fmt.Sprintf("\\(dV/dt = (πh^2/%d) dh/dt = (π·%d/%d)(%d) = %dπ\\), so the coefficient is %d.", ratio*ratio, h*h, ratio*ratio, dh, c, c)
+		question = fmt.Sprintf("Um tanque cônico tem raio da superfície %s sua profundidade. Quando a profundidade é %d e sobe a %d unidades por minuto, a que taxa a água entra, em unidades de π unidades cúbicas por minuto? (insira o coeficiente de π)", relation, h, dh)
+		explanation = fmt.Sprintf("\\(dV/dt = (πh^2/%d) dh/dt = (π·%d/%d)(%d) = %dπ\\), então o coeficiente é %d.", ratio*ratio, h*h, ratio*ratio, dh, c, c)
 	default:
 		answer = h
-		question = fmt.Sprintf("A conical tank has surface radius %s its depth. Water enters at %dπ cubic units per minute, and at some depth the water level rises at %d units per minute. What is that depth? (enter a number)", relation, c, dh)
-		explanation = fmt.Sprintf("\\(V = πh^3/%d\\) gives \\(dV/dt = (πh^2/%d) dh/dt\\). So \\(%dπ = (πh^2/%d)(%d)\\), which gives \\(h^2 = %d\\) and \\(h = %d\\).", 3*ratio*ratio, ratio*ratio, c, ratio*ratio, dh, h*h, h)
+		question = fmt.Sprintf("Um tanque cônico tem raio da superfície %s sua profundidade. A água entra a %dπ unidades cúbicas por minuto e, em certa profundidade, o nível da água sobe a %d unidades por minuto. Qual é essa profundidade? (insira um número)", relation, c, dh)
+		explanation = fmt.Sprintf("\\(V = πh^3/%d\\) dá \\(dV/dt = (πh^2/%d) dh/dt\\). Então \\(%dπ = (πh^2/%d)(%d)\\), o que dá \\(h^2 = %d\\) e \\(h = %d\\).", 3*ratio*ratio, ratio*ratio, c, ratio*ratio, dh, h*h, h)
 	}
 
 	return generator.Problem{
@@ -524,16 +524,16 @@ func (g *totalDistanceGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	switch kp {
 	case 1:
 		answer = a
-		question = fmt.Sprintf("A particle has velocity \\(v(t) = t - %d\\) on \\([0, %d]\\). At what time does it reverse direction? (enter a number)", a, b)
-		explanation = fmt.Sprintf("\\(v(t) = 0\\) at \\(t = %d\\), and the velocity changes sign there.", a)
+		question = fmt.Sprintf("Uma partícula tem velocidade \\(v(t) = t - %d\\) em \\([0, %d]\\). Em que instante ela inverte o sentido? (insira um número)", a, b)
+		explanation = fmt.Sprintf("\\(v(t) = 0\\) em \\(t = %d\\), e a velocidade muda de sinal nesse ponto.", a)
 	case 2:
 		answer = left
-		question = fmt.Sprintf("A particle has velocity \\(v(t) = t - %d\\) on \\([0, %d]\\). What distance does it travel while \\(v ≤ 0\\)? (enter a number)", a, b)
-		explanation = fmt.Sprintf("On \\([0, %d]\\) the speed is \\(%d - t\\), so the distance is \\(\\int_0^{%d}(%d - t)dt = %d\\).", a, a, a, a, left)
+		question = fmt.Sprintf("Uma partícula tem velocidade \\(v(t) = t - %d\\) em \\([0, %d]\\). Que distância ela percorre enquanto \\(v ≤ 0\\)? (insira um número)", a, b)
+		explanation = fmt.Sprintf("Em \\([0, %d]\\) o módulo da velocidade é \\(%d - t\\), então a distância é \\(\\int_0^{%d}(%d - t)dt = %d\\).", a, a, a, a, left)
 	default:
 		answer = left + right
-		question = fmt.Sprintf("A particle has velocity \\(v(t) = t - %d\\) on \\([0, %d]\\). What total distance does it travel? (enter a number)", a, b)
-		explanation = fmt.Sprintf("The motion reverses at \\(t = %d\\). The two distances are %d and %d, so the total is %d.", a, left, right, left+right)
+		question = fmt.Sprintf("Uma partícula tem velocidade \\(v(t) = t - %d\\) em \\([0, %d]\\). Qual é a distância total percorrida? (insira um número)", a, b)
+		explanation = fmt.Sprintf("O movimento inverte em \\(t = %d\\). As duas distâncias são %d e %d, então o total é %d.", a, left, right, left+right)
 	}
 
 	return generator.Problem{
@@ -565,16 +565,16 @@ func (g *piecewiseIntegralGen) Generate(ctx generator.GeneratorContext) generato
 	switch kp {
 	case 1:
 		answer = left
-		question = fmt.Sprintf("For \\(f(x) = %d\\) when \\(x < %d\\) and \\(f(x) = %d\\) when \\(x ≥ %d\\), what is \\(\\int_0^{%d} f(x)dx\\)? (enter a number)", a, c, b, c, c)
-		explanation = fmt.Sprintf("On \\([0, %d]\\) the function is constantly %d, so the integral is \\(%d × %d = %d\\).", c, a, a, c, left)
+		question = fmt.Sprintf("Para \\(f(x) = %d\\) quando \\(x < %d\\) e \\(f(x) = %d\\) quando \\(x ≥ %d\\), qual é \\(\\int_0^{%d} f(x)dx\\)? (insira um número)", a, c, b, c, c)
+		explanation = fmt.Sprintf("Em \\([0, %d]\\) a função é constantemente %d, então a integral é \\(%d × %d = %d\\).", c, a, a, c, left)
 	case 2:
 		answer = right
-		question = fmt.Sprintf("For \\(f(x) = %d\\) when \\(x < %d\\) and \\(f(x) = %d\\) when \\(x ≥ %d\\), what is \\(\\int_%d^{%d} f(x)dx\\)? (enter a number)", a, c, b, c, c, d)
-		explanation = fmt.Sprintf("On \\([%d, %d]\\) the function is constantly %d, so the integral is \\(%d × %d = %d\\).", c, d, b, b, d-c, right)
+		question = fmt.Sprintf("Para \\(f(x) = %d\\) quando \\(x < %d\\) e \\(f(x) = %d\\) quando \\(x ≥ %d\\), qual é \\(\\int_%d^{%d} f(x)dx\\)? (insira um número)", a, c, b, c, c, d)
+		explanation = fmt.Sprintf("Em \\([%d, %d]\\) a função é constantemente %d, então a integral é \\(%d × %d = %d\\).", c, d, b, b, d-c, right)
 	default:
 		answer = left + right
-		question = fmt.Sprintf("For \\(f(x) = %d\\) when \\(x < %d\\) and \\(f(x) = %d\\) when \\(x ≥ %d\\), what is \\(\\int_0^{%d} f(x)dx\\)? (enter a number)", a, c, b, c, d)
-		explanation = fmt.Sprintf("Split at %d: the left part is %d and the right part is %d, so the total is %d.", c, left, right, left+right)
+		question = fmt.Sprintf("Para \\(f(x) = %d\\) quando \\(x < %d\\) e \\(f(x) = %d\\) quando \\(x ≥ %d\\), qual é \\(\\int_0^{%d} f(x)dx\\)? (insira um número)", a, c, b, c, d)
+		explanation = fmt.Sprintf("Divida em %d: a parte da esquerda é %d e a da direita é %d, então o total é %d.", c, left, right, left+right)
 	}
 
 	return generator.Problem{
@@ -603,31 +603,31 @@ func (g *absoluteIntegralGen) Generate(ctx generator.GeneratorContext) generator
 	case 1:
 		answer = a * a
 		if shift == 0 {
-			question = fmt.Sprintf("What is \\(\\int_{-%d}^{%d} |x|dx\\)? (enter a number)", a, a)
-			explanation = fmt.Sprintf("By symmetry the integral is twice the half integral \\(\\int_0^{%d}x dx = %d/2\\), so the total is %d.", a, a*a, a*a)
+			question = fmt.Sprintf("Qual é \\(\\int_{-%d}^{%d} |x|dx\\)? (insira um número)", a, a)
+			explanation = fmt.Sprintf("Por simetria, a integral é o dobro da metade \\(\\int_0^{%d}x dx = %d/2\\), então o total é %d.", a, a*a, a*a)
 		} else {
-			question = fmt.Sprintf("What is \\(\\int_{%d}^{%d} |x - %d|dx\\)? (enter a number)", shift-a, shift+a, shift)
-			explanation = fmt.Sprintf("Shift the centre to the origin. The integral becomes \\(\\int_{-%d}^{%d}|u|du\\), which is twice the half integral \\(\\int_0^{%d}u du = %d/2\\), so the total is %d.", a, a, a, a*a, a*a)
+			question = fmt.Sprintf("Qual é \\(\\int_{%d}^{%d} |x - %d|dx\\)? (insira um número)", shift-a, shift+a, shift)
+			explanation = fmt.Sprintf("Desloque o centro para a origem. A integral se torna \\(\\int_{-%d}^{%d}|u|du\\), que é o dobro da metade \\(\\int_0^{%d}u du = %d/2\\), então o total é %d.", a, a, a, a*a, a*a)
 		}
 	case 2:
 		if shift == 0 {
 			answer = a * a / 2
-			question = fmt.Sprintf("What is \\(\\int_0^{%d} |x|dx\\)? (enter a number)", a)
-			explanation = fmt.Sprintf("On \\([0, %d]\\), \\(|x| = x\\), so the integral is \\(%d^2/2 = %d\\).", a, a, answer)
+			question = fmt.Sprintf("Qual é \\(\\int_0^{%d} |x|dx\\)? (insira um número)", a)
+			explanation = fmt.Sprintf("Em \\([0, %d]\\), \\(|x| = x\\), então a integral é \\(%d^2/2 = %d\\).", a, a, answer)
 		} else {
 			answer = a*a/2 + shift*a
-			question = fmt.Sprintf("What is \\(\\int_0^{%d} |x + %d|dx\\)? (enter a number)", a, shift)
-			explanation = fmt.Sprintf("On \\([0, %d]\\) the argument is non-negative, so \\(|x + %d| = x + %d\\). The integral is \\(%d^2/2 + %d·%d = %d\\).", a, shift, shift, a, shift, a, answer)
+			question = fmt.Sprintf("Qual é \\(\\int_0^{%d} |x + %d|dx\\)? (insira um número)", a, shift)
+			explanation = fmt.Sprintf("Em \\([0, %d]\\) o argumento é não negativo, então \\(|x + %d| = x + %d\\). A integral é \\(%d^2/2 + %d·%d = %d\\).", a, shift, shift, a, shift, a, answer)
 		}
 	default:
 		answer = a * a / 2
 		if shift == 0 {
-			question = fmt.Sprintf("What is \\(\\int_{-%d}^0 |x|dx\\)? (enter a number)", a)
-			explanation = fmt.Sprintf("On \\([-%d, 0]\\), \\(|x| = -x\\), so the integral is \\(%d^2/2 = %d\\).", a, a, answer)
+			question = fmt.Sprintf("Qual é \\(\\int_{-%d}^0 |x|dx\\)? (insira um número)", a)
+			explanation = fmt.Sprintf("Em \\([-%d, 0]\\), \\(|x| = -x\\), então a integral é \\(%d^2/2 = %d\\).", a, a, answer)
 		} else {
 			answer = a*a/2 + a*shift
-			question = fmt.Sprintf("What is \\(\\int_{%d}^{%d} |x|dx\\)? (enter a number)", -a-shift, -shift)
-			explanation = fmt.Sprintf("The interval lies left of the origin, where \\(|x| = -x\\). Then \\(\\int_{%d}^{%d}(-x)dx = \\frac{(%d)^2 - (%d)^2}{2} = %d\\).", -a-shift, -shift, a+shift, shift, answer)
+			question = fmt.Sprintf("Qual é \\(\\int_{%d}^{%d} |x|dx\\)? (insira um número)", -a-shift, -shift)
+			explanation = fmt.Sprintf("O intervalo está à esquerda da origem, onde \\(|x| = -x\\). Então \\(\\int_{%d}^{%d}(-x)dx = \\frac{(%d)^2 - (%d)^2}{2} = %d\\).", -a-shift, -shift, a+shift, shift, answer)
 		}
 	}
 
@@ -658,20 +658,20 @@ func (g *accumulationGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	switch kp {
 	case 1:
 		answer = b*b - a*a
-		question = fmt.Sprintf("Let \\(F(x) = \\int_%d^x 2t\\,dt\\). What is \\(F(%d)\\)? (enter a number)", a, b)
-		explanation = fmt.Sprintf("\\(F(x) = x^2 - %d^2\\), so \\(F(%d) = %d - %d = %d\\).", a, b, b*b, a*a, answer)
+		question = fmt.Sprintf("Seja \\(F(x) = \\int_%d^x 2t\\,dt\\). Qual é \\(F(%d)\\)? (insira um número)", a, b)
+		explanation = fmt.Sprintf("\\(F(x) = x^2 - %d^2\\), então \\(F(%d) = %d - %d = %d\\).", a, b, b*b, a*a, answer)
 	case 2:
 		answer = 2 * b
-		question = fmt.Sprintf("Let \\(F(x) = \\int_%d^x 2t\\,dt\\). What is \\(F'(%d)\\)? (enter a number)", a, b)
-		explanation = fmt.Sprintf("By the Fundamental Theorem of Calculus, \\(F'(x) = 2x\\), so \\(F'(%d) = %d\\).", b, 2*b)
+		question = fmt.Sprintf("Seja \\(F(x) = \\int_%d^x 2t\\,dt\\). Qual é \\(F'(%d)\\)? (insira um número)", a, b)
+		explanation = fmt.Sprintf("Pelo Teorema Fundamental do Cálculo, \\(F'(x) = 2x\\), então \\(F'(%d) = %d\\).", b, 2*b)
 	default:
 		c := a + rand.Intn(4) + 1
 		solveX = c
 		answer = c
 		v := c*c - a*a
 		target = v
-		question = fmt.Sprintf("Let \\(F(x) = \\int_%d^x 2t\\,dt\\). For what \\(x > %d\\) is \\(F(x) = %d\\)? (enter a number)", a, a, v)
-		explanation = fmt.Sprintf("\\(F(x) = x^2 - %d\\), so \\(x^2 = %d + %d = %d\\) and \\(x = %d\\).", a*a, v, a*a, c*c, c)
+		question = fmt.Sprintf("Seja \\(F(x) = \\int_%d^x 2t\\,dt\\). Para qual \\(x > %d\\) tem-se \\(F(x) = %d\\)? (insira um número)", a, a, v)
+		explanation = fmt.Sprintf("\\(F(x) = x^2 - %d\\), então \\(x^2 = %d + %d = %d\\) e \\(x = %d\\).", a*a, v, a*a, c*c, c)
 	}
 
 	return generator.Problem{
@@ -703,16 +703,16 @@ func (g *motionGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	switch kp {
 	case 1:
 		answer = velocity
-		question = fmt.Sprintf("A particle has position \\(s(t) = t^2 + %dt\\). What is its velocity at \\(t = %d\\)? (enter a number)", b, c)
-		explanation = fmt.Sprintf("\\(v(t) = s'(t) = 2t + %d\\), so \\(v(%d) = %d\\).", b, c, velocity)
+		question = fmt.Sprintf("Uma partícula tem posição \\(s(t) = t^2 + %dt\\). Qual é sua velocidade em \\(t = %d\\)? (insira um número)", b, c)
+		explanation = fmt.Sprintf("\\(v(t) = s'(t) = 2t + %d\\), então \\(v(%d) = %d\\).", b, c, velocity)
 	case 2:
 		answer = displacement
-		question = fmt.Sprintf("A particle has position \\(s(t) = t^2 + %dt\\). What is its displacement from \\(t = %d\\) to \\(t = %d\\)? (enter a number)", b, a, c)
+		question = fmt.Sprintf("Uma partícula tem posição \\(s(t) = t^2 + %dt\\). Qual é o seu deslocamento de \\(t = %d\\) a \\(t = %d\\)? (insira um número)", b, a, c)
 		explanation = fmt.Sprintf("\\(s(%d) - s(%d) = (%d + %d) - (%d + %d) = %d\\).", c, a, c*c, b*c, a*a, b*a, displacement)
 	default:
 		answer = average
-		question = fmt.Sprintf("A particle has position \\(s(t) = t^2 + %dt\\). What is its average velocity on \\([%d, %d]\\)? (enter a number)", b, a, c)
-		explanation = fmt.Sprintf("Average velocity is displacement over elapsed time: \\(%d/%d = %d\\).", displacement, c-a, average)
+		question = fmt.Sprintf("Uma partícula tem posição \\(s(t) = t^2 + %dt\\). Qual é a sua velocidade média em \\([%d, %d]\\)? (insira um número)", b, a, c)
+		explanation = fmt.Sprintf("A velocidade média é o deslocamento dividido pelo tempo decorrido: \\(%d/%d = %d\\).", displacement, c-a, average)
 	}
 
 	return generator.Problem{

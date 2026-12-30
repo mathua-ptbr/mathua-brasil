@@ -21,14 +21,14 @@ func kinPosDisp(cid string, kp int) generator.Problem {
 	x1 := a*t1*t1 + b*t1 + c
 	x2 := a*t2*t2 + b*t2 + c
 	ans := x2 - x1
-	q := fmt.Sprintf("A cart travels along the x-axis with position $x(t) = %d t^2 + (%d) t + (%d)$ (in meters, with $t$ in seconds). What is its net displacement $\\Delta x$ in meters from $t_1 = %d\\text{ s}$ to $t_2 = %d\\text{ s}$? (enter a number)", a, b, c, t1, t2)
-	ex := fmt.Sprintf("Evaluate $x(%d) = %d\\text{ m}$ and $x(%d) = %d\\text{ m}$. Subtracting gives $\\Delta x = %d - (%d) = %d\\text{ m}$.", t1, x1, t2, x2, x2, x1, ans)
+	q := fmt.Sprintf("Um carrinho se move ao longo do eixo x com posição $x(t) = %d t^2 + (%d) t + (%d)$ (em metros, com $t$ em segundos). Qual é o seu deslocamento líquido $\\Delta x$ em metros de $t_1 = %d\\text{ s}$ a $t_2 = %d\\text{ s}$? (insira um número)", a, b, c, t1, t2)
+	ex := fmt.Sprintf("Calcule $x(%d) = %d\\text{ m}$ e $x(%d) = %d\\text{ m}$. Subtraindo, obtém-se $\\Delta x = %d - (%d) = %d\\text{ m}$.", t1, x1, t2, x2, x2, x1, ans)
 	return mkProblem(cid, kp, "kin_pos_disp", q, strconv.Itoa(ans), ex,
 		map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "t1": strconv.Itoa(t1), "t2": strconv.Itoa(t2)},
 		physicsMeta{
-			unit: "m", dimension: "L", signConvention: "+x rightward",
-			coordinates: "1D Cartesian (x)", modelValidity: "point particle, smooth trajectory, v << c",
-			limitingCase: "t2 -> t1 gives Delta x -> 0; constant c cancels from displacement",
+			unit: "m", dimension: "L", signConvention: "+x para a direita",
+			coordinates: "Cartesiano 1D (x)", modelValidity: "partícula pontual, trajetória suave, v << c",
+			limitingCase: "t2 -> t1 dá Delta x -> 0; a constante c se cancela no deslocamento",
 		})
 }
 
@@ -40,14 +40,14 @@ func kinPosAvgInstVel(cid string, kp int) generator.Problem {
 	d := rInt(-10, 10)
 	t := rInt(2, 12)
 	ans := 3*a*t*t + 2*b*t + c
-	q := fmt.Sprintf("A particle moves along the x-axis with position $x(t) = %d t^3 + (%d) t^2 + (%d) t + (%d)$ (in meters, $t$ in seconds). What is its instantaneous velocity $v_x$ in m/s at $t = %d\\text{ s}$? (enter a number)", a, b, c, d, t)
-	ex := fmt.Sprintf("Differentiating $x(t)$ gives $v_x(t) = 3(%d)t^2 + 2(%d)t + (%d)$. At $t = %d\\text{ s}$, $v_x = %d\\text{ m/s}$.", a, b, c, t, ans)
+	q := fmt.Sprintf("Uma partícula se move ao longo do eixo x com posição $x(t) = %d t^3 + (%d) t^2 + (%d) t + (%d)$ (em metros, $t$ em segundos). Qual é a sua velocidade instantânea $v_x$ em m/s em $t = %d\\text{ s}$? (insira um número)", a, b, c, d, t)
+	ex := fmt.Sprintf("Derivando $x(t)$, obtém-se $v_x(t) = 3(%d)t^2 + 2(%d)t + (%d)$. Em $t = %d\\text{ s}$, $v_x = %d\\text{ m/s}$.", a, b, c, t, ans)
 	return mkProblem(cid, kp, "kin_pos_inst_vel", q, strconv.Itoa(ans), ex,
 		map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "d": strconv.Itoa(d), "t": strconv.Itoa(t)},
 		physicsMeta{
-			unit: "m/s", dimension: "L*T^-1", signConvention: "+x rightward",
-			coordinates: "1D Cartesian (x)", modelValidity: "point particle, differentiable trajectory, v << c",
-			limitingCase: "a = b = 0 recovers constant velocity v_x = c",
+			unit: "m/s", dimension: "L*T^-1", signConvention: "+x para a direita",
+			coordinates: "Cartesiano 1D (x)", modelValidity: "partícula pontual, trajetória diferenciável, v << c",
+			limitingCase: "a = b = 0 recupera velocidade constante v_x = c",
 		})
 }
 
@@ -59,14 +59,14 @@ func kinPosIntVel(cid string, kp int) generator.Problem {
 	c := rInt(-10, 15)
 	t := rInt(2, 10)
 	ans := x0 + a*t*t*t + b*t*t + c*t
-	q := fmt.Sprintf("A probe starts at $x_0 = %d\\text{ m}$ at $t = 0$ and moves along the x-axis with velocity $v_x(t) = %d t^2 + (%d) t + (%d)$ (in m/s, $t$ in seconds). What is its position $x(%d)$ in meters? (enter a number)", x0, 3*a, 2*b, c, t)
-	ex := fmt.Sprintf("Integrating $v_x(t)$ from 0 to %d gives $\\Delta x = %d(%d)^3 + (%d)(%d)^2 + (%d)(%d) = %d\\text{ m}$. Adding $x_0 = %d\\text{ m}$ gives $x(%d) = %d\\text{ m}$.", t, a, t, b, t, c, t, ans-x0, x0, t, ans)
+	q := fmt.Sprintf("Uma sonda parte de $x_0 = %d\\text{ m}$ em $t = 0$ e se move ao longo do eixo x com velocidade $v_x(t) = %d t^2 + (%d) t + (%d)$ (em m/s, $t$ em segundos). Qual é a sua posição $x(%d)$ em metros? (insira um número)", x0, 3*a, 2*b, c, t)
+	ex := fmt.Sprintf("Integrando $v_x(t)$ de 0 a %d, obtém-se $\\Delta x = %d(%d)^3 + (%d)(%d)^2 + (%d)(%d) = %d\\text{ m}$. Somando $x_0 = %d\\text{ m}$, obtém-se $x(%d) = %d\\text{ m}$.", t, a, t, b, t, c, t, ans-x0, x0, t, ans)
 	return mkProblem(cid, kp, "kin_pos_int_vel", q, strconv.Itoa(ans), ex,
 		map[string]string{"x0": strconv.Itoa(x0), "c2": strconv.Itoa(3 * a), "c1": strconv.Itoa(2 * b), "c0": strconv.Itoa(c), "t": strconv.Itoa(t)},
 		physicsMeta{
-			unit: "m", dimension: "L", signConvention: "+x rightward",
-			coordinates: "1D Cartesian (x)", modelValidity: "point particle, integrable velocity history, v << c",
-			limitingCase: "t = 0 recovers x(0) = x0",
+			unit: "m", dimension: "L", signConvention: "+x para a direita",
+			coordinates: "Cartesiano 1D (x)", modelValidity: "partícula pontual, histórico de velocidade integrável, v << c",
+			limitingCase: "t = 0 recupera x(0) = x0",
 		})
 }
 
@@ -78,14 +78,14 @@ func kinAccAvgInst(cid string, kp int) generator.Problem {
 	c := rInt(-12, 12)
 	t := rInt(2, 14)
 	ans := 6*a*t + 2*b
-	q := fmt.Sprintf("A test sled moves along a straight rail with $x(t) = %d t^3 + (%d) t^2 + (%d) t$ (meters, $t$ in seconds). What is its instantaneous acceleration $a_x$ in $\\text{m/s}^2$ at $t = %d\\text{ s}$? (enter a number)", a, b, c, t)
-	ex := fmt.Sprintf("Differentiating twice yields $a_x(t) = 6(%d)t + 2(%d)$. Evaluating at $t = %d\\text{ s}$ gives %d $\\text{m/s}^2$.", a, b, t, ans)
+	q := fmt.Sprintf("Um trenó de teste se move ao longo de um trilho reto com $x(t) = %d t^3 + (%d) t^2 + (%d) t$ (metros, $t$ em segundos). Qual é a sua aceleração instantânea $a_x$ em $\\text{m/s}^2$ em $t = %d\\text{ s}$? (insira um número)", a, b, c, t)
+	ex := fmt.Sprintf("Derivando duas vezes, obtém-se $a_x(t) = 6(%d)t + 2(%d)$. Calculando em $t = %d\\text{ s}$, obtém-se %d $\\text{m/s}^2$.", a, b, t, ans)
 	return mkProblem(cid, kp, "kin_acc_inst", q, strconv.Itoa(ans), ex,
 		map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "t": strconv.Itoa(t)},
 		physicsMeta{
-			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+x forward",
-			coordinates: "1D Cartesian (x)", modelValidity: "point particle, smooth motion, v << c",
-			limitingCase: "a = 0 gives constant acceleration 2b",
+			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+x para frente",
+			coordinates: "Cartesiano 1D (x)", modelValidity: "partícula pontual, movimento suave, v << c",
+			limitingCase: "a = 0 dá aceleração constante 2b",
 		})
 }
 
@@ -96,14 +96,14 @@ func kinAccConstKin(cid string, kp int) generator.Problem {
 	a := 2 * halfA
 	t := rInt(2, 16)
 	ans := v0*t + halfA*t*t
-	q := fmt.Sprintf("A rail vehicle starts with velocity $v_0 = %d\\text{ m/s}$ and maintains constant acceleration $a = %d\\text{ m/s}^2$ along a straight track. What is its net displacement $\\Delta x$ in meters after $t = %d\\text{ s}$? (enter a number)", v0, a, t)
-	ex := fmt.Sprintf("Apply $\\Delta x = v_0 t + \\frac{1}{2} a t^2 = (%d)(%d) + \\frac{1}{2}(%d)(%d)^2 = %d\\text{ m}$.", v0, t, a, t, ans)
+	q := fmt.Sprintf("Um veículo sobre trilhos parte com velocidade $v_0 = %d\\text{ m/s}$ e mantém aceleração constante $a = %d\\text{ m/s}^2$ ao longo de uma pista reta. Qual é o seu deslocamento líquido $\\Delta x$ em metros após $t = %d\\text{ s}$? (insira um número)", v0, a, t)
+	ex := fmt.Sprintf("Aplique $\\Delta x = v_0 t + \\frac{1}{2} a t^2 = (%d)(%d) + \\frac{1}{2}(%d)(%d)^2 = %d\\text{ m}$.", v0, t, a, t, ans)
 	return mkProblem(cid, kp, "kin_acc_const_disp", q, strconv.Itoa(ans), ex,
 		map[string]string{"v0": strconv.Itoa(v0), "a": strconv.Itoa(a), "t": strconv.Itoa(t)},
 		physicsMeta{
-			unit: "m", dimension: "L", signConvention: "+x along track",
-			coordinates: "1D Cartesian (x)", modelValidity: "constant acceleration, zero drag",
-			limitingCase: "a = 0 reduces to Delta x = v0*t",
+			unit: "m", dimension: "L", signConvention: "+x ao longo da pista",
+			coordinates: "Cartesiano 1D (x)", modelValidity: "aceleração constante, arrasto nulo",
+			limitingCase: "a = 0 reduz para Delta x = v0*t",
 		})
 }
 
@@ -117,14 +117,14 @@ func kinAccTimeless(cid string, kp int) generator.Problem {
 	k := rInt(1, 10)
 	v := v0 + 2*a*k
 	dx := 2 * k * (v0 + a*k)
-	q := fmt.Sprintf("A magnetic launcher accelerates a glider from $v_0 = %d\\text{ m/s}$ to $v = %d\\text{ m/s}$ at constant acceleration $a = %d\\text{ m/s}^2$. What distance $\\Delta x$ in meters does the glider travel during this interval? (enter a number)", v0, v, a)
-	ex := fmt.Sprintf("From $v^2 = v_0^2 + 2 a \\Delta x$, $\\Delta x = (%d^2 - %d^2)/(2 \\cdot %d) = %d\\text{ m}$.", v, v0, a, dx)
+	q := fmt.Sprintf("Um lançador magnético acelera um planador de $v_0 = %d\\text{ m/s}$ até $v = %d\\text{ m/s}$ com aceleração constante $a = %d\\text{ m/s}^2$. Que distância $\\Delta x$ em metros o planador percorre nesse intervalo? (insira um número)", v0, v, a)
+	ex := fmt.Sprintf("De $v^2 = v_0^2 + 2 a \\Delta x$, $\\Delta x = (%d^2 - %d^2)/(2 \\cdot %d) = %d\\text{ m}$.", v, v0, a, dx)
 	return mkProblem(cid, kp, "kin_acc_timeless", q, strconv.Itoa(dx), ex,
 		map[string]string{"v0": strconv.Itoa(v0), "v": strconv.Itoa(v), "a": strconv.Itoa(a)},
 		physicsMeta{
-			unit: "m", dimension: "L", signConvention: "+x along motion",
-			coordinates: "1D Cartesian (x)", modelValidity: "constant acceleration, 1D rectilinear path",
-			limitingCase: "v = v0 gives Delta x = 0",
+			unit: "m", dimension: "L", signConvention: "+x ao longo do movimento",
+			coordinates: "Cartesiano 1D (x)", modelValidity: "aceleração constante, trajetória retilínea 1D",
+			limitingCase: "v = v0 dá Delta x = 0",
 		})
 }
 
@@ -140,14 +140,14 @@ func kinProjComponents(cid string, kp int) generator.Problem {
 		v0y += 10
 	}
 	y := y0 + v0y*t - (g/2)*t*t
-	q := fmt.Sprintf("A stone is launched from height $y_0 = %d\\text{ m}$ with initial vertical velocity $v_{0y} = %d\\text{ m/s}$ in uniform gravity $g = 10\\text{ m/s}^2$ (neglect air drag). What is its height $y$ in meters at $t = %d\\text{ s}$? (enter a number)", y0, v0y, t)
-	ex := fmt.Sprintf("Using $y(t) = y_0 + v_{0y} t - \\frac{1}{2} g t^2$, $y(%d) = %d + %d(%d) - 5(%d)^2 = %d\\text{ m}$.", t, y0, v0y, t, t, y)
+	q := fmt.Sprintf("Uma pedra é lançada de uma altura $y_0 = %d\\text{ m}$ com velocidade vertical inicial $v_{0y} = %d\\text{ m/s}$ sob gravidade uniforme $g = 10\\text{ m/s}^2$ (despreze a resistência do ar). Qual é a sua altura $y$ em metros em $t = %d\\text{ s}$? (insira um número)", y0, v0y, t)
+	ex := fmt.Sprintf("Usando $y(t) = y_0 + v_{0y} t - \\frac{1}{2} g t^2$, $y(%d) = %d + %d(%d) - 5(%d)^2 = %d\\text{ m}$.", t, y0, v0y, t, t, y)
 	return mkProblem(cid, kp, "kin_proj_height_t", q, strconv.Itoa(y), ex,
 		map[string]string{"y0": strconv.Itoa(y0), "v0y": strconv.Itoa(v0y), "g": "10", "t": strconv.Itoa(t)},
 		physicsMeta{
-			unit: "m", dimension: "L", signConvention: "+y upward",
-			coordinates: "2D Cartesian (x, y)", modelValidity: "uniform gravity, flat Earth, zero air drag",
-			limitingCase: "t = 0 recovers y = y0; g -> 0 recovers straight-line ascent",
+			unit: "m", dimension: "L", signConvention: "+y para cima",
+			coordinates: "Cartesiano 2D (x, y)", modelValidity: "gravidade uniforme, Terra plana, resistência do ar nula",
+			limitingCase: "t = 0 recupera y = y0; g -> 0 recupera subida retilínea",
 		})
 }
 
@@ -157,14 +157,14 @@ func kinProjRangeHeight(cid string, kp int) generator.Problem {
 	v0x := rInt(6, 45)
 	v0y := 5 * rInt(2, 16) // multiple of 5 so 2*v0x*v0y/10 is exact integer
 	R := (2 * v0x * v0y) / g
-	q := fmt.Sprintf("A projectile launches from level ground with velocity components $v_{0x} = %d\\text{ m/s}$ and $v_{0y} = %d\\text{ m/s}$ under uniform gravity $g = 10\\text{ m/s}^2$ (no drag). What is its horizontal range $R$ in meters? (enter a number)", v0x, v0y)
-	ex := fmt.Sprintf("Flight time is $T = 2 v_{0y}/g = %d\\text{ s}$, giving horizontal range $R = v_{0x} T = %d \\cdot %d = %d\\text{ m}$.", 2*v0y/g, v0x, 2*v0y/g, R)
+	q := fmt.Sprintf("Um projétil é lançado do solo nivelado com componentes de velocidade $v_{0x} = %d\\text{ m/s}$ e $v_{0y} = %d\\text{ m/s}$ sob gravidade uniforme $g = 10\\text{ m/s}^2$ (sem resistência do ar). Qual é o seu alcance horizontal $R$ em metros? (insira um número)", v0x, v0y)
+	ex := fmt.Sprintf("O tempo de voo é $T = 2 v_{0y}/g = %d\\text{ s}$, dando alcance horizontal $R = v_{0x} T = %d \\cdot %d = %d\\text{ m}$.", 2*v0y/g, v0x, 2*v0y/g, R)
 	return mkProblem(cid, kp, "kin_proj_range", q, strconv.Itoa(R), ex,
 		map[string]string{"v0x": strconv.Itoa(v0x), "v0y": strconv.Itoa(v0y), "g": "10"},
 		physicsMeta{
-			unit: "m", dimension: "L", signConvention: "+x forward, +y upward",
-			coordinates: "2D Cartesian (x, y)", modelValidity: "level ground (y_f = y_0), uniform g, zero drag",
-			limitingCase: "v0x = 0 or v0y = 0 yields R = 0",
+			unit: "m", dimension: "L", signConvention: "+x para frente, +y para cima",
+			coordinates: "Cartesiano 2D (x, y)", modelValidity: "solo nivelado (y_f = y_0), g uniforme, resistência do ar nula",
+			limitingCase: "v0x = 0 ou v0y = 0 resulta em R = 0",
 		})
 }
 
@@ -176,14 +176,14 @@ func kinProjTrajectory(cid string, kp int) generator.Problem {
 	v0y := rInt(5*k+3, 5*k+40)
 	x := k * v0x
 	y := v0y*k - (g/2)*k*k
-	q := fmt.Sprintf("A launch ramp fires a projectile from the origin with $v_{0x} = %d\\text{ m/s}$ and $v_{0y} = %d\\text{ m/s}$ in uniform gravity $g = 10\\text{ m/s}^2$. What is its vertical height $y$ in meters when it reaches horizontal distance $x = %d\\text{ m}$? (enter a number)", v0x, v0y, x)
-	ex := fmt.Sprintf("At $x = %d\\text{ m}$, flight time is $t = x/v_{0x} = %d\\text{ s}$, so $y = %d(%d) - 5(%d)^2 = %d\\text{ m}$.", x, k, v0y, k, k, y)
+	q := fmt.Sprintf("Uma rampa de lançamento dispara um projétil da origem com $v_{0x} = %d\\text{ m/s}$ e $v_{0y} = %d\\text{ m/s}$ sob gravidade uniforme $g = 10\\text{ m/s}^2$. Qual é a sua altura vertical $y$ em metros quando atinge a distância horizontal $x = %d\\text{ m}$? (insira um número)", v0x, v0y, x)
+	ex := fmt.Sprintf("Em $x = %d\\text{ m}$, o tempo de voo é $t = x/v_{0x} = %d\\text{ s}$, então $y = %d(%d) - 5(%d)^2 = %d\\text{ m}$.", x, k, v0y, k, k, y)
 	return mkProblem(cid, kp, "kin_proj_traj_y", q, strconv.Itoa(y), ex,
 		map[string]string{"v0x": strconv.Itoa(v0x), "v0y": strconv.Itoa(v0y), "x": strconv.Itoa(x), "g": "10"},
 		physicsMeta{
-			unit: "m", dimension: "L", signConvention: "+x forward, +y upward",
-			coordinates: "2D Cartesian (x, y)", modelValidity: "uniform gravity, flat Earth, zero air drag",
-			limitingCase: "x = 0 recovers y = 0; x = R recovers y = 0",
+			unit: "m", dimension: "L", signConvention: "+x para frente, +y para cima",
+			coordinates: "Cartesiano 2D (x, y)", modelValidity: "gravidade uniforme, Terra plana, resistência do ar nula",
+			limitingCase: "x = 0 recupera y = 0; x = R recupera y = 0",
 		})
 }
 
@@ -195,14 +195,14 @@ func kinCircAngular(cid string, kp int) generator.Problem {
 	alpha := 2 * halfAlpha
 	t := rInt(2, 14)
 	dtheta := w0*t + halfAlpha*t*t
-	q := fmt.Sprintf("A flywheel starts spinning at $\\omega_0 = %d\\text{ rad/s}$ and accelerates uniformly at $\\alpha = %d\\text{ rad/s}^2$. Through what total angle $\\Delta\\theta$ in radians does it turn in $t = %d\\text{ s}$? (enter a number)", w0, alpha, t)
-	ex := fmt.Sprintf("Using $\\Delta\\theta = \\omega_0 t + \\frac{1}{2}\\alpha t^2 = %d(%d) + \\frac{1}{2}(%d)(%d)^2 = %d\\text{ rad}$.", w0, t, alpha, t, dtheta)
+	q := fmt.Sprintf("Um volante começa a girar a $\\omega_0 = %d\\text{ rad/s}$ e acelera uniformemente a $\\alpha = %d\\text{ rad/s}^2$. Por qual ângulo total $\\Delta\\theta$ em radianos ele gira em $t = %d\\text{ s}$? (insira um número)", w0, alpha, t)
+	ex := fmt.Sprintf("Usando $\\Delta\\theta = \\omega_0 t + \\frac{1}{2}\\alpha t^2 = %d(%d) + \\frac{1}{2}(%d)(%d)^2 = %d\\text{ rad}$.", w0, t, alpha, t, dtheta)
 	return mkProblem(cid, kp, "kin_circ_angle", q, strconv.Itoa(dtheta), ex,
 		map[string]string{"omega0": strconv.Itoa(w0), "alpha": strconv.Itoa(alpha), "t": strconv.Itoa(t)},
 		physicsMeta{
-			unit: "rad", dimension: "1", signConvention: "counterclockwise positive",
-			coordinates: "planar circular (R, theta)", modelValidity: "rigid fixed-radius rotation, constant alpha",
-			limitingCase: "alpha = 0 reduces to Delta theta = omega0*t",
+			unit: "rad", dimension: "1", signConvention: "sentido anti-horário positivo",
+			coordinates: "circular planar (R, theta)", modelValidity: "rotação rígida de raio fixo, alfa constante",
+			limitingCase: "alpha = 0 reduz a Delta theta = omega0*t",
 		})
 }
 
@@ -217,25 +217,25 @@ func kinCircCentripetal(cid string, kp int) generator.Problem {
 		w := rInt(2, 20)
 		R2 := rInt(2, 30)
 		ac := w * w * R2
-		q := fmt.Sprintf("A sensor rides on the rim of a centrifuge of radius $R = %d\\text{ m}$ spinning uniformly at $\\omega = %d\\text{ rad/s}$. What is the magnitude of its centripetal acceleration $a_c$ in $\\text{m/s}^2$? (enter a number)", R2, w)
-		ex := fmt.Sprintf("Centripetal acceleration is $a_c = \\omega^2 R = (%d)^2(%d) = %d\\text{ m/s}^2$.", w, R2, ac)
+		q := fmt.Sprintf("Um sensor está na borda de uma centrífuga de raio $R = %d\\text{ m}$ girando uniformemente a $\\omega = %d\\text{ rad/s}$. Qual é o módulo da sua aceleração centrípeta $a_c$ em $\\text{m/s}^2$? (insira um número)", R2, w)
+		ex := fmt.Sprintf("A aceleração centrípeta é $a_c = \\omega^2 R = (%d)^2(%d) = %d\\text{ m/s}^2$.", w, R2, ac)
 		return mkProblem(cid, kp, "kin_circ_ac_omega", q, strconv.Itoa(ac), ex,
 			map[string]string{"R": strconv.Itoa(R2), "omega": strconv.Itoa(w)},
 			physicsMeta{
-				unit: "m/s^2", dimension: "L*T^-2", signConvention: "inward radial magnitude",
-				coordinates: "planar circular (R, theta)", modelValidity: "constant radius R > 0, uniform circular speed",
-				limitingCase: "omega = 0 gives a_c = 0",
+				unit: "m/s^2", dimension: "L*T^-2", signConvention: "módulo radial para dentro",
+				coordinates: "circular planar (R, theta)", modelValidity: "raio constante R > 0, velocidade circular uniforme",
+				limitingCase: "omega = 0 dá a_c = 0",
 			})
 	}
 	ac := (v * v) / R
-	q := fmt.Sprintf("A car rounds a flat circular test track of radius $R = %d\\text{ m}$ at constant speed $v = %d\\text{ m/s}$. What is the magnitude of its centripetal acceleration $a_c$ in $\\text{m/s}^2$? (enter a number)", R, v)
-	ex := fmt.Sprintf("Using $a_c = v^2/R = %d^2/%d = %d\\text{ m/s}^2$.", v, R, ac)
+	q := fmt.Sprintf("Um carro percorre uma pista de teste circular plana de raio $R = %d\\text{ m}$ com velocidade constante $v = %d\\text{ m/s}$. Qual é o módulo da sua aceleração centrípeta $a_c$ em $\\text{m/s}^2$? (insira um número)", R, v)
+	ex := fmt.Sprintf("Usando $a_c = v^2/R = %d^2/%d = %d\\text{ m/s}^2$.", v, R, ac)
 	return mkProblem(cid, kp, "kin_circ_ac_v", q, strconv.Itoa(ac), ex,
 		map[string]string{"R": strconv.Itoa(R), "v": strconv.Itoa(v)},
 		physicsMeta{
-			unit: "m/s^2", dimension: "L*T^-2", signConvention: "inward radial magnitude",
-			coordinates: "planar circular (R, theta)", modelValidity: "constant radius R > 0, constant speed",
-			limitingCase: "R -> infinity at fixed v gives a_c -> 0 (straight line)",
+			unit: "m/s^2", dimension: "L*T^-2", signConvention: "módulo radial para dentro",
+			coordinates: "circular planar (R, theta)", modelValidity: "raio constante R > 0, velocidade constante",
+			limitingCase: "R -> infinito com v fixo dá a_c -> 0 (linha reta)",
 		})
 }
 
@@ -248,14 +248,14 @@ func kinCircTotalAcc(cid string, kp int) generator.Problem {
 	ac := float64(R * w * w)
 	ans := math.Hypot(at, ac)
 	ansStr := fmtRound2(ans)
-	q := fmt.Sprintf("A point on a disk of radius $R = %d\\text{ m}$ has instantaneous angular speed $\\omega = %d\\text{ rad/s}$ and angular acceleration $\\alpha = %d\\text{ rad/s}^2$. Find the magnitude of its total acceleration in $\\text{m/s}^2$. Round to 2 decimal places.", R, w, alpha)
-	ex := fmt.Sprintf("Tangential acceleration is $a_t = R\\alpha = %d\\text{ m/s}^2$ and centripetal acceleration is $a_c = R\\omega^2 = %d\\text{ m/s}^2$. Thus $a = \\sqrt{%d^2 + %d^2} = %s\\text{ m/s}^2$.", R*alpha, R*w*w, R*alpha, R*w*w, ansStr)
+	q := fmt.Sprintf("Um ponto em um disco de raio $R = %d\\text{ m}$ tem velocidade angular instantânea $\\omega = %d\\text{ rad/s}$ e aceleração angular $\\alpha = %d\\text{ rad/s}^2$. Encontre o módulo da sua aceleração total em $\\text{m/s}^2$. Arredonde para 2 casas decimais.", R, w, alpha)
+	ex := fmt.Sprintf("A aceleração tangencial é $a_t = R\\alpha = %d\\text{ m/s}^2$ e a aceleração centrípeta é $a_c = R\\omega^2 = %d\\text{ m/s}^2$. Assim $a = \\sqrt{%d^2 + %d^2} = %s\\text{ m/s}^2$.", R*alpha, R*w*w, R*alpha, R*w*w, ansStr)
 	return mkProblem(cid, kp, "kin_circ_total_a", q, ansStr, ex,
 		map[string]string{"R": strconv.Itoa(R), "omega": strconv.Itoa(w), "alpha": strconv.Itoa(alpha)},
 		physicsMeta{
-			unit: "m/s^2", dimension: "L*T^-2", signConvention: "magnitude of orthogonal (a_t, a_c)",
-			coordinates: "planar circular (R, theta)", modelValidity: "fixed radius R > 0, rigid circular path",
-			limitingCase: "alpha = 0 gives a = R*omega^2",
+			unit: "m/s^2", dimension: "L*T^-2", signConvention: "módulo de ortogonais (a_t, a_c)",
+			coordinates: "circular planar (R, theta)", modelValidity: "raio fixo R > 0, trajetória circular rígida",
+			limitingCase: "alpha = 0 dá a = R*omega^2",
 		})
 }
 
@@ -270,14 +270,14 @@ func kinPolVelTransverse(cid string, kp int) generator.Problem {
 	r := r0 + vr*t
 	w := w0 + al*t
 	ans := r * w
-	q := fmt.Sprintf("A bead moves along a rotating planar rod with $r(t) = %d + %d t$ (in meters) and angular velocity $\\dot{\\theta}(t) = %d + %d t$ (in rad/s). What is its transverse velocity component $v_\\theta$ in m/s at $t = %d\\text{ s}$? (enter a number)", r0, vr, w0, al, t)
-	ex := fmt.Sprintf("At $t = %d\\text{ s}$, $r = %d\\text{ m}$ and $\\dot{\\theta} = %d\\text{ rad/s}$, so $v_\\theta = r\\dot{\\theta} = %d \\cdot %d = %d\\text{ m/s}$.", t, r, w, r, w, ans)
+	q := fmt.Sprintf("Uma conta se move ao longo de uma haste planar giratória com $r(t) = %d + %d t$ (em metros) e velocidade angular $\\dot{\\theta}(t) = %d + %d t$ (em rad/s). Qual é a sua componente de velocidade transversal $v_\\theta$ em m/s em $t = %d\\text{ s}$? (insira um número)", r0, vr, w0, al, t)
+	ex := fmt.Sprintf("Em $t = %d\\text{ s}$, $r = %d\\text{ m}$ e $\\dot{\\theta} = %d\\text{ rad/s}$, então $v_\\theta = r\\dot{\\theta} = %d \\cdot %d = %d\\text{ m/s}$.", t, r, w, r, w, ans)
 	return mkProblem(cid, kp, "kin_pol_vtheta", q, strconv.Itoa(ans), ex,
 		map[string]string{"r0": strconv.Itoa(r0), "vr": strconv.Itoa(vr), "w0": strconv.Itoa(w0), "al": strconv.Itoa(al), "t": strconv.Itoa(t)},
 		physicsMeta{
-			unit: "m/s", dimension: "L*T^-1", signConvention: "counterclockwise +theta_hat",
-			coordinates: "polar (r, theta)", modelValidity: "planar motion with r > 0",
-			limitingCase: "theta_dot = 0 gives purely radial motion with v_theta = 0",
+			unit: "m/s", dimension: "L*T^-1", signConvention: "sentido anti-horário +theta_hat",
+			coordinates: "polar (r, theta)", modelValidity: "movimento plano com r > 0",
+			limitingCase: "theta_dot = 0 resulta em movimento puramente radial com v_theta = 0",
 		})
 }
 
@@ -292,14 +292,14 @@ func kinPolVelSpeed(cid string, kp int) generator.Problem {
 	zdot := rInt(-15, 15)
 	ans := math.Sqrt(float64(rdot*rdot + (r*w)*(r*w) + zdot*zdot))
 	ansStr := fmtRound2(ans)
-	q := fmt.Sprintf("In cylindrical coordinates, a particle sits at $r = %d\\text{ m}$ with $\\dot{r} = %d\\text{ m/s}$, $\\dot{\\theta} = %d\\text{ rad/s}$ and $\\dot{z} = %d\\text{ m/s}$. Find its total speed $v$ in m/s. Round to 2 decimal places.", r, rdot, w, zdot)
-	ex := fmt.Sprintf("Compute $v_\\theta = r\\dot{\\theta} = %d\\text{ m/s}$. By orthogonality, $v = \\sqrt{(%d)^2 + (%d)^2 + (%d)^2} = %s\\text{ m/s}$.", r*w, rdot, r*w, zdot, ansStr)
+	q := fmt.Sprintf("Em coordenadas cilíndricas, uma partícula está em $r = %d\\text{ m}$ com $\\dot{r} = %d\\text{ m/s}$, $\\dot{\\theta} = %d\\text{ rad/s}$ e $\\dot{z} = %d\\text{ m/s}$. Encontre sua velocidade total $v$ em m/s. Arredonde para 2 casas decimais.", r, rdot, w, zdot)
+	ex := fmt.Sprintf("Calcule $v_\\theta = r\\dot{\\theta} = %d\\text{ m/s}$. Pela ortogonalidade, $v = \\sqrt{(%d)^2 + (%d)^2 + (%d)^2} = %s\\text{ m/s}$.", r*w, rdot, r*w, zdot, ansStr)
 	return mkProblem(cid, kp, "kin_pol_speed", q, ansStr, ex,
 		map[string]string{"r": strconv.Itoa(r), "rdot": strconv.Itoa(rdot), "w": strconv.Itoa(w), "zdot": strconv.Itoa(zdot)},
 		physicsMeta{
-			unit: "m/s", dimension: "L*T^-1", signConvention: "nonnegative scalar speed",
-			coordinates: "cylindrical (r, theta, z)", modelValidity: "smooth trajectory away from r = 0",
-			limitingCase: "rdot = zdot = 0 reduces to circular speed r*theta_dot",
+			unit: "m/s", dimension: "L*T^-1", signConvention: "velocidade escalar não negativa",
+			coordinates: "cilíndricas (r, theta, z)", modelValidity: "trajetória suave longe de r = 0",
+			limitingCase: "rdot = zdot = 0 reduz para velocidade circular r*theta_dot",
 		})
 }
 
@@ -313,14 +313,14 @@ func kinPolVelCartesian(cid string, kp int) generator.Problem {
 	rad := float64(deg) * math.Pi / 180.0
 	vx := float64(rdot)*math.Cos(rad) - float64(r*w)*math.Sin(rad)
 	ansStr := fmtRound2(vx)
-	q := fmt.Sprintf("A particle in polar coordinates is at $r = %d\\text{ m}$ and $\\theta = %d^\\circ$ with $\\dot{r} = %d\\text{ m/s}$ and $\\dot{\\theta} = %d\\text{ rad/s}$. Find its Cartesian x-velocity component $v_x$ in m/s. Round to 2 decimal places.", r, deg, rdot, w)
-	ex := fmt.Sprintf("Using $v_x = \\dot{r}\\cos\\theta - r\\dot{\\theta}\\sin\\theta = %d\\cos(%d^\\circ) - (%d)(%d)\\sin(%d^\\circ) = %s\\text{ m/s}$.", rdot, deg, r, w, deg, ansStr)
+	q := fmt.Sprintf("Uma partícula em coordenadas polares está em $r = %d\\text{ m}$ e $\\theta = %d^\\circ$ com $\\dot{r} = %d\\text{ m/s}$ e $\\dot{\\theta} = %d\\text{ rad/s}$. Encontre sua componente cartesiana da velocidade $v_x$ em m/s. Arredonde para 2 casas decimais.", r, deg, rdot, w)
+	ex := fmt.Sprintf("Usando $v_x = \\dot{r}\\cos\\theta - r\\dot{\\theta}\\sin\\theta = %d\\cos(%d^\\circ) - (%d)(%d)\\sin(%d^\\circ) = %s\\text{ m/s}$.", rdot, deg, r, w, deg, ansStr)
 	return mkProblem(cid, kp, "kin_pol_vx", q, ansStr, ex,
 		map[string]string{"r": strconv.Itoa(r), "deg": strconv.Itoa(deg), "rdot": strconv.Itoa(rdot), "w": strconv.Itoa(w)},
 		physicsMeta{
-			unit: "m/s", dimension: "L*T^-1", signConvention: "+x along theta = 0 ray",
-			coordinates: "polar (r, theta) to Cartesian (x, y)", modelValidity: "planar motion, r > 0",
-			limitingCase: "theta = 0 gives v_x = rdot; theta = 90 deg gives v_x = -r*theta_dot",
+			unit: "m/s", dimension: "L*T^-1", signConvention: "+x ao longo do raio theta = 0",
+			coordinates: "polar (r, theta) para cartesianas (x, y)", modelValidity: "movimento plano, r > 0",
+			limitingCase: "theta = 0 dá v_x = rdot; theta = 90 graus dá v_x = -r*theta_dot",
 		})
 }
 
@@ -332,14 +332,14 @@ func kinPolAccRadial(cid string, kp int) generator.Problem {
 	w := rInt(1, 25)
 	rdot := rInt(1, 25) // stated as part of the instantaneous state (does not enter a_r — tests physics concept!)
 	ans := rddot - r*w*w
-	q := fmt.Sprintf("At a given instant in polar coordinates, a bead has $r = %d\\text{ m}$, $\\dot{r} = %d\\text{ m/s}$, $\\ddot{r} = %d\\text{ m/s}^2$ and $\\dot{\\theta} = %d\\text{ rad/s}$. What is its radial acceleration component $a_r$ in $\\text{m/s}^2$? (enter a number)", r, rdot, rddot, w)
-	ex := fmt.Sprintf("Radial acceleration is $a_r = \\ddot{r} - r\\dot{\\theta}^2 = %d - (%d)(%d)^2 = %d\\text{ m/s}^2$ (independent of $\\dot{r}$).", rddot, r, w, ans)
+	q := fmt.Sprintf("Em um dado instante em coordenadas polares, uma conta tem $r = %d\\text{ m}$, $\\dot{r} = %d\\text{ m/s}$, $\\ddot{r} = %d\\text{ m/s}^2$ e $\\dot{\\theta} = %d\\text{ rad/s}$. Qual é sua componente radial da aceleração $a_r$ em $\\text{m/s}^2$? (insira um número)", r, rdot, rddot, w)
+	ex := fmt.Sprintf("A aceleração radial é $a_r = \\ddot{r} - r\\dot{\\theta}^2 = %d - (%d)(%d)^2 = %d\\text{ m/s}^2$ (independente de $\\dot{r}$).", rddot, r, w, ans)
 	return mkProblem(cid, kp, "kin_pol_ar", q, strconv.Itoa(ans), ex,
 		map[string]string{"r": strconv.Itoa(r), "rdot": strconv.Itoa(rdot), "rddot": strconv.Itoa(rddot), "w": strconv.Itoa(w)},
 		physicsMeta{
-			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+r_hat radially outward",
-			coordinates: "polar (r, theta)", modelValidity: "planar trajectory away from r = 0",
-			limitingCase: "rddot = 0 gives purely inward centripetal acceleration -r*theta_dot^2",
+			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+r_hat radialmente para fora",
+			coordinates: "polar (r, theta)", modelValidity: "trajetória plana longe de r = 0",
+			limitingCase: "rddot = 0 dá aceleração puramente centrípeta para dentro -r*theta_dot^2",
 		})
 }
 
@@ -353,14 +353,14 @@ func kinPolAccTransverse(cid string, kp int) generator.Problem {
 	w := rInt(1, 25)
 	alpha := rInt(-15, 25)
 	ans := r*alpha + 2*rdot*w
-	q := fmt.Sprintf("A robotic arm in polar coordinates has $r = %d\\text{ m}$, $\\dot{r} = %d\\text{ m/s}$, $\\dot{\\theta} = %d\\text{ rad/s}$ and $\\ddot{\\theta} = %d\\text{ rad/s}^2$. What is its transverse acceleration component $a_\\theta$ in $\\text{m/s}^2$? (enter a number)", r, rdot, w, alpha)
-	ex := fmt.Sprintf("Transverse acceleration is $a_\\theta = r\\ddot{\\theta} + 2\\dot{r}\\dot{\\theta} = (%d)(%d) + 2(%d)(%d) = %d\\text{ m/s}^2$.", r, alpha, rdot, w, ans)
+	q := fmt.Sprintf("Um braço robótico em coordenadas polares tem $r = %d\\text{ m}$, $\\dot{r} = %d\\text{ m/s}$, $\\dot{\\theta} = %d\\text{ rad/s}$ e $\\ddot{\\theta} = %d\\text{ rad/s}^2$. Qual é sua componente transversal da aceleração $a_\\theta$ em $\\text{m/s}^2$? (insira um número)", r, rdot, w, alpha)
+	ex := fmt.Sprintf("A aceleração transversal é $a_\\theta = r\\ddot{\\theta} + 2\\dot{r}\\dot{\\theta} = (%d)(%d) + 2(%d)(%d) = %d\\text{ m/s}^2$.", r, alpha, rdot, w, ans)
 	return mkProblem(cid, kp, "kin_pol_atheta", q, strconv.Itoa(ans), ex,
 		map[string]string{"r": strconv.Itoa(r), "rdot": strconv.Itoa(rdot), "w": strconv.Itoa(w), "alpha": strconv.Itoa(alpha)},
 		physicsMeta{
-			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+theta_hat counterclockwise",
-			coordinates: "polar (r, theta)", modelValidity: "planar motion with r > 0",
-			limitingCase: "rdot = 0 reduces to circular tangential acceleration r*alpha",
+			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+theta_hat anti-horário",
+			coordinates: "polar (r, theta)", modelValidity: "movimento plano com r > 0",
+			limitingCase: "rdot = 0 reduz para aceleração tangencial circular r*alpha",
 		})
 }
 
@@ -377,14 +377,14 @@ func kinPolAccMag(cid string, kp int) generator.Problem {
 	az := float64(zddot)
 	ans := math.Sqrt(ar*ar + at*at + az*az)
 	ansStr := fmtRound2(ans)
-	q := fmt.Sprintf("A particle in cylindrical coordinates has $r = %d\\text{ m}$, $\\dot{r} = %d\\text{ m/s}$, $\\ddot{r} = %d\\text{ m/s}^2$, $\\dot{\\theta} = %d\\text{ rad/s}$, $\\ddot{\\theta} = %d\\text{ rad/s}^2$ and $\\ddot{z} = %d\\text{ m/s}^2$. Find its acceleration magnitude in $\\text{m/s}^2$. Round to 2 decimal places.", r, rdot, rddot, w, al, zddot)
-	ex := fmt.Sprintf("Compute $a_r = %d\\text{ m/s}^2$, $a_\\theta = %d\\text{ m/s}^2$ and $a_z = %d\\text{ m/s}^2$. The magnitude is $\\sqrt{a_r^2 + a_\\theta^2 + a_z^2} = %s\\text{ m/s}^2$.", int(ar), int(at), zddot, ansStr)
+	q := fmt.Sprintf("Uma partícula em coordenadas cilíndricas tem $r = %d\\text{ m}$, $\\dot{r} = %d\\text{ m/s}$, $\\ddot{r} = %d\\text{ m/s}^2$, $\\dot{\\theta} = %d\\text{ rad/s}$, $\\ddot{\\theta} = %d\\text{ rad/s}^2$ e $\\ddot{z} = %d\\text{ m/s}^2$. Encontre o módulo de sua aceleração em $\\text{m/s}^2$. Arredonde para 2 casas decimais.", r, rdot, rddot, w, al, zddot)
+	ex := fmt.Sprintf("Calcule $a_r = %d\\text{ m/s}^2$, $a_\\theta = %d\\text{ m/s}^2$ e $a_z = %d\\text{ m/s}^2$. O módulo é $\\sqrt{a_r^2 + a_\\theta^2 + a_z^2} = %s\\text{ m/s}^2$.", int(ar), int(at), zddot, ansStr)
 	return mkProblem(cid, kp, "kin_pol_amag", q, ansStr, ex,
 		map[string]string{"r": strconv.Itoa(r), "rdot": strconv.Itoa(rdot), "rddot": strconv.Itoa(rddot), "w": strconv.Itoa(w), "al": strconv.Itoa(al), "zddot": strconv.Itoa(zddot)},
 		physicsMeta{
-			unit: "m/s^2", dimension: "L*T^-2", signConvention: "nonnegative magnitude",
-			coordinates: "cylindrical (r, theta, z)", modelValidity: "smooth 3D path away from r = 0",
-			limitingCase: "w = al = zddot = 0 reduces to |rddot|",
+			unit: "m/s^2", dimension: "L*T^-2", signConvention: "módulo não negativo",
+			coordinates: "cilíndricas (r, theta, z)", modelValidity: "trajetória 3D suave longe de r = 0",
+			limitingCase: "w = al = zddot = 0 reduz para |rddot|",
 		})
 }
 
@@ -399,14 +399,14 @@ func kinRel1D(cid string, kp int) generator.Problem {
 	}
 	t := rInt(2, 20)
 	ans := x0 + (v-V)*t
-	q := fmt.Sprintf("In inertial frame S, a drone starts at $x_0 = %d\\text{ m}$ at $t = 0$ and moves at constant velocity $v = %d\\text{ m/s}$. Frame S' shares the origin at $t = 0$ and moves at $V = %d\\text{ m/s}$ relative to S. What is the drone's coordinate $x'$ in meters at $t = %d\\text{ s}$? (enter a number)", x0, v, V, t)
-	ex := fmt.Sprintf("In frame S, $x(%d) = %d + (%d)(%d) = %d\\text{ m}$. By Galilean transformation, $x' = x - V t = %d - (%d)(%d) = %d\\text{ m}$.", t, x0, v, t, x0+v*t, x0+v*t, V, t, ans)
+	q := fmt.Sprintf("No referencial inercial S, um drone parte de $x_0 = %d\\text{ m}$ em $t = 0$ e se move com velocidade constante $v = %d\\text{ m/s}$. O referencial S' compartilha a origem em $t = 0$ e se move com $V = %d\\text{ m/s}$ em relação a S. Qual é a coordenada $x'$ do drone em metros em $t = %d\\text{ s}$? (insira um número)", x0, v, V, t)
+	ex := fmt.Sprintf("No referencial S, $x(%d) = %d + (%d)(%d) = %d\\text{ m}$. Pela transformação de Galileu, $x' = x - V t = %d - (%d)(%d) = %d\\text{ m}$.", t, x0, v, t, x0+v*t, x0+v*t, V, t, ans)
 	return mkProblem(cid, kp, "kin_rel_galilean_x", q, strconv.Itoa(ans), ex,
 		map[string]string{"x0": strconv.Itoa(x0), "v": strconv.Itoa(v), "V": strconv.Itoa(V), "t": strconv.Itoa(t)},
 		physicsMeta{
-			unit: "m", dimension: "L", signConvention: "+x rightward",
-			coordinates: "1D inertial frames S and S'", modelValidity: "Galilean relativity (|v|, |V| << c)",
-			limitingCase: "V = 0 recovers x' = x; v = V keeps x' = x0 constant",
+			unit: "m", dimension: "L", signConvention: "+x para a direita",
+			coordinates: "referenciais inerciais 1D S e S'", modelValidity: "relatividade de Galileu (|v|, |V| << c)",
+			limitingCase: "V = 0 recupera x' = x; v = V mantém x' = x0 constante",
 		})
 }
 
@@ -418,14 +418,14 @@ func kinRelRiver(cid string, kp int) generator.Problem {
 	vNorth := math.Sqrt(float64(vb*vb - u*u))
 	tCross := float64(W) / vNorth
 	ansStr := fmtRound2(tCross)
-	q := fmt.Sprintf("A ferry with still-water speed $v_b = %d\\text{ m/s}$ crosses a river of width $W = %d\\text{ m}$ flowing east at $u = %d\\text{ m/s}$ along a path straight north to the opposite bank. How many seconds does the crossing take? Round to 2 decimal places.", vb, W, u)
-	ex := fmt.Sprintf("To cancel the eastward current, the northward speed is $\\sqrt{%d^2 - %d^2} = %.4f\\text{ m/s}$. Crossing time is $t = %d / %.4f = %s\\text{ s}$.", vb, u, vNorth, W, vNorth, ansStr)
+	q := fmt.Sprintf("Uma balsa com velocidade própria na água parada $v_b = %d\\text{ m/s}$ atravessa um rio de largura $W = %d\\text{ m}$ que flui para leste com $u = %d\\text{ m/s}$ ao longo de um trajeto reto para o norte até a margem oposta. Quantos segundos dura a travessia? Arredonde para 2 casas decimais.", vb, W, u)
+	ex := fmt.Sprintf("Para cancelar a correnteza para leste, a velocidade para o norte é $\\sqrt{%d^2 - %d^2} = %.4f\\text{ m/s}$. O tempo de travessia é $t = %d / %.4f = %s\\text{ s}$.", vb, u, vNorth, W, vNorth, ansStr)
 	return mkProblem(cid, kp, "kin_rel_river", q, ansStr, ex,
 		map[string]string{"vb": strconv.Itoa(vb), "W": strconv.Itoa(W), "u": strconv.Itoa(u)},
 		physicsMeta{
-			unit: "s", dimension: "T", signConvention: "+x east, +y north",
-			coordinates: "2D Cartesian (x, y)", modelValidity: "steady uniform current u < vb, Galilean speeds",
-			limitingCase: "u -> 0 gives t = W/vb; u -> vb causes t -> infinity",
+			unit: "s", dimension: "T", signConvention: "+x leste, +y norte",
+			coordinates: "Cartesiano 2D (x, y)", modelValidity: "correnteza uniforme constante u < vb, velocidades galileanas",
+			limitingCase: "u -> 0 dá t = W/vb; u -> vb faz t -> infinito",
 		})
 }
 
@@ -438,14 +438,14 @@ func kinRelFrameAcc(cid string, kp int) generator.Problem {
 	}
 	vFrame := rInt(5, 30) // constant velocity part drops out when differentiating!
 	ans := aLab - aFrame
-	q := fmt.Sprintf("In an inertial lab frame, a puck accelerates at $a = %d\\text{ m/s}^2$ along $+x$. A train carriage moves along $+x$ with instantaneous velocity $V = %d\\text{ m/s}$ and constant acceleration $A = %d\\text{ m/s}^2$. What is the puck's acceleration $a'$ in $\\text{m/s}^2$ measured by an observer inside the train? (enter a number)", aLab, vFrame, aFrame)
-	ex := fmt.Sprintf("Differentiating $v' = v - V(t)$ gives $a' = a - A = %d - (%d) = %d\\text{ m/s}^2$ (independent of $V$).", aLab, aFrame, ans)
+	q := fmt.Sprintf("Em um referencial inercial de laboratório, um disco acelera a $a = %d\\text{ m/s}^2$ ao longo de $+x$. Um vagão de trem se move ao longo de $+x$ com velocidade instantânea $V = %d\\text{ m/s}$ e aceleração constante $A = %d\\text{ m/s}^2$. Qual é a aceleração $a'$ do disco em $\\text{m/s}^2$ medida por um observador dentro do trem? (insira um número)", aLab, vFrame, aFrame)
+	ex := fmt.Sprintf("Derivando $v' = v - V(t)$ obtém-se $a' = a - A = %d - (%d) = %d\\text{ m/s}^2$ (independente de $V$).", aLab, aFrame, ans)
 	return mkProblem(cid, kp, "kin_rel_acc", q, strconv.Itoa(ans), ex,
 		map[string]string{"a": strconv.Itoa(aLab), "V": strconv.Itoa(vFrame), "A": strconv.Itoa(aFrame)},
 		physicsMeta{
-			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+x rightward",
-			coordinates: "1D lab and accelerating train frames", modelValidity: "non-rotating translating frame, v << c",
-			limitingCase: "A = 0 recovers Galilean acceleration invariance a' = a",
+			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+x para a direita",
+			coordinates: "referenciais 1D de laboratório e de trem acelerado", modelValidity: "referencial transladante não rotativo, v << c",
+			limitingCase: "A = 0 recupera a invariância galileana da aceleração a' = a",
 		})
 }
 
@@ -462,14 +462,14 @@ func kinIntrTangential(cid string, kp int) generator.Problem {
 	v := math.Hypot(float64(vx), float64(vy))
 	aT := float64(ax*vx+ay*vy) / v
 	ansStr := fmtRound2(aT)
-	q := fmt.Sprintf("A drone moves in the xy-plane with velocity $\\mathbf{v} = (%d, %d)\\text{ m/s}$ and acceleration $\\mathbf{a} = (%d, %d)\\text{ m/s}^2$. Find its tangential acceleration component $a_T$ in $\\text{m/s}^2$. Round to 2 decimal places.", vx, vy, ax, ay)
-	ex := fmt.Sprintf("Speed is $v = \\sqrt{%d^2 + %d^2} = %.4f\\text{ m/s}$ and $\\mathbf{a}\\cdot\\mathbf{v} = %d$. Thus $a_T = %d / %.4f = %s\\text{ m/s}^2$.", vx, vy, v, ax*vx+ay*vy, ax*vx+ay*vy, v, ansStr)
+	q := fmt.Sprintf("Um drone se move no plano xy com velocidade $\\mathbf{v} = (%d, %d)\\text{ m/s}$ e aceleração $\\mathbf{a} = (%d, %d)\\text{ m/s}^2$. Encontre a componente tangencial da aceleração $a_T$ em $\\text{m/s}^2$. Arredonde para 2 casas decimais.", vx, vy, ax, ay)
+	ex := fmt.Sprintf("A velocidade é $v = \\sqrt{%d^2 + %d^2} = %.4f\\text{ m/s}$ e $\\mathbf{a}\\cdot\\mathbf{v} = %d$. Assim $a_T = %d / %.4f = %s\\text{ m/s}^2$.", vx, vy, v, ax*vx+ay*vy, ax*vx+ay*vy, v, ansStr)
 	return mkProblem(cid, kp, "kin_intr_at", q, ansStr, ex,
 		map[string]string{"vx": strconv.Itoa(vx), "vy": strconv.Itoa(vy), "ax": strconv.Itoa(ax), "ay": strconv.Itoa(ay)},
 		physicsMeta{
-			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+T_hat along velocity",
-			coordinates: "intrinsic Frenet (T, N)", modelValidity: "smooth path with nonzero speed v > 0",
-			limitingCase: "a perpendicular to v gives a_T = 0 (constant instantaneous speed)",
+			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+T_hat ao longo da velocidade",
+			coordinates: "Frenet intrínseco (T, N)", modelValidity: "trajetória suave com velocidade não nula v > 0",
+			limitingCase: "a perpendicular a v dá a_T = 0 (velocidade instantânea constante)",
 		})
 }
 
@@ -497,14 +497,14 @@ func kinIntrNormalRadius(cid string, kp int) generator.Problem {
 	_ = aT
 	_ = aN
 	ansStr := fmtRound2(rho)
-	q := fmt.Sprintf("At a given instant, a particle in the xy-plane has velocity $\\mathbf{v} = (%d, %d)\\text{ m/s}$ and acceleration $\\mathbf{a} = (%d, %d)\\text{ m/s}^2$. Find the instantaneous radius of curvature $\\rho$ of its path in meters. Round to 2 decimal places.", vx, vy, ax, ay)
-	ex := fmt.Sprintf("Here $v^2 = %d\\text{ m}^2/\\text{s}^2$ and $|\\mathbf{v}\\times\\mathbf{a}| = |(%d)(%d) - (%d)(%d)| = %d$. Thus $a_N = |\\mathbf{v}\\times\\mathbf{a}|/v$ and $\\rho = v^3/|\\mathbf{v}\\times\\mathbf{a}| = %s\\text{ m}$.", vx*vx+vy*vy, vx, ay, vy, ax, int(math.Abs(float64(cross))), ansStr)
+	q := fmt.Sprintf("Em um dado instante, uma partícula no plano xy tem velocidade $\\mathbf{v} = (%d, %d)\\text{ m/s}$ e aceleração $\\mathbf{a} = (%d, %d)\\text{ m/s}^2$. Encontre o raio de curvatura instantâneo $\\rho$ de sua trajetória em metros. Arredonde para 2 casas decimais.", vx, vy, ax, ay)
+	ex := fmt.Sprintf("Aqui $v^2 = %d\\text{ m}^2/\\text{s}^2$ e $|\\mathbf{v}\\times\\mathbf{a}| = |(%d)(%d) - (%d)(%d)| = %d$. Assim $a_N = |\\mathbf{v}\\times\\mathbf{a}|/v$ e $\\rho = v^3/|\\mathbf{v}\\times\\mathbf{a}| = %s\\text{ m}$.", vx*vx+vy*vy, vx, ay, vy, ax, int(math.Abs(float64(cross))), ansStr)
 	return mkProblem(cid, kp, "kin_intr_rho", q, ansStr, ex,
 		map[string]string{"vx": strconv.Itoa(vx), "vy": strconv.Itoa(vy), "ax": strconv.Itoa(ax), "ay": strconv.Itoa(ay)},
 		physicsMeta{
-			unit: "m", dimension: "L", signConvention: "positive radius of curvature",
-			coordinates: "intrinsic Frenet (T, N)", modelValidity: "smooth curved path with nonzero curvature",
-			limitingCase: "collinear v and a gives curvature 0 and rho -> infinity",
+			unit: "m", dimension: "L", signConvention: "raio de curvatura positivo",
+			coordinates: "Frenet intrínseco (T, N)", modelValidity: "trajetória curva suave com curvatura não nula",
+			limitingCase: "v e a colineares dão curvatura 0 e rho -> infinito",
 		})
 }
 
@@ -516,14 +516,14 @@ func kinIntrPlanarCurv(cid string, kp int) generator.Problem {
 	cVal := float64(ci) / 100.0
 	aN := 2.0 * cVal * float64(v*v)
 	ansStr := fmtRound2(aN)
-	q := fmt.Sprintf("A roller-coaster car crests the hilltop of a parabolic track $y(x) = 20 - %.2f x^2$ (in meters) at $x = 0$ with speed $v = %d\\text{ m/s}$. What is the magnitude of its normal acceleration $a_N$ in $\\text{m/s}^2$ at the crest? Round to 2 decimal places.", cVal, v)
-	ex := fmt.Sprintf("At $x = 0$, $y'(0) = 0$ and $|y''(0)| = 2(%.2f) = %.2f\\text{ m}^{-1}$, so $\\kappa = %.2f\\text{ m}^{-1}$ and $a_N = \\kappa v^2 = %.2f(%d)^2 = %s\\text{ m/s}^2$.", cVal, 2*cVal, 2*cVal, 2*cVal, v, ansStr)
+	q := fmt.Sprintf("Um carrinho de montanha-russa passa pelo topo de uma trajetória parabólica $y(x) = 20 - %.2f x^2$ (em metros) em $x = 0$ com velocidade $v = %d\\text{ m/s}$. Qual é o módulo de sua aceleração normal $a_N$ em $\\text{m/s}^2$ no topo? Arredonde para 2 casas decimais.", cVal, v)
+	ex := fmt.Sprintf("Em $x = 0$, $y'(0) = 0$ e $|y''(0)| = 2(%.2f) = %.2f\\text{ m}^{-1}$, então $\\kappa = %.2f\\text{ m}^{-1}$ e $a_N = \\kappa v^2 = %.2f(%d)^2 = %s\\text{ m/s}^2$.", cVal, 2*cVal, 2*cVal, 2*cVal, v, ansStr)
 	return mkProblem(cid, kp, "kin_intr_hill_an", q, ansStr, ex,
 		map[string]string{"c": fmt.Sprintf("%.2f", cVal), "v": strconv.Itoa(v)},
 		physicsMeta{
-			unit: "m/s^2", dimension: "L*T^-2", signConvention: "downward toward center of curvature",
-			coordinates: "planar track y(x) and Frenet (T, N)", modelValidity: "smooth curve at stationary point y' = 0",
-			limitingCase: "c -> 0 flattens the track and gives a_N -> 0",
+			unit: "m/s^2", dimension: "L*T^-2", signConvention: "para baixo, em direção ao centro de curvatura",
+			coordinates: "trajetória plana y(x) e Frenet (T, N)", modelValidity: "curva suave em ponto estacionário y' = 0",
+			limitingCase: "c -> 0 achata a trajetória e dá a_N -> 0",
 		})
 }
 
@@ -551,14 +551,14 @@ func kinDimExponents(cid string, kp int) generator.Problem {
 	qExp = b - p
 	rExp = a - p
 	_ = rExp
-	q := fmt.Sprintf("A mechanical quantity $Q$ has base dimensions $M^{%d} L^{%d} T^{%d}$ and scales as $Q = C F^p \\ell^q m^r$, where $F$ is force ($M L T^{-2}$), $\\ell$ is length ($L$), $m$ is mass ($M$) and $C$ is dimensionless. What is the exponent $q$ of length $\\ell$? (enter a number)", a, b, c)
-	ex := fmt.Sprintf("Matching time gives $-2p = %d \\implies p = %d$. Matching length gives $p + q = %d \\implies q = %d - %d = %d$.", c, p, b, b, p, qExp)
+	q := fmt.Sprintf("Uma grandeza mecânica $Q$ tem dimensões base $M^{%d} L^{%d} T^{%d}$ e escala como $Q = C F^p \\ell^q m^r$, onde $F$ é força ($M L T^{-2}$), $\\ell$ é comprimento ($L$), $m$ é massa ($M$) e $C$ é adimensional. Qual é o expoente $q$ do comprimento $\\ell$? (insira um número)", a, b, c)
+	ex := fmt.Sprintf("Igualando o tempo obtém-se $-2p = %d \\implies p = %d$. Igualando o comprimento obtém-se $p + q = %d \\implies q = %d - %d = %d$.", c, p, b, b, p, qExp)
 	return mkProblem(cid, kp, "kin_dim_exp_q", q, strconv.Itoa(qExp), ex,
 		map[string]string{"dim_m": strconv.Itoa(a), "dim_l": strconv.Itoa(b), "dim_t": strconv.Itoa(c)},
 		physicsMeta{
-			unit: "dimensionless", dimension: "1", signConvention: "signed power-law exponent",
-			coordinates: "base dimension space (M, L, T)", modelValidity: "dimensional homogeneity of monomial scaling",
-			limitingCase: "if [Q] = [F] (a=1, b=1, c=-2) then p=1, q=0, r=0",
+			unit: "dimensionless", dimension: "1", signConvention: "expoente de lei de potência com sinal",
+			coordinates: "espaço de dimensões base (M, L, T)", modelValidity: "homogeneidade dimensional de escala monomial",
+			limitingCase: "se [Q] = [F] (a=1, b=1, c=-2) então p=1, q=0, r=0",
 		})
 }
 
@@ -570,14 +570,14 @@ func kinDimScaling(cid string, kp int) generator.Problem {
 	sA := rInt(1, 6)
 	sV := rInt(2, 8)
 	f2 := f1 * sRho * sA * sV * sV
-	q := fmt.Sprintf("By dimensional analysis, high-speed aerodynamic drag scales as $F_d = C \\rho A v^2$, where $\\rho$ is fluid density, $A$ is area and $v$ is speed. If a test model experiences $F_1 = %d\\text{ N}$ of drag, what drag force in newtons acts when $\\rho$ is multiplied by %d, $A$ is multiplied by %d and $v$ is multiplied by %d? (enter a number)", f1, sRho, sA, sV)
-	ex := fmt.Sprintf("Scaling gives $F_2 = F_1 \\cdot (%d)(%d)(%d)^2 = %d \\cdot %d = %d\\text{ N}$.", sRho, sA, sV, f1, sRho*sA*sV*sV, f2)
+	q := fmt.Sprintf("Pela análise dimensional, o arrasto aerodinâmico em alta velocidade escala como $F_d = C \\rho A v^2$, onde $\\rho$ é a densidade do fluido, $A$ é a área e $v$ é a velocidade. Se um modelo de teste sofre $F_1 = %d\\text{ N}$ de arrasto, qual força de arrasto em newtons atua quando $\\rho$ é multiplicado por %d, $A$ é multiplicado por %d e $v$ é multiplicado por %d? (insira um número)", f1, sRho, sA, sV)
+	ex := fmt.Sprintf("A escala dá $F_2 = F_1 \\cdot (%d)(%d)(%d)^2 = %d \\cdot %d = %d\\text{ N}$.", sRho, sA, sV, f1, sRho*sA*sV*sV, f2)
 	return mkProblem(cid, kp, "kin_dim_drag_scale", q, strconv.Itoa(f2), ex,
 		map[string]string{"f1": strconv.Itoa(f1), "s_rho": strconv.Itoa(sRho), "s_a": strconv.Itoa(sA), "s_v": strconv.Itoa(sV)},
 		physicsMeta{
-			unit: "N", dimension: "M*L*T^-2", signConvention: "positive drag force magnitude",
-			coordinates: "dimensionless scaling ratios", modelValidity: "high-Reynolds-number quadratic drag regime",
-			limitingCase: "all scale factors = 1 returns F2 = F1",
+			unit: "N", dimension: "M*L*T^-2", signConvention: "magnitude positiva da força de arrasto",
+			coordinates: "razões de escala adimensionais", modelValidity: "regime de arrasto quadrático com alto número de Reynolds",
+			limitingCase: "todos os fatores de escala = 1 retorna F2 = F1",
 		})
 }
 
@@ -590,14 +590,14 @@ func kinDimPiGroup(cid string, kp int) generator.Problem {
 	eta := rPickInt(1, 2, 4, 5, 8, 10, 20, 25)
 	reVal := float64(rho*v*L) / float64(eta)
 	ansStr := fmtClean(reVal)
-	q := fmt.Sprintf("The dimensionless Reynolds number is $\\text{Re} = \\rho v L / \\eta$. For a fluid of density $\\rho = %d\\text{ kg/m}^3$, flow speed $v = %d\\text{ m/s}$, obstacle length $L = %d\\text{ m}$ and dynamic viscosity $\\eta = %d\\text{ Pa}\\cdot\\text{s}$, what is $\\text{Re}$? (enter a number)", rho, v, L, eta)
-	ex := fmt.Sprintf("Substituting SI values gives $\\text{Re} = (%d)(%d)(%d) / %d = %s$ (dimensionless).", rho, v, L, eta, ansStr)
+	q := fmt.Sprintf("O número de Reynolds adimensional é $\\text{Re} = \\rho v L / \\eta$. Para um fluido de densidade $\\rho = %d\\text{ kg/m}^3$, velocidade de escoamento $v = %d\\text{ m/s}$, comprimento do obstáculo $L = %d\\text{ m}$ e viscosidade dinâmica $\\eta = %d\\text{ Pa}\\cdot\\text{s}$, qual é $\\text{Re}$? (insira um número)", rho, v, L, eta)
+	ex := fmt.Sprintf("Substituindo os valores no SI, obtém-se $\\text{Re} = (%d)(%d)(%d) / %d = %s$ (adimensional).", rho, v, L, eta, ansStr)
 	return mkProblem(cid, kp, "kin_dim_reynolds", q, ansStr, ex,
 		map[string]string{"rho": strconv.Itoa(rho), "v": strconv.Itoa(v), "L": strconv.Itoa(L), "eta": strconv.Itoa(eta)},
 		physicsMeta{
-			unit: "dimensionless", dimension: "1", signConvention: "positive dimensionless ratio",
-			coordinates: "Buckingham Pi dimensionless group", modelValidity: "incompressible Newtonian fluid",
-			limitingCase: "eta -> infinity gives Re -> 0 (creeping Stokes flow)",
+			unit: "dimensionless", dimension: "1", signConvention: "razão adimensional positiva",
+			coordinates: "grupo adimensional de Buckingham Pi", modelValidity: "fluido newtoniano incompressível",
+			limitingCase: "eta -> infinito dá Re -> 0 (escoamento de Stokes rastejante)",
 		})
 }
 
@@ -611,14 +611,14 @@ func kinConstDOF(cid string, kp int) generator.Problem {
 		m = rInt(2, 20)
 	}
 	dof := d*N - m
-	q := fmt.Sprintf("A mechanical assembly consists of $N = %d$ point masses moving in %d-dimensional space subject to $m = %d$ independent holonomic constraints. How many configuration degrees of freedom does the assembly have? (enter a number)", N, d, m)
-	ex := fmt.Sprintf("Each independent holonomic constraint removes one coordinate: $n = d N - m = %d(%d) - %d = %d$.", d, N, m, dof)
+	q := fmt.Sprintf("Um conjunto mecânico consiste em $N = %d$ massas pontuais movendo-se em espaço %d-dimensional sujeitas a $m = %d$ vínculos holonômicos independentes. Quantos graus de liberdade de configuração o conjunto possui? (insira um número)", N, d, m)
+	ex := fmt.Sprintf("Cada vínculo holonômico independente remove uma coordenada: $n = d N - m = %d(%d) - %d = %d$.", d, N, m, dof)
 	return mkProblem(cid, kp, "kin_const_dof", q, strconv.Itoa(dof), ex,
 		map[string]string{"N": strconv.Itoa(N), "d": strconv.Itoa(d), "m": strconv.Itoa(m)},
 		physicsMeta{
-			unit: "dimensionless", dimension: "1", signConvention: "positive integer count",
-			coordinates: "configuration space R^(dN)", modelValidity: "independent holonomic constraints (full-rank Jacobian)",
-			limitingCase: "m = 0 recovers d*N unconstrained coordinates",
+			unit: "dimensionless", dimension: "1", signConvention: "contagem inteira positiva",
+			coordinates: "espaço de configuração R^(dN)", modelValidity: "vínculos holonômicos independentes (jacobiano de posto completo)",
+			limitingCase: "m = 0 recupera d*N coordenadas sem vínculos",
 		})
 }
 
@@ -643,14 +643,14 @@ func kinConstPulleyAcc(cid string, kp int) generator.Problem {
 	}
 	a2 += c3 * rInt(0, 2)
 	a3 := -(c1*a1 + c2*a2) / c3
-	q := fmt.Sprintf("Three blocks hang from an inextensible pulley rigging obeying the length constraint $%d y_1 + %d y_2 + %d y_3 = L_{\\text{eff}}$ (with $y_i$ measured downward). If $a_1 = %d\\text{ m/s}^2$ and $a_2 = %d\\text{ m/s}^2$, what is the acceleration $a_3$ in $\\text{m/s}^2$? (enter a number)", c1, c2, c3, a1, a2)
-	ex := fmt.Sprintf("Differentiating twice gives $%d a_1 + %d a_2 + %d a_3 = 0$, so $a_3 = -(%d(%d) + %d(%d))/%d = %d\\text{ m/s}^2$.", c1, c2, c3, c1, a1, c2, a2, c3, a3)
+	q := fmt.Sprintf("Três blocos penduram-se de um sistema de roldanas inextensível obedecendo à restrição de comprimento $%d y_1 + %d y_2 + %d y_3 = L_{\\text{eff}}$ (com $y_i$ medido para baixo). Se $a_1 = %d\\text{ m/s}^2$ e $a_2 = %d\\text{ m/s}^2$, qual é a aceleração $a_3$ em $\\text{m/s}^2$? (insira um número)", c1, c2, c3, a1, a2)
+	ex := fmt.Sprintf("Derivando duas vezes, obtém-se $%d a_1 + %d a_2 + %d a_3 = 0$, logo $a_3 = -(%d(%d) + %d(%d))/%d = %d\\text{ m/s}^2$.", c1, c2, c3, c1, a1, c2, a2, c3, a3)
 	return mkProblem(cid, kp, "kin_const_pulley_acc", q, strconv.Itoa(a3), ex,
 		map[string]string{"c1": strconv.Itoa(c1), "c2": strconv.Itoa(c2), "c3": strconv.Itoa(c3), "a1": strconv.Itoa(a1), "a2": strconv.Itoa(a2)},
 		physicsMeta{
-			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+y downward from ceiling",
-			coordinates: "1D vertical block depths (y1, y2, y3)", modelValidity: "taut inextensible massless rope",
-			limitingCase: "a1 = a2 = 0 forces a3 = 0",
+			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+y para baixo a partir do teto",
+			coordinates: "profundidades verticais 1D dos blocos (y1, y2, y3)", modelValidity: "corda ideal inextensível e tracionada",
+			limitingCase: "a1 = a2 = 0 força a3 = 0",
 		})
 }
 
@@ -662,13 +662,13 @@ func kinConstRolling(cid string, kp int) generator.Problem {
 	vx := rInt(1, 20)
 	vy := -float64(x*vx) / float64(y)
 	ansStr := fmtRound2(vy)
-	q := fmt.Sprintf("A rigid ladder slides with its foot on a horizontal floor ($+x$) and its top against a vertical wall ($+y$). At the instant when $x = %d\\text{ m}$ and $y = %d\\text{ m}$, the foot moves away from the wall at $v_x = %d\\text{ m/s}$. Find the vertical velocity $v_y$ of the top end in m/s. Round to 2 decimal places.", x, y, vx)
-	ex := fmt.Sprintf("Differentiating $x^2 + y^2 = L^2$ gives $x v_x + y v_y = 0$, so $v_y = -(%d)(%d)/%d = %s\\text{ m/s}$.", x, vx, y, ansStr)
+	q := fmt.Sprintf("Uma escada rígida desliza com o pé no piso horizontal ($+x$) e o topo apoiado em uma parede vertical ($+y$). No instante em que $x = %d\\text{ m}$ e $y = %d\\text{ m}$, o pé se afasta da parede com $v_x = %d\\text{ m/s}$. Encontre a velocidade vertical $v_y$ do topo em m/s. Arredonde para 2 casas decimais.", x, y, vx)
+	ex := fmt.Sprintf("Derivando $x^2 + y^2 = L^2$, obtém-se $x v_x + y v_y = 0$, logo $v_y = -(%d)(%d)/%d = %s\\text{ m/s}$.", x, vx, y, ansStr)
 	return mkProblem(cid, kp, "kin_const_ladder_vy", q, ansStr, ex,
 		map[string]string{"x": strconv.Itoa(x), "y": strconv.Itoa(y), "vx": strconv.Itoa(vx)},
 		physicsMeta{
-			unit: "m/s", dimension: "L*T^-1", signConvention: "+x away from wall, +y upward",
-			coordinates: "2D Cartesian wall-floor corner (x, y)", modelValidity: "rigid rod maintaining contact with both wall and floor",
-			limitingCase: "vx = 0 gives vy = 0; as y -> 0, |vy| diverges until wall contact breaks",
+			unit: "m/s", dimension: "L*T^-1", signConvention: "+x afastando-se da parede, +y para cima",
+			coordinates: "canto parede-piso cartesiano 2D (x, y)", modelValidity: "haste rígida mantendo contato com a parede e o piso",
+			limitingCase: "vx = 0 dá vy = 0; quando y -> 0, |vy| diverge até o contato com a parede se romper",
 		})
 }

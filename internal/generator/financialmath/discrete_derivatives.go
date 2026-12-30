@@ -23,11 +23,11 @@ func genForwardsFuturesKP1(cid string, kp int) generator.Problem {
 	t := limit(1, 4)
 	f := float64(s) * math.Exp(float64(rPct-qPct)/100.0*float64(t))
 	ans := fmt2(f)
-	q := fmt.Sprintf("A stock trades at %d dollars and pays a continuous dividend yield of %d percent. The continuously compounded risk-free rate is %d percent. What is the forward price for delivery in %d years in dollars, rounded to 2 decimal places?", s, qPct, rPct, t)
-	ex := fmt.Sprintf("Cost-of-carry pricing with a continuous dividend yield gives $F = S e^{(r-q)T} = %d e^{(%d-%d)/100\\times %d} = %s$ dollars.", s, rPct, qPct, t, ans)
+	q := fmt.Sprintf("Uma ação é negociada a %d dólares e paga um rendimento de dividendos contínuo de %d por cento. A taxa livre de risco com capitalização contínua é %d por cento. Qual é o preço a termo para entrega em %d anos em dólares, arredondado para 2 casas decimais?", s, qPct, rPct, t)
+	ex := fmt.Sprintf("O preço pelo custo de carregamento com rendimento de dividendos contínuo dá $F = S e^{(r-q)T} = %d e^{(%d-%d)/100\\times %d} = %s$ dólares.", s, rPct, qPct, t, ans)
 	return mkProblem(cid, "ff_forward_price", kp, q, ans, ex, map[string]string{
 		"S": itoa(s), "rPct": itoa(rPct), "qPct": itoa(qPct), "T": itoa(t),
-	}, finMeta{"USD", "Continuous cost-of-carry forward pricing with dividend yield", "Frictionless market with continuous dividend yield and no storage cost", "Equal rate and dividend yield gives forward price equal to spot"})
+	}, finMeta{"USD", "Preço a termo pelo custo de carregamento contínuo com rendimento de dividendos", "Mercado sem fricções com rendimento de dividendos contínuo e sem custo de armazenamento", "Taxa e rendimento de dividendos iguais dão preço a termo igual ao preço à vista"})
 }
 
 func genForwardsFuturesKP2(cid string, kp int) generator.Problem {
@@ -37,11 +37,11 @@ func genForwardsFuturesKP2(cid string, kp int) generator.Problem {
 	t := limit(1, 4)
 	f := (float64(s) + float64(c)) * math.Pow(1.0+float64(rPct)/100.0, float64(t))
 	ans := fmt2(f)
-	q := fmt.Sprintf("A commodity spot price is %d dollars and the present value of storage costs is %d dollars. The annual risk-free rate is %d percent with annual compounding. What is the %d-year forward price in dollars, rounded to 2 decimal places?", s, c, rPct, t)
-	ex := fmt.Sprintf("The forward price is $(S+PV(C))(1+r)^T = (%d+%d)(1+%d/100)^{%d} = %s$ dollars.", s, c, rPct, t, ans)
+	q := fmt.Sprintf("O preço à vista de uma commodity é %d dólares e o valor presente dos custos de armazenamento é %d dólares. A taxa livre de risco anual é %d por cento com capitalização anual. Qual é o preço a termo de %d anos em dólares, arredondado para 2 casas decimais?", s, c, rPct, t)
+	ex := fmt.Sprintf("O preço a termo é $(S+PV(C))(1+r)^T = (%d+%d)(1+%d/100)^{%d} = %s$ dólares.", s, c, rPct, t, ans)
 	return mkProblem(cid, "ff_cost_of_carry_discrete", kp, q, ans, ex, map[string]string{
 		"S": itoa(s), "C": itoa(c), "rPct": itoa(rPct), "T": itoa(t),
-	}, finMeta{"USD", "Discrete annual cost-of-carry forward pricing", "Known storage cost and annual compounding over T years", "Zero storage cost and zero rate give forward price equal to spot"})
+	}, finMeta{"USD", "Preço a termo pelo custo de carregamento com capitalização anual discreta", "Custo de armazenamento conhecido e capitalização anual ao longo de T anos", "Custo de armazenamento zero e taxa zero dão preço a termo igual ao preço à vista"})
 }
 
 func genForwardsFuturesKP3(cid string, kp int) generator.Problem {
@@ -55,11 +55,11 @@ func genForwardsFuturesKP3(cid string, kp int) generator.Problem {
 	}
 	mispricing := float64(fObs) - fair
 	ans := fmt2(mispricing)
-	q := fmt.Sprintf("A non-dividend-paying stock trades at %d dollars and the annual risk-free rate is %d percent. A futures contract maturing in %d years trades at %d dollars. What is the signed mispricing, observed futures price minus no-arbitrage fair value, in dollars rounded to 2 decimal places?", s, rPct, t, fObs)
-	ex := fmt.Sprintf("The fair futures price is $S(1+r)^T = %d(1+%d/100)^{%d} = %s$ dollars. Observed minus fair is $%d-%s = %s$ dollars.", s, rPct, t, fmt2(fair), fObs, fmt2(fair), ans)
+	q := fmt.Sprintf("Uma ação que não paga dividendos é negociada a %d dólares e a taxa livre de risco anual é %d por cento. Um contrato futuro com vencimento em %d anos é negociado a %d dólares. Qual é o erro de precificação com sinal, preço futuro observado menos valor justo de não arbitragem, em dólares arredondado para 2 casas decimais?", s, rPct, t, fObs)
+	ex := fmt.Sprintf("O preço futuro justo é $S(1+r)^T = %d(1+%d/100)^{%d} = %s$ dólares. Observado menos justo é $%d-%s = %s$ dólares.", s, rPct, t, fmt2(fair), fObs, fmt2(fair), ans)
 	return mkProblem(cid, "ff_mispricing", kp, q, ans, ex, map[string]string{
 		"S": itoa(s), "rPct": itoa(rPct), "T": itoa(t), "F": itoa(fObs),
-	}, finMeta{"USD", "Signed futures mispricing relative to cash-and-carry fair value", "No dividends, no transaction costs and annual discrete compounding", "Zero mispricing means no cash-and-carry arbitrage profit"})
+	}, finMeta{"USD", "Erro de precificação de futuros com sinal em relação ao valor justo de cash-and-carry", "Sem dividendos, sem custos de transação e com capitalização discreta anual", "Erro de precificação zero significa nenhum lucro de arbitragem de cash-and-carry"})
 }
 
 // 22. finmath.disc.options_payoffs
@@ -69,11 +69,11 @@ func genOptionsPayoffsKP1(cid string, kp int) generator.Problem {
 	k := limit(60, 140)
 	payoff := maxf(float64(s-k), 0)
 	ans := fmt2(payoff)
-	q := fmt.Sprintf("At expiry a stock trades at %d dollars and a European call option has strike %d dollars. What is the call payoff per share in dollars, rounded to 2 decimal places?", s, k)
-	ex := fmt.Sprintf("The call payoff is $\\max(S_T-K,0) = \\max(%d-%d,0) = %s$ dollars.", s, k, ans)
+	q := fmt.Sprintf("No vencimento, uma ação é negociada a %d dólares e uma opção de compra europeia tem strike %d dólares. Qual é o payoff da call por ação em dólares, arredondado para 2 casas decimais?", s, k)
+	ex := fmt.Sprintf("O payoff da call é $\\max(S_T-K,0) = \\max(%d-%d,0) = %s$ dólares.", s, k, ans)
 	return mkProblem(cid, "opt_call_payoff", kp, q, ans, ex, map[string]string{
 		"S": itoa(s), "K": itoa(k),
-	}, finMeta{"USD per share", "European call payoff at expiry", "Expiry payoff before premium and transaction costs", "Out-of-the-money calls pay zero; in-the-money calls pay intrinsic value"})
+	}, finMeta{"USD por ação", "Payoff de call europeia no vencimento", "Payoff no vencimento antes do prêmio e dos custos de transação", "Calls fora do dinheiro pagam zero; calls dentro do dinheiro pagam o valor intrínseco"})
 }
 
 func genOptionsPayoffsKP2(cid string, kp int) generator.Problem {
@@ -81,11 +81,11 @@ func genOptionsPayoffsKP2(cid string, kp int) generator.Problem {
 	k := limit(60, 140)
 	payoff := maxf(float64(k-s), 0)
 	ans := fmt2(payoff)
-	q := fmt.Sprintf("At expiry a stock trades at %d dollars and a European put option has strike %d dollars. What is the put payoff per share in dollars, rounded to 2 decimal places?", s, k)
-	ex := fmt.Sprintf("The put payoff is $\\max(K-S_T,0) = \\max(%d-%d,0) = %s$ dollars.", k, s, ans)
+	q := fmt.Sprintf("No vencimento, uma ação é negociada a %d dólares e uma opção de venda europeia tem strike %d dólares. Qual é o payoff da put por ação em dólares, arredondado para 2 casas decimais?", s, k)
+	ex := fmt.Sprintf("O payoff da put é $\\max(K-S_T,0) = \\max(%d-%d,0) = %s$ dólares.", k, s, ans)
 	return mkProblem(cid, "opt_put_payoff", kp, q, ans, ex, map[string]string{
 		"S": itoa(s), "K": itoa(k),
-	}, finMeta{"USD per share", "European put payoff at expiry", "Expiry payoff before premium and transaction costs", "Out-of-the-money puts pay zero; in-the-money puts pay strike minus stock"})
+	}, finMeta{"USD por ação", "Payoff de put europeia no vencimento", "Payoff no vencimento antes do prêmio e dos custos de transação", "Puts fora do dinheiro pagam zero; puts dentro do dinheiro pagam o strike menos a ação"})
 }
 
 func genOptionsPayoffsKP3(cid string, kp int) generator.Problem {
@@ -93,11 +93,11 @@ func genOptionsPayoffsKP3(cid string, kp int) generator.Problem {
 	k := limit(60, 140)
 	payoff := math.Abs(float64(s - k))
 	ans := fmt2(payoff)
-	q := fmt.Sprintf("An investor holds a long straddle consisting of one call and one put with the same strike %d dollars. At expiry the stock trades at %d dollars. What is the total payoff per share in dollars, rounded to 2 decimal places?", k, s)
-	ex := fmt.Sprintf("A long straddle pays $\\max(S_T-K,0)+\\max(K-S_T,0)=|S_T-K|=|%d-%d|=%s$ dollars.", s, k, ans)
+	q := fmt.Sprintf("Um investidor mantém uma straddle comprada composta por uma call e uma put com o mesmo preço de exercício de %d dólares. No vencimento, a ação é negociada a %d dólares. Qual é o payoff total por ação em dólares, arredondado para 2 casas decimais?", k, s)
+	ex := fmt.Sprintf("Uma straddle comprada paga $\\max(S_T-K,0)+\\max(K-S_T,0)=|S_T-K|=|%d-%d|=%s$ dólares.", s, k, ans)
 	return mkProblem(cid, "opt_straddle_payoff", kp, q, ans, ex, map[string]string{
 		"S": itoa(s), "K": itoa(k),
-	}, finMeta{"USD per share", "Long straddle payoff at expiry", "One long call and one long put with identical strike and expiry", "At the strike the straddle pays zero; moving away in either direction raises the payoff"})
+	}, finMeta{"USD por ação", "Payoff da straddle comprada no vencimento", "Uma call comprada e uma put comprada com mesmo preço de exercício e vencimento", "No preço de exercício a straddle paga zero; afastar-se em qualquer direção aumenta o payoff"})
 }
 
 // 23. finmath.disc.put_call_parity
@@ -115,11 +115,11 @@ func genPutCallParityKP1(cid string, kp int) generator.Problem {
 		p = float64(c) + float64(k)*df - float64(s)
 	}
 	ans := fmt2(p)
-	q := fmt.Sprintf("A European call with strike %d dollars trades at %d dollars. The stock price is %d dollars, the annual rate is %d percent and maturity is %d years with annual compounding. What is the no-arbitrage European put price in dollars, rounded to 2 decimal places?", k, c, s, rPct, t)
-	ex := fmt.Sprintf("Put-call parity gives $p = c + K/(1+r)^T - S = %d + %d(1+%d/100)^{-%d} - %d = %s$ dollars.", c, k, rPct, t, s, ans)
+	q := fmt.Sprintf("Uma call europeia com preço de exercício de %d dólares é negociada a %d dólares. O preço da ação é %d dólares, a taxa anual é %d por cento e o vencimento é de %d anos com capitalização anual. Qual é o preço da put europeia sem arbitragem em dólares, arredondado para 2 casas decimais?", k, c, s, rPct, t)
+	ex := fmt.Sprintf("A paridade put-call dá $p = c + K/(1+r)^T - S = %d + %d(1+%d/100)^{-%d} - %d = %s$ dólares.", c, k, rPct, t, s, ans)
 	return mkProblem(cid, "pcp_put_from_call", kp, q, ans, ex, map[string]string{
 		"c": itoa(c), "K": itoa(k), "S": itoa(s), "rPct": itoa(rPct), "T": itoa(t),
-	}, finMeta{"USD", "European put-call parity with annual discrete discounting", "European options on a non-dividend-paying stock with one expiry", "At zero volatility and zero rate parity reduces to intrinsic value equality"})
+	}, finMeta{"USD", "Paridade put-call europeia com desconto discreto anual", "Opções europeias sobre ação que não paga dividendos com um vencimento", "Com volatilidade zero e taxa zero, a paridade se reduz à igualdade dos valores intrínsecos"})
 }
 
 func genPutCallParityKP2(cid string, kp int) generator.Problem {
@@ -135,11 +135,11 @@ func genPutCallParityKP2(cid string, kp int) generator.Problem {
 		c = float64(p) + float64(s) - float64(k)*df
 	}
 	ans := fmt2(c)
-	q := fmt.Sprintf("A European put with strike %d dollars trades at %d dollars. The stock price is %d dollars, the annual rate is %d percent and maturity is %d years with annual compounding. What is the no-arbitrage European call price in dollars, rounded to 2 decimal places?", k, p, s, rPct, t)
-	ex := fmt.Sprintf("Put-call parity gives $c = p + S - K/(1+r)^T = %d + %d - %d(1+%d/100)^{-%d} = %s$ dollars.", p, s, k, rPct, t, ans)
+	q := fmt.Sprintf("Uma put europeia com preço de exercício de %d dólares é negociada a %d dólares. O preço da ação é %d dólares, a taxa anual é %d por cento e o vencimento é de %d anos com capitalização anual. Qual é o preço da call europeia sem arbitragem em dólares, arredondado para 2 casas decimais?", k, p, s, rPct, t)
+	ex := fmt.Sprintf("A paridade put-call dá $c = p + S - K/(1+r)^T = %d + %d - %d(1+%d/100)^{-%d} = %s$ dólares.", p, s, k, rPct, t, ans)
 	return mkProblem(cid, "pcp_call_from_put", kp, q, ans, ex, map[string]string{
 		"p": itoa(p), "K": itoa(k), "S": itoa(s), "rPct": itoa(rPct), "T": itoa(t),
-	}, finMeta{"USD", "European call price implied by put-call parity", "European options on a non-dividend-paying stock with annual discounting", "When the discounted strike exceeds spot the call still satisfies the lower bound"})
+	}, finMeta{"USD", "Preço da call europeia implícito pela paridade put-call", "Opções europeias sobre ação que não paga dividendos com desconto anual", "Quando o preço de exercício descontado excede o preço à vista, a call ainda satisfaz o limite inferior"})
 }
 
 func genPutCallParityKP3(cid string, kp int) generator.Problem {
@@ -150,11 +150,11 @@ func genPutCallParityKP3(cid string, kp int) generator.Problem {
 	df := math.Pow(1.0+float64(rPct)/100.0, -float64(t))
 	bound := maxf(float64(s)-float64(k)*df, 0)
 	ans := fmt2(bound)
-	q := fmt.Sprintf("A non-dividend-paying stock trades at %d dollars and a European call has strike %d dollars with %d years to expiry. The annual rate is %d percent with annual compounding. What is the no-arbitrage lower bound for the call price in dollars, rounded to 2 decimal places?", s, k, t, rPct)
-	ex := fmt.Sprintf("The call lower bound is $\\max(S-K/(1+r)^T,0) = \\max(%d-%d(1+%d/100)^{-%d},0) = %s$ dollars.", s, k, rPct, t, ans)
+	q := fmt.Sprintf("Uma ação que não paga dividendos é negociada a %d dólares e uma call europeia tem preço de exercício de %d dólares com %d anos até o vencimento. A taxa anual é %d por cento com capitalização anual. Qual é o limite inferior sem arbitragem para o preço da call em dólares, arredondado para 2 casas decimais?", s, k, t, rPct)
+	ex := fmt.Sprintf("O limite inferior da call é $\\max(S-K/(1+r)^T,0) = \\max(%d-%d(1+%d/100)^{-%d},0) = %s$ dólares.", s, k, rPct, t, ans)
 	return mkProblem(cid, "pcp_call_lower_bound", kp, q, ans, ex, map[string]string{
 		"S": itoa(s), "K": itoa(k), "rPct": itoa(rPct), "T": itoa(t),
-	}, finMeta{"USD", "No-arbitrage lower bound for a European call", "Non-dividend-paying stock and annual discrete discounting", "Deep out-of-the-money calls have lower bound zero; deep in-the-money calls trade near intrinsic value"})
+	}, finMeta{"USD", "Limite inferior sem arbitragem para uma call europeia", "Ação que não paga dividendos e desconto discreto anual", "Calls muito fora do dinheiro têm limite inferior zero; calls muito dentro do dinheiro são negociadas próximas do valor intrínseco"})
 }
 
 // 24. finmath.disc.one_step_binomial
@@ -173,11 +173,11 @@ func genOneStepBinomialKP1(cid string, kp int) generator.Problem {
 	r := float64(rPct) / 100.0
 	p := (1.0 + r - d) / (u - d) * 100.0
 	ans := fmt2(p)
-	q := fmt.Sprintf("A one-step binomial model has annual rate %d percent, up factor %s and down factor %s. What is the risk-neutral probability of the up state in percent, rounded to 2 decimal places?", rPct, uStr, dStr)
-	ex := fmt.Sprintf("The risk-neutral probability satisfies $p u+(1-p)d=1+r$, so $p = \\frac{1+%d/100-%s}{%s-%s} = %s$ as a decimal, which equals %s percent.", rPct, dStr, uStr, dStr, fmt4((1.0+r-d)/(u-d)), ans)
+	q := fmt.Sprintf("Um modelo binomial de um passo tem taxa anual de %d por cento, fator de alta %s e fator de baixa %s. Qual é a probabilidade neutra ao risco do estado de alta em porcentagem, arredondada para 2 casas decimais?", rPct, uStr, dStr)
+	ex := fmt.Sprintf("A probabilidade neutra ao risco satisfaz $p u+(1-p)d=1+r$, então $p = \\frac{1+%d/100-%s}{%s-%s} = %s$ como decimal, o que equivale a %s por cento.", rPct, dStr, uStr, dStr, fmt4((1.0+r-d)/(u-d)), ans)
 	return mkProblem(cid, "bin_risk_neutral_prob", kp, q, ans, ex, map[string]string{
 		"rPct": itoa(rPct), "u": uStr, "d": dStr,
-	}, finMeta{"percent", "Risk-neutral probability in a one-step binomial model", "No-arbitrage bounds d < 1+r < u with constant rate", "If 1+r equals d the up probability is zero; equal to u it is 100 percent"})
+	}, finMeta{"percent", "Probabilidade neutra ao risco em um modelo binomial de um passo", "Limites sem arbitragem d < 1+r < u com taxa constante", "Se 1+r é igual a d, a probabilidade de alta é zero; se é igual a u, é 100 por cento"})
 }
 
 func genOneStepBinomialKP2(cid string, kp int) generator.Problem {
@@ -191,11 +191,11 @@ func genOneStepBinomialKP2(cid string, kp int) generator.Problem {
 	cd := maxf(float64(s)*d-float64(k), 0)
 	delta := (cu - cd) / (float64(s) * (u - d))
 	ans := fmt4(delta)
-	q := fmt.Sprintf("A stock trades at %d dollars and a one-step call has strike %d dollars. The up factor is %s and the down factor is %s. What is the replicating delta of the call, rounded to 4 decimal places?", s, k, uStr, dStr)
-	ex := fmt.Sprintf("The call pays $%s$ in the up state and $%s$ in the down state. The replicating delta is $\\frac{%s-%s}{%d(%s-%s)} = %s$.", fmt2(cu), fmt2(cd), fmt2(cu), fmt2(cd), s, uStr, dStr, ans)
+	q := fmt.Sprintf("Uma ação é negociada a %d dólares e uma call de um passo tem preço de exercício de %d dólares. O fator de alta é %s e o fator de baixa é %s. Qual é o delta replicante da call, arredondado para 4 casas decimais?", s, k, uStr, dStr)
+	ex := fmt.Sprintf("A call paga $%s$ no estado de alta e $%s$ no estado de baixa. O delta replicante é $\\frac{%s-%s}{%d(%s-%s)} = %s$.", fmt2(cu), fmt2(cd), fmt2(cu), fmt2(cd), s, uStr, dStr, ans)
 	return mkProblem(cid, "bin_delta", kp, q, ans, ex, map[string]string{
 		"S": itoa(s), "K": itoa(k), "u": uStr, "d": dStr,
-	}, finMeta{"shares per option", "One-step replicating delta for a European call", "Two-state binomial stock move with known strike", "Delta lies between zero and one; deep out-of-the-money calls have delta near zero"})
+	}, finMeta{"ações por opção", "Delta replicante de um passo para uma call europeia", "Movimento binomial de dois estados da ação com preço de exercício conhecido", "O delta está entre zero e um; calls muito fora do dinheiro têm delta próximo de zero"})
 }
 
 func genOneStepBinomialKP3(cid string, kp int) generator.Problem {
@@ -208,11 +208,11 @@ func genOneStepBinomialKP3(cid string, kp int) generator.Problem {
 	cd := maxf(float64(s)*d-float64(k), 0)
 	c := (p*cu + (1.0-p)*cd) / (1.0 + r)
 	ans := fmt2(c)
-	q := fmt.Sprintf("A stock trades at %d dollars and a one-step European call has strike %d dollars. The annual rate is %d percent with up factor %s and down factor %s. What is the call price in dollars, rounded to 2 decimal places?", s, k, rPct, uStr, dStr)
-	ex := fmt.Sprintf("The risk-neutral probability is $p=\\frac{1+%d/100-%s}{%s-%s}$. With payoffs $%s$ and $%s$, the price is $\\frac{p(%s)+(1-p)(%s)}{1+%d/100} = %s$ dollars.", rPct, dStr, uStr, dStr, fmt2(cu), fmt2(cd), fmt2(cu), fmt2(cd), rPct, ans)
+	q := fmt.Sprintf("Uma ação é negociada a %d dólares e uma call europeia de um passo tem preço de exercício de %d dólares. A taxa anual é %d por cento com fator de alta %s e fator de baixa %s. Qual é o preço da call em dólares, arredondado para 2 casas decimais?", s, k, rPct, uStr, dStr)
+	ex := fmt.Sprintf("A probabilidade neutra ao risco é $p=\\frac{1+%d/100-%s}{%s-%s}$. Com payoffs $%s$ e $%s$, o preço é $\\frac{p(%s)+(1-p)(%s)}{1+%d/100} = %s$ dólares.", rPct, dStr, uStr, dStr, fmt2(cu), fmt2(cd), fmt2(cu), fmt2(cd), rPct, ans)
 	return mkProblem(cid, "bin_option_price", kp, q, ans, ex, map[string]string{
 		"S": itoa(s), "K": itoa(k), "rPct": itoa(rPct), "u": uStr, "d": dStr,
-	}, finMeta{"USD", "One-step risk-neutral binomial option price", "Complete two-state market with a stock and a risk-free bond", "When the option is deep out-of-the-money its price approaches zero"})
+	}, finMeta{"USD", "Preço de opção binomial neutro ao risco de um passo", "Mercado completo de dois estados com uma ação e um título livre de risco", "Quando a opção está muito fora do dinheiro, seu preço se aproxima de zero"})
 }
 
 // 25. finmath.disc.risk_neutral
@@ -225,11 +225,11 @@ func genRiskNeutralKP1(cid string, kp int) generator.Problem {
 	p := float64(pPct) / 100.0
 	v := (p*float64(vu) + (1.0-p)*float64(vd)) / (1.0 + float64(rPct)/100.0)
 	ans := fmt2(v)
-	q := fmt.Sprintf("A claim pays %d dollars in one year with risk-neutral probability %d percent and %d dollars otherwise. The annual risk-free rate is %d percent. What is its price today in dollars, rounded to 2 decimal places?", vu, pPct, vd, rPct)
-	ex := fmt.Sprintf("Risk-neutral pricing discounts the expected payoff: $V_0 = \\frac{%d/100\\times %d+(1-%d/100)\\times %d}{1+%d/100} = %s$ dollars.", pPct, vu, pPct, vd, rPct, ans)
+	q := fmt.Sprintf("Um título paga %d dólares em um ano com probabilidade neutra ao risco de %d por cento e %d dólares caso contrário. A taxa livre de risco anual é %d por cento. Qual é o seu preço hoje em dólares, arredondado para 2 casas decimais?", vu, pPct, vd, rPct)
+	ex := fmt.Sprintf("A precificação neutra ao risco desconta o payoff esperado: $V_0 = \\frac{%d/100\\times %d+(1-%d/100)\\times %d}{1+%d/100} = %s$ dólares.", pPct, vu, pPct, vd, rPct, ans)
 	return mkProblem(cid, "rn_discounted_expectation", kp, q, ans, ex, map[string]string{
 		"rPct": itoa(rPct), "pPct": itoa(pPct), "Vu": itoa(vu), "Vd": itoa(vd),
-	}, finMeta{"USD", "Risk-neutral discounted expected payoff", "Single-period two-state claim with known risk-neutral probability", "At zero rate the price equals the risk-neutral expected payoff"})
+	}, finMeta{"USD", "Payoff esperado descontado neutro ao risco", "Título de dois estados em período único com probabilidade neutra ao risco conhecida", "À taxa zero o preço é igual ao payoff esperado neutro ao risco"})
 }
 
 func genRiskNeutralKP2(cid string, kp int) generator.Problem {
@@ -240,11 +240,11 @@ func genRiskNeutralKP2(cid string, kp int) generator.Problem {
 	g := 1.0 + float64(rPct)/100.0
 	qPct := (float64(s0)*g - float64(sd)) / float64(su-sd) * 100.0
 	ans := fmt2(qPct)
-	q := fmt.Sprintf("A stock trades at %d dollars. In one period it will be worth %d dollars in the up state or %d dollars in the down state. The annual risk-free rate is %d percent. What is the risk-neutral probability of the up state in percent, rounded to 2 decimal places?", s0, su, sd, rPct)
-	ex := fmt.Sprintf("Risk neutrality requires $q(%d)+(1-q)(%d)=%d(1+%d/100)$. Solving gives $q = \\frac{%s-%d}{%d-%d} = %s$ as a decimal, which equals %s percent.", su, sd, s0, rPct, fmt2(float64(s0)*g), sd, su, sd, fmt4((float64(s0)*g-float64(sd))/float64(su-sd)), ans)
+	q := fmt.Sprintf("Uma ação é negociada a %d dólares. Em um período ela valerá %d dólares no estado de alta ou %d dólares no estado de baixa. A taxa livre de risco anual é %d por cento. Qual é a probabilidade neutra ao risco do estado de alta em porcentagem, arredondada para 2 casas decimais?", s0, su, sd, rPct)
+	ex := fmt.Sprintf("A neutralidade ao risco exige $q(%d)+(1-q)(%d)=%d(1+%d/100)$. Resolvendo, obtém-se $q = \\frac{%s-%d}{%d-%d} = %s$ como decimal, que equivale a %s por cento.", su, sd, s0, rPct, fmt2(float64(s0)*g), sd, su, sd, fmt4((float64(s0)*g-float64(sd))/float64(su-sd)), ans)
 	return mkProblem(cid, "rn_prob_from_prices", kp, q, ans, ex, map[string]string{
 		"S0": itoa(s0), "Su": itoa(su), "Sd": itoa(sd), "rPct": itoa(rPct),
-	}, finMeta{"percent", "Risk-neutral probability implied by stock states", "Two-state complete market with no arbitrage and positive state probabilities", "Raising the up price lowers the required risk-neutral probability of the up state"})
+	}, finMeta{"percent", "Probabilidade neutra ao risco implícita pelos estados da ação", "Mercado completo de dois estados sem arbitragem e com probabilidades de estado positivas", "Aumentar o preço de alta reduz a probabilidade neutra ao risco exigida para o estado de alta"})
 }
 
 func genRiskNeutralKP3(cid string, kp int) generator.Problem {
@@ -253,11 +253,11 @@ func genRiskNeutralKP3(cid string, kp int) generator.Problem {
 	p := (1.0 + r - d) / (u - d)
 	price := p / (1.0 + r)
 	ans := fmt4(price)
-	q := fmt.Sprintf("A one-step binomial model has annual rate %d percent, up factor %s and down factor %s. What is the price today of a digital claim paying 1 dollar in the up state and zero otherwise, rounded to 4 decimal places?", rPct, uStr, dStr)
-	ex := fmt.Sprintf("The risk-neutral up probability is $p=\\frac{1+%d/100-%s}{%s-%s}$. A digital claim paying 1 in the up state costs $p/(1+%d/100) = %s$ dollars.", rPct, dStr, uStr, dStr, rPct, ans)
+	q := fmt.Sprintf("Um modelo binomial de um passo tem taxa anual de %d por cento, fator de alta %s e fator de baixa %s. Qual é o preço hoje de um título digital que paga 1 dólar no estado de alta e zero caso contrário, arredondado para 4 casas decimais?", rPct, uStr, dStr)
+	ex := fmt.Sprintf("A probabilidade neutra ao risco de alta é $p=\\frac{1+%d/100-%s}{%s-%s}$. Um título digital que paga 1 no estado de alta custa $p/(1+%d/100) = %s$ dólares.", rPct, dStr, uStr, dStr, rPct, ans)
 	return mkProblem(cid, "rn_digital_price", kp, q, ans, ex, map[string]string{
 		"rPct": itoa(rPct), "u": uStr, "d": dStr,
-	}, finMeta{"USD", "Risk-neutral price of a one-step digital claim", "Complete two-state binomial market with known up and down factors", "The digital price lies between zero and one and rises with the risk-neutral up probability"})
+	}, finMeta{"USD", "Preço neutro ao risco de um título digital de um passo", "Mercado binomial completo de dois estados com fatores de alta e de baixa conhecidos", "O preço digital fica entre zero e um e aumenta com a probabilidade neutra ao risco de alta"})
 }
 
 // 26. finmath.disc.multi_step_binomial
@@ -267,11 +267,11 @@ func genMultiStepBinomialKP1(cid string, kp int) generator.Problem {
 	n := pickInt([]int{4, 12, 52, 252})
 	u := math.Exp(float64(sigmaPct) / 100.0 * math.Sqrt(1.0/float64(n)))
 	ans := fmt4(u)
-	q := fmt.Sprintf("A Cox-Ross-Rubinstein binomial tree matches annual volatility %d percent using %d steps per year. What is the one-step up factor, rounded to 4 decimal places?", sigmaPct, n)
-	ex := fmt.Sprintf("The CRR up factor is $u=e^{\\sigma\\sqrt{\\Delta t}}$ with $\\Delta t=1/%d$, so $u=e^{%d/100\\times\\sqrt{1/%d}} = %s$.", n, sigmaPct, n, ans)
+	q := fmt.Sprintf("Uma árvore binomial de Cox-Ross-Rubinstein corresponde a uma volatilidade anual de %d por cento usando %d passos por ano. Qual é o fator de alta de um passo, arredondado para 4 casas decimais?", sigmaPct, n)
+	ex := fmt.Sprintf("O fator de alta CRR é $u=e^{\\sigma\\sqrt{\\Delta t}}$ com $\\Delta t=1/%d$, logo $u=e^{%d/100\\times\\sqrt{1/%d}} = %s$.", n, sigmaPct, n, ans)
 	return mkProblem(cid, "msb_crr_up", kp, q, ans, ex, map[string]string{
 		"sigmaPct": itoa(sigmaPct), "n": itoa(n),
-	}, finMeta{"multiplier", "Cox-Ross-Rubinstein up factor from lognormal volatility", "Small-step limit where log stock returns have the given annual volatility", "As steps per year grow the up factor approaches one"})
+	}, finMeta{"multiplier", "Fator de alta de Cox-Ross-Rubinstein a partir da volatilidade lognormal", "Limite de passos pequenos em que os retornos logarítmicos da ação têm a volatilidade anual dada", "À medida que os passos por ano aumentam, o fator de alta se aproxima de um"})
 }
 
 func genMultiStepBinomialKP2(cid string, kp int) generator.Problem {
@@ -288,11 +288,11 @@ func genMultiStepBinomialKP2(cid string, kp int) generator.Problem {
 	cdd := maxf(sdd-float64(k), 0)
 	price := (q*q*cuu + 2.0*q*(1.0-q)*cud + (1.0-q)*(1.0-q)*cdd) / math.Pow(1.0+r, 2)
 	ans := fmt2(price)
-	qtext := fmt.Sprintf("A two-step binomial tree starts at stock price %d dollars. Each step has up factor %s and down factor %s with an annual rate of %d percent. A European call has strike %d dollars and expires after two steps. What is the call price in dollars, rounded to 2 decimal places?", s, uStr, dStr, rPct, k)
-	ex := fmt.Sprintf("The risk-neutral probability is $q=\\frac{1+%d/100-%s}{%s-%s}$. Terminal payoffs are $%s$, $%s$ and $%s$. Discounting the risk-neutral expectation by $(1+%d/100)^2$ gives %s dollars.", rPct, dStr, uStr, dStr, fmt2(cuu), fmt2(cud), fmt2(cdd), rPct, ans)
+	qtext := fmt.Sprintf("Uma árvore binomial de dois passos começa com preço da ação de %d dólares. Cada passo tem fator de alta %s e fator de baixa %s com uma taxa anual de %d por cento. Uma call europeia tem strike de %d dólares e vence após dois passos. Qual é o preço da call em dólares, arredondado para 2 casas decimais?", s, uStr, dStr, rPct, k)
+	ex := fmt.Sprintf("A probabilidade neutra ao risco é $q=\\frac{1+%d/100-%s}{%s-%s}$. Os payoffs terminais são $%s$, $%s$ e $%s$. Descontando a esperança neutra ao risco por $(1+%d/100)^2$ obtém-se %s dólares.", rPct, dStr, uStr, dStr, fmt2(cuu), fmt2(cud), fmt2(cdd), rPct, ans)
 	return mkProblem(cid, "msb_two_step_call", kp, qtext, ans, ex, map[string]string{
 		"S": itoa(s), "K": itoa(k), "rPct": itoa(rPct), "u": uStr, "d": dStr,
-	}, finMeta{"USD", "Two-step recombining binomial call price", "Constant up and down factors with backward induction", "A one-step limit is recovered when only one step remains; deeper trees converge to Black-Scholes"})
+	}, finMeta{"USD", "Preço de call binomial recombinante de dois passos", "Fatores de alta e de baixa constantes com indução retroativa", "Um limite de um passo é recuperado quando resta apenas um passo; árvores mais profundas convergem para Black-Scholes"})
 }
 
 func genMultiStepBinomialKP3(cid string, kp int) generator.Problem {
@@ -301,11 +301,11 @@ func genMultiStepBinomialKP3(cid string, kp int) generator.Problem {
 	q := (1.0 + r - d) / (u - d)
 	prob := q * q * 100.0
 	ans := fmt2(prob)
-	qtext := fmt.Sprintf("A two-step binomial tree has annual rate %d percent, up factor %s and down factor %s. What is the risk-neutral probability that the stock ends at the up-up node after two steps, in percent rounded to 2 decimal places?", rPct, uStr, dStr)
-	ex := fmt.Sprintf("Each step has risk-neutral up probability $q=\\frac{1+%d/100-%s}{%s-%s}$. Independence across steps gives $q^2 = %s$, which equals %s percent.", rPct, dStr, uStr, dStr, fmt4(q*q), ans)
+	qtext := fmt.Sprintf("Uma árvore binomial de dois passos tem taxa anual de %d por cento, fator de alta %s e fator de baixa %s. Qual é a probabilidade neutra ao risco de que a ação termine no nó alta-alta após dois passos, em porcentagem arredondada para 2 casas decimais?", rPct, uStr, dStr)
+	ex := fmt.Sprintf("Cada passo tem probabilidade neutra ao risco de alta $q=\\frac{1+%d/100-%s}{%s-%s}$. A independência entre os passos dá $q^2 = %s$, que equivale a %s por cento.", rPct, dStr, uStr, dStr, fmt4(q*q), ans)
 	return mkProblem(cid, "msb_up_up_prob_pct", kp, qtext, ans, ex, map[string]string{
 		"rPct": itoa(rPct), "u": uStr, "d": dStr,
-	}, finMeta{"percent", "Risk-neutral probability of the up-up terminal node", "Two independent binomial steps with constant risk-neutral probability", "The up-up probability tends to zero as the up probability tends to zero"})
+	}, finMeta{"percent", "Probabilidade neutra ao risco do nó terminal alta-alta", "Dois passos binomiais independentes com probabilidade neutra ao risco constante", "A probabilidade de alta-alta tende a zero quando a probabilidade de alta tende a zero"})
 }
 
 // 27. finmath.disc.ftap_first
@@ -321,11 +321,11 @@ func genFTAPFirstKP1(cid string, kp int) generator.Problem {
 	}
 	rate := (1.0/(psiU+psiD) - 1.0) * 100.0
 	ans := fmt2(rate)
-	q := fmt.Sprintf("A one-period no-arbitrage model has positive Arrow-Debreu state prices %s for the up state and %s for the down state. What is the implied annual risk-free rate in percent, rounded to 2 decimal places?", psiUStr, psiDStr)
-	ex := fmt.Sprintf("The zero-coupon bond price is $\\psi_u+\\psi_d = %s+%s$. Hence $1+r = 1/(%s+%s)$ and $r = %s$ percent.", psiUStr, psiDStr, psiUStr, psiDStr, ans)
+	q := fmt.Sprintf("Um modelo de um período sem arbitragem tem preços de estado de Arrow-Debreu positivos %s para o estado de alta e %s para o estado de baixa. Qual é a taxa livre de risco anual implícita em porcentagem, arredondada para 2 casas decimais?", psiUStr, psiDStr)
+	ex := fmt.Sprintf("O preço do título de cupom zero é $\\psi_u+\\psi_d = %s+%s$. Portanto $1+r = 1/(%s+%s)$ e $r = %s$ por cento.", psiUStr, psiDStr, psiUStr, psiDStr, ans)
 	return mkProblem(cid, "ftap1_implied_rate", kp, q, ans, ex, map[string]string{
 		"psiU": psiUStr, "psiD": psiDStr,
-	}, finMeta{"percent per year", "Risk-free rate implied by positive state prices", "Complete one-period two-state market with strictly positive state prices", "State prices summing to one give a zero risk-free rate"})
+	}, finMeta{"por cento ao ano", "Taxa livre de risco implícita por preços de estado positivos", "Mercado completo de um período e dois estados com preços de estado estritamente positivos", "Preços de estado que somam um dão taxa livre de risco zero"})
 }
 
 func genFTAPFirstKP2(cid string, kp int) generator.Problem {
@@ -337,11 +337,11 @@ func genFTAPFirstKP2(cid string, kp int) generator.Problem {
 	vd := limit(20, 150)
 	price := psiU*float64(vu) + psiD*float64(vd)
 	ans := fmt2(price)
-	q := fmt.Sprintf("A one-period security pays %d dollars in the up state and %d dollars in the down state. The Arrow-Debreu state prices are %s and %s. What is the no-arbitrage price today in dollars, rounded to 2 decimal places?", vu, vd, psiUStr, psiDStr)
-	ex := fmt.Sprintf("State-price pricing sums state prices times payoffs: $V_0 = %s\\times %d + %s\\times %d = %s$ dollars.", psiUStr, vu, psiDStr, vd, ans)
+	q := fmt.Sprintf("Um título de um período paga %d dólares no estado de alta e %d dólares no estado de baixa. Os preços de estado de Arrow-Debreu são %s e %s. Qual é o preço livre de arbitragem hoje em dólares, arredondado para 2 casas decimais?", vu, vd, psiUStr, psiDStr)
+	ex := fmt.Sprintf("A precificação por preços de estado soma os preços de estado vezes os payoffs: $V_0 = %s\\times %d + %s\\times %d = %s$ dólares.", psiUStr, vu, psiDStr, vd, ans)
 	return mkProblem(cid, "ftap1_state_price", kp, q, ans, ex, map[string]string{
 		"psiU": psiUStr, "psiD": psiDStr, "Vu": itoa(vu), "Vd": itoa(vd),
-	}, finMeta{"USD", "State-price pricing of a two-state payoff", "Positive state prices satisfying the no-arbitrage condition", "Constant payoff equal to the inverse of the sum of state prices prices to that constant times the discount factor"})
+	}, finMeta{"USD", "Precificação por preços de estado de um payoff de dois estados", "Preços de estado positivos que satisfazem a condição de não arbitragem", "Payoff constante igual ao inverso da soma dos preços de estado precifica esse constante vezes o fator de desconto"})
 }
 
 func genFTAPFirstKP3(cid string, kp int) generator.Problem {
@@ -357,11 +357,11 @@ func genFTAPFirstKP3(cid string, kp int) generator.Problem {
 	price := limit(10, 90)
 	mis := float64(price) - fair
 	ans := fmt2(mis)
-	qtext := fmt.Sprintf("A stock trades at %d dollars and moves to either %d dollars or %d dollars in one period. The annual rate is %d percent. A derivative paying %d dollars in the up state and %d dollars in the down state trades at %d dollars. What is the signed mispricing, market price minus no-arbitrage price, in dollars rounded to 2 decimal places?", s0, su, sd, rPct, vu, vd, price)
-	ex := fmt.Sprintf("The risk-neutral probability is $q=\\frac{%d(1+%d/100)-%d}{%d-%d}$. The no-arbitrage price is $\\frac{q\\times %d+(1-q)\\times %d}{1+%d/100} = %s$ dollars. Market minus fair value is $%d-%s = %s$ dollars.", s0, rPct, sd, su, sd, vu, vd, rPct, fmt2(fair), price, fmt2(fair), ans)
+	qtext := fmt.Sprintf("Uma ação é negociada a %d dólares e se move para %d dólares ou %d dólares em um período. A taxa anual é %d por cento. Um derivativo que paga %d dólares no estado de alta e %d dólares no estado de baixa é negociado a %d dólares. Qual é a precificação incorreta com sinal, preço de mercado menos preço livre de arbitragem, em dólares arredondada para 2 casas decimais?", s0, su, sd, rPct, vu, vd, price)
+	ex := fmt.Sprintf("A probabilidade neutra ao risco é $q=\\frac{%d(1+%d/100)-%d}{%d-%d}$. O preço livre de arbitragem é $\\frac{q\\times %d+(1-q)\\times %d}{1+%d/100} = %s$ dólares. Mercado menos valor justo é $%d-%s = %s$ dólares.", s0, rPct, sd, su, sd, vu, vd, rPct, fmt2(fair), price, fmt2(fair), ans)
 	return mkProblem(cid, "ftap1_mispricing", kp, qtext, ans, ex, map[string]string{
 		"S0": itoa(s0), "Su": itoa(su), "Sd": itoa(sd), "rPct": itoa(rPct), "Vu": itoa(vu), "Vd": itoa(vd), "P": itoa(price),
-	}, finMeta{"USD", "Signed derivative mispricing from the first fundamental theorem", "Complete one-period market with no arbitrage in the primitive assets", "Zero mispricing means the derivative trades at its unique risk-neutral price"})
+	}, finMeta{"USD", "Precificação incorreta com sinal do derivativo a partir do primeiro teorema fundamental", "Mercado completo de um período sem arbitragem nos ativos primitivos", "Precificação incorreta zero significa que o derivativo é negociado ao seu preço neutro ao risco único"})
 }
 
 // 28. finmath.disc.ftap_second
@@ -376,11 +376,11 @@ func genFTAPSecondKP1(cid string, kp int) generator.Problem {
 		rank = 1
 	}
 	ans := itoa(rank)
-	q := fmt.Sprintf("A two-state market has two assets. Asset 1 pays %d dollars in the up state and %d dollars in the down state. Asset 2 pays %d dollars in the up state and %d dollars in the down state. What is the rank of this two-by-two payoff matrix?", a, b, c, d)
-	ex := fmt.Sprintf("The payoff matrix has determinant $%d\\times %d-%d\\times %d = %d$. A nonzero determinant gives rank 2 and a zero determinant gives rank 1, so the rank is %s.", a, d, b, c, a*d-b*c, ans)
+	q := fmt.Sprintf("Um mercado de dois estados tem dois ativos. O ativo 1 paga %d dólares no estado de alta e %d dólares no estado de baixa. O ativo 2 paga %d dólares no estado de alta e %d dólares no estado de baixa. Qual é o posto dessa matriz de payoffs dois por dois?", a, b, c, d)
+	ex := fmt.Sprintf("A matriz de payoffs tem determinante $%d\\times %d-%d\\times %d = %d$. Um determinante não nulo dá posto 2 e um determinante nulo dá posto 1, então o posto é %s.", a, d, b, c, a*d-b*c, ans)
 	return mkProblem(cid, "ftap2_payoff_rank", kp, q, ans, ex, map[string]string{
 		"a": itoa(a), "b": itoa(b), "c": itoa(c), "d": itoa(d),
-	}, finMeta{"rank", "Rank of a two-state two-asset payoff matrix", "Two primitive assets across two states with no zero payoff assumption", "Rank 2 means every two-state claim is replicable; rank 1 leaves one direction unhedgeable"})
+	}, finMeta{"rank", "Posto de uma matriz de payoffs de dois estados e dois ativos", "Dois ativos primitivos em dois estados sem hipótese de payoff nulo", "Posto 2 significa que todo título de dois estados é replicável; posto 1 deixa uma direção não hedgeável"})
 }
 
 func genFTAPSecondKP2(cid string, kp int) generator.Problem {
@@ -391,11 +391,11 @@ func genFTAPSecondKP2(cid string, kp int) generator.Problem {
 	su := limit(s0*115/100, s0*150/100)
 	qPct := (float64(s0)*g - float64(sd)) / float64(su-sd) * 100.0
 	ans := fmt2(qPct)
-	q := fmt.Sprintf("A two-state market has a stock trading at %d dollars that pays %d dollars in the up state and %d dollars in the down state, together with a risk-free bond yielding %d percent. Since the market is complete, the risk-neutral measure is unique. What is its up-state probability in percent, rounded to 2 decimal places?", s0, su, sd, rPct)
-	ex := fmt.Sprintf("Completeness fixes the unique risk-neutral probability from $q(%d)+(1-q)(%d)=%d(1+%d/100)$, giving $q=%s$, which equals %s percent.", su, sd, s0, rPct, fmt4((float64(s0)*g-float64(sd))/float64(su-sd)), ans)
+	q := fmt.Sprintf("Um mercado de dois estados tem uma ação negociada a %d dólares que paga %d dólares no estado de alta e %d dólares no estado de baixa, junto com um título livre de risco rendendo %d por cento. Como o mercado é completo, a medida neutra ao risco é única. Qual é a sua probabilidade do estado de alta em por cento, arredondada para 2 casas decimais?", s0, su, sd, rPct)
+	ex := fmt.Sprintf("A completude fixa a probabilidade neutra ao risco única a partir de $q(%d)+(1-q)(%d)=%d(1+%d/100)$, dando $q=%s$, que é igual a %s por cento.", su, sd, s0, rPct, fmt4((float64(s0)*g-float64(sd))/float64(su-sd)), ans)
 	return mkProblem(cid, "ftap2_unique_q", kp, q, ans, ex, map[string]string{
 		"S0": itoa(s0), "Su": itoa(su), "Sd": itoa(sd), "rPct": itoa(rPct),
-	}, finMeta{"percent", "Unique risk-neutral probability in a complete two-state market", "Two states and two linearly independent primitive assets", "Adding a redundant asset does not change the unique risk-neutral probability"})
+	}, finMeta{"percent", "Probabilidade neutra ao risco única em um mercado completo de dois estados", "Dois estados e dois ativos primitivos linearmente independentes", "Adicionar um ativo redundante não altera a probabilidade neutra ao risco única"})
 }
 
 func genFTAPSecondKP3(cid string, kp int) generator.Problem {
@@ -408,11 +408,11 @@ func genFTAPSecondKP3(cid string, kp int) generator.Problem {
 	delta := (float64(vu) - float64(vd)) / (su - sd)
 	bond := (float64(vu) - delta*su) / (1.0 + float64(rPct)/100.0)
 	ans := fmt2(bond)
-	q := fmt.Sprintf("A stock trades at %d dollars with up factor %s, down factor %s and annual rate %d percent. A derivative pays %d dollars in the up state and %d dollars in the down state. In the unique replicating portfolio that holds delta shares of stock and a bond position B, what is B in dollars, rounded to 2 decimal places?", s0, uStr, dStr, rPct, vu, vd)
-	ex := fmt.Sprintf("Replication gives $\\Delta = \\frac{%d-%d}{%d(%s-%s)}$. The bond position satisfies $B(1+%d/100)=%d-\\Delta S_0 u$, so $B = %s$ dollars.", vu, vd, s0, uStr, dStr, rPct, vu, ans)
+	q := fmt.Sprintf("Uma ação é negociada a %d dólares com fator de alta %s, fator de baixa %s e taxa anual %d por cento. Um derivativo paga %d dólares no estado de alta e %d dólares no estado de baixa. Na carteira de replicação única que contém delta ações da ação e uma posição de título B, qual é B em dólares, arredondado para 2 casas decimais?", s0, uStr, dStr, rPct, vu, vd)
+	ex := fmt.Sprintf("A replicação dá $\\Delta = \\frac{%d-%d}{%d(%s-%s)}$. A posição de título satisfaz $B(1+%d/100)=%d-\\Delta S_0 u$, então $B = %s$ dólares.", vu, vd, s0, uStr, dStr, rPct, vu, ans)
 	return mkProblem(cid, "ftap2_replicating_bond", kp, q, ans, ex, map[string]string{
 		"S0": itoa(s0), "rPct": itoa(rPct), "u": uStr, "d": dStr, "Vu": itoa(vu), "Vd": itoa(vd),
-	}, finMeta{"USD", "Bond position in the unique replicating portfolio", "Complete two-state market with a stock and a risk-free bond", "A derivative linear in the stock replicates with zero bond position"})
+	}, finMeta{"USD", "Posição de título na carteira de replicação única", "Mercado completo de dois estados com uma ação e um título livre de risco", "Um derivativo linear na ação replica com posição de título zero"})
 }
 
 // 29. finmath.disc.american_options
@@ -427,11 +427,11 @@ func genAmericanOptionsKP1(cid string, kp int) generator.Problem {
 	exer := maxf(float64(k-s0), 0)
 	val := maxf(exer, cont)
 	ans := fmt2(val)
-	qtext := fmt.Sprintf("A one-step binomial tree has stock price %d dollars, annual rate %d percent, up factor %s and down factor %s. An American put has strike %d dollars and expires after one step. What is its value today in dollars, rounded to 2 decimal places?", s0, rPct, uStr, dStr, k)
-	ex := fmt.Sprintf("The risk-neutral probability is $q=\\frac{1+%d/100-%s}{%s-%s}$. Continuation value is $%s$ dollars and immediate exercise is $%s$ dollars, so the American value is $\\max(%s,%s) = %s$ dollars.", rPct, dStr, uStr, dStr, fmt2(cont), fmt2(exer), fmt2(exer), fmt2(cont), ans)
+	qtext := fmt.Sprintf("Uma árvore binomial de um passo tem preço da ação %d dólares, taxa anual %d por cento, fator de alta %s e fator de baixa %s. Uma put americana tem strike %d dólares e vence após um passo. Qual é o seu valor hoje em dólares, arredondado para 2 casas decimais?", s0, rPct, uStr, dStr, k)
+	ex := fmt.Sprintf("A probabilidade neutra ao risco é $q=\\frac{1+%d/100-%s}{%s-%s}$. O valor de continuação é $%s$ dólares e o exercício imediato é $%s$ dólares, então o valor americano é $\\max(%s,%s) = %s$ dólares.", rPct, dStr, uStr, dStr, fmt2(cont), fmt2(exer), fmt2(exer), fmt2(cont), ans)
 	return mkProblem(cid, "amer_put_one_step", kp, qtext, ans, ex, map[string]string{
 		"S0": itoa(s0), "K": itoa(k), "rPct": itoa(rPct), "u": uStr, "d": dStr,
-	}, finMeta{"USD", "One-step American put value via optimal stopping", "Two-state tree with exercise allowed at time zero", "If continuation exceeds immediate exercise the put is held; otherwise it is exercised early"})
+	}, finMeta{"USD", "Valor de uma put americana de um passo via parada ótima", "Árvore de dois estados com exercício permitido no tempo zero", "Se a continuação excede o exercício imediato, a put é mantida; caso contrário, é exercida antecipadamente"})
 }
 
 func genAmericanOptionsKP2(cid string, kp int) generator.Problem {
@@ -444,11 +444,11 @@ func genAmericanOptionsKP2(cid string, kp int) generator.Problem {
 	exer := maxf(float64(s0-k), 0)
 	val := maxf(exer, cont)
 	ans := fmt2(val)
-	qtext := fmt.Sprintf("A one-step binomial tree has stock price %d dollars, annual rate %d percent, up factor %s and down factor %s. An American call on a non-dividend-paying stock has strike %d dollars and expires after one step. What is its value today in dollars, rounded to 2 decimal places?", s0, rPct, uStr, dStr, k)
-	ex := fmt.Sprintf("The risk-neutral probability is $q=\\frac{1+%d/100-%s}{%s-%s}$. Continuation value is $%s$ dollars and immediate exercise is $%s$ dollars. For a non-dividend-paying stock the American call value equals the European value of %s dollars.", rPct, dStr, uStr, dStr, fmt2(cont), fmt2(exer), ans)
+	qtext := fmt.Sprintf("Uma árvore binomial de um passo tem preço da ação %d dólares, taxa anual %d por cento, fator de alta %s e fator de baixa %s. Uma call americana sobre uma ação que não paga dividendos tem strike %d dólares e vence após um passo. Qual é o seu valor hoje em dólares, arredondado para 2 casas decimais?", s0, rPct, uStr, dStr, k)
+	ex := fmt.Sprintf("A probabilidade neutra ao risco é $q=\\frac{1+%d/100-%s}{%s-%s}$. O valor de continuação é $%s$ dólares e o exercício imediato é $%s$ dólares. Para uma ação que não paga dividendos, o valor da call americana é igual ao valor europeu de %s dólares.", rPct, dStr, uStr, dStr, fmt2(cont), fmt2(exer), ans)
 	return mkProblem(cid, "amer_call_one_step", kp, qtext, ans, ex, map[string]string{
 		"S0": itoa(s0), "K": itoa(k), "rPct": itoa(rPct), "u": uStr, "d": dStr,
-	}, finMeta{"USD", "One-step American call value with no dividends", "Two-state tree and non-dividend-paying underlying stock", "With positive rates and no dividends early exercise of a call is never optimal"})
+	}, finMeta{"USD", "Valor de uma call americana de um passo sem dividendos", "Árvore de dois estados e ação subjacente que não paga dividendos", "Com taxas positivas e sem dividendos, o exercício antecipado de uma call nunca é ótimo"})
 }
 
 func genAmericanOptionsKP3(cid string, kp int) generator.Problem {
@@ -458,11 +458,11 @@ func genAmericanOptionsKP3(cid string, kp int) generator.Problem {
 	price := intrinsic + limit(1, 30)
 	timeVal := float64(price) - maxf(float64(k-s), 0)
 	ans := fmt2(timeVal)
-	q := fmt.Sprintf("An American put with strike %d dollars trades at %d dollars while the stock price is %d dollars. What is the option time value in dollars, defined as option price minus intrinsic value, rounded to 2 decimal places?", k, price, s)
-	ex := fmt.Sprintf("Put intrinsic value is $\\max(K-S,0) = \\max(%d-%d,0) = %s$ dollars. Time value is $%d-%s = %s$ dollars.", k, s, fmt2(maxf(float64(k-s), 0)), price, fmt2(maxf(float64(k-s), 0)), ans)
+	q := fmt.Sprintf("Uma put americana com preço de exercício de %d dólares é negociada a %d dólares enquanto o preço da ação é de %d dólares. Qual é o valor temporal da opção em dólares, definido como o preço da opção menos o valor intrínseco, arredondado para 2 casas decimais?", k, price, s)
+	ex := fmt.Sprintf("O valor intrínseco da put é $\\max(K-S,0) = \\max(%d-%d,0) = %s$ dólares. O valor temporal é $%d-%s = %s$ dólares.", k, s, fmt2(maxf(float64(k-s), 0)), price, fmt2(maxf(float64(k-s), 0)), ans)
 	return mkProblem(cid, "amer_time_value", kp, q, ans, ex, map[string]string{
 		"S": itoa(s), "K": itoa(k), "P": itoa(price),
-	}, finMeta{"USD", "Time value of an American put above intrinsic value", "Option price at least intrinsic value with nonnegative time value", "At expiry time value is zero and the option equals intrinsic value"})
+	}, finMeta{"USD", "Valor temporal de uma put americana acima do valor intrínseco", "Preço da opção pelo menos igual ao valor intrínseco com valor temporal não negativo", "No vencimento o valor temporal é zero e a opção é igual ao valor intrínseco"})
 }
 
 // 30. finmath.disc.discrete_dividends
@@ -473,11 +473,11 @@ func genDiscreteDividendsKP1(cid string, kp int) generator.Problem {
 	rPct := limit(1, 8)
 	f := float64(s)*(1.0+float64(rPct)/100.0) - float64(d)
 	ans := fmt2(f)
-	q := fmt.Sprintf("A stock trades at %d dollars and will pay a cash dividend of %d dollars at the end of the year, just before a one-year forward contract matures. The annual risk-free rate is %d percent. What is the forward price in dollars, rounded to 2 decimal places?", s, d, rPct)
-	ex := fmt.Sprintf("The dividend is paid at maturity, so the forward price is $F = S(1+r)-D = %d(1+%d/100)-%d = %s$ dollars.", s, rPct, d, ans)
+	q := fmt.Sprintf("Uma ação é negociada a %d dólares e pagará um dividendo em dinheiro de %d dólares no final do ano, pouco antes do vencimento de um contrato a termo de um ano. A taxa livre de risco anual é de %d por cento. Qual é o preço a termo em dólares, arredondado para 2 casas decimais?", s, d, rPct)
+	ex := fmt.Sprintf("O dividendo é pago no vencimento, então o preço a termo é $F = S(1+r)-D = %d(1+%d/100)-%d = %s$ dólares.", s, rPct, d, ans)
 	return mkProblem(cid, "div_forward_price", kp, q, ans, ex, map[string]string{
 		"S": itoa(s), "D": itoa(d), "rPct": itoa(rPct),
-	}, finMeta{"USD", "One-year forward price with a discrete dividend at maturity", "Known dividend and constant annual rate over one year", "A dividend larger than accrued interest pushes the forward price below the spot price"})
+	}, finMeta{"USD", "Preço a termo de um ano com um dividendo discreto no vencimento", "Dividendo conhecido e taxa anual constante ao longo de um ano", "Um dividendo maior que os juros acumulados empurra o preço a termo abaixo do preço à vista"})
 }
 
 func genDiscreteDividendsKP2(cid string, kp int) generator.Problem {
@@ -486,11 +486,11 @@ func genDiscreteDividendsKP2(cid string, kp int) generator.Problem {
 	t := limit(1, 5)
 	pv := float64(d) / math.Pow(1.0+float64(rPct)/100.0, float64(t))
 	ans := fmt2(pv)
-	q := fmt.Sprintf("A stock will pay a single dividend of %d dollars in %d years. The annual discount rate is %d percent. What is the present value of that dividend in dollars, rounded to 2 decimal places?", d, t, rPct)
-	ex := fmt.Sprintf("Present value is $PV = D/(1+r)^t = %d/(1+%d/100)^{%d} = %s$ dollars.", d, rPct, t, ans)
+	q := fmt.Sprintf("Uma ação pagará um único dividendo de %d dólares em %d anos. A taxa de desconto anual é de %d por cento. Qual é o valor presente desse dividendo em dólares, arredondado para 2 casas decimais?", d, t, rPct)
+	ex := fmt.Sprintf("O valor presente é $PV = D/(1+r)^t = %d/(1+%d/100)^{%d} = %s$ dólares.", d, rPct, t, ans)
 	return mkProblem(cid, "div_pv_dividend", kp, q, ans, ex, map[string]string{
 		"D": itoa(d), "rPct": itoa(rPct), "t": itoa(t),
-	}, finMeta{"USD", "Present value of a single discrete dividend", "Known dividend amount and cash payment date with annual discounting", "Zero discount rate gives present value equal to the dividend"})
+	}, finMeta{"USD", "Valor presente de um único dividendo discreto", "Valor do dividendo e data de pagamento em dinheiro conhecidos com desconto anual", "Taxa de desconto zero resulta em valor presente igual ao dividendo"})
 }
 
 func genDiscreteDividendsKP3(cid string, kp int) generator.Problem {
@@ -507,9 +507,9 @@ func genDiscreteDividendsKP3(cid string, kp int) generator.Problem {
 		c = float64(p) + float64(s) - (float64(k)+float64(d))*df
 	}
 	ans := fmt2(c)
-	q := fmt.Sprintf("A stock trades at %d dollars and pays a discrete dividend of %d dollars at option expiry in %d years. A European put with strike %d dollars trades at %d dollars. The annual rate is %d percent with annual compounding. What is the no-arbitrage European call price in dollars, rounded to 2 decimal places?", s, d, t, k, p, rPct)
-	ex := fmt.Sprintf("Put-call parity with the dividend paid at expiry is $p+S = c+(K+D)/(1+r)^T$. Hence $c = %d+%d-(%d+%d)(1+%d/100)^{-%d} = %s$ dollars.", p, s, k, d, rPct, t, ans)
+	q := fmt.Sprintf("Uma ação é negociada a %d dólares e paga um dividendo discreto de %d dólares no vencimento da opção em %d anos. Uma put europeia com preço de exercício de %d dólares é negociada a %d dólares. A taxa anual é de %d por cento com capitalização anual. Qual é o preço da call europeia sem arbitragem em dólares, arredondado para 2 casas decimais?", s, d, t, k, p, rPct)
+	ex := fmt.Sprintf("A paridade put-call com o dividendo pago no vencimento é $p+S = c+(K+D)/(1+r)^T$. Logo $c = %d+%d-(%d+%d)(1+%d/100)^{-%d} = %s$ dólares.", p, s, k, d, rPct, t, ans)
 	return mkProblem(cid, "div_call_from_parity", kp, q, ans, ex, map[string]string{
 		"S": itoa(s), "K": itoa(k), "D": itoa(d), "rPct": itoa(rPct), "T": itoa(t), "p": itoa(p),
-	}, finMeta{"USD", "European call price from parity with a discrete dividend at expiry", "Known cash dividend paid at option expiry and annual discounting", "Without the dividend the formula reduces to standard put-call parity"})
+	}, finMeta{"USD", "Preço da call europeia a partir da paridade com um dividendo discreto no vencimento", "Dividendo em dinheiro conhecido pago no vencimento da opção e desconto anual", "Sem o dividendo a fórmula se reduz à paridade put-call padrão"})
 }

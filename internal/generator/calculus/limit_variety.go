@@ -32,27 +32,27 @@ func (g *limitInfinityGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		d := randRange(ctx.Difficulty, 1, 9)
 		p := randRange(ctx.Difficulty, 1, 3)
 		return generator.Problem{
-			Question: fmt.Sprintf("What is \\(\\lim_{x\\to\\infty} \\frac{%dx^{%d}%+d}{%dx^{%d}%+d}\\)?", a, p, b, c, p, d),
+			Question: fmt.Sprintf("Qual é \\(\\lim_{x\\to\\infty} \\frac{%dx^{%d}%+d}{%dx^{%d}%+d}\\)?", a, p, b, c, p, d),
 			Answer:   strconv.Itoa(k),
 			Explanation: fmt.Sprintf(
-				"Both polynomials have degree %d, so the limit is the ratio of the leading coefficients: %d divided by %d is %d. The lower-order terms cannot change the end behaviour.",
+				"Ambos os polinômios têm grau %d, então o limite é a razão dos coeficientes principais: %d dividido por %d é %d. Os termos de menor ordem não podem alterar o comportamento no infinito.",
 				p, a, c, k),
 		}
 	case 1:
 		p := randRange(ctx.Difficulty, 1, 3)
 		c := randRange(ctx.Difficulty, 2, 9)
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is \\(\\lim_{x\\to\\infty} \\frac{%d}{x^{%d}}\\)?", c, p),
+			Question:    fmt.Sprintf("Qual é \\(\\lim_{x\\to\\infty} \\frac{%d}{x^{%d}}\\)?", c, p),
 			Answer:      "0",
-			Explanation: fmt.Sprintf("As \\(x\\) grows, \\(x^{%d}\\) grows without bound, so %d divided by it shrinks to 0.", p, c),
+			Explanation: fmt.Sprintf("À medida que \\(x\\) cresce, \\(x^{%d}\\) cresce sem limite, então %d dividido por ele tende a 0.", p, c),
 		}
 	default:
 		c := randRange(ctx.Difficulty, 2, 9)
 		k := randRange(ctx.Difficulty, 1, 6)
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is \\(\\lim_{x\\to\\infty} \\left(%d + \\frac{%d}{x}\\right)\\)?", c, k),
+			Question:    fmt.Sprintf("Qual é \\(\\lim_{x\\to\\infty} \\left(%d + \\frac{%d}{x}\\right)\\)?", c, k),
 			Answer:      strconv.Itoa(c),
-			Explanation: fmt.Sprintf("The fraction \\(%d/x\\) tends to 0, so the expression tends to the constant %d.", k, c),
+			Explanation: fmt.Sprintf("A fração \\(%d/x\\) tende a 0, então a expressão tende à constante %d.", k, c),
 		}
 	}
 }
@@ -66,34 +66,34 @@ func (g *limitAlgebraGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	switch rand.Intn(5) {
 	case 0:
 		return generator.Problem{
-			Question:    fmt.Sprintf("If \\(\\lim f(x)=%d\\) and \\(\\lim g(x)=%d\\), what is \\(\\lim (f(x)+g(x))\\)?", a, b),
+			Question:    fmt.Sprintf("Se \\(\\lim f(x)=%d\\) e \\(\\lim g(x)=%d\\), qual é \\(\\lim (f(x)+g(x))\\)?", a, b),
 			Answer:      strconv.Itoa(a + b),
-			Explanation: "The limit of a sum is the sum of the limits, provided both limits exist: " + strconv.Itoa(a) + " plus " + strconv.Itoa(b) + ".",
+			Explanation: "O limite de uma soma é a soma dos limites, desde que ambos os limites existam: " + strconv.Itoa(a) + " plus " + strconv.Itoa(b) + ".",
 		}
 	case 1:
 		return generator.Problem{
-			Question:    fmt.Sprintf("If \\(\\lim f(x)=%d\\) and \\(\\lim g(x)=%d\\), what is \\(\\lim f(x)g(x)\\)?", a, b),
+			Question:    fmt.Sprintf("Se \\(\\lim f(x)=%d\\) e \\(\\lim g(x)=%d\\), qual é \\(\\lim f(x)g(x)\\)?", a, b),
 			Answer:      strconv.Itoa(a * b),
-			Explanation: "The limit of a product is the product of the limits: " + strconv.Itoa(a) + " times " + strconv.Itoa(b) + ".",
+			Explanation: "O limite de um produto é o produto dos limites: " + strconv.Itoa(a) + " times " + strconv.Itoa(b) + ".",
 		}
 	case 2:
 		return generator.Problem{
-			Question:    fmt.Sprintf("If \\(\\lim f(x)=%d\\), what is \\(\\lim %df(x)\\)?", a, c),
+			Question:    fmt.Sprintf("Se \\(\\lim f(x)=%d\\), qual é \\(\\lim %df(x)\\)?", a, c),
 			Answer:      strconv.Itoa(c * a),
-			Explanation: fmt.Sprintf("A constant multiple factors out of a limit, so the answer is %d times %d.", c, a),
+			Explanation: fmt.Sprintf("Um múltiplo constante sai do limite, então a resposta é %d vezes %d.", c, a),
 		}
 	case 3:
 		return generator.Problem{
-			Question:    fmt.Sprintf("If \\(\\lim f(x)=%d\\) and \\(\\lim g(x)=%d\\), what is \\(\\lim \\frac{f(x)}{g(x)}\\)?", b*a, b),
+			Question:    fmt.Sprintf("Se \\(\\lim f(x)=%d\\) e \\(\\lim g(x)=%d\\), qual é \\(\\lim \\frac{f(x)}{g(x)}\\)?", b*a, b),
 			Answer:      strconv.Itoa(a),
-			Explanation: fmt.Sprintf("The denominator's limit is %d, which is nonzero, so the quotient rule applies: %d divided by %d is %d.", b, b*a, b, a),
+			Explanation: fmt.Sprintf("O limite do denominador é %d, que é diferente de zero, então a regra do quociente se aplica: %d dividido por %d é %d.", b, b*a, b, a),
 		}
 	default:
 		return limitChoice(
-			"If \\(\\lim g(x)=0\\), is it always true that \\(\\lim \\frac{f(x)}{g(x)} = \\frac{\\lim f(x)}{\\lim g(x)}\\)?",
-			"no",
-			"Dividing by zero is undefined, and the quotient rule requires the denominator's limit to be nonzero.",
-			"yes",
+			"Se \\(\\lim g(x)=0\\), é sempre verdade que \\(\\lim \\frac{f(x)}{g(x)} = \\frac{\\lim f(x)}{\\lim g(x)}\\)?",
+			"não",
+			"Dividir por zero é indefinido, e a regra do quociente exige que o limite do denominador seja diferente de zero.",
+			"sim",
 		)
 	}
 }
@@ -106,9 +106,9 @@ func (g *asymptotesGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		a := randRange(ctx.Difficulty, 2, 9)
 		c := randRange(ctx.Difficulty, 1, 5)
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is the vertical asymptote of \\(f(x)=\\frac{%d}{x%+d}\\)?", c, -a),
+			Question:    fmt.Sprintf("Qual é a assíntota vertical de \\(f(x)=\\frac{%d}{x%+d}\\)?", c, -a),
 			Answer:      fmt.Sprintf("x=%d", a),
-			Explanation: fmt.Sprintf("The denominator is zero at \\(x=%d\\) and the numerator is not, so the graph runs to infinity there.", a),
+			Explanation: fmt.Sprintf("O denominador é zero em \\(x=%d\\) e o numerador não é, então o gráfico tende ao infinito nesse ponto.", a),
 		}
 	case 1:
 		k := randRange(ctx.Difficulty, 2, 6)
@@ -117,37 +117,37 @@ func (g *asymptotesGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		b := randRange(ctx.Difficulty, 1, 9)
 		d := randRange(ctx.Difficulty, 1, 9)
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is the horizontal asymptote of \\(f(x)=\\frac{%dx%+d}{%dx%+d}\\)?", a, b, c, d),
+			Question:    fmt.Sprintf("Qual é a assíntota horizontal de \\(f(x)=\\frac{%dx%+d}{%dx%+d}\\)?", a, b, c, d),
 			Answer:      fmt.Sprintf("y=%d", k),
-			Explanation: fmt.Sprintf("Both numerator and denominator are linear, so the end behaviour is the ratio of the leading coefficients: %d over %d is %d.", a, c, k),
+			Explanation: fmt.Sprintf("Tanto o numerador quanto o denominador são lineares, então o comportamento no infinito é a razão dos coeficientes principais: %d sobre %d é %d.", a, c, k),
 		}
 	case 2:
 		p := randRange(ctx.Difficulty, 1, 3)
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is the horizontal asymptote of \\(f(x)=\\frac{1}{x^{%d}}\\)?", p),
+			Question:    fmt.Sprintf("Qual é a assíntota horizontal de \\(f(x)=\\frac{1}{x^{%d}}\\)?", p),
 			Answer:      "y=0",
-			Explanation: "The denominator grows without bound, so the values approach zero from above: the horizontal asymptote is the x-axis.",
+			Explanation: "O denominador cresce sem limite, então os valores se aproximam de zero por cima: a assíntota horizontal é o eixo x.",
 		}
 	case 3:
 		return limitChoice(
-			"Can the graph of a function cross its horizontal asymptote?",
-			"yes",
-			"An asymptote describes end behaviour, not a barrier. A function may cross the line and still approach it as x grows.",
-			"no",
+			"O gráfico de uma função pode cruzar sua assíntota horizontal?",
+			"sim",
+			"Uma assíntota descreve o comportamento no infinito, não uma barreira. Uma função pode cruzar a reta e ainda se aproximar dela à medida que x cresce.",
+			"não",
 		)
 	case 4:
 		return limitChoice(
-			"Does \\(f(x)=\\frac{x^{2}+1}{x-3}\\) have a horizontal asymptote?",
-			"no",
-			"The numerator has higher degree than the denominator, so the values grow without bound in both directions.",
-			"yes",
+			"\\(f(x)=\\frac{x^{2}+1}{x-3}\\) tem uma assíntota horizontal?",
+			"não",
+			"O numerador tem grau maior que o denominador, então os valores crescem sem limite em ambas as direções.",
+			"sim",
 		)
 	default:
 		a := randRange(ctx.Difficulty, 2, 7)
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is the vertical asymptote of \\(f(x)=\\frac{x+1}{x%+d}\\)?", -a),
+			Question:    fmt.Sprintf("Qual é a assíntota vertical de \\(f(x)=\\frac{x+1}{x%+d}\\)?", -a),
 			Answer:      fmt.Sprintf("x=%d", a),
-			Explanation: fmt.Sprintf("The denominator vanishes at \\(x=%d\\), and the numerator there is %d, which is not zero, so the line is a vertical asymptote.", a, 1-a),
+			Explanation: fmt.Sprintf("O denominador se anula em \\(x=%d\\), e o numerador nesse ponto é %d, que não é zero, então a reta é uma assíntota vertical.", a, 1-a),
 		}
 	}
 }
@@ -159,41 +159,41 @@ func (g *lhopitalGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	switch rand.Intn(6) {
 	case 0:
 		return generator.Problem{
-			Question:    fmt.Sprintf("Find \\(\\lim_{x\\to 0} \\frac{\\sin(%dx)}{x}\\) using L'Hôpital's rule.", k),
+			Question:    fmt.Sprintf("Calcule \\(\\lim_{x\\to 0} \\frac{\\sin(%dx)}{x}\\) usando a regra de L'Hôpital.", k),
 			Answer:      strconv.Itoa(k),
-			Explanation: fmt.Sprintf("Both numerator and denominator tend to 0. Differentiating gives \\(%d\\cos(%dx)\\) over 1, which tends to %d.", k, k, k),
+			Explanation: fmt.Sprintf("Tanto o numerador quanto o denominador tendem a 0. Derivando, obtém-se \\(%d\\cos(%dx)\\) sobre 1, que tende a %d.", k, k, k),
 		}
 	case 1:
 		return generator.Problem{
-			Question:    fmt.Sprintf("Find \\(\\lim_{x\\to 0} \\frac{e^{%dx}-1}{x}\\) using L'Hôpital's rule.", k),
+			Question:    fmt.Sprintf("Calcule \\(\\lim_{x\\to 0} \\frac{e^{%dx}-1}{x}\\) usando a regra de L'Hôpital.", k),
 			Answer:      strconv.Itoa(k),
-			Explanation: fmt.Sprintf("This is 0 over 0. Differentiating gives \\(%de^{%dx}\\) over 1, which tends to %d.", k, k, k),
+			Explanation: fmt.Sprintf("Isto é 0 sobre 0. Derivando, obtém-se \\(%de^{%dx}\\) sobre 1, que tende a %d.", k, k, k),
 		}
 	case 2:
 		return generator.Problem{
-			Question:    fmt.Sprintf("Find \\(\\lim_{x\\to 0} \\frac{\\ln(1+%dx)}{x}\\) using L'Hôpital's rule.", k),
+			Question:    fmt.Sprintf("Calcule \\(\\lim_{x\\to 0} \\frac{\\ln(1+%dx)}{x}\\) usando a regra de L'Hôpital.", k),
 			Answer:      strconv.Itoa(k),
-			Explanation: fmt.Sprintf("This is 0 over 0. The derivative of the numerator is \\(%d/(1+%dx)\\), which tends to %d over 1.", k, k, k),
+			Explanation: fmt.Sprintf("Isto é 0 sobre 0. A derivada do numerador é \\(%d/(1+%dx)\\), que tende a %d sobre 1.", k, k, k),
 		}
 	case 3:
 		p := randRange(ctx.Difficulty, 1, 3)
 		return generator.Problem{
-			Question:    fmt.Sprintf("Find \\(\\lim_{x\\to\\infty} \\frac{x^{%d}}{e^{%dx}}\\) using L'Hôpital's rule.", p, k),
+			Question:    fmt.Sprintf("Calcule \\(\\lim_{x\\to\\infty} \\frac{x^{%d}}{e^{%dx}}\\) usando a regra de L'Hôpital.", p, k),
 			Answer:      "0",
-			Explanation: "The exponential grows faster than any power, so after finitely many applications the numerator becomes a constant and the denominator keeps its exponential factor: the limit is 0.",
+			Explanation: "A exponencial cresce mais rápido que qualquer potência, então após finitas aplicações o numerador se torna uma constante e o denominador mantém seu fator exponencial: o limite é 0.",
 		}
 	case 4:
 		return generator.Problem{
-			Question:    fmt.Sprintf("Find \\(\\lim_{x\\to 0} \\frac{1-\\cos(%dx)}{x^{2}}\\) using L'Hôpital's rule.", k),
+			Question:    fmt.Sprintf("Calcule \\(\\lim_{x\\to 0} \\frac{1-\\cos(%dx)}{x^{2}}\\) usando a regra de L'Hôpital.", k),
 			Answer:      fmt.Sprintf("%d/2", k*k),
-			Explanation: fmt.Sprintf("Two applications: the first gives \\(%d\\sin(%dx)/(2x)\\) after rewriting, the second leaves \\(%d\\cos(%dx)/2\\), which is %d/2 at zero.", k, k, k*k, k, k*k),
+			Explanation: fmt.Sprintf("Duas aplicações: a primeira dá \\(%d\\sin(%dx)/(2x)\\) após reescrever, a segunda deixa \\(%d\\cos(%dx)/2\\), que é %d/2 em zero.", k, k, k*k, k, k*k),
 		}
 	default:
 		return limitChoice(
-			"Does L'Hôpital's rule apply directly to a limit of the form \\(1/0\\)?",
-			"no",
-			"The rule requires an indeterminate form such as 0/0 or infinity over infinity. A nonzero numerator over a vanishing denominator diverges.",
-			"yes",
+			"A regra de L'Hôpital se aplica diretamente a um limite da forma \\(1/0\\)?",
+			"não",
+			"A regra exige uma forma indeterminada como 0/0 ou infinito sobre infinito. Um numerador não nulo sobre um denominador que se anula diverge.",
+			"sim",
 		)
 	}
 }
@@ -206,37 +206,37 @@ func (g *squeezeGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		p := randRange(ctx.Difficulty, 1, 3)
 		c := randRange(ctx.Difficulty, 1, 6)
 		return generator.Problem{
-			Question:    fmt.Sprintf("Find \\(\\lim_{x\\to 0} %dx^{%d}\\sin(1/x)\\).", c, p),
+			Question:    fmt.Sprintf("Calcule \\(\\lim_{x\\to 0} %dx^{%d}\\sin(1/x)\\).", c, p),
 			Answer:      "0",
-			Explanation: fmt.Sprintf("The sine factor is bounded between -1 and 1, so the expression lies between \\(-%dx^{%d}\\) and \\(%dx^{%d}\\). Both bounds tend to 0, so the limit is 0.", c, p, c, p),
+			Explanation: fmt.Sprintf("O fator seno é limitado entre -1 e 1, então a expressão fica entre \\(-%dx^{%d}\\) e \\(%dx^{%d}\\). Ambos os limitantes tendem a 0, então o limite é 0.", c, p, c, p),
 		}
 	case 1:
 		k := randRange(ctx.Difficulty, 2, 7)
 		return generator.Problem{
-			Question:    fmt.Sprintf("Find \\(\\lim_{x\\to 0} x\\cos(%d/x)\\).", k),
+			Question:    fmt.Sprintf("Calcule \\(\\lim_{x\\to 0} x\\cos(%d/x)\\).", k),
 			Answer:      "0",
-			Explanation: fmt.Sprintf("The cosine factor stays between -1 and 1, so the expression is trapped between \\(-x\\) and \\(x\\), and both tend to 0 as \\(x\\to 0\\)."),
+			Explanation: fmt.Sprintf("O fator cosseno permanece entre -1 e 1, então a expressão fica presa entre \\(-x\\) e \\(x\\), e ambos tendem a 0 quando \\(x\\to 0\\)."),
 		}
 	case 2:
 		k := randRange(ctx.Difficulty, 2, 6)
 		return generator.Problem{
-			Question:    fmt.Sprintf("Find \\(\\lim_{x\\to 0} \\frac{\\sin(%dx)}{x}\\) by squeezing between cosines.", k),
+			Question:    fmt.Sprintf("Calcule \\(\\lim_{x\\to 0} \\frac{\\sin(%dx)}{x}\\) por confronto entre cossenos.", k),
 			Answer:      strconv.Itoa(k),
-			Explanation: fmt.Sprintf("For small \\(x\\), \\(\\cos(%dx)\\) traps \\(\\sin(%dx)/x\\) between two cosines, and both tend to %d as \\(x\\to 0\\).", k, k, k),
+			Explanation: fmt.Sprintf("Para \\(x\\) pequeno, \\(\\cos(%dx)\\) prende \\(\\sin(%dx)/x\\) entre dois cossenos, e ambos tendem a %d quando \\(x\\to 0\\).", k, k, k),
 		}
 	case 3:
 		return limitChoice(
-			"If \\(g(x)\\le f(x)\\le h(x)\\) and \\(\\lim g=\\lim h=L\\), must \\(\\lim f\\) exist?",
-			"yes",
-			"The two bounds force the value: for any tolerance, f is trapped within it once both bounds are close enough to L.",
-			"no",
+			"Se \\(g(x)\\le f(x)\\le h(x)\\) e \\(\\lim g=\\lim h=L\\), \\(\\lim f\\) deve existir?",
+			"sim",
+			"Os dois limitantes forçam o valor: para qualquer tolerância, f fica presa dentro dela assim que ambos os limitantes ficam suficientemente próximos de L.",
+			"não",
 		)
 	default:
 		return limitChoice(
-			"If \\(\\lim g=1\\) and \\(\\lim h=2\\), can the squeeze theorem conclude that \\(\\lim f\\) exists?",
-			"no",
-			"The bounds must agree. A growing gap to cover tells you nothing about where f settles.",
-			"yes",
+			"Se \\(\\lim g=1\\) e \\(\\lim h=2\\), o teorema do confronto pode concluir que \\(\\lim f\\) existe?",
+			"não",
+			"Os limitantes devem coincidir. Uma lacuna crescente a cobrir não diz nada sobre onde f se estabiliza.",
+			"sim",
 		)
 	}
 }
@@ -248,45 +248,45 @@ func (g *supremumGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	case 0:
 		c := randRange(ctx.Difficulty, 2, 9)
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is the supremum of the set \\(\\{%d-%d/n : n \\in \\mathbb{N}\\}\\)?", c, c),
+			Question:    fmt.Sprintf("Qual é o supremo do conjunto \\(\\{%d-%d/n : n \\in \\mathbb{N}\\}\\)?", c, c),
 			Answer:      strconv.Itoa(c),
-			Explanation: fmt.Sprintf("Every element is below %d and the elements approach it from below, so %d is the least upper bound. It is not in the set, because no finite \\(n\\) attains it.", c, c),
+			Explanation: fmt.Sprintf("Todo elemento é menor que %d e os elementos se aproximam dele por baixo, então %d é a menor cota superior. Ele não pertence ao conjunto, pois nenhum \\(n\\) finito o atinge.", c, c),
 		}
 	case 1:
 		c := randRange(ctx.Difficulty, 2, 9)
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is the infimum of the set \\(\\{%d/n : n \\in \\mathbb{N}\\}\\)?", c),
+			Question:    fmt.Sprintf("Qual é o ínfimo do conjunto \\(\\{%d/n : n \\in \\mathbb{N}\\}\\)?", c),
 			Answer:      "0",
-			Explanation: "The elements are positive and shrink towards 0, so 0 is the greatest lower bound. It is not attained.",
+			Explanation: "Os elementos são positivos e diminuem em direção a 0, então 0 é a maior cota inferior. Ele não é atingido.",
 		}
 	case 2:
 		a := randRange(ctx.Difficulty, 2, 12)
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is \\(\\sup\\{x \\in \\mathbb{R} : x^{2}<%d\\}\\)? (enter as sqrt(...))", a),
+			Question:    fmt.Sprintf("Qual é \\(\\sup\\{x \\in \\mathbb{R} : x^{2}<%d\\}\\)? (insira como sqrt(...))", a),
 			Answer:      fmt.Sprintf("sqrt(%d)", a),
-			Explanation: fmt.Sprintf("The set is the open interval between \\(-\\sqrt{%d}\\) and \\(\\sqrt{%d}\\). The least upper bound is \\(\\sqrt{%d}\\), which the strict inequality excludes from the set.", a, a, a),
+			Explanation: fmt.Sprintf("O conjunto é o intervalo aberto entre \\(-\\sqrt{%d}\\) e \\(\\sqrt{%d}\\). A menor cota superior é \\(\\sqrt{%d}\\), que a desigualdade estrita exclui do conjunto.", a, a, a),
 		}
 	case 3:
 		a := randRange(ctx.Difficulty, 1, 8)
 		b := randRange(ctx.Difficulty, 2, 9)
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is the infimum of the set \\(\\{%d+%d/n : n \\in \\mathbb{N}\\}\\)?", a, b),
+			Question:    fmt.Sprintf("Qual é o ínfimo do conjunto \\(\\{%d+%d/n : n \\in \\mathbb{N}\\}\\)?", a, b),
 			Answer:      strconv.Itoa(a),
-			Explanation: fmt.Sprintf("Every element exceeds %d, and the elements approach it as \\(n\\) grows, so %d is the greatest lower bound.", a, a),
+			Explanation: fmt.Sprintf("Todo elemento excede %d, e os elementos se aproximam dele conforme \\(n\\) cresce, então %d é a maior cota inferior.", a, a),
 		}
 	case 4:
 		return limitChoice(
-			"Is the supremum of a set always an element of the set?",
-			"no",
-			"An open interval has a supremum at its endpoint, and that endpoint is not in the set.",
-			"yes",
+			"O supremo de um conjunto é sempre um elemento do conjunto?",
+			"não",
+			"Um intervalo aberto tem supremo em seu extremo, e esse extremo não pertence ao conjunto.",
+			"sim",
 		)
 	default:
 		return limitChoice(
-			"If a set has a maximum, is that maximum equal to its supremum?",
-			"yes",
-			"A maximum is an upper bound that belongs to the set, so no smaller bound can work.",
-			"no",
+			"Se um conjunto tem máximo, esse máximo é igual ao seu supremo?",
+			"sim",
+			"Um máximo é uma cota superior que pertence ao conjunto, então nenhuma cota menor pode funcionar.",
+			"não",
 		)
 	}
 }

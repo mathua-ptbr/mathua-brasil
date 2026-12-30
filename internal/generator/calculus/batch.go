@@ -65,27 +65,27 @@ func (g *hyperbolicDerivGen) Generate(ctx generator.GeneratorContext) generator.
 		switch rand.Intn(3) {
 		case 0:
 			rule = "sinh"
-			question = fmt.Sprintf("Differentiate f(x) = sinh(%s) with respect to x. (enter an expression)", hypArg(a))
+			question = fmt.Sprintf("Derive f(x) = senh(%s) em relação a x. (insira uma expressão)", hypArg(a))
 			answer = hypScaled(a, "cosh")
 			if a == 1 {
-				reason = "The derivative of sinh is cosh: d/dx sinh(x) = cosh(x)."
+				reason = "A derivada de senh é cosh: d/dx senh(x) = cosh(x)."
 			} else {
-				reason = fmt.Sprintf("The derivative of sinh is cosh, and the chain rule multiplies by the inner derivative %d when the argument is %dx.", a, a)
+				reason = fmt.Sprintf("A derivada de senh é cosh, e a regra da cadeia multiplica pela derivada interna %d quando o argumento é %dx.", a, a)
 			}
 		case 1:
 			rule = "cosh"
-			question = fmt.Sprintf("Differentiate f(x) = cosh(%s) with respect to x. (enter an expression)", hypArg(a))
+			question = fmt.Sprintf("Derive f(x) = cosh(%s) em relação a x. (insira uma expressão)", hypArg(a))
 			answer = hypScaled(a, "sinh")
 			if a == 1 {
-				reason = "The derivative of cosh is sinh, with no sign change: d/dx cosh(x) = sinh(x)."
+				reason = "A derivada de cosh é senh, sem mudança de sinal: d/dx cosh(x) = senh(x)."
 			} else {
-				reason = fmt.Sprintf("The derivative of cosh is sinh, with no sign change, and the chain rule multiplies by %d when the argument is %dx.", a, a)
+				reason = fmt.Sprintf("A derivada de cosh é senh, sem mudança de sinal, e a regra da cadeia multiplica por %d quando o argumento é %dx.", a, a)
 			}
 		default:
 			rule = "tanh"
-			question = fmt.Sprintf("Differentiate f(x) = tanh(%s) with respect to x. (enter an expression)", hypArg(a))
+			question = fmt.Sprintf("Derive f(x) = tgh(%s) em relação a x. (insira uma expressão)", hypArg(a))
 			answer = hypTanh(a)
-			reason = fmt.Sprintf("d/dx tanh(u) = sech^2(u) u', so tanh(%s) differentiates to %s.", hypArg(a), answer)
+			reason = fmt.Sprintf("d/dx tgh(u) = sech^2(u) u', então tgh(%s) se deriva como %s.", hypArg(a), answer)
 		}
 		facts["a"] = strconv.Itoa(a)
 	case 2:
@@ -93,23 +93,23 @@ func (g *hyperbolicDerivGen) Generate(ctx generator.GeneratorContext) generator.
 		n := randRange(ctx.Difficulty, 2, 8)
 		if rand.Intn(2) == 0 {
 			rule = "sinh_chain"
-			question = fmt.Sprintf("Differentiate f(x) = sinh(x^%d) with respect to x. (enter an expression)", n)
+			question = fmt.Sprintf("Derive f(x) = senh(x^%d) em relação a x. (insira uma expressão)", n)
 			answer = hypChain(n, "cosh")
-			reason = fmt.Sprintf("The chain rule gives cosh(x^%d) times the derivative %d x^%d of the inner function.", n, n, n-1)
+			reason = fmt.Sprintf("A regra da cadeia dá cosh(x^%d) vezes a derivada %d x^%d da função interna.", n, n, n-1)
 		} else {
 			rule = "cosh_chain"
-			question = fmt.Sprintf("Differentiate f(x) = cosh(x^%d) with respect to x. (enter an expression)", n)
+			question = fmt.Sprintf("Derive f(x) = cosh(x^%d) em relação a x. (insira uma expressão)", n)
 			answer = hypChain(n, "sinh")
-			reason = fmt.Sprintf("The chain rule gives sinh(x^%d) times the derivative %d x^%d of the inner function.", n, n, n-1)
+			reason = fmt.Sprintf("A regra da cadeia dá senh(x^%d) vezes a derivada %d x^%d da função interna.", n, n, n-1)
 		}
 		facts["n"] = strconv.Itoa(n)
 	default:
 		// The reciprocal argument keeps the answer a genuine fraction.
 		a := randRange(ctx.Difficulty, 2, 16)
 		rule = "tanh_chain"
-		question = fmt.Sprintf("Differentiate f(x) = tanh(x/%d) with respect to x. (enter an expression)", a)
+		question = fmt.Sprintf("Derive f(x) = tgh(x/%d) em relação a x. (insira uma expressão)", a)
 		answer = fmt.Sprintf("(1/%d)/cosh(x/%d)^2", a, a)
-		reason = fmt.Sprintf("The derivative is sech^2(x/%d) times the inner derivative 1/%d, giving (1/%d)/cosh(x/%d)^2.", a, a, a, a)
+		reason = fmt.Sprintf("A derivada é sech^2(x/%d) vezes a derivada interna 1/%d, resultando em (1/%d)/cosh(x/%d)^2.", a, a, a, a)
 		facts["a"] = strconv.Itoa(a)
 	}
 	facts["rule"] = rule
@@ -175,64 +175,64 @@ func (g *parametricSecondGen) Generate(ctx generator.GeneratorContext) generator
 	}
 	claims := []claim{
 		{
-			question: "At a point on a parametric curve, x' = 1, y' = 2, x'' = 0 and y'' = 2. What is d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (enter a number)",
+			question: "Em um ponto de uma curva paramétrica, x' = 1, y' = 2, x'' = 0 e y'' = 2. Qual é d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (insira um número)",
 			answer:   "2", xp: 1, yp: 2, xpp: 0, ypp: 2,
-			reason: "The numerator is 1*2 - 2*0 = 2, and the denominator is 1, so the second derivative is 2.",
+			reason: "O numerador é 1*2 - 2*0 = 2, e o denominador é 1, então a segunda derivada é 2.",
 		},
 		{
-			question: "At a point on a parametric curve, x' = 2, y' = 3, x'' = 2 and y'' = 6. What is d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (enter a decimal)",
+			question: "Em um ponto de uma curva paramétrica, x' = 2, y' = 3, x'' = 2 e y'' = 6. Qual é d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (insira um decimal)",
 			answer:   "0.75", xp: 2, yp: 3, xpp: 2, ypp: 6,
-			reason: "The numerator is 2*6 - 3*2 = 6, and the denominator is 8, so the second derivative is 0.75.",
+			reason: "O numerador é 2*6 - 3*2 = 6, e o denominador é 8, então a segunda derivada é 0,75.",
 		},
 		{
-			question: "At a point on a parametric curve, x' = -1, y' = 0, x'' = 0 and y'' = -1. What is d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (enter a number)",
+			question: "Em um ponto de uma curva paramétrica, x' = -1, y' = 0, x'' = 0 e y'' = -1. Qual é d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (insira um número)",
 			answer:   "-1", xp: -1, yp: 0, xpp: 0, ypp: -1,
-			reason: "The numerator is (-1)(-1) - 0 = 1, and the denominator is -1, so the second derivative is -1.",
+			reason: "O numerador é (-1)(-1) - 0 = 1, e o denominador é -1, então a segunda derivada é -1.",
 		},
 		{
-			question: "At a point on a parametric curve, x' = 1, y' = 12, x'' = 0 and y'' = 12. What is d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (enter a number)",
+			question: "Em um ponto de uma curva paramétrica, x' = 1, y' = 12, x'' = 0 e y'' = 12. Qual é d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (insira um número)",
 			answer:   "12", xp: 1, yp: 12, xpp: 0, ypp: 12,
-			reason: "The numerator is 12 and the denominator is 1, so the second derivative is 12.",
+			reason: "O numerador é 12 e o denominador é 1, então a segunda derivada é 12.",
 		},
 		{
-			question: "At a point on a parametric curve, x' = 1, y' = 2, x'' = 1 and y'' = 4. What is d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (enter a number)",
+			question: "Em um ponto de uma curva paramétrica, x' = 1, y' = 2, x'' = 1 e y'' = 4. Qual é d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (insira um número)",
 			answer:   "2", xp: 1, yp: 2, xpp: 1, ypp: 4,
-			reason: "The numerator is 1*4 - 2*1 = 2, and the denominator is 1, so the second derivative is 2.",
+			reason: "O numerador é 1*4 - 2*1 = 2, e o denominador é 1, então a segunda derivada é 2.",
 		},
 		{
-			question: "At a point on a parametric curve, x' = 4, y' = 1, x'' = 2 and y'' = 0. What is d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (enter a decimal)",
+			question: "Em um ponto de uma curva paramétrica, x' = 4, y' = 1, x'' = 2 e y'' = 0. Qual é d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (insira um decimal)",
 			answer:   "-0.03125", xp: 4, yp: 1, xpp: 2, ypp: 0,
-			reason: "The numerator is 0 - 2 = -2, and the denominator is 64, so the second derivative is -0.03125.",
+			reason: "O numerador é 0 - 2 = -2, e o denominador é 64, então a segunda derivada é -0,03125.",
 		},
 		{
-			question: "At a point on a parametric curve, x' = 1, y' = 1, x'' = 0 and y'' = 3. What is d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (enter a number)",
+			question: "Em um ponto de uma curva paramétrica, x' = 1, y' = 1, x'' = 0 e y'' = 3. Qual é d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (insira um número)",
 			answer:   "3", xp: 1, yp: 1, xpp: 0, ypp: 3,
-			reason: "The numerator is 1*3 - 1*0 = 3, and the denominator is 1, so the second derivative is 3.",
+			reason: "O numerador é 1*3 - 1*0 = 3, e o denominador é 1, então a segunda derivada é 3.",
 		},
 		{
-			question: "At a point on a parametric curve, x' = 1, y' = 2, x'' = 0 and y'' = 5. What is d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (enter a number)",
+			question: "Em um ponto de uma curva paramétrica, x' = 1, y' = 2, x'' = 0 e y'' = 5. Qual é d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (insira um número)",
 			answer:   "5", xp: 1, yp: 2, xpp: 0, ypp: 5,
-			reason: "The numerator is 1*5 - 2*0 = 5, and the denominator is 1, so the second derivative is 5.",
+			reason: "O numerador é 1*5 - 2*0 = 5, e o denominador é 1, então a segunda derivada é 5.",
 		},
 		{
-			question: "At a point on a parametric curve, x' = 1, y' = 1, x'' = 0 and y'' = 7. What is d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (enter a number)",
+			question: "Em um ponto de uma curva paramétrica, x' = 1, y' = 1, x'' = 0 e y'' = 7. Qual é d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (insira um número)",
 			answer:   "7", xp: 1, yp: 1, xpp: 0, ypp: 7,
-			reason: "The numerator is 1*7 - 1*0 = 7, and the denominator is 1, so the second derivative is 7.",
+			reason: "O numerador é 1*7 - 1*0 = 7, e o denominador é 1, então a segunda derivada é 7.",
 		},
 		{
-			question: "At a point on a parametric curve, x' = 1, y' = 3, x'' = 0 and y'' = 1. What is d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (enter a number)",
+			question: "Em um ponto de uma curva paramétrica, x' = 1, y' = 3, x'' = 0 e y'' = 1. Qual é d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (insira um número)",
 			answer:   "1", xp: 1, yp: 3, xpp: 0, ypp: 1,
-			reason: "The numerator is 1*1 - 3*0 = 1, and the denominator is 1, so the second derivative is 1.",
+			reason: "O numerador é 1*1 - 3*0 = 1, e o denominador é 1, então a segunda derivada é 1.",
 		},
 		{
-			question: "At a point on a parametric curve, x' = 1, y' = 3, x'' = 1 and y'' = 9. What is d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (enter a number)",
+			question: "Em um ponto de uma curva paramétrica, x' = 1, y' = 3, x'' = 1 e y'' = 9. Qual é d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (insira um número)",
 			answer:   "6", xp: 1, yp: 3, xpp: 1, ypp: 9,
-			reason: "The numerator is 1*9 - 3*1 = 6, and the denominator is 1, so the second derivative is 6.",
+			reason: "O numerador é 1*9 - 3*1 = 6, e o denominador é 1, então a segunda derivada é 6.",
 		},
 		{
-			question: "At a point on a parametric curve, x' = 1, y' = 2, x'' = 2 and y'' = 8. What is d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (enter a number)",
+			question: "Em um ponto de uma curva paramétrica, x' = 1, y' = 2, x'' = 2 e y'' = 8. Qual é d^2y/dx^2 = (x'y'' - y'x'')/(x')^3? (insira um número)",
 			answer:   "4", xp: 1, yp: 2, xpp: 2, ypp: 8,
-			reason: "The numerator is 1*8 - 2*2 = 4, and the denominator is 1, so the second derivative is 4.",
+			reason: "O numerador é 1*8 - 2*2 = 4, e o denominador é 1, então a segunda derivada é 4.",
 		},
 	}
 	c := claims[rand.Intn(len(claims))]
@@ -285,26 +285,26 @@ func (g *finiteDifferenceGen) Generate(ctx generator.GeneratorContext) generator
 	case "forward":
 		formula = "(f(x+h) - f(x))/h"
 		value = (f(x+h) - f(x)) / h
-		reason = fmt.Sprintf("f(%s) = %s and f(%s) = %s, so (%s - %s)/%s = %s.",
+		reason = fmt.Sprintf("f(%s) = %s e f(%s) = %s, então (%s - %s)/%s = %s.",
 			formatBatchValue(x+h), formatBatchValue(f(x+h)), formatBatchValue(x), formatBatchValue(f(x)),
 			formatBatchValue(f(x+h)), formatBatchValue(f(x)), formatBatchValue(h), formatBatchValue(value))
 	case "backward":
 		formula = "(f(x) - f(x-h))/h"
 		value = (f(x) - f(x-h)) / h
-		reason = fmt.Sprintf("f(%s) = %s and f(%s) = %s, so (%s - %s)/%s = %s.",
+		reason = fmt.Sprintf("f(%s) = %s e f(%s) = %s, então (%s - %s)/%s = %s.",
 			formatBatchValue(x), formatBatchValue(f(x)), formatBatchValue(x-h), formatBatchValue(f(x-h)),
 			formatBatchValue(f(x)), formatBatchValue(f(x-h)), formatBatchValue(h), formatBatchValue(value))
 	default:
 		method = "central"
 		formula = "(f(x+h) - f(x-h))/(2h)"
 		value = (f(x+h) - f(x-h)) / (2 * h)
-		reason = fmt.Sprintf("f(%s) = %s and f(%s) = %s, so (%s - %s)/%s = %s.",
+		reason = fmt.Sprintf("f(%s) = %s e f(%s) = %s, então (%s - %s)/%s = %s.",
 			formatBatchValue(x+h), formatBatchValue(f(x+h)), formatBatchValue(x-h), formatBatchValue(f(x-h)),
 			formatBatchValue(f(x+h)), formatBatchValue(f(x-h)), formatBatchValue(2*h), formatBatchValue(value))
 	}
 	answer := formatBatchValue(value)
 	return generator.Problem{
-		Question: fmt.Sprintf("Use the %s difference %s for f(x) = %s at x = %s with h = %s. What is the estimate? (enter a decimal)",
+		Question: fmt.Sprintf("Use a diferença %s %s para f(x) = %s em x = %s com h = %s. Qual é a estimativa? (insira um decimal)",
 			method, formula, functionLabel, formatBatchValue(x), formatBatchValue(h)),
 		Answer:      answer,
 		Explanation: reason,
@@ -328,14 +328,14 @@ func (g *polarArcLengthGen) Generate(ctx generator.GeneratorContext) generator.P
 	if rand.Intn(4) == 0 {
 		b0 := "pi"
 		answer := "4"
-		reason := "The integrand simplifies to 2*cos(theta/2), whose integral from 0 to pi is 4."
+		reason := "O integrando simplifica para 2*cos(theta/2), cuja integral de 0 a pi é 4."
 		if rand.Intn(2) == 1 {
 			b0 = "2*pi"
 			answer = "8"
-			reason = "The full cardioid has arc length 8: twice the half-cardioid length 4."
+			reason = "A cardióide completa tem comprimento de arco 8: o dobro do comprimento da meia cardióide 4."
 		}
 		return generator.Problem{
-			Question:    fmt.Sprintf("The cardioid r = 1 + cos(theta) is traced from theta = 0 to theta = %s. What is its arc length L = integral of sqrt(r^2 + (dr/dtheta)^2) dtheta? (enter a number)", b0),
+			Question:    fmt.Sprintf("A cardióide r = 1 + cos(theta) é traçada de theta = 0 a theta = %s. Qual é o seu comprimento de arco L = integral de sqrt(r^2 + (dr/dtheta)^2) dtheta? (insira um número)", b0),
 			Answer:      answer,
 			Explanation: reason,
 			Facts: map[string]string{
@@ -346,9 +346,9 @@ func (g *polarArcLengthGen) Generate(ctx generator.GeneratorContext) generator.P
 	a := 1 + rand.Intn(12)
 	answer := strconv.Itoa(a)
 	return generator.Problem{
-		Question:    fmt.Sprintf("The polar curve r = %d*sec(theta) is traced from theta = 0 to theta = pi/4. What is its arc length L = integral of sqrt(r^2 + (dr/dtheta)^2) dtheta? (enter a number)", a),
+		Question:    fmt.Sprintf("A curva polar r = %d*sec(theta) é traçada de theta = 0 a theta = pi/4. Qual é o seu comprimento de arco L = integral de sqrt(r^2 + (dr/dtheta)^2) dtheta? (insira um número)", a),
 		Answer:      answer,
-		Explanation: fmt.Sprintf("The integrand is %d*sec^2(theta), so L = %d tan(theta) from 0 to pi/4 = %d.", a, a, a),
+		Explanation: fmt.Sprintf("O integrando é %d*sec^2(theta), então L = %d tan(theta) de 0 a pi/4 = %d.", a, a, a),
 		Facts: map[string]string{
 			"kind": "sec", "a": strconv.Itoa(a), "b0": "pi/4", "answer": answer,
 		},
@@ -373,10 +373,10 @@ func (g *torsionGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	rppp := [3]int{0, 0, m * a * b}
 	answer := strconv.Itoa(m)
 	return generator.Problem{
-		Question: fmt.Sprintf("A regular space curve has r' = %s, r'' = %s and r''' = %s at a point. What is its torsion tau = ((r' x r'') . r''')/|r' x r''|^2? (enter a number)",
+		Question: fmt.Sprintf("Uma curva espacial regular tem r' = %s, r'' = %s e r''' = %s em um ponto. Qual é a sua torção tau = ((r' x r'') . r''')/|r' x r''|^2? (insira um número)",
 			frenetString(rp), frenetString(rpp), frenetString(rppp)),
 		Answer: answer,
-		Explanation: fmt.Sprintf("r' x r'' = (0, 0, %d), its squared length is %d, and the dot product with r''' is %d, so tau = %d/%d = %s.",
+		Explanation: fmt.Sprintf("r' x r'' = (0, 0, %d), seu comprimento ao quadrado é %d, e o produto escalar com r''' é %d, então tau = %d/%d = %s.",
 			a*b, a*a*b*b, m*a*a*b*b, m*a*a*b*b, a*a*b*b, answer),
 		Facts: map[string]string{
 			"rp":     frenetFactsString(rp),
@@ -438,10 +438,10 @@ func (g *frenetGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		normal[0], normal[1], normal[2],
 		binormal[0], binormal[1], binormal[2])
 	return generator.Problem{
-		Question: fmt.Sprintf("For a regular space curve with r' = %s and r'' = %s at a point, the Frenet frame is (T, N, B) with T = r'/|r'|, B = (r' x r'')/|r' x r''| and N = B x T. Enter the nine components in the order (Tx, Ty, Tz, Nx, Ny, Nz, Bx, By, Bz).",
+		Question: fmt.Sprintf("Para uma curva espacial regular com r' = %s e r'' = %s em um ponto, o referencial de Frenet é (T, N, B) com T = r'/|r'|, B = (r' x r'')/|r' x r''| e N = B x T. Insira as nove componentes na ordem (Tx, Ty, Tz, Nx, Ny, Nz, Bx, By, Bz).",
 			frenetString(rp), frenetString(rpp)),
 		Answer: answer,
-		Explanation: fmt.Sprintf("r' is already a unit vector, so T = %s. r' x r'' = %s has length %d, so B = %s. Then N = B x T = %s, which points the same way as the component of r'' perpendicular to T.",
+		Explanation: fmt.Sprintf("r' já é um vetor unitário, então T = %s. r' x r'' = %s tem comprimento %d, então B = %s. Então N = B x T = %s, que aponta na mesma direção que a componente de r'' perpendicular a T.",
 			frenetString(tangent), frenetString(cross), norm, frenetString(binormal), frenetString(normal)),
 		Facts: map[string]string{
 			"rp":     frenetFactsString(rp),
@@ -476,12 +476,12 @@ func (g *taylor2Gen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	hessianYY := fyy * dy * dy
 	hessian := 0.5 * (hessianXX + hessianXY + hessianYY)
 	return generator.Problem{
-		Question: fmt.Sprintf("At the expansion point, f = %s, fx = %s, fy = %s, fxx = %s, fxy = %s and fyy = %s. For dx = %s and dy = %s, what is the second-order Taylor approximation f + fx dx + fy dy + (1/2)(fxx dx^2 + 2 fxy dx dy + fyy dy^2)? (enter a decimal)",
+		Question: fmt.Sprintf("No ponto de expansão, f = %s, fx = %s, fy = %s, fxx = %s, fxy = %s e fyy = %s. Para dx = %s e dy = %s, qual é a aproximação de Taylor de segunda ordem f + fx dx + fy dy + (1/2)(fxx dx^2 + 2 fxy dx dy + fyy dy^2)? (insira um decimal)",
 			formatBatchValue(f0), formatBatchValue(fx), formatBatchValue(fy),
 			formatBatchValue(fxx), formatBatchValue(fxy), formatBatchValue(fyy),
 			formatBatchValue(dx), formatBatchValue(dy)),
 		Answer: answer,
-		Explanation: fmt.Sprintf("The linear part is %s + %s = %s and the Hessian part is 0.5(%s + %s + %s) = %s, so the value is %s.",
+		Explanation: fmt.Sprintf("A parte linear é %s + %s = %s e a parte hessiana é 0.5(%s + %s + %s) = %s, então o valor é %s.",
 			formatBatchValue(linearX), formatBatchValue(linearY), formatBatchValue(linearX+linearY),
 			formatBatchValue(hessianXX), formatBatchValue(hessianXY), formatBatchValue(hessianYY),
 			formatBatchValue(hessian), answer),
@@ -508,34 +508,34 @@ func (g *hydrostaticGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	}
 	claims := []claim{
 		{
-			question: "A vertical rectangular plate is 2 metres wide, with its top edge at depth 0 and its bottom edge at depth 3. Taking rho*g = 10, what is the hydrostatic force F = rho*g * integral from a to b of w*y dy? (enter a number)",
+			question: "Uma placa retangular vertical tem 2 metros de largura, com sua borda superior na profundidade 0 e sua borda inferior na profundidade 3. Tomando rho*g = 10, qual é a força hidrostática F = rho*g * integral de a a b de w*y dy? (insira um número)",
 			answer:   "90", w: 2, a: 0, b: 3,
-			reason: "The integral is 2 * (3^2 - 0^2)/2 = 9, so F = 10 * 9 = 90.",
+			reason: "A integral é 2 * (3^2 - 0^2)/2 = 9, então F = 10 * 9 = 90.",
 		},
 		{
-			question: "A vertical rectangular plate is 3 metres wide, with its top edge at depth 1 and its bottom edge at depth 3. Taking rho*g = 10, what is the hydrostatic force F = rho*g * integral from a to b of w*y dy? (enter a number)",
+			question: "Uma placa retangular vertical tem 3 metros de largura, com sua borda superior na profundidade 1 e sua borda inferior na profundidade 3. Tomando rho*g = 10, qual é a força hidrostática F = rho*g * integral de a a b de w*y dy? (insira um número)",
 			answer:   "120", w: 3, a: 1, b: 3,
-			reason: "The integral is 3 * (9 - 1)/2 = 12, so F = 10 * 12 = 120.",
+			reason: "A integral é 3 * (9 - 1)/2 = 12, então F = 10 * 12 = 120.",
 		},
 		{
-			question: "A vertical rectangular plate is 4 metres wide, with its top edge at depth 2 and its bottom edge at depth 4. Taking rho*g = 10, what is the hydrostatic force F = rho*g * integral from a to b of w*y dy? (enter a number)",
+			question: "Uma placa retangular vertical tem 4 metros de largura, com sua borda superior na profundidade 2 e sua borda inferior na profundidade 4. Tomando rho*g = 10, qual é a força hidrostática F = rho*g * integral de a a b de w*y dy? (insira um número)",
 			answer:   "240", w: 4, a: 2, b: 4,
-			reason: "The integral is 4 * (16 - 4)/2 = 24, so F = 10 * 24 = 240.",
+			reason: "A integral é 4 * (16 - 4)/2 = 24, então F = 10 * 24 = 240.",
 		},
 		{
-			question: "A vertical rectangular plate is 1 metre wide, with its top edge at depth 0 and its bottom edge at depth 4. Taking rho*g = 10, what is the hydrostatic force F = rho*g * integral from a to b of w*y dy? (enter a number)",
+			question: "Uma placa retangular vertical tem 1 metro de largura, com sua borda superior na profundidade 0 e sua borda inferior na profundidade 4. Tomando rho*g = 10, qual é a força hidrostática F = rho*g * integral de a a b de w*y dy? (insira um número)",
 			answer:   "80", w: 1, a: 0, b: 4,
-			reason: "The integral is 1 * (16 - 0)/2 = 8, so F = 10 * 8 = 80.",
+			reason: "A integral é 1 * (16 - 0)/2 = 8, então F = 10 * 8 = 80.",
 		},
 		{
-			question: "A vertical rectangular plate is 5 metres wide, with its top edge at depth 0 and its bottom edge at depth 2. Taking rho*g = 10, what is the hydrostatic force F = rho*g * integral from a to b of w*y dy? (enter a number)",
+			question: "Uma placa retangular vertical tem 5 metros de largura, com sua borda superior na profundidade 0 e sua borda inferior na profundidade 2. Tomando rho*g = 10, qual é a força hidrostática F = rho*g * integral de a a b de w*y dy? (insira um número)",
 			answer:   "100", w: 5, a: 0, b: 2,
-			reason: "The integral is 5 * (4 - 0)/2 = 10, so F = 10 * 10 = 100.",
+			reason: "A integral é 5 * (4 - 0)/2 = 10, então F = 10 * 10 = 100.",
 		},
 		{
-			question: "A vertical rectangular plate is 2 metres wide, with its top edge at depth 3 and its bottom edge at depth 5. Taking rho*g = 10, what is the hydrostatic force F = rho*g * integral from a to b of w*y dy? (enter a number)",
+			question: "Uma placa retangular vertical tem 2 metros de largura, com sua borda superior na profundidade 3 e sua borda inferior na profundidade 5. Tomando rho*g = 10, qual é a força hidrostática F = rho*g * integral de a a b de w*y dy? (insira um número)",
 			answer:   "160", w: 2, a: 3, b: 5,
-			reason: "The integral is 2 * (25 - 9)/2 = 16, so F = 10 * 16 = 160.",
+			reason: "A integral é 2 * (25 - 9)/2 = 16, então F = 10 * 16 = 160.",
 		},
 	}
 	// Draw the plate instead of reciting four of them. The depth gap is even so
@@ -546,10 +546,10 @@ func (g *hydrostaticGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	integral := w * (b*b - a*a) / 2
 	claims = append(claims,
 		claim{
-			question: fmt.Sprintf("A vertical rectangular plate is %d metres wide, with its top edge at depth %d and its bottom edge at depth %d. Taking rho*g = 10, what is the hydrostatic force? (enter a number)", w, a, b),
+			question: fmt.Sprintf("Uma placa retangular vertical tem %d metros de largura, com sua borda superior na profundidade %d e sua borda inferior na profundidade %d. Tomando rho*g = 10, qual é a força hidrostática? (insira um número)", w, a, b),
 			answer:   strconv.Itoa(10 * integral),
 			w:        w, a: a, b: b,
-			reason: fmt.Sprintf("The integral is %d * (%d^2 - %d^2)/2 = %d, so F = 10 * %d = %d.", w, b, a, integral, integral, 10*integral),
+			reason: fmt.Sprintf("A integral é %d * (%d^2 - %d^2)/2 = %d, então F = 10 * %d = %d.", w, b, a, integral, integral, 10*integral),
 		},
 	)
 	c := claims[rand.Intn(len(claims))]
@@ -578,62 +578,62 @@ func (g *pappusGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	}
 	claims := []claim{
 		{
-			question: "A plane region of area 6 has its centroid 5 units from an external axis that does not cut the region. Pappus's centroid theorem gives the volume swept as V = 2*pi*d*A. What is V? (enter an exact multiple of pi, such as 60*pi)",
+			question: "Uma região plana de área 6 tem seu centroide a 5 unidades de um eixo externo que não corta a região. O teorema do centroide de Pappus dá o volume gerado como V = 2*pi*d*A. Qual é V? (insira um múltiplo exato de pi, como 60*pi)",
 			answer:   "60*pi", area: 6, d: 5,
 			reason: "V = 2*pi*5*6 = 60*pi.",
 		},
 		{
-			question: "A plane region of area 4 has its centroid 3 units from an external axis that does not cut the region. Pappus's centroid theorem gives the volume swept as V = 2*pi*d*A. What is V? (enter an exact multiple of pi, such as 24*pi)",
+			question: "Uma região plana de área 4 tem seu centroide a 3 unidades de um eixo externo que não corta a região. O teorema do centroide de Pappus fornece o volume gerado como V = 2*pi*d*A. Qual é V? (insira um múltiplo exato de pi, como 24*pi)",
 			answer:   "24*pi", area: 4, d: 3,
 			reason: "V = 2*pi*3*4 = 24*pi.",
 		},
 		{
-			question: "A plane region of area 6 has its centroid 2 units from an external axis that does not cut the region. Pappus's centroid theorem gives the volume swept as V = 2*pi*d*A. What is V? (enter an exact multiple of pi, such as 24*pi)",
+			question: "Uma região plana de área 6 tem seu centroide a 2 unidades de um eixo externo que não corta a região. O teorema do centroide de Pappus fornece o volume gerado como V = 2*pi*d*A. Qual é V? (insira um múltiplo exato de pi, como 24*pi)",
 			answer:   "24*pi", area: 6, d: 2,
 			reason: "V = 2*pi*2*6 = 24*pi.",
 		},
 		{
-			question: "A plane region of area 9 has its centroid 4 units from an external axis that does not cut the region. Pappus's centroid theorem gives the volume swept as V = 2*pi*d*A. What is V? (enter an exact multiple of pi, such as 72*pi)",
+			question: "Uma região plana de área 9 tem seu centroide a 4 unidades de um eixo externo que não corta a região. O teorema do centroide de Pappus fornece o volume gerado como V = 2*pi*d*A. Qual é V? (insira um múltiplo exato de pi, como 72*pi)",
 			answer:   "72*pi", area: 9, d: 4,
 			reason: "V = 2*pi*4*9 = 72*pi.",
 		},
 		{
-			question: "A plane region of area 10 has its centroid 1 unit from an external axis that does not cut the region. Pappus's centroid theorem gives the volume swept as V = 2*pi*d*A. What is V? (enter an exact multiple of pi, such as 20*pi)",
+			question: "Uma região plana de área 10 tem seu centroide a 1 unidade de um eixo externo que não corta a região. O teorema do centroide de Pappus fornece o volume gerado como V = 2*pi*d*A. Qual é V? (insira um múltiplo exato de pi, como 20*pi)",
 			answer:   "20*pi", area: 10, d: 1,
 			reason: "V = 2*pi*1*10 = 20*pi.",
 		},
 		{
-			question: "A plane region of area 8 has its centroid 3 units from an external axis that does not cut the region. Pappus's centroid theorem gives the volume swept as V = 2*pi*d*A. What is V? (enter an exact multiple of pi, such as 48*pi)",
+			question: "Uma região plana de área 8 tem seu centroide a 3 unidades de um eixo externo que não corta a região. O teorema do centroide de Pappus fornece o volume gerado como V = 2*pi*d*A. Qual é V? (insira um múltiplo exato de pi, como 48*pi)",
 			answer:   "48*pi", area: 8, d: 3,
 			reason: "V = 2*pi*3*8 = 48*pi.",
 		},
 		{
-			question: "A plane region of area 3 has its centroid 1 unit from an external axis that does not cut the region. Pappus's centroid theorem gives the volume swept as V = 2*pi*d*A. What is V? (enter an exact multiple of pi, such as 6*pi)",
+			question: "Uma região plana de área 3 tem seu centroide a 1 unidade de um eixo externo que não corta a região. O teorema do centroide de Pappus fornece o volume gerado como V = 2*pi*d*A. Qual é V? (insira um múltiplo exato de pi, como 6*pi)",
 			answer:   "6*pi", area: 3, d: 1,
 			reason: "V = 2*pi*1*3 = 6*pi.",
 		},
 		{
-			question: "A plane region of area 4 has its centroid 2 units from an external axis that does not cut the region. Pappus's centroid theorem gives the volume swept as V = 2*pi*d*A. What is V? (enter an exact multiple of pi, such as 16*pi)",
+			question: "Uma região plana de área 4 tem seu centroide a 2 unidades de um eixo externo que não corta a região. O teorema do centroide de Pappus fornece o volume gerado como V = 2*pi*d*A. Qual é V? (insira um múltiplo exato de pi, como 16*pi)",
 			answer:   "16*pi", area: 4, d: 2,
 			reason: "V = 2*pi*2*4 = 16*pi.",
 		},
 		{
-			question: "A plane region of area 5 has its centroid 3 units from an external axis that does not cut the region. Pappus's centroid theorem gives the volume swept as V = 2*pi*d*A. What is V? (enter an exact multiple of pi, such as 30*pi)",
+			question: "Uma região plana de área 5 tem seu centroide a 3 unidades de um eixo externo que não corta a região. O teorema do centroide de Pappus fornece o volume gerado como V = 2*pi*d*A. Qual é V? (insira um múltiplo exato de pi, como 30*pi)",
 			answer:   "30*pi", area: 5, d: 3,
 			reason: "V = 2*pi*3*5 = 30*pi.",
 		},
 		{
-			question: "A plane region of area 1 has its centroid 6 units from an external axis that does not cut the region. Pappus's centroid theorem gives the volume swept as V = 2*pi*d*A. What is V? (enter an exact multiple of pi, such as 12*pi)",
+			question: "Uma região plana de área 1 tem seu centroide a 6 unidades de um eixo externo que não corta a região. O teorema do centroide de Pappus fornece o volume gerado como V = 2*pi*d*A. Qual é V? (insira um múltiplo exato de pi, como 12*pi)",
 			answer:   "12*pi", area: 1, d: 6,
 			reason: "V = 2*pi*6*1 = 12*pi.",
 		},
 		{
-			question: "A plane region of area 7 has its centroid 3 units from an external axis that does not cut the region. Pappus's centroid theorem gives the volume swept as V = 2*pi*d*A. What is V? (enter an exact multiple of pi, such as 42*pi)",
+			question: "Uma região plana de área 7 tem seu centroide a 3 unidades de um eixo externo que não corta a região. O teorema do centroide de Pappus fornece o volume gerado como V = 2*pi*d*A. Qual é V? (insira um múltiplo exato de pi, como 42*pi)",
 			answer:   "42*pi", area: 7, d: 3,
 			reason: "V = 2*pi*3*7 = 42*pi.",
 		},
 		{
-			question: "A plane region of area 9 has its centroid 2 units from an external axis that does not cut the region. Pappus's centroid theorem gives the volume swept as V = 2*pi*d*A. What is V? (enter an exact multiple of pi, such as 36*pi)",
+			question: "Uma região plana de área 9 tem seu centroide a 2 unidades de um eixo externo que não corta a região. O teorema do centroide de Pappus fornece o volume gerado como V = 2*pi*d*A. Qual é V? (insira um múltiplo exato de pi, como 36*pi)",
 			answer:   "36*pi", area: 9, d: 2,
 			reason: "V = 2*pi*2*9 = 36*pi.",
 		},
@@ -668,72 +668,72 @@ func (g *momentInertiaGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	}
 	claims := []claim{
 		{
-			question: "A uniform rod of mass 12 and length 2 rotates about an axis through its centre, perpendicular to the rod. What is its moment of inertia M*L^2/12? (enter a number)",
+			question: "Uma haste uniforme de massa 12 e comprimento 2 gira em torno de um eixo que passa pelo seu centro, perpendicular à haste. Qual é o seu momento de inércia M*L^2/12? (insira um número)",
 			answer:   "4", kind: "rod_center", m: 12, l: 2,
 			reason: "M*L^2/12 = 12*4/12 = 4.",
 		},
 		{
-			question: "A uniform rod of mass 12 and length 1 rotates about an axis through one end, perpendicular to the rod. What is its moment of inertia M*L^2/3? (enter a number)",
+			question: "Uma barra uniforme de massa 12 e comprimento 1 gira em torno de um eixo que passa por uma das extremidades, perpendicular à barra. Qual é o seu momento de inércia M*L^2/3? (insira um número)",
 			answer:   "4", kind: "rod_end", m: 12, l: 1,
 			reason: "M*L^2/3 = 12*1/3 = 4.",
 		},
 		{
-			question: "A uniform rod of mass 3 and length 2 rotates about an axis through its centre, perpendicular to the rod. What is its moment of inertia M*L^2/12? (enter a number)",
+			question: "Uma barra uniforme de massa 3 e comprimento 2 gira em torno de um eixo que passa pelo seu centro, perpendicular à barra. Qual é o seu momento de inércia M*L^2/12? (insira um número)",
 			answer:   "1", kind: "rod_center", m: 3, l: 2,
 			reason: "M*L^2/12 = 3*4/12 = 1.",
 		},
 		{
-			question: "A uniform rod of mass 6 and length 2 rotates about an axis through one end, perpendicular to the rod. What is its moment of inertia M*L^2/3? (enter a number)",
+			question: "Uma barra uniforme de massa 6 e comprimento 2 gira em torno de um eixo que passa por uma das extremidades, perpendicular à barra. Qual é o seu momento de inércia M*L^2/3? (insira um número)",
 			answer:   "8", kind: "rod_end", m: 6, l: 2,
 			reason: "M*L^2/3 = 6*4/3 = 8.",
 		},
 		{
-			question: "Point masses 2 and 3 sit at distances 1 and 2 from an axis. What is the moment of inertia sum m*r^2? (enter a number)",
+			question: "Massas pontuais 2 e 3 estão a distâncias 1 e 2 de um eixo. Qual é o momento de inércia soma m*r^2? (insira um número)",
 			answer:   "14", kind: "points", masses: []int{2, 3}, distances: []int{1, 2},
 			reason: "2*1^2 + 3*2^2 = 2 + 12 = 14.",
 		},
 		{
-			question: "A uniform disk of mass 4 and radius 2 rotates about its central axis. What is its moment of inertia (1/2)M*R^2? (enter a number)",
+			question: "Um disco uniforme de massa 4 e raio 2 gira em torno do seu eixo central. Qual é o seu momento de inércia (1/2)M*R^2? (insira um número)",
 			answer:   "8", kind: "disk", m: 4, r: 2,
 			reason: "(1/2)M*R^2 = 0.5*4*4 = 8.",
 		},
 		{
-			question: "A uniform rod of mass 6 and length 2 rotates about an axis through its centre, perpendicular to the rod. What is its moment of inertia M*L^2/12? (enter a number)",
+			question: "Uma barra uniforme de massa 6 e comprimento 2 gira em torno de um eixo que passa pelo seu centro, perpendicular à barra. Qual é o seu momento de inércia M*L^2/12? (insira um número)",
 			answer:   "2", kind: "rod_center", m: 6, l: 2,
 			reason: "M*L^2/12 = 6*4/12 = 2.",
 		},
 		{
-			question: "A uniform rod of mass 9 and length 1 rotates about an axis through one end, perpendicular to the rod. What is its moment of inertia M*L^2/3? (enter a number)",
+			question: "Uma barra uniforme de massa 9 e comprimento 1 gira em torno de um eixo que passa por uma das extremidades, perpendicular à barra. Qual é o seu momento de inércia M*L^2/3? (insira um número)",
 			answer:   "3", kind: "rod_end", m: 9, l: 1,
 			reason: "M*L^2/3 = 9*1/3 = 3.",
 		},
 		{
-			question: "A uniform rod of mass 12 and length 4 rotates about an axis through its centre, perpendicular to the rod. What is its moment of inertia M*L^2/12? (enter a number)",
+			question: "Uma barra uniforme de massa 12 e comprimento 4 gira em torno de um eixo que passa pelo seu centro, perpendicular à barra. Qual é o seu momento de inércia M*L^2/12? (insira um número)",
 			answer:   "16", kind: "rod_center", m: 12, l: 4,
 			reason: "M*L^2/12 = 12*16/12 = 16.",
 		},
 		{
-			question: "A uniform rod of mass 15 and length 2 rotates about an axis through one end, perpendicular to the rod. What is its moment of inertia M*L^2/3? (enter a number)",
+			question: "Uma barra uniforme de massa 15 e comprimento 2 gira em torno de um eixo que passa por uma das extremidades, perpendicular à barra. Qual é o seu momento de inércia M*L^2/3? (insira um número)",
 			answer:   "20", kind: "rod_end", m: 15, l: 2,
 			reason: "M*L^2/3 = 15*4/3 = 20.",
 		},
 		{
-			question: "A uniform disk of mass 4 and radius 3 rotates about its central axis. What is its moment of inertia (1/2)M*R^2? (enter a number)",
+			question: "Um disco uniforme de massa 4 e raio 3 gira em torno do seu eixo central. Qual é o seu momento de inércia (1/2)M*R^2? (insira um número)",
 			answer:   "18", kind: "disk", m: 4, r: 3,
 			reason: "(1/2)M*R^2 = 0.5*4*9 = 18.",
 		},
 		{
-			question: "A uniform disk of mass 6 and radius 2 rotates about its central axis. What is its moment of inertia (1/2)M*R^2? (enter a number)",
+			question: "Um disco uniforme de massa 6 e raio 2 gira em torno do seu eixo central. Qual é o seu momento de inércia (1/2)M*R^2? (insira um número)",
 			answer:   "12", kind: "disk", m: 6, r: 2,
 			reason: "(1/2)M*R^2 = 0.5*6*4 = 12.",
 		},
 		{
-			question: "Point masses 1 and 2 sit at distances 2 and 3 from an axis. What is the moment of inertia sum m*r^2? (enter a number)",
+			question: "Massas pontuais 1 e 2 estão a distâncias 2 e 3 de um eixo. Qual é o momento de inércia soma m*r^2? (insira um número)",
 			answer:   "22", kind: "points", masses: []int{1, 2}, distances: []int{2, 3},
 			reason: "1*2^2 + 2*3^2 = 4 + 18 = 22.",
 		},
 		{
-			question: "Point masses 3 and 4 sit at distances 1 and 2 from an axis. What is the moment of inertia sum m*r^2? (enter a number)",
+			question: "Massas pontuais 3 e 4 estão a distâncias 1 e 2 de um eixo. Qual é o momento de inércia soma m*r^2? (insira um número)",
 			answer:   "19", kind: "points", masses: []int{3, 4}, distances: []int{1, 2},
 			reason: "3*1^2 + 4*2^2 = 3 + 16 = 19.",
 		},

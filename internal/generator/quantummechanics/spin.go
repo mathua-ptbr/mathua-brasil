@@ -11,16 +11,16 @@ import (
 
 func spinConcepts() []qmGen {
 	return []qmGen{
-		{id: "qm.spin.spin_pauli", label: "Electron spin-half and Pauli matrices", gen: genSpinPauli},
-		{id: "qm.spin.stern_gerlach", label: "Stern-Gerlach quantization and sequential measurement", gen: genSternGerlach},
-		{id: "qm.spin.addition_angmom", label: "Addition of angular momentum and Clebsch-Gordan series", gen: genAdditionAngMom},
-		{id: "qm.spin.identical_particles", label: "Identical particles, bosons, fermions and Pauli exclusion", gen: genIdenticalParticles},
-		{id: "qm.spin.perturbation_nondeg", label: "Time-independent nondegenerate perturbation theory", gen: genPerturbationNondeg},
-		{id: "qm.spin.perturbation_deg", label: "Degenerate perturbation theory and fine structure", gen: genPerturbationDeg},
-		{id: "qm.spin.variational_principle", label: "Rayleigh-Ritz variational principle", gen: genVariationalPrinciple},
-		{id: "qm.spin.wkb_approximation", label: "WKB semiclassical approximation and quantization", gen: genWKBApproximation},
-		{id: "qm.spin.fermi_golden_rule", label: "Time-dependent perturbations and Fermi's golden rule", gen: genFermiGoldenRule},
-		{id: "qm.spin.entanglement_bell", label: "Quantum entanglement and Bell inequalities", gen: genEntanglementBell},
+		{id: "qm.spin.spin_pauli", label: "Spin do elétron meio e matrizes de Pauli", gen: genSpinPauli},
+		{id: "qm.spin.stern_gerlach", label: "Quantização de Stern-Gerlach e medição sequencial", gen: genSternGerlach},
+		{id: "qm.spin.addition_angmom", label: "Adição de momento angular e série de Clebsch-Gordan", gen: genAdditionAngMom},
+		{id: "qm.spin.identical_particles", label: "Partículas idênticas, bósons, férmions e exclusão de Pauli", gen: genIdenticalParticles},
+		{id: "qm.spin.perturbation_nondeg", label: "Teoria de perturbação não degenerada independente do tempo", gen: genPerturbationNondeg},
+		{id: "qm.spin.perturbation_deg", label: "Teoria de perturbação degenerada e estrutura fina", gen: genPerturbationDeg},
+		{id: "qm.spin.variational_principle", label: "Princípio variacional de Rayleigh-Ritz", gen: genVariationalPrinciple},
+		{id: "qm.spin.wkb_approximation", label: "Aproximação semiclássica WKB e quantização", gen: genWKBApproximation},
+		{id: "qm.spin.fermi_golden_rule", label: "Perturbações dependentes do tempo e regra de ouro de Fermi", gen: genFermiGoldenRule},
+		{id: "qm.spin.entanglement_bell", label: "Emaranhamento quântico e desigualdades de Bell", gen: genEntanglementBell},
 	}
 }
 
@@ -34,15 +34,15 @@ func genSpinPauli(kp int) generator.Problem {
 		det := a*a - (bx*bx + by*by + bz*bz)
 		ans := strconv.Itoa(det)
 		return makeProblem("sp_det", kp,
-			fmt.Sprintf(`A two-level operator is $M = %d\,I + (%d)\sigma_x + (%d)\sigma_y + (%d)\sigma_z$. Using the Pauli algebra $\sigma_i^2 = I$ and $\sigma_i\sigma_j = i\epsilon_{ijk}\sigma_k$ for $i \neq j$, compute $\det M$. Enter an integer.`, a, bx, by, bz),
+			fmt.Sprintf(`Um operador de dois níveis é $M = %d\,I + (%d)\sigma_x + (%d)\sigma_y + (%d)\sigma_z$. Usando a álgebra de Pauli $\sigma_i^2 = I$ e $\sigma_i\sigma_j = i\epsilon_{ijk}\sigma_k$ para $i \neq j$, calcule $\det M$. Insira um número inteiro.`, a, bx, by, bz),
 			ans,
-			fmt.Sprintf(`The matrix $M$ has eigenvalues $a \pm |\mathbf{b}|$, so $\det M = a^2 - (b_x^2 + b_y^2 + b_z^2) = %d^2 - (%d^2 + %d^2 + %d^2) = %s$.`, a, bx, by, bz, ans),
+			fmt.Sprintf(`A matriz $M$ tem autovalores $a \pm |\mathbf{b}|$, então $\det M = a^2 - (b_x^2 + b_y^2 + b_z^2) = %d^2 - (%d^2 + %d^2 + %d^2) = %s$.`, a, bx, by, bz, ans),
 			physicsMeta{
-				unit: "1 (determinant)", dimension: "1",
-				signConvention: "signed determinant; negative when the vector part dominates the scalar part",
-				coordinates:    "2x2 complex matrix basis spanned by I and the Pauli matrices",
-				modelValidity:  "spin-half operator algebra with Hermitian Pauli matrices",
-				limitingCase:   "det = a^2 when vector coefficients vanish; det = -|b|^2 for a = 0",
+				unit: "1 (determinante)", dimension: "1",
+				signConvention: "determinante com sinal; negativo quando a parte vetorial domina a parte escalar",
+				coordinates:    "base de matrizes complexas 2x2 gerada por I e pelas matrizes de Pauli",
+				modelValidity:  "álgebra de operadores de spin meio com matrizes de Pauli hermitianas",
+				limitingCase:   "det = a^2 quando os coeficientes vetoriais se anulam; det = -|b|^2 para a = 0",
 			},
 			map[string]string{"a": strconv.Itoa(a), "bx": strconv.Itoa(bx), "by": strconv.Itoa(by), "bz": strconv.Itoa(bz)},
 		)
@@ -51,15 +51,15 @@ func genSpinPauli(kp int) generator.Problem {
 		probPct := 100.0 * math.Pow(math.Cos(deg2rad(float64(theta))/2.0), 2)
 		ans := fmt2(probPct)
 		return makeProblem("sp_prob_theta", kp,
-			fmt.Sprintf(`An electron is in the spin-up state along $+z$. A Stern-Gerlach analyzer is oriented at angle $\theta = %d^\circ$ from $+z$. Compute the probability of measuring spin $+\hbar/2$ along the analyzer axis as a percentage. Round to 2 decimal places.`, theta),
+			fmt.Sprintf(`Um elétron está no estado spin para cima ao longo de $+z$. Um analisador de Stern-Gerlach está orientado a um ângulo $\theta = %d^\circ$ em relação a $+z$. Calcule a probabilidade de medir spin $+\hbar/2$ ao longo do eixo do analisador como porcentagem. Arredonde para 2 casas decimais.`, theta),
 			ans,
-			fmt.Sprintf(`The spin-up eigenstate overlap has squared modulus $\cos^2(\theta/2)$. For $\theta = %d^\circ$ this is $%s$ percent. Note the half-angle dependence, unlike Malus law for classical polarization.`, theta, ans),
+			fmt.Sprintf(`O overlap do autoestado spin para cima tem módulo ao quadrado $\cos^2(\theta/2)$. Para $\theta = %d^\circ$ isso é $%s$ por cento. Observe a dependência do meio ângulo, diferente da lei de Malus para polarização clássica.`, theta, ans),
 			physicsMeta{
 				unit: "percent", dimension: "1",
-				signConvention: "nonnegative projection probability onto the +hbar/2 eigenstate of n.S",
-				coordinates:    "Bloch sphere with polar angle theta from the z-axis",
-				modelValidity:  "spin-half projective measurement along a unit analyzer axis n",
-				limitingCase:   "probability is 100 percent at theta = 0 and 0 percent at theta = 180 degrees",
+				signConvention: "probabilidade de projeção não negativa no autoestado +hbar/2 de n.S",
+				coordinates:    "esfera de Bloch com ângulo polar teta a partir do eixo z",
+				modelValidity:  "medição projetiva de spin meio ao longo de um eixo unitário do analisador n",
+				limitingCase:   "a probabilidade é 100 por cento em teta = 0 e 0 por cento em teta = 180 graus",
 			},
 			map[string]string{"theta_deg": strconv.Itoa(theta)},
 		)
@@ -68,15 +68,15 @@ func genSpinPauli(kp int) generator.Problem {
 		ratio := math.Cos(deg2rad(float64(alpha)))
 		ans := fmt2(ratio)
 		return makeProblem("sp_rotation", kp,
-			fmt.Sprintf(`The spin-up state along $+z$ is rotated about the x-axis by angle $\alpha = %d^\circ$ using the SU(2) operator $U_x(\alpha) = \cos(\alpha/2)I - i\sin(\alpha/2)\sigma_x$. Compute the resulting expectation ratio $\langle S_z\rangle/(\hbar/2)$. Round to 2 decimal places.`, alpha),
+			fmt.Sprintf(`O estado spin para cima ao longo de $+z$ é rotacionado em torno do eixo x por um ângulo $\alpha = %d^\circ$ usando o operador SU(2) $U_x(\alpha) = \cos(\alpha/2)I - i\sin(\alpha/2)\sigma_x$. Calcule a razão de expectativa resultante $\langle S_z\rangle/(\hbar/2)$. Arredonde para 2 casas decimais.`, alpha),
 			ans,
-			fmt.Sprintf(`The rotated Bloch vector has z-component $\cos\alpha$. For $\alpha = %d^\circ$ this gives $\langle S_z\rangle/(\hbar/2) = %s$. A full $360^\circ$ rotation returns the spinor only up to a minus sign.`, alpha, ans),
+			fmt.Sprintf(`O vetor de Bloch rotacionado tem componente z $\cos\alpha$. Para $\alpha = %d^\circ$ isso dá $\langle S_z\rangle/(\hbar/2) = %s$. Uma rotação completa de $360^\circ$ retorna o espinor apenas a menos de um sinal negativo.`, alpha, ans),
 			physicsMeta{
-				unit: "1 (ratio to hbar/2)", dimension: "1",
-				signConvention: "signed projection on +z; positive for spin aligned partly upward",
-				coordinates:    "Bloch sphere rotated about the x-axis by angle alpha",
-				modelValidity:  "SU(2) spin-half rotation with double-cover periodicity 4pi",
-				limitingCase:   "ratio is +1 at alpha = 0 and 360 degrees; -1 at alpha = 180 degrees",
+				unit: "1 (razão em relação a hbar/2)", dimension: "1",
+				signConvention: "projeção com sinal em +z; positiva para spin alinhado parcialmente para cima",
+				coordinates:    "esfera de Bloch rotacionada em torno do eixo x por um ângulo alfa",
+				modelValidity:  "rotação de spin meio SU(2) com periodicidade de recobrimento duplo 4pi",
+				limitingCase:   "a razão é +1 em alfa = 0 e 360 graus; -1 em alfa = 180 graus",
 			},
 			map[string]string{"alpha_deg": strconv.Itoa(alpha)},
 		)
@@ -93,15 +93,15 @@ func genSternGerlach(kp int) generator.Problem {
 		zUm := constMuB * float64(grad) * math.Pow(float64(lCm)*1e-2, 2) / (2.0 * (float64(mAmu) * constAmp) * float64(v*v)) * 1e6
 		ans := fmt2(zUm)
 		return makeProblem("sg_deflection", kp,
-			fmt.Sprintf(`A silver atom of mass $M = %d\,\text{u}$ travels at $v = %d\,\text{m/s}$ through a Stern-Gerlach magnet of length $L = %d\,\text{cm}$ with field gradient $dB/dz = %d\,\text{T/m}$. Taking magnetic moment $\mu_B$, compute the deflection $z = \mu_B (dB/dz)L^2/(2Mv^2)$ in micrometers. Round to 2 decimal places.`, mAmu, v, lCm, grad),
+			fmt.Sprintf(`Um átomo de prata de massa $M = %d\,\text{u}$ viaja a $v = %d\,\text{m/s}$ através de um ímã de Stern-Gerlach de comprimento $L = %d\,\text{cm}$ com gradiente de campo $dB/dz = %d\,\text{T/m}$. Tomando o momento magnético $\mu_B$, calcule a deflexão $z = \mu_B (dB/dz)L^2/(2Mv^2)$ em micrômetros. Arredonde para 2 casas decimais.`, mAmu, v, lCm, grad),
 			ans,
-			fmt.Sprintf(`The force is $F_z = \mu_B dB/dz$ and the transit time is $L/v$, so deflection is $\frac{1}{2}(F_z/M)(L/v)^2 = %s\,\mu\text{m}$. Substitute $\mu_B = %s$ J/T and $M = %d \times %s$ kg.`, ans, fmt2(constMuB), mAmu, fmt2(constAmp)),
+			fmt.Sprintf(`A força é $F_z = \mu_B dB/dz$ e o tempo de trânsito é $L/v$, então a deflexão é $\frac{1}{2}(F_z/M)(L/v)^2 = %s\,\mu\text{m}$. Substitua $\mu_B = %s$ J/T e $M = %d \times %s$ kg.`, ans, fmt2(constMuB), mAmu, fmt2(constAmp)),
 			physicsMeta{
 				unit: "um", dimension: "L",
-				signConvention: "positive deflection toward the direction of increasing field for spin projection +hbar/2",
-				coordinates:    "transverse z-axis along the inhomogeneous magnetic field gradient",
-				modelValidity:  "semiclassical small-deflection beam split with constant field gradient and uniform speed",
-				limitingCase:   "deflection vanishes as velocity grows and as beam length shrinks",
+				signConvention: "deflexão positiva na direção do campo crescente para projeção de spin +hbar/2",
+				coordinates:    "eixo z transversal ao longo do gradiente de campo magnético não homogêneo",
+				modelValidity:  "feixe semiclássico com pequeno desvio, separação com gradiente de campo constante e velocidade uniforme",
+				limitingCase:   "o desvio se anula à medida que a velocidade cresce e o comprimento do feixe diminui",
 			},
 			map[string]string{"grad_Tm": strconv.Itoa(grad), "L_cm": strconv.Itoa(lCm), "M_amu": strconv.Itoa(mAmu), "v_ms": strconv.Itoa(v)},
 		)
@@ -111,15 +111,15 @@ func genSternGerlach(kp int) generator.Problem {
 		prob := 100.0 * math.Pow(math.Cos(deg2rad(float64(alpha-beta))/2.0), 2)
 		ans := fmt2(prob)
 		return makeProblem("sg_tilt", kp,
-			fmt.Sprintf(`A spin-half beam polarized along an axis at polar angle $\alpha = %d^\circ$ enters an analyzer oriented at polar angle $\beta = %d^\circ$. Compute the transmission probability $(1 + \cos(\alpha-\beta))/2$ as a percentage. Round to 2 decimal places.`, alpha, beta),
+			fmt.Sprintf(`Um feixe de spin meio polarizado ao longo de um eixo com ângulo polar $\alpha = %d^\circ$ entra em um analisador orientado com ângulo polar $\beta = %d^\circ$. Calcule a probabilidade de transmissão $(1 + \cos(\alpha-\beta))/2$ como porcentagem. Arredonde para 2 casas decimais.`, alpha, beta),
 			ans,
-			fmt.Sprintf(`The overlap between spin coherent directions is $\cos^2((\alpha-\beta)/2)$. With $\alpha-\beta = %d^\circ$ this gives $%s$ percent.`, alpha-beta, ans),
+			fmt.Sprintf(`A sobreposição entre direções coerentes de spin é $\cos^2((\alpha-\beta)/2)$. Com $\alpha-\beta = %d^\circ$ isso dá $%s$ por cento.`, alpha-beta, ans),
 			physicsMeta{
 				unit: "percent", dimension: "1",
-				signConvention: "nonnegative transmission probability for the chosen analyzer output channel",
-				coordinates:    "two analyzer axes in the same polar plane with Bloch angles alpha and beta",
-				modelValidity:  "spin-half projective filter transmission with ideal polarizer and analyzer",
-				limitingCase:   "probability is 100 percent for parallel axes and 0 percent for antiparallel axes",
+				signConvention: "probabilidade de transmissão não negativa para o canal de saída escolhido do analisador",
+				coordinates:    "dois eixos de analisador no mesmo plano polar com ângulos de Bloch alfa e beta",
+				modelValidity:  "transmissão por filtro projetivo de spin meio com polarizador e analisador ideais",
+				limitingCase:   "a probabilidade é 100 por cento para eixos paralelos e 0 por cento para eixos antiparalelos",
 			},
 			map[string]string{"alpha_deg": strconv.Itoa(alpha), "beta_deg": strconv.Itoa(beta)},
 		)
@@ -129,15 +129,15 @@ func genSternGerlach(kp int) generator.Problem {
 		prob := 50.0 * math.Pow(math.Cos(deg2rad(float64(theta))/2.0), 2) * math.Pow(math.Cos(deg2rad(float64(phi-theta))/2.0), 2)
 		ans := fmt2(prob)
 		return makeProblem("sg_cascade", kp,
-			fmt.Sprintf(`An unpolarized spin-half beam passes through three sequential Stern-Gerlach filters whose axes are at angles $0^\circ$, $\theta = %d^\circ$ and $\phi = %d^\circ$. Compute the fraction of the initial beam surviving all three filters as a percentage, using $\frac{1}{2}\cos^2(\theta/2)\cos^2((\phi-\theta)/2)$. Round to 2 decimal places.`, theta, phi),
+			fmt.Sprintf(`Um feixe não polarizado de spin meio passa por três filtros de Stern-Gerlach sequenciais cujos eixos estão em ângulos $0^\circ$, $\theta = %d^\circ$ e $\phi = %d^\circ$. Calcule a fração do feixe inicial que sobrevive aos três filtros como porcentagem, usando $\frac{1}{2}\cos^2(\theta/2)\cos^2((\phi-\theta)/2)$. Arredonde para 2 casas decimais.`, theta, phi),
 			ans,
-			fmt.Sprintf(`The first filter passes half of an unpolarized beam. The next two project with factors $\cos^2(%d^\circ/2)$ and $\cos^2((%d-%d)^\circ/2)$. Multiplying by 100 gives $%s$ percent.`, theta, phi, theta, ans),
+			fmt.Sprintf(`O primeiro filtro deixa passar metade de um feixe não polarizado. Os dois seguintes projetam com fatores $\cos^2(%d^\circ/2)$ e $\cos^2((%d-%d)^\circ/2)$. Multiplicando por 100 obtém-se $%s$ por cento.`, theta, phi, theta, ans),
 			physicsMeta{
 				unit: "percent", dimension: "1",
-				signConvention: "nonnegative cumulative survival fraction relative to the unpolarized input beam",
-				coordinates:    "sequence of three coplanar analyzer axes at relative Bloch angles",
-				modelValidity:  "ideal spin-half projective filters with no decoherence between stages",
-				limitingCase:   "survival vanishes for orthogonal consecutive axes and approaches 50 percent when all axes align",
+				signConvention: "fração de sobrevivência acumulada não negativa em relação ao feixe de entrada não polarizado",
+				coordinates:    "sequência de três eixos de analisador coplanares em ângulos de Bloch relativos",
+				modelValidity:  "filtros projetivos ideais de spin meio sem decoerência entre estágios",
+				limitingCase:   "a sobrevivência se anula para eixos consecutivos ortogonais e se aproxima de 50 por cento quando todos os eixos se alinham",
 			},
 			map[string]string{"theta_deg": strconv.Itoa(theta), "phi_deg": strconv.Itoa(phi)},
 		)
@@ -156,15 +156,15 @@ func genAdditionAngMom(kp int) generator.Problem {
 		count++
 		ans := strconv.Itoa(count)
 		return makeProblem("add_multiplets", kp,
-			fmt.Sprintf(`Two angular momenta have values $j_1 = %d/2$ and $j_2 = %d/2$. Using the triangle rule, compute the number of distinct coupled total-$j$ multiplets $\min(2j_1,2j_2) + 1$ allowed by their addition. Enter an integer.`, j1Two, j2Two),
+			fmt.Sprintf(`Dois momentos angulares têm valores $j_1 = %d/2$ e $j_2 = %d/2$. Usando a regra do triângulo, calcule o número de multipletos distintos de $j$ total acoplado $\min(2j_1,2j_2) + 1$ permitidos por sua adição. Insira um número inteiro.`, j1Two, j2Two),
 			ans,
-			fmt.Sprintf(`The allowed total quantum numbers run in unit steps from $|j_1-j_2|$ to $j_1+j_2$. Counting them gives $\min(%d,%d)+1 = %s$ multiplets.`, j1Two, j2Two, ans),
+			fmt.Sprintf(`Os números quânticos totais permitidos variam em passos unitários de $|j_1-j_2|$ até $j_1+j_2$. Contando-os obtém-se $\min(%d,%d)+1 = %s$ multipletos.`, j1Two, j2Two, ans),
 			physicsMeta{
-				unit: "1 (multiplet count)", dimension: "1",
-				signConvention: "nonnegative integer count of allowed total-j multiplets",
-				coordinates:    "uncoupled spin basis |j1,m1>|j2,m2> coupled into total J",
-				modelValidity:  "quantum angular-momentum addition with nonnegative j1 and j2",
-				limitingCase:   "one multiplet when one angular momentum vanishes; count grows with the smaller spin",
+				unit: "1 (contagem de multipletos)", dimension: "1",
+				signConvention: "número inteiro não negativo de multipletos de j total permitidos",
+				coordinates:    "base de spin desacoplada |j1,m1>|j2,m2> acoplada em J total",
+				modelValidity:  "adição de momento angular quântico com j1 e j2 não negativos",
+				limitingCase:   "um multipleto quando um momento angular se anula; a contagem cresce com o menor spin",
 			},
 			map[string]string{"j1_2": strconv.Itoa(j1Two), "j2_2": strconv.Itoa(j2Two)},
 		)
@@ -179,15 +179,15 @@ func genAdditionAngMom(kp int) generator.Problem {
 		eigen := 0.5 * float64(j*(j+1)-j1*(j1+1)-j2*(j2+1))
 		ans := fmt2(eigen)
 		return makeProblem("add_dot", kp,
-			fmt.Sprintf(`Two angular momenta $j_1 = %d$ and $j_2 = %d$ are coupled to total $j = %d$. Compute the eigenvalue of $J_1\cdot J_2$ in units of $\hbar^2$ using $(1/2)[j(j+1) - j_1(j_1+1) - j_2(j_2+1)]$. Round to 2 decimal places.`, j1, j2, j),
+			fmt.Sprintf(`Dois momentos angulares $j_1 = %d$ e $j_2 = %d$ são acoplados ao total $j = %d$. Calcule o autovalor de $J_1\cdot J_2$ em unidades de $\hbar^2$ usando $(1/2)[j(j+1) - j_1(j_1+1) - j_2(j_2+1)]$. Arredonde para 2 casas decimais.`, j1, j2, j),
 			ans,
-			fmt.Sprintf(`Substitute $j_1 = %d$, $j_2 = %d$ and $j = %d$: $\langle J_1\cdot J_2\rangle/\hbar^2 = \frac{1}{2}[%d - %d - %d] = %s$.`, j1, j2, j, j*(j+1), j1*(j1+1), j2*(j2+1), ans),
+			fmt.Sprintf(`Substitua $j_1 = %d$, $j_2 = %d$ e $j = %d$: $\langle J_1\cdot J_2\rangle/\hbar^2 = \frac{1}{2}[%d - %d - %d] = %s$.`, j1, j2, j, j*(j+1), j1*(j1+1), j2*(j2+1), ans),
 			physicsMeta{
 				unit: "hbar^2", dimension: "M^2 L^4 T^-2",
-				signConvention: "signed coupling eigenvalue; negative for antiparallel coupling",
-				coordinates:    "coupled total-J eigenbasis built from uncoupled |j1,m1>|j2,m2>",
-				modelValidity:  "angular-momentum recoupling identity J = J1 + J2 with J1.J2 = (J^2-J1^2-J2^2)/2",
-				limitingCase:   "stretched coupling j = j1 + j2 maximizes the dot-product eigenvalue; antiparallel coupling minimizes it",
+				signConvention: "autovalor de acoplamento com sinal; negativo para acoplamento antiparalelo",
+				coordinates:    "base de autovetores de J total acoplada, construída a partir de |j1,m1>|j2,m2> desacoplados",
+				modelValidity:  "identidade de reacoplamento de momento angular J = J1 + J2 com J1.J2 = (J^2-J1^2-J2^2)/2",
+				limitingCase:   "o acoplamento esticado j = j1 + j2 maximiza o autovalor do produto escalar; o acoplamento antiparalelo o minimiza",
 			},
 			map[string]string{"j1": strconv.Itoa(j1), "j2": strconv.Itoa(j2), "j": strconv.Itoa(j)},
 		)
@@ -197,15 +197,15 @@ func genAdditionAngMom(kp int) generator.Problem {
 		probPct := 50.0 * math.Pow(math.Sin(deg2rad(float64(beta-alpha))/2.0), 2)
 		ans := fmt2(probPct)
 		return makeProblem("add_singlet_prob", kp,
-			fmt.Sprintf(`Two spin-half particles are prepared in product spin states $|\psi_1\rangle = \cos(\theta_1/2)|\uparrow\rangle + \sin(\theta_1/2)|\downarrow\rangle$ with $\theta_1 = %d^\circ$ and $\theta_2 = %d^\circ$. Compute the probability that a total-spin measurement finds the singlet $s = 0$, namely $\frac{1}{2}\sin^2((\theta_2-\theta_1)/2)$, as a percentage. Round to 2 decimal places.`, alpha, beta),
+			fmt.Sprintf(`Duas partículas de spin meio são preparadas em estados de spin produto $|\psi_1\rangle = \cos(\theta_1/2)|\uparrow\rangle + \sin(\theta_1/2)|\downarrow\rangle$ com $\theta_1 = %d^\circ$ e $\theta_2 = %d^\circ$. Calcule a probabilidade de que uma medição de spin total encontre o singleto $s = 0$, ou seja, $\frac{1}{2}\sin^2((\theta_2-\theta_1)/2)$, como porcentagem. Arredonde para 2 casas decimais.`, alpha, beta),
 			ans,
-			fmt.Sprintf(`The singlet is $(|\uparrow\downarrow\rangle - |\downarrow\uparrow\rangle)/\sqrt{2}$, whose overlap with the product state is $\sin((\theta_2-\theta_1)/2)/\sqrt{2}$. Squaring and converting to percent gives $%s$ percent.`, ans),
+			fmt.Sprintf(`O singleto é $(|\uparrow\downarrow\rangle - |\downarrow\uparrow\rangle)/\sqrt{2}$, cuja sobreposição com o estado produto é $\sin((\theta_2-\theta_1)/2)/\sqrt{2}$. Elevando ao quadrado e convertendo para porcentagem obtém-se $%s$ por cento.`, ans),
 			physicsMeta{
 				unit: "percent", dimension: "1",
-				signConvention: "nonnegative probability of projecting two spin-half particles onto the singlet",
-				coordinates:    "product spin basis parameterized by Bloch polar angles theta1 and theta2",
-				modelValidity:  "Clebsch-Gordan expansion of two spin-half product states in the coupled basis",
-				limitingCase:   "probability vanishes for identical spin orientations and reaches 50 percent for opposite orientations",
+				signConvention: "probabilidade não negativa de projetar duas partículas de spin meio no singleto",
+				coordinates:    "base de spin produto parametrizada pelos ângulos polares de Bloch theta1 e theta2",
+				modelValidity:  "expansão de Clebsch-Gordan de dois estados produto de spin meio na base acoplada",
+				limitingCase:   "a probabilidade se anula para orientações de spin idênticas e atinge 50 por cento para orientações opostas",
 			},
 			map[string]string{"alpha_deg": strconv.Itoa(alpha), "beta_deg": strconv.Itoa(beta)},
 		)
@@ -222,15 +222,15 @@ func genIdenticalParticles(kp int) generator.Problem {
 		}
 		ans := strconv.Itoa(phase)
 		return makeProblem("id_exchange_phase", kp,
-			fmt.Sprintf(`A composite nucleus contains $A = %d$ nucleons, each treated as a spin-half fermion. Under exchange of two identical nuclei the composite wavefunction acquires the phase $(-1)^A$ from constituent exchange. Compute this exchange eigenvalue as $+1$ or $-1$. Enter an integer.`, a),
+			fmt.Sprintf(`Um núcleo composto contém $A = %d$ núcleons, cada um tratado como um férmion de spin meio. Sob a troca de dois núcleos idênticos, a função de onda composta adquire a fase $(-1)^A$ proveniente da troca dos constituintes. Calcule esse autovalor de troca como $+1$ ou $-1$. Insira um número inteiro.`, a),
 			ans,
-			fmt.Sprintf(`Exchange of two composites permutes all $A$ constituent pairs, giving $(-1)^%d = %s$. Even $A$ gives a bosonic composite and odd $A$ gives a fermionic composite.`, a, ans),
+			fmt.Sprintf(`A troca de dois compostos permuta todos os $A$ pares de constituintes, dando $(-1)^%d = %s$. $A$ par resulta em um composto bosônico e $A$ ímpar resulta em um composto fermiônico.`, a, ans),
 			physicsMeta{
-				unit: "1 (exchange sign)", dimension: "1",
-				signConvention: "+1 for symmetric bosonic composites and -1 for antisymmetric fermionic composites",
-				coordinates:    "label-exchange operator P12 acting on two identical composites",
-				modelValidity:  "spin-statistics theorem for composites of A spin-half fermions",
-				limitingCase:   "even A gives +1; odd A gives -1",
+				unit: "1 (troca de sinal)", dimension: "1",
+				signConvention: "+1 para compostos bosônicos simétricos e -1 para compostos fermiônicos antissimétricos",
+				coordinates:    "operador de troca de rótulos P12 atuando em dois compostos idênticos",
+				modelValidity:  "teorema spin-estatística para compostos de A férmions de spin meio",
+				limitingCase:   "A par dá +1; A ímpar dá -1",
 			},
 			map[string]string{"A_N": strconv.Itoa(a)},
 		)
@@ -242,15 +242,15 @@ func genIdenticalParticles(kp int) generator.Problem {
 		total := float64(n*(n+1)*(2*n+1)) / 6.0 * e1
 		ans := fmt2(total)
 		return makeProblem("id_fermion_well", kp,
-			fmt.Sprintf(`$N = %d$ spin-polarized identical fermions of mass $m = %d\,m_e$ occupy the lowest available levels of a 1D infinite square well of width $L = %d\,\text{pm}$. Compute the total ground-state energy in eV using $\sum_{n=1}^{N} n^2 E_1$. Round to 2 decimal places.`, n, mRatio, lPm),
+			fmt.Sprintf(`$N = %d$ férmions idênticos com spin polarizado de massa $m = %d\,m_e$ ocupam os níveis mais baixos disponíveis de um poço quadrado infinito unidimensional de largura $L = %d\,\text{pm}$. Calcule a energia total do estado fundamental em eV usando $\sum_{n=1}^{N} n^2 E_1$. Arredonde para 2 casas decimais.`, n, mRatio, lPm),
 			ans,
-			fmt.Sprintf(`Pauli exclusion forces spin-polarized fermions into distinct levels $1, \ldots, %d$. The sum of squares is $%d(%d)(%d)/6 = %d$ and $E_1 = %s$ eV, giving a total of $%s$ eV.`, n, n, n+1, 2*n+1, n*(n+1)*(2*n+1)/6, fmt2(e1), ans),
+			fmt.Sprintf(`A exclusão de Pauli força os férmions com spin polarizado a ocupar níveis distintos $1, \ldots, %d$. A soma dos quadrados é $%d(%d)(%d)/6 = %d$ e $E_1 = %s$ eV, resultando em um total de $%s$ eV.`, n, n, n+1, 2*n+1, n*(n+1)*(2*n+1)/6, fmt2(e1), ans),
 			physicsMeta{
 				unit: "eV", dimension: "M L^2 T^-2",
-				signConvention: "positive total kinetic energy above the well bottom",
-				coordinates:    "1D infinite well with single-particle levels n = 1,2,...,N",
-				modelValidity:  "noninteracting spin-polarized fermions obeying Pauli exclusion in a 1D well",
-				limitingCase:   "total energy scales as N^3 for large N; N = 1 gives E_1",
+				signConvention: "energia cinética total positiva acima do fundo do poço",
+				coordinates:    "poço infinito unidimensional com níveis de partícula única n = 1,2,...,N",
+				modelValidity:  "férmions com spin polarizado sem interação obedecendo à exclusão de Pauli em um poço unidimensional",
+				limitingCase:   "a energia total escala como N^3 para N grande; N = 1 dá E_1",
 			},
 			map[string]string{"N": strconv.Itoa(n), "m_ratio": strconv.Itoa(mRatio), "L_pm": strconv.Itoa(lPm)},
 		)
@@ -260,15 +260,15 @@ func genIdenticalParticles(kp int) generator.Problem {
 		count := chooseInt(n+g-1, n)
 		ans := strconv.Itoa(count)
 		return makeProblem("id_boson_count", kp,
-			fmt.Sprintf(`$N = %d$ identical bosons are distributed among $g = %d$ single-particle energy levels without restriction on occupation. Compute the number of many-body microstates $\binom{N+g-1}{N}$. Enter an integer.`, n, g),
+			fmt.Sprintf(`$N = %d$ bósons idênticos são distribuídos entre $g = %d$ níveis de energia de partícula única sem restrição de ocupação. Calcule o número de microestados de muitos corpos $\binom{N+g-1}{N}$. Insira um número inteiro.`, n, g),
 			ans,
-			fmt.Sprintf(`Stars-and-bars counting distributes $%d$ indistinguishable bosons into $%d$ boxes: $\binom{%d+%d-1}{%d} = \binom{%d}{%d} = %s$. Distinguishable particles would instead give $g^N$ states.`, n, g, n, g, n, n+g-1, n, ans),
+			fmt.Sprintf(`A contagem por estrelas e barras distribui $%d$ bósons indistinguíveis em $%d$ caixas: $\binom{%d+%d-1}{%d} = \binom{%d}{%d} = %s$. Partículas distinguíveis dariam, em vez disso, $g^N$ estados.`, n, g, n, g, n, n+g-1, n, ans),
 			physicsMeta{
-				unit: "1 (microstate count)", dimension: "1",
-				signConvention: "nonnegative integer count of symmetric many-body occupations",
-				coordinates:    "occupation-number basis across g single-particle levels",
-				modelValidity:  "indistinguishable noninteracting bosons with unlimited per-level occupation",
-				limitingCase:   "count grows polynomially in N for bosons unlike exponential g^N for distinguishable particles",
+				unit: "1 (contagem de microestados)", dimension: "1",
+				signConvention: "contagem inteira não negativa de ocupações de muitos corpos simétricas",
+				coordinates:    "base de números de ocupação ao longo de g níveis de partícula única",
+				modelValidity:  "bósons indistinguíveis sem interação com ocupação ilimitada por nível",
+				limitingCase:   "a contagem cresce polinomialmente em N para bósons, ao contrário do exponencial g^N para partículas distinguíveis",
 			},
 			map[string]string{"N": strconv.Itoa(n), "g": strconv.Itoa(g)},
 		)
@@ -284,15 +284,15 @@ func genPerturbationNondeg(kp int) generator.Problem {
 		shift := epsF * 0.75 * float64(2*n*n+2*n+1)
 		ans := fmt2(shift)
 		return makeProblem("pn_quartic_shift", kp,
-			fmt.Sprintf(`A harmonic oscillator in Fock state $|n\rangle$ with $n = %d$ is perturbed by $H' = \epsilon\,\hbar\omega\,(x/x_0)^4$ with $\epsilon = %s$. Compute the first-order energy shift $\langle n|H'|n\rangle/(\hbar\omega)$ using $\langle x^4\rangle/x_0^4 = (3/4)(2n^2+2n+1)$. Round to 2 decimal places.`, n, eps),
+			fmt.Sprintf(`Um oscilador harmônico no estado de Fock $|n\rangle$ com $n = %d$ é perturbado por $H' = \epsilon\,\hbar\omega\,(x/x_0)^4$ com $\epsilon = %s$. Calcule o deslocamento de energia em primeira ordem $\langle n|H'|n\rangle/(\hbar\omega)$ usando $\langle x^4\rangle/x_0^4 = (3/4)(2n^2+2n+1)$. Arredonde para 2 casas decimais.`, n, eps),
 			ans,
-			fmt.Sprintf(`Substitute $n = %d$ and $\epsilon = %s$: $\Delta E^{(1)}/(\hbar\omega) = %s \times \frac{3}{4} \times %d = %s$.`, n, eps, eps, 2*n*n+2*n+1, ans),
+			fmt.Sprintf(`Substitua $n = %d$ e $\epsilon = %s$: $\Delta E^{(1)}/(\hbar\omega) = %s \times \frac{3}{4} \times %d = %s$.`, n, eps, eps, 2*n*n+2*n+1, ans),
 			physicsMeta{
-				unit: "1 (ratio to hbar omega)", dimension: "1",
-				signConvention: "positive first-order shift for positive quartic perturbation coefficient epsilon",
-				coordinates:    "1D harmonic oscillator coordinate x scaled by x0",
-				modelValidity:  "nondegenerate first-order perturbation theory for a small quartic perturbation",
-				limitingCase:   "ground-state shift is (3/4) epsilon and grows quadratically with n",
+				unit: "1 (razão em relação a hbar omega)", dimension: "1",
+				signConvention: "deslocamento positivo de primeira ordem para coeficiente de perturbação quártica epsilon positivo",
+				coordinates:    "coordenada x do oscilador harmônico 1D escalonada por x0",
+				modelValidity:  "teoria de perturbação de primeira ordem não degenerada para uma pequena perturbação quártica",
+				limitingCase:   "o deslocamento do estado fundamental é (3/4) epsilon e cresce quadraticamente com n",
 			},
 			map[string]string{"n": strconv.Itoa(n), "eps": eps},
 		)
@@ -302,15 +302,15 @@ func genPerturbationNondeg(kp int) generator.Problem {
 		shift := -float64(v*v) / float64(delta)
 		ans := fmt2(shift)
 		return makeProblem("pn_second_order", kp,
-			fmt.Sprintf(`A two-level system has unperturbed energy separation $\Delta E = %d\,\text{meV}$ and an off-diagonal perturbation matrix element $V = %d\,\text{meV}$ coupling the ground state to the excited state. Compute the second-order ground-state energy shift $E_0^{(2)} = -V^2/\Delta E$ in meV. Round to 2 decimal places.`, delta, v),
+			fmt.Sprintf(`Um sistema de dois níveis tem separação de energia não perturbada $\Delta E = %d\,\text{meV}$ e um elemento de matriz de perturbação fora da diagonal $V = %d\,\text{meV}$ acoplando o estado fundamental ao estado excitado. Calcule o deslocamento de energia do estado fundamental em segunda ordem $E_0^{(2)} = -V^2/\Delta E$ em meV. Arredonde para 2 casas decimais.`, delta, v),
 			ans,
-			fmt.Sprintf(`For the lower level, $E_0^{(2)} = |V|^2/(E_0 - E_1) = -V^2/\Delta E = -%d^2/%d = %s$ meV. The negative sign reflects level repulsion.`, v, delta, ans),
+			fmt.Sprintf(`Para o nível inferior, $E_0^{(2)} = |V|^2/(E_0 - E_1) = -V^2/\Delta E = -%d^2/%d = %s$ meV. O sinal negativo reflete a repulsão de níveis.`, v, delta, ans),
 			physicsMeta{
 				unit: "meV", dimension: "M L^2 T^-2",
-				signConvention: "negative ground-state shift from level repulsion",
-				coordinates:    "two-level energy basis with coupling V between states",
-				modelValidity:  "nondegenerate second-order perturbation theory with |V| << Delta E",
-				limitingCase:   "shift vanishes as V -> 0 and deepens quadratically in coupling",
+				signConvention: "deslocamento negativo do estado fundamental devido à repulsão de níveis",
+				coordinates:    "base de energia de dois níveis com acoplamento V entre os estados",
+				modelValidity:  "teoria de perturbação de segunda ordem não degenerada com |V| << Delta E",
+				limitingCase:   "o deslocamento se anula quando V -> 0 e se aprofunda quadraticamente no acoplamento",
 			},
 			map[string]string{"deltaE_meV": strconv.Itoa(delta), "V_meV": strconv.Itoa(v)},
 		)
@@ -320,15 +320,15 @@ func genPerturbationNondeg(kp int) generator.Problem {
 		probPct := 100.0 * math.Pow(float64(v)/float64(delta), 2)
 		ans := fmt2(probPct)
 		return makeProblem("pn_mixing_prob", kp,
-			fmt.Sprintf(`A ground state mixes with an excited state under a perturbation with matrix element $V = %d\,\text{meV}$ and energy denominator $\Delta E = %d\,\text{meV}$. Compute the first-order mixing probability $|c|^2 = (V/\Delta E)^2$ as a percentage. Round to 2 decimal places.`, v, delta),
+			fmt.Sprintf(`Um estado fundamental se mistura com um estado excitado sob uma perturbação com elemento de matriz $V = %d\,\text{meV}$ e denominador de energia $\Delta E = %d\,\text{meV}$. Calcule a probabilidade de mistura em primeira ordem $|c|^2 = (V/\Delta E)^2$ como porcentagem. Arredonde para 2 casas decimais.`, v, delta),
 			ans,
-			fmt.Sprintf(`The first-order mixing coefficient is $c = V/\Delta E = %d/%d = %s$. Squaring and converting to percent gives $%s$ percent, which is small enough for perturbation theory when well below ten percent.`, v, delta, fmt2(float64(v)/float64(delta)), ans),
+			fmt.Sprintf(`O coeficiente de mistura em primeira ordem é $c = V/\Delta E = %d/%d = %s$. Elevando ao quadrado e convertendo para porcentagem obtém-se $%s$ por cento, o que é pequeno o suficiente para a teoria de perturbação quando bem abaixo de dez por cento.`, v, delta, fmt2(float64(v)/float64(delta)), ans),
 			physicsMeta{
 				unit: "percent", dimension: "1",
-				signConvention: "nonnegative excited-state admixture probability",
-				coordinates:    "two-level unperturbed energy basis",
-				modelValidity:  "first-order perturbative wavefunction mixing with |V| << |Delta E|",
-				limitingCase:   "probability vanishes as coupling -> 0 and perturbation theory breaks down when V approaches Delta E",
+				signConvention: "probabilidade não negativa de mistura do estado excitado",
+				coordinates:    "base de energia não perturbada de dois níveis",
+				modelValidity:  "mistura perturbativa de função de onda em primeira ordem com |V| << |Delta E|",
+				limitingCase:   "a probabilidade tende a zero quando o acoplamento -> 0 e a teoria de perturbação falha quando V se aproxima de Delta E",
 			},
 			map[string]string{"V_meV": strconv.Itoa(v), "deltaE_meV": strconv.Itoa(delta)},
 		)
@@ -344,15 +344,15 @@ func genPerturbationDeg(kp int) generator.Problem {
 		split := math.Sqrt(float64((a-d)*(a-d) + 4*b*b))
 		ans := fmt2(split)
 		return makeProblem("pd_secular_split", kp,
-			fmt.Sprintf(`Within a degenerate subspace the perturbation matrix is $W = \begin{pmatrix}%d & %d\\ %d & %d\end{pmatrix}$ in meV. Compute the first-order level splitting $\sqrt{(a-d)^2 + 4b^2}$ in meV. Round to 2 decimal places.`, a, b, b, d),
+			fmt.Sprintf(`Dentro de um subespaço degenerado, a matriz de perturbação é $W = \begin{pmatrix}%d & %d\\ %d & %d\end{pmatrix}$ em meV. Calcule a separação de níveis em primeira ordem $\sqrt{(a-d)^2 + 4b^2}$ em meV. Arredonde para 2 casas decimais.`, a, b, b, d),
 			ans,
-			fmt.Sprintf(`The eigenvalues of the 2x2 secular matrix are $(a+d)/2 \pm \sqrt{((a-d)/2)^2 + b^2}$. Their separation is $\sqrt{(%d-%d)^2 + 4(%d)^2} = %s$ meV.`, a, d, b, ans),
+			fmt.Sprintf(`Os autovalores da matriz secular 2x2 são $(a+d)/2 \pm \sqrt{((a-d)/2)^2 + b^2}$. A separação entre eles é $\sqrt{(%d-%d)^2 + 4(%d)^2} = %s$ meV.`, a, d, b, ans),
 			physicsMeta{
 				unit: "meV", dimension: "M L^2 T^-2",
-				signConvention: "positive magnitude of the difference between the two first-order shifts",
-				coordinates:    "two-dimensional degenerate subspace diagonalized by the secular matrix W",
-				modelValidity:  "degenerate first-order perturbation theory with Hermitian 2x2 secular matrix",
-				limitingCase:   "splitting equals 2|b| at zero diagonal detuning and |a-d| when b = 0",
+				signConvention: "magnitude positiva da diferença entre os dois deslocamentos de primeira ordem",
+				coordinates:    "subespaço degenerado bidimensional diagonalizado pela matriz secular W",
+				modelValidity:  "teoria de perturbação degenerada de primeira ordem com matriz secular 2x2 hermitiana",
+				limitingCase:   "a separação é igual a 2|b| com desvio diagonal nulo e |a-d| quando b = 0",
 			},
 			map[string]string{"a_meV": strconv.Itoa(a), "b_meV": strconv.Itoa(b), "d_meV": strconv.Itoa(d)},
 		)
@@ -365,15 +365,15 @@ func genPerturbationDeg(kp int) generator.Problem {
 		efs := eN * eN / (2.0 * constElectronRestEV) * (3.0 - 4.0*float64(n)/(j+0.5)) * 1e6
 		ans := fmt2(efs)
 		return makeProblem("pd_fine_structure", kp,
-			fmt.Sprintf(`A hydrogen-like ion with $Z = %d$ has an electron in principal level $n = %d$ and total angular momentum $j = %d/2$. Using $E_n = -13.606 Z^2/n^2$ eV and $E_{\text{fs}} = (E_n^2/(2m_ec^2))[3 - 4n/(j+1/2)]$ with $m_ec^2 = 511\,\text{keV}$, compute the hydrogenic fine-structure shift in micro-electronvolts. Round to 2 decimal places.`, z, n, jTwo),
+			fmt.Sprintf(`Um íon hidrogenoide com $Z = %d$ tem um elétron no nível principal $n = %d$ e momento angular total $j = %d/2$. Usando $E_n = -13.606 Z^2/n^2$ eV e $E_{\text{fs}} = (E_n^2/(2m_ec^2))[3 - 4n/(j+1/2)]$ com $m_ec^2 = 511\,\text{keV}$, calcule o deslocamento de estrutura fina hidrogenoide em micro-elétron-volts. Arredonde para 2 casas decimais.`, z, n, jTwo),
 			ans,
-			fmt.Sprintf(`Compute $E_n = %s$ eV. Then $E_{\text{fs}} = (E_n^2/2m_ec^2)[3 - 4(%d)/(%s + 1/2)] = %s\,\mu\text{eV}$.`, fmt2(eN), n, fmt2(j), ans),
+			fmt.Sprintf(`Calcule $E_n = %s$ eV. Então $E_{\text{fs}} = (E_n^2/2m_ec^2)[3 - 4(%d)/(%s + 1/2)] = %s\,\mu\text{eV}$.`, fmt2(eN), n, fmt2(j), ans),
 			physicsMeta{
 				unit: "ueV", dimension: "M L^2 T^-2",
-				signConvention: "signed fine-structure shift relative to the nonrelativistic Coulomb level",
-				coordinates:    "hydrogenic coupled basis |n,l,j,mj> with j = l +/- 1/2",
-				modelValidity:  "relativistic kinetic and spin-orbit fine structure to order alpha^4 m c^2",
-				limitingCase:   "shift scales as Z^4/n^3 and vanishes for low Z relative to the Bohr energy",
+				signConvention: "deslocamento de estrutura fina com sinal em relação ao nível de Coulomb não relativístico",
+				coordinates:    "base acoplada hidrogenoide |n,l,j,mj> com j = l +/- 1/2",
+				modelValidity:  "estrutura fina relativística cinética e spin-órbita até ordem alpha^4 m c^2",
+				limitingCase:   "o deslocamento escala como Z^4/n^3 e se anula para Z baixo em relação à energia de Bohr",
 			},
 			map[string]string{"Z": strconv.Itoa(z), "n": strconv.Itoa(n), "j2": strconv.Itoa(jTwo)},
 		)
@@ -390,15 +390,15 @@ func genPerturbationDeg(kp int) generator.Problem {
 		shiftUeV := math.Abs(gJ*constMuB*(float64(b)*1e-3)*(float64(m2)/2.0)) / constEV * 1e6
 		ans := fmt2(shiftUeV)
 		return makeProblem("pd_zeeman", kp,
-			fmt.Sprintf(`A hydrogenic term has orbital quantum number $l = %d$, spin $s = 1/2$ and total angular momentum $j = %d/2$ in a weak magnetic field $B = %d\,\text{mT}$. With magnetic quantum number $m_j = %d/2$, compute the magnitude of the Zeeman shift $|g_J\mu_B B m_j|$ in micro-electronvolts using the Lande formula. Round to 2 decimal places.`, l, jTwo, b, m2),
+			fmt.Sprintf(`Um termo hidrogenoide tem número quântico orbital $l = %d$, spin $s = 1/2$ e momento angular total $j = %d/2$ em um campo magnético fraco $B = %d\,\text{mT}$. Com número quântico magnético $m_j = %d/2$, calcule a magnitude do deslocamento Zeeman $|g_J\mu_B B m_j|$ em micro-elétron-volts usando a fórmula de Landé. Arredonde para 2 casas decimais.`, l, jTwo, b, m2),
 			ans,
-			fmt.Sprintf(`The Lande factor is $g_J = 1 + [j(j+1)+s(s+1)-l(l+1)]/[2j(j+1)] = %s$. Then $|\Delta E_Z| = |g_J \mu_B (%s\,\text{T})(%s)| = %s\,\mu\text{eV}$.`, fmt2(gJ), fmt2(float64(b)*1e-3), fmt2(float64(m2)/2.0), ans),
+			fmt.Sprintf(`O fator de Landé é $g_J = 1 + [j(j+1)+s(s+1)-l(l+1)]/[2j(j+1)] = %s$. Então $|\Delta E_Z| = |g_J \mu_B (%s\,\text{T})(%s)| = %s\,\mu\text{eV}$.`, fmt2(gJ), fmt2(float64(b)*1e-3), fmt2(float64(m2)/2.0), ans),
 			physicsMeta{
 				unit: "ueV", dimension: "M L^2 T^-2",
-				signConvention: "magnitude of the weak-field Zeeman shift; signed shift carries sign of g_J m_j",
-				coordinates:    "coupled angular-momentum basis |l,s,j,mj> with field along z",
-				modelValidity:  "weak-field Zeeman effect with spin-orbit coupling dominating the field",
-				limitingCase:   "splitting is linear in B and has 2j+1 magnetic sublevels",
+				signConvention: "magnitude do deslocamento Zeeman de campo fraco; o deslocamento com sinal carrega o sinal de g_J m_j",
+				coordinates:    "base de momento angular acoplado |l,s,j,mj> com campo ao longo de z",
+				modelValidity:  "efeito Zeeman de campo fraco com acoplamento spin-órbita dominando o campo",
+				limitingCase:   "a separação é linear em B e tem 2j+1 subníveis magnéticos",
 			},
 			map[string]string{"B_mT": strconv.Itoa(b), "l": strconv.Itoa(l), "j2": strconv.Itoa(jTwo), "m2": strconv.Itoa(m2)},
 		)
@@ -413,15 +413,15 @@ func genVariationalPrinciple(kp int) generator.Problem {
 		ratio := 0.25 * (uf + 1.0/uf)
 		ans := fmt2(ratio)
 		return makeProblem("var_gaussian", kp,
-			fmt.Sprintf(`For a Gaussian trial state of a 1D harmonic oscillator, the Rayleigh quotient is $E/(\hbar\omega) = \frac{1}{4}(u + 1/u)$ where $u = \alpha x_0^2$ is the dimensionless width parameter. Evaluate this quotient for $u = %s$. Round to 2 decimal places.`, u),
+			fmt.Sprintf(`Para um estado de teste gaussiano de um oscilador harmônico 1D, o quociente de Rayleigh é $E/(\hbar\omega) = \frac{1}{4}(u + 1/u)$ onde $u = \alpha x_0^2$ é o parâmetro de largura adimensional. Avalie este quociente para $u = %s$. Arredonde para 2 casas decimais.`, u),
 			ans,
-			fmt.Sprintf(`Substitute $u = %s$ into $(u + 1/u)/4$: the kinetic term gives $u/4$ and the potential term gives $1/(4u)$, summing to $%s$. The minimum is one half at $u = 1$.`, u, ans),
+			fmt.Sprintf(`Substitua $u = %s$ em $(u + 1/u)/4$: o termo cinético dá $u/4$ e o termo potencial dá $1/(4u)$, somando $%s$. O mínimo é um meio em $u = 1$.`, u, ans),
 			physicsMeta{
-				unit: "1 (ratio to hbar omega)", dimension: "1",
-				signConvention: "nonnegative variational energy ratio bounded below by the exact ground energy 1/2",
-				coordinates:    "one-parameter family of normalized Gaussian trial functions",
-				modelValidity:  "Rayleigh-Ritz upper bound for the harmonic oscillator ground state",
-				limitingCase:   "quotient diverges as u -> 0 or u -> infinity and reaches 1/2 at u = 1",
+				unit: "1 (razão em relação a hbar omega)", dimension: "1",
+				signConvention: "razão de energia variacional não negativa limitada inferiormente pela energia exata do estado fundamental 1/2",
+				coordinates:    "família de um parâmetro de funções de teste gaussianas normalizadas",
+				modelValidity:  "limite superior de Rayleigh-Ritz para o estado fundamental do oscilador harmônico",
+				limitingCase:   "o quociente diverge quando u -> 0 ou u -> infinito e atinge 1/2 em u = 1",
 			},
 			map[string]string{"u": u},
 		)
@@ -431,15 +431,15 @@ func genVariationalPrinciple(kp int) generator.Problem {
 		alpha := math.Pow(3.0*float64(b)/float64(a), 0.25)
 		ans := fmt2(alpha)
 		return makeProblem("var_optimize", kp,
-			fmt.Sprintf(`A variational trial energy has the parametric form $E(\alpha) = A\alpha + B\alpha^{-3}$ with $A = %d\,\text{meV}$ and $B = %d\,\text{meV}$ for $\alpha > 0$. Compute the optimal scale parameter $\alpha^* = (3B/A)^{1/4}$ that minimizes the energy. Round to 2 decimal places.`, a, b),
+			fmt.Sprintf(`Uma energia de teste variacional tem a forma paramétrica $E(\alpha) = A\alpha + B\alpha^{-3}$ com $A = %d\,\text{meV}$ e $B = %d\,\text{meV}$ para $\alpha > 0$. Calcule o parâmetro de escala ótimo $\alpha^* = (3B/A)^{1/4}$ que minimiza a energia. Arredonde para 2 casas decimais.`, a, b),
 			ans,
-			fmt.Sprintf(`Differentiate $E(\alpha)$: $dE/d\alpha = A - 3B\alpha^{-4} = 0$, so $\alpha^* = (3B/A)^{1/4} = [3(%d)/(%d)]^{1/4} = %s$.`, b, a, ans),
+			fmt.Sprintf(`Derive $E(\alpha)$: $dE/d\alpha = A - 3B\alpha^{-4} = 0$, então $\alpha^* = (3B/A)^{1/4} = [3(%d)/(%d)]^{1/4} = %s$.`, b, a, ans),
 			physicsMeta{
-				unit: "1 (scale parameter)", dimension: "1",
-				signConvention: "positive minimizing scale for A > 0 and B > 0",
-				coordinates:    "one-parameter variational scale family of localized trial states",
-				modelValidity:  "Rayleigh-Ritz scale optimization of a quartic or anharmonic trial energy",
-				limitingCase:   "optimal scale grows as B^(1/4) and shrinks as A^(1/4) grows",
+				unit: "1 (parâmetro de escala)", dimension: "1",
+				signConvention: "escala minimizante positiva para A > 0 e B > 0",
+				coordinates:    "família de escala variacional de um parâmetro de estados de teste localizados",
+				modelValidity:  "otimização de escala de Rayleigh-Ritz de uma energia de teste quártica ou anarmônica",
+				limitingCase:   "a escala ótima cresce como B^(1/4) e diminui conforme A^(1/4) cresce",
 			},
 			map[string]string{"A_meV": strconv.Itoa(a), "B_meV": strconv.Itoa(b)},
 		)
@@ -450,15 +450,15 @@ func genVariationalPrinciple(kp int) generator.Problem {
 		lower := 0.5*float64(h11+h22) - math.Sqrt(math.Pow(0.5*float64(h11-h22), 2)+float64(h12*h12))
 		ans := fmt2(lower)
 		return makeProblem("var_rayleigh", kp,
-			fmt.Sprintf(`A two-function orthonormal Rayleigh-Ritz basis gives the Hamiltonian matrix $H = \begin{pmatrix}%d & %d\\ %d & %d\end{pmatrix}$ in eV. Compute the lowest variational energy eigenvalue in eV. Round to 2 decimal places.`, h11, h12, h12, h22),
+			fmt.Sprintf(`Uma base ortonormal de Rayleigh-Ritz com duas funções dá a matriz hamiltoniana $H = \begin{pmatrix}%d & %d\\ %d & %d\end{pmatrix}$ em eV. Calcule o menor autovalor de energia variacional em eV. Arredonde para 2 casas decimais.`, h11, h12, h12, h22),
 			ans,
-			fmt.Sprintf(`The lower eigenvalue of the 2x2 Rayleigh-Ritz matrix is $(H_{11}+H_{22})/2 - \sqrt{((H_{11}-H_{22})/2)^2 + H_{12}^2}$. Substituting the entries gives $%s$ eV, which is an upper bound on the exact ground energy.`, ans),
+			fmt.Sprintf(`O menor autovalor da matriz de Rayleigh-Ritz 2x2 é $(H_{11}+H_{22})/2 - \sqrt{((H_{11}-H_{22})/2)^2 + H_{12}^2}$. Substituindo as entradas obtém-se $%s$ eV, que é um limite superior para a energia exata do estado fundamental.`, ans),
 			physicsMeta{
 				unit: "eV", dimension: "M L^2 T^-2",
-				signConvention: "lowest variational eigenvalue, an upper bound to the true ground-state energy",
-				coordinates:    "two-dimensional orthonormal trial subspace with overlap matrix S = I",
-				modelValidity:  "Rayleigh-Ritz variational method with orthonormal finite basis",
-				limitingCase:   "eigenvalue approaches the exact ground energy as the trial basis is enlarged",
+				signConvention: "menor autovalor variacional, um limite superior para a verdadeira energia do estado fundamental",
+				coordinates:    "subespaço de teste ortonormal bidimensional com matriz de sobreposição S = I",
+				modelValidity:  "método variacional de Rayleigh-Ritz com base finita ortonormal",
+				limitingCase:   "o autovalor se aproxima da energia exata do estado fundamental à medida que a base de teste é ampliada",
 			},
 			map[string]string{"H11_eV": strconv.Itoa(h11), "H22_eV": strconv.Itoa(h22), "H12_eV": strconv.Itoa(h12)},
 		)
@@ -477,15 +477,15 @@ func genWKBApproximation(kp int) generator.Problem {
 		ratio := math.Sqrt(float64(e-v2) / float64(e-v1))
 		ans := fmt2(ratio)
 		return makeProblem("wkb_amplitude_ratio", kp,
-			fmt.Sprintf(`A particle of energy $E = %d\,\text{eV}$ moves in a smooth potential with $V(x_1) = %d\,\text{eV}$ and $V(x_2) = %d\,\text{eV}$. Using the WKB amplitude relation $|\psi(x_1)/\psi(x_2)|^2 = p(x_2)/p(x_1)$, compute this probability-density ratio. Round to 2 decimal places.`, e, v1, v2),
+			fmt.Sprintf(`Uma partícula de energia $E = %d\,\text{eV}$ se move em um potencial suave com $V(x_1) = %d\,\text{eV}$ e $V(x_2) = %d\,\text{eV}$. Usando a relação de amplitude WKB $|\psi(x_1)/\psi(x_2)|^2 = p(x_2)/p(x_1)$, calcule esta razão de densidade de probabilidade. Arredonde para 2 casas decimais.`, e, v1, v2),
 			ans,
-			fmt.Sprintf(`The local momentum is $p(x) = \sqrt{2m(E-V(x))}$. Therefore $|\psi(x_1)|^2/|\psi(x_2)|^2 = \sqrt{(E-V_2)/(E-V_1)} = \sqrt{(%d-%d)/(%d-%d)} = %s$.`, e, v2, e, v1, ans),
+			fmt.Sprintf(`O momento local é $p(x) = \sqrt{2m(E-V(x))}$. Portanto $|\psi(x_1)|^2/|\psi(x_2)|^2 = \sqrt{(E-V_2)/(E-V_1)} = \sqrt{(%d-%d)/(%d-%d)} = %s$.`, e, v2, e, v1, ans),
 			physicsMeta{
-				unit: "1 (density ratio)", dimension: "1",
-				signConvention: "positive ratio of WKB probability densities at two allowed-region points",
-				coordinates:    "1D slowly varying potential with positions x1 and x2 in classically allowed region",
-				modelValidity:  "WKB approximation away from turning points where p(x) is slowly varying",
-				limitingCase:   "ratio equals inverse momentum ratio; equals one in a constant potential",
+				unit: "1 (razão de densidade)", dimension: "1",
+				signConvention: "razão positiva das densidades de probabilidade WKB em dois pontos da região permitida",
+				coordinates:    "potencial 1D de variação lenta com posições x1 e x2 na região classicamente permitida",
+				modelValidity:  "aproximação WKB longe dos pontos de retorno, onde p(x) varia lentamente",
+				limitingCase:   "a razão é igual à razão inversa dos momentos; é igual a um em um potencial constante",
 			},
 			map[string]string{"E_eV": strconv.Itoa(e), "V1_eV": strconv.Itoa(v1), "V2_eV": strconv.Itoa(v2)},
 		)
@@ -495,15 +495,15 @@ func genWKBApproximation(kp int) generator.Problem {
 		energy := (float64(n) + 0.5) * constHBAR * float64(omega) * 1e14 / constEV
 		ans := fmt2(energy)
 		return makeProblem("wkb_qho_energy", kp,
-			fmt.Sprintf(`A 1D harmonic oscillator has angular frequency $\omega = %d \times 10^{14}\,\text{rad/s}$. Using the Bohr-Sommerfeld WKB quantization condition with soft turning points giving $E_n = (n + 1/2)\hbar\omega$, compute the energy for $n = %d$ in eV. Round to 2 decimal places.`, omega, n),
+			fmt.Sprintf(`Um oscilador harmônico 1D tem frequência angular $\omega = %d \times 10^{14}\,\text{rad/s}$. Usando a condição de quantização WKB de Bohr-Sommerfeld com pontos de retorno suaves, que fornece $E_n = (n + 1/2)\hbar\omega$, calcule a energia para $n = %d$ em eV. Arredonde para 2 casas decimais.`, omega, n),
 			ans,
-			fmt.Sprintf(`The WKB action quantization for two smooth turning points yields $E_n = (n+1/2)\hbar\omega$. Substituting $n = %d$ and $\omega = %d \times 10^{14}\,\text{rad/s}$ gives $%s$ eV.`, n, omega, ans),
+			fmt.Sprintf(`A quantização da ação WKB para dois pontos de retorno suaves fornece $E_n = (n+1/2)\hbar\omega$. Substituindo $n = %d$ e $\omega = %d \times 10^{14}\,\text{rad/s}$ obtém-se $%s$ eV.`, n, omega, ans),
 			physicsMeta{
 				unit: "eV", dimension: "M L^2 T^-2",
-				signConvention: "positive oscillator energy with zero-point offset one half",
-				coordinates:    "1D harmonic potential with two smooth classical turning points",
-				modelValidity:  "Bohr-Sommerfeld WKB quantization with Maslov phase 1/2 for smooth turning points",
-				limitingCase:   "exact harmonic spectrum for all n; spacing between levels is hbar omega",
+				signConvention: "energia positiva do oscilador com deslocamento de ponto zero de um meio",
+				coordinates:    "potencial harmônico 1D com dois pontos de retorno clássicos suaves",
+				modelValidity:  "quantização WKB de Bohr-Sommerfeld com fase de Maslov 1/2 para pontos de retorno suaves",
+				limitingCase:   "espectro harmônico exato para todo n; o espaçamento entre níveis é hbar omega",
 			},
 			map[string]string{"n": strconv.Itoa(n), "omega_1e14": strconv.Itoa(omega)},
 		)
@@ -517,15 +517,15 @@ func genWKBApproximation(kp int) generator.Problem {
 		exponent := 2.0 * gamma
 		ans := fmt2(exponent)
 		return makeProblem("wkb_gamow_exponent", kp,
-			fmt.Sprintf(`A particle of mass $m = %d\,m_e$ tunnels through a triangular barrier whose potential energy decreases linearly with slope $F = %d\,\text{eV/nm}$ from height $\Delta E = %d\,\text{eV}$ down to the particle energy. Compute the Gamow exponent $2\gamma$ in $T \approx e^{-2\gamma}$, where $\gamma = \int \sqrt{2m(V-E)}\,dx/\hbar$. Round to 2 decimal places.`, mRatio, slope, deltaE),
+			fmt.Sprintf(`Uma partícula de massa $m = %d\,m_e$ tunela através de uma barreira triangular cuja energia potencial decresce linearmente com inclinação $F = %d\,\text{eV/nm}$ desde a altura $\Delta E = %d\,\text{eV}$ até a energia da partícula. Calcule o expoente de Gamow $2\gamma$ em $T \approx e^{-2\gamma}$, onde $\gamma = \int \sqrt{2m(V-E)}\,dx/\hbar$. Arredonde para 2 casas decimais.`, mRatio, slope, deltaE),
 			ans,
-			fmt.Sprintf(`For a triangular barrier the turning-point width is $\Delta E/F$ and the integral gives $\gamma = \frac{2}{3}\sqrt{2m}\,\Delta E^{3/2}/(\hbar F)$. Converting $\Delta E = %s$ J and $F = %s$ N gives $\gamma = %s$, so $2\gamma = %s$.`, fmt2(dEJ), fmt2(fN), fmt2(gamma), ans),
+			fmt.Sprintf(`Para uma barreira triangular, a largura do ponto de retorno é $\Delta E/F$ e a integral fornece $\gamma = \frac{2}{3}\sqrt{2m}\,\Delta E^{3/2}/(\hbar F)$. Convertendo $\Delta E = %s$ J e $F = %s$ N obtém-se $\gamma = %s$, logo $2\gamma = %s$.`, fmt2(dEJ), fmt2(fN), fmt2(gamma), ans),
 			physicsMeta{
-				unit: "1 (dimensionless exponent)", dimension: "1",
-				signConvention: "positive Gamow exponent so transmission exp(-2 gamma) is less than one",
-				coordinates:    "1D triangular barrier between the classical turning point and the barrier edge",
-				modelValidity:  "WKB tunneling through a smooth linear potential barrier",
-				limitingCase:   "exponent vanishes as barrier height or width goes to zero and grows with sqrt(m)",
+				unit: "1 (expoente adimensional)", dimension: "1",
+				signConvention: "expoente de Gamow positivo, de modo que a transmissão exp(-2 gamma) é menor que um",
+				coordinates:    "barreira triangular 1D entre o ponto de retorno clássico e a borda da barreira",
+				modelValidity:  "tunelamento WKB através de uma barreira de potencial linear suave",
+				limitingCase:   "o expoente se anula quando a altura ou a largura da barreira tende a zero e cresce com sqrt(m)",
 			},
 			map[string]string{"m_ratio": strconv.Itoa(mRatio), "deltaE_eV": strconv.Itoa(deltaE), "F_eVnm": strconv.Itoa(slope)},
 		)
@@ -541,15 +541,15 @@ func genFermiGoldenRule(kp int) generator.Problem {
 		probPct := 100.0 * amp * amp
 		ans := fmt2(probPct)
 		return makeProblem("fg_resonant_P", kp,
-			fmt.Sprintf(`A two-level atom is driven resonantly by a constant perturbation of matrix element $|V_{fi}| = %d\,\mu\text{eV}$ for a pulse duration $t = %d\,\text{fs}$. Compute the first-order resonant transition probability $P = |V_{fi}|^2 t^2/\hbar^2$ as a percentage. Round to 2 decimal places.`, v, t),
+			fmt.Sprintf(`Um átomo de dois níveis é excitado ressonantemente por uma perturbação constante de elemento de matriz $|V_{fi}| = %d\,\mu\text{eV}$ durante uma duração de pulso $t = %d\,\text{fs}$. Calcule a probabilidade de transição ressonante de primeira ordem $P = |V_{fi}|^2 t^2/\hbar^2$ como porcentagem. Arredonde para 2 casas decimais.`, v, t),
 			ans,
-			fmt.Sprintf(`The dimensionless pulse area is $V_{fi}t/\hbar = %s$. Squaring and converting to percent gives $P = %s$ percent, which lies in the perturbative short-pulse regime.`, fmt2(amp), ans),
+			fmt.Sprintf(`A área de pulso adimensional é $V_{fi}t/\hbar = %s$. Elevando ao quadrado e convertendo para porcentagem obtém-se $P = %s$ por cento, o que está no regime perturbativo de pulso curto.`, fmt2(amp), ans),
 			physicsMeta{
 				unit: "percent", dimension: "1",
-				signConvention: "nonnegative transition probability in the weak-coupling first-order regime",
-				coordinates:    "two-level system with resonant driving pulse of duration t",
-				modelValidity:  "first-order time-dependent perturbation theory with V t << hbar",
-				limitingCase:   "P scales as t^2 at short times and as |V|^2 at fixed duration",
+				signConvention: "probabilidade de transição não negativa no regime de acoplamento fraco de primeira ordem",
+				coordinates:    "sistema de dois níveis com pulso de excitação ressonante de duração t",
+				modelValidity:  "teoria de perturbação dependente do tempo de primeira ordem com V t << hbar",
+				limitingCase:   "P escala como t^2 em tempos curtos e como |V|^2 em duração fixa",
 			},
 			map[string]string{"V_ueV": strconv.Itoa(v), "t_fs": strconv.Itoa(t)},
 		)
@@ -560,15 +560,15 @@ func genFermiGoldenRule(kp int) generator.Problem {
 		rate1e6 := (2.0 * math.Pi / hbarEV) * math.Pow(float64(v)*1e-6, 2) * float64(rho) * 1e-6
 		ans := fmt2(rate1e6)
 		return makeProblem("fg_rate", kp,
-			fmt.Sprintf(`Fermi's golden rule gives $W = (2\pi/\hbar)|V_{fi}|^2\rho(E_f)$. A transition has matrix element $|V_{fi}| = %d\,\mu\text{eV}$ and final density of states $\rho(E_f) = %d\,\text{eV}^{-1}$. Compute the transition rate $W$ in units of $10^6\,\text{s}^{-1}$. Round to 2 decimal places.`, v, rho),
+			fmt.Sprintf(`A regra de ouro de Fermi fornece $W = (2\pi/\hbar)|V_{fi}|^2\rho(E_f)$. Uma transição tem elemento de matriz $|V_{fi}| = %d\,\mu\text{eV}$ e densidade de estados final $\rho(E_f) = %d\,\text{eV}^{-1}$. Calcule a taxa de transição $W$ em unidades de $10^6\,\text{s}^{-1}$. Arredonde para 2 casas decimais.`, v, rho),
 			ans,
-			fmt.Sprintf(`Convert $V_{fi} = %d \times 10^{-6}$ eV and use $\hbar = %s$ eV$\cdot$s. Then $W = (2\pi/\hbar)(%s^2)(%d) = %s \times 10^6\,\text{s}^{-1}$.`, v, fmt2(hbarEV), fmt2(float64(v)*1e-6), rho, ans),
+			fmt.Sprintf(`Converta $V_{fi} = %d \times 10^{-6}$ eV e use $\hbar = %s$ eV$\cdot$s. Então $W = (2\pi/\hbar)(%s^2)(%d) = %s \times 10^6\,\text{s}^{-1}$.`, v, fmt2(hbarEV), fmt2(float64(v)*1e-6), rho, ans),
 			physicsMeta{
 				unit: "10^6 s^-1", dimension: "T^-1",
-				signConvention: "nonnegative transition rate per unit time into the continuum",
-				coordinates:    "initial discrete state coupled to a continuum density of final states",
-				modelValidity:  "Fermi golden rule for weak constant coupling to a dense continuum",
-				limitingCase:   "rate vanishes as V or density of states -> 0 and scales as |V|^2 rho",
+				signConvention: "taxa de transição não negativa por unidade de tempo para o contínuo",
+				coordinates:    "estado discreto inicial acoplado a uma densidade contínua de estados finais",
+				modelValidity:  "Regra de ouro de Fermi para acoplamento fraco constante a um contínuo denso",
+				limitingCase:   "a taxa se anula quando V ou a densidade de estados tende a 0 e escala como |V|^2 rho",
 			},
 			map[string]string{"V_ueV": strconv.Itoa(v), "rho_per_eV": strconv.Itoa(rho)},
 		)
@@ -578,15 +578,15 @@ func genFermiGoldenRule(kp int) generator.Problem {
 		branch := 100.0 * float64(w1) / float64(w1+w2)
 		ans := fmt2(branch)
 		return makeProblem("fg_branching", kp,
-			fmt.Sprintf(`An excited state decays through two channels with partial rates $W_1 = %d \times 10^6\,\text{s}^{-1}$ and $W_2 = %d \times 10^6\,\text{s}^{-1}$. Compute the branching ratio $W_1/(W_1+W_2)$ as a percentage. Round to 2 decimal places.`, w1, w2),
+			fmt.Sprintf(`Um estado excitado decai por dois canais com taxas parciais $W_1 = %d \times 10^6\,\text{s}^{-1}$ e $W_2 = %d \times 10^6\,\text{s}^{-1}$. Calcule a razão de ramificação $W_1/(W_1+W_2)$ em porcentagem. Arredonde para 2 casas decimais.`, w1, w2),
 			ans,
-			fmt.Sprintf(`The total decay rate is $W_{\text{tot}} = (%d + %d) \times 10^6\,\text{s}^{-1}$. The branching ratio into channel 1 is $100 \times %d/(%d+%d) = %s$ percent.`, w1, w2, w1, w1, w2, ans),
+			fmt.Sprintf(`A taxa de decaimento total é $W_{\text{tot}} = (%d + %d) \times 10^6\,\text{s}^{-1}$. A razão de ramificação para o canal 1 é $100 \times %d/(%d+%d) = %s$ por cento.`, w1, w2, w1, w1, w2, ans),
 			physicsMeta{
 				unit: "percent", dimension: "1",
-				signConvention: "nonnegative branching fraction for channel 1 bounded by 100 percent",
-				coordinates:    "sum of competing decay channels from one excited state",
-				modelValidity:  "independent statistical decay channels with total rate equal to the sum",
-				limitingCase:   "branching approaches 0 or 100 percent as one channel dominates",
+				signConvention: "fração de ramificação não negativa para o canal 1 limitada a 100 por cento",
+				coordinates:    "soma dos canais de decaimento concorrentes a partir de um estado excitado",
+				modelValidity:  "canais de decaimento estatísticos independentes com taxa total igual à soma",
+				limitingCase:   "a ramificação tende a 0 ou 100 por cento quando um canal domina",
 			},
 			map[string]string{"W1_1e6": strconv.Itoa(w1), "W2_1e6": strconv.Itoa(w2)},
 		)
@@ -610,15 +610,15 @@ func genEntanglementBell(kp int) generator.Problem {
 		conc := 2.0 * math.Abs(float64(a*d-b*c)) / float64(a*a+b*b+c*c+d*d)
 		ans := fmt2(conc)
 		return makeProblem("ent_concurrence", kp,
-			fmt.Sprintf(`A pure two-qubit state has unnormalized amplitudes $|\psi\rangle = %d|00\rangle + %d|01\rangle + %d|10\rangle + %d|11\rangle$. Compute its concurrence $C = 2|c_{00}c_{11} - c_{01}c_{10}|/(|c_{00}|^2+|c_{01}|^2+|c_{10}|^2+|c_{11}|^2)$. Round to 2 decimal places.`, a, b, c, d),
+			fmt.Sprintf(`Um estado puro de dois qubits tem amplitudes não normalizadas $|\psi\rangle = %d|00\rangle + %d|01\rangle + %d|10\rangle + %d|11\rangle$. Calcule sua concorrência $C = 2|c_{00}c_{11} - c_{01}c_{10}|/(|c_{00}|^2+|c_{01}|^2+|c_{10}|^2+|c_{11}|^2)$. Arredonde para 2 casas decimais.`, a, b, c, d),
 			ans,
-			fmt.Sprintf(`The determinant of the coefficient matrix is $c_{00}c_{11}-c_{01}c_{10} = (%d)(%d)-(%d)(%d) = %d$. The squared norm is $%d$, so $C = %s$. Concurrence zero means separability and one means maximal entanglement.`, a, d, b, c, a*d-b*c, a*a+b*b+c*c+d*d, ans),
+			fmt.Sprintf(`O determinante da matriz de coeficientes é $c_{00}c_{11}-c_{01}c_{10} = (%d)(%d)-(%d)(%d) = %d$. A norma ao quadrado é $%d$, então $C = %s$. Concorrência zero significa separabilidade e um significa emaranhamento máximo.`, a, d, b, c, a*d-b*c, a*a+b*b+c*c+d*d, ans),
 			physicsMeta{
-				unit: "1 (concurrence)", dimension: "1",
-				signConvention: "nonnegative concurrence between 0 for product states and 1 for Bell states",
-				coordinates:    "two-qubit computational basis {|00>, |01>, |10>, |11>}",
-				modelValidity:  "pure two-qubit entanglement characterized by concurrence",
-				limitingCase:   "concurrence vanishes when the coefficient determinant is zero",
+				unit: "1 (concorrência)", dimension: "1",
+				signConvention: "concorrência não negativa entre 0 para estados produto e 1 para estados de Bell",
+				coordinates:    "base computacional de dois qubits {|00>, |01>, |10>, |11>}",
+				modelValidity:  "emaranhamento puro de dois qubits caracterizado pela concorrência",
+				limitingCase:   "a concorrência se anula quando o determinante dos coeficientes é zero",
 			},
 			map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "d": strconv.Itoa(d)},
 		)
@@ -627,15 +627,15 @@ func genEntanglementBell(kp int) generator.Problem {
 		corr := corrSinglet(float64(theta), 0)
 		ans := fmt2(corr)
 		return makeProblem("ent_singlet_corr", kp,
-			fmt.Sprintf(`Two observers share a spin-half singlet state and measure along axes separated by angle $\theta = %d^\circ$. Compute the singlet spin correlation $E(\theta) = -\cos\theta$. Round to 2 decimal places.`, theta),
+			fmt.Sprintf(`Dois observadores compartilham um estado singleto de spin meio e medem ao longo de eixos separados por um ângulo $\theta = %d^\circ$. Calcule a correlação de spin do singleto $E(\theta) = -\cos\theta$. Arredonde para 2 casas decimais.`, theta),
 			ans,
-			fmt.Sprintf(`For the singlet, opposite outcomes are perfect when axes align and correlation is $E(\theta) = -\cos(%d^\circ) = %s$. The opposite-outcome probability is $\cos^2(\theta/2)$.`, theta, ans),
+			fmt.Sprintf(`Para o singleto, resultados opostos são perfeitos quando os eixos se alinham e a correlação é $E(\theta) = -\cos(%d^\circ) = %s$. A probabilidade de resultados opostos é $\cos^2(\theta/2)$.`, theta, ans),
 			physicsMeta{
-				unit: "1 (correlation)", dimension: "1",
-				signConvention: "negative correlation at zero angle reflecting anti-aligned singlet outcomes",
-				coordinates:    "two coplanar analyzer axes separated by angle theta on the Bloch sphere",
-				modelValidity:  "spin-half singlet state correlation in the singlet Bell state",
-				limitingCase:   "correlation is -1 at theta = 0 and +1 at theta = 180 degrees",
+				unit: "1 (correlação)", dimension: "1",
+				signConvention: "correlação negativa em ângulo zero refletindo resultados do singleto anti-alinhados",
+				coordinates:    "dois eixos de analisador coplanares separados por um ângulo teta na esfera de Bloch",
+				modelValidity:  "correlação do estado singleto de spin meio no estado de Bell singleto",
+				limitingCase:   "a correlação é -1 em teta = 0 e +1 em teta = 180 graus",
 			},
 			map[string]string{"theta_deg": strconv.Itoa(theta)},
 		)
@@ -647,15 +647,15 @@ func genEntanglementBell(kp int) generator.Problem {
 		s := corrSinglet(float64(a), float64(b)) - corrSinglet(float64(a), float64(bp)) + corrSinglet(float64(ap), float64(b)) + corrSinglet(float64(ap), float64(bp))
 		ans := fmt2(s)
 		return makeProblem("ent_chsh", kp,
-			fmt.Sprintf(`A singlet Bell pair is measured with coplanar analyzer angles $a = %d^\circ$, $a' = %d^\circ$, $b = %d^\circ$ and $b' = %d^\circ$. Using $E(x,y) = -\cos(x-y)$, compute the CHSH combination $S = E(a,b) - E(a,b') + E(a',b) + E(a',b')$. Round to 2 decimal places.`, a, ap, b, bp),
+			fmt.Sprintf(`Um par de Bell singleto é medido com ângulos de analisador coplanares $a = %d^\circ$, $a' = %d^\circ$, $b = %d^\circ$ e $b' = %d^\circ$. Usando $E(x,y) = -\cos(x-y)$, calcule a combinação CHSH $S = E(a,b) - E(a,b') + E(a',b) + E(a',b')$. Arredonde para 2 casas decimais.`, a, ap, b, bp),
 			ans,
-			fmt.Sprintf(`Evaluate the four singlet correlations with $E(x,y) = -\cos(x-y)$: $S = E(%d,%d) - E(%d,%d) + E(%d,%d) + E(%d,%d) = %s$. Local hidden variables obey $|S| \le 2$, while quantum mechanics reaches $2\sqrt{2}$.`, a, b, a, bp, ap, b, ap, bp, ans),
+			fmt.Sprintf(`Avalie as quatro correlações do singleto com $E(x,y) = -\cos(x-y)$: $S = E(%d,%d) - E(%d,%d) + E(%d,%d) + E(%d,%d) = %s$. Variáveis ocultas locais obedecem $|S| \le 2$, enquanto a mecânica quântica atinge $2\sqrt{2}$.`, a, b, a, bp, ap, b, ap, bp, ans),
 			physicsMeta{
-				unit: "1 (CHSH parameter)", dimension: "1",
-				signConvention: "signed CHSH combination; violation requires |S| > 2",
-				coordinates:    "four coplanar analyzer angles on the Bloch equator",
-				modelValidity:  "CHSH Bell inequality for spin-half singlet correlations measured along coplanar axes",
-				limitingCase:   "quantum maximum |S| = 2 sqrt(2) at Tsirelson angles; local bound is 2",
+				unit: "1 (parâmetro CHSH)", dimension: "1",
+				signConvention: "combinação CHSH com sinal; a violação exige |S| > 2",
+				coordinates:    "quatro ângulos de analisador coplanares no equador da esfera de Bloch",
+				modelValidity:  "desigualdade de Bell CHSH para correlações do singleto de spin meio medidas ao longo de eixos coplanares",
+				limitingCase:   "máximo quântico |S| = 2 sqrt(2) nos ângulos de Tsirelson; o limite local é 2",
 			},
 			map[string]string{"a_deg": strconv.Itoa(a), "ap_deg": strconv.Itoa(ap), "b_deg": strconv.Itoa(b), "bp_deg": strconv.Itoa(bp)},
 		)

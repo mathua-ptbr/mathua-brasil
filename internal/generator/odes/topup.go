@@ -17,27 +17,27 @@ func (g *forcedOscillationGen) Generate(ctx generator.GeneratorContext) generato
 	switch o {
 	case 1:
 		return generator.Problem{
-			Question:    fmt.Sprintf("An undamped oscillator has mass %d and stiffness %d. What is its natural frequency? (enter a number)", m, m*s*s),
+			Question:    fmt.Sprintf("Um oscilador não amortecido tem massa %d e rigidez %d. Qual é a sua frequência natural? (digite um número)", m, m*s*s),
 			Answer:      strconv.Itoa(s),
-			Explanation: fmt.Sprintf("The natural frequency is the square root of k/m, which is the square root of %d, equal to %d.", s*s, s),
+			Explanation: fmt.Sprintf("A frequência natural é a raiz quadrada de k/m, que é a raiz quadrada de %d, igual a %d.", s*s, s),
 			KPOrdinal:   o,
 			Facts:       map[string]string{"answer": strconv.Itoa(s)},
 		}
 	case 2:
 		ans := 2 / float64(s)
 		return generator.Problem{
-			Question:    fmt.Sprintf("An oscillator has natural frequency %d. What is the coefficient of pi in its natural period? (enter a decimal)", s),
+			Question:    fmt.Sprintf("Um oscilador tem frequência natural %d. Qual é o coeficiente de pi em seu período natural? (digite um decimal)", s),
 			Answer:      odeDecimal(ans),
-			Explanation: fmt.Sprintf("The period is 2pi divided by %d, so the coefficient of pi is %s.", s, odeDecimal(ans)),
+			Explanation: fmt.Sprintf("O período é 2pi dividido por %d, então o coeficiente de pi é %s.", s, odeDecimal(ans)),
 			KPOrdinal:   o,
 			Facts:       map[string]string{"answer": odeDecimal(ans)},
 		}
 	default:
 		ans := 2 * s
 		return generator.Problem{
-			Question:    fmt.Sprintf("At resonance with natural frequency %d, the particular solution contains t sin(%d t) divided by a constant. What is that constant? (enter a number)", s, s),
+			Question:    fmt.Sprintf("Na ressonância com frequência natural %d, a solução particular contém t sin(%d t) dividido por uma constante. Qual é essa constante? (digite um número)", s, s),
 			Answer:      strconv.Itoa(ans),
-			Explanation: fmt.Sprintf("The resonant particular solution carries the factor 1/(2 omega), so the denominator is 2 times %d equals %d.", s, ans),
+			Explanation: fmt.Sprintf("A solução particular ressonante carrega o fator 1/(2 omega), então o denominador é 2 vezes %d, igual a %d.", s, ans),
 			KPOrdinal:   o,
 			Facts:       map[string]string{"answer": strconv.Itoa(ans)},
 		}

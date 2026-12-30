@@ -90,10 +90,10 @@ func (g *ftcGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	value := float64(a)*float64(b*b)/2 + float64(c*b)
 	answer := decimal6(value)
 	return generator.Problem{
-		Question: "By the fundamental theorem of calculus, the integral from 0 to b of (a·t + c) with respect to t is a·b²/2 + c·b. For a = " +
-			strconv.Itoa(a) + ", c = " + strconv.Itoa(c) + " and b = " + strconv.Itoa(b) + ", what is the value? (enter a decimal)",
+		Question: "Pelo teorema fundamental do cálculo, a integral de 0 a b de (a·t + c) em relação a t é a·b²/2 + c·b. Para a = " +
+			strconv.Itoa(a) + ", c = " + strconv.Itoa(c) + " e b = " + strconv.Itoa(b) + ", qual é o valor? (insira um decimal)",
 		Answer:      answer,
-		Explanation: "An antiderivative of a·t + c is a·t²/2 + c·t, and evaluating it at b and at 0 gives a·b²/2 + c·b = " + answer + ".",
+		Explanation: "Uma primitiva de a·t + c é a·t²/2 + c·t, e avaliá-la em b e em 0 dá a·b²/2 + c·b = " + answer + ".",
 		Facts: map[string]string{
 			"a": strconv.Itoa(a), "c": strconv.Itoa(c), "b": strconv.Itoa(b), "answer": answer,
 		},
@@ -122,10 +122,10 @@ func (g *improperGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	p := 2 + rand.Intn(38)
 	answer := decimal6(1 / float64(p-1))
 	return generator.Problem{
-		Question: "The improper integral from 1 to infinity of x^(−p) converges exactly when p > 1, to 1/(p − 1). For p = " +
-			strconv.Itoa(p) + ", what is its value? (enter a decimal)",
+		Question: "A integral imprópria de 1 ao infinito de x^(−p) converge exatamente quando p > 1, para 1/(p − 1). Para p = " +
+			strconv.Itoa(p) + ", qual é o seu valor? (insira um decimal)",
 		Answer:      answer,
-		Explanation: "An antiderivative is x^(1−p)/(1−p), which tends to 0 at infinity when p > 1, leaving 1/(p − 1) = " + answer + ".",
+		Explanation: "Uma primitiva é x^(1−p)/(1−p), que tende a 0 no infinito quando p > 1, restando 1/(p − 1) = " + answer + ".",
 		Facts: map[string]string{
 			"p": strconv.Itoa(p), "answer": answer,
 		},

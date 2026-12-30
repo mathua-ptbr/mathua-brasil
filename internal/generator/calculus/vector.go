@@ -70,11 +70,11 @@ func (g *curlGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		}
 		curlVal = b - a
 		ansStr := strconv.Itoa(curlVal)
-		q = fmt.Sprintf("For the field \\(\\mathbf{F} = (%dy,\\ %dx)\\), find the scalar curl \\(\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y}\\).", a, b)
+		q = fmt.Sprintf("Para o campo \\(\\mathbf{F} = (%dy,\\ %dx)\\), encontre o rotacional escalar \\(\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y}\\).", a, b)
 		if curlVal == a || curlVal == -a || curlVal == b || curlVal == -b || containsWord(q, ansStr) {
 			continue
 		}
-		ex = fmt.Sprintf("The scalar curl of a planar vector field \\(\\mathbf{F} = (P, Q)\\) is defined as \\(\\operatorname{curl} \\mathbf{F} = \\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y}\\). Compute partial derivatives for component functions \\(P(x,y) = %dy\\) and \\(Q(x,y) = %dx\\), yielding \\(\\frac{\\partial P}{\\partial y} = %d\\) and \\(\\frac{\\partial Q}{\\partial x} = %d\\). Substitute into the curl definition to evaluate \\(\\operatorname{curl} \\mathbf{F} = %d - (%d) = %d\\).",
+		ex = fmt.Sprintf("O rotacional escalar de um campo vetorial plano \\(\\mathbf{F} = (P, Q)\\) é definido como \\(\\operatorname{curl} \\mathbf{F} = \\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y}\\). Calcule as derivadas parciais das funções componentes \\(P(x,y) = %dy\\) e \\(Q(x,y) = %dx\\), obtendo \\(\\frac{\\partial P}{\\partial y} = %d\\) e \\(\\frac{\\partial Q}{\\partial x} = %d\\). Substitua na definição do rotacional para calcular \\(\\operatorname{curl} \\mathbf{F} = %d - (%d) = %d\\).",
 			a, b, a, b, b, a, curlVal)
 		break
 	}
@@ -110,11 +110,11 @@ func (g *divergenceGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		}
 		divVal = a + b
 		ansStr := strconv.Itoa(divVal)
-		q = fmt.Sprintf("For the field \\(\\mathbf{F} = (%dx,\\ %dy)\\), find the divergence \\(\\frac{\\partial P}{\\partial x} + \\frac{\\partial Q}{\\partial y}\\).", a, b)
+		q = fmt.Sprintf("Para o campo \\(\\mathbf{F} = (%dx,\\ %dy)\\), encontre o divergente \\(\\frac{\\partial P}{\\partial x} + \\frac{\\partial Q}{\\partial y}\\).", a, b)
 		if divVal == a || divVal == -a || divVal == b || divVal == -b || containsWord(q, ansStr) {
 			continue
 		}
-		ex = fmt.Sprintf("The divergence of a planar vector field \\(\\mathbf{F} = (P, Q)\\) measures net outward flux density: \\(\\operatorname{div} \\mathbf{F} = \\nabla \\cdot \\mathbf{F} = \\frac{\\partial P}{\\partial x} + \\frac{\\partial Q}{\\partial y}\\). Evaluate the partial derivatives of components \\(P(x,y) = %dx\\) and \\(Q(x,y) = %dy\\), giving \\(\\frac{\\partial P}{\\partial x} = %d\\) and \\(\\frac{\\partial Q}{\\partial y} = %d\\). Sum the diagonal derivatives to obtain \\(\\operatorname{div} \\mathbf{F} = %d + (%d) = %d\\).",
+		ex = fmt.Sprintf("O divergente de um campo vetorial plano \\(\\mathbf{F} = (P, Q)\\) mede a densidade de fluxo líquido para fora: \\(\\operatorname{div} \\mathbf{F} = \\nabla \\cdot \\mathbf{F} = \\frac{\\partial P}{\\partial x} + \\frac{\\partial Q}{\\partial y}\\). Calcule as derivadas parciais das componentes \\(P(x,y) = %dx\\) e \\(Q(x,y) = %dy\\), obtendo \\(\\frac{\\partial P}{\\partial x} = %d\\) e \\(\\frac{\\partial Q}{\\partial y} = %d\\). Some as derivadas diagonais para obter \\(\\operatorname{div} \\mathbf{F} = %d + (%d) = %d\\).",
 			a, b, a, b, a, b, divVal)
 		break
 	}
@@ -150,11 +150,11 @@ func (g *conservativeTestGen) Generate(ctx generator.GeneratorContext) generator
 		}
 		diffVal = c - b
 		ansStr := strconv.Itoa(diffVal)
-		q = fmt.Sprintf("For \\(\\mathbf{F} = (2x %+dy,\\ %dx + 5y)\\), compute \\(\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y}\\). A value of zero means the field is conservative.", b, c)
+		q = fmt.Sprintf("Para \\(\\mathbf{F} = (2x %+dy,\\ %dx + 5y)\\), calcule \\(\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y}\\). Um valor igual a zero significa que o campo é conservativo.", b, c)
 		if diffVal == b || diffVal == -b || diffVal == c || diffVal == -c || diffVal == 2 || diffVal == 5 || containsWord(q, ansStr) {
 			continue
 		}
-		ex = fmt.Sprintf("A continuously differentiable field \\(\\mathbf{F} = (P, Q)\\) on a simply connected domain is conservative if and only if \\(\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y} = 0\\). Differentiate components \\(P = 2x %+dy\\) with respect to y and \\(Q = %dx + 5y\\) with respect to x: \\(\\frac{\\partial P}{\\partial y} = %d\\) and \\(\\frac{\\partial Q}{\\partial x} = %d\\). Calculate the cross-partial difference \\(\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y} = %d - (%d) = %d\\).",
+		ex = fmt.Sprintf("Um campo continuamente diferenciável \\(\\mathbf{F} = (P, Q)\\) em um domínio simplesmente conexo é conservativo se, e somente se, \\(\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y} = 0\\). Derive as componentes \\(P = 2x %+dy\\) em relação a y e \\(Q = %dx + 5y\\) em relação a x: \\(\\frac{\\partial P}{\\partial y} = %d\\) e \\(\\frac{\\partial Q}{\\partial x} = %d\\). Calcule a diferença das derivadas cruzadas \\(\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y} = %d - (%d) = %d\\).",
 			b, c, b, c, c, b, diffVal)
 		break
 	}
@@ -185,11 +185,11 @@ func (g *greensTheoremGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		b = small(2, maxBound+1)
 		areaVal = a * b
 		ansStr := strconv.Itoa(areaVal)
-		q = fmt.Sprintf("Use Green's theorem to evaluate \\(\\oint_C x\\,dy\\) counterclockwise around the rectangle with corners \\((0,0)\\), \\((%d,0)\\), \\((%d,%d)\\) and \\((0,%d)\\).", a, a, b, b)
+		q = fmt.Sprintf("Use o Teorema de Green para calcular \\(\\oint_C x\\,dy\\) no sentido anti-horário ao longo do retângulo com vértices \\((0,0)\\), \\((%d,0)\\), \\((%d,%d)\\) e \\((0,%d)\\).", a, a, b, b)
 		if areaVal == a || areaVal == b || containsWord(q, ansStr) {
 			continue
 		}
-		ex = fmt.Sprintf("By Green's theorem in the plane, \\(\\oint_C P\\,dx + Q\\,dy = \\iint_R \\left(\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y}\\right)\\,dA\\). With \\(P = 0\\) and \\(Q = x\\), the integrand is \\(\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y} = 1 - 0 = 1\\), reducing the boundary circulation to the enclosed area \\(\\iint_R 1\\,dA\\). Evaluate the area of the rectangle with width %d and height %d to get \\(%d \\times %d = %d\\).",
+		ex = fmt.Sprintf("Pelo Teorema de Green no plano, \\(\\oint_C P\\,dx + Q\\,dy = \\iint_R \\left(\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y}\\right)\\,dA\\). Com \\(P = 0\\) e \\(Q = x\\), o integrando é \\(\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y} = 1 - 0 = 1\\), reduzindo a circulação na fronteira à área delimitada \\(\\iint_R 1\\,dA\\). Calcule a área do retângulo com largura %d e altura %d para obter \\(%d \\times %d = %d\\).",
 			a, b, a, b, areaVal)
 		break
 	}
@@ -224,11 +224,11 @@ func (g *transformJacobianGen) Generate(ctx generator.GeneratorContext) generato
 			continue
 		}
 		ansStr := strconv.Itoa(det)
-		q = fmt.Sprintf("For the change of variables \\(x = %du + %dv,\\ y = %du + %dv\\), find \\(\\frac{\\partial(x,y)}{\\partial(u,v)}\\).", a, b, c, d)
+		q = fmt.Sprintf("Para a mudança de variáveis \\(x = %du + %dv,\\ y = %du + %dv\\), encontre \\(\\frac{\\partial(x,y)}{\\partial(u,v)}\\).", a, b, c, d)
 		if det == a || det == -a || det == b || det == -b || det == c || det == -c || det == d || det == -d || containsWord(q, ansStr) {
 			continue
 		}
-		ex = fmt.Sprintf("The Jacobian determinant for transformation \\((u, v) \\mapsto (x, y)\\) is given by \\(\\frac{\\partial(x,y)}{\\partial(u,v)} = \\det \\begin{pmatrix} x_u & x_v \\\\ y_u & y_v \\end{pmatrix} = x_u y_v - x_v y_u\\). Compute partial derivatives from \\(x = %du + %dv\\) and \\(y = %du + %dv\\), giving matrix entries \\(x_u = %d\\), \\(x_v = %d\\), \\(y_u = %d\\) and \\(y_v = %d\\). Evaluate the determinant \\((%d)(%d) - (%d)(%d) = %d - %d = %d\\).",
+		ex = fmt.Sprintf("O determinante jacobiano da transformação \\((u, v) \\mapsto (x, y)\\) é dado por \\(\\frac{\\partial(x,y)}{\\partial(u,v)} = \\det \\begin{pmatrix} x_u & x_v \\\\ y_u & y_v \\end{pmatrix} = x_u y_v - x_v y_u\\). Calcule as derivadas parciais de \\(x = %du + %dv\\) e \\(y = %du + %dv\\), obtendo as entradas da matriz \\(x_u = %d\\), \\(x_v = %d\\), \\(y_u = %d\\) e \\(y_v = %d\\). Calcule o determinante \\((%d)(%d) - (%d)(%d) = %d - %d = %d\\).",
 			a, b, c, d, a, b, c, d, a, d, b, c, a*d, b*c, det)
 		break
 	}
@@ -261,11 +261,11 @@ func (g *doubleIntegralRegionGen) Generate(ctx generator.GeneratorContext) gener
 		a = 2 * k
 		areaVal = a * a / 2
 		ansStr := strconv.Itoa(areaVal)
-		q = fmt.Sprintf("Evaluate \\(\\iint_R 1\\,dA\\) where R is the triangle \\(0 \\le y \\le x \\le %d\\).", a)
+		q = fmt.Sprintf("Calcule \\(\\iint_R 1\\,dA\\) onde R é o triângulo \\(0 \\le y \\le x \\le %d\\).", a)
 		if areaVal == a || containsWord(q, ansStr) {
 			continue
 		}
-		ex = fmt.Sprintf("Set up the iterated integral over the triangular region \\(R\\): \\(\\iint_R 1\\,dA = \\int_0^{%d} \\int_0^x 1\\,dy\\,dx\\). Evaluate the inner integral \\(\\int_0^x 1\\,dy = [y]_0^x = x\\), reducing the problem to \\(\\int_0^{%d} x\\,dx\\). Integrate with respect to x: \\(\\left[\\frac{x^2}{2}\\right]_0^{%d} = \\frac{(%d)^2}{2} = \\frac{%d}{2} = %d\\).",
+		ex = fmt.Sprintf("Monte a integral iterada sobre a região triangular \\(R\\): \\(\\iint_R 1\\,dA = \\int_0^{%d} \\int_0^x 1\\,dy\\,dx\\). Calcule a integral interna \\(\\int_0^x 1\\,dy = [y]_0^x = x\\), reduzindo o problema a \\(\\int_0^{%d} x\\,dx\\). Integre em relação a x: \\(\\left[\\frac{x^2}{2}\\right]_0^{%d} = \\frac{(%d)^2}{2} = \\frac{%d}{2} = %d\\).",
 			a, a, a, a, a*a, areaVal)
 		break
 	}
@@ -298,11 +298,11 @@ func (g *saddleTestGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		}
 		discVal = 4 * a * b
 		ansStr := strconv.Itoa(discVal)
-		q = fmt.Sprintf("For \\(f(x,y) = %dx^2 %+dy^2\\), evaluate the discriminant \\(D = f_{xx}f_{yy} - (f_{xy})^2\\) at the origin.", a, b)
+		q = fmt.Sprintf("Para \\(f(x,y) = %dx^2 %+dy^2\\), calcule o discriminante \\(D = f_{xx}f_{yy} - (f_{xy})^2\\) na origem.", a, b)
 		if discVal == a || discVal == -a || discVal == b || discVal == -b || containsWord(q, ansStr) {
 			continue
 		}
-		ex = fmt.Sprintf("The discriminant in the Second Derivative Test is given by \\(D = f_{xx} f_{yy} - (f_{xy})^2\\). Calculate second-order partial derivatives for \\(f(x,y) = %dx^2 %+dy^2\\): \\(f_{xx} = %d\\), \\(f_{yy} = %d\\) and \\(f_{xy} = 0\\). Evaluate the discriminant product at the origin: \\(D = (%d)(%d) - (0)^2 = %d\\).",
+		ex = fmt.Sprintf("O discriminante no Teste da Segunda Derivada é dado por \\(D = f_{xx} f_{yy} - (f_{xy})^2\\). Calcule as derivadas parciais de segunda ordem para \\(f(x,y) = %dx^2 %+dy^2\\): \\(f_{xx} = %d\\), \\(f_{yy} = %d\\) e \\(f_{xy} = 0\\). Calcule o produto do discriminante na origem: \\(D = (%d)(%d) - (0)^2 = %d\\).",
 			a, b, 2*a, 2*b, 2*a, 2*b, discVal)
 		break
 	}
@@ -335,11 +335,11 @@ func (g *lagrangeGen) Generate(ctx generator.GeneratorContext) generator.Problem
 			r2 := r * r
 			maxVal := a * r2
 			ansStr := strconv.Itoa(maxVal)
-			q := fmt.Sprintf("Use Lagrange multipliers to find the maximum value of \\(f(x, y) = %d x^2 + %d y^2\\) on the circle \\(x^2 + y^2 = %d\\).", a, b, r2)
+			q := fmt.Sprintf("Use multiplicadores de Lagrange para encontrar o valor máximo de \\(f(x, y) = %d x^2 + %d y^2\\) sobre a circunferência \\(x^2 + y^2 = %d\\).", a, b, r2)
 			if containsWord(q, ansStr) {
 				continue
 			}
-			ex := fmt.Sprintf("The Lagrange multiplier equations \\(\\nabla f = \\lambda \\nabla g\\) for constraint \\(g(x,y) = x^2 + y^2 = %d\\) are \\(2(%d)x = 2\\lambda x\\) and \\(2(%d)y = 2\\lambda y\\). Since \\(%d \\neq %d\\), either \\(y = 0\\) with \\(x = \\pm %d\\) giving \\(f = %d(%d) = %d\\), or \\(x = 0\\) with \\(y = \\pm %d\\) giving \\(f = %d(%d) = %d\\). The maximum value is %d.",
+			ex := fmt.Sprintf("As equações dos multiplicadores de Lagrange \\(\\nabla f = \\lambda \\nabla g\\) para a restrição \\(g(x,y) = x^2 + y^2 = %d\\) são \\(2(%d)x = 2\\lambda x\\) e \\(2(%d)y = 2\\lambda y\\). Como \\(%d \\neq %d\\), ou \\(y = 0\\) com \\(x = \\pm %d\\), dando \\(f = %d(%d) = %d\\), ou \\(x = 0\\) com \\(y = \\pm %d\\), dando \\(f = %d(%d) = %d\\). O valor máximo é %d.",
 				r2, a, b, a, b, r, a, r2, maxVal, r, b, r2, b*r2, maxVal)
 			return generator.Problem{
 				Question:    q,
@@ -368,11 +368,11 @@ func (g *lagrangeGen) Generate(ctx generator.GeneratorContext) generator.Problem
 			r2 := r * r
 			maxVal := r * pt.c
 			ansStr := strconv.Itoa(maxVal)
-			q := fmt.Sprintf("Use Lagrange multipliers to find the maximum value of \\(f(x, y) = %d x + %d y\\) subject to \\(x^2 + y^2 = %d\\).", pt.a, pt.b, r2)
+			q := fmt.Sprintf("Use multiplicadores de Lagrange para encontrar o valor máximo de \\(f(x, y) = %d x + %d y\\) sujeito a \\(x^2 + y^2 = %d\\).", pt.a, pt.b, r2)
 			if containsWord(q, ansStr) {
 				continue
 			}
-			ex := fmt.Sprintf("The Lagrange condition \\(\\nabla f = \\lambda \\nabla g\\) yields \\(%d = 2\\lambda x\\) and \\(%d = 2\\lambda y\\), so \\((x, y)\\) is parallel to \\((%d, %d)\\). Normalized to radius \\(R = %d\\), the optimal point is \\((x, y) = \\frac{%d}{%d}(%d, %d)\\). Evaluating \\(f\\) gives maximum value \\(R \\sqrt{%d^2 + %d^2} = %d \\times %d = %d\\).",
+			ex := fmt.Sprintf("A condição de Lagrange \\(\\nabla f = \\lambda \\nabla g\\) fornece \\(%d = 2\\lambda x\\) e \\(%d = 2\\lambda y\\), então \\((x, y)\\) é paralelo a \\((%d, %d)\\). Normalizado para o raio \\(R = %d\\), o ponto ótimo é \\((x, y) = \\frac{%d}{%d}(%d, %d)\\). Calculando \\(f\\), obtém-se o valor máximo \\(R \\sqrt{%d^2 + %d^2} = %d \\times %d = %d\\).",
 				pt.a, pt.b, pt.a, pt.b, r, r, pt.c, pt.a, pt.b, pt.a, pt.b, r, pt.c, maxVal)
 			return generator.Problem{
 				Question:    q,
@@ -395,11 +395,11 @@ func (g *lagrangeGen) Generate(ctx generator.GeneratorContext) generator.Problem
 			halfS := s / 2
 			maxVal := c * halfS * halfS
 			ansStr := strconv.Itoa(maxVal)
-			q := fmt.Sprintf("Use Lagrange multipliers to find the largest value of \\(%d xy\\) subject to \\(x + y = %d\\) with \\(x, y > 0\\).", c, s)
+			q := fmt.Sprintf("Use multiplicadores de Lagrange para encontrar o maior valor de \\(%d xy\\) sujeito a \\(x + y = %d\\) com \\(x, y > 0\\).", c, s)
 			if containsWord(q, ansStr) {
 				continue
 			}
-			ex := fmt.Sprintf("The Lagrange system \\(\\nabla f = \\lambda \\nabla g\\) for \\(f(x,y) = %d xy\\) and \\(g(x,y) = x + y = %d\\) yields \\(%d y = \\lambda\\) and \\(%d x = \\lambda\\), giving \\(x = y\\). Substituting into the constraint gives \\(2x = %d\\), so \\(x = y = %d\\). The maximum value is \\(%d(%d)(%d) = %d\\).",
+			ex := fmt.Sprintf("O sistema de Lagrange \\(\\nabla f = \\lambda \\nabla g\\) para \\(f(x,y) = %d xy\\) e \\(g(x,y) = x + y = %d\\) fornece \\(%d y = \\lambda\\) e \\(%d x = \\lambda\\), resultando em \\(x = y\\). Substituindo na restrição, obtém-se \\(2x = %d\\), logo \\(x = y = %d\\). O valor máximo é \\(%d(%d)(%d) = %d\\).",
 				c, s, c, c, s, halfS, c, halfS, halfS, maxVal)
 			return generator.Problem{
 				Question:    q,
@@ -420,11 +420,11 @@ func (g *lagrangeGen) Generate(ctx generator.GeneratorContext) generator.Problem
 			halfS := s / 2
 			maxVal := halfS * halfS
 			ansStr := strconv.Itoa(maxVal)
-			q := fmt.Sprintf("Use Lagrange multipliers to find the largest value of \\(xy\\) subject to \\(x + y = %d\\) with \\(x, y > 0\\).", s)
+			q := fmt.Sprintf("Use multiplicadores de Lagrange para encontrar o maior valor de \\(xy\\) sujeito a \\(x + y = %d\\) com \\(x, y > 0\\).", s)
 			if maxVal == s || containsWord(q, ansStr) {
 				continue
 			}
-			ex := fmt.Sprintf("Formulate the Lagrange condition \\(\\nabla f = \\lambda \\nabla g\\) for objective \\(f(x,y) = xy\\) and constraint \\(g(x,y) = x + y = %d\\), giving system \\(y = \\lambda\\) and \\(x = \\lambda\\). Equating components yields \\(x = y\\); substitute into the constraint to get \\(2x = %d\\), so \\(x = y = %d\\). Evaluate the maximum product: \\(f(%d, %d) = %d \\times %d = %d\\).",
+			ex := fmt.Sprintf("Formule a condição de Lagrange \\(\\nabla f = \\lambda \\nabla g\\) para o objetivo \\(f(x,y) = xy\\) e a restrição \\(g(x,y) = x + y = %d\\), obtendo o sistema \\(y = \\lambda\\) e \\(x = \\lambda\\). Igualando as componentes, obtém-se \\(x = y\\); substitua na restrição para obter \\(2x = %d\\), logo \\(x = y = %d\\). Calcule o produto máximo: \\(f(%d, %d) = %d \\times %d = %d\\).",
 				s, s, halfS, halfS, halfS, halfS, halfS, maxVal)
 			return generator.Problem{
 				Question:    q,
@@ -439,9 +439,9 @@ func (g *lagrangeGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		}
 	}
 	return generator.Problem{
-		Question:    "Use Lagrange multipliers to find the largest value of \\(xy\\) subject to \\(x + y = 10\\) with \\(x, y > 0\\).",
+		Question:    "Use multiplicadores de Lagrange para encontrar o maior valor de \\(xy\\) sujeito a \\(x + y = 10\\) com \\(x, y > 0\\).",
 		Answer:      "25",
-		Explanation: "Setting x = y = 5 gives xy = 25.",
+		Explanation: "Fazendo x = y = 5, obtém-se xy = 25.",
 		Facts: map[string]string{
 			"s":       "10",
 			"maximum": "25",

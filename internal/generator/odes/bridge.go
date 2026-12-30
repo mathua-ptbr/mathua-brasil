@@ -52,9 +52,9 @@ func (g *slopeFieldGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		y0 := -3 + rand.Intn(7)
 		slope := a*x0 + b*y0
 		return odeBridgeProblem(o,
-			fmt.Sprintf("For y' = %d x + (%d) y, what is the slope at the point (%d, %d)? (enter a number)", a, b, x0, y0),
+			fmt.Sprintf("Para y' = %d x + (%d) y, qual é a inclinação no ponto (%d, %d)? (digite um número)", a, b, x0, y0),
 			strconv.Itoa(slope),
-			fmt.Sprintf("Substitute x = %d and y = %d: %d(%d) + (%d)(%d) = %d.", x0, y0, a, x0, b, y0, slope),
+			fmt.Sprintf("Substitua x = %d e y = %d: %d(%d) + (%d)(%d) = %d.", x0, y0, a, x0, b, y0, slope),
 			map[string]string{"kind": "slope", "x": strconv.Itoa(x0), "y": strconv.Itoa(y0)})
 	case 2:
 		switch rand.Intn(3) {
@@ -62,27 +62,27 @@ func (g *slopeFieldGen) Generate(ctx generator.GeneratorContext) generator.Probl
 			k := 10 * (2 + rand.Intn(8))
 			a := 1 + rand.Intn(4)
 			return odeBridgeProblem(o,
-				fmt.Sprintf("For y' = %d y (1 - y/%d), what is the nonzero equilibrium? (enter a number)", a, k),
+				fmt.Sprintf("Para y' = %d y (1 - y/%d), qual é o equilíbrio não nulo? (digite um número)", a, k),
 				strconv.Itoa(k),
-				fmt.Sprintf("The nonzero equilibrium is y = %d, where the factor 1 - y/%d is zero.", k, k),
+				fmt.Sprintf("O equilíbrio não nulo é y = %d, onde o fator 1 - y/%d é zero.", k, k),
 				map[string]string{"kind": "equilibrium", "K": strconv.Itoa(k)})
 		case 1:
 			p := -5 + rand.Intn(5)
 			q := p + 2 + rand.Intn(5)
 			a := 1 + rand.Intn(3)
 			return odeBridgeProblem(o,
-				fmt.Sprintf("For y' = %d (y - (%d))(%d - y), what is the larger equilibrium? (enter a number)", a, p, q),
+				fmt.Sprintf("Para y' = %d (y - (%d))(%d - y), qual é o equilíbrio maior? (digite um número)", a, p, q),
 				strconv.Itoa(q),
-				fmt.Sprintf("The equilibria are y = %d and y = %d, so the larger one is %d.", p, q, q),
+				fmt.Sprintf("Os equilíbrios são y = %d e y = %d, então o maior é %d.", p, q, q),
 				map[string]string{"kind": "equilibrium", "p": strconv.Itoa(p), "q": strconv.Itoa(q)})
 		default:
 			p := -5 + rand.Intn(5)
 			q := p + 2 + rand.Intn(5)
 			a := 1 + rand.Intn(3)
 			return odeBridgeProblem(o,
-				fmt.Sprintf("For y' = %d (y - (%d))(y - (%d)), what is the smaller equilibrium? (enter a number)", a, p, q),
+				fmt.Sprintf("Para y' = %d (y - (%d))(y - (%d)), qual é o equilíbrio menor? (digite um número)", a, p, q),
 				strconv.Itoa(p),
-				fmt.Sprintf("The equilibria are y = %d and y = %d, so the smaller one is %d.", p, q, p),
+				fmt.Sprintf("Os equilíbrios são y = %d e y = %d, então o menor é %d.", p, q, p),
 				map[string]string{"kind": "equilibrium", "p": strconv.Itoa(p), "q": strconv.Itoa(q)})
 		}
 	default:
@@ -93,9 +93,9 @@ func (g *slopeFieldGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		slope := a*x0 + b*y0
 		second := a + b*slope
 		return odeBridgeProblem(o,
-			fmt.Sprintf("For y' = %d x + (%d) y, what is y'' at (%d, %d)? (enter a number) (hint: y'' = f_x + f_y f)", a, b, x0, y0),
+			fmt.Sprintf("Para y' = %d x + (%d) y, qual é y'' em (%d, %d)? (digite um número) (dica: y'' = f_x + f_y f)", a, b, x0, y0),
 			strconv.Itoa(second),
-			fmt.Sprintf("Here f_x = %d and f_y = %d, while f(%d, %d) = %d. So y'' = %d + (%d)(%d) = %d.",
+			fmt.Sprintf("Aqui f_x = %d e f_y = %d, enquanto f(%d, %d) = %d. Então y'' = %d + (%d)(%d) = %d.",
 				a, b, x0, y0, slope, a, b, slope, second),
 			map[string]string{"kind": "concavity", "x": strconv.Itoa(x0), "y": strconv.Itoa(y0)})
 	}
@@ -110,38 +110,38 @@ func (g *logisticGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	switch o {
 	case 1:
 		return odeBridgeProblem(o,
-			fmt.Sprintf("For dP/dt = %.2f P (1 - P/%d), what is the carrying capacity? (enter a number)", r, k),
+			fmt.Sprintf("Para dP/dt = %.2f P (1 - P/%d), qual é a capacidade de suporte? (digite um número)", r, k),
 			strconv.Itoa(k),
-			fmt.Sprintf("The carrying capacity is K = %d, the value where the growth factor 1 - P/K becomes zero.", k),
+			fmt.Sprintf("A capacidade de suporte é K = %d, o valor onde o fator de crescimento 1 - P/K se torna zero.", k),
 			map[string]string{"kind": "capacity", "K": strconv.Itoa(k)})
 	case 2:
 		p := (k / 10) * (1 + rand.Intn(9))
 		growth := r * float64(p) * (1 - float64(p)/float64(k))
 		return odeBridgeProblem(o,
-			fmt.Sprintf("For dP/dt = %.2f P (1 - P/%d), what is the growth rate when P = %d? (enter a decimal)", r, k, p),
+			fmt.Sprintf("Para dP/dt = %.2f P (1 - P/%d), qual é a taxa de crescimento quando P = %d? (digite um decimal)", r, k, p),
 			odeDecimal(growth),
-			fmt.Sprintf("Substitute P = %d: %.2f(%d)(1 - %d/%d) = %s.", p, r, p, p, k, odeDecimal(growth)),
+			fmt.Sprintf("Substitua P = %d: %.2f(%d)(1 - %d/%d) = %s.", p, r, p, p, k, odeDecimal(growth)),
 			map[string]string{"kind": "growth", "P": strconv.Itoa(p), "K": strconv.Itoa(k)})
 	default:
 		switch rand.Intn(3) {
 		case 0:
 			return odeBridgeProblem(o,
-				fmt.Sprintf("For dP/dt = %.2f P (1 - P/%d), at what population is the growth rate largest? (enter a number)", r, k),
+				fmt.Sprintf("Para dP/dt = %.2f P (1 - P/%d), em qual população a taxa de crescimento é máxima? (digite um número)", r, k),
 				strconv.Itoa(k/2),
-				fmt.Sprintf("The growth rate is a downward parabola in P with maximum at P = K/2 = %d.", k/2),
+				fmt.Sprintf("A taxa de crescimento é uma parábola com concavidade para baixo em P com máximo em P = K/2 = %d.", k/2),
 				map[string]string{"kind": "max_growth_population", "K": strconv.Itoa(k)})
 		case 1:
 			rate := r * float64(k) / 4
 			return odeBridgeProblem(o,
-				fmt.Sprintf("For dP/dt = %.2f P (1 - P/%d), what is the maximum growth rate? (enter a decimal)", r, k),
+				fmt.Sprintf("Para dP/dt = %.2f P (1 - P/%d), qual é a taxa de crescimento máxima? (digite um decimal)", r, k),
 				odeDecimal(rate),
-				fmt.Sprintf("The maximum growth rate is rK/4 = %.2f x %d / 4 = %s.", r, k, odeDecimal(rate)),
+				fmt.Sprintf("A taxa de crescimento máxima é rK/4 = %.2f x %d / 4 = %s.", r, k, odeDecimal(rate)),
 				map[string]string{"kind": "max_growth_rate", "K": strconv.Itoa(k)})
 		default:
 			return odeBridgeProblem(o,
-				fmt.Sprintf("For dP/dt = %.2f P (1 - P/%d), what is the long-run population for a positive initial population? (enter a number)", r, k),
+				fmt.Sprintf("Para dP/dt = %.2f P (1 - P/%d), qual é a população a longo prazo para uma população inicial positiva? (digite um número)", r, k),
 				strconv.Itoa(k),
-				fmt.Sprintf("Every positive solution increases or decreases toward the carrying capacity K = %d.", k),
+				fmt.Sprintf("Toda solução positiva aumenta ou diminui em direção à capacidade de suporte K = %d.", k),
 				map[string]string{"kind": "long_run", "K": strconv.Itoa(k)})
 		}
 	}
@@ -155,15 +155,15 @@ func (g *existenceUniquenessGen) Generate(ctx generator.GeneratorContext) genera
 	switch o {
 	case 1:
 		return odeBridgeProblem(o,
-			fmt.Sprintf("For y' = sqrt(y - (%d)), what is the smallest integer y at which f(x,y) is continuous? (enter a number)", a),
+			fmt.Sprintf("Para y' = sqrt(y - (%d)), qual é o menor inteiro y no qual f(x,y) é contínua? (digite um número)", a),
 			strconv.Itoa(a),
-			fmt.Sprintf("The square root sqrt(y - (%d)) is defined and continuous when y >= %d, so the smallest integer is %d.", a, a, a),
+			fmt.Sprintf("A raiz quadrada sqrt(y - (%d)) é definida e contínua quando y >= %d, então o menor inteiro é %d.", a, a, a),
 			map[string]string{"kind": "f_continuity", "a": strconv.Itoa(a)})
 	case 2:
 		return odeBridgeProblem(o,
-			fmt.Sprintf("For y' = sqrt(y - (%d)), at what integer y is the partial derivative with respect to y undefined? (enter a number)", a),
+			fmt.Sprintf("Para y' = sqrt(y - (%d)), em qual inteiro y a derivada parcial em relação a y é indefinida? (digite um número)", a),
 			strconv.Itoa(a),
-			fmt.Sprintf("The partial derivative is 1/(2 sqrt(y - (%d))), which is undefined at y = %d.", a, a),
+			fmt.Sprintf("A derivada parcial é 1/(2 sqrt(y - (%d))), que é indefinida em y = %d.", a, a),
 			map[string]string{"kind": "fy_continuity", "a": strconv.Itoa(a)})
 	default:
 		start := -3 + rand.Intn(9)
@@ -180,10 +180,10 @@ func (g *existenceUniquenessGen) Generate(ctx generator.GeneratorContext) genera
 			}
 		}
 		return odeBridgeProblem(o,
-			fmt.Sprintf("For y' = sqrt(y - (%d)), both f and its y-partial are continuous at how many of y = %d, %d, %d, %d, %d? (enter a number)",
+			fmt.Sprintf("Para y' = sqrt(y - (%d)), tanto f quanto sua parcial em y são contínuas em quantos de y = %d, %d, %d, %d, %d? (digite um número)",
 				a, values[0], values[1], values[2], values[3], values[4]),
 			strconv.Itoa(count),
-			fmt.Sprintf("Both functions are continuous exactly when y > %d. That holds for %d of the five values: %s.",
+			fmt.Sprintf("Ambas as funções são contínuas exatamente quando y > %d. Isso vale para %d dos cinco valores: %s.",
 				a, count, strings.Join(ok, ", ")),
 			map[string]string{"kind": "count", "a": strconv.Itoa(a), "count": strconv.Itoa(count)})
 	}

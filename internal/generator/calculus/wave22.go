@@ -154,9 +154,9 @@ func w22Limit(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "n0", n0)
 		return w22P(kp,
-			fmt.Sprintf("For \\(a_n = 1/n\\), the smallest \\(N\\) such that \\(|a_n| < 1/%d\\) for every \\(n \\ge N\\). Enter \\(N\\). (enter a number)", n0),
+			fmt.Sprintf("Para \\(a_n = 1/n\\), o menor \\(N\\) tal que \\(|a_n| < 1/%d\\) para todo \\(n \\ge N\\). Insira \\(N\\). (insira um número)", n0),
 			strconv.Itoa(n0+1),
-			fmt.Sprintf("The inequality 1/n < 1/%d is the same as n > %d, so the first integer that works is %d.", n0, n0, n0+1),
+			fmt.Sprintf("A desigualdade 1/n < 1/%d é o mesmo que n > %d, então o primeiro inteiro que funciona é %d.", n0, n0, n0+1),
 			f)
 	case 2:
 		a := w22N(-9, 9)
@@ -165,9 +165,9 @@ func w22Limit(kp int) generator.Problem {
 		w22I(f, "a", a)
 		w22I(f, "b", b)
 		return w22P(kp,
-			fmt.Sprintf("A sequence has \\(\\lim a_n = %d\\) and \\(\\lim b_n = %d\\). Enter \\(\\lim (a_n+b_n)\\). (enter a number)", a, b),
+			fmt.Sprintf("Uma sequência tem \\(\\lim a_n = %d\\) e \\(\\lim b_n = %d\\). Insira \\(\\lim (a_n+b_n)\\). (insira um número)", a, b),
 			strconv.Itoa(a+b),
-			fmt.Sprintf("The limit of a sum is the sum of the limits: %d + (%d) = %d.", a, b, a+b),
+			fmt.Sprintf("O limite de uma soma é a soma dos limites: %d + (%d) = %d.", a, b, a+b),
 			f)
 	default:
 		r := w22N(1, 4)
@@ -182,9 +182,9 @@ func w22Limit(kp int) generator.Problem {
 		w22I(f, "q", q)
 		w22I(f, "s", s)
 		return w22P(kp,
-			fmt.Sprintf("Enter \\(\\lim_{n\\to\\infty} \\frac{%d n + %d}{%d n + %d}\\). (enter a number)", p, q, r, s),
+			fmt.Sprintf("Insira \\(\\lim_{n\\to\\infty} \\frac{%d n + %d}{%d n + %d}\\). (insira um número)", p, q, r, s),
 			strconv.Itoa(k),
-			fmt.Sprintf("Divide numerator and denominator by n; the constants vanish and the limit is %d/%d = %d.", p, r, k),
+			fmt.Sprintf("Divida o numerador e o denominador por n; as constantes desaparecem e o limite é %d/%d = %d.", p, r, k),
 			f)
 	}
 }
@@ -198,9 +198,9 @@ func w22Subsequence(kp int) generator.Problem {
 		w22I(f, "c", c)
 		w22I(f, "d", d)
 		return w22P(kp,
-			fmt.Sprintf("The sequence \\(a_n = %d + (-1)^n %d\\) has two subsequential limits. Enter their sum. (enter a number)", c, d),
+			fmt.Sprintf("A sequência \\(a_n = %d + (-1)^n %d\\) tem dois limites de subsequências. Insira a soma deles. (insira um número)", c, d),
 			strconv.Itoa(2*c),
-			fmt.Sprintf("The even terms tend to %d + %d and the odd terms to %d - %d; the two limits add to %d.", c, d, c, d, 2*c),
+			fmt.Sprintf("Os termos pares tendem a %d + %d e os ímpares a %d - %d; os dois limites somam %d.", c, d, c, d, 2*c),
 			f)
 	case 2:
 		a := w22N(1, 9)
@@ -209,18 +209,18 @@ func w22Subsequence(kp int) generator.Problem {
 		w22I(f, "a", a)
 		w22I(f, "b", b)
 		return w22P(kp,
-			fmt.Sprintf("A sequence is bounded between %d and %d. Bolzano-Weierstrass gives a convergent subsequence whose limit lies in that interval. Enter the number of integers in the closed interval. (enter a number)", a, b),
+			fmt.Sprintf("Uma sequência é limitada entre %d e %d. Bolzano-Weierstrass garante uma subsequência convergente cujo limite está nesse intervalo. Insira o número de inteiros no intervalo fechado. (insira um número)", a, b),
 			strconv.Itoa(b-a+1),
-			fmt.Sprintf("The integers from %d to %d inclusive are %d in number.", a, b, b-a+1),
+			fmt.Sprintf("Os inteiros de %d a %d inclusive são %d em número.", a, b, b-a+1),
 			f)
 	default:
 		k := w22N(1, 9)
 		f := map[string]string{}
 		w22I(f, "k", k)
 		return w22P(kp,
-			fmt.Sprintf("The sequence \\(a_n = \\frac{%d n}{n+1}\\) converges. Every subsequence converges to the same limit. Enter that limit. (enter a number)", k),
+			fmt.Sprintf("A sequência \\(a_n = \\frac{%d n}{n+1}\\) converge. Toda subsequência converge para o mesmo limite. Insira esse limite. (insira um número)", k),
 			strconv.Itoa(k),
-			fmt.Sprintf("Dividing by n gives %d/(1+1/n), which tends to %d, and a subsequence inherits the limit.", k, k),
+			fmt.Sprintf("Dividindo por n obtém-se %d/(1+1/n), que tende a %d, e uma subsequência herda o limite.", k, k),
 			f)
 	}
 }
@@ -233,27 +233,27 @@ func w22Zeta(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "s", s)
 		return w22P(kp,
-			fmt.Sprintf("The zeta series is \\(\\zeta(s)=\\sum 1/n^s\\). For \\(s=%d\\), the term at \\(n=2\\) is \\(1/2^s\\). Enter its denominator. (enter a number)", s),
+			fmt.Sprintf("A série zeta é \\(\\zeta(s)=\\sum 1/n^s\\). Para \\(s=%d\\), o termo em \\(n=2\\) é \\(1/2^s\\). Insira o seu denominador. (insira um número)", s),
 			strconv.Itoa(den),
-			fmt.Sprintf("The denominator is 2 to the power %d, which is %d.", s, den),
+			fmt.Sprintf("O denominador é 2 elevado a %d, que é %d.", s, den),
 			f)
 	case 2:
 		p := w22N(2, 9)
 		f := map[string]string{}
 		w22I(f, "p", p)
 		return w22P(kp,
-			fmt.Sprintf("The integral test compares \\(\\sum 1/n^p\\) with \\(\\int_1^\\infty x^{-p}\\,dx = 1/(p-1)\\). For \\(p=%d\\), enter \\(p-1\\). (enter a number)", p),
+			fmt.Sprintf("O teste da integral compara \\(\\sum 1/n^p\\) com \\(\\int_1^\\infty x^{-p}\\,dx = 1/(p-1)\\). Para \\(p=%d\\), insira \\(p-1\\). (insira um número)", p),
 			strconv.Itoa(p-1),
-			fmt.Sprintf("Subtracting one from %d gives %d, and a positive value confirms convergence.", p, p-1),
+			fmt.Sprintf("Subtraindo um de %d obtém-se %d, e um valor positivo confirma a convergência.", p, p-1),
 			f)
 	default:
 		k := w22N(1, 9)
 		f := map[string]string{}
 		w22I(f, "k", k)
 		return w22P(kp,
-			fmt.Sprintf("Euler's formula writes \\(\\zeta(2k)\\) as a rational multiple of \\(\\pi^{2k}\\). For \\(k=%d\\), enter the exponent of \\(\\pi\\). (enter a number)", k),
+			fmt.Sprintf("A fórmula de Euler escreve \\(\\zeta(2k)\\) como um múltiplo racional de \\(\\pi^{2k}\\). Para \\(k=%d\\), insira o expoente de \\(\\pi\\). (insira um número)", k),
 			strconv.Itoa(2*k),
-			fmt.Sprintf("The exponent is 2k, and 2 times %d is %d.", k, 2*k),
+			fmt.Sprintf("O expoente é 2k, e 2 vezes %d é %d.", k, 2*k),
 			f)
 	}
 }
@@ -266,18 +266,18 @@ func w22Eta(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "s", s)
 		return w22P(kp,
-			fmt.Sprintf("The eta series satisfies \\(\\eta(s)=(1-2^{1-s})\\zeta(s)\\), and \\(1-2^{1-s}=(2^{s-1}-1)/2^{s-1}\\). For \\(s=%d\\), enter the numerator. (enter a number)", s),
+			fmt.Sprintf("A série eta satisfaz \\(\\eta(s)=(1-2^{1-s})\\zeta(s)\\), e \\(1-2^{1-s}=(2^{s-1}-1)/2^{s-1}\\). Para \\(s=%d\\), insira o numerador. (insira um número)", s),
 			strconv.Itoa(num),
-			fmt.Sprintf("The numerator is 2 to the power %d minus one, which is %d.", s-1, num),
+			fmt.Sprintf("O numerador é 2 elevado a %d menos um, que é %d.", s-1, num),
 			f)
 	case 2:
 		k := w22N(1, 9)
 		f := map[string]string{}
 		w22I(f, "k", k)
 		return w22P(kp,
-			fmt.Sprintf("\\(\\eta(2k)\\) is a rational multiple of \\(\\pi^{2k}\\). For \\(k=%d\\), enter the exponent of \\(\\pi\\). (enter a number)", k),
+			fmt.Sprintf("\\(\\eta(2k)\\) é um múltiplo racional de \\(\\pi^{2k}\\). Para \\(k=%d\\), insira o expoente de \\(\\pi\\). (insira um número)", k),
 			strconv.Itoa(2*k),
-			fmt.Sprintf("The exponent is 2k, and 2 times %d is %d.", k, 2*k),
+			fmt.Sprintf("O expoente é 2k, e 2 vezes %d é %d.", k, 2*k),
 			f)
 	default:
 		n := w22N(1, 10)
@@ -285,9 +285,9 @@ func w22Eta(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "n", n)
 		return w22P(kp,
-			fmt.Sprintf("For the alternating harmonic partial sum \\(S_N=\\sum_{n=1}^{N}(-1)^{n-1}/n\\), take \\(N=%d\\). Enter the denominator of \\(S_N\\) in lowest terms. (enter a number)", n),
+			fmt.Sprintf("Para a soma parcial harmônica alternada \\(S_N=\\sum_{n=1}^{N}(-1)^{n-1}/n\\), tome \\(N=%d\\). Insira o denominador de \\(S_N\\) na forma irredutível. (insira um número)", n),
 			strconv.Itoa(dens[n-1]),
-			fmt.Sprintf("Combining the first %d terms gives a fraction whose reduced denominator is %d.", n, dens[n-1]),
+			fmt.Sprintf("Combinando os primeiros %d termos obtém-se uma fração cujo denominador reduzido é %d.", n, dens[n-1]),
 			f)
 	}
 }
@@ -300,18 +300,18 @@ func w22Bernoulli(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "k", k)
 		return w22P(kp,
-			fmt.Sprintf("Write the Bernoulli number \\(B_{2k}\\) in lowest terms. For \\(k=%d\\), enter its denominator. (enter a number)", k),
+			fmt.Sprintf("Escreva o número de Bernoulli \\(B_{2k}\\) na forma irredutível. Para \\(k=%d\\), insira o seu denominador. (insira um número)", k),
 			strconv.Itoa(dens[k-1]),
-			fmt.Sprintf("The reduced denominator of B at index %d is %d.", 2*k, dens[k-1]),
+			fmt.Sprintf("O denominador reduzido de B no índice %d é %d.", 2*k, dens[k-1]),
 			f)
 	case 2:
 		k := w22N(1, 9)
 		f := map[string]string{}
 		w22I(f, "k", k)
 		return w22P(kp,
-			fmt.Sprintf("Euler's formula expresses \\(\\zeta(2k)\\) through \\(B_{2k}\\) and a power of \\(\\pi\\). For \\(k=%d\\), enter the exponent of \\(\\pi\\). (enter a number)", k),
+			fmt.Sprintf("A fórmula de Euler expressa \\(\\zeta(2k)\\) por meio de \\(B_{2k}\\) e uma potência de \\(\\pi\\). Para \\(k=%d\\), insira o expoente de \\(\\pi\\). (insira um número)", k),
 			strconv.Itoa(2*k),
-			fmt.Sprintf("The formula contains \\((2\\pi)^{2k}\\), so the exponent is %d.", 2*k),
+			fmt.Sprintf("A fórmula contém \\((2\\pi)^{2k}\\), então o expoente é %d.", 2*k),
 			f)
 	default:
 		n := w22N(1, 12)
@@ -319,9 +319,9 @@ func w22Bernoulli(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "n", n)
 		return w22P(kp,
-			fmt.Sprintf("The coefficient of \\(x^n\\) in \\(x/(e^x-1)\\) is \\(B_n/n!\\). For \\(n=%d\\), enter its denominator in lowest terms, or 0 if the coefficient vanishes. (enter a number)", n),
+			fmt.Sprintf("O coeficiente de \\(x^n\\) em \\(x/(e^x-1)\\) é \\(B_n/n!\\). Para \\(n=%d\\), insira o seu denominador na forma irredutível, ou 0 se o coeficiente se anular. (insira um número)", n),
 			strconv.Itoa(dens[n-1]),
-			fmt.Sprintf("At index %d the reduced denominator is %d, with 0 marking a vanishing odd term.", n, dens[n-1]),
+			fmt.Sprintf("No índice %d o denominador reduzido é %d, com 0 indicando um termo ímpar que se anula.", n, dens[n-1]),
 			f)
 	}
 }
@@ -336,9 +336,9 @@ func w22Double(kp int) generator.Problem {
 		w22I(f, "a", a)
 		w22I(f, "b", b)
 		return w22P(kp,
-			fmt.Sprintf("For \\(a=%d\\) and \\(b=%d\\), \\(\\sum_{i,j\\ge1} a^{-i} b^{-j} = 1/D\\). Enter \\(D\\). (enter a number)", a, b),
+			fmt.Sprintf("Para \\(a=%d\\) e \\(b=%d\\), \\(\\sum_{i,j\\ge1} a^{-i} b^{-j} = 1/D\\). Insira \\(D\\). (insira um número)", a, b),
 			strconv.Itoa(d),
-			fmt.Sprintf("The two geometric sums are 1/(a-1) and 1/(b-1), so D is %d times %d, which is %d.", a-1, b-1, d),
+			fmt.Sprintf("As duas somas geométricas são 1/(a-1) e 1/(b-1), então D é %d vezes %d, que é %d.", a-1, b-1, d),
 			f)
 	case 2:
 		p := w22N(2, 9)
@@ -347,9 +347,9 @@ func w22Double(kp int) generator.Problem {
 		w22I(f, "p", p)
 		w22I(f, "q", q)
 		return w22P(kp,
-			fmt.Sprintf("The double series \\(\\sum 1/(i^p j^q)\\) converges exactly when \\(p>1\\) and \\(q>1\\). For \\(p=%d\\) and \\(q=%d\\), enter \\(p+q\\). (enter a number)", p, q),
+			fmt.Sprintf("A série dupla \\(\\sum 1/(i^p j^q)\\) converge exatamente quando \\(p>1\\) e \\(q>1\\). Para \\(p=%d\\) e \\(q=%d\\), insira \\(p+q\\). (insira um número)", p, q),
 			strconv.Itoa(p+q),
-			fmt.Sprintf("Both exponents exceed one, and their sum is %d + %d = %d.", p, q, p+q),
+			fmt.Sprintf("Ambos os expoentes excedem um, e a soma deles é %d + %d = %d.", p, q, p+q),
 			f)
 	default:
 		ps := []int{2, 4, 6, 8}
@@ -361,9 +361,9 @@ func w22Double(kp int) generator.Problem {
 		w22I(f, "p", p)
 		w22I(f, "q", q)
 		return w22P(kp,
-			fmt.Sprintf("For \\(p=%d\\) and \\(q=%d\\), \\(\\sum 1/(i^{2p} j^{2q}) = \\pi^{2p+2q}/D\\). Enter \\(D\\). (enter a number)", p, q),
+			fmt.Sprintf("Para \\(p=%d\\) e \\(q=%d\\), \\(\\sum 1/(i^{2p} j^{2q}) = \\pi^{2p+2q}/D\\). Digite \\(D\\). (digite um número)", p, q),
 			strconv.Itoa(d),
-			fmt.Sprintf("The product separates into zeta factors with denominators %d and %d, giving D = %d.", zetaDen[p], zetaDen[q], d),
+			fmt.Sprintf("O produto se separa em fatores zeta com denominadores %d e %d, resultando em D = %d.", zetaDen[p], zetaDen[q], d),
 			f)
 	}
 }
@@ -375,9 +375,9 @@ func w22Stirling(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "n", n)
 		return w22P(kp,
-			fmt.Sprintf("Stirling's formula is \\(n! \\sim \\sqrt{2\\pi n}\\,(n/e)^n\\). For \\(n=%d\\), the value under the square root is \\(2\\pi n\\). Enter \\(2n\\). (enter a number)", n),
+			fmt.Sprintf("A fórmula de Stirling é \\(n! \\sim \\sqrt{2\\pi n}\\,(n/e)^n\\). Para \\(n=%d\\), o valor sob a raiz quadrada é \\(2\\pi n\\). Digite \\(2n\\). (digite um número)", n),
 			strconv.Itoa(2*n),
-			fmt.Sprintf("Twice %d is %d, which is the factor multiplying pi under the root.", n, 2*n),
+			fmt.Sprintf("Duas vezes %d é %d, que é o fator que multiplica pi sob a raiz.", n, 2*n),
 			f)
 	case 2:
 		ns := []int{5, 10, 15, 20, 25, 30, 40, 50, 75, 100}
@@ -387,18 +387,18 @@ func w22Stirling(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "n", n)
 		return w22P(kp,
-			fmt.Sprintf("Use Stirling's approximation to count the decimal digits of \\(n!\\). For \\(n=%d\\), enter the number of digits. (enter a number)", n),
+			fmt.Sprintf("Use a aproximação de Stirling para contar os dígitos decimais de \\(n!\\). Para \\(n=%d\\), digite o número de dígitos. (digite um número)", n),
 			strconv.Itoa(digits[i]),
-			fmt.Sprintf("Stirling gives log base ten of the factorial just below %d, so the number has %d digits.", digits[i], digits[i]),
+			fmt.Sprintf("Stirling fornece o logaritmo na base dez do fatorial logo abaixo de %d, então o número tem %d dígitos.", digits[i], digits[i]),
 			f)
 	default:
 		n := w22N(1, 9)
 		f := map[string]string{}
 		w22I(f, "n", n)
 		return w22P(kp,
-			fmt.Sprintf("Stirling's correction factor is \\(1+1/(12n)\\). For \\(n=%d\\), enter \\(12n\\). (enter a number)", n),
+			fmt.Sprintf("O fator de correção de Stirling é \\(1+1/(12n)\\). Para \\(n=%d\\), digite \\(12n\\). (digite um número)", n),
 			strconv.Itoa(12*n),
-			fmt.Sprintf("Twelve times %d is %d, the denominator of the correction.", n, 12*n),
+			fmt.Sprintf("Doze vezes %d é %d, o denominador da correção.", n, 12*n),
 			f)
 	}
 }
@@ -412,9 +412,9 @@ func w22Abel(kp int) generator.Problem {
 		w22I(f, "c", c)
 		w22I(f, "n", n)
 		return w22P(kp,
-			fmt.Sprintf("Abel summation uses the partial sums \\(A_N=\\sum_{n=1}^{N} a_n\\). If every \\(a_n=%d\\) and \\(N=%d\\), enter \\(A_N\\). (enter a number)", c, n),
+			fmt.Sprintf("A soma de Abel usa as somas parciais \\(A_N=\\sum_{n=1}^{N} a_n\\). Se todo \\(a_n=%d\\) e \\(N=%d\\), digite \\(A_N\\). (digite um número)", c, n),
 			strconv.Itoa(c*n),
-			fmt.Sprintf("There are %d terms of size %d, so the partial sum is %d.", n, c, c*n),
+			fmt.Sprintf("Há %d termos de tamanho %d, então a soma parcial é %d.", n, c, c*n),
 			f)
 	case 2:
 		n := w22N(2, 12)
@@ -422,9 +422,9 @@ func w22Abel(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "n", n)
 		return w22P(kp,
-			fmt.Sprintf("If \\(a_n=n\\) and \\(N=%d\\), the partial sum \\(A_N\\) is the sum of the first N integers. Enter \\(A_N\\). (enter a number)", n),
+			fmt.Sprintf("Se \\(a_n=n\\) e \\(N=%d\\), a soma parcial \\(A_N\\) é a soma dos primeiros N inteiros. Digite \\(A_N\\). (digite um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The triangular sum is %d times %d divided by two, which is %d.", n, n+1, ans),
+			fmt.Sprintf("A soma triangular é %d vezes %d dividido por dois, que é %d.", n, n+1, ans),
 			f)
 	default:
 		m := w22N(1, 9)
@@ -433,9 +433,9 @@ func w22Abel(kp int) generator.Problem {
 		w22I(f, "m", m)
 		w22I(f, "b", b)
 		return w22P(kp,
-			fmt.Sprintf("Dirichlet's test bounds \\(|\\sum a_n b_n|\\) by \\(M b_1\\) when the partial sums of \\(a_n\\) are bounded by \\(M\\) and \\(b_n\\) decreases to zero. For \\(M=%d\\) and \\(b_1=%d\\), enter the bound. (enter a number)", m, b),
+			fmt.Sprintf("O teste de Dirichlet limita \\(|\\sum a_n b_n|\\) por \\(M b_1\\) quando as somas parciais de \\(a_n\\) são limitadas por \\(M\\) e \\(b_n\\) decresce para zero. Para \\(M=%d\\) e \\(b_1=%d\\), digite o limite. (digite um número)", m, b),
 			strconv.Itoa(m*b),
-			fmt.Sprintf("The bound is the product %d times %d, which is %d.", m, b, m*b),
+			fmt.Sprintf("O limite é o produto %d vezes %d, que é %d.", m, b, m*b),
 			f)
 	}
 }
@@ -453,9 +453,9 @@ func w22PowerUniqueness(kp int) generator.Problem {
 		w22I(f, "a", a)
 		w22I(f, "k", k)
 		return w22P(kp,
-			fmt.Sprintf("The series \\(1/(1-%d x)=\\sum %d^n x^n\\) is unique. Enter the coefficient of \\(x^k\\) for \\(k=%d\\). (enter a number)", a, a, k),
+			fmt.Sprintf("A série \\(1/(1-%d x)=\\sum %d^n x^n\\) é única. Digite o coeficiente de \\(x^k\\) para \\(k=%d\\). (digite um número)", a, a, k),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The coefficient is %d to the power %d, which is %d.", a, k, ans),
+			fmt.Sprintf("O coeficiente é %d elevado a %d, que é %d.", a, k, ans),
 			f)
 	case 2:
 		c := w22N(2, 5)
@@ -468,18 +468,18 @@ func w22PowerUniqueness(kp int) generator.Problem {
 		w22I(f, "c", c)
 		w22I(f, "n", n)
 		return w22P(kp,
-			fmt.Sprintf("For \\(e^{cx}=\\sum c^n x^n/n!\\), the coefficient of \\(x^n\\) is \\(c^n/n!\\). For \\(c=%d\\) and \\(n=%d\\), enter the numerator \\(c^n\\). (enter a number)", c, n),
+			fmt.Sprintf("Para \\(e^{cx}=\\sum c^n x^n/n!\\), o coeficiente de \\(x^n\\) é \\(c^n/n!\\). Para \\(c=%d\\) e \\(n=%d\\), digite o numerador \\(c^n\\). (digite um número)", c, n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The numerator is %d to the power %d, which is %d.", c, n, ans),
+			fmt.Sprintf("O numerador é %d elevado a %d, que é %d.", c, n, ans),
 			f)
 	default:
 		k := w22N(1, 9)
 		f := map[string]string{}
 		w22I(f, "k", k)
 		return w22P(kp,
-			fmt.Sprintf("The identity \\(x/(1-x)^2=\\sum n x^n\\) fixes every coefficient. Enter the coefficient of \\(x^k\\) for \\(k=%d\\). (enter a number)", k),
+			fmt.Sprintf("A identidade \\(x/(1-x)^2=\\sum n x^n\\) fixa cada coeficiente. Digite o coeficiente de \\(x^k\\) para \\(k=%d\\). (digite um número)", k),
 			strconv.Itoa(k),
-			fmt.Sprintf("The coefficient of the k-th power is k itself, so at %d it is %d.", k, k),
+			fmt.Sprintf("O coeficiente da k-ésima potência é o próprio k, então em %d é %d.", k, k),
 			f)
 	}
 }
@@ -492,9 +492,9 @@ func w22Grouping(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "k", k)
 		return w22P(kp,
-			fmt.Sprintf("The k-th group of the grouped alternating harmonic series is \\(1/(2k-1)-1/(2k)=1/D\\). For \\(k=%d\\), enter \\(D\\). (enter a number)", k),
+			fmt.Sprintf("O k-ésimo grupo da série harmônica alternada agrupada é \\(1/(2k-1)-1/(2k)=1/D\\). Para \\(k=%d\\), digite \\(D\\). (digite um número)", k),
 			strconv.Itoa(d),
-			fmt.Sprintf("The denominator is the product of %d and %d, which is %d.", 2*k-1, 2*k, d),
+			fmt.Sprintf("O denominador é o produto de %d e %d, que é %d.", 2*k-1, 2*k, d),
 			f)
 	case 2:
 		n := w22N(1, 9)
@@ -502,9 +502,9 @@ func w22Grouping(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "n", n)
 		return w22P(kp,
-			fmt.Sprintf("The n-th group is \\(1/(2n-1)-1/(2n)\\). For \\(n=%d\\), enter the sum of its two denominators. (enter a number)", n),
+			fmt.Sprintf("O n-ésimo grupo é \\(1/(2n-1)-1/(2n)\\). Para \\(n=%d\\), digite a soma de seus dois denominadores. (digite um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The denominators are %d and %d, whose sum is %d.", 2*n-1, 2*n, ans),
+			fmt.Sprintf("Os denominadores são %d e %d, cuja soma é %d.", 2*n-1, 2*n, ans),
 			f)
 	default:
 		k := w22N(1, 9)
@@ -512,9 +512,9 @@ func w22Grouping(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "k", k)
 		return w22P(kp,
-			fmt.Sprintf("A geometric series is grouped into blocks of k terms. The first block sums to \\((2^k-1)/2^{k-1}\\). For \\(k=%d\\), enter \\(2^k\\). (enter a number)", k),
+			fmt.Sprintf("Uma série geométrica é agrupada em blocos de k termos. O primeiro bloco soma \\((2^k-1)/2^{k-1}\\). Para \\(k=%d\\), digite \\(2^k\\). (digite um número)", k),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Two to the power %d is %d.", k, ans),
+			fmt.Sprintf("Dois elevado a %d é %d.", k, ans),
 			f)
 	}
 }
@@ -526,9 +526,9 @@ func w22Generating(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "c", c)
 		return w22P(kp,
-			fmt.Sprintf("The sequence \\(a_n=%d^n\\) has generating function \\(1/(1-cx)\\). Enter \\(c\\). (enter a number)", c),
+			fmt.Sprintf("A sequência \\(a_n=%d^n\\) tem função geradora \\(1/(1-cx)\\). Digite \\(c\\). (digite um número)", c),
 			strconv.Itoa(c),
-			fmt.Sprintf("The ratio between consecutive terms is %d, so the generating function is 1/(1-%d x).", c, c),
+			fmt.Sprintf("A razão entre termos consecutivos é %d, então a função geradora é 1/(1-%d x).", c, c),
 			f)
 	case 2:
 		m := w22N(2, 5)
@@ -538,9 +538,9 @@ func w22Generating(kp int) generator.Problem {
 		w22I(f, "m", m)
 		w22I(f, "k", k)
 		return w22P(kp,
-			fmt.Sprintf("The expansion \\(1/(1-x)^m=\\sum \\binom{n+m-1}{m-1}x^n\\) gives every coefficient. For \\(m=%d\\) and \\(k=%d\\), enter the coefficient of \\(x^k\\). (enter a number)", m, k),
+			fmt.Sprintf("A expansão \\(1/(1-x)^m=\\sum \\binom{n+m-1}{m-1}x^n\\) fornece cada coeficiente. Para \\(m=%d\\) e \\(k=%d\\), digite o coeficiente de \\(x^k\\). (digite um número)", m, k),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The coefficient is the binomial number with top %d and bottom %d, which is %d.", k+m-1, m-1, ans),
+			fmt.Sprintf("O coeficiente é o número binomial com topo %d e base %d, que é %d.", k+m-1, m-1, ans),
 			f)
 	default:
 		k := w22N(1, 10)
@@ -548,9 +548,9 @@ func w22Generating(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "k", k)
 		return w22P(kp,
-			fmt.Sprintf("The Fibonacci generating function \\(1/(1-x-x^2)\\) has coefficients \\(F_0=F_1=1\\) and \\(F_n=F_{n-1}+F_{n-2}\\). Enter \\(F_k\\) for \\(k=%d\\). (enter a number)", k),
+			fmt.Sprintf("A função geradora de Fibonacci \\(1/(1-x-x^2)\\) tem coeficientes \\(F_0=F_1=1\\) e \\(F_n=F_{n-1}+F_{n-2}\\). Digite \\(F_k\\) para \\(k=%d\\). (digite um número)", k),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Carrying the recurrence to index %d gives %d.", k, ans),
+			fmt.Sprintf("Levando a recorrência até o índice %d obtém-se %d.", k, ans),
 			f)
 	}
 }
@@ -565,9 +565,9 @@ func w22ArithmeticoGeometric(kp int) generator.Problem {
 		w22I(f, "a", a)
 		w22I(f, "d", d)
 		return w22P(kp,
-			fmt.Sprintf("For \\(a=%d\\) and \\(d=%d\\), evaluate \\(\\sum_{n\\ge0}(a+nd)/2^n\\). (enter a number)", a, d),
+			fmt.Sprintf("Para \\(a=%d\\) e \\(d=%d\\), calcule \\(\\sum_{n\\ge0}(a+nd)/2^n\\). (digite um número)", a, d),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The two standard sums are 2 and 2, so the total is 2 times %d plus 2 times %d, which is %d.", a, d, ans),
+			fmt.Sprintf("As duas somas padrão são 2 e 2, então o total é 2 vezes %d mais 2 vezes %d, que é %d.", a, d, ans),
 			f)
 	case 2:
 		A := w22N(1, 9)
@@ -579,9 +579,9 @@ func w22ArithmeticoGeometric(kp int) generator.Problem {
 		w22I(f, "A", A)
 		w22I(f, "D", D)
 		return w22P(kp,
-			fmt.Sprintf("For \\(a=%d\\) and \\(d=%d\\), evaluate \\(\\sum_{n\\ge0}(a+nd)/3^n\\). (enter a number)", 2*A, 4*D),
+			fmt.Sprintf("Para \\(a=%d\\) e \\(d=%d\\), calcule \\(\\sum_{n\\ge0}(a+nd)/3^n\\). (digite um número)", 2*A, 4*D),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The sum is 3/2 times %d plus 3/4 times %d, which simplifies to %d.", 2*A, 4*D, ans),
+			fmt.Sprintf("A soma é 3/2 vezes %d mais 3/4 vezes %d, o que simplifica para %d.", 2*A, 4*D, ans),
 			f)
 	default:
 		A := w22N(1, 9)
@@ -593,9 +593,9 @@ func w22ArithmeticoGeometric(kp int) generator.Problem {
 		w22I(f, "A", A)
 		w22I(f, "D", D)
 		return w22P(kp,
-			fmt.Sprintf("For \\(a=%d\\) and \\(d=%d\\), evaluate \\(\\sum_{n\\ge0}(a+nd)/4^n\\). (enter a number)", 3*A, 9*D),
+			fmt.Sprintf("Para \\(a=%d\\) e \\(d=%d\\), calcule \\(\\sum_{n\\ge0}(a+nd)/4^n\\). (insira um número)", 3*A, 9*D),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The sum is 4/3 times %d plus 4/9 times %d, which simplifies to %d.", 3*A, 9*D, ans),
+			fmt.Sprintf("A soma é 4/3 vezes %d mais 4/9 vezes %d, o que simplifica para %d.", 3*A, 9*D, ans),
 			f)
 	}
 }
@@ -610,9 +610,9 @@ func w22CrossSections(kp int) generator.Problem {
 		w22I(f, "s", s)
 		w22I(f, "h", h)
 		return w22P(kp,
-			fmt.Sprintf("A solid of height %d has square cross sections of side %d. Enter its volume. (enter a number)", h, s),
+			fmt.Sprintf("Um sólido de altura %d tem seções transversais quadradas de lado %d. Insira seu volume. (insira um número)", h, s),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Each slice has area %d times %d, and stacking %d slices gives %d.", s, s, h, ans),
+			fmt.Sprintf("Cada fatia tem área %d vezes %d, e empilhar %d fatias dá %d.", s, s, h, ans),
 			f)
 	case 2:
 		a := w22N(1, 5)
@@ -623,9 +623,9 @@ func w22CrossSections(kp int) generator.Problem {
 		w22I(f, "b", b)
 		w22I(f, "h", h)
 		return w22P(kp,
-			fmt.Sprintf("A pyramid has a square base of side %d and height %d. Enter its volume. (enter a number)", b, h),
+			fmt.Sprintf("Uma pirâmide tem base quadrada de lado %d e altura %d. Insira seu volume. (insira um número)", b, h),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The volume is one third of the base area times the height: %d times %d divided by three is %d.", b*b, h, ans),
+			fmt.Sprintf("O volume é um terço da área da base vezes a altura: %d vezes %d dividido por três é %d.", b*b, h, ans),
 			f)
 	default:
 		c := w22N(1, 9)
@@ -635,9 +635,9 @@ func w22CrossSections(kp int) generator.Problem {
 		w22I(f, "c", c)
 		w22I(f, "a", a)
 		return w22P(kp,
-			fmt.Sprintf("A solid has cross-sectional area \\(A(x)=%d x^2\\) for \\(0\\le x\\le %d\\). Enter its volume. (enter a number)", c, a),
+			fmt.Sprintf("Um sólido tem área de seção transversal \\(A(x)=%d x^2\\) para \\(0\\le x\\le %d\\). Insira seu volume. (insira um número)", c, a),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Integrating gives %d times %d cubed divided by three, which is %d.", c, a, ans),
+			fmt.Sprintf("Integrando, obtém-se %d vezes %d ao cubo dividido por três, que é %d.", c, a, ans),
 			f)
 	}
 }
@@ -651,9 +651,9 @@ func w22ParametricLength(kp int) generator.Problem {
 		w22I(f, "a", t[0])
 		w22I(f, "b", t[1])
 		return w22P(kp,
-			fmt.Sprintf("The curve \\((x,y)=(%d t,%d t)\\) runs from \\(t=0\\) to \\(t=1\\). Enter its length. (enter a number)", t[0], t[1]),
+			fmt.Sprintf("A curva \\((x,y)=(%d t,%d t)\\) vai de \\(t=0\\) a \\(t=1\\). Insira seu comprimento. (insira um número)", t[0], t[1]),
 			strconv.Itoa(t[2]),
-			fmt.Sprintf("The constant speed is the square root of %d squared plus %d squared, which is %d.", t[0], t[1], t[2]),
+			fmt.Sprintf("A velocidade constante é a raiz quadrada de %d ao quadrado mais %d ao quadrado, que é %d.", t[0], t[1], t[2]),
 			f)
 	case 2:
 		a := w22N(2, 9)
@@ -662,9 +662,9 @@ func w22ParametricLength(kp int) generator.Problem {
 		w22I(f, "a", a)
 		w22I(f, "b", b)
 		return w22P(kp,
-			fmt.Sprintf("The ellipse \\((x,y)=(%d\\cos t,%d\\sin t)\\) has speed \\(\\sqrt{a^2\\sin^2 t+b^2\\cos^2 t}\\). For these values, enter the speed at \\(t=0\\). (enter a number)", a, b),
+			fmt.Sprintf("A elipse \\((x,y)=(%d\\cos t,%d\\sin t)\\) tem velocidade \\(\\sqrt{a^2\\sin^2 t+b^2\\cos^2 t}\\). Para esses valores, insira a velocidade em \\(t=0\\). (insira um número)", a, b),
 			strconv.Itoa(b),
-			fmt.Sprintf("At t equal to zero the sine term vanishes and the speed is the second semiaxis, %d.", b),
+			fmt.Sprintf("Em t igual a zero o termo do seno se anula e a velocidade é o segundo semieixo, %d.", b),
 			f)
 	default:
 		quads := [][4]int{{1, 2, 2, 3}, {2, 3, 6, 7}, {1, 4, 8, 9}, {4, 4, 7, 9}, {2, 6, 9, 11}, {6, 6, 7, 11}, {3, 4, 12, 13}, {2, 10, 11, 15}}
@@ -674,9 +674,9 @@ func w22ParametricLength(kp int) generator.Problem {
 		w22I(f, "b", q[1])
 		w22I(f, "c", q[2])
 		return w22P(kp,
-			fmt.Sprintf("The line \\((x,y,z)=(%d t,%d t,%d t)\\) runs from \\(t=0\\) to \\(t=1\\). Enter its length. (enter a number)", q[0], q[1], q[2]),
+			fmt.Sprintf("A reta \\((x,y,z)=(%d t,%d t,%d t)\\) vai de \\(t=0\\) a \\(t=1\\). Insira seu comprimento. (insira um número)", q[0], q[1], q[2]),
 			strconv.Itoa(q[3]),
-			fmt.Sprintf("The length is the square root of the sum of the three squares, which is %d.", q[3]),
+			fmt.Sprintf("O comprimento é a raiz quadrada da soma dos três quadrados, que é %d.", q[3]),
 			f)
 	}
 }
@@ -689,9 +689,9 @@ func w22ParametricArea(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "a", a)
 		return w22P(kp,
-			fmt.Sprintf("The curve \\((x,y)=(t,t^2)\\) runs from \\(t=0\\) to \\(t=%d\\). Enter the area under it. (enter a number)", a),
+			fmt.Sprintf("A curva \\((x,y)=(t,t^2)\\) vai de \\(t=0\\) a \\(t=%d\\). Insira a área sob ela. (insira um número)", a),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The area is the integral of y dx, which is %d cubed over three, or %d.", a, ans),
+			fmt.Sprintf("A área é a integral de y dx, que é %d ao cubo sobre três, ou %d.", a, ans),
 			f)
 	case 2:
 		a := 3 * w22N(1, 5)
@@ -699,9 +699,9 @@ func w22ParametricArea(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "a", a)
 		return w22P(kp,
-			fmt.Sprintf("The curve \\((x,y)=(t^2,t)\\) runs from \\(t=0\\) to \\(t=%d\\). Enter the area under it. (enter a number)", a),
+			fmt.Sprintf("A curva \\((x,y)=(t^2,t)\\) vai de \\(t=0\\) a \\(t=%d\\). Insira a área sob ela. (insira um número)", a),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Here dx is 2t dt, so the area is twice %d cubed over three, or %d.", a, ans),
+			fmt.Sprintf("Aqui dx é 2t dt, então a área é duas vezes %d ao cubo sobre três, ou %d.", a, ans),
 			f)
 	default:
 		A := w22N(1, 6)
@@ -712,9 +712,9 @@ func w22ParametricArea(kp int) generator.Problem {
 		w22I(f, "a", a)
 		w22I(f, "b", b)
 		return w22P(kp,
-			fmt.Sprintf("The ellipse with semiaxes \\(a=%d\\) and \\(b=%d\\) bounds an area \\(\\pi ab/4\\) in the first quadrant. Enter the coefficient of \\(\\pi\\). (enter a number)", a, b),
+			fmt.Sprintf("A elipse com semieixos \\(a=%d\\) e \\(b=%d\\) delimita uma área \\(\\pi ab/4\\) no primeiro quadrante. Insira o coeficiente de \\(\\pi\\). (insira um número)", a, b),
 			strconv.Itoa(A*B),
-			fmt.Sprintf("The coefficient is %d times %d divided by four, which is %d.", a, b, A*B),
+			fmt.Sprintf("O coeficiente é %d vezes %d dividido por quatro, que é %d.", a, b, A*B),
 			f)
 	}
 }
@@ -732,9 +732,9 @@ func w22BetaGamma(kp int) generator.Problem {
 		w22I(f, "p", p)
 		w22I(f, "q", q)
 		return w22P(kp,
-			fmt.Sprintf("The beta integral satisfies \\(B(p,q)=(p-1)!(q-1)!/(p+q-1)!\\). For \\(p=%d\\) and \\(q=%d\\), enter the denominator of \\(B(p,q)\\) in lowest terms. (enter a number)", p, q),
+			fmt.Sprintf("A integral beta satisfaz \\(B(p,q)=(p-1)!(q-1)!/(p+q-1)!\\). Para \\(p=%d\\) e \\(q=%d\\), insira o denominador de \\(B(p,q)\\) na forma irredutível. (insira um número)", p, q),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The unreduced denominator is %d; cancelling the common factor %d leaves %d.", den, g, ans),
+			fmt.Sprintf("O denominador não reduzido é %d; cancelando o fator comum %d, resta %d.", den, g, ans),
 			f)
 	case 2:
 		k := w22N(2, 10)
@@ -742,18 +742,18 @@ func w22BetaGamma(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "k", k)
 		return w22P(kp,
-			fmt.Sprintf("The gamma function satisfies \\(\\Gamma(k)=(k-1)!\\). For \\(k=%d\\), enter \\(\\Gamma(k)\\). (enter a number)", k),
+			fmt.Sprintf("A função gama satisfaz \\(\\Gamma(k)=(k-1)!\\). Para \\(k=%d\\), insira \\(\\Gamma(k)\\). (insira um número)", k),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The factorial of %d is %d.", k-1, ans),
+			fmt.Sprintf("O fatorial de %d é %d.", k-1, ans),
 			f)
 	default:
 		p := w22N(2, 9)
 		f := map[string]string{}
 		w22I(f, "p", p)
 		return w22P(kp,
-			fmt.Sprintf("For \\(p=%d\\), \\(B(p,1)=1/p\\). Enter the denominator in lowest terms. (enter a number)", p),
+			fmt.Sprintf("Para \\(p=%d\\), \\(B(p,1)=1/p\\). Insira o denominador na forma irredutível. (insira um número)", p),
 			strconv.Itoa(p),
-			fmt.Sprintf("The fraction is 1 over %d, so the denominator is %d.", p, p),
+			fmt.Sprintf("A fração é 1 sobre %d, então o denominador é %d.", p, p),
 			f)
 	}
 }
@@ -765,9 +765,9 @@ func w22Unbounded(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "k", k)
 		return w22P(kp,
-			fmt.Sprintf("For \\(p=1-1/k\\) with \\(k=%d\\), the improper integral \\(\\int_0^1 x^{-p}\\,dx\\) equals \\(k\\). Enter its value. (enter a number)", k),
+			fmt.Sprintf("Para \\(p=1-1/k\\) com \\(k=%d\\), a integral imprópria \\(\\int_0^1 x^{-p}\\,dx\\) é igual a \\(k\\). Insira seu valor. (insira um número)", k),
 			strconv.Itoa(k),
-			fmt.Sprintf("The antiderivative is x to the 1-p over 1-p, and at this exponent the value is %d.", k),
+			fmt.Sprintf("A primitiva é x elevado a 1-p sobre 1-p, e nesse expoente o valor é %d.", k),
 			f)
 	case 2:
 		m := w22N(1, 9)
@@ -775,18 +775,18 @@ func w22Unbounded(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "m", m)
 		return w22P(kp,
-			fmt.Sprintf("Enter \\(\\int_0^{%d} x^{-1/2}\\,dx\\). (enter a number)", m*m),
+			fmt.Sprintf("Insira \\(\\int_0^{%d} x^{-1/2}\\,dx\\). (insira um número)", m*m),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The antiderivative is 2 square root x, evaluated at %d gives twice %d, or %d.", m*m, m, ans),
+			fmt.Sprintf("A primitiva é 2 raiz quadrada de x; avaliada em %d dá duas vezes %d, ou %d.", m*m, m, ans),
 			f)
 	default:
 		k := w22N(1, 9)
 		f := map[string]string{}
 		w22I(f, "k", k)
 		return w22P(kp,
-			fmt.Sprintf("Enter \\(\\int_{e^{-k}}^{1} \\frac{dx}{x}\\) for \\(k=%d\\). (enter a number)", k),
+			fmt.Sprintf("Insira \\(\\int_{e^{-k}}^{1} \\frac{dx}{x}\\) para \\(k=%d\\). (insira um número)", k),
 			strconv.Itoa(k),
-			fmt.Sprintf("The integral is minus the natural logarithm of the lower limit, which is %d.", k),
+			fmt.Sprintf("A integral é menos o logaritmo natural do limite inferior, que é %d.", k),
 			f)
 	}
 }
@@ -801,9 +801,9 @@ func w22Pumping(kp int) generator.Problem {
 		w22I(f, "r", r)
 		w22I(f, "h", h)
 		return w22P(kp,
-			fmt.Sprintf("A full cylindrical tank of radius %d and height %d is pumped to the top. With unit weight density, \\(W/\\pi=r^2h^2/2\\). Enter \\(W/\\pi\\). (enter a number)", r, h),
+			fmt.Sprintf("Um tanque cilíndrico cheio de raio %d e altura %d é bombeado até o topo. Com densidade de peso unitária, \\(W/\\pi=r^2h^2/2\\). Insira \\(W/\\pi\\). (insira um número)", r, h),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The coefficient is %d squared times %d squared divided by two, which is %d.", r, h, ans),
+			fmt.Sprintf("O coeficiente é %d ao quadrado vezes %d ao quadrado dividido por dois, que é %d.", r, h, ans),
 			f)
 	case 2:
 		l := w22N(1, 5)
@@ -815,9 +815,9 @@ func w22Pumping(kp int) generator.Problem {
 		w22I(f, "w", w)
 		w22I(f, "h", h)
 		return w22P(kp,
-			fmt.Sprintf("A full rectangular tank %d by %d by %d is pumped to the top. With unit weight density, \\(W=lwh^2/2\\). Enter \\(W\\). (enter a number)", l, w, h),
+			fmt.Sprintf("Um tanque retangular cheio de %d por %d por %d é bombeado até o topo. Com densidade de peso unitária, \\(W=lwh^2/2\\). Insira \\(W\\). (insira um número)", l, w, h),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The coefficient is %d times %d times %d squared divided by two, which is %d.", l, w, h, ans),
+			fmt.Sprintf("O coeficiente é %d vezes %d vezes %d ao quadrado dividido por dois, que é %d.", l, w, h, ans),
 			f)
 	default:
 		r := w22N(1, 5)
@@ -829,9 +829,9 @@ func w22Pumping(kp int) generator.Problem {
 		w22I(f, "h", h)
 		w22I(f, "extra", extra)
 		return w22P(kp,
-			fmt.Sprintf("A full cylindrical tank of radius %d and height %d is pumped %d units above its top. With unit weight density, \\(W/\\pi=r^2h(h/2+e)\\) where e is the extra height. Enter \\(W/\\pi\\). (enter a number)", r, h, extra),
+			fmt.Sprintf("Um tanque cilíndrico cheio de raio %d e altura %d é bombeado %d unidades acima do seu topo. Com densidade de peso unitária, \\(W/\\pi=r^2h(h/2+e)\\) onde e é a altura extra. Insira \\(W/\\pi\\). (insira um número)", r, h, extra),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The bracket is %d/2 + %d, and multiplying by %d squared times %d gives %d.", h, extra, r, h, ans),
+			fmt.Sprintf("O colchete é %d/2 + %d, e multiplicando por %d ao quadrado vezes %d dá %d.", h, extra, r, h, ans),
 			f)
 	}
 }
@@ -850,9 +850,9 @@ func w22Simpson38(kp int) generator.Problem {
 		w22I(f, "f2", f2)
 		w22I(f, "f3", f3)
 		return w22P(kp,
-			fmt.Sprintf("One panel of the three-eighths rule uses weights 1, 3, 3, 1. For values \\(f_0=%d\\), \\(f_1=%d\\), \\(f_2=%d\\) and \\(f_3=%d\\), enter the weighted sum. (enter a number)", f0, f1, f2, f3),
+			fmt.Sprintf("Um painel da regra dos três oitavos usa pesos 1, 3, 3, 1. Para os valores \\(f_0=%d\\), \\(f_1=%d\\), \\(f_2=%d\\) e \\(f_3=%d\\), insira a soma ponderada. (insira um número)", f0, f1, f2, f3),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The sum is %d plus three times %d plus three times %d plus %d, which is %d.", f0, f1, f2, f3, ans),
+			fmt.Sprintf("A soma é %d mais três vezes %d mais três vezes %d mais %d, que é %d.", f0, f1, f2, f3, ans),
 			f)
 	case 2:
 		v := [7]int{}
@@ -865,9 +865,9 @@ func w22Simpson38(kp int) generator.Problem {
 			w22I(f, fmt.Sprintf("f%d", i), v[i])
 		}
 		return w22P(kp,
-			fmt.Sprintf("A composite three-eighths rule over six subintervals uses weights 1, 3, 3, 2, 3, 3, 1. For values \\(f_0=%d\\), \\(f_1=%d\\), \\(f_2=%d\\), \\(f_3=%d\\), \\(f_4=%d\\), \\(f_5=%d\\) and \\(f_6=%d\\), enter the weighted sum. (enter a number)", v[0], v[1], v[2], v[3], v[4], v[5], v[6]),
+			fmt.Sprintf("Uma regra dos três oitavos composta sobre seis subintervalos usa pesos 1, 3, 3, 2, 3, 3, 1. Para os valores \\(f_0=%d\\), \\(f_1=%d\\), \\(f_2=%d\\), \\(f_3=%d\\), \\(f_4=%d\\), \\(f_5=%d\\) e \\(f_6=%d\\), insira a soma ponderada. (insira um número)", v[0], v[1], v[2], v[3], v[4], v[5], v[6]),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Applying the weights in order gives the total %d.", ans),
+			fmt.Sprintf("Aplicando os pesos em ordem obtém-se o total %d.", ans),
 			f)
 	default:
 		a := w22N(0, 5)
@@ -877,9 +877,9 @@ func w22Simpson38(kp int) generator.Problem {
 		w22I(f, "a", a)
 		w22I(f, "b", b)
 		return w22P(kp,
-			fmt.Sprintf("The three-eighths rule on \\([%d,%d]\\) uses three subintervals. Enter the step size \\(h=(b-a)/3\\). (enter a number)", a, b),
+			fmt.Sprintf("A regra dos três oitavos em \\([%d,%d]\\) usa três subintervalos. Insira o tamanho do passo \\(h=(b-a)/3\\). (insira um número)", a, b),
 			strconv.Itoa(step),
-			fmt.Sprintf("The width is %d, and dividing by three gives %d.", b-a, step),
+			fmt.Sprintf("A largura é %d, e dividindo por três dá %d.", b-a, step),
 			f)
 	}
 }
@@ -892,9 +892,9 @@ func w22Stieltjes(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "n", n)
 		return w22P(kp,
-			fmt.Sprintf("The integrator \\(g(x)=\\lfloor x\\rfloor\\) jumps by one at each positive integer. With \\(f(x)=x\\) and an upper limit of %d, enter \\(\\int_0^{%d} f\\,dg\\). (enter a number)", n, n),
+			fmt.Sprintf("O integrador \\(g(x)=\\lfloor x\\rfloor\\) salta de um em cada inteiro positivo. Com \\(f(x)=x\\) e um limite superior de %d, insira \\(\\int_0^{%d} f\\,dg\\). (insira um número)", n, n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The jumps collect f at 1 through %d, a triangular sum equal to %d.", n, ans),
+			fmt.Sprintf("Os saltos coletam f de 1 até %d, uma soma triangular igual a %d.", n, ans),
 			f)
 	case 2:
 		c1 := w22N(1, 5)
@@ -906,9 +906,9 @@ func w22Stieltjes(kp int) generator.Problem {
 		w22I(f, "c2", c2)
 		w22I(f, "c3", c3)
 		return w22P(kp,
-			fmt.Sprintf("An integrator jumps by %d, %d and %d at x equal to 1, 2 and 3. With \\(f(x)=x\\), enter \\(\\int_0^3 f\\,dg\\). (enter a number)", c1, c2, c3),
+			fmt.Sprintf("Um integrador salta de %d, %d e %d em x igual a 1, 2 e 3. Com \\(f(x)=x\\), insira \\(\\int_0^3 f\\,dg\\). (insira um número)", c1, c2, c3),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Each jump contributes its size times its location: %d + %d + %d = %d.", c1, 2*c2, 3*c3, ans),
+			fmt.Sprintf("Cada salto contribui com seu tamanho vezes sua localização: %d + %d + %d = %d.", c1, 2*c2, 3*c3, ans),
 			f)
 	default:
 		a := w22N(2, 9)
@@ -916,9 +916,9 @@ func w22Stieltjes(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "a", a)
 		return w22P(kp,
-			fmt.Sprintf("For \\(g(x)=x^2\\) and \\(f(x)=1\\), enter \\(\\int_0^{%d} f\\,dg\\). (enter a number)", a),
+			fmt.Sprintf("Para \\(g(x)=x^2\\) e \\(f(x)=1\\), insira \\(\\int_0^{%d} f\\,dg\\). (insira um número)", a),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The integral is g evaluated between zero and %d, which is %d.", a, ans),
+			fmt.Sprintf("A integral é g avaliada entre zero e %d, que é %d.", a, ans),
 			f)
 	}
 }
@@ -930,9 +930,9 @@ func w22Holder(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "p", p)
 		return w22P(kp,
-			fmt.Sprintf("The conjugate exponent satisfies \\(1/p+1/q=1\\), so \\(q=p/(p-1)\\). For \\(p=%d\\), enter the denominator of \\(q\\) in lowest terms. (enter a number)", p),
+			fmt.Sprintf("O expoente conjugado satisfaz \\(1/p+1/q=1\\), então \\(q=p/(p-1)\\). Para \\(p=%d\\), insira o denominador de \\(q\\) na forma irredutível. (insira um número)", p),
 			strconv.Itoa(p-1),
-			fmt.Sprintf("The fraction is %d over %d in lowest terms, so the denominator is %d.", p, p-1, p-1),
+			fmt.Sprintf("A fração é %d sobre %d na forma irredutível, então o denominador é %d.", p, p-1, p-1),
 			f)
 	case 2:
 		a := w22N(1, 9)
@@ -942,9 +942,9 @@ func w22Holder(kp int) generator.Problem {
 		w22I(f, "a", a)
 		w22I(f, "p", p)
 		return w22P(kp,
-			fmt.Sprintf("Holder's inequality pairs \\(f\\) with an exponent \\(p\\). For \\(f(x)=x^a\\) on the unit interval, \\(\\int_0^1 f^p\\,dx=1/(ap+1)\\). For \\(a=%d\\) and \\(p=%d\\), enter the denominator. (enter a number)", a, p),
+			fmt.Sprintf("A desigualdade de Hölder emparelha \\(f\\) com um expoente \\(p\\). Para \\(f(x)=x^a\\) no intervalo unitário, \\(\\int_0^1 f^p\\,dx=1/(ap+1)\\). Para \\(a=%d\\) e \\(p=%d\\), insira o denominador. (insira um número)", a, p),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The exponent product is %d, and adding one gives %d.", a*p, ans),
+			fmt.Sprintf("O produto dos expoentes é %d, e adicionando um dá %d.", a*p, ans),
 			f)
 	default:
 		p := w22N(2, 9)
@@ -952,9 +952,9 @@ func w22Holder(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "p", p)
 		return w22P(kp,
-			fmt.Sprintf("For \\(p=%d\\), the conjugate is \\(q=p/(p-1)\\). Enter the sum of the numerator and denominator of \\(q\\) in lowest terms. (enter a number)", p),
+			fmt.Sprintf("Para \\(p=%d\\), o conjugado é \\(q=p/(p-1)\\). Insira a soma do numerador e do denominador de \\(q\\) na forma irredutível. (insira um número)", p),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The fraction is %d over %d, and its numerator plus denominator is %d.", p, p-1, ans),
+			fmt.Sprintf("A fração é %d sobre %d, e seu numerador mais denominador é %d.", p, p-1, ans),
 			f)
 	}
 }
@@ -970,9 +970,9 @@ func w22Jensen(kp int) generator.Problem {
 		w22I(f, "a", a)
 		w22I(f, "b", b)
 		return w22P(kp,
-			fmt.Sprintf("For the convex function \\(f(x)=x^2\\), the Jensen gap at %d and %d is \\((f(a)+f(b))/2-f((a+b)/2)\\). Enter the gap. (enter a number)", a, b),
+			fmt.Sprintf("Para a função convexa \\(f(x)=x^2\\), a lacuna de Jensen em %d e %d é \\((f(a)+f(b))/2-f((a+b)/2)\\). Insira a lacuna. (insira um número)", a, b),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The gap equals half the difference squared, and half of %d squared is %d.", b-a, ans),
+			fmt.Sprintf("A lacuna é igual à metade da diferença ao quadrado, e metade de %d ao quadrado é %d.", b-a, ans),
 			f)
 	case 2:
 		A := w22N(1, 5)
@@ -981,9 +981,9 @@ func w22Jensen(kp int) generator.Problem {
 		f := map[string]string{}
 		w22I(f, "l", l)
 		return w22P(kp,
-			fmt.Sprintf("For \\(f(x)=x^2\\) on \\([0,%d]\\), the integral form of Jensen gives a gap of \\(L^2/12\\). Enter the gap. (enter a number)", l),
+			fmt.Sprintf("Para \\(f(x)=x^2\\) em \\([0,%d]\\), a forma integral de Jensen dá uma lacuna de \\(L^2/12\\). Insira a lacuna. (insira um número)", l),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Squaring %d and dividing by twelve gives %d.", l, ans),
+			fmt.Sprintf("Elevando %d ao quadrado e dividindo por doze dá %d.", l, ans),
 			f)
 	default:
 		a := w22N(0, 9)
@@ -994,9 +994,9 @@ func w22Jensen(kp int) generator.Problem {
 		w22I(f, "a", a)
 		w22I(f, "b", b)
 		return w22P(kp,
-			fmt.Sprintf("For \\(f(x)=x^2\\) with weights 1/3 and 2/3 at %d and %d, the weighted Jensen gap is \\((2/9)(b-a)^2\\). Enter the gap. (enter a number)", a, b),
+			fmt.Sprintf("Para \\(f(x)=x^2\\) com pesos 1/3 e 2/3 em %d e %d, a lacuna de Jensen ponderada é \\((2/9)(b-a)^2\\). Insira a lacuna. (insira um número)", a, b),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The difference is %d, and two ninths of its square is %d.", b-a, ans),
+			fmt.Sprintf("A diferença é %d, e dois nonos do seu quadrado é %d.", b-a, ans),
 			f)
 	}
 }
@@ -1011,9 +1011,9 @@ func w22RadialMass(kp int) generator.Problem {
 		w22I(f, "r", r)
 		w22I(f, "rho", rho)
 		return w22P(kp,
-			fmt.Sprintf("A disk of radius %d has constant density %d. Its mass is \\(\\pi\\rho R^2\\). Enter \\(M/\\pi\\). (enter a number)", r, rho),
+			fmt.Sprintf("Um disco de raio %d tem densidade constante %d. Sua massa é \\(\\pi\\rho R^2\\). Insira \\(M/\\pi\\). (insira um número)", r, rho),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The coefficient is %d times %d squared, which is %d.", rho, r, ans),
+			fmt.Sprintf("O coeficiente é %d vezes %d ao quadrado, que é %d.", rho, r, ans),
 			f)
 	case 2:
 		A := w22N(1, 5)
@@ -1024,9 +1024,9 @@ func w22RadialMass(kp int) generator.Problem {
 		w22I(f, "r", r)
 		w22I(f, "k", k)
 		return w22P(kp,
-			fmt.Sprintf("A disk of radius %d has density \\(\\rho(r)=%d r\\). Its mass is \\(2\\pi k R^3/3\\). Enter \\(M/\\pi\\). (enter a number)", r, k),
+			fmt.Sprintf("Um disco de raio %d tem densidade \\(\\rho(r)=%d r\\). Sua massa é \\(2\\pi k R^3/3\\). Insira \\(M/\\pi\\). (insira um número)", r, k),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The coefficient is two thirds of %d times %d cubed, which is %d.", k, r, ans),
+			fmt.Sprintf("O coeficiente é dois terços de %d vezes %d ao cubo, que é %d.", k, r, ans),
 			f)
 	default:
 		A := w22N(1, 5)
@@ -1037,9 +1037,9 @@ func w22RadialMass(kp int) generator.Problem {
 		w22I(f, "r", r)
 		w22I(f, "k", k)
 		return w22P(kp,
-			fmt.Sprintf("A disk of radius %d has density \\(\\rho(r)=%d(R-r)\\). Its mass is \\(\\pi k R^3/3\\). Enter \\(M/\\pi\\). (enter a number)", r, k),
+			fmt.Sprintf("Um disco de raio %d tem densidade \\(\\rho(r)=%d(R-r)\\). Sua massa é \\(\\pi k R^3/3\\). Insira \\(M/\\pi\\). (insira um número)", r, k),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The coefficient is one third of %d times %d cubed, which is %d.", k, r, ans),
+			fmt.Sprintf("O coeficiente é um terço de %d vezes %d ao cubo, que é %d.", k, r, ans),
 			f)
 	}
 }

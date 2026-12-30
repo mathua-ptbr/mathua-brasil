@@ -66,8 +66,8 @@ func (g *ballGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 				continue
 			}
 			ans := strconv.Itoa(dist)
-			q := fmt.Sprintf("In the Euclidean plane, what is the distance d((%d,%d),(%d,%d))? (enter a number)", x1, y1, x2, y2)
-			reason := fmt.Sprintf("The differences are %d and %d, so the distance is sqrt(%d^2 + %d^2) = %d.", dx, dy, dx, dy, dist)
+			q := fmt.Sprintf("No plano euclidiano, qual é a distância d((%d,%d),(%d,%d))? (digite um número)", x1, y1, x2, y2)
+			reason := fmt.Sprintf("As diferenças são %d e %d, então a distância é sqrt(%d^2 + %d^2) = %d.", dx, dy, dx, dy, dist)
 			return generator.Problem{
 				Question:    q,
 				Answer:      ans,
@@ -101,8 +101,8 @@ func (g *ballGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			continue
 		}
 		ans := strconv.Itoa(val)
-		q := fmt.Sprintf("In R with the usual metric, the open ball of radius %d centred at %d is the interval (a, b). What is %s? (enter a number)", radius, center, boundName)
-		reason := fmt.Sprintf("The ball is (%d - %d, %d + %d) = (%d, %d), so the %s endpoint is %d.", center, radius, center, radius, center-radius, center+radius, side, val)
+		q := fmt.Sprintf("Em R com a métrica usual, a bola aberta de raio %d centrada em %d é o intervalo (a, b). Qual é %s? (digite um número)", radius, center, boundName)
+		reason := fmt.Sprintf("A bola é (%d - %d, %d + %d) = (%d, %d), então o extremo %s é %d.", center, radius, center, radius, center-radius, center+radius, side, val)
 		return generator.Problem{
 			Question:    q,
 			Answer:      ans,
@@ -117,7 +117,7 @@ func (g *ballGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		}
 	}
 	return generator.Problem{
-		Question:    "In R with the usual metric, the open ball of radius 3 centred at 5 is the interval (a, b). What is b? (enter a number)",
+		Question:    "Em R com a métrica usual, a bola aberta de raio 3 centrada em 5 é o intervalo (a, b). Qual é b? (digite um número)",
 		Answer:      "8",
 		Explanation: "5 + 3 = 8.",
 		Facts: map[string]string{
@@ -167,8 +167,8 @@ func (g *interiorGen) Generate(ctx generator.GeneratorContext) generator.Problem
 			if leak {
 				continue
 			}
-			q = fmt.Sprintf("In R with the usual topology, how many boundary points does the set %s have? (enter a number)", strings.Join(intervals, " union "))
-			reason = fmt.Sprintf("The boundary consists of the %d endpoints of the pairwise disjoint closed intervals.", ansVal)
+			q = fmt.Sprintf("Em R com a topologia usual, quantos pontos de fronteira tem o conjunto %s? (digite um número)", strings.Join(intervals, " union "))
+			reason = fmt.Sprintf("A fronteira consiste nos %d extremos dos intervalos fechados dois a dois disjuntos.", ansVal)
 		case 1:
 			// Adjacent intervals missing division points: 2, 3, 4 intervals touching => 3, 4, 5 boundary points
 			m := 2 + rand.Intn(4)
@@ -196,8 +196,8 @@ func (g *interiorGen) Generate(ctx generator.GeneratorContext) generator.Problem
 			if leak {
 				continue
 			}
-			q = fmt.Sprintf("In R with the usual topology, how many boundary points does the set %s have? (enter a number)", strings.Join(intervals, " union "))
-			reason = fmt.Sprintf("The boundary consists of the %d outer and division boundary points.", ansVal)
+			q = fmt.Sprintf("Em R com a topologia usual, quantos pontos de fronteira tem o conjunto %s? (digite um número)", strings.Join(intervals, " union "))
+			reason = fmt.Sprintf("A fronteira consiste nos %d pontos de fronteira externos e de divisão.", ansVal)
 		case 2:
 			// Ray (a, infinity) or (-infinity, a) has 1 boundary point
 			a := base
@@ -207,11 +207,11 @@ func (g *interiorGen) Generate(ctx generator.GeneratorContext) generator.Problem
 			pts = []int{a}
 			ans = "1"
 			if rand.Intn(2) == 0 {
-				q = fmt.Sprintf("In R with the usual topology, how many boundary points does the ray (%d, infinity) have? (enter a number)", a)
+				q = fmt.Sprintf("Em R com a topologia usual, quantos pontos de fronteira tem a semirreta (%d, infinito)? (digite um número)", a)
 			} else {
-				q = fmt.Sprintf("In R with the usual topology, how many boundary points does the ray (-infinity, %d) have? (enter a number)", a)
+				q = fmt.Sprintf("Em R com a topologia usual, quantos pontos de fronteira tem a semirreta (-infinito, %d)? (digite um número)", a)
 			}
-			reason = fmt.Sprintf("The only boundary point is %d.", a)
+			reason = fmt.Sprintf("O único ponto de fronteira é %d.", a)
 		case 3:
 			// Closed ray [a, infinity) has 1 boundary point
 			a := base
@@ -220,8 +220,8 @@ func (g *interiorGen) Generate(ctx generator.GeneratorContext) generator.Problem
 			}
 			pts = []int{a}
 			ans = "1"
-			q = fmt.Sprintf("In R with the usual topology, how many boundary points does the closed ray [%d, infinity) have? (enter a number)", a)
-			reason = fmt.Sprintf("The only boundary point is %d.", a)
+			q = fmt.Sprintf("Em R com a topologia usual, quantos pontos de fronteira tem a semirreta fechada [%d, infinito)? (digite um número)", a)
+			reason = fmt.Sprintf("O único ponto de fronteira é %d.", a)
 		default:
 			// Finite set of isolated points has 0 interior points
 			kind = "interior"
@@ -232,8 +232,8 @@ func (g *interiorGen) Generate(ctx generator.GeneratorContext) generator.Problem
 			for i := 0; i < n; i++ {
 				elems[i] = strconv.Itoa(base + i*2)
 			}
-			q = fmt.Sprintf("In R with the usual topology, how many interior points does the set {%s} have? (enter a number)", strings.Join(elems, ", "))
-			reason = "A finite set of isolated points has empty interior: no ball around any point stays inside the set."
+			q = fmt.Sprintf("Em R com a topologia usual, quantos pontos interiores tem o conjunto {%s}? (digite um número)", strings.Join(elems, ", "))
+			reason = "Um conjunto finito de pontos isolados tem interior vazio: nenhuma bola em torno de qualquer ponto permanece dentro do conjunto."
 		}
 
 		parts := make([]string, len(pts))
@@ -250,9 +250,9 @@ func (g *interiorGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		}
 	}
 	return generator.Problem{
-		Question:    "In R with the usual topology, how many boundary points does the set [1, 2] union [4, 5] have? (enter a number)",
+		Question:    "Em R com a topologia usual, quantos pontos de fronteira tem o conjunto [1, 2] união [4, 5]? (digite um número)",
 		Answer:      "4",
-		Explanation: "The four endpoints are boundary points.",
+		Explanation: "Os quatro extremos são pontos de fronteira.",
 		Facts: map[string]string{
 			"points": "1,2,4,5", "kind": "boundary", "answer": "4",
 		},
@@ -307,8 +307,8 @@ func (g *convergenceGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		}
 		denStr := fmt.Sprintf("%dn + %d", c, d)
 
-		q := fmt.Sprintf("The sequence a_n = (%s)/(%s) converges to what limit? (enter a number)", numStr, denStr)
-		reason := fmt.Sprintf("Divide numerator and denominator by n: the leading term dominates, leaving the limit %d/%d = %s.", a, c, ans)
+		q := fmt.Sprintf("A sequência a_n = (%s)/(%s) converge para qual limite? (digite um número)", numStr, denStr)
+		reason := fmt.Sprintf("Divida numerador e denominador por n: o termo dominante prevalece, restando o limite %d/%d = %s.", a, c, ans)
 		return generator.Problem{
 			Question:    q,
 			Answer:      ans,
@@ -320,9 +320,9 @@ func (g *convergenceGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		}
 	}
 	return generator.Problem{
-		Question:    "The sequence a_n = (6n + 1)/(2n + 3) converges to what limit? (enter a number)",
+		Question:    "A sequência a_n = (6n + 1)/(2n + 3) converge para qual limite? (digite um número)",
 		Answer:      "3",
-		Explanation: "The leading coefficients give 6/2 = 3.",
+		Explanation: "Os coeficientes dominantes dão 6/2 = 3.",
 		Facts: map[string]string{
 			"a": "6", "b": "1", "c": "2", "d": "3", "answer": "3",
 		},
@@ -397,15 +397,15 @@ func (g *eulerGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			e = 2 * n
 			f = n + 1
 			ans = "2"
-			q = fmt.Sprintf("A %d-gonal pyramid has %d vertices, %d edges and %d faces. What is its Euler characteristic V - E + F? (enter a number)", n, v, e, f)
-			reason = fmt.Sprintf("%d - %d + %d = 2, the Euler characteristic of a sphere.", v, e, f)
+			q = fmt.Sprintf("Uma pirâmide %d-gonal tem %d vértices, %d arestas e %d faces. Qual é a sua característica de Euler V - E + F? (digite um número)", n, v, e, f)
+			reason = fmt.Sprintf("%d - %d + %d = 2, a característica de Euler de uma esfera.", v, e, f)
 		} else {
 			v = 2 * n
 			e = 3 * n
 			f = n + 2
 			ans = "2"
-			q = fmt.Sprintf("A %d-gonal prism has %d vertices, %d edges and %d faces. What is its Euler characteristic V - E + F? (enter a number)", n, v, e, f)
-			reason = fmt.Sprintf("%d - %d + %d = 2, as for every polyhedron homeomorphic to a sphere.", v, e, f)
+			q = fmt.Sprintf("Um prisma %d-gonal tem %d vértices, %d arestas e %d faces. Qual é a sua característica de Euler V - E + F? (digite um número)", n, v, e, f)
+			reason = fmt.Sprintf("%d - %d + %d = 2, como para todo poliedro homeomorfo a uma esfera.", v, e, f)
 		}
 	case 1:
 		genus := 1 + rand.Intn(6)
@@ -414,8 +414,8 @@ func (g *eulerGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		f = 2 * (v - chi)
 		e = v + f - chi
 		ans = strconv.Itoa(chi)
-		q = fmt.Sprintf("A triangulated closed surface of genus %d has %d vertices, %d edges and %d faces. What is its Euler characteristic V - E + F? (enter a number)", genus, v, e, f)
-		reason = fmt.Sprintf("%d - %d + %d = %d, the Euler characteristic of a surface of genus %d.", v, e, f, chi, genus)
+		q = fmt.Sprintf("Uma superfície fechada triangulada de gênero %d tem %d vértices, %d arestas e %d faces. Qual é a sua característica de Euler V - E + F? (digite um número)", genus, v, e, f)
+		reason = fmt.Sprintf("%d - %d + %d = %d, a característica de Euler de uma superfície de gênero %d.", v, e, f, chi, genus)
 	default:
 		chiChoice := []int{0, 1}[rand.Intn(2)]
 		v = 6 + rand.Intn(10)
@@ -424,9 +424,9 @@ func (g *eulerGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		ans = strconv.Itoa(chiChoice)
 		surfName := "torus"
 		if chiChoice == 1 {
-			surfName = "real projective plane"
+			surfName = "plano projetivo real"
 		}
-		q = fmt.Sprintf("A 2-dimensional cell complex homeomorphic to the %s has %d vertices, %d edges and %d faces. What is its Euler characteristic V - E + F? (enter a number)", surfName, v, e, f)
+		q = fmt.Sprintf("Um complexo celular bidimensional homeomorfo ao %s tem %d vértices, %d arestas e %d faces. Qual é a sua característica de Euler V - E + F? (digite um número)", surfName, v, e, f)
 		reason = fmt.Sprintf("%d - %d + %d = %d.", v, e, f, chiChoice)
 	}
 	return generator.Problem{
@@ -454,9 +454,9 @@ func (g *genusGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	genus := rand.Intn(12)
 	chi := 2 - 2*genus
 	if kind == "genus" {
-		q := fmt.Sprintf("A closed orientable surface has Euler characteristic %d. What is its genus? (enter a number)", chi)
+		q := fmt.Sprintf("Uma superfície fechada orientável tem característica de Euler %d. Qual é o seu gênero? (digite um número)", chi)
 		ans := strconv.Itoa(genus)
-		reason := fmt.Sprintf("For a closed orientable surface chi = 2 - 2g, so g = (2 - (%d))/2 = %d.", chi, genus)
+		reason := fmt.Sprintf("Para uma superfície fechada orientável chi = 2 - 2g, então g = (2 - (%d))/2 = %d.", chi, genus)
 		return generator.Problem{
 			Question:    q,
 			Answer:      ans,
@@ -468,7 +468,7 @@ func (g *genusGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			},
 		}
 	}
-	q := fmt.Sprintf("A closed orientable surface has genus %d. What is its Euler characteristic 2 - 2g? (enter a number)", genus)
+	q := fmt.Sprintf("Uma superfície fechada orientável tem gênero %d. Qual é a sua característica de Euler 2 - 2g? (digite um número)", genus)
 	ans := strconv.Itoa(chi)
 	reason := fmt.Sprintf("2 - 2(%d) = %d.", genus, chi)
 	return generator.Problem{
@@ -494,9 +494,9 @@ func (g *bettiGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	switch mode {
 	case 0:
 		return generator.Problem{
-			Question:    "The first Betti number of a circle is what? (enter a number)",
+			Question:    "Qual é o primeiro número de Betti de um círculo? (digite um número)",
 			Answer:      "1",
-			Explanation: "A circle has one independent loop, so H_1 has rank 1.",
+			Explanation: "Um círculo tem um laço independente, então H_1 tem posto 1.",
 			Facts: map[string]string{
 				"kind":   "circle",
 				"param":  "1",
@@ -508,9 +508,9 @@ func (g *bettiGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		b1 := 2 * genus
 		ans := strconv.Itoa(b1)
 		return generator.Problem{
-			Question:    fmt.Sprintf("A closed orientable surface of genus %d has what first Betti number b1? (enter a number)", genus),
+			Question:    fmt.Sprintf("Uma superfície fechada orientável de gênero %d tem qual primeiro número de Betti b1? (digite um número)", genus),
 			Answer:      ans,
-			Explanation: fmt.Sprintf("A closed orientable surface of genus g has 2g independent 1-cycles, so b1 = 2(%d) = %d.", genus, b1),
+			Explanation: fmt.Sprintf("Uma superfície fechada orientável de gênero g tem 2g 1-ciclos independentes, então b1 = 2(%d) = %d.", genus, b1),
 			Facts: map[string]string{
 				"kind":   "surface",
 				"param":  strconv.Itoa(genus),
@@ -526,9 +526,9 @@ func (g *bettiGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		k := 2 + rand.Intn(10)
 		ans := strconv.Itoa(k)
 		return generator.Problem{
-			Question:    fmt.Sprintf("A wedge sum of %s circles has what first Betti number b1? (enter a number)", numWords[k]),
+			Question:    fmt.Sprintf("Uma soma wedge de %s círculos tem qual primeiro número de Betti b1? (digite um número)", numWords[k]),
 			Answer:      ans,
-			Explanation: fmt.Sprintf("Each circle in a wedge sum contributes one independent generator to the first homology group, giving b1 = %d.", k),
+			Explanation: fmt.Sprintf("Cada círculo em uma soma wedge contribui com um gerador independente para o primeiro grupo de homologia, resultando em b1 = %d.", k),
 			Facts: map[string]string{
 				"kind":   "wedge",
 				"param":  strconv.Itoa(k),
@@ -544,9 +544,9 @@ func (g *bettiGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		k := 2 + rand.Intn(10)
 		ans := strconv.Itoa(k)
 		return generator.Problem{
-			Question:    fmt.Sprintf("A topological space has %s connected components. What is its zeroth Betti number b0? (enter a number)", numWords[k]),
+			Question:    fmt.Sprintf("Um espaço topológico tem %s componentes conexas. Qual é o seu número de Betti de ordem zero b0? (digite um número)", numWords[k]),
 			Answer:      ans,
-			Explanation: fmt.Sprintf("The zeroth Betti number b0 counts path components, so %d components give b0 = %d.", k, k),
+			Explanation: fmt.Sprintf("O número de Betti de ordem zero b0 conta as componentes conexas por caminhos, então %d componentes resultam em b0 = %d.", k, k),
 			Facts: map[string]string{
 				"kind":   "components",
 				"param":  strconv.Itoa(k),
@@ -555,9 +555,9 @@ func (g *bettiGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		}
 	case 4:
 		return generator.Problem{
-			Question:    "A tree is a connected graph with no cycles. What is its first Betti number b1? (enter a number)",
+			Question:    "Uma árvore é um grafo conexo sem ciclos. Qual é o seu primeiro número de Betti b1? (digite um número)",
 			Answer:      "0",
-			Explanation: "A tree has no independent loop, so H_1 has rank 0.",
+			Explanation: "Uma árvore não tem laço independente, então H_1 tem posto 0.",
 			Facts: map[string]string{
 				"kind":   "tree",
 				"param":  "0",
@@ -566,9 +566,9 @@ func (g *bettiGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		}
 	default:
 		return generator.Problem{
-			Question:    "For a sphere, b0 = 1, b1 = 0 and b2 = 1. What is b0 - b1 + b2? (enter a number)",
+			Question:    "Para uma esfera, b0 = 1, b1 = 0 e b2 = 1. Quanto é b0 - b1 + b2? (digite um número)",
 			Answer:      "2",
-			Explanation: "1 - 0 + 1 = 2, which is also the Euler characteristic of the sphere.",
+			Explanation: "1 - 0 + 1 = 2, que também é a característica de Euler da esfera.",
 			Facts: map[string]string{
 				"kind":   "sphere_euler",
 				"param":  "2",

@@ -40,9 +40,9 @@ func (g *ellipticCurveGen) Generate(ctx generator.GeneratorContext) generator.Pr
 
 func otherAnswer(a string) string {
 	if a == "yes" {
-		return "no"
+		return "não"
 	}
-	return "yes"
+	return "sim"
 }
 
 func primePowerCount(x int) int {

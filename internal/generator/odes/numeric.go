@@ -49,8 +49,8 @@ func (g *ivpEvaluateGen) Generate(ctx generator.GeneratorContext) generator.Prob
 
 	v := aHalf*t*t + b*t + c
 	ans := strconv.Itoa(v)
-	q := fmt.Sprintf("Solve \\(y' = %dx %+d\\) with \\(y(0) = %d\\) and find \\(y(%d)\\).", a, b, c, t)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. The solution to a first-order linear differential equation y' = f(x) is obtained by indefinite integration y(x) = ∫ f(x) dx + C, with integration constant C determined by the initial condition y(0).\n\nSubgoal 2: Substitute parameters. Integrate the right side to obtain y(x) = (%d/2)x^2 %+dx + C = %dx^2 %+dx + C. Applying the initial condition y(0) = %d gives C = %d, so the particular solution is y(x) = %dx^2 %+dx %+d.\n\nSubgoal 3: Evaluate and simplify. Substitute x = %d into the particular solution: y(%d) = %d(%d)^2 %+d(%d) %+d = %d.",
+	q := fmt.Sprintf("Resolva \\(y' = %dx %+d\\) com \\(y(0) = %d\\) e encontre \\(y(%d)\\).", a, b, c, t)
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula governante. A solução de uma equação diferencial linear de primeira ordem y' = f(x) é obtida por integração indefinida y(x) = ∫ f(x) dx + C, com a constante de integração C determinada pela condição inicial y(0).\n\nSubobjetivo 2: Substituir os parâmetros. Integre o lado direito para obter y(x) = (%d/2)x^2 %+dx + C = %dx^2 %+dx + C. Aplicando a condição inicial y(0) = %d, obtém-se C = %d, então a solução particular é y(x) = %dx^2 %+dx %+d.\n\nSubobjetivo 3: Avaliar e simplificar. Substitua x = %d na solução particular: y(%d) = %d(%d)^2 %+d(%d) %+d = %d.",
 		a, b, aHalf, b, c, c, aHalf, b, c, t, t, aHalf, t, b, t, c, v)
 
 	return generator.Problem{
@@ -84,8 +84,8 @@ func (g *characteristicSumGen) Generate(ctx generator.GeneratorContext) generato
 	sum := -b / a
 	ans := strconv.Itoa(sum)
 
-	q := fmt.Sprintf("For the equation \\(%dy'' %+dy' %+dy = 0\\), what is the sum of the roots of the characteristic equation?", a, b, c)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. For a second-order linear homogeneous differential equation with constant coefficients ar^2 + br + c = 0, Vieta's formulas state that the sum of the characteristic roots satisfies r₁ + r₂ = -b/a.\n\nSubgoal 2: Substitute parameters. The characteristic polynomial for the differential equation is %dr^2 %+dr %+d = 0 with leading coefficient a = %d and linear coefficient b = %d.\n\nSubgoal 3: Evaluate and simplify. Compute the root sum: r₁ + r₂ = -(%d)/%d = %d.",
+	q := fmt.Sprintf("Para a equação \\(%dy'' %+dy' %+dy = 0\\), qual é a soma das raízes da equação característica?", a, b, c)
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula governante. Para uma equação diferencial linear homogênea de segunda ordem com coeficientes constantes ar^2 + br + c = 0, as fórmulas de Vieta afirmam que a soma das raízes características satisfaz r₁ + r₂ = -b/a.\n\nSubobjetivo 2: Substituir os parâmetros. O polinômio característico para a equação diferencial é %dr^2 %+dr %+d = 0 com coeficiente líder a = %d e coeficiente linear b = %d.\n\nSubobjetivo 3: Avaliar e simplificar. Calcule a soma das raízes: r₁ + r₂ = -(%d)/%d = %d.",
 		a, b, c, a, b, b, a, sum)
 
 	return generator.Problem{
@@ -118,8 +118,8 @@ func (g *equilibriumGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	a := b * q
 	ans := strconv.Itoa(q)
 
-	question := fmt.Sprintf("The population model \\(y' = %dy - %dy^{2}\\) has two equilibria. What is the non-zero one?", a, b)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. An equilibrium point y* of an autonomous differential equation y' = f(y) satisfies f(y*) = 0.\n\nSubgoal 2: Substitute parameters. Factor the right side: %dy - %dy^2 = y(%d - %dy). The product vanishes at y = 0 and where %d - %dy = 0.\n\nSubgoal 3: Evaluate and simplify. Solve %d - %dy = 0 to get y = %d/%d = %d, the non-zero equilibrium.",
+	question := fmt.Sprintf("O modelo populacional \\(y' = %dy - %dy^{2}\\) tem dois equilíbrios. Qual é o não nulo?", a, b)
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula governante. Um ponto de equilíbrio y* de uma equação diferencial autônoma y' = f(y) satisfaz f(y*) = 0.\n\nSubobjetivo 2: Substituir os parâmetros. Fatore o lado direito: %dy - %dy^2 = y(%d - %dy). O produto se anula em y = 0 e onde %d - %dy = 0.\n\nSubobjetivo 3: Avaliar e simplificar. Resolva %d - %dy = 0 para obter y = %d/%d = %d, o equilíbrio não nulo.",
 		a, b, a, b, a, b, a, b, a, b, q)
 
 	return generator.Problem{
@@ -151,8 +151,8 @@ func (g *wronskianGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	v := delta * powInt(x, expVal)
 	ans := strconv.Itoa(v)
 
-	q := fmt.Sprintf("Find the Wronskian \\(W(x^{%d}, x^{%d})\\) evaluated at \\(x = %d\\).", m, n, x)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. The Wronskian of two differentiable functions f(x) and g(x) is defined by the determinant W(f, g)(x) = f(x)g'(x) - f'(x)g(x).\n\nSubgoal 2: Substitute parameters. Differentiating f(x) = x^{%d} gives f'(x) = %d x^{%d}. Differentiating g(x) = x^{%d} gives g'(x) = %d x^{%d}. The Wronskian is W(x) = x^{%d}(%d x^{%d}) - (%d x^{%d})x^{%d} = (%d - %d)x^{%d} = %d x^{%d}.\n\nSubgoal 3: Evaluate and simplify. Evaluate the expression at x = %d: W(%d) = %d(%d)^{%d} = %d.",
+	q := fmt.Sprintf("Encontre o wronskiano \\(W(x^{%d}, x^{%d})\\) avaliado em \\(x = %d\\).", m, n, x)
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula governante. O wronskiano de duas funções diferenciáveis f(x) e g(x) é definido pelo determinante W(f, g)(x) = f(x)g'(x) - f'(x)g(x).\n\nSubobjetivo 2: Substituir os parâmetros. Diferenciando f(x) = x^{%d}, obtém-se f'(x) = %d x^{%d}. Diferenciando g(x) = x^{%d}, obtém-se g'(x) = %d x^{%d}. O wronskiano é W(x) = x^{%d}(%d x^{%d}) - (%d x^{%d})x^{%d} = (%d - %d)x^{%d} = %d x^{%d}.\n\nSubobjetivo 3: Avaliar e simplificar. Avalie a expressão em x = %d: W(%d) = %d(%d)^{%d} = %d.",
 		m, m, m-1, n, n, n-1, m, n, n-1, m, m-1, n, n, m, expVal, delta, expVal, x, x, delta, x, expVal, v)
 
 	return generator.Problem{
@@ -181,8 +181,8 @@ func (g *eulerStepsGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	b := a + h*steps
 	ans := strconv.Itoa(steps)
 
-	q := fmt.Sprintf("Euler's method runs from \\(x = %d\\) to \\(x = %d\\) with step size \\(h = %d\\). How many steps does it take?", a, b, h)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. The number of uniform discretization steps N across an interval [a, b] with step size h is given by N = (b - a)/h.\n\nSubgoal 2: Substitute parameters. Set lower bound a = %d, upper bound b = %d and step size h = %d into the step count formula.\n\nSubgoal 3: Evaluate and simplify. Compute N = (%d - %d)/%d = %d/%d = %d steps.",
+	q := fmt.Sprintf("O método de Euler vai de \\(x = %d\\) a \\(x = %d\\) com passo \\(h = %d\\). Quantos passos ele dá?", a, b, h)
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula governante. O número de passos de discretização uniforme N em um intervalo [a, b] com passo h é dado por N = (b - a)/h.\n\nSubobjetivo 2: Substituir os parâmetros. Defina o limite inferior a = %d, o limite superior b = %d e o passo h = %d na fórmula da contagem de passos.\n\nSubobjetivo 3: Avaliar e simplificar. Calcule N = (%d - %d)/%d = %d/%d = %d passos.",
 		a, b, h, b, a, h, b-a, h, steps)
 
 	return generator.Problem{
@@ -221,8 +221,8 @@ func (g *laplaceValueGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		n := 1 + rand.Intn(12)
 		f := laplaceFactorial(n)
 		ans := strconv.Itoa(f)
-		q := fmt.Sprintf("Evaluate the Laplace transform \\(L\\{t^{%d}\\}(s)\\) at \\(s = 1\\).", n)
-		exp := fmt.Sprintf("Subgoal 1: State governing formula. The Laplace transform of the power function t^n for a non-negative integer n is L{t^n}(s) = n! / s^{n+1} for s > 0.\n\nSubgoal 2: Substitute parameters. Substitute power n = %d and evaluation point s = 1 into the transform: L{t^%d}(1) = %d! / 1^{%d}.\n\nSubgoal 3: Evaluate and simplify. Compute the factorial %d! = %d and divide by 1: %d / 1 = %d.",
+		q := fmt.Sprintf("Avalie a transformada de Laplace \\(L\\{t^{%d}\\}(s)\\) em \\(s = 1\\).", n)
+		exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula geral. A transformada de Laplace da função potência t^n para um inteiro não negativo n é L{t^n}(s) = n! / s^{n+1} para s > 0.\n\nSubobjetivo 2: Substituir os parâmetros. Substitua a potência n = %d e o ponto de avaliação s = 1 na transformada: L{t^%d}(1) = %d! / 1^{%d}.\n\nSubobjetivo 3: Calcular e simplificar. Calcule o fatorial %d! = %d e divida por 1: %d / 1 = %d.",
 			n, n, n, n+1, n, f, f, f)
 		return generator.Problem{
 			Question:    q,
@@ -234,8 +234,8 @@ func (g *laplaceValueGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	case 2:
 		n := rand.Intn(13)
 		ans := strconv.Itoa(n + 1)
-		q := fmt.Sprintf("For the transform \\(L\\{t^{%d}\\}(s)\\) written as n! over s to the power n + 1, enter the exponent of s in the denominator.", n)
-		exp := fmt.Sprintf("Subgoal 1: State governing formula. The Laplace transform of t^n is L{t^n}(s) = n! / s^{n+1}, so the denominator carries s raised to the power n + 1.\n\nSubgoal 2: Substitute parameters. The power in the question is n = %d, so the exponent is n + 1 = %d.\n\nSubgoal 3: Evaluate and simplify. The denominator is s to the power %d.",
+		q := fmt.Sprintf("Para a transformada \\(L\\{t^{%d}\\}(s)\\) escrita como n! sobre s elevado a n + 1, insira o expoente de s no denominador.", n)
+		exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula geral. A transformada de Laplace de t^n é L{t^n}(s) = n! / s^{n+1}, então o denominador contém s elevado à potência n + 1.\n\nSubobjetivo 2: Substituir os parâmetros. A potência na questão é n = %d, então o expoente é n + 1 = %d.\n\nSubobjetivo 3: Calcular e simplificar. O denominador é s elevado à potência %d.",
 			n, n+1, n+1)
 		return generator.Problem{
 			Question:    q,
@@ -247,9 +247,9 @@ func (g *laplaceValueGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	default:
 		n := 1 + rand.Intn(12)
 		ans := strconv.Itoa(n + 1)
-		q := fmt.Sprintf("At \\(s = 1\\) the transform of \\(t^{%d}\\) equals %d!. Enter the transform of the next power at \\(s = 1\\) divided by the transform of \\(t^{%d}\\) at \\(s = 1\\).",
+		q := fmt.Sprintf("Em \\(s = 1\\) a transformada de \\(t^{%d}\\) é igual a %d!. Insira a transformada da próxima potência em \\(s = 1\\) dividida pela transformada de \\(t^{%d}\\) em \\(s = 1\\).",
 			n, n, n)
-		exp := fmt.Sprintf("Subgoal 1: State governing formula. Since L{t^n}(1) = n!, the ratio of consecutive transforms is L{t^(n+1)}(1) / L{t^n}(1) = (n+1)! / n!.\n\nSubgoal 2: Substitute parameters. With n = %d the numerator is %d! and the denominator is %d!.\n\nSubgoal 3: Evaluate and simplify. The factorial ratio (n+1)! / n! equals n + 1, which is %d.",
+		exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula geral. Como L{t^n}(1) = n!, a razão das transformadas consecutivas é L{t^(n+1)}(1) / L{t^n}(1) = (n+1)! / n!.\n\nSubobjetivo 2: Substituir os parâmetros. Com n = %d o numerador é %d! e o denominador é %d!.\n\nSubobjetivo 3: Calcular e simplificar. A razão dos fatoriais (n+1)! / n! é igual a n + 1, que é %d.",
 			n, n+1, n, n+1)
 		return generator.Problem{
 			Question:    q,
@@ -274,8 +274,8 @@ func (g *pdeDiscriminantGen) Generate(ctx generator.GeneratorContext) generator.
 	d := b*b - 4*a*c
 	ans := strconv.Itoa(d)
 
-	q := fmt.Sprintf("For the equation \\(%du_{xx} %+du_{xy} %+du_{yy} = 0\\), find the discriminant \\(B^2 - 4AC\\).", a, b, c)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. For a second-order linear PDE in two variables A u_{xx} + B u_{xy} + C u_{yy} = 0, the discriminant is defined as Δ = B^2 - 4AC.\n\nSubgoal 2: Substitute parameters. Identify coefficients A = %d, B = %d and C = %d from the equation.\n\nSubgoal 3: Evaluate and simplify. Compute Δ = (%d)^2 - 4(%d)(%d) = %d - %d = %d.",
+	q := fmt.Sprintf("Para a equação \\(%du_{xx} %+du_{xy} %+du_{yy} = 0\\), encontre o discriminante \\(B^2 - 4AC\\).", a, b, c)
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula geral. Para uma EDP linear de segunda ordem em duas variáveis A u_{xx} + B u_{xy} + C u_{yy} = 0, o discriminante é definido como Δ = B^2 - 4AC.\n\nSubobjetivo 2: Substituir os parâmetros. Identifique os coeficientes A = %d, B = %d e C = %d na equação.\n\nSubobjetivo 3: Calcular e simplificar. Calcule Δ = (%d)^2 - 4(%d)(%d) = %d - %d = %d.",
 		a, b, c, b, a, c, b*b, 4*a*c, d)
 
 	return generator.Problem{

@@ -52,212 +52,212 @@ func countCalcVerdicts(lead string, pool []calcVerdict) generator.Problem {
 		for i, c := range chosen {
 			parts[i] = fmt.Sprintf("(%s) %s", string(rune('a'+i)), c.label)
 		}
-		question = fmt.Sprintf("%s\n%s\n(enter a number)", lead, strings.Join(parts, "\n"))
+		question = fmt.Sprintf("%s\n%s\n(digite um número)", lead, strings.Join(parts, "\n"))
 		if !strings.Contains(question, fmt.Sprintf("%d", count)) {
 			break
 		}
 	}
 	notes := make([]string, len(chosen))
 	for i, c := range chosen {
-		verdict := "false"
+		verdict := "falso"
 		if c.yes {
-			verdict = "true"
+			verdict = "verdadeiro"
 		}
 		notes[i] = fmt.Sprintf("%s: %s, %s", c.label, verdict, c.note)
 	}
 	return generator.Problem{
 		Question:    question,
 		Answer:      fmt.Sprintf("%d", count),
-		Explanation: fmt.Sprintf("Exactly %d of the %d statements are true. %s", count, calcDraw, strings.Join(notes, "\n")),
+		Explanation: fmt.Sprintf("Exatamente %d das %d afirmações são verdadeiras. %s", count, calcDraw, strings.Join(notes, "\n")),
 		Facts:       map[string]string{"count": fmt.Sprintf("%d", count)},
 	}
 }
 
 func continuityStatementsProblem() generator.Problem {
-	return countCalcVerdicts("How many of these statements about continuity are true?", []calcVerdict{
-		{"Every polynomial is continuous on R", true, "polynomials are built from sums and products of continuous functions"},
-		{"sin x is continuous on R", true, "the sine function is continuous everywhere"},
-		{"|x| is continuous at 0", true, "the two one-sided limits both equal zero"},
-		{"1/(x^2+1) is continuous on R", true, "the denominator never vanishes"},
-		{"Sums and products of continuous functions are continuous", true, "continuity is preserved by the usual operations"},
-		{"Differentiability implies continuity", true, "a differentiable function has a limit equal to its value"},
-		{"A function continuous at a point has its limit equal to its value there", true, "this is the definition of continuity at a point"},
-		{"sqrt(x) is continuous on [0,infinity)", true, "the square root is continuous on its domain"},
-		{"Every function that has a limit at a point is continuous there", false, "the limit may differ from the value or the value may be missing"},
-		{"1/x is continuous at 0", false, "the function is not defined at zero"},
-		{"The floor function is continuous at every integer", false, "it jumps at each integer"},
-		{"Continuity implies differentiability", false, "|x| is continuous but not differentiable at zero"},
-		{"A continuous function must be bounded", false, "x is continuous and unbounded on R"},
-		{"A removable discontinuity makes a function discontinuous forever", false, "defining the missing value repairs it"},
-		{"|x|/x is continuous at 0", false, "it has different one-sided limits"},
-		{"tan x is continuous at pi/2", false, "tan is undefined there"},
+	return countCalcVerdicts("Quantas dessas afirmações sobre continuidade são verdadeiras?", []calcVerdict{
+		{"Todo polinômio é contínuo em R", true, "polinômios são construídos a partir de somas e produtos de funções contínuas"},
+		{"sen x é contínuo em R", true, "a função seno é contínua em toda parte"},
+		{"|x| é contínua em 0", true, "os dois limites laterais são iguais a zero"},
+		{"1/(x^2+1) é contínua em R", true, "o denominador nunca se anula"},
+		{"Somas e produtos de funções contínuas são contínuos", true, "a continuidade é preservada pelas operações usuais"},
+		{"Diferenciabilidade implica continuidade", true, "uma função diferenciável tem limite igual ao seu valor"},
+		{"Uma função contínua em um ponto tem seu limite igual ao seu valor nesse ponto", true, "esta é a definição de continuidade em um ponto"},
+		{"sqrt(x) é contínua em [0,infinito)", true, "a raiz quadrada é contínua em seu domínio"},
+		{"Toda função que tem limite em um ponto é contínua nesse ponto", false, "o limite pode diferir do valor ou o valor pode não existir"},
+		{"1/x é contínua em 0", false, "a função não está definida em zero"},
+		{"A função piso é contínua em todo número inteiro", false, "ela salta em cada número inteiro"},
+		{"Continuidade implica diferenciabilidade", false, "|x| é contínua, mas não diferenciável em zero"},
+		{"Uma função contínua deve ser limitada", false, "x é contínua e ilimitada em R"},
+		{"Uma descontinuidade removível torna uma função descontínua para sempre", false, "definir o valor que falta a conserta"},
+		{"|x|/x é contínua em 0", false, "ela tem limites laterais diferentes"},
+		{"tan x é contínua em pi/2", false, "tan não está definida ali"},
 	})
 }
 
 func littleOStatementsProblem() generator.Problem {
-	return countCalcVerdicts("How many of these statements about little-o are true?", []calcVerdict{
-		{"x^2 = o(x) as x tends to 0", true, "x^2/x tends to zero"},
-		{"x = o(x^2) as x tends to infinity", true, "x/x^2 tends to zero"},
-		{"x^3 = o(x^2) as x tends to 0", true, "x^3/x^2 tends to zero"},
-		{"1/x = o(1) as x tends to infinity", true, "1/x tends to zero"},
-		{"x^2 = o(x^3) as x tends to infinity", true, "x^2/x^3 tends to zero"},
-		{"f = o(g) implies f = O(g)", true, "little-o is stronger than big-O"},
-		{"f = o(g) means f/g tends to zero", true, "this is the definition"},
-		{"x log x = o(x^2) as x tends to infinity", true, "log x grows slower than x"},
-		{"x = o(x)", false, "the ratio is always one"},
-		{"x^2 = o(x) as x tends to infinity", false, "the ratio x grows without bound"},
-		{"Little-o and big-O mean the same thing", false, "little-o excludes a nonzero limiting ratio"},
-		{"f = o(g) implies g = o(f)", false, "the relation is not symmetric"},
-		{"A nonzero constant is o(1)", false, "its ratio to one does not tend to zero"},
-		{"log x = o(1) as x tends to infinity", false, "log x grows without bound"},
-		{"e^x = o(x) as x tends to infinity", false, "the exponential dominates every polynomial"},
-		{"sin x = o(x) as x tends to 0", false, "sin x / x tends to one, not zero"},
+	return countCalcVerdicts("Quantas dessas afirmações sobre o little-o são verdadeiras?", []calcVerdict{
+		{"x^2 = o(x) quando x tende a 0", true, "x^2/x tende a zero"},
+		{"x = o(x^2) quando x tende ao infinito", true, "x/x^2 tende a zero"},
+		{"x^3 = o(x^2) quando x tende a 0", true, "x^3/x^2 tende a zero"},
+		{"1/x = o(1) quando x tende ao infinito", true, "1/x tende a zero"},
+		{"x^2 = o(x^3) quando x tende ao infinito", true, "x^2/x^3 tende a zero"},
+		{"f = o(g) implica f = O(g)", true, "o little-o é mais forte que o big-O"},
+		{"f = o(g) significa que f/g tende a zero", true, "esta é a definição"},
+		{"x log x = o(x^2) quando x tende ao infinito", true, "log x cresce mais devagar que x"},
+		{"x = o(x)", false, "a razão é sempre um"},
+		{"x^2 = o(x) quando x tende ao infinito", false, "a razão x cresce sem limite"},
+		{"Little-o e big-O significam a mesma coisa", false, "o little-o exclui uma razão limite não nula"},
+		{"f = o(g) implica g = o(f)", false, "a relação não é simétrica"},
+		{"Uma constante não nula é o(1)", false, "sua razão em relação a um não tende a zero"},
+		{"log x = o(1) quando x tende ao infinito", false, "log x cresce sem limite"},
+		{"e^x = o(x) quando x tende ao infinito", false, "a exponencial domina todo polinômio"},
+		{"sen x = o(x) quando x tende a 0", false, "sen x / x tende a um, não a zero"},
 	})
 }
 
 func discontinuityCountProblem() generator.Problem {
-	return countCalcVerdicts("How many of these statements about discontinuities are true?", []calcVerdict{
-		{"1/x has an infinite discontinuity at 0", true, "the function grows without bound near zero"},
-		{"The floor function has a jump discontinuity at every integer", true, "the one-sided limits differ by one"},
-		{"A removable discontinuity occurs when the limit exists but differs from the value", true, "the hole can be filled"},
-		{"|x|/x has a jump discontinuity at 0", true, "the one-sided limits are -1 and 1"},
-		{"sin(1/x) has an oscillatory discontinuity at 0", true, "it oscillates between -1 and 1"},
-		{"x^2 is continuous everywhere", true, "it is a polynomial"},
-		{"A discontinuity can be removed by redefining one value", true, "this is a removable discontinuity"},
-		{"1/(x-2) has an infinite discontinuity at 2", true, "the denominator vanishes there"},
-		{"Every discontinuity is removable", false, "jumps and infinite discontinuities are not"},
-		{"A jump discontinuity has equal one-sided limits", false, "that would make it removable"},
-		{"1/x is continuous at 0", false, "it is undefined at zero"},
-		{"A removable discontinuity cannot be repaired", false, "the missing value can be supplied"},
-		{"The floor function is continuous at every integer", false, "it jumps there"},
-		{"sin(1/x) has a limit at 0", false, "it oscillates without settling"},
-		{"A discontinuity always means the function is unbounded", false, "a jump discontinuity can be bounded"},
-		{"A polynomial can have a jump discontinuity", false, "polynomials are continuous everywhere"},
+	return countCalcVerdicts("Quantas dessas afirmações sobre descontinuidades são verdadeiras?", []calcVerdict{
+		{"1/x tem uma descontinuidade infinita em 0", true, "a função cresce sem limite perto de zero"},
+		{"A função piso tem uma descontinuidade de salto em todo inteiro", true, "os limites laterais diferem em uma unidade"},
+		{"Uma descontinuidade removível ocorre quando o limite existe mas difere do valor", true, "o buraco pode ser preenchido"},
+		{"|x|/x tem uma descontinuidade de salto em 0", true, "os limites laterais são -1 e 1"},
+		{"sen(1/x) tem uma descontinuidade oscilatória em 0", true, "ela oscila entre -1 e 1"},
+		{"x^2 é contínua em toda parte", true, "é um polinômio"},
+		{"Uma descontinuidade pode ser removida redefinindo um valor", true, "esta é uma descontinuidade removível"},
+		{"1/(x-2) tem uma descontinuidade infinita em 2", true, "o denominador se anula ali"},
+		{"Toda descontinuidade é removível", false, "saltos e descontinuidades infinitas não são"},
+		{"Uma descontinuidade de salto tem limites laterais iguais", false, "isso a tornaria removível"},
+		{"1/x é contínua em 0", false, "ela é indefinida em zero"},
+		{"Uma descontinuidade removível não pode ser reparada", false, "o valor que falta pode ser fornecido"},
+		{"A função piso é contínua em todo número inteiro", false, "ela salta ali"},
+		{"sin(1/x) tem limite em 0", false, "ela oscila sem se estabilizar"},
+		{"Uma descontinuidade sempre significa que a função é ilimitada", false, "uma descontinuidade de salto pode ser limitada"},
+		{"Um polinômio pode ter uma descontinuidade de salto", false, "polinômios são contínuos em toda parte"},
 	})
 }
 
 func seqConvergenceStatementsProblem() generator.Problem {
-	return countCalcVerdicts("How many of these statements about sequence convergence are true?", []calcVerdict{
-		{"1/n converges to 0", true, "the terms become arbitrarily small"},
-		{"Every constant sequence converges", true, "it converges to the constant"},
-		{"Every convergent sequence is bounded", true, "convergence forces the tail to stay near the limit"},
-		{"(-1)^n diverges", true, "it alternates between -1 and 1"},
-		{"(1+1/n)^n converges to e", true, "this is a standard limit"},
-		{"A bounded monotone sequence converges", true, "the monotone convergence theorem"},
-		{"A subsequence of a convergent sequence converges to the same limit", true, "subsequences inherit the limit"},
-		{"n/(n+1) converges to 1", true, "divide numerator and denominator by n"},
-		{"Every bounded sequence converges", false, "(-1)^n is bounded and divergent"},
-		{"(-1)^n converges", false, "it has two subsequential limits"},
-		{"1/n converges to 1", false, "it converges to zero"},
-		{"Every convergent sequence is unbounded", false, "convergent sequences are bounded"},
-		{"n/(n+1) converges to 0", false, "it converges to one"},
-		{"Every divergent sequence is unbounded", false, "(-1)^n diverges and is bounded"},
-		{"A sequence can converge to two different limits", false, "limits are unique"},
-		{"sin n converges to 0", false, "sin n does not converge"},
+	return countCalcVerdicts("Quantas dessas afirmações sobre convergência de sequências são verdadeiras?", []calcVerdict{
+		{"1/n converge para 0", true, "os termos tornam-se arbitrariamente pequenos"},
+		{"Toda sequência constante converge", true, "ela converge para a constante"},
+		{"Toda sequência convergente é limitada", true, "a convergência força a cauda a permanecer próxima do limite"},
+		{"(-1)^n diverge", true, "ela alterna entre -1 e 1"},
+		{"(1+1/n)^n converge para e", true, "este é um limite padrão"},
+		{"Uma sequência monótona limitada converge", true, "o teorema da convergência monótona"},
+		{"Uma subsequência de uma sequência convergente converge para o mesmo limite", true, "subsequências herdam o limite"},
+		{"n/(n+1) converge para 1", true, "divida numerador e denominador por n"},
+		{"Toda sequência limitada converge", false, "(-1)^n é limitada e divergente"},
+		{"(-1)^n converge", false, "ela tem dois limites subsequenciais"},
+		{"1/n converge para 1", false, "ela converge para zero"},
+		{"Toda sequência convergente é ilimitada", false, "sequências convergentes são limitadas"},
+		{"n/(n+1) converge para 0", false, "ela converge para um"},
+		{"Toda sequência divergente é ilimitada", false, "(-1)^n diverge e é limitada"},
+		{"Uma sequência pode convergir para dois limites diferentes", false, "os limites são únicos"},
+		{"sen n converge para 0", false, "sen n não converge"},
 	})
 }
 
 func limsupStatementsProblem() generator.Problem {
-	return countCalcVerdicts("How many of these statements about limsup are true?", []calcVerdict{
-		{"limsup is at least liminf", true, "the largest subsequential limit dominates the smallest"},
-		{"The limsup of (-1)^n is 1", true, "one subsequence tends to one"},
-		{"The limsup of 1/n is 0", true, "the sequence tends to zero"},
-		{"The limsup of n is infinity", true, "the sequence is unbounded above"},
-		{"A bounded sequence has a finite limsup", true, "boundedness bounds every subsequential limit"},
-		{"A limsup is a subsequential limit", true, "some subsequence attains it"},
-		{"The limsup of sin n is 1", true, "the values become arbitrarily close to one"},
-		{"The limsup of -1/n is 0", true, "the sequence increases to zero"},
-		{"The limsup always equals the limit", false, "they differ when the sequence oscillates"},
-		{"The limsup of (-1)^n is -1", false, "the upper subsequential limit is one"},
-		{"limsup is at most liminf", false, "the inequality goes the other way"},
-		{"Every sequence has a finite limsup", false, "unbounded sequences have infinite limsup"},
-		{"The limsup of 1/n is 1", false, "it is zero"},
-		{"Limsup ignores subsequences", false, "it is defined through subsequential limits"},
-		{"The limsup of n is 0", false, "it is infinity"},
-		{"The limsup of sin n is -1", false, "the upper limit is one"},
+	return countCalcVerdicts("Quantas dessas afirmações sobre o limsup são verdadeiras?", []calcVerdict{
+		{"o limsup é pelo menos o liminf", true, "o maior limite de subsequência domina o menor"},
+		{"O limsup de (-1)^n é 1", true, "uma subsequência tende a um"},
+		{"O limsup de 1/n é 0", true, "a sequência tende a zero"},
+		{"O limsup de n é infinito", true, "a sequência é ilimitada superiormente"},
+		{"Uma sequência limitada tem limsup finito", true, "a limitação limita todo limite de subsequência"},
+		{"Um limsup é um limite de subsequência", true, "alguma subsequência o atinge"},
+		{"O limsup de sen n é 1", true, "os valores se tornam arbitrariamente próximos de um"},
+		{"O limsup de -1/n é 0", true, "a sequência cresce para zero"},
+		{"O limsup sempre é igual ao limite", false, "eles diferem quando a sequência oscila"},
+		{"O limsup de (-1)^n é -1", false, "o limite superior de subsequência é um"},
+		{"o limsup é no máximo o liminf", false, "a desigualdade vai no sentido contrário"},
+		{"Toda sequência tem limsup finito", false, "sequências ilimitadas têm limsup infinito"},
+		{"O limsup de 1/n é 1", false, "é zero"},
+		{"O limsup ignora subsequências", false, "ele é definido por meio de limites de subsequências"},
+		{"O limsup de n é 0", false, "é infinito"},
+		{"O limsup de sin n é -1", false, "o limite superior é um"},
 	})
 }
 
 func oscillationStatementsProblem() generator.Problem {
-	return countCalcVerdicts("How many of these statements about oscillation are true?", []calcVerdict{
-		{"The oscillation of sin(1/x) at 0 is 2", true, "the values fill the interval from -1 to 1"},
-		{"A function is continuous at a point exactly when its oscillation there is 0", true, "small oscillation is the epsilon-delta condition"},
-		{"The oscillation of 1/x at 0 is infinite", true, "the function is unbounded near zero"},
-		{"The oscillation of x^2 at 2 is 0", true, "x^2 is continuous at 2"},
-		{"Oscillation is always nonnegative", true, "it is a supremum minus an infimum"},
-		{"The oscillation of the floor function at an integer is 1", true, "the jump has size one"},
-		{"A bounded function can have positive oscillation", true, "sin(1/x) is bounded with oscillation 2"},
-		{"Oscillation measures the spread of values near a point", true, "it is the sup minus the inf"},
-		{"Oscillation is always zero", false, "discontinuous functions have positive oscillation"},
-		{"Continuous functions have positive oscillation", false, "continuity means zero oscillation"},
-		{"The oscillation of sin(1/x) at 0 is 0", false, "the function oscillates between -1 and 1"},
-		{"Oscillation can be negative", false, "a supremum minus an infimum cannot be negative"},
-		{"The oscillation of x at 0 is 1", false, "x is continuous at zero"},
-		{"Every discontinuity has infinite oscillation", false, "a jump discontinuity has finite oscillation"},
-		{"Oscillation ignores nearby values", false, "it is defined by values near the point"},
-		{"The oscillation of a constant function is 1", false, "it is zero"},
+	return countCalcVerdicts("Quantas dessas afirmações sobre oscilação são verdadeiras?", []calcVerdict{
+		{"A oscilação de sin(1/x) em 0 é 2", true, "os valores preenchem o intervalo de -1 a 1"},
+		{"Uma função é contínua em um ponto exatamente quando sua oscilação ali é 0", true, "oscilação pequena é a condição épsilon-delta"},
+		{"A oscilação de 1/x em 0 é infinita", true, "a função é ilimitada perto de zero"},
+		{"A oscilação de x^2 em 2 é 0", true, "x^2 é contínua em 2"},
+		{"A oscilação é sempre não negativa", true, "é um supremo menos um ínfimo"},
+		{"A oscilação da função piso em um inteiro é 1", true, "o salto tem tamanho um"},
+		{"Uma função limitada pode ter oscilação positiva", true, "sin(1/x) é limitada com oscilação 2"},
+		{"A oscilação mede a dispersão dos valores perto de um ponto", true, "é o sup menos o inf"},
+		{"A oscilação é sempre zero", false, "funções descontínuas têm oscilação positiva"},
+		{"Funções contínuas têm oscilação positiva", false, "continuidade significa oscilação zero"},
+		{"A oscilação de sin(1/x) em 0 é 0", false, "a função oscila entre -1 e 1"},
+		{"A oscilação pode ser negativa", false, "um supremo menos um ínfimo não pode ser negativo"},
+		{"A oscilação de x em 0 é 1", false, "x é contínua em zero"},
+		{"Toda descontinuidade tem oscilação infinita", false, "uma descontinuidade de salto tem oscilação finita"},
+		{"A oscilação ignora valores próximos", false, "é definida por valores próximos ao ponto"},
+		{"A oscilação de uma função constante é 1", false, "é zero"},
 	})
 }
 
 func inverseHyperbolicStatementsProblem() generator.Problem {
-	return countCalcVerdicts("How many of these statements about inverse hyperbolic functions are true?", []calcVerdict{
-		{"The derivative of arcsinh x is 1/sqrt(x^2+1)", true, "differentiate the logarithmic form"},
-		{"The domain of arccosh is [1,infinity)", true, "cosh only reaches values at least one"},
-		{"The domain of arctanh is (-1,1)", true, "tanh only takes values between -1 and 1"},
-		{"The derivative of arctanh x is 1/(1-x^2)", true, "this is the standard derivative"},
-		{"arcsinh 0 = 0", true, "sinh 0 = 0"},
+	return countCalcVerdicts("Quantas dessas afirmações sobre funções hiperbólicas inversas são verdadeiras?", []calcVerdict{
+		{"A derivada de arcsenh x é 1/sqrt(x^2+1)", true, "derive a forma logarítmica"},
+		{"O domínio de arccosh é [1,infinito)", true, "cosh só atinge valores no mínimo um"},
+		{"O domínio de arctanh é (-1,1)", true, "tanh só assume valores entre -1 e 1"},
+		{"A derivada de arctanh x é 1/(1-x^2)", true, "esta é a derivada padrão"},
+		{"arcsenh 0 = 0", true, "senh 0 = 0"},
 		{"arccosh 1 = 0", true, "cosh 0 = 1"},
 		{"arctanh 0 = 0", true, "tanh 0 = 0"},
-		{"Inverse hyperbolic functions have logarithmic forms", true, "each can be written with logarithms"},
-		{"The derivative of arcsinh x is 1/sqrt(1-x^2)", false, "that is the derivative of arcsin"},
-		{"The domain of arccosh is all real numbers", false, "cosh never falls below one"},
-		{"The domain of arctanh is all real numbers", false, "it excludes the closed outside of (-1,1)"},
-		{"The derivative of arctanh x is 1/(1+x^2)", false, "that is the derivative of arctan"},
-		{"arcsinh 1 = 1", false, "arcsinh 1 is log(1+sqrt 2)"},
-		{"arccosh 0 = 0", false, "zero is outside the domain"},
-		{"arctanh 1 = 0", false, "arctanh is not defined at one"},
-		{"arcsinh is bounded", false, "it grows like log x and is unbounded"},
+		{"As funções hiperbólicas inversas têm formas logarítmicas", true, "cada uma pode ser escrita com logaritmos"},
+		{"A derivada de arcsenh x é 1/sqrt(1-x^2)", false, "essa é a derivada de arcsen"},
+		{"O domínio de arccosh é todos os números reais", false, "cosh nunca fica abaixo de um"},
+		{"O domínio de arctanh é todos os números reais", false, "ele exclui o exterior fechado de (-1,1)"},
+		{"A derivada de arctanh x é 1/(1+x^2)", false, "essa é a derivada de arctan"},
+		{"arcsenh 1 = 1", false, "arcsenh 1 é log(1+sqrt 2)"},
+		{"arccosh 0 = 0", false, "zero está fora do domínio"},
+		{"arctanh 1 = 0", false, "arctanh não está definida em um"},
+		{"arcsenh é limitada", false, "ela cresce como log x e é ilimitada"},
 	})
 }
 
 func convexJensenStatementsProblem() generator.Problem {
-	return countCalcVerdicts("How many of these statements about convexity and Jensen's inequality are true?", []calcVerdict{
-		{"f'' > 0 implies f is convex", true, "positive curvature means convex"},
-		{"Jensen gives f((x+y)/2) <= (f(x)+f(y))/2 for convex f", true, "the midpoint value lies below the chord midpoint"},
-		{"e^x is convex", true, "its second derivative is e^x, which is positive"},
-		{"x^2 is convex", true, "its second derivative is 2"},
-		{"Linear functions are both convex and concave", true, "the defining inequality holds with equality"},
-		{"A convex function lies below the chord between two graph points", true, "this is the chord definition"},
-		{"|x| is convex", true, "it is a piecewise linear function with a minimum"},
-		{"log x is concave", true, "its second derivative is negative"},
-		{"f'' < 0 implies f is convex", false, "negative curvature means concave"},
-		{"Every convex function is linear", false, "x^2 is convex and not linear"},
-		{"x^3 is convex on R", false, "its second derivative changes sign at zero"},
-		{"Every convex function is bounded", false, "x^2 is convex and unbounded"},
-		{"Jensen's inequality reverses for convex functions", false, "the inequality holds in the stated direction"},
-		{"e^x is concave", false, "its second derivative is positive"},
-		{"|x| is concave", false, "it is convex"},
-		{"Convexity requires f'' > 0 everywhere", false, "a convex function need not be twice differentiable"},
+	return countCalcVerdicts("Quantas dessas afirmações sobre convexidade e a desigualdade de Jensen são verdadeiras?", []calcVerdict{
+		{"f'' > 0 implica que f é convexa", true, "curvatura positiva significa convexa"},
+		{"Jensen dá f((x+y)/2) <= (f(x)+f(y))/2 para f convexa", true, "o valor no ponto médio fica abaixo do ponto médio da corda"},
+		{"e^x é convexa", true, "sua segunda derivada é e^x, que é positiva"},
+		{"x^2 é convexa", true, "sua segunda derivada é 2"},
+		{"Funções lineares são tanto convexas quanto côncavas", true, "a desigualdade que a define vale com igualdade"},
+		{"Uma função convexa fica abaixo da corda entre dois pontos do gráfico", true, "esta é a definição por corda"},
+		{"|x| é convexa", true, "é uma função definida por partes linear com um mínimo"},
+		{"log x é côncava", true, "sua segunda derivada é negativa"},
+		{"f'' < 0 implica que f é convexa", false, "curvatura negativa significa côncava"},
+		{"Toda função convexa é linear", false, "x^2 é convexa e não é linear"},
+		{"x^3 é convexa em R", false, "sua segunda derivada muda de sinal em zero"},
+		{"Toda função convexa é limitada", false, "x^2 é convexa e ilimitada"},
+		{"A desigualdade de Jensen se inverte para funções convexas", false, "a desigualdade vale na direção indicada"},
+		{"e^x é côncava", false, "sua segunda derivada é positiva"},
+		{"|x| é côncava", false, "ela é convexa"},
+		{"A convexidade exige f'' > 0 em todo lugar", false, "uma função convexa não precisa ser duas vezes diferenciável"},
 	})
 }
 
 func epsilonDeltaStatementsProblem() generator.Problem {
-	return countCalcVerdicts("How many of these statements about the epsilon-delta definition of the derivative are true?", []calcVerdict{
-		{"Differentiability means the difference quotient has a limit", true, "the derivative is that limit"},
-		{"The epsilon-delta form controls the difference quotient near the point", true, "it bounds the error from the derivative"},
-		{"Differentiability implies continuity", true, "a differentiable function has a limit equal to its value"},
-		{"The derivative of x^2 at 3 is 6", true, "the power rule gives 2x, and 2 times 3 is 6"},
-		{"The derivative gives the linear approximation f(a+h) = f(a) + Lh + o(h)", true, "this is the first-order expansion"},
-		{"Epsilon-delta estimates can prove differentiability", true, "they verify the limit definition"},
-		{"|x| is not differentiable at 0", true, "the one-sided difference quotients differ"},
-		{"The derivative at a point is unique", true, "a limit is unique"},
-		{"Continuity implies differentiability", false, "|x| is continuous but not differentiable at zero"},
-		{"The epsilon-delta derivative definition only tests continuity", false, "it controls the difference quotient"},
-		{"|x| is differentiable at 0", false, "the left and right slopes disagree"},
-		{"The derivative of x^2 at 3 is 9", false, "9 is the function value, not the derivative"},
-		{"Differentiability means the function is linear", false, "it means a linear approximation exists locally"},
-		{"Epsilon-delta methods cannot prove differentiability", false, "they are the definition"},
-		{"A derivative can take two different values at one point", false, "limits are unique"},
-		{"The difference quotient limit ignores the point", false, "it is taken as x approaches that point"},
+	return countCalcVerdicts("Quantas destas afirmações sobre a definição épsilon-delta da derivada são verdadeiras?", []calcVerdict{
+		{"Ser diferenciável significa que o quociente de diferenças tem limite", true, "a derivada é esse limite"},
+		{"A forma épsilon-delta controla o quociente de diferenças perto do ponto", true, "ela limita o erro em relação à derivada"},
+		{"Diferenciabilidade implica continuidade", true, "uma função diferenciável tem limite igual ao seu valor"},
+		{"A derivada de x^2 em 3 é 6", true, "a regra da potência dá 2x, e 2 vezes 3 é 6"},
+		{"A derivada fornece a aproximação linear f(a+h) = f(a) + Lh + o(h)", true, "esta é a expansão de primeira ordem"},
+		{"Estimativas épsilon-delta podem provar a diferenciabilidade", true, "elas verificam a definição de limite"},
+		{"|x| não é diferenciável em 0", true, "os quocientes de diferenças laterais diferem"},
+		{"A derivada em um ponto é única", true, "um limite é único"},
+		{"Continuidade implica diferenciabilidade", false, "|x| é contínua, mas não diferenciável em zero"},
+		{"A definição épsilon-delta de derivada só testa a continuidade", false, "ela controla o quociente de diferenças"},
+		{"|x| é diferenciável em 0", false, "as inclinações à esquerda e à direita discordam"},
+		{"A derivada de x^2 em 3 é 9", false, "9 é o valor da função, não a derivada"},
+		{"Diferenciabilidade significa que a função é linear", false, "significa que existe uma aproximação linear localmente"},
+		{"Métodos épsilon-delta não podem provar a diferenciabilidade", false, "eles são a definição"},
+		{"Uma derivada pode assumir dois valores diferentes em um ponto", false, "os limites são únicos"},
+		{"O limite do quociente de diferenças ignora o ponto", false, "ele é tomado quando x se aproxima desse ponto"},
 	})
 }

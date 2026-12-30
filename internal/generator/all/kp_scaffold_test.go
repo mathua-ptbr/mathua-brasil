@@ -78,7 +78,7 @@ func TestGenerators_DeterministicKPOrdinalVariants(t *testing.T) {
 		if err != nil {
 			t.Fatalf("unexpected error: %v", err)
 		}
-		if !strings.Contains(p1.Question, "and the x-axis") {
+		if !strings.Contains(p1.Question, "e o eixo x") {
 			t.Errorf("expected KP 1 to ask for line and x-axis area, got %q", p1.Question)
 		}
 
@@ -94,7 +94,7 @@ func TestGenerators_DeterministicKPOrdinalVariants(t *testing.T) {
 		if err != nil {
 			t.Fatalf("unexpected error: %v", err)
 		}
-		if !strings.Contains(p3.Question, "bounded by") || !strings.Contains(p3.Question, "y = x^2") {
+		if !strings.Contains(p3.Question, "delimitada por") || !strings.Contains(p3.Question, "y = x^2") {
 			t.Errorf("expected KP 3 to ask for line and parabola intersection area, got %q", p3.Question)
 		}
 	})
@@ -120,7 +120,7 @@ func TestGenerators_DeterministicKPOrdinalVariants(t *testing.T) {
 		if err != nil {
 			t.Fatalf("unexpected error: %v", err)
 		}
-		if !strings.Contains(p3.Question, "average rate of change") {
+		if !strings.Contains(p3.Question, "taxa de variação média") {
 			t.Errorf("expected KP 3 to ask for average rate of change, got %q", p3.Question)
 		}
 	})

@@ -318,7 +318,7 @@ func w18DirichletSeries(o int) generator.Problem {
 		w18I(f, "p", p)
 		w18I(f, "a", a)
 		w18I(f, "k", k)
-		return w18P(o, fmt.Sprintf("In the Dirichlet series for the k-th power of zeta with k=%d, what is the coefficient of n^{-s} when n is %d to the power %d?", k, p, a), strconv.Itoa(ans), fmt.Sprintf("The local factor is (1 + p^{-s} + p^{-2s} + ...)^k, so the coefficient at p^{-a s} is C(a+k-1, k-1) = %d.", ans), f)
+		return w18P(o, fmt.Sprintf("Na série de Dirichlet para a k-ésima potência de zeta com k=%d, qual é o coeficiente de n^{-s} quando n é %d elevado à potência %d?", k, p, a), strconv.Itoa(ans), fmt.Sprintf("O fator local é (1 + p^{-s} + p^{-2s} + ...)^k, então o coeficiente em p^{-a s} é C(a+k-1, k-1) = %d.", ans), f)
 	case 2:
 		primes := []int{2, 3, 5, 7, 11}
 		p := primes[rand.Intn(len(primes))]
@@ -342,7 +342,7 @@ func w18DirichletSeries(o int) generator.Problem {
 		mu := w18Mobius(n)
 		f := map[string]string{}
 		w18I(f, "n", n)
-		return w18P(o, fmt.Sprintf("The coefficient of n^{-s} in 1/zeta(s) is the Mobius value mu(n). What is mu(%d)?", n), strconv.Itoa(mu), fmt.Sprintf("Factor %d and count its distinct primes; mu is zero on a repeated prime, otherwise minus one to the number of distinct primes.", n), f)
+		return w18P(o, fmt.Sprintf("O coeficiente de n^{-s} em 1/zeta(s) é o valor de Möbius mu(n). Qual é o valor de mu(%d)?", n), strconv.Itoa(mu), fmt.Sprintf("Fatore %d e conte seus primos distintos; mu é zero em um primo repetido, caso contrário é menos um elevado ao número de primos distintos.", n), f)
 	default:
 		p := []int{2, 3, 5}[rand.Intn(3)]
 		a := w18N(1, 5)
@@ -351,7 +351,7 @@ func w18DirichletSeries(o int) generator.Problem {
 			ans := a + 1
 			f := map[string]string{}
 			w18I(f, "n", n)
-			return w18P(o, fmt.Sprintf("The coefficient of n^{-s} in the square of zeta is the divisor count d(n). What is d(%d)?", n), strconv.Itoa(ans), fmt.Sprintf("The divisor count of p^a is a+1, and here the exponent is %d.", a), f)
+			return w18P(o, fmt.Sprintf("O coeficiente de n^{-s} no quadrado de zeta é a contagem de divisores d(n). Qual é o valor de d(%d)?", n), strconv.Itoa(ans), fmt.Sprintf("A contagem de divisores de p^a é a+1, e aqui o expoente é %d.", a), f)
 		}
 		q := []int{3, 5, 7}[rand.Intn(3)]
 		if q == p {
@@ -362,7 +362,7 @@ func w18DirichletSeries(o int) generator.Problem {
 		ans := (a + 1) * (b + 1)
 		f := map[string]string{}
 		w18I(f, "n", n)
-		return w18P(o, fmt.Sprintf("The coefficient of n^{-s} in the square of zeta is the divisor count d(n). What is d(%d)?", n), strconv.Itoa(ans), fmt.Sprintf("Factor n and multiply one plus each prime exponent, giving %d.", ans), f)
+		return w18P(o, fmt.Sprintf("O coeficiente de n^{-s} no quadrado de zeta é a contagem de divisores d(n). Qual é o valor de d(%d)?", n), strconv.Itoa(ans), fmt.Sprintf("Fatore n e multiplique um mais cada expoente primo, obtendo %d.", ans), f)
 	}
 }
 
@@ -373,7 +373,7 @@ func w18EulerProduct(o int) generator.Problem {
 		ans := len(w18PrimesUpTo(n))
 		f := map[string]string{}
 		w18I(f, "n", n)
-		return w18P(o, fmt.Sprintf("Truncating the Euler product at the primes up to %d leaves one local factor per such prime. How many factors are there?", n), strconv.Itoa(ans), fmt.Sprintf("Count the primes at most %d, which is %d.", n, ans), f)
+		return w18P(o, fmt.Sprintf("Truncar o produto de Euler nos primos até %d deixa um fator local por primo. Quantos fatores há?", n), strconv.Itoa(ans), fmt.Sprintf("Conte os primos até %d, que são %d.", n, ans), f)
 	case 2:
 		bound := []int{3, 5, 7, 11}[rand.Intn(4)]
 		k := w18N(1, 4)
@@ -385,13 +385,13 @@ func w18EulerProduct(o int) generator.Problem {
 		f := map[string]string{}
 		w18I(f, "bound", bound)
 		w18I(f, "k", k)
-		return w18P(o, fmt.Sprintf("In the truncated Euler product over the primes up to %d, each exponent ranges from 0 to %d. How many exponent choices are there?", bound, k), strconv.Itoa(ans), fmt.Sprintf("Each of the %d primes contributes %d choices, so the product is %d.", len(primes), k+1, ans), f)
+		return w18P(o, fmt.Sprintf("No produto de Euler truncado sobre os primos até %d, cada expoente varia de 0 a %d. Quantas escolhas de expoente existem?", bound, k), strconv.Itoa(ans), fmt.Sprintf("Cada um dos %d primos contribui com %d escolhas, então o produto é %d.", len(primes), k+1, ans), f)
 	default:
 		k := w18N(1, 20)
 		ans := w18PrimesUpTo(100)[k]
 		f := map[string]string{}
 		w18I(f, "k", k)
-		return w18P(o, fmt.Sprintf("If the Euler product is truncated after the first %d primes, what is the next prime that is omitted?", k), strconv.Itoa(ans), fmt.Sprintf("List the primes in order and take position %d counting from one.", k+1), f)
+		return w18P(o, fmt.Sprintf("Se o produto de Euler for truncado após os primeiros %d primos, qual é o próximo primo omitido?", k), strconv.Itoa(ans), fmt.Sprintf("Liste os primos em ordem e tome a posição %d contando a partir de um.", k+1), f)
 	}
 }
 
@@ -402,19 +402,19 @@ func w18Continuation(o int) generator.Problem {
 		ans := 2 * m
 		f := map[string]string{}
 		w18I(f, "m", m)
-		return w18P(o, fmt.Sprintf("The value zeta(2m) is a rational multiple of pi to some power. For m=%d, what is that exponent?", m), strconv.Itoa(ans), fmt.Sprintf("Even zeta values carry pi to the power 2m, which is %d here.", ans), f)
+		return w18P(o, fmt.Sprintf("O valor zeta(2m) é um múltiplo racional de pi elevado a alguma potência. Para m=%d, qual é esse expoente?", m), strconv.Itoa(ans), fmt.Sprintf("Os valores pares de zeta carregam pi elevado a 2m, que aqui é %d.", ans), f)
 	case 2:
 		m := w18N(1, 20)
 		ans := 2 * m
 		f := map[string]string{}
 		w18I(f, "m", m)
-		return w18P(o, fmt.Sprintf("The zeta value at minus %d is minus the Bernoulli number B at 2m divided by 2m, with m=%d. What is the divisor 2m, before any cancellation?", 2*m-1, m), strconv.Itoa(ans), fmt.Sprintf("Twice %d is %d; the reduced denominator divides this value.", m, ans), f)
+		return w18P(o, fmt.Sprintf("O valor de zeta em menos %d é menos o número de Bernoulli B em 2m dividido por 2m, com m=%d. Qual é o divisor 2m, antes de qualquer cancelamento?", 2*m-1, m), strconv.Itoa(ans), fmt.Sprintf("Duas vezes %d é %d; o denominador reduzido divide esse valor.", m, ans), f)
 	default:
 		k := w18N(1, 40)
 		ans := 2 * k
 		f := map[string]string{}
 		w18I(f, "k", k)
-		return w18P(o, fmt.Sprintf("The k-th trivial zero of zeta is the negative even integer minus twice k. For k=%d, what is the absolute value of that zero?", k), strconv.Itoa(ans), fmt.Sprintf("The trivial zeros are minus 2, minus 4, minus 6 and so on, so the absolute value is %d.", ans), f)
+		return w18P(o, fmt.Sprintf("O k-ésimo zero trivial de zeta é o inteiro par negativo menos duas vezes k. Para k=%d, qual é o valor absoluto desse zero?", k), strconv.Itoa(ans), fmt.Sprintf("Os zeros triviais são menos 2, menos 4, menos 6 e assim por diante, então o valor absoluto é %d.", ans), f)
 	}
 }
 
@@ -424,19 +424,19 @@ func w18FunctionalEquation(o int) generator.Problem {
 		s := w18N(2, 30)
 		f := map[string]string{}
 		w18I(f, "s", s)
-		return w18P(o, fmt.Sprintf("The completed zeta function contains the factor pi raised to minus s over two. For s=%d, write that exponent as minus n over two. What is n?", s), strconv.Itoa(s), fmt.Sprintf("The exponent is minus s/2, so n equals s, which is %d.", s), f)
+		return w18P(o, fmt.Sprintf("A função zeta completada contém o fator pi elevado a menos s sobre dois. Para s=%d, escreva esse expoente como menos n sobre dois. Qual é n?", s), strconv.Itoa(s), fmt.Sprintf("O expoente é menos s/2, então n é igual a s, que é %d.", s), f)
 	case 2:
 		s := w18N(-20, 20)
 		ans := 1 - s
 		f := map[string]string{}
 		w18I(f, "s", s)
-		return w18P(o, fmt.Sprintf("The functional equation relates the zeta function at s to its value at 1 minus s. For s=%d, what is the reflected argument?", s), strconv.Itoa(ans), fmt.Sprintf("Subtract %d from one, giving %d.", s, ans), f)
+		return w18P(o, fmt.Sprintf("A equação funcional relaciona a função zeta em s ao seu valor em 1 menos s. Para s=%d, qual é o argumento refletido?", s), strconv.Itoa(ans), fmt.Sprintf("Subtraia %d de um, obtendo %d.", s, ans), f)
 	default:
 		s := 2 * w18N(1, 30)
 		ans := s / 2
 		f := map[string]string{}
 		w18I(f, "s", s)
-		return w18P(o, fmt.Sprintf("The gamma factor in the completed zeta function is evaluated at s over two. For s=%d, what is that argument?", s), strconv.Itoa(ans), fmt.Sprintf("Halve %d to get %d.", s, ans), f)
+		return w18P(o, fmt.Sprintf("O fator gama na função zeta completada é avaliado em s sobre dois. Para s=%d, qual é esse argumento?", s), strconv.Itoa(ans), fmt.Sprintf("Divida %d por dois para obter %d.", s, ans), f)
 	}
 }
 
@@ -446,17 +446,17 @@ func w18ZeroCount(o int) generator.Problem {
 		k := w18N(2, 20)
 		f := map[string]string{}
 		w18I(f, "k", k)
-		return w18P(o, fmt.Sprintf("At height T equal to 2 pi times %d, the leading factor T over 2 pi equals what integer?", k), strconv.Itoa(k), fmt.Sprintf("Divide T by 2 pi, which returns %d.", k), f)
+		return w18P(o, fmt.Sprintf("Na altura T igual a 2 pi vezes %d, o fator principal T sobre 2 pi é igual a qual inteiro?", k), strconv.Itoa(k), fmt.Sprintf("Divida T por 2 pi, o que retorna %d.", k), f)
 	case 2:
 		k := w18N(2, 20)
 		f := map[string]string{}
 		w18I(f, "k", k)
-		return w18P(o, fmt.Sprintf("How many trivial zeros of the zeta function lie on the real axis between minus twice %d and zero, counting the endpoint?", k), strconv.Itoa(k), fmt.Sprintf("The zeros are minus 2, minus 4, up to minus twice %d, so there are %d.", k, k), f)
+		return w18P(o, fmt.Sprintf("Quantos zeros triviais da função zeta estão no eixo real entre menos duas vezes %d e zero, contando o extremo?", k), strconv.Itoa(k), fmt.Sprintf("Os zeros são menos 2, menos 4, até menos duas vezes %d, então há %d.", k, k), f)
 	default:
 		k := w18N(2, 20)
 		f := map[string]string{}
 		w18I(f, "k", k)
-		return w18P(o, fmt.Sprintf("The first %d nontrivial zeros above the real axis pair with their conjugates below it. How many conjugate pairs is that?", k), strconv.Itoa(k), fmt.Sprintf("Each zero above pairs with exactly one below, so there are %d pairs.", k), f)
+		return w18P(o, fmt.Sprintf("Os primeiros %d zeros não triviais acima do eixo real formam pares com seus conjugados abaixo dele. Quantos pares conjugados são esses?", k), strconv.Itoa(k), fmt.Sprintf("Cada zero acima forma par com exatamente um abaixo, então há %d pares.", k), f)
 	}
 }
 
@@ -467,18 +467,18 @@ func w18ExplicitFormula(o int) generator.Problem {
 		ans := w18IPow(10, k)
 		f := map[string]string{}
 		w18I(f, "k", k)
-		return w18P(o, fmt.Sprintf("The explicit formula has main term x. For x equal to ten to the power %d, what is the main term?", k), strconv.Itoa(ans), fmt.Sprintf("Ten to the power %d is %d.", k, ans), f)
+		return w18P(o, fmt.Sprintf("A fórmula explícita tem termo principal x. Para x igual a dez elevado a %d, qual é o termo principal?", k), strconv.Itoa(ans), fmt.Sprintf("Dez elevado a %d é %d.", k, ans), f)
 	case 2:
 		k := w18N(1, 25)
 		f := map[string]string{}
 		w18I(f, "k", k)
-		return w18P(o, fmt.Sprintf("Pairing the first %d nontrivial zeros with their conjugates leaves how many terms in the zero sum?", k), strconv.Itoa(k), fmt.Sprintf("Conjugate pairs combine into one real term each, so the count stays %d.", k), f)
+		return w18P(o, fmt.Sprintf("Emparelhar os primeiros %d zeros não triviais com seus conjugados deixa quantos termos na soma dos zeros?", k), strconv.Itoa(k), fmt.Sprintf("Os pares conjugados se combinam em um termo real cada, então a contagem permanece %d.", k), f)
 	default:
 		k := 2 * w18N(1, 20)
 		ans := w18IPow(10, k/2)
 		f := map[string]string{}
 		w18I(f, "k", k)
-		return w18P(o, fmt.Sprintf("A zero on the critical line contributes a term of size x to the power one half. For x equal to ten to the power %d, what is that size?", k), strconv.Itoa(ans), fmt.Sprintf("The exponent is half of %d, so the value is ten to the power %d, which is %d.", k, k/2, ans), f)
+		return w18P(o, fmt.Sprintf("Um zero na linha crítica contribui com um termo de tamanho x elevado a um meio. Para x igual a dez elevado a %d, qual é esse tamanho?", k), strconv.Itoa(ans), fmt.Sprintf("O expoente é metade de %d, então o valor é dez elevado a %d, que é %d.", k, k/2, ans), f)
 	}
 }
 
@@ -492,19 +492,19 @@ func w18Mertens(o int) generator.Problem {
 		}
 		f := map[string]string{}
 		w18I(f, "n", n)
-		return w18P(o, fmt.Sprintf("The Mertens function M(n) sums mu(k) for k from one to n. What is M(%d)?", n), strconv.Itoa(sum), fmt.Sprintf("Add the Mobius values up to %d, cancelling squarefree integers of even parity against odd parity.", n), f)
+		return w18P(o, fmt.Sprintf("A função de Mertens M(n) soma mu(k) para k de um até n. Qual é M(%d)?", n), strconv.Itoa(sum), fmt.Sprintf("Some os valores de Möbius até %d, cancelando inteiros livres de quadrados de paridade par contra paridade ímpar.", n), f)
 	case 2:
 		n := w18N(10, 60)
 		ans := w18SquarefreeCount(n)
 		f := map[string]string{}
 		w18I(f, "n", n)
-		return w18P(o, fmt.Sprintf("How many integers from one to %d are squarefree?", n), strconv.Itoa(ans), fmt.Sprintf("An integer is squarefree exactly when its Mobius value is nonzero. Sieve up to %d and count them.", n), f)
+		return w18P(o, fmt.Sprintf("Quantos inteiros de um até %d são livres de quadrados?", n), strconv.Itoa(ans), fmt.Sprintf("Um inteiro é livre de quadrados exatamente quando seu valor de Möbius é diferente de zero. Faça a crivagem até %d e conte-os.", n), f)
 	default:
 		n := w18N(10, 120)
 		ans := w18FloorSqrt(n)
 		f := map[string]string{}
 		w18I(f, "n", n)
-		return w18P(o, fmt.Sprintf("The elementary Mertens bound keeps the absolute value of M(n) below the square root of n. What is the floor of that bound for n=%d?", n), strconv.Itoa(ans), fmt.Sprintf("The integer square root of %d is %d.", n, ans), f)
+		return w18P(o, fmt.Sprintf("A cota elementar de Mertens mantém o valor absoluto de M(n) abaixo da raiz quadrada de n. Qual é o piso dessa cota para n=%d?", n), strconv.Itoa(ans), fmt.Sprintf("A raiz quadrada inteira de %d é %d.", n, ans), f)
 	}
 }
 
@@ -515,19 +515,19 @@ func w18Abel(o int) generator.Problem {
 		ans := n * (n + 1) / 2
 		f := map[string]string{}
 		w18I(f, "n", n)
-		return w18P(o, fmt.Sprintf("Abel summation with unit coefficients and weight f(n)=n reduces to the sum one plus two up to %d. What is that sum?", n), strconv.Itoa(ans), fmt.Sprintf("The sum is n(n+1)/2, which is %d.", ans), f)
+		return w18P(o, fmt.Sprintf("A soma de Abel com coeficientes unitários e peso f(n)=n se reduz à soma de um mais dois até %d. Qual é essa soma?", n), strconv.Itoa(ans), fmt.Sprintf("A soma é n(n+1)/2, que é %d.", ans), f)
 	case 2:
 		n := w18N(3, 20)
 		ans := n * (n + 1) * (2*n + 1) / 6
 		f := map[string]string{}
 		w18I(f, "n", n)
-		return w18P(o, fmt.Sprintf("With unit coefficients and weight f(n)=n squared, the summation identity gives the sum of squares up to %d. What is that sum?", n), strconv.Itoa(ans), fmt.Sprintf("The sum of squares is n(n+1)(2n+1)/6, which is %d.", ans), f)
+		return w18P(o, fmt.Sprintf("Com coeficientes unitários e peso f(n)=n ao quadrado, a identidade de somatório dá a soma dos quadrados até %d. Qual é essa soma?", n), strconv.Itoa(ans), fmt.Sprintf("A soma dos quadrados é n(n+1)(2n+1)/6, que é %d.", ans), f)
 	default:
 		n := 2 * w18N(1, 25)
 		ans := n * n / 2
 		f := map[string]string{}
 		w18I(f, "n", n)
-		return w18P(o, fmt.Sprintf("Applying Abel summation to the sum of n up to N=%d replaces the sum by the boundary term N squared minus the integral of t from zero to N. What is the result?", n), strconv.Itoa(ans), fmt.Sprintf("The boundary is N squared and the integral is N squared over two, leaving %d.", ans), f)
+		return w18P(o, fmt.Sprintf("Aplicando a soma de Abel à soma de n até N=%d, substitui-se a soma pelo termo de fronteira N ao quadrado menos a integral de t de zero a N. Qual é o resultado?", n), strconv.Itoa(ans), fmt.Sprintf("A fronteira é N ao quadrado e a integral é N ao quadrado sobre dois, restando %d.", ans), f)
 	}
 }
 
@@ -538,20 +538,20 @@ func w18DirichletL(o int) generator.Problem {
 		ans := w18Totient(q)
 		f := map[string]string{}
 		w18I(f, "q", q)
-		return w18P(o, fmt.Sprintf("How many Dirichlet characters are there modulo %d?", q), strconv.Itoa(ans), fmt.Sprintf("The number of characters modulo q is the totient of q, which is %d.", ans), f)
+		return w18P(o, fmt.Sprintf("Quantos caracteres de Dirichlet existem módulo %d?", q), strconv.Itoa(ans), fmt.Sprintf("O número de caracteres módulo q é a totiente de q, que é %d.", ans), f)
 	case 2:
 		q := 9 + 2*w18N(0, 90)
 		omega := w18DistinctFactors(q)
 		ans := 1 << omega
 		f := map[string]string{}
 		w18I(f, "q", q)
-		return w18P(o, fmt.Sprintf("For odd q=%d, the number of real Dirichlet characters modulo q is two to the number of distinct prime factors. What is that number?", q), strconv.Itoa(ans), fmt.Sprintf("The modulus has %d distinct prime factors, so there are %d real characters.", omega, ans), f)
+		return w18P(o, fmt.Sprintf("Para q ímpar=%d, o número de caracteres de Dirichlet reais módulo q é dois elevado ao número de fatores primos distintos. Qual é esse número?", q), strconv.Itoa(ans), fmt.Sprintf("O módulo tem %d fatores primos distintos, então há %d caracteres reais.", omega, ans), f)
 	default:
 		q := w18N(10, 200)
 		ans := w18DistinctFactors(q)
 		f := map[string]string{}
 		w18I(f, "q", q)
-		return w18P(o, fmt.Sprintf("The principal character modulo %d differs from the constant character only at primes dividing the modulus. How many such primes are there?", q), strconv.Itoa(ans), fmt.Sprintf("Factor %d and count distinct primes, giving %d.", q, ans), f)
+		return w18P(o, fmt.Sprintf("O caractere principal módulo %d difere do caractere constante apenas nos primos que dividem o módulo. Quantos desses primos existem?", q), strconv.Itoa(ans), fmt.Sprintf("Fatore %d e conte os primos distintos, obtendo %d.", q, ans), f)
 	}
 }
 
@@ -570,12 +570,12 @@ func w18Bias(o int) generator.Problem {
 	w18I(f, "bound", bound)
 	switch o {
 	case 1:
-		return w18P(o, fmt.Sprintf("How many primes at most %d are congruent to three modulo four?", bound), strconv.Itoa(three), fmt.Sprintf("Sieve the primes up to %d and count those congruent to three modulo four, which gives %d.", bound, three), f)
+		return w18P(o, fmt.Sprintf("Quantos primos até %d são congruentes a três módulo quatro?", bound), strconv.Itoa(three), fmt.Sprintf("Faça a crivo dos primos até %d e conte os congruentes a três módulo quatro, o que dá %d.", bound, three), f)
 	case 2:
-		return w18P(o, fmt.Sprintf("How many primes at most %d are congruent to one modulo four?", bound), strconv.Itoa(one), fmt.Sprintf("Sieve the primes up to %d and count those congruent to one modulo four, which gives %d.", bound, one), f)
+		return w18P(o, fmt.Sprintf("Quantos primos até %d são congruentes a um módulo quatro?", bound), strconv.Itoa(one), fmt.Sprintf("Faça a crivo dos primos até %d e conte os congruentes a um módulo quatro, o que dá %d.", bound, one), f)
 	default:
 		ans := three - one
-		return w18P(o, fmt.Sprintf("Among the primes at most %d, what is the count congruent to three modulo four minus the count congruent to one modulo four?", bound), strconv.Itoa(ans), fmt.Sprintf("The two counts are %d and %d, so the difference is %d.", three, one, ans), f)
+		return w18P(o, fmt.Sprintf("Entre os primos até %d, qual é a contagem dos congruentes a três módulo quatro menos a contagem dos congruentes a um módulo quatro?", bound), strconv.Itoa(ans), fmt.Sprintf("As duas contagens são %d e %d, então a diferença é %d.", three, one, ans), f)
 	}
 }
 
@@ -610,12 +610,12 @@ func w18RSA(o int) generator.Problem {
 	w18I(f, "e", e)
 	switch o {
 	case 1:
-		return w18P(o, fmt.Sprintf("RSA uses primes p=%d and q=%d. What is the public modulus n?", p, q), strconv.Itoa(n), fmt.Sprintf("Multiply the primes: %d times %d is %d.", p, q, n), f)
+		return w18P(o, fmt.Sprintf("RSA usa os primos p=%d e q=%d. Qual é o módulo público n?", p, q), strconv.Itoa(n), fmt.Sprintf("Multiplique os primos: %d vezes %d é %d.", p, q, n), f)
 	case 2:
-		return w18P(o, fmt.Sprintf("RSA uses primes p=%d and q=%d. What is the totient of the modulus?", p, q), strconv.Itoa(phi), fmt.Sprintf("The totient is (p-1)(q-1), which is %d.", phi), f)
+		return w18P(o, fmt.Sprintf("RSA usa os primos p=%d e q=%d. Qual é a totiente do módulo?", p, q), strconv.Itoa(phi), fmt.Sprintf("A totiente é (p-1)(q-1), que é %d.", phi), f)
 	default:
 		d := w18ModInverse(e, phi)
-		return w18P(o, fmt.Sprintf("RSA uses p=%d and q=%d with public exponent %d. What is the private exponent, the inverse of %d modulo the totient?", p, q, e, e), strconv.Itoa(d), fmt.Sprintf("The totient is %d, and the inverse of %d modulo it is %d.", phi, e, d), f)
+		return w18P(o, fmt.Sprintf("RSA usa p=%d e q=%d com expoente público %d. Qual é o expoente privado, o inverso de %d módulo a totiente?", p, q, e, e), strconv.Itoa(d), fmt.Sprintf("A totiente é %d, e o inverso de %d módulo ela é %d.", phi, e, d), f)
 	}
 }
 
@@ -635,11 +635,11 @@ func w18ElGamal(o int) generator.Problem {
 	w18I(f, "k", k)
 	switch o {
 	case 1:
-		return w18P(o, fmt.Sprintf("ElGamal uses prime %d, generator %d and private exponent %d. What is the public value g to the x modulo p?", pr.p, pr.g, x), strconv.Itoa(h), fmt.Sprintf("Raise %d to the power %d modulo %d, giving %d.", pr.g, x, pr.p, h), f)
+		return w18P(o, fmt.Sprintf("ElGamal usa o primo %d, gerador %d e expoente privado %d. Qual é o valor público g elevado a x módulo p?", pr.p, pr.g, x), strconv.Itoa(h), fmt.Sprintf("Eleve %d à potência %d módulo %d, obtendo %d.", pr.g, x, pr.p, h), f)
 	case 2:
-		return w18P(o, fmt.Sprintf("ElGamal uses prime %d and generator %d with ephemeral exponent %d. What is the first ciphertext component g to the k modulo p?", pr.p, pr.g, k), strconv.Itoa(c1), fmt.Sprintf("Raise %d to the power %d modulo %d, giving %d.", pr.g, k, pr.p, c1), f)
+		return w18P(o, fmt.Sprintf("ElGamal usa o primo %d e gerador %d com expoente efêmero %d. Qual é o primeiro componente do texto cifrado g elevado a k módulo p?", pr.p, pr.g, k), strconv.Itoa(c1), fmt.Sprintf("Eleve %d à potência %d módulo %d, obtendo %d.", pr.g, k, pr.p, c1), f)
 	default:
-		return w18P(o, fmt.Sprintf("ElGamal uses prime %d, generator %d, private exponent %d and ephemeral exponent %d. What is the shared secret h to the k modulo p?", pr.p, pr.g, x, k), strconv.Itoa(shared), fmt.Sprintf("The public value is %d, and raising it to %d modulo %d gives %d.", h, k, pr.p, shared), f)
+		return w18P(o, fmt.Sprintf("ElGamal usa o primo %d, gerador %d, expoente privado %d e expoente efêmero %d. Qual é o segredo compartilhado h elevado a k módulo p?", pr.p, pr.g, x, k), strconv.Itoa(shared), fmt.Sprintf("O valor público é %d, e elevá-lo a %d módulo %d dá %d.", h, k, pr.p, shared), f)
 	}
 }
 
@@ -651,7 +651,7 @@ func w18SecretSharing(o int) generator.Problem {
 		k := w18N(2, n)
 		f := map[string]string{}
 		w18I(f, "n", n)
-		return w18P(o, fmt.Sprintf("A %d-of-%d Shamir sharing scheme is set up. How many shares are needed to reconstruct the secret?", k, n), strconv.Itoa(k), fmt.Sprintf("The threshold is the number of points that determine the polynomial, which is %d.", k), f)
+		return w18P(o, fmt.Sprintf("Um esquema de compartilhamento de Shamir %d-de-%d é configurado. Quantas partes são necessárias para reconstruir o segredo?", k, n), strconv.Itoa(k), fmt.Sprintf("O limiar é o número de pontos que determinam o polinômio, que é %d.", k), f)
 	case 2:
 		s := w18N(1, p-1)
 		a := w18N(1, p-1)
@@ -662,7 +662,7 @@ func w18SecretSharing(o int) generator.Problem {
 		w18I(f, "p", p)
 		w18I(f, "f1", f1)
 		w18I(f, "f2", f2)
-		return w18P(o, fmt.Sprintf("A 2-of-3 sharing scheme works modulo %d and gives share one equal to %d and share two equal to %d. What is the secret?", p, f1, f2), strconv.Itoa(secret), fmt.Sprintf("Interpolate the line at zero: twice the first share minus the second, modulo %d, gives %d.", p, secret), f)
+		return w18P(o, fmt.Sprintf("Um esquema de compartilhamento 2-de-3 funciona módulo %d e dá a parte um igual a %d e a parte dois igual a %d. Qual é o segredo?", p, f1, f2), strconv.Itoa(secret), fmt.Sprintf("Interpole a reta em zero: duas vezes a primeira parte menos a segunda, módulo %d, dá %d.", p, secret), f)
 	default:
 		s := w18N(1, p-1)
 		a := w18N(1, p-1)
@@ -676,7 +676,7 @@ func w18SecretSharing(o int) generator.Problem {
 		w18I(f, "y1", y1)
 		w18I(f, "y2", y2)
 		w18I(f, "y3", y3)
-		return w18P(o, fmt.Sprintf("A 3-of-5 sharing scheme works modulo %d. Shares at x=1, x=2 and x=3 are %d, %d and %d. What is the secret?", p, y1, y2, y3), strconv.Itoa(secret), fmt.Sprintf("Lagrange interpolation at zero modulo %d gives %d.", p, secret), f)
+		return w18P(o, fmt.Sprintf("Um esquema de compartilhamento 3-de-5 funciona módulo %d. As partes em x=1, x=2 e x=3 são %d, %d e %d. Qual é o segredo?", p, y1, y2, y3), strconv.Itoa(secret), fmt.Sprintf("A interpolação de Lagrange em zero módulo %d dá %d.", p, secret), f)
 	}
 }
 
@@ -715,7 +715,7 @@ func w18Checksum(o int) generator.Problem {
 			sum += (10 - i) * digits[i]
 		}
 		check := (11 - sum%11) % 11
-		return w18P(o, fmt.Sprintf("For the ISBN-10 prefix %s, what is the check digit? Enter 10 for X.", strings.Join(ds[:9], "")), strconv.Itoa(check), fmt.Sprintf("Weight the nine digits from ten down to two, reduce modulo eleven and complete the sum to zero, giving %d.", check), f)
+		return w18P(o, fmt.Sprintf("Para o prefixo ISBN-10 %s, qual é o dígito verificador? Digite 10 para X.", strings.Join(ds[:9], "")), strconv.Itoa(check), fmt.Sprintf("Pondere os nove dígitos de dez até dois, reduza módulo onze e complete a soma para zero, obtendo %d.", check), f)
 	case 2:
 		sum := 0
 		for i := 0; i < 12; i++ {
@@ -726,10 +726,10 @@ func w18Checksum(o int) generator.Problem {
 			sum += w * digits[i]
 		}
 		check := (10 - sum%10) % 10
-		return w18P(o, fmt.Sprintf("For the ISBN-13 prefix %s, what is the check digit?", strings.Join(ds[:12], "")), strconv.Itoa(check), fmt.Sprintf("Weight alternate digits by one and three, reduce modulo ten and complete the sum, giving %d.", check), f)
+		return w18P(o, fmt.Sprintf("Para o prefixo ISBN-13 %s, qual é o dígito verificador?", strings.Join(ds[:12], "")), strconv.Itoa(check), fmt.Sprintf("Pondere os dígitos alternados por um e três, reduza módulo dez e complete a soma, obtendo %d.", check), f)
 	default:
 		check := w18LuhnCheck(digits[:9])
-		return w18P(o, fmt.Sprintf("For the nine-digit prefix %s, what Luhn check digit completes a valid number?", strings.Join(ds[:9], "")), strconv.Itoa(check), fmt.Sprintf("Double every second digit from the right, subtract nine above nine, and complete the total modulo ten, giving %d.", check), f)
+		return w18P(o, fmt.Sprintf("Para o prefixo de nove dígitos %s, qual dígito verificador de Luhn completa um número válido?", strings.Join(ds[:9], "")), strconv.Itoa(check), fmt.Sprintf("Dobre cada segundo dígito a partir da direita, subtraia nove quando acima de nove e complete o total módulo dez, obtendo %d.", check), f)
 	}
 }
 
@@ -756,18 +756,18 @@ func w18ZeroKnowledge(o int) generator.Problem {
 		ans := 1 << k
 		f := map[string]string{}
 		w18I(f, "k", k)
-		return w18P(o, fmt.Sprintf("A zero-knowledge protocol draws its challenge from k bits with k=%d. How many challenge values are possible?", k), strconv.Itoa(ans), fmt.Sprintf("There are two to the power %d challenges, which is %d.", k, ans), f)
+		return w18P(o, fmt.Sprintf("Um protocolo de conhecimento zero extrai seu desafio de k bits com k=%d. Quantos valores de desafio são possíveis?", k), strconv.Itoa(ans), fmt.Sprintf("Há dois elevado a %d desafios, que é %d.", k, ans), f)
 	case 2:
 		k := w18N(5, 40)
 		ans := 1 << k
 		f := map[string]string{}
 		w18I(f, "k", k)
-		return w18P(o, fmt.Sprintf("One round of a zero-knowledge proof has soundness error one over two to the k with k=%d. What is the denominator of that error?", k), strconv.Itoa(ans), fmt.Sprintf("The denominator is two to the power %d, which is %d.", k, ans), f)
+		return w18P(o, fmt.Sprintf("Uma rodada de uma prova de conhecimento zero tem erro de solidez de um sobre dois elevado a k com k=%d. Qual é o denominador desse erro?", k), strconv.Itoa(ans), fmt.Sprintf("O denominador é dois elevado a %d, que é %d.", k, ans), f)
 	default:
 		t := w18N(10, 40)
 		f := map[string]string{}
 		w18I(f, "t", t)
-		return w18P(o, fmt.Sprintf("To reach a soundness error below one over two to the t with t=%d, how many independent repetitions are needed?", t), strconv.Itoa(t), fmt.Sprintf("Each repetition halves the error, so %d repetitions give the bound.", t), f)
+		return w18P(o, fmt.Sprintf("Para atingir um erro de solidez abaixo de um sobre dois elevado a t com t=%d, quantas repetições independentes são necessárias?", t), strconv.Itoa(t), fmt.Sprintf("Cada repetição reduz o erro pela metade, então %d repetições dão o limite.", t), f)
 	}
 }
 
@@ -792,14 +792,14 @@ func w18ECC(o int) generator.Problem {
 	case 1:
 		rhs := ((x*x%p)*x + a*x + b) % p
 		rhs = ((rhs % p) + p) % p
-		return w18P(o, fmt.Sprintf("An elliptic curve modulo %d has equation y squared equals x cubed plus %d x plus %d. What is the right-hand side at x=%d?", p, a, b, x), strconv.Itoa(rhs), fmt.Sprintf("Evaluate the cubic modulo %d, giving %d.", p, rhs), f)
+		return w18P(o, fmt.Sprintf("Uma curva elíptica módulo %d tem equação y ao quadrado igual a x ao cubo mais %d x mais %d. Qual é o lado direito em x=%d?", p, a, b, x), strconv.Itoa(rhs), fmt.Sprintf("Avalie o cúbico módulo %d, obtendo %d.", p, rhs), f)
 	case 2:
 		num := (3*x*x + a) % p
 		num = ((num % p) + p) % p
-		return w18P(o, fmt.Sprintf("For the curve y squared equals x cubed plus %d x plus %d modulo %d, what is the slope numerator 3x squared plus a at x=%d?", a, b, p, x), strconv.Itoa(num), fmt.Sprintf("Substitute x=%d and reduce modulo %d, giving %d.", x, p, num), f)
+		return w18P(o, fmt.Sprintf("Para a curva y ao quadrado igual a x ao cubo mais %d x mais %d módulo %d, qual é o numerador da inclinação 3x ao quadrado mais a em x=%d?", a, b, p, x), strconv.Itoa(num), fmt.Sprintf("Substitua x=%d e reduza módulo %d, obtendo %d.", x, p, num), f)
 	default:
 		ans := int(math.Floor(2 * math.Sqrt(float64(p))))
-		return w18P(o, fmt.Sprintf("Hasse's bound says the number of points on an elliptic curve modulo %d differs from %d by at most 2 times the square root of %d. What is the floor of that half-width?", p, p+1, p), strconv.Itoa(ans), fmt.Sprintf("Twice the square root of %d is about %.2f, whose floor is %d.", p, 2*math.Sqrt(float64(p)), ans), f)
+		return w18P(o, fmt.Sprintf("O limite de Hasse diz que o número de pontos em uma curva elíptica módulo %d difere de %d em no máximo 2 vezes a raiz quadrada de %d. Qual é o piso dessa semi-largura?", p, p+1, p), strconv.Itoa(ans), fmt.Sprintf("Duas vezes a raiz quadrada de %d é aproximadamente %.2f, cujo piso é %d.", p, 2*math.Sqrt(float64(p)), ans), f)
 	}
 }
 
@@ -819,11 +819,11 @@ func w18PrimalityCert(o int) generator.Problem {
 	w18I(f, "p", p)
 	switch o {
 	case 1:
-		return w18P(o, fmt.Sprintf("A Pratt certificate for the prime %d factors p minus one. How many distinct prime factors does %d have?", p, p-1), strconv.Itoa(omega), fmt.Sprintf("Factoring %d gives %d distinct primes.", p-1, omega), f)
+		return w18P(o, fmt.Sprintf("Um certificado de Pratt para o primo %d fatora p menos um. Quantos fatores primos distintos %d tem?", p, p-1), strconv.Itoa(omega), fmt.Sprintf("Fatorar %d dá %d primos distintos.", p-1, omega), f)
 	case 2:
-		return w18P(o, fmt.Sprintf("A Pratt certificate for the prime %d needs the largest prime factor of p minus one. What is it for %d?", p, p), strconv.Itoa(largest), fmt.Sprintf("Factor %d and take the largest prime factor, which is %d.", p-1, largest), f)
+		return w18P(o, fmt.Sprintf("Um certificado de Pratt para o primo %d precisa do maior fator primo de p menos um. Qual é ele para %d?", p, p), strconv.Itoa(largest), fmt.Sprintf("Fatore %d e tome o maior fator primo, que é %d.", p-1, largest), f)
 	default:
-		return w18P(o, fmt.Sprintf("Counting multiplicity, how many prime factors does %d have?", p-1), strconv.Itoa(Omega), fmt.Sprintf("Factor %d with multiplicity; there are %d factors in total.", p-1, Omega), f)
+		return w18P(o, fmt.Sprintf("Contando a multiplicidade, quantos fatores primos %d tem?", p-1), strconv.Itoa(Omega), fmt.Sprintf("Fatore %d com multiplicidade; há %d fatores no total.", p-1, Omega), f)
 	}
 }
 
@@ -843,11 +843,11 @@ func w18ReedSolomon(o int) generator.Problem {
 	w18I(f, "k", k)
 	switch o {
 	case 1:
-		return w18P(o, fmt.Sprintf("A Reed-Solomon code over the field with %d elements uses every nonzero field element as an evaluation point. What is its block length?", q), strconv.Itoa(n), fmt.Sprintf("The block length is q minus one, which is %d.", n), f)
+		return w18P(o, fmt.Sprintf("Um código Reed-Solomon sobre o corpo com %d elementos usa cada elemento não nulo do corpo como ponto de avaliação. Qual é o seu comprimento de bloco?", q), strconv.Itoa(n), fmt.Sprintf("O comprimento de bloco é q menos um, que é %d.", n), f)
 	case 2:
-		return w18P(o, fmt.Sprintf("A Reed-Solomon code over %d elements has block length %d and dimension %d. How many parity symbols does it carry?", q, n, k), strconv.Itoa(n-k), fmt.Sprintf("Subtract the dimension from the block length: %d.", n-k), f)
+		return w18P(o, fmt.Sprintf("Um código Reed-Solomon sobre %d elementos tem comprimento de bloco %d e dimensão %d. Quantos símbolos de paridade ele carrega?", q, n, k), strconv.Itoa(n-k), fmt.Sprintf("Subtraia a dimensão do comprimento de bloco: %d.", n-k), f)
 	default:
-		return w18P(o, fmt.Sprintf("A Reed-Solomon code has block length %d and dimension %d. How many errors can it correct?", n, k), strconv.Itoa((n-k)/2), fmt.Sprintf("Half the redundancy, rounded down, is %d.", (n-k)/2), f)
+		return w18P(o, fmt.Sprintf("Um código Reed-Solomon tem comprimento de bloco %d e dimensão %d. Quantos erros ele pode corrigir?", n, k), strconv.Itoa((n-k)/2), fmt.Sprintf("Metade da redundância, arredondada para baixo, é %d.", (n-k)/2), f)
 	}
 }
 
@@ -869,11 +869,11 @@ func w18Factorization(o int) generator.Problem {
 	w18I(f, "n", n)
 	switch o {
 	case 1:
-		return w18P(o, fmt.Sprintf("Fermat factorisation of %d starts with the ceiling of its square root. What is that ceiling?", n), strconv.Itoa(a), fmt.Sprintf("The integer square root of %d rounded up is %d.", n, a), f)
+		return w18P(o, fmt.Sprintf("A fatoração de Fermat de %d começa com o teto de sua raiz quadrada. Qual é esse teto?", n), strconv.Itoa(a), fmt.Sprintf("A raiz quadrada inteira de %d arredondada para cima é %d.", n, a), f)
 	case 2:
-		return w18P(o, fmt.Sprintf("For n=%d, the Fermat step writes n as a squared minus b squared. With a=%d, what is b?", n, a), strconv.Itoa(b), fmt.Sprintf("Compute a squared minus n and take its square root, giving %d.", b), f)
+		return w18P(o, fmt.Sprintf("Para n=%d, o passo de Fermat escreve n como a ao quadrado menos b ao quadrado. Com a=%d, qual é b?", n, a), strconv.Itoa(b), fmt.Sprintf("Calcule a ao quadrado menos n e tome sua raiz quadrada, obtendo %d.", b), f)
 	default:
-		return w18P(o, fmt.Sprintf("What is the smallest prime factor of %d?", n), strconv.Itoa(small), fmt.Sprintf("The factorisation is %d times %d, so the smallest prime factor is %d.", p, q, small), f)
+		return w18P(o, fmt.Sprintf("Qual é o menor fator primo de %d?", n), strconv.Itoa(small), fmt.Sprintf("A fatoração é %d vezes %d, então o menor fator primo é %d.", p, q, small), f)
 	}
 }
 
@@ -899,12 +899,12 @@ func w18UniversalHashing(o int) generator.Problem {
 	w18I(f, "x", x)
 	switch o {
 	case 1:
-		return w18P(o, fmt.Sprintf("A universal hash family uses h(x) = ((%d x + %d) mod %d) mod %d. What is h(%d)?", a, b, p, m, x), strconv.Itoa(h), fmt.Sprintf("Reduce %d x plus %d modulo %d, then reduce the result modulo %d, giving %d.", a, b, p, m, h), f)
+		return w18P(o, fmt.Sprintf("Uma família de hash universal usa h(x) = ((%d x + %d) mod %d) mod %d. Qual é h(%d)?", a, b, p, m, x), strconv.Itoa(h), fmt.Sprintf("Reduza %d x mais %d módulo %d, depois reduza o resultado módulo %d, obtendo %d.", a, b, p, m, h), f)
 	case 2:
 		ans := p * (p - 1)
-		return w18P(o, fmt.Sprintf("The family h(x) = ((a x + b) mod p) mod m uses a prime p=%d, a nonzero a and any b. How many functions are in the family?", p), strconv.Itoa(ans), fmt.Sprintf("There are p minus one choices for a and p choices for b, giving %d.", ans), f)
+		return w18P(o, fmt.Sprintf("A família h(x) = ((a x + b) mod p) mod m usa um primo p=%d, um a não nulo e qualquer b. Quantas funções há na família?", p), strconv.Itoa(ans), fmt.Sprintf("Há p menos um escolhas para a e p escolhas para b, dando %d.", ans), f)
 	default:
-		return w18P(o, fmt.Sprintf("In a universal family with table size m=%d, what is the upper bound on the collision probability of two distinct keys, written with denominator m?", m), strconv.Itoa(m), fmt.Sprintf("The bound is one over m, so the denominator is %d.", m), f)
+		return w18P(o, fmt.Sprintf("Em uma família universal com tamanho de tabela m=%d, qual é o limite superior da probabilidade de colisão de duas chaves distintas, escrito com denominador m?", m), strconv.Itoa(m), fmt.Sprintf("O limite é um sobre m, então o denominador é %d.", m), f)
 	}
 }
 
@@ -918,7 +918,7 @@ func w18ThreeSquares(o int) generator.Problem {
 	w18I(f, "n", n)
 	switch o {
 	case 1:
-		return w18P(o, fmt.Sprintf("What is %d modulo eight?", n), strconv.Itoa(n%8), fmt.Sprintf("Divide %d by eight; the remainder is %d.", n, n%8), f)
+		return w18P(o, fmt.Sprintf("Quanto é %d módulo oito?", n), strconv.Itoa(n%8), fmt.Sprintf("Divida %d por oito; o resto é %d.", n, n%8), f)
 	case 2:
 		m := n
 		for m%4 == 0 {
@@ -928,13 +928,13 @@ func w18ThreeSquares(o int) generator.Problem {
 		if m%8 == 7 {
 			ans = 0
 		}
-		return w18P(o, fmt.Sprintf("Legendre's theorem says %d is a sum of three squares unless its odd part is seven modulo eight. Is it representable? Answer 1 for yes and 0 for no.", n), strconv.Itoa(ans), fmt.Sprintf("Divide out powers of four, leaving %d, whose residue modulo eight is %d.", m, m%8), f)
+		return w18P(o, fmt.Sprintf("O teorema de Legendre diz que %d é uma soma de três quadrados a menos que sua parte ímpar seja sete módulo oito. Ele é representável? Responda 1 para sim e 0 para não.", n), strconv.Itoa(ans), fmt.Sprintf("Divida as potências de quatro, restando %d, cujo resíduo módulo oito é %d.", m, m%8), f)
 	default:
 		m := n
 		for m%4 == 0 {
 			m /= 4
 		}
-		return w18P(o, fmt.Sprintf("After removing every factor of four from %d, what is the remaining residue modulo eight?", n), strconv.Itoa(m%8), fmt.Sprintf("The odd part is %d, and its residue modulo eight is %d.", m, m%8), f)
+		return w18P(o, fmt.Sprintf("Depois de remover todos os fatores de quatro de %d, qual é o resíduo restante módulo oito?", n), strconv.Itoa(m%8), fmt.Sprintf("A parte ímpar é %d, e seu resíduo módulo oito é %d.", m, m%8), f)
 	}
 }
 
@@ -945,13 +945,13 @@ func w18Waring(o int) generator.Problem {
 	w18I(f, "k", k)
 	switch o {
 	case 1:
-		return w18P(o, fmt.Sprintf("Waring's function g(k) is two to the k plus the floor of three halves to the k minus two. What is g(%d)?", k), strconv.Itoa(g), fmt.Sprintf("Compute two to the %d plus the floor of three halves to the %d minus two, giving %d.", k, k, g), f)
+		return w18P(o, fmt.Sprintf("A função de Waring g(k) é dois elevado a k mais o piso de três meios elevado a k menos dois. Quanto é g(%d)?", k), strconv.Itoa(g), fmt.Sprintf("Calcule dois elevado a %d mais o piso de três meios elevado a %d menos dois, obtendo %d.", k, k, g), f)
 	case 2:
 		ans := w18IPow(2, k)
-		return w18P(o, fmt.Sprintf("In the formula for g(%d), what is two to the k?", k), strconv.Itoa(ans), fmt.Sprintf("Two to the power %d is %d.", k, ans), f)
+		return w18P(o, fmt.Sprintf("Na fórmula para g(%d), quanto é dois elevado a k?", k), strconv.Itoa(ans), fmt.Sprintf("Dois elevado a %d é %d.", k, ans), f)
 	default:
 		ans := w18IPow(3, k) / w18IPow(2, k)
-		return w18P(o, fmt.Sprintf("In the formula for g(%d), what is the floor of three halves to the k?", k), strconv.Itoa(ans), fmt.Sprintf("Three to the %d divided by two to the %d, rounded down, is %d.", k, k, ans), f)
+		return w18P(o, fmt.Sprintf("Na fórmula para g(%d), quanto é o piso de três meios elevado a k?", k), strconv.Itoa(ans), fmt.Sprintf("Três elevado a %d dividido por dois elevado a %d, arredondado para baixo, é %d.", k, k, ans), f)
 	}
 }
 
@@ -967,13 +967,13 @@ func w18Markov(o int) generator.Problem {
 	switch o {
 	case 1:
 		ans := x*x + y*y + z*z
-		return w18P(o, fmt.Sprintf("Check the Markov triple (%d, %d, %d): what is the sum of the three squares?", x, y, z), strconv.Itoa(ans), fmt.Sprintf("Square each entry and add, giving %d.", ans), f)
+		return w18P(o, fmt.Sprintf("Verifique o terno de Markov (%d, %d, %d): qual é a soma dos três quadrados?", x, y, z), strconv.Itoa(ans), fmt.Sprintf("Eleve cada entrada ao quadrado e some, obtendo %d.", ans), f)
 	case 2:
 		ans := 3 * x * y
-		return w18P(o, fmt.Sprintf("For the Markov triple (%d, %d, %d), what is three times the product of the first two entries, the quantity the third entry must divide?", x, y, z), strconv.Itoa(ans), fmt.Sprintf("Three times %d times %d is %d.", x, y, ans), f)
+		return w18P(o, fmt.Sprintf("Para o terno de Markov (%d, %d, %d), quanto é três vezes o produto das duas primeiras entradas, a quantidade que a terceira entrada deve dividir?", x, y, z), strconv.Itoa(ans), fmt.Sprintf("Três vezes %d vezes %d é %d.", x, y, ans), f)
 	default:
 		ans := 3*x*y - z
-		return w18P(o, fmt.Sprintf("Starting from the Markov triple (%d, %d, %d), Vieta jumping fixes the first two entries and replaces the third by the other root. What is that new entry?", x, y, z), strconv.Itoa(ans), fmt.Sprintf("The two roots sum to 3xy = %d, so the other root is %d.", 3*x*y, ans), f)
+		return w18P(o, fmt.Sprintf("Partindo do terno de Markov (%d, %d, %d), o salto de Vieta fixa as duas primeiras entradas e substitui a terceira pela outra raiz. Qual é essa nova entrada?", x, y, z), strconv.Itoa(ans), fmt.Sprintf("As duas raízes somam 3xy = %d, então a outra raiz é %d.", 3*x*y, ans), f)
 	}
 }
 
@@ -986,10 +986,10 @@ func w18Mordell(o int) generator.Problem {
 	switch o {
 	case 1:
 		ans := x*x*x + k
-		return w18P(o, fmt.Sprintf("For the Mordell equation y squared equals x cubed plus %d, what is the right-hand side at x=%d?", k, x), strconv.Itoa(ans), fmt.Sprintf("%d cubed plus %d is %d.", x, k, ans), f)
+		return w18P(o, fmt.Sprintf("Para a equação de Mordell y ao quadrado igual a x ao cubo mais %d, qual é o lado direito em x=%d?", k, x), strconv.Itoa(ans), fmt.Sprintf("%d ao cubo mais %d é %d.", x, k, ans), f)
 	case 2:
 		ans := 432 * k * k
-		return w18P(o, fmt.Sprintf("The discriminant of the elliptic curve y squared equals x cubed plus %d has absolute value 432 k squared. What is it?", k), strconv.Itoa(ans), fmt.Sprintf("Multiply 432 by %d squared, giving %d.", k, ans), f)
+		return w18P(o, fmt.Sprintf("O discriminante da curva elíptica y ao quadrado igual a x ao cubo mais %d tem valor absoluto 432 k ao quadrado. Quanto é?", k), strconv.Itoa(ans), fmt.Sprintf("Multiplique 432 por %d ao quadrado, obtendo %d.", k, ans), f)
 	default:
 		count := 0
 		for xx := 0; xx <= 10; xx++ {
@@ -999,7 +999,7 @@ func w18Mordell(o int) generator.Problem {
 				count++
 			}
 		}
-		return w18P(o, fmt.Sprintf("For k=%d and x from zero to ten, how many values of x make x cubed plus k a perfect square?", k), strconv.Itoa(count), fmt.Sprintf("Testing the eleven values and checking each square gives %d solutions.", count), f)
+		return w18P(o, fmt.Sprintf("Para k=%d e x de zero a dez, quantos valores de x fazem x ao cubo mais k ser um quadrado perfeito?", k), strconv.Itoa(count), fmt.Sprintf("Testando os onze valores e verificando cada quadrado, obtêm-se %d soluções.", count), f)
 	}
 }
 
@@ -1012,13 +1012,13 @@ func w18Catalan(o int) generator.Problem {
 	switch o {
 	case 1:
 		ans := w18IPow(a, 2)
-		return w18P(o, fmt.Sprintf("For the Catalan-type expression a squared minus b cubed with a=%d and b=%d, what is a squared?", a, b), strconv.Itoa(ans), fmt.Sprintf("%d squared is %d.", a, ans), f)
+		return w18P(o, fmt.Sprintf("Para a expressão do tipo Catalan a ao quadrado menos b ao cubo com a=%d e b=%d, quanto é a ao quadrado?", a, b), strconv.Itoa(ans), fmt.Sprintf("%d ao quadrado é %d.", a, ans), f)
 	case 2:
 		ans := w18IPow(b, 3)
-		return w18P(o, fmt.Sprintf("For a=%d and b=%d, what is b cubed?", a, b), strconv.Itoa(ans), fmt.Sprintf("%d cubed is %d.", b, ans), f)
+		return w18P(o, fmt.Sprintf("Para a=%d e b=%d, quanto é b ao cubo?", a, b), strconv.Itoa(ans), fmt.Sprintf("%d ao cubo é %d.", b, ans), f)
 	default:
 		ans := w18IPow(a, 2) - w18IPow(b, 3)
-		return w18P(o, fmt.Sprintf("For a=%d and b=%d, what is a squared minus b cubed, the quantity that Catalan's conjecture controls?", a, b), strconv.Itoa(ans), fmt.Sprintf("%d minus %d is %d.", w18IPow(a, 2), w18IPow(b, 3), ans), f)
+		return w18P(o, fmt.Sprintf("Para a=%d e b=%d, quanto é a ao quadrado menos b ao cubo, a quantidade que a conjectura de Catalan controla?", a, b), strconv.Itoa(ans), fmt.Sprintf("%d menos %d é %d.", w18IPow(a, 2), w18IPow(b, 3), ans), f)
 	}
 }
 
@@ -1043,13 +1043,13 @@ func w18ABC(o int) generator.Problem {
 	w18I(f, "c", c)
 	switch o {
 	case 1:
-		return w18P(o, fmt.Sprintf("For the triple %d plus %d equals %d, what is the radical of the product abc?", a, b, c), strconv.Itoa(rad), fmt.Sprintf("Multiply the distinct primes dividing %d, %d and %d, giving %d.", a, b, c, rad), f)
+		return w18P(o, fmt.Sprintf("Para o terno %d mais %d igual a %d, qual é o radical do produto abc?", a, b, c), strconv.Itoa(rad), fmt.Sprintf("Multiplique os primos distintos que dividem %d, %d e %d, obtendo %d.", a, b, c, rad), f)
 	case 2:
 		ans := len(counts)
-		return w18P(o, fmt.Sprintf("For the triple %d plus %d equals %d, how many distinct primes divide the product abc?", a, b, c), strconv.Itoa(ans), fmt.Sprintf("Factoring the three parts together gives %d distinct primes.", ans), f)
+		return w18P(o, fmt.Sprintf("Para o terno %d mais %d igual a %d, quantos primos distintos dividem o produto abc?", a, b, c), strconv.Itoa(ans), fmt.Sprintf("Fatorar as três partes juntas dá %d primos distintos.", ans), f)
 	default:
 		ans := c - rad
-		return w18P(o, fmt.Sprintf("For the triple %d plus %d equals %d, what is c minus the radical of abc?", a, b, c), strconv.Itoa(ans), fmt.Sprintf("The radical is %d, so c minus it is %d.", rad, ans), f)
+		return w18P(o, fmt.Sprintf("Para o terno %d mais %d igual a %d, qual é c menos o radical de abc?", a, b, c), strconv.Itoa(ans), fmt.Sprintf("O radical é %d, então c menos ele é %d.", rad, ans), f)
 	}
 }
 
@@ -1064,19 +1064,19 @@ func w18Taxicab(o int) generator.Problem {
 		f := map[string]string{}
 		w18I(f, "a", pr[0])
 		w18I(f, "b", pr[1])
-		return w18P(o, fmt.Sprintf("What is %d cubed plus %d cubed?", pr[0], pr[1]), strconv.Itoa(ans), fmt.Sprintf("The two cubes add to %d.", ans), f)
+		return w18P(o, fmt.Sprintf("Quanto é %d ao cubo mais %d ao cubo?", pr[0], pr[1]), strconv.Itoa(ans), fmt.Sprintf("Os dois cubos somam %d.", ans), f)
 	case 2:
 		ans := pr[1]*pr[1]*pr[1] - pr[0]*pr[0]*pr[0]
 		f := map[string]string{}
 		w18I(f, "a", pr[0])
 		w18I(f, "b", pr[1])
-		return w18P(o, fmt.Sprintf("In the representation %d cubed plus %d cubed, what is the difference between the larger cube and the smaller one?", pr[0], pr[1]), strconv.Itoa(ans), fmt.Sprintf("The cube of %d minus the cube of %d is %d.", pr[1], pr[0], ans), f)
+		return w18P(o, fmt.Sprintf("Na representação %d ao cubo mais %d ao cubo, qual é a diferença entre o cubo maior e o menor?", pr[0], pr[1]), strconv.Itoa(ans), fmt.Sprintf("O cubo de %d menos o cubo de %d é %d.", pr[1], pr[0], ans), f)
 	default:
 		ans := pr[1] - pr[0] - 1
 		f := map[string]string{}
 		w18I(f, "a", pr[0])
 		w18I(f, "b", pr[1])
-		return w18P(o, fmt.Sprintf("How many perfect cubes lie strictly between %d cubed and %d cubed?", pr[0], pr[1]), strconv.Itoa(ans), fmt.Sprintf("The cubes are those of the integers from %d to %d exclusive, which is %d values.", pr[0]+1, pr[1], ans), f)
+		return w18P(o, fmt.Sprintf("Quantos cubos perfeitos estão estritamente entre %d ao cubo e %d ao cubo?", pr[0], pr[1]), strconv.Itoa(ans), fmt.Sprintf("Os cubos são os dos inteiros de %d a %d exclusive, o que dá %d valores.", pr[0]+1, pr[1], ans), f)
 	}
 }
 
@@ -1092,13 +1092,13 @@ func w18Frobenius(o int) generator.Problem {
 	switch o {
 	case 1:
 		ans := a*b - a - b
-		return w18P(o, fmt.Sprintf("With coprime coin values %d and %d, what is the largest amount that cannot be formed?", a, b), strconv.Itoa(ans), fmt.Sprintf("The Frobenius number is ab minus a minus b, which is %d.", ans), f)
+		return w18P(o, fmt.Sprintf("Com valores de moedas coprimos %d e %d, qual é a maior quantia que não pode ser formada?", a, b), strconv.Itoa(ans), fmt.Sprintf("O número de Frobenius é ab menos a menos b, que é %d.", ans), f)
 	case 2:
 		ans := (a - 1) * (b - 1) / 2
-		return w18P(o, fmt.Sprintf("With coprime coin values %d and %d, how many positive amounts cannot be formed?", a, b), strconv.Itoa(ans), fmt.Sprintf("The gap count is (a-1)(b-1)/2, which is %d.", ans), f)
+		return w18P(o, fmt.Sprintf("Com valores de moedas coprimos %d e %d, quantas quantias positivas não podem ser formadas?", a, b), strconv.Itoa(ans), fmt.Sprintf("A contagem de lacunas é (a-1)(b-1)/2, que é %d.", ans), f)
 	default:
 		ans := a*b - a - b + 1
-		return w18P(o, fmt.Sprintf("With coprime coin values %d and %d, what is the smallest amount above the largest gap that can be formed?", a, b), strconv.Itoa(ans), fmt.Sprintf("The conductor is one more than the Frobenius number, giving %d.", ans), f)
+		return w18P(o, fmt.Sprintf("Com valores de moedas coprimos %d e %d, qual é a menor quantia acima da maior lacuna que pode ser formada?", a, b), strconv.Itoa(ans), fmt.Sprintf("O condutor é um a mais que o número de Frobenius, dando %d.", ans), f)
 	}
 }
 
@@ -1112,13 +1112,13 @@ func w18FermatLast(o int) generator.Problem {
 		}
 		f := map[string]string{}
 		w18I(f, "n", n)
-		return w18P(o, fmt.Sprintf("Does x to the %d plus y to the %d equal z to the %d have a solution in positive integers for exponent %d? Answer 1 for yes and 0 for no.", n, n, n, n), strconv.Itoa(ans), fmt.Sprintf("Only exponent two has solutions, so the answer is %d.", ans), f)
+		return w18P(o, fmt.Sprintf("x elevado a %d mais y elevado a %d igual a z elevado a %d tem solução em inteiros positivos para o expoente %d? Responda 1 para sim e 0 para não.", n, n, n, n), strconv.Itoa(ans), fmt.Sprintf("Apenas o expoente dois tem soluções, então a resposta é %d.", ans), f)
 	case 2:
 		n := w18N(3, 40)
 		ans := n - 2
 		f := map[string]string{}
 		w18I(f, "n", n)
-		return w18P(o, fmt.Sprintf("Fermat's last theorem excludes every exponent from three to %d. How many exponents does that rule out?", n), strconv.Itoa(ans), fmt.Sprintf("The exponents three through %d number %d.", n, ans), f)
+		return w18P(o, fmt.Sprintf("O último teorema de Fermat exclui todos os expoentes de três a %d. Quantos expoentes isso elimina?", n), strconv.Itoa(ans), fmt.Sprintf("Os expoentes de três a %d são %d.", n, ans), f)
 	default:
 		z := w18N(10, 40)
 		count := 0
@@ -1133,7 +1133,7 @@ func w18FermatLast(o int) generator.Problem {
 		}
 		f := map[string]string{}
 		w18I(f, "z", z)
-		return w18P(o, fmt.Sprintf("How many Pythagorean triples with 1 <= x < y < z and z at most %d are there?", z), strconv.Itoa(count), fmt.Sprintf("Enumerating the triples up to hypotenuse %d gives %d.", z, count), f)
+		return w18P(o, fmt.Sprintf("Quantos ternos pitagóricos com 1 <= x < y < z e z no máximo %d existem?", z), strconv.Itoa(count), fmt.Sprintf("Enumerar os ternos até a hipotenusa %d dá %d.", z, count), f)
 	}
 }
 
@@ -1143,7 +1143,7 @@ func w18FourCubes(o int) generator.Problem {
 		n := w18N(1, 100)
 		f := map[string]string{}
 		w18I(f, "n", n)
-		return w18P(o, fmt.Sprintf("A cube is congruent to zero, one or minus one modulo nine. What is %d modulo nine?", n), strconv.Itoa(n%9), fmt.Sprintf("The remainder of %d modulo nine is %d.", n, n%9), f)
+		return w18P(o, fmt.Sprintf("Um cubo é congruente a zero, um ou menos um módulo nove. Qual é %d módulo nove?", n), strconv.Itoa(n%9), fmt.Sprintf("O resto de %d módulo nove é %d.", n, n%9), f)
 	case 2:
 		n := w18N(1, 100)
 		ans := 0
@@ -1152,7 +1152,7 @@ func w18FourCubes(o int) generator.Problem {
 		}
 		f := map[string]string{}
 		w18I(f, "n", n)
-		return w18P(o, fmt.Sprintf("Is %d excluded from being a sum of four cubes by the modulo-nine obstruction? Answer 1 for yes and 0 for no.", n), strconv.Itoa(ans), fmt.Sprintf("The residue modulo nine is %d, and only four and five are excluded.", n%9), f)
+		return w18P(o, fmt.Sprintf("%d é excluído de ser uma soma de quatro cubos pela obstrução módulo nove? Responda 1 para sim e 0 para não.", n), strconv.Itoa(ans), fmt.Sprintf("O resíduo módulo nove é %d, e apenas quatro e cinco são excluídos.", n%9), f)
 	default:
 		x := w18N(-3, 3)
 		y := w18N(-3, 3)
@@ -1164,6 +1164,6 @@ func w18FourCubes(o int) generator.Problem {
 		w18I(f, "y", y)
 		w18I(f, "z", z)
 		w18I(f, "w", w)
-		return w18P(o, fmt.Sprintf("What is %d cubed plus %d cubed plus %d cubed plus %d cubed?", x, y, z, w), strconv.Itoa(ans), fmt.Sprintf("The four signed cubes sum to %d.", ans), f)
+		return w18P(o, fmt.Sprintf("Quanto é %d ao cubo mais %d ao cubo mais %d ao cubo mais %d ao cubo?", x, y, z, w), strconv.Itoa(ans), fmt.Sprintf("Os quatro cubos com sinal somam %d.", ans), f)
 	}
 }

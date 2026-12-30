@@ -3,7 +3,7 @@ package gametheory
 var mechanismsConcepts = []concept{
 	{
 		id:    "games.mech.social_choice",
-		label: "Social choice rules and Condorcet paradox",
+		label: "Regras de escolha social e o paradoxo de Condorcet",
 		families: [3]family{
 			{
 				kind:   "mech_sc_pairwise_count",
@@ -11,8 +11,8 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return choose(p["m"], 2)
 				},
-				question:    "A social choice problem has {m} alternatives. Find the number of unordered pairwise majority contests that must be resolved.",
-				explanation: "Every unordered pair of alternatives gives one pairwise contest, so the count is {m}·({m}-1)/2 = {answer}.",
+				question:    "Um problema de escolha social tem {m} alternativas. Encontre o número de disputas majoritárias pareadas não ordenadas que devem ser resolvidas.",
+				explanation: "Cada par não ordenado de alternativas gera uma disputa pareada, então a contagem é {m}·({m}-1)/2 = {answer}.",
 			},
 			{
 				kind:   "mech_sc_borda_points",
@@ -24,8 +24,8 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["m"] - p["r"]
 				},
-				question:    "In a Borda count election with {m} candidates, the candidate ranked at position {r} counting from 1 receives points equal to the number of candidates below it. Find its Borda score.",
-				explanation: "The first-ranked candidate receives {m}-1 points and the score falls by one per rank. At position {r} the score is {m}-{r} = {answer}.",
+				question:    "Em uma eleição por contagem de Borda com {m} candidatos, o candidato classificado na posição {r}, contando a partir de 1, recebe pontos iguais ao número de candidatos abaixo dele. Encontre sua pontuação de Borda.",
+				explanation: "O candidato em primeiro lugar recebe {m}-1 pontos e a pontuação cai uma unidade por posição. Na posição {r}, a pontuação é {m}-{r} = {answer}.",
 			},
 			{
 				kind:   "mech_sc_pairwise_margin",
@@ -36,14 +36,14 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["a"] + p["c"] - p["b"]
 				},
-				question:    "In a three-alternative election, {a} percent of voters rank A over B over C, {b} percent rank B over C over A and {c} percent rank C over A over B. Find A's pairwise majority margin over B in percentage points.",
-				explanation: "Voters of the first and third types prefer A to B, totaling {a}+{c} percent, while {b} percent prefer B to A. The margin is {a}+{c}-{b} = {answer} percentage points.",
+				question:    "Em uma eleição com três alternativas, {a} por cento dos eleitores ordenam A acima de B acima de C, {b} por cento ordenam B acima de C acima de A e {c} por cento ordenam C acima de A acima de B. Encontre a margem de maioria pareada de A sobre B em pontos percentuais.",
+				explanation: "Os eleitores do primeiro e do terceiro tipos preferem A a B, totalizando {a}+{c} por cento, enquanto {b} por cento preferem B a A. A margem é {a}+{c}-{b} = {answer} pontos percentuais.",
 			},
 		},
 	},
 	{
 		id:    "games.mech.arrow_impossibility",
-		label: "Arrow's impossibility theorem",
+		label: "Teorema da impossibilidade de Arrow",
 		families: [3]family{
 			{
 				kind:   "mech_arrow_pairwise_checks",
@@ -51,8 +51,8 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["m"] * (p["m"] - 1)
 				},
-				question:    "Arrow's independence of irrelevant alternatives axiom constrains how the social ranking of each pair of alternatives depends on individual rankings. With {m} alternatives, find the number of ordered pairs of distinct alternatives subject to this axiom.",
-				explanation: "Each of the {m} alternatives can be paired with any of the other {m}-1 in order, so the count is {m}·({m}-1) = {answer}.",
+				question:    "O axioma da independência de alternativas irrelevantes de Arrow restringe como a ordenação social de cada par de alternativas depende das ordenações individuais. Com {m} alternativas, encontre o número de pares ordenados de alternativas distintas sujeitos a esse axioma.",
+				explanation: "Cada uma das {m} alternativas pode ser pareada com qualquer uma das outras {m}-1 em ordem, então a contagem é {m}·({m}-1) = {answer}.",
 			},
 			{
 				kind:   "mech_arrow_rank_position_count",
@@ -65,8 +65,8 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return fact(p["m"] - 1)
 				},
-				question:    "Among all strict rankings of {m} alternatives, find the number that place a designated alternative at rank {r} counting from the top.",
-				explanation: "Fixing the designated alternative at rank {r} leaves the remaining {m}-1 alternatives to be ordered arbitrarily, giving ({m}-1)! = {answer} rankings.",
+				question:    "Entre todas as ordenações estritas de {m} alternativas, encontre o número daquelas que colocam uma alternativa designada na posição {r}, contando a partir do topo.",
+				explanation: "Fixar a alternativa designada na posição {r} deixa as {m}-1 alternativas restantes para serem ordenadas arbitrariamente, dando ({m}-1)! = {answer} ordenações.",
 			},
 			{
 				kind:   "mech_arrow_dictators",
@@ -74,14 +74,14 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["n"]
 				},
-				question:    "Arrow's theorem says that with at least three alternatives a social welfare function satisfying unanimity and independence of irrelevant alternatives must be dictatorial. With {n} voters, find the number of dictatorial social welfare functions obtainable by choosing one voter as dictator.",
-				explanation: "Each possible choice of dictator among the {n} voters defines one dictatorial social welfare function, so there are {answer} such functions.",
+				question:    "O teorema de Arrow diz que, com pelo menos três alternativas, uma função de bem-estar social que satisfaça unanimidade e independência de alternativas irrelevantes deve ser ditatorial. Com {n} eleitores, encontre o número de funções de bem-estar social ditatoriais obteníveis escolhendo um eleitor como ditador.",
+				explanation: "Cada escolha possível de ditador entre os {n} eleitores define uma função de bem-estar social ditatorial, então há {answer} tais funções.",
 			},
 		},
 	},
 	{
 		id:    "games.mech.gibbard_satterthwaite",
-		label: "Strategy-proofness and Gibbard-Satterthwaite",
+		label: "Estratégia à prova de manipulação e Gibbard-Satterthwaite",
 		families: [3]family{
 			{
 				kind:   "mech_gs_dictators",
@@ -89,8 +89,8 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["n"]
 				},
-				question:    "Gibbard-Satterthwaite says an onto strategy-proof social choice function with at least three outcomes must be dictatorial. With {n} voters, find the number of dictatorial social choice functions available.",
-				explanation: "One dictatorial rule exists for each possible dictator among the {n} voters, giving {answer} rules.",
+				question:    "Gibbard-Satterthwaite diz que uma função de escolha social sobrejetora e à prova de manipulação com pelo menos três resultados deve ser ditatorial. Com {n} eleitores, encontre o número de funções de escolha social ditatoriais disponíveis.",
+				explanation: "Existe uma regra ditatorial para cada possível ditador entre os {n} eleitores, dando {answer} regras.",
 			},
 			{
 				kind:   "mech_gs_coalitions",
@@ -98,8 +98,8 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return choose(p["n"], p["k"])
 				},
-				question:    "A coalition of {k} voters among {n} voters coordinates a profitable misreport. Find the number of possible coalitions of that size.",
-				explanation: "Choosing {k} voters from {n} without regard to order gives the binomial coefficient {answer}.",
+				question:    "Uma coalizão de {k} eleitores entre {n} eleitores coordena uma declaração falsa lucrativa. Encontre o número de coalizões possíveis desse tamanho.",
+				explanation: "Escolher {k} eleitores entre {n} sem considerar a ordem dá o coeficiente binomial {answer}.",
 			},
 			{
 				kind:   "mech_gs_manip_gain",
@@ -111,14 +111,14 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["v"] - p["u"]
 				},
-				question:    "A voter obtains utility {u} by reporting truthfully and utility {v} by submitting a manipulative report. Find the utility gain from manipulation.",
-				explanation: "The gain is the manipulated utility minus the truthful utility, {v}-{u} = {answer}.",
+				question:    "Um eleitor obtém utilidade {u} ao declarar a verdade e utilidade {v} ao enviar uma declaração manipuladora. Encontre o ganho de utilidade da manipulação.",
+				explanation: "O ganho é a utilidade manipulada menos a utilidade verdadeira, {v}-{u} = {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.mech.revelation_principle",
-		label: "Direct mechanisms and the revelation principle",
+		label: "Mecanismos diretos e o princípio da revelação",
 		families: [3]family{
 			{
 				kind:   "mech_rev_type_profiles",
@@ -126,8 +126,8 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return ipow(p["T"], p["n"])
 				},
-				question:    "In a direct mechanism {n} agents each report one of {T} possible types. Find the number of type profiles the mechanism must handle.",
-				explanation: "Each of the {n} agents independently reports one of {T} types, giving {T} to the power n = {answer} type profiles.",
+				question:    "Em um mecanismo direto, {n} agentes relatam cada um um entre {T} tipos possíveis. Encontre o número de perfis de tipos que o mecanismo deve tratar.",
+				explanation: "Cada um dos {n} agentes relata independentemente um entre {T} tipos, dando {T} elevado a n = {answer} perfis de tipos.",
 			},
 			{
 				kind:   "mech_rev_ic_constraints",
@@ -135,8 +135,8 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["n"] * p["T"] * (p["T"] - 1)
 				},
-				question:    "In a direct mechanism with {n} agents, each agent has {T} possible types and can misreport any of the other {T}-1 types. Find the total number of ex post incentive-compatibility comparisons.",
-				explanation: "Each agent has {T} truthful types with {T}-1 alternative misreports each, giving {T}·({T}-1) comparisons per agent and {n}·{T}·({T}-1) = {answer} overall.",
+				question:    "Em um mecanismo direto com {n} agentes, cada agente tem {T} tipos possíveis e pode relatar falsamente qualquer um dos outros {T}-1 tipos. Encontre o número total de comparações de compatibilidade de incentivos ex post.",
+				explanation: "Cada agente tem {T} tipos verdadeiros com {T}-1 relatos falsos alternativos cada, dando {T}·({T}-1) comparações por agente e {n}·{T}·({T}-1) = {answer} no total.",
 			},
 			{
 				kind:   "mech_rev_expected_utility",
@@ -150,14 +150,14 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return (p["p"]*p["u1"] + (100-p["p"])*p["u2"]) / 100
 				},
-				question:    "A direct mechanism gives an agent utility {u1} in state 1 and {u2} in state 2, where state 1 occurs with probability {p} percent. Find the agent's expected utility from truthful reporting.",
-				explanation: "Expected utility is the probability-weighted average ({p}·{u1}+(100-{p})·{u2})/100 = {answer}.",
+				question:    "Um mecanismo direto dá a um agente utilidade {u1} no estado 1 e {u2} no estado 2, em que o estado 1 ocorre com probabilidade de {p} por cento. Encontre a utilidade esperada do agente ao declarar a verdade.",
+				explanation: "A utilidade esperada é a média ponderada pelas probabilidades ({p}·{u1}+(100-{p})·{u2})/100 = {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.mech.vickrey_second_price",
-		label: "Second-price Vickrey and ascending English auctions",
+		label: "Leilões de Vickrey de segundo preço e leilão inglês ascendente",
 		families: [3]family{
 			{
 				kind:   "mech_vickrey_payment",
@@ -169,8 +169,8 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["s"]
 				},
-				question:    "A second-price sealed-bid auction has {n} bidders. The highest bid is {h} and the second-highest bid is {s}. Find the price paid by the winner.",
-				explanation: "In a second-price auction the winner pays the second-highest bid, which here is {answer}.",
+				question:    "Um leilão de segundo preço com lances selados tem {n} licitantes. O maior lance é {h} e o segundo maior lance é {s}. Encontre o preço pago pelo vencedor.",
+				explanation: "Em um leilão de segundo preço, o vencedor paga o segundo maior lance, que aqui é {answer}.",
 			},
 			{
 				kind:   "mech_vickrey_surplus",
@@ -178,8 +178,8 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return maxInt(0, p["v"]-p["r"])
 				},
-				question:    "A bidder values an item at {v} and the highest competing bid from rivals is {r} in a second-price auction. Find the bidder's surplus from bidding truthfully.",
-				explanation: "The bidder wins only when its value exceeds {r} and then pays {r}. The truthful surplus is max(0,{v}-{r}) = {answer}.",
+				question:    "Um licitante avalia um item em {v} e o maior lance concorrente dos rivais é {r} em um leilão de segundo preço. Encontre o excedente do licitante ao dar um lance verdadeiro.",
+				explanation: "O licitante vence apenas quando seu valor excede {r} e então paga {r}. O excedente verdadeiro é max(0,{v}-{r}) = {answer}.",
 			},
 			{
 				kind:   "mech_vickrey_next_bid",
@@ -191,14 +191,14 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["r"] + p["d"]
 				},
-				question:    "In an ascending English auction the standing bid is {r} and the required increment is {d}. A bidder values the item at {v}. Find the next bid that lets the bidder lead while staying within value.",
-				explanation: "The next allowable bid is the standing bid plus the increment, {r}+{d} = {answer}. Since this is below the value {v}, the bidder is willing to place it.",
+				question:    "Em um leilão inglês ascendente, o lance atual é {r} e o incremento exigido é {d}. Um licitante avalia o item em {v}. Encontre o próximo lance que permite ao licitante liderar permanecendo dentro do valor.",
+				explanation: "O próximo lance permitido é o lance atual mais o incremento, {r}+{d} = {answer}. Como este valor está abaixo do valor {v}, o licitante está disposto a fazê-lo.",
 			},
 		},
 	},
 	{
 		id:    "games.mech.first_price_dutch",
-		label: "First-price sealed-bid and Dutch auctions",
+		label: "Leilões de primeiro preço com lances selados e leilão holandês",
 		families: [3]family{
 			{
 				kind:   "mech_fpd_uniform_bid",
@@ -210,8 +210,8 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return (p["n"] - 1) * p["v"] / p["n"]
 				},
-				question:    "A first-price auction has {n} bidders whose values are independent and uniform on the interval from 0 to 1000. One bidder has value {v}. Find the symmetric equilibrium bid.",
-				explanation: "With uniform values the symmetric first-price equilibrium bid is (n-1)/n times value. Here that is ({n}-1)/{n}·{v} = {answer}.",
+				question:    "Um leilão de primeiro preço tem {n} licitantes cujos valores são independentes e uniformes no intervalo de 0 a 1000. Um licitante tem valor {v}. Encontre o lance de equilíbrio simétrico.",
+				explanation: "Com valores uniformes, o lance de equilíbrio simétrico de primeiro preço é (n-1)/n vezes o valor. Aqui isso é ({n}-1)/{n}·{v} = {answer}.",
 			},
 			{
 				kind:   "mech_fpd_surplus",
@@ -223,8 +223,8 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["v"] - p["b"]
 				},
-				question:    "A bidder with value {v} wins a first-price auction with bid {b}. Find the winner's surplus.",
-				explanation: "In a first-price auction the winner pays its own bid, so surplus is {v}-{b} = {answer}.",
+				question:    "Um licitante com valor {v} vence um leilão de primeiro preço com lance {b}. Encontre o excedente do vencedor.",
+				explanation: "Em um leilão de primeiro preço, o vencedor paga seu próprio lance, então o excedente é {v}-{b} = {answer}.",
 			},
 			{
 				kind:   "mech_fpd_dutch_price",
@@ -236,14 +236,14 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["P"] - p["d"]*p["t"]
 				},
-				question:    "A Dutch auction clock starts at price {P} and falls by {d} per second. Find the clock price after {t} seconds.",
-				explanation: "The clock loses {d} for each of {t} seconds, so the price is {P}-{d}·{t} = {answer}.",
+				question:    "Um relógio de leilão holandês começa no preço {P} e cai {d} por segundo. Encontre o preço do relógio após {t} segundos.",
+				explanation: "O relógio perde {d} a cada um dos {t} segundos, então o preço é {P}-{d}·{t} = {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.mech.revenue_equivalence",
-		label: "Revenue equivalence theorem",
+		label: "Teorema da equivalência de receita",
 		families: [3]family{
 			{
 				kind:   "mech_rev_uniform_revenue",
@@ -255,8 +255,8 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return (p["n"] - 1) * p["V"] / (p["n"] + 1)
 				},
-				question:    "A seller runs a symmetric independent private values auction with {n} bidders whose values are uniform on the interval from 0 to {V}. Find the expected revenue of the efficient auction guaranteed by revenue equivalence.",
-				explanation: "Expected revenue with {n} bidders and uniform values on [0,{V}] is {V}·({n}-1)/({n}+1), which equals {answer}.",
+				question:    "Um vendedor realiza um leilão simétrico de valores privados independentes com {n} licitantes cujos valores são uniformes no intervalo de 0 a {V}. Encontre a receita esperada do leilão eficiente garantida pela equivalência de receita.",
+				explanation: "A receita esperada com {n} licitantes e valores uniformes em [0,{V}] é {V}·({n}-1)/({n}+1), que é igual a {answer}.",
 			},
 			{
 				kind:   "mech_reveq_utility",
@@ -272,8 +272,8 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["p"]*p["v"]/100 - p["m"]
 				},
-				question:    "In a symmetric auction a bidder with value {v} wins with probability {p} percent and has expected payment {m}. Find the bidder's expected utility.",
-				explanation: "Expected value received is {p} percent of {v}, and subtracting expected payment {m} gives {answer}.",
+				question:    "Em um leilão simétrico, um licitante com valor {v} vence com probabilidade de {p} por cento e tem pagamento esperado {m}. Encontre a utilidade esperada do licitante.",
+				explanation: "O valor esperado recebido é {p} por cento de {v}, e subtrair o pagamento esperado {m} dá {answer}.",
 			},
 			{
 				kind:   "mech_rev_reserve_payment",
@@ -285,14 +285,14 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return maxInt(p["r"], p["s"])
 				},
-				question:    "A second-price auction has reserve price {r}. The highest bid is {h} and the second-highest bid is {s}. Find the price paid by the winner.",
-				explanation: "The winner pays the larger of the reserve price and the second-highest bid, which is max({r},{s}) = {answer}.",
+				question:    "Um leilão de segundo preço tem preço de reserva {r}. O maior lance é {h} e o segundo maior lance é {s}. Encontre o preço pago pelo vencedor.",
+				explanation: "O vencedor paga o maior entre o preço de reserva e o segundo maior lance, que é max({r},{s}) = {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.mech.myerson_optimal",
-		label: "Virtual valuations and Myerson optimal auctions",
+		label: "Valorações virtuais e leilões ótimos de Myerson",
 		families: [3]family{
 			{
 				kind:   "mech_myerson_virtual",
@@ -304,8 +304,8 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return 2*p["v"] - p["V"]
 				},
-				question:    "For a bidder whose value is uniform on the interval from 0 to {V}, the virtual valuation is 2v-{V}. Find the virtual valuation at value v={v}.",
-				explanation: "Substituting v={v} into 2v-{V} gives {answer}. A negative value means the bidder is below the reserve threshold.",
+				question:    "Para um licitante cujo valor é uniforme no intervalo de 0 a {V}, a valoração virtual é 2v-{V}. Encontre a valoração virtual no valor v={v}.",
+				explanation: "Substituir v={v} em 2v-{V} dá {answer}. Um valor negativo significa que o licitante está abaixo do limiar de reserva.",
 			},
 			{
 				kind:   "mech_myerson_reserve",
@@ -317,8 +317,8 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["V"] / 2
 				},
-				question:    "An auction has {n} bidders whose values are independent and uniform on the interval from 0 to {V}. Find the Myerson optimal reserve price.",
-				explanation: "For uniform values on [0,{V}] the virtual valuation 2v-{V} is zero at v={V}/2. Because the distribution is regular this reserve is optimal for any number of bidders, so it is {answer}.",
+				question:    "Um leilão tem {n} licitantes cujos valores são independentes e uniformes no intervalo de 0 a {V}. Encontre o preço de reserva ótimo de Myerson.",
+				explanation: "Para valores uniformes em [0,{V}], a valoração virtual 2v-{V} é zero em v={V}/2. Como a distribuição é regular, esta reserva é ótima para qualquer número de licitantes, então é {answer}.",
 			},
 			{
 				kind:   "mech_myerson_virtual_reserve",
@@ -331,14 +331,14 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return 2*p["v"] - p["V"]
 				},
-				question:    "For values uniform on [0,{V}] the Myerson optimal reserve is {r} and the virtual valuation is 2v-{V}. Find the virtual valuation at value v={v}.",
-				explanation: "Since {v} exceeds the reserve {r}, the virtual valuation is positive. Substituting gives 2·{v}-{V} = {answer}.",
+				question:    "Para valores uniformes em [0,{V}], a reserva ótima de Myerson é {r} e a valoração virtual é 2v-{V}. Encontre a valoração virtual no valor v={v}.",
+				explanation: "Como {v} excede a reserva {r}, a valoração virtual é positiva. Substituindo, obtém-se 2·{v}-{V} = {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.mech.vcg_mechanisms",
-		label: "Vickrey-Clarke-Groves mechanisms",
+		label: "Mecanismos de Vickrey-Clarke-Groves",
 		families: [3]family{
 			{
 				kind:   "mech_vcg_allocation_welfare",
@@ -346,8 +346,8 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return maxInt(p["a1"]+p["b2"], p["a2"]+p["b1"])
 				},
-				question:    "Two bidders must each receive one of two items. Bidder A values item 1 at {a1} and item 2 at {a2}; bidder B values item 1 at {b1} and item 2 at {b2}. Find the total welfare of the welfare-maximizing assignment.",
-				explanation: "Giving item 1 to A and item 2 to B yields {a1}+{b2}, while swapping yields {a2}+{b1}. The efficient welfare is the larger value, {answer}.",
+				question:    "Dois licitantes devem receber cada um um de dois itens. O licitante A avalia o item 1 em {a1} e o item 2 em {a2}; o licitante B avalia o item 1 em {b1} e o item 2 em {b2}. Encontre o bem-estar total da alocação que maximiza o bem-estar.",
+				explanation: "Dar o item 1 a A e o item 2 a B produz {a1}+{b2}, enquanto trocar produz {a2}+{b1}. O bem-estar eficiente é o maior valor, {answer}.",
 			},
 			{
 				kind:   "mech_vcg_payment",
@@ -360,8 +360,8 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return maxInt(p["b1"], p["b2"]) - p["b2"]
 				},
-				question:    "Bidder A values item 1 at {a1} and item 2 at {a2}; bidder B values item 1 at {b1} and item 2 at {b2}. In the efficient assignment A receives item 1 and B receives item 2. Find A's Vickrey-Clarke-Groves payment.",
-				explanation: "Without A, B would take the better of items 1 and 2, worth max({b1},{b2}). With A present B receives item 2 worth {b2}. A's payment is the externality max({b1},{b2})-{b2} = {answer}.",
+				question:    "O licitante A avalia o item 1 em {a1} e o item 2 em {a2}; o licitante B avalia o item 1 em {b1} e o item 2 em {b2}. Na alocação eficiente, A recebe o item 1 e B recebe o item 2. Encontre o pagamento de Vickrey-Clarke-Groves de A.",
+				explanation: "Sem A, B ficaria com o melhor entre os itens 1 e 2, valendo max({b1},{b2}). Com A presente, B recebe o item 2, que vale {b2}. O pagamento de A é a externalidade max({b1},{b2})-{b2} = {answer}.",
 			},
 			{
 				kind:   "mech_vcg_pivotal_payment",
@@ -374,14 +374,14 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["C"] - p["s"]
 				},
-				question:    "A public project costs {C}. Agent i values the project at {v}, while all other agents together value it at {s}. Project passage depends on agent i's report. Find agent i's pivotal Vickrey-Clarke-Groves payment.",
-				explanation: "Without agent i the project fails and the net surplus of others is zero. With agent i the project passes and the net surplus of others is {s}-{C}. The externality payment is {C}-{s} = {answer}.",
+				question:    "Um projeto público custa {C}. O agente i avalia o projeto em {v}, enquanto todos os outros agentes juntos o avaliam em {s}. A aprovação do projeto depende do relatório do agente i. Encontre o pagamento pivotal de Vickrey-Clarke-Groves do agente i.",
+				explanation: "Sem o agente i o projeto fracassa e o excedente líquido dos outros é zero. Com o agente i o projeto passa e o excedente líquido dos outros é {s}-{C}. O pagamento de externalidade é {C}-{s} = {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.mech.budget_balance_ms",
-		label: "Myerson-Satterthwaite bilateral trade impossibility",
+		label: "Impossibilidade de comércio bilateral de Myerson-Satterthwaite",
 		families: [3]family{
 			{
 				kind:   "mech_ms_gains_trade",
@@ -393,8 +393,8 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["b"] - p["s"]
 				},
-				question:    "A buyer values an object at {b} and the seller's cost of parting with it is {s}. Find the total gains from trade when trade occurs.",
-				explanation: "Total surplus from trade is buyer value minus seller cost, {b}-{s} = {answer}.",
+				question:    "Um comprador avalia um objeto em {b} e o custo do vendedor de se desfazer dele é {s}. Encontre os ganhos totais do comércio quando a troca ocorre.",
+				explanation: "O excedente total do comércio é o valor do comprador menos o custo do vendedor, {b}-{s} = {answer}.",
 			},
 			{
 				kind:   "mech_ms_split_surplus",
@@ -407,8 +407,8 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["b"] - p["p"]
 				},
-				question:    "A buyer values an object at {b}, the seller's cost is {s} and they agree to trade at price {p}. Find the buyer's surplus from trade.",
-				explanation: "Buyer surplus is value minus price, {b}-{p} = {answer}. The seller receives the remaining part of the total surplus.",
+				question:    "Um comprador avalia um objeto em {b}, o custo do vendedor é {s} e eles concordam em negociar ao preço {p}. Encontre o excedente do comprador com o comércio.",
+				explanation: "O excedente do comprador é o valor menos o preço, {b}-{p} = {answer}. O vendedor recebe a parte restante do excedente total.",
 			},
 			{
 				kind:   "mech_ms_expected_gains",
@@ -420,8 +420,8 @@ var mechanismsConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["V"] / 6
 				},
-				question:    "A buyer's value and a seller's cost are independent uniform random variables on the interval from 0 to {V}. Find the expected gains from trade E[max(buyer value - seller cost, 0)].",
-				explanation: "Integrating the positive part of the difference of two independent uniform variables on [0,{V}] gives {V}/6 = {answer}.",
+				question:    "O valor de um comprador e o custo de um vendedor são variáveis aleatórias uniformes independentes no intervalo de 0 a {V}. Encontre os ganhos esperados do comércio E[max(valor do comprador - custo do vendedor, 0)].",
+				explanation: "Integrar a parte positiva da diferença de duas variáveis uniformes independentes em [0,{V}] dá {V}/6 = {answer}.",
 			},
 		},
 	},

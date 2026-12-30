@@ -17,20 +17,20 @@ func genKinPressureKP1(cid string, kp int) generator.Problem {
 	pKPa := (rho * float64(vRms*vRms) / 3.0) / 1000.0
 	ans := fmtFloat2(pKPa)
 	q := fmt.Sprintf(
-		"An ideal gas has mass density %s kg/m³ and root-mean-square molecular speed %d m/s. Using the kinetic pressure relation $P = \\frac{1}{3}\\rho v_{\\text{rms}}^2$, find the gas pressure in kPa. Round to 2 decimal places.",
+		"Um gás ideal tem densidade de massa %s kg/m³ e velocidade quadrática média molecular %d m/s. Usando a relação cinética de pressão $P = \\frac{1}{3}\\rho v_{\\text{rms}}^2$, encontre a pressão do gás em kPa. Arredonde para 2 casas decimais.",
 		fmtClean(rho), vRms,
 	)
 	ex := fmt.Sprintf(
-		"Substituting gives $P = \\frac{1}{3}(%s)(%d^2) / 1000 = %s$ kPa.",
+		"Substituindo, obtém-se $P = \\frac{1}{3}(%s)(%d^2) / 1000 = %s$ kPa.",
 		fmtClean(rho), vRms, ans,
 	)
 	return mkProblem(cid, "kin_pressure_rho_vrms", kp, q, ans, ex, physMeta{
 		unit:           "kPa",
 		dimension:      "M L^-1 T^-2",
-		signConvention: "positive isotropic kinetic pressure P > 0",
+		signConvention: "pressão cinética isotrópica positiva P > 0",
 		coordinates:    "(rho, v_rms)",
-		modelValidity:  "dilute isotropic ideal gas undergoing elastic wall collisions",
-		limitingCase:   "v_rms -> 0 sends kinetic pressure P -> 0",
+		modelValidity:  "gás ideal diluído e isotrópico sofrendo colisões elásticas com a parede",
+		limitingCase:   "v_rms -> 0 leva a pressão cinética P -> 0",
 	}, map[string]string{
 		"rho":  fmtClean(rho),
 		"vrms": strconv.Itoa(vRms),
@@ -44,20 +44,20 @@ func genKinPressureKP2(cid string, kp int) generator.Problem {
 	uKJ := 1.5 * float64(n) * gasR * float64(tK) / 1000.0
 	ans := fmtFloat2(uKJ)
 	q := fmt.Sprintf(
-		"Find the total translational kinetic energy $U_{\\text{tr}} = \\frac{3}{2}nRT$ in kJ of %d mol of an ideal gas at %d K. Use $R = 8.314$ J/(mol·K) and round to 2 decimal places.",
+		"Encontre a energia cinética translacional total $U_{\\text{tr}} = \\frac{3}{2}nRT$ em kJ de %d mol de um gás ideal a %d K. Use $R = 8.314$ J/(mol·K) e arredonde para 2 casas decimais.",
 		n, tK,
 	)
 	ex := fmt.Sprintf(
-		"Evaluating $U_{\\text{tr}} = 1.5 \\times %d \\times 8.314 \\times %d / 1000 = %s$ kJ.",
+		"Calculando $U_{\\text{tr}} = 1.5 \\times %d \\times 8.314 \\times %d / 1000 = %s$ kJ.",
 		n, tK, ans,
 	)
 	return mkProblem(cid, "kin_trans_energy", kp, q, ans, ex, physMeta{
 		unit:           "kJ",
 		dimension:      "M L^2 T^-2",
-		signConvention: "positive translational kinetic energy U_tr > 0",
+		signConvention: "energia cinética translacional positiva U_tr > 0",
 		coordinates:    "(n, T)",
-		modelValidity:  "classical ideal gas in 3D thermal equilibrium",
-		limitingCase:   "T -> 0 sends classical translational energy to 0",
+		modelValidity:  "gás ideal clássico em equilíbrio térmico 3D",
+		limitingCase:   "T -> 0 leva a energia translacional clássica a 0",
 	}, map[string]string{
 		"n": strconv.Itoa(n),
 		"T": strconv.Itoa(tK),
@@ -71,20 +71,20 @@ func genKinPressureKP3(cid string, kp int) generator.Problem {
 	vRms := math.Sqrt(3.0 * gasR * float64(tK) / (float64(mG) / 1000.0))
 	ans := fmtFloat2(vRms)
 	q := fmt.Sprintf(
-		"Calculate the root-mean-square speed $v_{\\text{rms}} = \\sqrt{3RT/M}$ in m/s for ideal gas molecules of molar mass %d g/mol at %d K. Use $R = 8.314$ J/(mol·K) and round to 2 decimal places.",
+		"Calcule a velocidade quadrática média $v_{\\text{rms}} = \\sqrt{3RT/M}$ em m/s para moléculas de gás ideal de massa molar %d g/mol a %d K. Use $R = 8.314$ J/(mol·K) e arredonde para 2 casas decimais.",
 		mG, tK,
 	)
 	ex := fmt.Sprintf(
-		"Converting $M = %s$ kg/mol gives $v_{\\text{rms}} = \\sqrt{\\frac{3(8.314)(%d)}{%s}} = %s$ m/s.",
+		"Convertendo $M = %s$ kg/mol, obtém-se $v_{\\text{rms}} = \\sqrt{\\frac{3(8.314)(%d)}{%s}} = %s$ m/s.",
 		fmtClean(float64(mG)/1000.0), tK, fmtClean(float64(mG)/1000.0), ans,
 	)
 	return mkProblem(cid, "kin_vrms", kp, q, ans, ex, physMeta{
 		unit:           "m/s",
 		dimension:      "L T^-1",
-		signConvention: "positive molecular speed v_rms > 0",
+		signConvention: "velocidade molecular positiva v_rms > 0",
 		coordinates:    "(M, T)",
-		modelValidity:  "non-relativistic classical ideal gas",
-		limitingCase:   "heavier molar mass M reduces v_rms as M^(-1/2)",
+		modelValidity:  "gás ideal clássico não relativístico",
+		limitingCase:   "massa molar M maior reduz v_rms como M^(-1/2)",
 	}, map[string]string{
 		"mG": strconv.Itoa(mG),
 		"T":  strconv.Itoa(tK),
@@ -100,20 +100,20 @@ func genMBDistKP1(cid string, kp int) generator.Problem {
 	vP := math.Sqrt(2.0 * gasR * float64(tK) / (float64(mG) / 1000.0))
 	ans := fmtFloat2(vP)
 	q := fmt.Sprintf(
-		"An ideal gas of molar mass %d g/mol is in thermal equilibrium at %d K. Using $R = 8.314$ J/(mol·K), find its most probable speed $v_p = \\sqrt{2RT/M}$ in m/s. Round to 2 decimal places.",
+		"Um gás ideal de massa molar %d g/mol está em equilíbrio térmico a %d K. Usando $R = 8.314$ J/(mol·K), encontre sua velocidade mais provável $v_p = \\sqrt{2RT/M}$ em m/s. Arredonde para 2 casas decimais.",
 		mG, tK,
 	)
 	ex := fmt.Sprintf(
-		"With $M = %s$ kg/mol, $v_p = \\sqrt{\\frac{2(8.314)(%d)}{%s}} = %s$ m/s.",
+		"Com $M = %s$ kg/mol, $v_p = \\sqrt{\\frac{2(8.314)(%d)}{%s}} = %s$ m/s.",
 		fmtClean(float64(mG)/1000.0), tK, fmtClean(float64(mG)/1000.0), ans,
 	)
 	return mkProblem(cid, "mb_vp", kp, q, ans, ex, physMeta{
 		unit:           "m/s",
 		dimension:      "L T^-1",
-		signConvention: "positive speed peak v_p < <v> < v_rms",
+		signConvention: "pico de velocidade positiva v_p < <v> < v_rms",
 		coordinates:    "(M, T)",
-		modelValidity:  "3D Maxwell-Boltzmann classical ideal gas",
-		limitingCase:   "T -> 0 collapses v_p -> 0",
+		modelValidity:  "gás ideal clássico de Maxwell-Boltzmann 3D",
+		limitingCase:   "T -> 0 colapsa v_p -> 0",
 	}, map[string]string{
 		"mG": strconv.Itoa(mG),
 		"T":  strconv.Itoa(tK),
@@ -131,20 +131,20 @@ func genMBDistKP2(cid string, kp int) generator.Problem {
 	vAvg2 := float64(vP1) * (2.0 / math.Sqrt(math.Pi)) * math.Sqrt(float64(t2)/float64(t1))
 	ans := fmtFloat2(vAvg2)
 	q := fmt.Sprintf(
-		"A classical ideal gas has most probable speed $v_p = %d$ m/s at %d K. Using $\\langle v \\rangle / v_p = 2/\\sqrt{\\pi}$ and $v \\propto \\sqrt{T}$, find its mean speed $\\langle v \\rangle$ in m/s when heated or cooled to %d K. Round to 2 decimal places.",
+		"Um gás ideal clássico tem velocidade mais provável $v_p = %d$ m/s a %d K. Usando $\\langle v \\rangle / v_p = 2/\\sqrt{\\pi}$ e $v \\propto \\sqrt{T}$, encontre sua velocidade média $\\langle v \\rangle$ em m/s quando aquecido ou resfriado a %d K. Arredonde para 2 casas decimais.",
 		vP1, t1, t2,
 	)
 	ex := fmt.Sprintf(
-		"Scaling $v_p$ by $\\sqrt{%d/%d}$ and multiplying by $2/\\sqrt{\\pi}$ yields $\\langle v \\rangle = %s$ m/s.",
+		"Escalando $v_p$ por $\\sqrt{%d/%d}$ e multiplicando por $2/\\sqrt{\\pi}$, obtém-se $\\langle v \\rangle = %s$ m/s.",
 		t2, t1, ans,
 	)
 	return mkProblem(cid, "mb_vavg_scale", kp, q, ans, ex, physMeta{
 		unit:           "m/s",
 		dimension:      "L T^-1",
-		signConvention: "positive mean speed <v> = (2/sqrt(pi)) v_p",
+		signConvention: "velocidade média positiva <v> = (2/sqrt(pi)) v_p",
 		coordinates:    "(v_p, T_1, T_2)",
-		modelValidity:  "Maxwell-Boltzmann gas at fixed molar mass",
-		limitingCase:   "T2 = T1 recovers <v> = 1.1284 v_p",
+		modelValidity:  "gás de Maxwell-Boltzmann com massa molar fixa",
+		limitingCase:   "T2 = T1 recupera <v> = 1.1284 v_p",
 	}, map[string]string{
 		"vp1": strconv.Itoa(vP1),
 		"T1":  strconv.Itoa(t1),
@@ -166,20 +166,20 @@ func genMBDistKP3(cid string, kp int) generator.Problem {
 	ratio := u * u * math.Exp(1.0-u*u)
 	ans := fmtFloat2(ratio)
 	q := fmt.Sprintf(
-		"In a 3D Maxwell-Boltzmann speed distribution with most probable speed $v_p = %d$ m/s, find the relative probability density ratio $f(v)/f(v_p) = (v/v_p)^2 e^{1 - (v/v_p)^2}$ at speed $v = %d$ m/s. Round to 2 decimal places.",
+		"Em uma distribuição de velocidades de Maxwell-Boltzmann 3D com velocidade mais provável $v_p = %d$ m/s, encontre a razão de densidade de probabilidade relativa $f(v)/f(v_p) = (v/v_p)^2 e^{1 - (v/v_p)^2}$ na velocidade $v = %d$ m/s. Arredonde para 2 casas decimais.",
 		vP, v,
 	)
 	ex := fmt.Sprintf(
-		"With $u = v/v_p = %d/%d = %s$, $f(v)/f(v_p) = u^2 e^{1 - u^2} = %s$.",
+		"Com $u = v/v_p = %d/%d = %s$, $f(v)/f(v_p) = u^2 e^{1 - u^2} = %s$.",
 		v, vP, fmtClean(u), ans,
 	)
 	return mkProblem(cid, "mb_density_ratio", kp, q, ans, ex, physMeta{
 		unit:           "1",
 		dimension:      "1",
-		signConvention: "0 < f(v)/f(v_p) <= 1 with maximum 1 at v = v_p",
+		signConvention: "0 < f(v)/f(v_p) <= 1 com máximo 1 em v = v_p",
 		coordinates:    "(v, v_p)",
-		modelValidity:  "3D Maxwell-Boltzmann speed density",
-		limitingCase:   "v -> 0 or v -> infinity gives f(v)/f(v_p) -> 0",
+		modelValidity:  "densidade de velocidade de Maxwell-Boltzmann 3D",
+		limitingCase:   "v -> 0 ou v -> infinito resulta em f(v)/f(v_p) -> 0",
 	}, map[string]string{
 		"vp": strconv.Itoa(vP),
 		"v":  strconv.Itoa(v),
@@ -197,20 +197,20 @@ func genMFPKP1(cid string, kp int) generator.Problem {
 	lamNm := 1e4 / (math.Sqrt2 * math.Pi * n25 * dA * dA)
 	ans := fmtFloat2(lamNm)
 	q := fmt.Sprintf(
-		"A hard-sphere gas has number density $n = %s \\times 10^{25}$ m⁻³ and molecular diameter $d = %s \\times 10^{-10}$ m. Compute its mean free path $\\lambda = 1 / (\\sqrt{2}\\,n\\pi d^2)$ in nm. Round to 2 decimal places.",
+		"Um gás de esferas rígidas tem densidade numérica $n = %s \\times 10^{25}$ m⁻³ e diâmetro molecular $d = %s \\times 10^{-10}$ m. Calcule seu caminho livre médio $\\lambda = 1 / (\\sqrt{2}\\,n\\pi d^2)$ em nm. Arredonde para 2 casas decimais.",
 		fmtClean(n25), fmtClean(dA),
 	)
 	ex := fmt.Sprintf(
-		"Evaluating $\\lambda = \\frac{1}{\\sqrt{2}(%s \\times 10^{25})\\pi(%s \\times 10^{-10})^2} = %s$ nm.",
+		"Calculando $\\lambda = \\frac{1}{\\sqrt{2}(%s \\times 10^{25})\\pi(%s \\times 10^{-10})^2} = %s$ nm.",
 		fmtClean(n25), fmtClean(dA), ans,
 	)
 	return mkProblem(cid, "mfp_lambda", kp, q, ans, ex, physMeta{
 		unit:           "nm",
 		dimension:      "L",
-		signConvention: "positive mean free path lambda > 0",
+		signConvention: "caminho livre médio positivo lambda > 0",
 		coordinates:    "(n, d)",
-		modelValidity:  "dilute hard-sphere gas with binary elastic collisions",
-		limitingCase:   "n -> 0 sends lambda -> infinity (free molecular flow)",
+		modelValidity:  "gás de esferas rígidas diluído com colisões elásticas binárias",
+		limitingCase:   "n -> 0 leva lambda -> infinito (fluxo molecular livre)",
 	}, map[string]string{
 		"n25": fmtClean(n25),
 		"dA":  fmtClean(dA),
@@ -225,20 +225,20 @@ func genMFPKP2(cid string, kp int) generator.Problem {
 	zGHz := float64(vAvg) / float64(lamNm)
 	ans := fmtFloat2(zGHz)
 	q := fmt.Sprintf(
-		"Gas molecules move at mean speed %d m/s with mean free path %d nm. Calculate the mean collision frequency $z = \\langle v \\rangle / \\lambda$ in units of $10^9$ s⁻¹ (GHz). Round to 2 decimal places.",
+		"Moléculas de gás se movem com velocidade média %d m/s com caminho livre médio %d nm. Calcule a frequência média de colisão $z = \\langle v \\rangle / \\lambda$ em unidades de $10^9$ s⁻¹ (GHz). Arredonde para 2 casas decimais.",
 		vAvg, lamNm,
 	)
 	ex := fmt.Sprintf(
-		"With $\\lambda = %d \\times 10^{-9}$ m, $z = \\frac{%d}{%d \\times 10^{-9}} = %s \\times 10^9$ s⁻¹.",
+		"Com $\\lambda = %d \\times 10^{-9}$ m, $z = \\frac{%d}{%d \\times 10^{-9}} = %s \\times 10^9$ s⁻¹.",
 		lamNm, vAvg, lamNm, ans,
 	)
 	return mkProblem(cid, "mfp_collision_freq", kp, q, ans, ex, physMeta{
 		unit:           "GHz",
 		dimension:      "T^-1",
-		signConvention: "positive mean collision rate z = 1/tau > 0",
+		signConvention: "taxa média de colisão positiva z = 1/tau > 0",
 		coordinates:    "(<v>, lambda)",
-		modelValidity:  "dilute gas in thermal equilibrium",
-		limitingCase:   "lambda -> infinity gives z -> 0",
+		modelValidity:  "gás diluído em equilíbrio térmico",
+		limitingCase:   "lambda -> infinito resulta em z -> 0",
 	}, map[string]string{
 		"vavg":  strconv.Itoa(vAvg),
 		"lamNm": strconv.Itoa(lamNm),
@@ -255,20 +255,20 @@ func genMFPKP3(cid string, kp int) generator.Problem {
 	etaMicro := (rho * float64(vAvg) * float64(lamNm) / 3.0) * 1e-3
 	ans := fmtFloat2(etaMicro)
 	q := fmt.Sprintf(
-		"A dilute gas has mass density %s kg/m³, mean molecular speed %d m/s and mean free path %d nm. Using elementary kinetic theory $\\eta = \\frac{1}{3}\\rho \\langle v \\rangle \\lambda$, estimate its shear viscosity in $\\mu$Pa·s ($10^{-6}$ Pa·s). Round to 2 decimal places.",
+		"Um gás diluído tem densidade de massa %s kg/m³, velocidade molecular média %d m/s e caminho livre médio %d nm. Usando teoria cinética elementar $\\eta = \\frac{1}{3}\\rho \\langle v \\rangle \\lambda$, estime sua viscosidade de cisalhamento em $\\mu$Pa·s ($10^{-6}$ Pa·s). Arredonde para 2 casas decimais.",
 		fmtClean(rho), vAvg, lamNm,
 	)
 	ex := fmt.Sprintf(
-		"Evaluating $\\eta = \\frac{1}{3}(%s)(%d)(%d \\times 10^{-9}) = %s \\times 10^{-6}$ Pa·s.",
+		"Calculando $\\eta = \\frac{1}{3}(%s)(%d)(%d \\times 10^{-9}) = %s \\times 10^{-6}$ Pa·s.",
 		fmtClean(rho), vAvg, lamNm, ans,
 	)
 	return mkProblem(cid, "mfp_viscosity", kp, q, ans, ex, physMeta{
 		unit:           "uPa*s",
 		dimension:      "M L^-1 T^-1",
-		signConvention: "positive dynamic viscosity eta > 0 independent of pressure in dilute regime",
+		signConvention: "viscosidade dinâmica positiva eta > 0 independente da pressão no regime diluído",
 		coordinates:    "(rho, <v>, lambda)",
-		modelValidity:  "elementary mean-free-path transport theory for Kn << 1",
-		limitingCase:   "rho * lambda = const makes eta independent of P at fixed T",
+		modelValidity:  "teoria de transporte elementar de caminho livre médio para Kn << 1",
+		limitingCase:   "rho * lambda = const torna eta independente de P a T fixo",
 	}, map[string]string{
 		"rho":   fmtClean(rho),
 		"vavg":  strconv.Itoa(vAvg),
@@ -285,20 +285,20 @@ func genMicrostatesKP1(cid string, kp int) generator.Problem {
 	omega := chooseInt(n, k)
 	ans := strconv.Itoa(omega)
 	q := fmt.Sprintf(
-		"A paramagnet consists of %d distinguishable spin-1/2 dipoles in zero magnetic field. What is the multiplicity $\\Omega(N, k) = \\binom{N}{k}$ of the macrostate with exactly %d spins pointing up?",
+		"Um paramagneto consiste em %d dipolos de spin-1/2 distinguíveis em campo magnético nulo. Qual é a multiplicidade $\\Omega(N, k) = \\binom{N}{k}$ do macroestado com exatamente %d spins apontando para cima?",
 		n, k,
 	)
 	ex := fmt.Sprintf(
-		"Choosing which %d of the %d dipoles point up yields $\\Omega = \\binom{%d}{%d} = %s$.",
+		"Escolher quais %d dos %d dipolos apontam para cima resulta em $\\Omega = \\binom{%d}{%d} = %s$.",
 		k, n, n, k, ans,
 	)
 	return mkProblem(cid, "micro_spin_binom", kp, q, ans, ex, physMeta{
 		unit:           "1",
 		dimension:      "1",
-		signConvention: "positive integer microstate count Omega >= 1",
+		signConvention: "contagem de microestados inteira positiva Omega >= 1",
 		coordinates:    "(N, k)",
-		modelValidity:  "non-interacting distinguishable two-state spins",
-		limitingCase:   "k = 0 or k = N gives unique microstate Omega = 1",
+		modelValidity:  "spins de dois estados distinguíveis não interagentes",
+		limitingCase:   "k = 0 ou k = N resulta em microestado único Omega = 1",
 	}, map[string]string{
 		"N": strconv.Itoa(n),
 		"k": strconv.Itoa(k),
@@ -312,20 +312,20 @@ func genMicrostatesKP2(cid string, kp int) generator.Problem {
 	sOverK := math.Log(float64(omA) * float64(omB))
 	ans := fmtFloat2(sOverK)
 	q := fmt.Sprintf(
-		"Two independent subsystems have accessible microstate multiplicities $\\Omega_A = %d$ and $\\Omega_B = %d$. Using Boltzmann's formula $S = k_B \\ln \\Omega$, compute the combined dimensionless entropy $S_{AB} / k_B$. Round to 2 decimal places.",
+		"Dois subsistemas independentes têm multiplicidades de microestados acessíveis $\\Omega_A = %d$ e $\\Omega_B = %d$. Usando a fórmula de Boltzmann $S = k_B \\ln \\Omega$, calcule a entropia adimensional combinada $S_{AB} / k_B$. Arredonde para 2 casas decimais.",
 		omA, omB,
 	)
 	ex := fmt.Sprintf(
-		"Multiplicities multiply ($\\Omega_{AB} = %d \\times %d = %d$), so $S_{AB}/k_B = \\ln(%d) = %s$.",
+		"As multiplicidades se multiplicam ($\\Omega_{AB} = %d \\times %d = %d$), então $S_{AB}/k_B = \\ln(%d) = %s$.",
 		omA, omB, omA*omB, omA*omB, ans,
 	)
 	return mkProblem(cid, "micro_boltzmann_s", kp, q, ans, ex, physMeta{
 		unit:           "1",
 		dimension:      "1",
-		signConvention: "S/k_B = ln Omega >= 0 additive across independent systems",
+		signConvention: "S/k_B = ln Omega >= 0 aditivo entre sistemas independentes",
 		coordinates:    "(Omega_A, Omega_B)",
-		modelValidity:  "isolated composite system with equally probable microstates",
-		limitingCase:   "Omega = 1 yields S = 0",
+		modelValidity:  "sistema composto isolado com microestados igualmente prováveis",
+		limitingCase:   "Omega = 1 resulta em S = 0",
 	}, map[string]string{
 		"omA": strconv.Itoa(omA),
 		"omB": strconv.Itoa(omB),
@@ -343,20 +343,20 @@ func genMicrostatesKP3(cid string, kp int) generator.Problem {
 	omega := chooseInt(qQuanta+n-1, qQuanta)
 	ans := strconv.Itoa(omega)
 	q := fmt.Sprintf(
-		"An Einstein solid has %d distinguishable harmonic oscillators sharing %d indistinguishable energy quanta. Calculate its microstate multiplicity $\\Omega(N, q) = \\binom{q + N - 1}{q}$.",
+		"Um sólido de Einstein tem %d osciladores harmônicos distinguíveis compartilhando %d quanta de energia indistinguíveis. Calcule sua multiplicidade de microestados $\\Omega(N, q) = \\binom{q + N - 1}{q}$.",
 		n, qQuanta,
 	)
 	ex := fmt.Sprintf(
-		"Stars-and-bars counting gives $\\Omega(%d, %d) = \\binom{%d}{%d} = %s$.",
+		"A contagem de estrelas-e-barras dá $\\Omega(%d, %d) = \\binom{%d}{%d} = %s$.",
 		n, qQuanta, qQuanta+n-1, qQuanta, ans,
 	)
 	return mkProblem(cid, "micro_einstein_solid", kp, q, ans, ex, physMeta{
 		unit:           "1",
 		dimension:      "1",
-		signConvention: "positive integer multiplicity Omega(N, q) >= 1",
+		signConvention: "multiplicidade de inteiro positivo Omega(N, q) >= 1",
 		coordinates:    "(N, q)",
-		modelValidity:  "Einstein model of N identical harmonic oscillators with equal quantum spacing",
-		limitingCase:   "q = 0 gives unique ground state Omega = 1",
+		modelValidity:  "modelo de Einstein de N osciladores harmônicos idênticos com espaçamento quântico igual",
+		limitingCase:   "q = 0 dá estado fundamental único Omega = 1",
 	}, map[string]string{
 		"N": strconv.Itoa(n),
 		"q": strconv.Itoa(qQuanta),
@@ -381,20 +381,20 @@ func genMicrocanonicalKP1(cid string, kp int) generator.Problem {
 	sigma := math.Pow(float64(ratio), float64(f)) / float64(fact)
 	ans := fmtFloat2(sigma)
 	q := fmt.Sprintf(
-		"In the semiclassical limit, a collection of %d distinguishable 1D harmonic oscillators of frequency $\\omega$ has cumulative phase-space state count $\\Sigma(E) = \\frac{1}{f!}\\left(\\frac{E}{\\hbar\\omega}\\right)^f$. Compute $\\Sigma(E)$ when $E/(\\hbar\\omega) = %d$. Round to 2 decimal places.",
+		"No limite semiclássico, uma coleção de %d osciladores harmônicos unidimensionais distinguíveis de frequência $\\omega$ tem contagem cumulativa de estados no espaço de fases $\\Sigma(E) = \\frac{1}{f!}\\left(\\frac{E}{\\hbar\\omega}\\right)^f$. Calcule $\\Sigma(E)$ quando $E/(\\hbar\\omega) = %d$. Arredonde para 2 casas decimais.",
 		f, ratio,
 	)
 	ex := fmt.Sprintf(
-		"Substituting $f = %d$ and $E/(\\hbar\\omega) = %d$ gives $\\Sigma(E) = \\frac{%d^{%d}}{%d!} = %s$.",
+		"Substituindo $f = %d$ e $E/(\\hbar\\omega) = %d$ obtém-se $\\Sigma(E) = \\frac{%d^{%d}}{%d!} = %s$.",
 		f, ratio, ratio, f, f, ans,
 	)
 	return mkProblem(cid, "microcan_phase_vol", kp, q, ans, ex, physMeta{
 		unit:           "1",
 		dimension:      "1",
-		signConvention: "positive semiclassical phase-space count Gamma(E) / h^f",
+		signConvention: "contagem semiclássica positiva no espaço de fases Gamma(E) / h^f",
 		coordinates:    "(E, f)",
-		modelValidity:  "high-energy semiclassical regime E >> f hbar omega",
-		limitingCase:   "f = 1 recovers 1D oscillator ellipse area / h = E / (hbar omega)",
+		modelValidity:  "regime semiclássico de alta energia E >> f hbar omega",
+		limitingCase:   "f = 1 recupera a área da elipse do oscilador 1D / h = E / (hbar omega)",
 	}, map[string]string{
 		"f":     strconv.Itoa(f),
 		"ratio": strconv.Itoa(ratio),
@@ -408,20 +408,20 @@ func genMicrocanonicalKP2(cid string, kp int) generator.Problem {
 	kBT := float64(eMeV) / float64(alpha)
 	ans := fmtFloat2(kBT)
 	q := fmt.Sprintf(
-		"An isolated system has microcanonical multiplicity $\\Omega(E) = C E^{%d}$. Using $\\frac{1}{k_B T} = \\frac{\\partial \\ln \\Omega}{\\partial E}$, calculate the thermal energy $k_B T$ in meV when the total energy is $E = %d$ meV. Round to 2 decimal places.",
+		"Um sistema isolado tem multiplicidade microcanônica $\\Omega(E) = C E^{%d}$. Usando $\\frac{1}{k_B T} = \\frac{\\partial \\ln \\Omega}{\\partial E}$, calcule a energia térmica $k_B T$ em meV quando a energia total é $E = %d$ meV. Arredonde para 2 casas decimais.",
 		alpha, eMeV,
 	)
 	ex := fmt.Sprintf(
-		"Differentiating $\\ln \\Omega = \\ln C + %d \\ln E$ gives $\\frac{1}{k_B T} = \\frac{%d}{E}$, so $k_B T = \\frac{%d}{%d} = %s$ meV.",
+		"Diferenciando $\\ln \\Omega = \\ln C + %d \\ln E$ obtém-se $\\frac{1}{k_B T} = \\frac{%d}{E}$, logo $k_B T = \\frac{%d}{%d} = %s$ meV.",
 		alpha, alpha, eMeV, alpha, ans,
 	)
 	return mkProblem(cid, "microcan_temp", kp, q, ans, ex, physMeta{
 		unit:           "meV",
 		dimension:      "M L^2 T^-2",
-		signConvention: "1/(k_B T) = d(ln Omega)/dE > 0 for unbounded power-law Omega",
+		signConvention: "1/(k_B T) = d(ln Omega)/dE > 0 para Omega de lei de potência ilimitado",
 		coordinates:    "(E, alpha)",
-		modelValidity:  "microcanonical power-law density of states in thermodynamic scaling",
-		limitingCase:   "ideal gas alpha = 3N/2 yields E = (3/2) N k_B T",
+		modelValidity:  "densidade de estados microcanônica de lei de potência em escala termodinâmica",
+		limitingCase:   "gás ideal alpha = 3N/2 dá E = (3/2) N k_B T",
 	}, map[string]string{
 		"alpha": strconv.Itoa(alpha),
 		"E":     strconv.Itoa(eMeV),
@@ -436,20 +436,20 @@ func genMicrocanonicalKP3(cid string, kp int) generator.Problem {
 	e1 := float64(eTot) * float64(a1) / float64(a1+a2)
 	ans := fmtFloat2(e1)
 	q := fmt.Sprintf(
-		"Two isolated subsystems with multiplicities $\\Omega_1 \\propto E_1^{%d}$ and $\\Omega_2 \\propto E_2^{%d}$ are placed in thermal contact with fixed total energy $E_{\\text{tot}} = %d$ J. Maximizing $\\Omega_1(E_1)\\Omega_2(E_{\\text{tot}} - E_1)$, find the equilibrium energy $E_1$ in J. Round to 2 decimal places.",
+		"Dois subsistemas isolados com multiplicidades $\\Omega_1 \\propto E_1^{%d}$ e $\\Omega_2 \\propto E_2^{%d}$ são colocados em contato térmico com energia total fixa $E_{\\text{tot}} = %d$ J. Maximizando $\\Omega_1(E_1)\\Omega_2(E_{\\text{tot}} - E_1)$, encontre a energia de equilíbrio $E_1$ em J. Arredonde para 2 casas decimais.",
 		a1, a2, eTot,
 	)
 	ex := fmt.Sprintf(
-		"Equating $\\frac{%d}{E_1} = \\frac{%d}{E_{\\text{tot}} - E_1}$ gives $E_1 = %d \\times \\frac{%d}{%d + %d} = %s$ J.",
+		"Igualando $\\frac{%d}{E_1} = \\frac{%d}{E_{\\text{tot}} - E_1}$ obtém-se $E_1 = %d \\times \\frac{%d}{%d + %d} = %s$ J.",
 		a1, a2, eTot, a1, a1, a2, ans,
 	)
 	return mkProblem(cid, "microcan_eq_split", kp, q, ans, ex, physMeta{
 		unit:           "J",
 		dimension:      "M L^2 T^-2",
-		signConvention: "E_1 + E_2 = E_tot > 0 maximizing joint multiplicity",
+		signConvention: "E_1 + E_2 = E_tot > 0 maximizando a multiplicidade conjunta",
 		coordinates:    "(E_1, E_2)",
-		modelValidity:  "weakly coupled isolated subsystems in microcanonical equilibrium",
-		limitingCase:   "a1 = a2 splits energy equally",
+		modelValidity:  "subsistemas isolados fracamente acoplados em equilíbrio microcanônico",
+		limitingCase:   "a1 = a2 divide a energia igualmente",
 	}, map[string]string{
 		"a1":   strconv.Itoa(a1),
 		"a2":   strconv.Itoa(a2),
@@ -466,20 +466,20 @@ func genCanonicalKP1(cid string, kp int) generator.Problem {
 	ratio := math.Exp(-float64(dE) / float64(kBT))
 	ans := fmtFloat2(ratio)
 	q := fmt.Sprintf(
-		"Two non-degenerate microstates of a canonical system differ in energy by $\\Delta E = %d$ meV at thermal energy $k_B T = %d$ meV. Compute the Boltzmann probability ratio $P_2 / P_1 = e^{-\\Delta E / (k_B T)}$. Round to 2 decimal places.",
+		"Dois microestados não degenerados de um sistema canônico diferem em energia por $\\Delta E = %d$ meV na energia térmica $k_B T = %d$ meV. Calcule a razão de probabilidade de Boltzmann $P_2 / P_1 = e^{-\\Delta E / (k_B T)}$. Arredonde para 2 casas decimais.",
 		dE, kBT,
 	)
 	ex := fmt.Sprintf(
-		"Substituting gives $P_2 / P_1 = e^{-%d/%d} = %s$.",
+		"Substituindo obtém-se $P_2 / P_1 = e^{-%d/%d} = %s$.",
 		dE, kBT, ans,
 	)
 	return mkProblem(cid, "canon_boltzmann_ratio", kp, q, ans, ex, physMeta{
 		unit:           "1",
 		dimension:      "1",
-		signConvention: "0 < P_2 / P_1 < 1 for E_2 > E_1 and T > 0",
+		signConvention: "0 < P_2 / P_1 < 1 para E_2 > E_1 e T > 0",
 		coordinates:    "(Delta E, k_B T)",
-		modelValidity:  "canonical equilibrium with thermal bath at positive temperature T",
-		limitingCase:   "k_B T >> Delta E gives P_2 / P_1 -> 1; T -> 0 gives 0",
+		modelValidity:  "equilíbrio canônico com banho térmico a temperatura positiva T",
+		limitingCase:   "k_B T >> Delta E dá P_2 / P_1 -> 1; T -> 0 dá 0",
 	}, map[string]string{
 		"dE":  strconv.Itoa(dE),
 		"kBT": strconv.Itoa(kBT),
@@ -493,20 +493,20 @@ func genCanonicalKP2(cid string, kp int) generator.Problem {
 	meanE := float64(delta) / (math.Exp(float64(delta)/float64(kBT)) + 1.0)
 	ans := fmtFloat2(meanE)
 	q := fmt.Sprintf(
-		"A canonical two-level system has non-degenerate energies 0 and $\\Delta = %d$ meV at thermal energy $k_B T = %d$ meV. Compute its mean energy $\\langle E \\rangle = \\frac{\\Delta}{e^{\\Delta/(k_B T)} + 1}$ in meV. Round to 2 decimal places.",
+		"Um sistema canônico de dois níveis tem energias não degeneradas 0 e $\\Delta = %d$ meV na energia térmica $k_B T = %d$ meV. Calcule sua energia média $\\langle E \\rangle = \\frac{\\Delta}{e^{\\Delta/(k_B T)} + 1}$ em meV. Arredonde para 2 casas decimais.",
 		delta, kBT,
 	)
 	ex := fmt.Sprintf(
-		"Evaluating $\\langle E \\rangle = \\frac{%d}{e^{%d/%d} + 1} = %s$ meV.",
+		"Calculando $\\langle E \\rangle = \\frac{%d}{e^{%d/%d} + 1} = %s$ meV.",
 		delta, delta, kBT, ans,
 	)
 	return mkProblem(cid, "canon_two_level_e", kp, q, ans, ex, physMeta{
 		unit:           "meV",
 		dimension:      "M L^2 T^-2",
-		signConvention: "0 < <E> < Delta/2 for T > 0",
+		signConvention: "0 < <E> < Delta/2 para T > 0",
 		coordinates:    "(Delta, k_B T)",
-		modelValidity:  "non-degenerate two-state canonical system",
-		limitingCase:   "T -> infinity gives <E> -> Delta / 2; T -> 0 gives 0",
+		modelValidity:  "sistema canônico de dois estados não degenerados",
+		limitingCase:   "T -> infinito dá <E> -> Delta / 2; T -> 0 dá 0",
 	}, map[string]string{
 		"Delta": strconv.Itoa(delta),
 		"kBT":   strconv.Itoa(kBT),
@@ -523,11 +523,11 @@ func genCanonicalKP3(cid string, kp int) generator.Problem {
 	p2 := w2 / (float64(g1) + w2)
 	ans := fmtFloat2(p2)
 	q := fmt.Sprintf(
-		"An atom has a ground level ($E_1 = 0$, degeneracy $g_1 = %d$) and one excited level ($E_2 = %d$ meV, degeneracy $g_2 = %d$). At thermal energy $k_B T = %d$ meV, find the canonical probability $P(E_2)$ of occupying the excited level. Round to 2 decimal places.",
+		"Um átomo tem um nível fundamental ($E_1 = 0$, degenerescência $g_1 = %d$) e um nível excitado ($E_2 = %d$ meV, degenerescência $g_2 = %d$). Na energia térmica $k_B T = %d$ meV, encontre a probabilidade canônica $P(E_2)$ de ocupar o nível excitado. Arredonde para 2 casas decimais.",
 		g1, dE, g2, kBT,
 	)
 	ex := fmt.Sprintf(
-		"With $Z = %d + %d e^{-%d/%d}$, the excited-level probability is $P(E_2) = \\frac{%d e^{-%d/%d}}{Z} = %s$.",
+		"Com $Z = %d + %d e^{-%d/%d}$, a probabilidade do nível excitado é $P(E_2) = \\frac{%d e^{-%d/%d}}{Z} = %s$.",
 		g1, g2, dE, kBT, g2, dE, kBT, ans,
 	)
 	return mkProblem(cid, "canon_degen_prob", kp, q, ans, ex, physMeta{
@@ -535,8 +535,8 @@ func genCanonicalKP3(cid string, kp int) generator.Problem {
 		dimension:      "1",
 		signConvention: "0 < P(E_2) < g_2 / (g_1 + g_2) < 1",
 		coordinates:    "(g_1, g_2, E_2, k_B T)",
-		modelValidity:  "two-level canonical system with level degeneracies",
-		limitingCase:   "T -> infinity gives P(E_2) -> g_2 / (g_1 + g_2)",
+		modelValidity:  "sistema canônico de dois níveis com degenerescências de nível",
+		limitingCase:   "T -> infinito dá P(E_2) -> g_2 / (g_1 + g_2)",
 	}, map[string]string{
 		"g1":  strconv.Itoa(g1),
 		"g2":  strconv.Itoa(g2),
@@ -556,20 +556,20 @@ func genPartitionKP1(cid string, kp int) generator.Problem {
 	fVal := -float64(kBT) * math.Log(z)
 	ans := fmtFloat2(fVal)
 	q := fmt.Sprintf(
-		"A canonical system has three non-degenerate levels at 0, %d meV and %d meV in equilibrium at $k_B T = %d$ meV. Compute its Helmholtz free energy $F = -k_B T \\ln Z$ in meV. Round to 2 decimal places.",
+		"Um sistema canônico tem três níveis não degenerados em 0, %d meV e %d meV em equilíbrio a $k_B T = %d$ meV. Calcule sua energia livre de Helmholtz $F = -k_B T \\ln Z$ em meV. Arredonde para 2 casas decimais.",
 		e1, e2, kBT,
 	)
 	ex := fmt.Sprintf(
-		"First $Z = 1 + e^{-%d/%d} + e^{-%d/%d} = %s$; then $F = -(%d)\\ln Z = %s$ meV.",
+		"Primeiro $Z = 1 + e^{-%d/%d} + e^{-%d/%d} = %s$; depois $F = -(%d)\\ln Z = %s$ meV.",
 		e1, kBT, e2, kBT, fmtFloat2(z), kBT, ans,
 	)
 	return mkProblem(cid, "part_func_f", kp, q, ans, ex, physMeta{
 		unit:           "meV",
 		dimension:      "M L^2 T^-2",
-		signConvention: "F = -k_B T ln Z < 0 when ground energy is 0 and Z > 1",
+		signConvention: "F = -k_B T ln Z < 0 quando a energia do estado fundamental é 0 e Z > 1",
 		coordinates:    "(E_1, E_2, k_B T)",
-		modelValidity:  "discrete 3-level canonical ensemble",
-		limitingCase:   "T -> 0 gives Z -> 1 and F -> 0",
+		modelValidity:  "conjunto canônico discreto de 3 níveis",
+		limitingCase:   "T -> 0 dá Z -> 1 e F -> 0",
 	}, map[string]string{
 		"E1":  strconv.Itoa(e1),
 		"E2":  strconv.Itoa(e2),
@@ -584,20 +584,20 @@ func genPartitionKP2(cid string, kp int) generator.Problem {
 	uVal := float64(hw) * (0.5 + 1.0/(math.Exp(float64(hw)/float64(kBT))-1.0))
 	ans := fmtFloat2(uVal)
 	q := fmt.Sprintf(
-		"A 1D quantum harmonic oscillator has level spacing $\\hbar\\omega = %d$ meV at thermal energy $k_B T = %d$ meV. Using $U = -\\partial(\\ln Z)/\\partial\\beta = \\hbar\\omega\\left(\\frac{1}{2} + \\frac{1}{e^{\\hbar\\omega/(k_B T)} - 1}\\right)$, find its mean energy $U$ in meV. Round to 2 decimal places.",
+		"Um oscilador harmônico quântico unidimensional tem espaçamento entre níveis $\\hbar\\omega = %d$ meV à energia térmica $k_B T = %d$ meV. Usando $U = -\\partial(\\ln Z)/\\partial\\beta = \\hbar\\omega\\left(\\frac{1}{2} + \\frac{1}{e^{\\hbar\\omega/(k_B T)} - 1}\\right)$, encontre sua energia média $U$ em meV. Arredonde para 2 casas decimais.",
 		hw, kBT,
 	)
 	ex := fmt.Sprintf(
-		"Substituting gives $U = %d\\left(0.5 + \\frac{1}{e^{%d/%d} - 1}\\right) = %s$ meV.",
+		"Substituindo, obtém-se $U = %d\\left(0.5 + \\frac{1}{e^{%d/%d} - 1}\\right) = %s$ meV.",
 		hw, hw, kBT, ans,
 	)
 	return mkProblem(cid, "part_func_qho_u", kp, q, ans, ex, physMeta{
 		unit:           "meV",
 		dimension:      "M L^2 T^-2",
-		signConvention: "U >= (1/2) hbar omega (zero-point energy floor)",
+		signConvention: "U >= (1/2) hbar omega (piso da energia de ponto zero)",
 		coordinates:    "(hbar omega, k_B T)",
-		modelValidity:  "single quantum harmonic oscillator in canonical equilibrium",
-		limitingCase:   "k_B T >> hbar omega recovers classical U -> k_B T; T -> 0 gives (1/2) hbar omega",
+		modelValidity:  "oscilador harmônico quântico único em equilíbrio canônico",
+		limitingCase:   "k_B T >> hbar omega recupera o clássico U -> k_B T; T -> 0 dá (1/2) hbar omega",
 	}, map[string]string{
 		"hw":  strconv.Itoa(hw),
 		"kBT": strconv.Itoa(kBT),
@@ -612,20 +612,20 @@ func genPartitionKP3(cid string, kp int) generator.Problem {
 	fTot := -float64(nSys*kBT) * math.Log(z1)
 	ans := fmtFloat2(fTot)
 	q := fmt.Sprintf(
-		"A crystal contains %d independent distinguishable lattice sites, each with single-site partition function $Z_1 = %s$ at $k_B T = %d$ meV. Using $Z_N = Z_1^N$, compute the total Helmholtz free energy $F_N = -k_B T \\ln Z_N$ in meV. Round to 2 decimal places.",
+		"Um cristal contém %d sítios de rede distinguíveis e independentes, cada um com função de partição de sítio único $Z_1 = %s$ a $k_B T = %d$ meV. Usando $Z_N = Z_1^N$, calcule a energia livre de Helmholtz total $F_N = -k_B T \\ln Z_N$ em meV. Arredonde para 2 casas decimais.",
 		nSys, fmtClean(z1), kBT,
 	)
 	ex := fmt.Sprintf(
-		"Because $\\ln Z_N = N\\ln Z_1$, $F_N = -%d(%d)\\ln(%s) = %s$ meV.",
+		"Como $\\ln Z_N = N\\ln Z_1$, $F_N = -%d(%d)\\ln(%s) = %s$ meV.",
 		nSys, kBT, fmtClean(z1), ans,
 	)
 	return mkProblem(cid, "part_func_factor", kp, q, ans, ex, physMeta{
 		unit:           "meV",
 		dimension:      "M L^2 T^-2",
-		signConvention: "extensive F_N = N F_1 for distinguishable independent sites",
+		signConvention: "F_N extensivo = N F_1 para sítios distinguíveis e independentes",
 		coordinates:    "(N, Z_1, k_B T)",
-		modelValidity:  "non-interacting distinguishable lattice sites",
-		limitingCase:   "Z_1 = 1 gives F_N = 0",
+		modelValidity:  "sítios de rede distinguíveis e não interagentes",
+		limitingCase:   "Z_1 = 1 dá F_N = 0",
 	}, map[string]string{
 		"N":   strconv.Itoa(nSys),
 		"Z1":  fmtClean(z1),
@@ -644,11 +644,11 @@ func genEnergyFluctKP1(cid string, kp int) generator.Problem {
 	sigmaE := float64(kBT) * math.Sqrt(float64(cvOverK))
 	ans := fmtFloat2(sigmaE)
 	q := fmt.Sprintf(
-		"A nanoscale canonical system has dimensionless heat capacity $C_V / k_B = %d$ at thermal energy $k_B T = %d$ meV. Using $\\sigma_E^2 = k_B T^2 C_V$, calculate the root-mean-square energy fluctuation $\\sigma_E$ in meV. Round to 2 decimal places.",
+		"Um sistema canônico em nanoescala tem capacidade térmica adimensional $C_V / k_B = %d$ à energia térmica $k_B T = %d$ meV. Usando $\\sigma_E^2 = k_B T^2 C_V$, calcule a flutuação de energia quadrática média $\\sigma_E$ em meV. Arredonde para 2 casas decimais.",
 		cvOverK, kBT,
 	)
 	ex := fmt.Sprintf(
-		"Writing $\\sigma_E = (k_B T)\\sqrt{C_V / k_B} = %d\\sqrt{%d} = %s$ meV.",
+		"Escrevendo $\\sigma_E = (k_B T)\\sqrt{C_V / k_B} = %d\\sqrt{%d} = %s$ meV.",
 		kBT, cvOverK, ans,
 	)
 	return mkProblem(cid, "fluct_sigma_e", kp, q, ans, ex, physMeta{
@@ -656,8 +656,8 @@ func genEnergyFluctKP1(cid string, kp int) generator.Problem {
 		dimension:      "M L^2 T^-2",
 		signConvention: "sigma_E = sqrt(<(Delta E)^2>) >= 0",
 		coordinates:    "(C_V / k_B, k_B T)",
-		modelValidity:  "canonical fluctuation-dissipation theorem",
-		limitingCase:   "C_V -> 0 eliminates energy fluctuations",
+		modelValidity:  "teorema de flutuação-dissipação canônico",
+		limitingCase:   "C_V -> 0 elimina as flutuações de energia",
 	}, map[string]string{
 		"CVk": strconv.Itoa(cvOverK),
 		"kBT": strconv.Itoa(kBT),
@@ -671,20 +671,20 @@ func genEnergyFluctKP2(cid string, kp int) generator.Problem {
 	relPct := 100.0 * math.Sqrt(2.0/float64(f*n))
 	ans := fmtFloat2(relPct)
 	q := fmt.Sprintf(
-		"A canonical ideal gas of %d molecules, each having %d active quadratic degrees of freedom ($U = \\frac{f}{2}Nk_B T$, $C_V = \\frac{f}{2}Nk_B$), equilibrates with a bath. Find the relative energy fluctuation $\\sigma_E / U$ expressed as a percentage. Round to 2 decimal places.",
+		"Um gás ideal canônico de %d moléculas, cada uma com %d graus de liberdade quadráticos ativos ($U = \\frac{f}{2}Nk_B T$, $C_V = \\frac{f}{2}Nk_B$), entra em equilíbrio com um banho. Encontre a flutuação relativa de energia $\\sigma_E / U$ expressa como porcentagem. Arredonde para 2 casas decimais.",
 		n, f,
 	)
 	ex := fmt.Sprintf(
-		"Using $\\frac{\\sigma_E}{U} = \\sqrt{\\frac{2}{fN}} = \\sqrt{\\frac{2}{%d \\times %d}}$, multiplying by 100 gives %s%%.",
+		"Usando $\\frac{\\sigma_E}{U} = \\sqrt{\\frac{2}{fN}} = \\sqrt{\\frac{2}{%d \\times %d}}$, multiplicando por 100 obtém-se %s%%.",
 		f, n, ans,
 	)
 	return mkProblem(cid, "fluct_rel_pct", kp, q, ans, ex, physMeta{
 		unit:           "%",
 		dimension:      "1",
-		signConvention: "positive relative standard deviation sigma_E / U",
+		signConvention: "desvio padrão relativo positivo sigma_E / U",
 		coordinates:    "(N, f)",
-		modelValidity:  "canonical ideal gas with constant active degrees of freedom",
-		limitingCase:   "N -> infinity drives sigma_E / U -> 0 as N^(-1/2)",
+		modelValidity:  "gás ideal canônico com graus de liberdade ativos constantes",
+		limitingCase:   "N -> infinito leva sigma_E / U -> 0 como N^(-1/2)",
 	}, map[string]string{
 		"N": strconv.Itoa(n),
 		"f": strconv.Itoa(f),
@@ -700,20 +700,20 @@ func genEnergyFluctKP3(cid string, kp int) generator.Problem {
 	cvOverK := x * x * exVal / ((exVal + 1.0) * (exVal + 1.0))
 	ans := fmtFloat2(cvOverK)
 	q := fmt.Sprintf(
-		"A canonical two-level system has energy gap $\\Delta = %d$ meV at thermal energy $k_B T = %d$ meV. Using the Schottky formula $C_V / k_B = x^2 e^x / (e^x + 1)^2$ with $x = \\Delta/(k_B T)$, compute $C_V / k_B$. Round to 2 decimal places.",
+		"Um sistema canônico de dois níveis tem gap de energia $\\Delta = %d$ meV à energia térmica $k_B T = %d$ meV. Usando a fórmula de Schottky $C_V / k_B = x^2 e^x / (e^x + 1)^2$ com $x = \\Delta/(k_B T)$, calcule $C_V / k_B$. Arredonde para 2 casas decimais.",
 		delta, kBT,
 	)
 	ex := fmt.Sprintf(
-		"With $x = %d/%d = %s$, $C_V / k_B = \\frac{x^2 e^x}{(e^x + 1)^2} = %s$.",
+		"Com $x = %d/%d = %s$, $C_V / k_B = \\frac{x^2 e^x}{(e^x + 1)^2} = %s$.",
 		delta, kBT, fmtFloat2(x), ans,
 	)
 	return mkProblem(cid, "fluct_schottky_cv", kp, q, ans, ex, physMeta{
 		unit:           "1",
 		dimension:      "1",
-		signConvention: "0 <= C_V / k_B <= 0.4392 for a single two-level unit",
+		signConvention: "0 <= C_V / k_B <= 0.4392 para uma única unidade de dois níveis",
 		coordinates:    "(Delta, k_B T)",
-		modelValidity:  "non-degenerate two-state canonical system",
-		limitingCase:   "x -> 0 or x -> infinity sends C_V -> 0",
+		modelValidity:  "sistema canônico de dois estados não degenerados",
+		limitingCase:   "x -> 0 ou x -> infinito leva C_V -> 0",
 	}, map[string]string{
 		"Delta": strconv.Itoa(delta),
 		"kBT":   strconv.Itoa(kBT),
@@ -730,20 +730,20 @@ func genGrandCanKP1(cid string, kp int) generator.Problem {
 	xi := 1.0 + float64(g)*math.Exp(-float64(diff)/float64(kBT))
 	ans := fmtFloat2(xi)
 	q := fmt.Sprintf(
-		"An adsorption site can be empty ($N = 0$, $E = 0$) or hold one molecule in %d degenerate orientations at energy $\\varepsilon$ with $\\varepsilon - \\mu = %d$ meV and $k_B T = %d$ meV. Compute its grand partition function $\\Xi = 1 + g e^{-(\\varepsilon - \\mu)/(k_B T)}$. Round to 2 decimal places.",
+		"Um sítio de adsorção pode estar vazio ($N = 0$, $E = 0$) ou conter uma molécula em %d orientações degeneradas à energia $\\varepsilon$ com $\\varepsilon - \\mu = %d$ meV e $k_B T = %d$ meV. Calcule sua função de partição grand-canônica $\\Xi = 1 + g e^{-(\\varepsilon - \\mu)/(k_B T)}$. Arredonde para 2 casas decimais.",
 		g, diff, kBT,
 	)
 	ex := fmt.Sprintf(
-		"Substituting gives $\\Xi = 1 + %d e^{-(%d)/%d} = %s$.",
+		"Substituindo, obtém-se $\\Xi = 1 + %d e^{-(%d)/%d} = %s$.",
 		g, diff, kBT, ans,
 	)
 	return mkProblem(cid, "grand_can_xi", kp, q, ans, ex, physMeta{
 		unit:           "1",
 		dimension:      "1",
-		signConvention: "Xi > 1 for positive Gibbs weights",
+		signConvention: "Xi > 1 para pesos de Gibbs positivos",
 		coordinates:    "(g, eps - mu, k_B T)",
-		modelValidity:  "single site holding at most one particle in grand canonical bath",
-		limitingCase:   "mu -> -infinity gives Xi -> 1 (empty site)",
+		modelValidity:  "sítio único comportando no máximo uma partícula em banho grão-canônico",
+		limitingCase:   "mu -> -infinito dá Xi -> 1 (sítio vazio)",
 	}, map[string]string{
 		"g":    strconv.Itoa(g),
 		"diff": strconv.Itoa(diff),
@@ -761,20 +761,20 @@ func genGrandCanKP2(cid string, kp int) generator.Problem {
 	nMean := float64(mSites) * occ
 	ans := fmtFloat2(nMean)
 	q := fmt.Sprintf(
-		"A catalyst surface has %d independent binding sites, each holding 0 or 1 gas molecule with $\\varepsilon - \\mu = %d$ meV at $k_B T = %d$ meV. Using the Langmuir isotherm $\\langle n \\rangle = [1 + e^{(\\varepsilon - \\mu)/(k_B T)}]^{-1}$, find the mean number of adsorbed molecules $\\langle N \\rangle$. Round to 2 decimal places.",
+		"Uma superfície catalítica tem %d sítios de ligação independentes, cada um comportando 0 ou 1 molécula de gás com $\\varepsilon - \\mu = %d$ meV a $k_B T = %d$ meV. Usando a isoterma de Langmuir $\\langle n \\rangle = [1 + e^{(\\varepsilon - \\mu)/(k_B T)}]^{-1}$, encontre o número médio de moléculas adsorvidas $\\langle N \\rangle$. Arredonde para 2 casas decimais.",
 		mSites, diff, kBT,
 	)
 	ex := fmt.Sprintf(
-		"Per-site occupancy is $\\theta = \\frac{1}{1 + e^{(%d)/%d}}$, giving $\\langle N \\rangle = %d\\theta = %s$.",
+		"A ocupação por sítio é $\\theta = \\frac{1}{1 + e^{(%d)/%d}}$, dando $\\langle N \\rangle = %d\\theta = %s$.",
 		diff, kBT, mSites, ans,
 	)
 	return mkProblem(cid, "grand_can_langmuir", kp, q, ans, ex, physMeta{
 		unit:           "1",
 		dimension:      "1",
-		signConvention: "0 < <N> < M for M single-occupancy sites",
+		signConvention: "0 < <N> < M para M sítios de ocupação única",
 		coordinates:    "(M, eps - mu, k_B T)",
-		modelValidity:  "non-interacting Langmuir adsorption sites in grand canonical equilibrium",
-		limitingCase:   "eps = mu gives exact half-filling <N> = M / 2",
+		modelValidity:  "sítios de adsorção de Langmuir sem interação em equilíbrio grão-canônico",
+		limitingCase:   "eps = mu dá exatamente meia-ocupação <N> = M / 2",
 	}, map[string]string{
 		"M":    strconv.Itoa(mSites),
 		"diff": strconv.Itoa(diff),
@@ -791,11 +791,11 @@ func genGrandCanKP3(cid string, kp int) generator.Problem {
 	sigmaN := math.Sqrt(float64(nMean) * chiT)
 	ans := fmtFloat2(sigmaN)
 	q := fmt.Sprintf(
-		"An open fluid subvolume in grand canonical equilibrium contains on average $\\langle N \\rangle = %d$ particles and has dimensionless compressibility factor $n k_B T \\kappa_T = %s$. Using $\\sigma_N^2 = \\langle N \\rangle (n k_B T \\kappa_T)$, find the root-mean-square particle number fluctuation $\\sigma_N$. Round to 2 decimal places.",
+		"Um subvolume de fluido aberto em equilíbrio grão-canônico contém em média $\\langle N \\rangle = %d$ partículas e tem fator de compressibilidade adimensional $n k_B T \\kappa_T = %s$. Usando $\\sigma_N^2 = \\langle N \\rangle (n k_B T \\kappa_T)$, encontre a flutuação quadrática média do número de partículas $\\sigma_N$. Arredonde para 2 casas decimais.",
 		nMean, fmtClean(chiT),
 	)
 	ex := fmt.Sprintf(
-		"Evaluating $\\sigma_N = \\sqrt{%d \\times %s} = %s$.",
+		"Calculando $\\sigma_N = \\sqrt{%d \\times %s} = %s$.",
 		nMean, fmtClean(chiT), ans,
 	)
 	return mkProblem(cid, "grand_can_fluct_n", kp, q, ans, ex, physMeta{
@@ -803,8 +803,8 @@ func genGrandCanKP3(cid string, kp int) generator.Problem {
 		dimension:      "1",
 		signConvention: "sigma_N = sqrt(<(Delta N)^2>) > 0",
 		coordinates:    "(<N>, n k_B T kappa_T)",
-		modelValidity:  "grand canonical fluctuation-compressibility relation away from critical divergence",
-		limitingCase:   "ideal gas has n k_B T kappa_T = 1 giving Poisson sigma_N = sqrt(<N>)",
+		modelValidity:  "relação flutuação-compressibilidade grão-canônica longe da divergência crítica",
+		limitingCase:   "gás ideal tem n k_B T kappa_T = 1 dando Poisson sigma_N = sqrt(<N>)",
 	}, map[string]string{
 		"Nmean": strconv.Itoa(nMean),
 		"chiT":  fmtClean(chiT),
@@ -826,20 +826,20 @@ func genSackurTetrodeKP1(cid string, kp int) generator.Problem {
 	lam2 := float64(lam1) * math.Sqrt(float64(m1*t1)/float64(m2*t2))
 	ans := fmtFloat2(lam2)
 	q := fmt.Sprintf(
-		"Atoms of mass %d u at %d K have thermal de Broglie wavelength $\\lambda_T = %d$ pm. Using $\\lambda_T = h/\\sqrt{2\\pi m k_B T}$, find $\\lambda_T$ in pm for atoms of mass %d u at %d K. Round to 2 decimal places.",
+		"Átomos de massa %d u a %d K têm comprimento de onda térmico de de Broglie $\\lambda_T = %d$ pm. Usando $\\lambda_T = h/\\sqrt{2\\pi m k_B T}$, encontre $\\lambda_T$ em pm para átomos de massa %d u a %d K. Arredonde para 2 casas decimais.",
 		m1, t1, lam1, m2, t2,
 	)
 	ex := fmt.Sprintf(
-		"Since $\\lambda_T \\propto (mT)^{-1/2}$, $\\lambda_{T,2} = %d\\sqrt{\\frac{%d \\times %d}{%d \\times %d}} = %s$ pm.",
+		"Como $\\lambda_T \\propto (mT)^{-1/2}$, $\\lambda_{T,2} = %d\\sqrt{\\frac{%d \\times %d}{%d \\times %d}} = %s$ pm.",
 		lam1, m1, t1, m2, t2, ans,
 	)
 	return mkProblem(cid, "st_de_broglie_scale", kp, q, ans, ex, physMeta{
 		unit:           "pm",
 		dimension:      "L",
-		signConvention: "positive thermal wavelength lambda_T > 0",
+		signConvention: "comprimento de onda térmico positivo lambda_T > 0",
 		coordinates:    "(m, T)",
-		modelValidity:  "non-relativistic ideal monatomic gas",
-		limitingCase:   "T -> infinity sends lambda_T -> 0 (classical point-particle limit)",
+		modelValidity:  "gás ideal monoatômico não relativístico",
+		limitingCase:   "T -> infinito leva lambda_T -> 0 (limite clássico de partícula pontual)",
 	}, map[string]string{
 		"lam1": strconv.Itoa(lam1),
 		"m1":   strconv.Itoa(m1),
@@ -858,20 +858,20 @@ func genSackurTetrodeKP2(cid string, kp int) generator.Problem {
 	sM := gasR * (math.Log(ratio) + 2.5)
 	ans := fmtFloat2(sM)
 	q := fmt.Sprintf(
-		"A dilute monatomic ideal gas has quantum-to-actual concentration ratio $V / (N\\lambda_T^3) = %s \\times 10^{%d}$. Using the Sackur-Tetrode equation $S_m = R[\\ln(V/(N\\lambda_T^3)) + 5/2]$ with $R = 8.314$ J/(mol·K), find its molar entropy in J/(mol·K). Round to 2 decimal places.",
+		"Um gás ideal monoatômico diluído tem razão de concentração quântica para real $V / (N\\lambda_T^3) = %s \\times 10^{%d}$. Usando a equação de Sackur-Tetrode $S_m = R[\\ln(V/(N\\lambda_T^3)) + 5/2]$ com $R = 8.314$ J/(mol·K), encontre sua entropia molar em J/(mol·K). Arredonde para 2 casas decimais.",
 		fmtClean(c), kPow,
 	)
 	ex := fmt.Sprintf(
-		"Evaluating $\\ln(%s \\times 10^{%d}) + 2.5$ and multiplying by 8.314 gives $S_m = %s$ J/(mol·K).",
+		"Calculando $\\ln(%s \\times 10^{%d}) + 2.5$ e multiplicando por 8.314 dá $S_m = %s$ J/(mol·K).",
 		fmtClean(c), kPow, ans,
 	)
 	return mkProblem(cid, "st_molar_entropy", kp, q, ans, ex, physMeta{
 		unit:           "J/(mol*K)",
 		dimension:      "M L^2 T^-2 N^-1 Theta^-1",
-		signConvention: "positive extensive absolute entropy in classical dilute regime",
+		signConvention: "entropia absoluta extensiva positiva no regime clássico diluído",
 		coordinates:    "(V / (N lambda_T^3))",
-		modelValidity:  "classical dilute monatomic ideal gas (n lambda_T^3 << 1)",
-		limitingCase:   "n lambda_T^3 -> e^(5/2) signals breakdown of classical Sackur-Tetrode",
+		modelValidity:  "gás ideal monoatômico clássico diluído (n lambda_T^3 << 1)",
+		limitingCase:   "n lambda_T^3 -> e^(5/2) sinaliza colapso do Sackur-Tetrode clássico",
 	}, map[string]string{
 		"c":    fmtClean(c),
 		"kPow": strconv.Itoa(kPow),
@@ -886,20 +886,20 @@ func genSackurTetrodeKP3(cid string, kp int) generator.Problem {
 	muVal := float64(kBT) * math.Log(c*math.Pow(10.0, -float64(kPow)))
 	ans := fmtFloat2(muVal)
 	q := fmt.Sprintf(
-		"A classical monatomic ideal gas at $k_B T = %d$ meV has degeneracy parameter $n\\lambda_T^3 = %s \\times 10^{-%d}$. Using $\\mu = k_B T \\ln(n\\lambda_T^3)$, compute its chemical potential $\\mu$ in meV. Round to 2 decimal places.",
+		"Um gás ideal monoatômico clássico a $k_B T = %d$ meV tem parâmetro de degenerescência $n\\lambda_T^3 = %s \\times 10^{-%d}$. Usando $\\mu = k_B T \\ln(n\\lambda_T^3)$, calcule seu potencial químico $\\mu$ em meV. Arredonde para 2 casas decimais.",
 		kBT, fmtClean(c), kPow,
 	)
 	ex := fmt.Sprintf(
-		"Evaluating $\\mu = (%d)\\ln(%s \\times 10^{-%d}) = %s$ meV (negative, as required in the dilute classical regime).",
+		"Calculando $\\mu = (%d)\\ln(%s \\times 10^{-%d}) = %s$ meV (negativo, como exigido no regime clássico diluído).",
 		kBT, fmtClean(c), kPow, ans,
 	)
 	return mkProblem(cid, "st_chem_potential", kp, q, ans, ex, physMeta{
 		unit:           "meV",
 		dimension:      "M L^2 T^-2",
-		signConvention: "mu < 0 in classical dilute gas where n lambda_T^3 << 1",
+		signConvention: "mu < 0 no gás clássico diluído onde n lambda_T^3 << 1",
 		coordinates:    "(k_B T, n lambda_T^3)",
-		modelValidity:  "indistinguishable dilute classical gas with 1/N! Gibbs factor",
-		limitingCase:   "n lambda_T^3 -> 0 sends mu -> -infinity",
+		modelValidity:  "gás clássico diluído de partículas indistinguíveis com fator de Gibbs 1/N!",
+		limitingCase:   "n lambda_T^3 -> 0 leva mu -> -infinito",
 	}, map[string]string{
 		"kBT":  strconv.Itoa(kBT),
 		"c":    fmtClean(c),

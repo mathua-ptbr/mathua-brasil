@@ -18,9 +18,9 @@ func genReynoldsTransportKP1(cid string, kp int) generator.Problem {
 	hOut := limit(10, 900)
 	rateKW := float64(rho) * (float64(qLs) / 1000.0) * float64(hIn-hOut)
 	ans := fmt2(rateKW)
-	q := fmt.Sprintf("Steady water with density %d kg/m³ enters a control volume at %d L/s with specific enthalpy %d kJ/kg and leaves with specific enthalpy %d kJ/kg. Using the Reynolds transport theorem for energy, compute the net rate of enthalpy change stored in the control volume in kW.", rho, qLs, hIn, hOut)
-	ex := fmt.Sprintf("For a steady control volume the transport rate is $\\dot H = \\rho Q (h_{in} - h_{out}) = %d \\times %s \\times (%d - %d) = %s$ kW.", rho, fmt3(float64(qLs)/1000.0), hIn, hOut, ans)
-	return mkProblem(cid, "cons_rtt_scalar_enthalpy", kp, q, ans, ex, meta("kW", "M L² T^-3", "positive net energy inflow", "fixed control volume", "steady incompressible flow with uniform inlet and outlet states", "equal inlet and outlet enthalpy gives zero net transport"), map[string]string{
+	q := fmt.Sprintf("Água em regime permanente com densidade %d kg/m³ entra em um volume de controle a %d L/s com entalpia específica %d kJ/kg e sai com entalpia específica %d kJ/kg. Usando o teorema de transporte de Reynolds para energia, calcule a taxa líquida de variação de entalpia armazenada no volume de controle em kW.", rho, qLs, hIn, hOut)
+	ex := fmt.Sprintf("Para um volume de controle em regime permanente, a taxa de transporte é $\\dot H = \\rho Q (h_{in} - h_{out}) = %d \\times %s \\times (%d - %d) = %s$ kW.", rho, fmt3(float64(qLs)/1000.0), hIn, hOut, ans)
+	return mkProblem(cid, "cons_rtt_scalar_enthalpy", kp, q, ans, ex, meta("kW", "M L² T^-3", "fluxo líquido de energia positivo para dentro", "volume de controle fixo", "escoamento incompressível em regime permanente com estados de entrada e saída uniformes", "entalpias de entrada e saída iguais resultam em transporte líquido nulo"), map[string]string{
 		"rho_kgm3":   strconv.Itoa(rho),
 		"Q_Ls":       strconv.Itoa(qLs),
 		"h_in_kJkg":  strconv.Itoa(hIn),
@@ -35,9 +35,9 @@ func genReynoldsTransportKP2(cid string, kp int) generator.Problem {
 	qOut := limit(1, 500)
 	dmdt := float64(rho) * (float64(qIn) - float64(qOut)) / 1000.0
 	ans := fmt3(dmdt)
-	q := fmt.Sprintf("An incompressible liquid of density %d kg/m³ enters a rigid control volume at %d L/s and leaves at %d L/s. Compute the rate of change of mass inside the control volume in kg/s.", rho, qIn, qOut)
-	ex := fmt.Sprintf("The control-volume mass balance gives $dm/dt = \\rho(Q_{in} - Q_{out}) = %d \\times (%s - %s) = %s$ kg/s.", rho, fmt3(float64(qIn)/1000.0), fmt3(float64(qOut)/1000.0), ans)
-	return mkProblem(cid, "cons_rtt_mass_imbalance", kp, q, ans, ex, meta("kg/s", "M T^-1", "positive mass accumulation", "fixed control volume", "incompressible liquid with uniform density", "equal inlet and outlet flow rates give steady mass"), map[string]string{
+	q := fmt.Sprintf("Um líquido incompressível de densidade %d kg/m³ entra em um volume de controle rígido a %d L/s e sai a %d L/s. Calcule a taxa de variação da massa dentro do volume de controle em kg/s.", rho, qIn, qOut)
+	ex := fmt.Sprintf("O balanço de massa do volume de controle fornece $dm/dt = \\rho(Q_{in} - Q_{out}) = %d \\times (%s - %s) = %s$ kg/s.", rho, fmt3(float64(qIn)/1000.0), fmt3(float64(qOut)/1000.0), ans)
+	return mkProblem(cid, "cons_rtt_mass_imbalance", kp, q, ans, ex, meta("kg/s", "M T^-1", "acúmulo positivo de massa", "volume de controle fixo", "líquido incompressível com densidade uniforme", "vazões de entrada e saída iguais resultam em massa estacionária"), map[string]string{
 		"rho_kgm3": strconv.Itoa(rho),
 		"Q_in_Ls":  strconv.Itoa(qIn),
 		"Q_out_Ls": strconv.Itoa(qOut),
@@ -54,9 +54,9 @@ func genReynoldsTransportKP3(cid string, kp int) generator.Problem {
 	th := float64(thetaDeg) * math.Pi / 180.0
 	qflux := U * A * math.Cos(th)
 	ans := fmt3(qflux)
-	q := fmt.Sprintf("A uniform flow of speed %s m/s crosses a flat surface of area %s m². The velocity makes %d degrees with the outward normal of the surface. Compute the volumetric flux through the surface in m³/s.", fmt2(U), fmt2(A), thetaDeg)
-	ex := fmt.Sprintf("The flux integral is $Q = \\int \\mathbf{u}\\cdot\\mathbf{n}\\,dA = U A \\cos\\theta = %s \\times %s \\times \\cos(%d^\\circ) = %s$ m³/s.", fmt2(U), fmt2(A), thetaDeg, ans)
-	return mkProblem(cid, "cons_rtt_inclined_flux", kp, q, ans, ex, meta("m³/s", "L³ T^-1", "positive outward flux", "planar surface with outward unit normal", "uniform velocity across a flat surface", "theta = 90 degrees gives grazing zero flux"), map[string]string{
+	q := fmt.Sprintf("Um escoamento uniforme de velocidade %s m/s atravessa uma superfície plana de área %s m². A velocidade faz %d graus com a normal externa da superfície. Calcule o fluxo volumétrico através da superfície em m³/s.", fmt2(U), fmt2(A), thetaDeg)
+	ex := fmt.Sprintf("A integral de fluxo é $Q = \\int \\mathbf{u}\\cdot\\mathbf{n}\\,dA = U A \\cos\\theta = %s \\times %s \\times \\cos(%d^\\circ) = %s$ m³/s.", fmt2(U), fmt2(A), thetaDeg, ans)
+	return mkProblem(cid, "cons_rtt_inclined_flux", kp, q, ans, ex, meta("m³/s", "L³ T^-1", "fluxo externo positivo", "superfície plana com vetor unitário normal externo", "velocidade uniforme através de uma superfície plana", "theta = 90 graus resulta em fluxo rasante nulo"), map[string]string{
 		"U_ms":      fmt2(U),
 		"A_m2":      fmt2(A),
 		"theta_deg": strconv.Itoa(thetaDeg),
@@ -73,9 +73,9 @@ func genMassContinuityKP1(cid string, kp int) generator.Problem {
 	v1 := float64(v1Hund) / 100.0
 	v2 := v1 * math.Pow(float64(d1Mm)/float64(d2Mm), 2)
 	ans := fmt2(v2)
-	q := fmt.Sprintf("Water flows steadily through a pipe whose diameter contracts from %d mm to %d mm. The inlet speed is %s m/s. Compute the outlet speed in m/s.", d1Mm, d2Mm, fmt2(v1))
-	ex := fmt.Sprintf("Mass conservation for incompressible flow gives $A_1 v_1 = A_2 v_2$, so $v_2 = v_1(d_1/d_2)^2 = %s \\times (%d/%d)^2 = %s$ m/s.", fmt2(v1), d1Mm, d2Mm, ans)
-	return mkProblem(cid, "cons_continuity_pipe_area", kp, q, ans, ex, meta("m/s", "L T^-1", "positive downstream speed", "one-dimensional pipe streamtube", "steady incompressible flow with uniform sections", "d1 = d2 gives v2 = v1"), map[string]string{
+	q := fmt.Sprintf("Água escoa em regime permanente por um tubo cujo diâmetro contrai de %d mm para %d mm. A velocidade de entrada é %s m/s. Calcule a velocidade de saída em m/s.", d1Mm, d2Mm, fmt2(v1))
+	ex := fmt.Sprintf("A conservação de massa para escoamento incompressível fornece $A_1 v_1 = A_2 v_2$, então $v_2 = v_1(d_1/d_2)^2 = %s \\times (%d/%d)^2 = %s$ m/s.", fmt2(v1), d1Mm, d2Mm, ans)
+	return mkProblem(cid, "cons_continuity_pipe_area", kp, q, ans, ex, meta("m/s", "L T^-1", "velocidade positiva a jusante", "tubo de corrente unidimensional", "escoamento incompressível em regime permanente com seções uniformes", "d1 = d2 resulta em v2 = v1"), map[string]string{
 		"d1_mm": strconv.Itoa(d1Mm),
 		"d2_mm": strconv.Itoa(d2Mm),
 		"v1_ms": fmt2(v1),
@@ -92,9 +92,9 @@ func genMassContinuityKP2(cid string, kp int) generator.Problem {
 	c := float64(cHund) / 100.0
 	div := a + b + c
 	ans := fmt3(div)
-	q := fmt.Sprintf("A compressible velocity field has components $u = %s x$, $v = %s y$ and $w = %s z$ in m/s. Compute its volume dilation rate $\\nabla\\cdot\\mathbf{u}$ in 1/s.", fmt2(a), fmt2(b), fmt2(c))
-	ex := fmt.Sprintf("The divergence of a diagonal linear field is $a + b + c = %s + %s + %s = %s$ 1/s.", fmt2(a), fmt2(b), fmt2(c), ans)
-	return mkProblem(cid, "cons_continuity_divergence", kp, q, ans, ex, meta("s^-1", "T^-1", "positive expansion rate", "three-dimensional Cartesian coordinates", "smooth linear velocity field", "a + b + c = 0 gives incompressible motion"), map[string]string{
+	q := fmt.Sprintf("Um campo de velocidade compressível tem componentes $u = %s x$, $v = %s y$ e $w = %s z$ em m/s. Calcule sua taxa de dilatação volumétrica $\\nabla\\cdot\\mathbf{u}$ em 1/s.", fmt2(a), fmt2(b), fmt2(c))
+	ex := fmt.Sprintf("O divergente de um campo linear diagonal é $a + b + c = %s + %s + %s = %s$ 1/s.", fmt2(a), fmt2(b), fmt2(c), ans)
+	return mkProblem(cid, "cons_continuity_divergence", kp, q, ans, ex, meta("s^-1", "T^-1", "taxa de expansão positiva", "coordenadas cartesianas tridimensionais", "campo de velocidade linear suave", "a + b + c = 0 resulta em movimento incompressível"), map[string]string{
 		"a_inv_s": fmt2(a),
 		"b_inv_s": fmt2(b),
 		"c_inv_s": fmt2(c),
@@ -110,9 +110,9 @@ func genMassContinuityKP3(cid string, kp int) generator.Problem {
 	mOut := float64(mOutHund) / 100.0
 	rate := (mIn - mOut) / float64(volM3)
 	ans := fmt4(rate)
-	q := fmt.Sprintf("A well-mixed tank of volume %d m³ receives %s kg/s of fluid and discharges %s kg/s. Assuming uniform density inside the tank, compute the rate of change of density in kg/(m³ s).", volM3, fmt2(mIn), fmt2(mOut))
-	ex := fmt.Sprintf("Mass conservation for the tank gives $d\\rho/dt = (\\dot m_{in} - \\dot m_{out})/V = (%s - %s)/%d = %s$ kg/(m³ s).", fmt2(mIn), fmt2(mOut), volM3, ans)
-	return mkProblem(cid, "cons_continuity_tank_density", kp, q, ans, ex, meta("kg m^-3 s^-1", "M L^-3 T^-1", "positive density accumulation", "well-mixed control volume", "uniform density tank with prescribed mass flows", "equal inlet and outlet mass rates give constant density"), map[string]string{
+	q := fmt.Sprintf("Um tanque bem misturado de volume %d m³ recebe %s kg/s de fluido e descarrega %s kg/s. Assumindo densidade uniforme dentro do tanque, calcule a taxa de variação da densidade em kg/(m³ s).", volM3, fmt2(mIn), fmt2(mOut))
+	ex := fmt.Sprintf("A conservação de massa para o tanque fornece $d\\rho/dt = (\\dot m_{in} - \\dot m_{out})/V = (%s - %s)/%d = %s$ kg/(m³ s).", fmt2(mIn), fmt2(mOut), volM3, ans)
+	return mkProblem(cid, "cons_continuity_tank_density", kp, q, ans, ex, meta("kg m^-3 s^-1", "M L^-3 T^-1", "acúmulo positivo de densidade", "volume de controle bem misturado", "tanque de densidade uniforme com vazões mássicas prescritas", "vazões mássicas de entrada e saída iguais resultam em densidade constante"), map[string]string{
 		"V_m3":      strconv.Itoa(volM3),
 		"m_in_kgs":  fmt2(mIn),
 		"m_out_kgs": fmt2(mOut),
@@ -132,9 +132,9 @@ func genCauchyStressKP1(cid string, kp int) generator.Problem {
 	ty := float64(b)*math.Cos(th) + float64(d)*math.Sin(th)
 	mag := math.Hypot(tx, ty)
 	ans := fmt2(mag)
-	q := fmt.Sprintf("A plane stress state has Cartesian components $\\sigma_{xx} = %d$ MPa, $\\sigma_{yy} = %d$ MPa and $\\sigma_{xy} = %d$ MPa. Compute the magnitude of the traction vector on a plane whose unit normal makes %d degrees with the x axis, in MPa.", a, d, b, thetaDeg)
-	ex := fmt.Sprintf("With $\\mathbf{t} = \\sigma\\mathbf{n}$ the components are $(%d\\cos\\theta + %d\\sin\\theta,\\, %d\\cos\\theta + %d\\sin\\theta)$, whose magnitude is %s MPa.", a, b, b, d, ans)
-	return mkProblem(cid, "cons_cauchy_traction_magnitude", kp, q, ans, ex, meta("MPa", "M L^-1 T^-2", "tension positive in stress tensor", "two-dimensional plane with rotated unit normal", "symmetric Cauchy stress tensor", "principal plane normals give principal traction magnitudes"), map[string]string{
+	q := fmt.Sprintf("Um estado plano de tensões tem componentes cartesianas $\\sigma_{xx} = %d$ MPa, $\\sigma_{yy} = %d$ MPa e $\\sigma_{xy} = %d$ MPa. Calcule o módulo do vetor de tração em um plano cujo vetor normal unitário faz %d graus com o eixo x, em MPa.", a, d, b, thetaDeg)
+	ex := fmt.Sprintf("Com $\\mathbf{t} = \\sigma\\mathbf{n}$, as componentes são $(%d\\cos\\theta + %d\\sin\\theta,\\, %d\\cos\\theta + %d\\sin\\theta)$, cujo módulo é %s MPa.", a, b, b, d, ans)
+	return mkProblem(cid, "cons_cauchy_traction_magnitude", kp, q, ans, ex, meta("MPa", "M L^-1 T^-2", "tração positiva no tensor de tensões", "plano bidimensional com vetor normal unitário rotacionado", "tensor de tensões de Cauchy simétrico", "as normais dos planos principais fornecem os módulos das trações principais"), map[string]string{
 		"sxx_MPa":   strconv.Itoa(a),
 		"syy_MPa":   strconv.Itoa(d),
 		"sxy_MPa":   strconv.Itoa(b),
@@ -151,9 +151,9 @@ func genCauchyStressKP2(cid string, kp int) generator.Problem {
 	th := float64(thetaDeg) * math.Pi / 180.0
 	sn := float64(a)*math.Cos(th)*math.Cos(th) + 2*float64(b)*math.Sin(th)*math.Cos(th) + float64(d)*math.Sin(th)*math.Sin(th)
 	ans := fmt2(sn)
-	q := fmt.Sprintf("A plane stress state has $\\sigma_{xx} = %d$ MPa, $\\sigma_{yy} = %d$ MPa and $\\sigma_{xy} = %d$ MPa. Compute the normal traction component $\\sigma_n = \\mathbf{t}\\cdot\\mathbf{n}$ on a plane with unit normal at %d degrees to the x axis, in MPa.", a, d, b, thetaDeg)
-	ex := fmt.Sprintf("Projecting the traction onto the normal gives $\\sigma_n = \\sigma_{xx}\\cos^2\\theta + 2\\sigma_{xy}\\sin\\theta\\cos\\theta + \\sigma_{yy}\\sin^2\\theta = %s$ MPa.", ans)
-	return mkProblem(cid, "cons_cauchy_normal_traction", kp, q, ans, ex, meta("MPa", "M L^-1 T^-2", "tension positive", "plane stress with rotated normal", "symmetric Cauchy stress tensor", "theta = 0 and 90 degrees recover diagonal stresses"), map[string]string{
+	q := fmt.Sprintf("Um estado plano de tensões tem $\\sigma_{xx} = %d$ MPa, $\\sigma_{yy} = %d$ MPa e $\\sigma_{xy} = %d$ MPa. Calcule a componente normal da tração $\\sigma_n = \\mathbf{t}\\cdot\\mathbf{n}$ em um plano com vetor normal unitário a %d graus do eixo x, em MPa.", a, d, b, thetaDeg)
+	ex := fmt.Sprintf("Projetando a tração sobre a normal, obtém-se $\\sigma_n = \\sigma_{xx}\\cos^2\\theta + 2\\sigma_{xy}\\sin\\theta\\cos\\theta + \\sigma_{yy}\\sin^2\\theta = %s$ MPa.", ans)
+	return mkProblem(cid, "cons_cauchy_normal_traction", kp, q, ans, ex, meta("MPa", "M L^-1 T^-2", "tração positiva", "estado plano de tensões com normal rotacionada", "tensor de tensões de Cauchy simétrico", "theta = 0 e 90 graus recuperam as tensões diagonais"), map[string]string{
 		"sxx_MPa":   strconv.Itoa(a),
 		"syy_MPa":   strconv.Itoa(d),
 		"sxy_MPa":   strconv.Itoa(b),
@@ -168,9 +168,9 @@ func genCauchyStressKP3(cid string, kp int) generator.Problem {
 	c := limit(-100, 500)
 	p := -float64(a+b+c) / 3.0
 	ans := fmt2(p)
-	q := fmt.Sprintf("A fluid element has diagonal Cauchy stress components $\\sigma_{xx} = %d$ kPa, $\\sigma_{yy} = %d$ kPa and $\\sigma_{zz} = %d$ kPa with zero shear components. Compute the mechanical pressure $p = -\\operatorname{tr}(\\sigma)/3$ in kPa.", a, b, c)
-	ex := fmt.Sprintf("The trace is $%d + %d + %d = %d$ kPa, so the mechanical pressure is %s kPa.", a, b, c, a+b+c, ans)
-	return mkProblem(cid, "cons_cauchy_hydrostatic_pressure", kp, q, ans, ex, meta("kPa", "M L^-1 T^-2", "compression positive pressure", "three-dimensional principal stress axes", "symmetric stress with zero shear", "isotropic compression sigma = -p I gives p"), map[string]string{
+	q := fmt.Sprintf("Um elemento de fluido tem componentes diagonais do tensor de tensões de Cauchy $\\sigma_{xx} = %d$ kPa, $\\sigma_{yy} = %d$ kPa e $\\sigma_{zz} = %d$ kPa com componentes cisalhantes nulas. Calcule a pressão mecânica $p = -\\operatorname{tr}(\\sigma)/3$ em kPa.", a, b, c)
+	ex := fmt.Sprintf("O traço é $%d + %d + %d = %d$ kPa, então a pressão mecânica é %s kPa.", a, b, c, a+b+c, ans)
+	return mkProblem(cid, "cons_cauchy_hydrostatic_pressure", kp, q, ans, ex, meta("kPa", "M L^-1 T^-2", "compressão positiva da pressão", "eixos principais de tensão tridimensionais", "tensão simétrica com cisalhamento nulo", "compressão isotrópica sigma = -p I fornece p"), map[string]string{
 		"sxx_kPa": strconv.Itoa(a),
 		"syy_kPa": strconv.Itoa(b),
 		"szz_kPa": strconv.Itoa(c),
@@ -186,9 +186,9 @@ func genCauchyMomentumKP1(cid string, kp int) generator.Problem {
 	body := limit(0, 20)
 	a := float64(body) - float64(dpdx)/float64(rho)
 	ans := fmt2(a)
-	q := fmt.Sprintf("A one-dimensional fluid of density %d kg/m³ has a body acceleration of %d m/s² and a pressure gradient $dp/dx = %d$ Pa/m. Using the Cauchy momentum equation, compute the fluid acceleration in m/s².", rho, body, dpdx)
-	ex := fmt.Sprintf("From $\\rho a = -dp/dx + \\rho b$ we get $a = b - (1/\\rho)dp/dx = %d - (%d)/%d = %s$ m/s².", body, dpdx, rho, ans)
-	return mkProblem(cid, "cons_cauchy_momentum_accel", kp, q, ans, ex, meta("m s^-2", "L T^-2", "positive along increasing x", "one-dimensional Cartesian direction", "smooth inviscid or viscous fluid element under body force", "dp/dx = rho b gives zero acceleration"), map[string]string{
+	q := fmt.Sprintf("Um fluido unidimensional de densidade %d kg/m³ tem aceleração de campo de %d m/s² e um gradiente de pressão $dp/dx = %d$ Pa/m. Usando a equação de Cauchy para o momento, calcule a aceleração do fluido em m/s².", rho, body, dpdx)
+	ex := fmt.Sprintf("De $\\rho a = -dp/dx + \\rho b$ obtemos $a = b - (1/\\rho)dp/dx = %d - (%d)/%d = %s$ m/s².", body, dpdx, rho, ans)
+	return mkProblem(cid, "cons_cauchy_momentum_accel", kp, q, ans, ex, meta("m s^-2", "L T^-2", "positiva ao longo do x crescente", "direção cartesiana unidimensional", "elemento de fluido suave invíscido ou viscoso sob força de campo", "dp/dx = rho b resulta em aceleração nula"), map[string]string{
 		"rho_kgm3": strconv.Itoa(rho),
 		"dpdx_Pam": strconv.Itoa(dpdx),
 		"body_ms2": strconv.Itoa(body),
@@ -205,9 +205,9 @@ func genCauchyMomentumKP2(cid string, kp int) generator.Problem {
 	v2 := float64(v2Hund) / 100.0
 	f := float64(rho) * (float64(qLs) / 1000.0) * (v2 - v1)
 	ans := fmt2(f)
-	q := fmt.Sprintf("A steady water jet of density %d kg/m³ and flow rate %d L/s enters a nozzle at %s m/s and leaves at %s m/s. Compute the resultant force exerted by the fluid on the nozzle in N along the flow direction.", rho, qLs, fmt2(v1), fmt2(v2))
-	ex := fmt.Sprintf("The momentum balance gives $F = \\rho Q (v_2 - v_1) = %d \\times %s \\times (%s - %s) = %s$ N.", rho, fmt3(float64(qLs)/1000.0), fmt2(v2), fmt2(v1), ans)
-	return mkProblem(cid, "cons_cauchy_momentum_jet_force", kp, q, ans, ex, meta("N", "M L T^-2", "positive along outlet velocity", "one-dimensional control volume", "steady incompressible jet with negligible wall shear", "v2 = v1 gives zero force"), map[string]string{
+	q := fmt.Sprintf("Um jato de água em regime permanente de densidade %d kg/m³ e vazão %d L/s entra em um bocal a %s m/s e sai a %s m/s. Calcule a força resultante exercida pelo fluido sobre o bocal em N ao longo da direção do escoamento.", rho, qLs, fmt2(v1), fmt2(v2))
+	ex := fmt.Sprintf("O balanço de momento fornece $F = \\rho Q (v_2 - v_1) = %d \\times %s \\times (%s - %s) = %s$ N.", rho, fmt3(float64(qLs)/1000.0), fmt2(v2), fmt2(v1), ans)
+	return mkProblem(cid, "cons_cauchy_momentum_jet_force", kp, q, ans, ex, meta("N", "M L T^-2", "positiva ao longo da velocidade de saída", "volume de controle unidimensional", "jato incompressível em regime permanente com cisalhamento de parede desprezível", "v2 = v1 resulta em força nula"), map[string]string{
 		"rho_kgm3": strconv.Itoa(rho),
 		"Q_Ls":     strconv.Itoa(qLs),
 		"v1_ms":    fmt2(v1),
@@ -223,9 +223,9 @@ func genCauchyMomentumKP3(cid string, kp int) generator.Problem {
 	L := float64(lTenth) / 10.0
 	a := float64(dpKPa) * 1000.0 / (float64(rho) * L)
 	ans := fmt2(a)
-	q := fmt.Sprintf("A liquid of density %d kg/m³ flows through a horizontal pipe of length %s m under a pressure drop of %d kPa. Compute the pressure-gradient acceleration in m/s².", rho, fmt2(L), dpKPa)
-	ex := fmt.Sprintf("The axial momentum balance gives $a = \\Delta p/(\\rho L) = (%d\\times 10^3)/(%d \\times %s) = %s$ m/s².", dpKPa, rho, fmt2(L), ans)
-	return mkProblem(cid, "cons_cauchy_momentum_pipe_accel", kp, q, ans, ex, meta("m s^-2", "L T^-2", "positive along pressure drop", "one-dimensional horizontal conduit", "uniform pressure gradient and constant density", "L -> infinity gives a -> 0"), map[string]string{
+	q := fmt.Sprintf("Um líquido de densidade %d kg/m³ escoa por um tubo horizontal de comprimento %s m sob uma queda de pressão de %d kPa. Calcule a aceleração do gradiente de pressão em m/s².", rho, fmt2(L), dpKPa)
+	ex := fmt.Sprintf("O balanço de momento axial fornece $a = \\Delta p/(\\rho L) = (%d\\times 10^3)/(%d \\times %s) = %s$ m/s².", dpKPa, rho, fmt2(L), ans)
+	return mkProblem(cid, "cons_cauchy_momentum_pipe_accel", kp, q, ans, ex, meta("m s^-2", "L T^-2", "positiva ao longo da queda de pressão", "conduto horizontal unidimensional", "gradiente de pressão uniforme e densidade constante", "L -> infinito dá a -> 0"), map[string]string{
 		"dp_kPa":   strconv.Itoa(dpKPa),
 		"rho_kgm3": strconv.Itoa(rho),
 		"L_m":      fmt2(L),
@@ -245,9 +245,9 @@ func genAngularSymKP1(cid string, kp int) generator.Problem {
 	alpha := float64(alphaHund) / 100.0
 	torque := 0.5 * math.Pi * float64(rho) * H * math.Pow(R, 4) * alpha
 	ans := fmt3(torque)
-	q := fmt.Sprintf("A solid cylindrical disk of fluid has density %d kg/m³, radius %d cm and thickness %d mm. Compute the torque in N m required to give it an angular acceleration of %s rad/s² about its axis.", rho, rCm, hMm, fmt2(alpha))
-	ex := fmt.Sprintf("The moment of inertia is $I = \\frac{1}{2}\\rho\\pi R^4 h$, so $T = I\\alpha = %s$ N m.", ans)
-	return mkProblem(cid, "cons_angular_disk_torque", kp, q, ans, ex, meta("N m", "M L² T^-2", "positive torque along spin axis", "axisymmetric cylindrical coordinates", "rigidly rotating fluid disk with uniform density", "alpha -> 0 gives zero torque"), map[string]string{
+	q := fmt.Sprintf("Um disco cilíndrico sólido de fluido tem densidade %d kg/m³, raio %d cm e espessura %d mm. Calcule o torque em N m necessário para lhe dar uma aceleração angular de %s rad/s² em torno de seu eixo.", rho, rCm, hMm, fmt2(alpha))
+	ex := fmt.Sprintf("O momento de inércia é $I = \\frac{1}{2}\\rho\\pi R^4 h$, então $T = I\\alpha = %s$ N m.", ans)
+	return mkProblem(cid, "cons_angular_disk_torque", kp, q, ans, ex, meta("N m", "M L² T^-2", "torque positivo ao longo do eixo de rotação", "coordenadas cilíndricas axissimétricas", "disco de fluido em rotação rígida com densidade uniforme", "alpha -> 0 dá torque nulo"), map[string]string{
 		"rho_kgm3":    strconv.Itoa(rho),
 		"R_cm":        strconv.Itoa(rCm),
 		"h_mm":        strconv.Itoa(hMm),
@@ -267,9 +267,9 @@ func genAngularSymKP2(cid string, kp int) generator.Problem {
 	d := float64(dHund) / 100.0
 	sym := (b + c) / 2.0
 	ans := fmt2(sym)
-	q := fmt.Sprintf("A stress tensor has components $\\sigma_{xx} = %s$ MPa, $\\sigma_{yy} = %s$ MPa, $\\sigma_{xy} = %s$ MPa and $\\sigma_{yx} = %s$ MPa. Angular momentum balance requires the symmetric part; compute $(\\sigma_{xy} + \\sigma_{yx})/2$ in MPa.", fmt2(a), fmt2(d), fmt2(b), fmt2(c))
-	ex := fmt.Sprintf("Average the two shear components to obtain $(%s + %s)/2 = %s$ MPa.", fmt2(b), fmt2(c), ans)
-	return mkProblem(cid, "cons_angular_symmetric_shear", kp, q, ans, ex, meta("MPa", "M L^-1 T^-2", "tension positive", "two-dimensional Cartesian stress components", "nonpolar continuum with vanishing intrinsic couple stress", "sigma_xy = sigma_yx gives the common shear value"), map[string]string{
+	q := fmt.Sprintf("Um tensor de tensões tem componentes $\\sigma_{xx} = %s$ MPa, $\\sigma_{yy} = %s$ MPa, $\\sigma_{xy} = %s$ MPa e $\\sigma_{yx} = %s$ MPa. O balanço de momento angular exige a parte simétrica; calcule $(\\sigma_{xy} + \\sigma_{yx})/2$ em MPa.", fmt2(a), fmt2(d), fmt2(b), fmt2(c))
+	ex := fmt.Sprintf("Faça a média das duas componentes de cisalhamento para obter $(%s + %s)/2 = %s$ MPa.", fmt2(b), fmt2(c), ans)
+	return mkProblem(cid, "cons_angular_symmetric_shear", kp, q, ans, ex, meta("MPa", "M L^-1 T^-2", "tração positiva", "componentes de tensão cartesianas bidimensionais", "meio contínuo não polar com tensão de casal intrínseca nula", "sigma_xy = sigma_yx dá o valor comum de cisalhamento"), map[string]string{
 		"sxx_MPa": fmt2(a),
 		"syy_MPa": fmt2(d),
 		"sxy_MPa": fmt2(b),
@@ -288,9 +288,9 @@ func genAngularSymKP3(cid string, kp int) generator.Problem {
 	omega := float64(omegaHund) / 100.0
 	angMom := 0.5 * math.Pi * float64(rho) * H * math.Pow(R, 4) * omega
 	ans := fmt3(angMom)
-	q := fmt.Sprintf("A solid cylinder of fluid has density %d kg/m³, radius %d cm and height %d cm. It rotates as a rigid body at %s rad/s about its symmetry axis. Compute its angular momentum in kg m²/s.", rho, rCm, hCm, fmt2(omega))
-	ex := fmt.Sprintf("For a uniform solid cylinder $I = \\frac{1}{2} m R^2 = \\frac{1}{2}\\rho\\pi R^4 H$, so $L = I\\omega = %s$ kg m²/s.", ans)
-	return mkProblem(cid, "cons_angular_cylinder_momentum", kp, q, ans, ex, meta("kg m² s^-1", "M L² T^-1", "positive along rotation axis", "axisymmetric cylindrical coordinates", "rigid-body rotation of uniform incompressible fluid", "omega = 0 gives zero angular momentum"), map[string]string{
+	q := fmt.Sprintf("Um cilindro sólido de fluido tem densidade %d kg/m³, raio %d cm e altura %d cm. Ele gira como corpo rígido a %s rad/s em torno de seu eixo de simetria. Calcule seu momento angular em kg m²/s.", rho, rCm, hCm, fmt2(omega))
+	ex := fmt.Sprintf("Para um cilindro sólido uniforme $I = \\frac{1}{2} m R^2 = \\frac{1}{2}\\rho\\pi R^4 H$, então $L = I\\omega = %s$ kg m²/s.", ans)
+	return mkProblem(cid, "cons_angular_cylinder_momentum", kp, q, ans, ex, meta("kg m² s^-1", "M L² T^-1", "positivo ao longo do eixo de rotação", "coordenadas cilíndricas axissimétricas", "rotação de corpo rígido de fluido incompressível uniforme", "omega = 0 dá momento angular nulo"), map[string]string{
 		"rho_kgm3":   strconv.Itoa(rho),
 		"R_cm":       strconv.Itoa(rCm),
 		"H_cm":       strconv.Itoa(hCm),
@@ -309,9 +309,9 @@ func genPrincipalStressKP1(cid string, kp int) generator.Problem {
 	rad := math.Hypot(float64(a-c)/2.0, float64(b))
 	lmax := mean + rad
 	ans := fmt2(lmax)
-	q := fmt.Sprintf("A two-dimensional stress state is $\\sigma = [[%d, %d], [%d, %d]]$ in MPa. Compute the largest principal stress in MPa.", a, b, b, c)
-	ex := fmt.Sprintf("For a symmetric two-dimensional stress tensor the principal stresses are $(a+c)/2 \\pm \\sqrt{((a-c)/2)^2 + b^2}$, giving a maximum of %s MPa.", ans)
-	return mkProblem(cid, "cons_principal_stress_max", kp, q, ans, ex, meta("MPa", "M L^-1 T^-2", "tension positive", "two-dimensional principal stress plane", "symmetric Cauchy stress tensor", "b = 0 gives the larger diagonal stress"), map[string]string{
+	q := fmt.Sprintf("Um estado de tensão bidimensional é $\\sigma = [[%d, %d], [%d, %d]]$ em MPa. Calcule a maior tensão principal em MPa.", a, b, b, c)
+	ex := fmt.Sprintf("Para um tensor de tensões bidimensional simétrico, as tensões principais são $(a+c)/2 \\pm \\sqrt{((a-c)/2)^2 + b^2}$, dando um máximo de %s MPa.", ans)
+	return mkProblem(cid, "cons_principal_stress_max", kp, q, ans, ex, meta("MPa", "M L^-1 T^-2", "tração positiva", "plano de tensões principais bidimensional", "tensor de tensões de Cauchy simétrico", "b = 0 dá a maior tensão diagonal"), map[string]string{
 		"sxx_MPa": strconv.Itoa(a),
 		"sxy_MPa": strconv.Itoa(b),
 		"syy_MPa": strconv.Itoa(c),
@@ -325,9 +325,9 @@ func genPrincipalStressKP2(cid string, kp int) generator.Problem {
 	c := limit(-100, 300)
 	i2 := float64(a*c) - float64(b*b)
 	ans := fmt2(i2)
-	q := fmt.Sprintf("A plane stress state has $\\sigma_{xx} = %d$ MPa, $\\sigma_{yy} = %d$ MPa and $\\sigma_{xy} = %d$ MPa. Compute the second principal invariant $I_2 = \\det\\sigma = \\sigma_{xx}\\sigma_{yy} - \\sigma_{xy}^2$ in MPa².", a, c, b)
-	ex := fmt.Sprintf("The determinant of the two-dimensional stress tensor is $I_2 = (%d)(%d) - (%d)^2 = %s$ MPa².", a, c, b, ans)
-	return mkProblem(cid, "cons_principal_stress_invariant", kp, q, ans, ex, meta("MPa²", "M² L^-2 T^-4", "signed invariant", "two-dimensional stress tensor", "symmetric Cauchy stress tensor", "b = 0 gives the product of normal stresses"), map[string]string{
+	q := fmt.Sprintf("Um estado de tensão plana tem $\\sigma_{xx} = %d$ MPa, $\\sigma_{yy} = %d$ MPa e $\\sigma_{xy} = %d$ MPa. Calcule o segundo invariante principal $I_2 = \\det\\sigma = \\sigma_{xx}\\sigma_{yy} - \\sigma_{xy}^2$ em MPa².", a, c, b)
+	ex := fmt.Sprintf("O determinante do tensor de tensões bidimensional é $I_2 = (%d)(%d) - (%d)^2 = %s$ MPa².", a, c, b, ans)
+	return mkProblem(cid, "cons_principal_stress_invariant", kp, q, ans, ex, meta("MPa²", "M² L^-2 T^-4", "invariante com sinal", "tensor de tensões bidimensional", "tensor de tensões de Cauchy simétrico", "b = 0 dá o produto das tensões normais"), map[string]string{
 		"sxx_MPa": strconv.Itoa(a),
 		"sxy_MPa": strconv.Itoa(b),
 		"syy_MPa": strconv.Itoa(c),
@@ -341,9 +341,9 @@ func genPrincipalStressKP3(cid string, kp int) generator.Problem {
 	c := limit(-100, 300)
 	tmax := math.Hypot(float64(a-c)/2.0, float64(b))
 	ans := fmt2(tmax)
-	q := fmt.Sprintf("A plane stress state is $\\sigma = [[%d, %d], [%d, %d]]$ in MPa. Compute the maximum in-plane shear stress in MPa.", a, b, b, c)
-	ex := fmt.Sprintf("The maximum in-plane shear stress is half the principal stress difference: $\\tau_{max} = \\sqrt{((a-c)/2)^2 + b^2} = %s$ MPa.", ans)
-	return mkProblem(cid, "cons_principal_max_shear", kp, q, ans, ex, meta("MPa", "M L^-1 T^-2", "magnitude of shear stress", "plane stress Mohr circle", "symmetric Cauchy stress tensor", "hydrostatic stress a = c, b = 0 gives zero shear"), map[string]string{
+	q := fmt.Sprintf("Um estado de tensão plana é $\\sigma = [[%d, %d], [%d, %d]]$ em MPa. Calcule a tensão de cisalhamento máxima no plano em MPa.", a, b, b, c)
+	ex := fmt.Sprintf("A tensão de cisalhamento máxima no plano é metade da diferença das tensões principais: $\\tau_{max} = \\sqrt{((a-c)/2)^2 + b^2} = %s$ MPa.", ans)
+	return mkProblem(cid, "cons_principal_max_shear", kp, q, ans, ex, meta("MPa", "M L^-1 T^-2", "módulo da tensão de cisalhamento", "círculo de Mohr para tensão plana", "tensor de tensões de Cauchy simétrico", "tensão hidrostática a = c, b = 0 dá cisalhamento nulo"), map[string]string{
 		"sxx_MPa": strconv.Itoa(a),
 		"sxy_MPa": strconv.Itoa(b),
 		"syy_MPa": strconv.Itoa(c),
@@ -360,9 +360,9 @@ func genHydrostaticsKP1(cid string, kp int) generator.Problem {
 	h := float64(hTenth) / 10.0
 	p := float64(p0KPa) + float64(rho)*gravity*h/1000.0
 	ans := fmt2(p)
-	q := fmt.Sprintf("A liquid of density %d kg/m³ sits under a surface pressure of %d kPa. Using $g = 9.81$ m/s², compute the absolute hydrostatic pressure in kPa at a depth of %s m.", rho, p0KPa, fmt2(h))
-	ex := fmt.Sprintf("Hydrostatic equilibrium gives $p = p_0 + \\rho g h = %d + %d \\times 9.81 \\times %s / 1000 = %s$ kPa.", p0KPa, rho, fmt2(h), ans)
-	return mkProblem(cid, "cons_hydrostatic_pressure_depth", kp, q, ans, ex, meta("kPa", "M L^-1 T^-2", "positive absolute pressure", "vertical depth coordinate h", "static incompressible fluid with constant density", "h = 0 gives surface pressure"), map[string]string{
+	q := fmt.Sprintf("Um líquido de densidade %d kg/m³ está sob uma pressão de superfície de %d kPa. Usando $g = 9.81$ m/s², calcule a pressão hidrostática absoluta em kPa a uma profundidade de %s m.", rho, p0KPa, fmt2(h))
+	ex := fmt.Sprintf("O equilíbrio hidrostático fornece $p = p_0 + \\rho g h = %d + %d \\times 9.81 \\times %s / 1000 = %s$ kPa.", p0KPa, rho, fmt2(h), ans)
+	return mkProblem(cid, "cons_hydrostatic_pressure_depth", kp, q, ans, ex, meta("kPa", "M L^-1 T^-2", "pressão absoluta positiva", "coordenada vertical de profundidade h", "fluido estático incompressível com densidade constante", "h = 0 fornece a pressão na superfície"), map[string]string{
 		"p0_kPa":   strconv.Itoa(p0KPa),
 		"rho_kgm3": strconv.Itoa(rho),
 		"h_m":      fmt2(h),
@@ -380,9 +380,9 @@ func genHydrostaticsKP2(cid string, kp int) generator.Problem {
 	vol := float64(lCm) * float64(wCm) * float64(hCm) * 1e-6 * s
 	fb := float64(rho) * gravity * vol
 	ans := fmt2(fb)
-	q := fmt.Sprintf("A rectangular block measuring %d cm by %d cm by %d cm is %s percent submerged in a fluid of density %d kg/m³. Using $g = 9.81$ m/s², compute the buoyant force in N.", lCm, wCm, hCm, fmt2(s*100.0), rho)
-	ex := fmt.Sprintf("The displaced volume is $lwh \\times s = %s$ m³, so $F_b = \\rho g V_{sub} = %s$ N.", fmt3(vol), ans)
-	return mkProblem(cid, "cons_hydrostatic_buoyancy", kp, q, ans, ex, meta("N", "M L T^-2", "positive upward buoyancy", "vertical gravity with submerged block", "Archimedes buoyancy in constant-density static fluid", "fully submerged fraction 1 gives full displaced volume"), map[string]string{
+	q := fmt.Sprintf("Um bloco retangular medindo %d cm por %d cm por %d cm está %s por cento submerso em um fluido de densidade %d kg/m³. Usando $g = 9.81$ m/s², calcule a força de empuxo em N.", lCm, wCm, hCm, fmt2(s*100.0), rho)
+	ex := fmt.Sprintf("O volume deslocado é $lwh \\times s = %s$ m³, então $F_b = \\rho g V_{sub} = %s$ N.", fmt3(vol), ans)
+	return mkProblem(cid, "cons_hydrostatic_buoyancy", kp, q, ans, ex, meta("N", "M L T^-2", "empuxo positivo para cima", "gravidade vertical com bloco submerso", "empuxo de Arquimedes em fluido estático de densidade constante", "fração totalmente submersa 1 fornece volume deslocado total"), map[string]string{
 		"l_cm":     strconv.Itoa(lCm),
 		"w_cm":     strconv.Itoa(wCm),
 		"h_cm":     strconv.Itoa(hCm),
@@ -398,9 +398,9 @@ func genHydrostaticsKP3(cid string, kp int) generator.Problem {
 	rhoF := rhoB + limit(50, 400)
 	hSub := float64(hCm) * float64(rhoB) / float64(rhoF)
 	ans := fmt2(hSub)
-	q := fmt.Sprintf("A solid prism of height %d cm and density %d kg/m³ floats upright in a liquid of density %d kg/m³. Compute its submerged depth in cm.", hCm, rhoB, rhoF)
-	ex := fmt.Sprintf("Floating equilibrium gives $h_{sub} = h\\,\\rho_b/\\rho_f = %d \\times %d/%d = %s$ cm.", hCm, rhoB, rhoF, ans)
-	return mkProblem(cid, "cons_hydrostatic_floating_depth", kp, q, ans, ex, meta("cm", "L", "positive submerged depth", "vertical floating prism", "static floating body with body density below fluid density", "body density approaching fluid density gives full submersion"), map[string]string{
+	q := fmt.Sprintf("Um prisma sólido de altura %d cm e densidade %d kg/m³ flutua na vertical em um líquido de densidade %d kg/m³. Calcule sua profundidade submersa em cm.", hCm, rhoB, rhoF)
+	ex := fmt.Sprintf("O equilíbrio de flutuação fornece $h_{sub} = h\\,\\rho_b/\\rho_f = %d \\times %d/%d = %s$ cm.", hCm, rhoB, rhoF, ans)
+	return mkProblem(cid, "cons_hydrostatic_floating_depth", kp, q, ans, ex, meta("cm", "L", "profundidade submersa positiva", "prisma flutuante vertical", "corpo flutuante estático com densidade do corpo menor que a densidade do fluido", "densidade do corpo se aproximando da densidade do fluido fornece submersão total"), map[string]string{
 		"h_cm":  strconv.Itoa(hCm),
 		"rho_b": strconv.Itoa(rhoB),
 		"rho_f": strconv.Itoa(rhoF),
@@ -415,9 +415,9 @@ func genEnergyBalanceKP1(cid string, kp int) generator.Problem {
 	gamma := limit(1, 500)
 	phi := (float64(muMPas) * 1e-3) * float64(gamma) * float64(gamma)
 	ans := fmt2(phi)
-	q := fmt.Sprintf("A Newtonian fluid with dynamic viscosity %d mPa s undergoes simple shear at a constant shear rate of %d 1/s. Compute the volumetric viscous dissipation rate in W/m³.", muMPas, gamma)
-	ex := fmt.Sprintf("In simple shear the dissipation function is $\\Phi = \\mu \\dot\\gamma^2 = (%d\\times 10^{-3})(%d)^2 = %s$ W/m³.", muMPas, gamma, ans)
-	return mkProblem(cid, "cons_energy_shear_dissipation", kp, q, ans, ex, meta("W/m³", "M L^-1 T^-3", "positive dissipation heating the fluid", "simple shear with velocity along x varying in y", "incompressible Newtonian fluid with constant viscosity", "zero shear rate gives zero dissipation"), map[string]string{
+	q := fmt.Sprintf("Um fluido newtoniano com viscosidade dinâmica %d mPa s sofre cisalhamento simples a uma taxa de cisalhamento constante de %d 1/s. Calcule a taxa de dissipação viscosa volumétrica em W/m³.", muMPas, gamma)
+	ex := fmt.Sprintf("No cisalhamento simples a função de dissipação é $\\Phi = \\mu \\dot\\gamma^2 = (%d\\times 10^{-3})(%d)^2 = %s$ W/m³.", muMPas, gamma, ans)
+	return mkProblem(cid, "cons_energy_shear_dissipation", kp, q, ans, ex, meta("W/m³", "M L^-1 T^-3", "dissipação positiva aquecendo o fluido", "cisalhamento simples com velocidade ao longo de x variando em y", "fluido newtoniano incompressível com viscosidade constante", "taxa de cisalhamento nula fornece dissipação nula"), map[string]string{
 		"mu_mPas":    strconv.Itoa(muMPas),
 		"gamma_invs": strconv.Itoa(gamma),
 	})
@@ -433,9 +433,9 @@ func genEnergyBalanceKP2(cid string, kp int) generator.Problem {
 	eta := float64(etaPct) / 100.0
 	power := float64(rho) * gravity * q * float64(hM) / eta
 	ans := fmt2(power)
-	question := fmt.Sprintf("A pump moving %d L/s of liquid with density %d kg/m³ against a head of %d m has efficiency %d percent. Using $g = 9.81$ m/s², compute the shaft power input in W.", qLs, rho, hM, etaPct)
-	ex := fmt.Sprintf("Useful hydraulic power is $\\rho g Q H$, so the shaft input is $P = \\rho g Q H/\\eta = %s$ W.", ans)
-	return mkProblem(cid, "cons_energy_pump_power", kp, question, ans, ex, meta("W", "M L² T^-3", "positive power input to fluid", "vertical pump with inlet and outlet head", "steady incompressible liquid pump with constant efficiency", "eta = 1 gives ideal hydraulic power"), map[string]string{
+	question := fmt.Sprintf("Uma bomba movendo %d L/s de líquido com densidade %d kg/m³ contra uma altura manométrica de %d m tem eficiência de %d por cento. Usando $g = 9.81$ m/s², calcule a potência de eixo fornecida em W.", qLs, rho, hM, etaPct)
+	ex := fmt.Sprintf("A potência hidráulica útil é $\\rho g Q H$, então a potência de eixo fornecida é $P = \\rho g Q H/\\eta = %s$ W.", ans)
+	return mkProblem(cid, "cons_energy_pump_power", kp, question, ans, ex, meta("W", "M L² T^-3", "potência positiva fornecida ao fluido", "bomba vertical com altura de entrada e saída", "bomba de líquido incompressível em regime permanente com eficiência constante", "eta = 1 fornece potência hidráulica ideal"), map[string]string{
 		"rho_kgm3": strconv.Itoa(rho),
 		"Q_Ls":     strconv.Itoa(qLs),
 		"H_m":      strconv.Itoa(hM),
@@ -453,9 +453,9 @@ func genEnergyBalanceKP3(cid string, kp int) generator.Problem {
 	mu := float64(muMPas) * 1e-3
 	dissMWperM := math.Pi * math.Pow(R, 4) * G * G / (8.0 * mu) * 1000.0
 	ans := fmt2(dissMWperM)
-	q := fmt.Sprintf("A pipe of radius %d mm carries a Newtonian liquid of viscosity %d mPa s driven by a pressure gradient of %d Pa/m. Compute the viscous dissipation rate per unit pipe length in mW/m.", rMm, muMPas, gPam)
-	ex := fmt.Sprintf("For Hagen-Poiseuille flow $Q = \\pi R^4 G/(8\\mu)$, so dissipation per length is $Q G = \\pi R^4 G^2/(8\\mu) = %s$ mW/m.", ans)
-	return mkProblem(cid, "cons_energy_poiseuille_dissipation", kp, q, ans, ex, meta("mW/m", "M L T^-3", "positive dissipation per unit length", "axisymmetric pipe coordinate r", "fully developed laminar Newtonian pipe flow", "G -> 0 gives zero dissipation"), map[string]string{
+	q := fmt.Sprintf("Um tubo de raio %d mm transporta um líquido newtoniano de viscosidade %d mPa s impulsionado por um gradiente de pressão de %d Pa/m. Calcule a taxa de dissipação viscosa por unidade de comprimento do tubo em mW/m.", rMm, muMPas, gPam)
+	ex := fmt.Sprintf("Para o escoamento de Hagen-Poiseuille $Q = \\pi R^4 G/(8\\mu)$, então a dissipação por comprimento é $Q G = \\pi R^4 G^2/(8\\mu) = %s$ mW/m.", ans)
+	return mkProblem(cid, "cons_energy_poiseuille_dissipation", kp, q, ans, ex, meta("mW/m", "M L T^-3", "dissipação positiva por unidade de comprimento", "coordenada radial r do tubo com simetria axial", "escoamento laminar newtoniano em tubo completamente desenvolvido", "G -> 0 resulta em dissipação nula"), map[string]string{
 		"R_mm":    strconv.Itoa(rMm),
 		"G_Pam":   strconv.Itoa(gPam),
 		"mu_mPas": strconv.Itoa(muMPas),
@@ -471,9 +471,9 @@ func genObjectivityKP1(cid string, kp int) generator.Problem {
 	cInv := limit(-100, 100)
 	tau := float64(muMPas) * 1e-3 * float64(bInv+cInv)
 	ans := fmt3(tau)
-	q := fmt.Sprintf("A Newtonian fluid has dynamic viscosity %d mPa s. At a point the velocity gradients are $\\partial u/\\partial y = %d$ 1/s and $\\partial v/\\partial x = %d$ 1/s. Compute the shear stress $\\tau_{xy} = \\mu(\\partial u/\\partial y + \\partial v/\\partial x)$ in Pa.", muMPas, bInv, cInv)
-	ex := fmt.Sprintf("The objective Newtonian law uses the symmetric velocity gradient, giving $\\tau_{xy} = \\mu(%d + %d) = %s$ Pa.", bInv, cInv, ans)
-	return mkProblem(cid, "cons_objectivity_newtonian_shear", kp, q, ans, ex, meta("Pa", "M L^-1 T^-2", "signed shear stress component", "two-dimensional Cartesian point", "isotropic Newtonian fluid with constant viscosity", "solid-body rotation b = -c gives zero stress"), map[string]string{
+	q := fmt.Sprintf("Um fluido newtoniano tem viscosidade dinâmica de %d mPa s. Em um ponto, os gradientes de velocidade são $\\partial u/\\partial y = %d$ 1/s e $\\partial v/\\partial x = %d$ 1/s. Calcule a tensão de cisalhamento $\\tau_{xy} = \\mu(\\partial u/\\partial y + \\partial v/\\partial x)$ em Pa.", muMPas, bInv, cInv)
+	ex := fmt.Sprintf("A lei newtoniana objetiva usa o gradiente de velocidade simétrico, resultando em $\\tau_{xy} = \\mu(%d + %d) = %s$ Pa.", bInv, cInv, ans)
+	return mkProblem(cid, "cons_objectivity_newtonian_shear", kp, q, ans, ex, meta("Pa", "M L^-1 T^-2", "componente de tensão de cisalhamento com sinal", "ponto cartesiano bidimensional", "fluido newtoniano isotrópico com viscosidade constante", "rotação de corpo rígido b = -c resulta em tensão nula"), map[string]string{
 		"mu_mPas":    strconv.Itoa(muMPas),
 		"du_dy_invs": strconv.Itoa(bInv),
 		"dv_dx_invs": strconv.Itoa(cInv),
@@ -490,9 +490,9 @@ func genObjectivityKP2(cid string, kp int) generator.Problem {
 	c := float64(cHund) / 100.0
 	norm := math.Sqrt(a*a + c*c + 2*b*b)
 	ans := fmt3(norm)
-	q := fmt.Sprintf("A frame-indifferent constitutive model depends on the rate-of-strain norm $\\sqrt{D:D}$ for symmetric $D = [[%s, %s], [%s, %s]]$ in 1/s. Compute this scalar invariant in 1/s.", fmt2(a), fmt2(b), fmt2(b), fmt2(c))
-	ex := fmt.Sprintf("For a symmetric tensor $D:D = a^2 + c^2 + 2b^2$, so the norm is %s 1/s.", ans)
-	return mkProblem(cid, "cons_objectivity_strain_norm", kp, q, ans, ex, meta("s^-1", "T^-1", "nonnegative invariant magnitude", "two-dimensional symmetric tensor space", "objective scalar invariant under rigid rotations", "zero tensor gives zero norm"), map[string]string{
+	q := fmt.Sprintf("Um modelo constitutivo indiferente ao referencial depende da norma da taxa de deformação $\\sqrt{D:D}$ para $D = [[%s, %s], [%s, %s]]$ simétrico em 1/s. Calcule este invariante escalar em 1/s.", fmt2(a), fmt2(b), fmt2(b), fmt2(c))
+	ex := fmt.Sprintf("Para um tensor simétrico $D:D = a^2 + c^2 + 2b^2$, então a norma é %s 1/s.", ans)
+	return mkProblem(cid, "cons_objectivity_strain_norm", kp, q, ans, ex, meta("s^-1", "T^-1", "magnitude invariante não negativa", "espaço de tensores simétricos bidimensionais", "invariante escalar objetivo sob rotações rígidas", "tensor nulo resulta em norma nula"), map[string]string{
 		"a_inv_s": fmt2(a),
 		"b_inv_s": fmt2(b),
 		"c_inv_s": fmt2(c),
@@ -508,9 +508,9 @@ func genObjectivityKP3(cid string, kp int) generator.Problem {
 	lam := float64(lambdaHund) / 100.0
 	n1 := 2.0 * mu * lam * float64(gamma) * float64(gamma)
 	ans := fmt3(n1)
-	q := fmt.Sprintf("An Oldroyd-B fluid has viscosity %d mPa s and relaxation time %s s under steady shear at %d 1/s. Compute the first normal stress difference $N_1 = 2\\mu\\lambda\\dot\\gamma^2$ in Pa.", muMPas, fmt2(lam), gamma)
-	ex := fmt.Sprintf("The upper-convected derivative generates normal stress through stretching, giving $N_1 = 2\\mu\\lambda\\dot\\gamma^2 = %s$ Pa.", ans)
-	return mkProblem(cid, "cons_objectivity_normal_stress", kp, q, ans, ex, meta("Pa", "M L^-1 T^-2", "positive normal stress difference", "simple shear flow with objective upper-convected derivative", "Oldroyd-B fluid in steady shear", "zero shear rate gives zero normal stress"), map[string]string{
+	q := fmt.Sprintf("Um fluido Oldroyd-B tem viscosidade de %d mPa s e tempo de relaxação de %s s sob cisalhamento estacionário a %d 1/s. Calcule a primeira diferença de tensões normais $N_1 = 2\\mu\\lambda\\dot\\gamma^2$ em Pa.", muMPas, fmt2(lam), gamma)
+	ex := fmt.Sprintf("A derivada convectada superior gera tensão normal por estiramento, resultando em $N_1 = 2\\mu\\lambda\\dot\\gamma^2 = %s$ Pa.", ans)
+	return mkProblem(cid, "cons_objectivity_normal_stress", kp, q, ans, ex, meta("Pa", "M L^-1 T^-2", "diferença de tensões normais positiva", "escoamento de cisalhamento simples com derivada convectada superior objetiva", "fluido Oldroyd-B em cisalhamento estacionário", "taxa de cisalhamento nula resulta em tensão normal nula"), map[string]string{
 		"mu_mPas":    strconv.Itoa(muMPas),
 		"lambda_s":   fmt2(lam),
 		"gamma_invs": strconv.Itoa(gamma),
@@ -526,9 +526,9 @@ func genSurfaceTensionKP1(cid string, kp int) generator.Problem {
 	Rmm := float64(rHund) / 100.0
 	dp := 2.0 * float64(gamma) / Rmm
 	ans := fmt2(dp)
-	q := fmt.Sprintf("A spherical liquid droplet has radius %s mm and surface tension %d mN/m. Compute the Young-Laplace pressure jump across its interface in Pa.", fmt2(Rmm), gamma)
-	ex := fmt.Sprintf("For one curved interface $\\Delta p = 2\\gamma/R = 2(%d\\times 10^{-3})/(%s\\times 10^{-3}) = %s$ Pa.", gamma, fmt2(Rmm), ans)
-	return mkProblem(cid, "cons_surface_tension_droplet", kp, q, ans, ex, meta("Pa", "M L^-1 T^-2", "higher pressure inside droplet", "spherical interface with outward normal", "static spherical droplet with constant surface tension", "R -> infinity gives zero pressure jump"), map[string]string{
+	q := fmt.Sprintf("Uma gota esférica de líquido tem raio de %s mm e tensão superficial de %d mN/m. Calcule o salto de pressão de Young-Laplace através de sua interface em Pa.", fmt2(Rmm), gamma)
+	ex := fmt.Sprintf("Para uma interface curva $\\Delta p = 2\\gamma/R = 2(%d\\times 10^{-3})/(%s\\times 10^{-3}) = %s$ Pa.", gamma, fmt2(Rmm), ans)
+	return mkProblem(cid, "cons_surface_tension_droplet", kp, q, ans, ex, meta("Pa", "M L^-1 T^-2", "pressão maior dentro da gota", "interface esférica com normal externa", "gota esférica estática com tensão superficial constante", "R -> infinito resulta em salto de pressão nulo"), map[string]string{
 		"gamma_mNm": strconv.Itoa(gamma),
 		"R_mm":      fmt2(Rmm),
 	})
@@ -544,9 +544,9 @@ func genSurfaceTensionKP2(cid string, kp int) generator.Problem {
 	th := float64(thetaDeg) * math.Pi / 180.0
 	hM := 2.0 * (float64(gamma) * 1e-3) * math.Cos(th) / (float64(rho) * gravity * (rMm * 1e-3))
 	ans := fmt2(hM * 1000.0)
-	q := fmt.Sprintf("A glass tube of radius %s mm stands in a liquid of density %d kg/m³ and surface tension %d mN/m. The contact angle is %d degrees. Using $g = 9.81$ m/s², compute the capillary rise in mm.", fmt2(rMm), rho, gamma, thetaDeg)
-	ex := fmt.Sprintf("Capillary rise is $h = 2\\gamma\\cos\\theta/(\\rho g r)$, which gives %s mm.", ans)
-	return mkProblem(cid, "cons_surface_tension_capillary", kp, q, ans, ex, meta("mm", "L", "positive rise for theta < 90 degrees", "vertical capillary tube", "wetting liquid with constant contact angle and density", "theta = 90 degrees gives zero rise"), map[string]string{
+	q := fmt.Sprintf("Um tubo de vidro de raio %s mm está imerso em um líquido de densidade %d kg/m³ e tensão superficial %d mN/m. O ângulo de contato é %d graus. Usando $g = 9.81$ m/s², calcule a ascensão capilar em mm.", fmt2(rMm), rho, gamma, thetaDeg)
+	ex := fmt.Sprintf("A ascensão capilar é $h = 2\\gamma\\cos\\theta/(\\rho g r)$, o que resulta em %s mm.", ans)
+	return mkProblem(cid, "cons_surface_tension_capillary", kp, q, ans, ex, meta("mm", "L", "ascensão positiva para theta < 90 graus", "tubo capilar vertical", "líquido molhante com ângulo de contato e densidade constantes", "theta = 90 graus resulta em ascensão nula"), map[string]string{
 		"gamma_mNm": strconv.Itoa(gamma),
 		"theta_deg": strconv.Itoa(thetaDeg),
 		"rho_kgm3":  strconv.Itoa(rho),
@@ -561,9 +561,9 @@ func genSurfaceTensionKP3(cid string, kp int) generator.Problem {
 	Rmm := float64(rHund) / 100.0
 	dp := 4.0 * float64(gamma) / Rmm
 	ans := fmt2(dp)
-	q := fmt.Sprintf("A spherical soap bubble in air has radius %s mm and surface tension %d mN/m. Compute the excess pressure inside the bubble in Pa.", fmt2(Rmm), gamma)
-	ex := fmt.Sprintf("A soap film has two surfaces, so $\\Delta p = 4\\gamma/R = 4(%d\\times 10^{-3})/(%s\\times 10^{-3}) = %s$ Pa.", gamma, fmt2(Rmm), ans)
-	return mkProblem(cid, "cons_surface_tension_soap_bubble", kp, q, ans, ex, meta("Pa", "M L^-1 T^-2", "higher pressure inside bubble", "spherical soap film with inner and outer surface", "spherical bubble with two equal interfaces", "R -> infinity gives zero excess pressure"), map[string]string{
+	q := fmt.Sprintf("Uma bolha de sabão esférica no ar tem raio de %s mm e tensão superficial de %d mN/m. Calcule a pressão em excesso dentro da bolha em Pa.", fmt2(Rmm), gamma)
+	ex := fmt.Sprintf("Um filme de sabão tem duas superfícies, então $\\Delta p = 4\\gamma/R = 4(%d\\times 10^{-3})/(%s\\times 10^{-3}) = %s$ Pa.", gamma, fmt2(Rmm), ans)
+	return mkProblem(cid, "cons_surface_tension_soap_bubble", kp, q, ans, ex, meta("Pa", "M L^-1 T^-2", "pressão maior dentro da bolha", "filme de sabão esférico com superfície interna e externa", "bolha esférica com duas interfaces iguais", "R -> infinito dá pressão em excesso nula"), map[string]string{
 		"gamma_mNm": strconv.Itoa(gamma),
 		"R_mm":      fmt2(Rmm),
 	})

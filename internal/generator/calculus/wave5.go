@@ -45,7 +45,7 @@ func (g *w5CalcGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	case "exterior_derivative":
 		return w5ExteriorDerivative(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w5C(o int, q, a, ex string, facts map[string]string) generator.Problem {
@@ -130,11 +130,11 @@ func w5Orientation(kp int) generator.Problem {
 	w5CI(f, "b", b)
 	switch kp {
 	case 1:
-		return w5C(kp, fmt.Sprintf("For \\(r(u,v)=(u,v,%s)\\), what is the x-component of \\(r_u\\times r_v\\)? (enter a number)", w5Combined([]int{a, b}, []string{"u", "v"})), strconv.Itoa(-a),
-			fmt.Sprintf("\\(r_u=(1,0,%d)\\) and \\(r_v=(0,1,%d)\\). Their cross product is \\(%s\\), so the x-component is %d.", a, b, w5Vec(-a, -b, 1), -a), f)
+		return w5C(kp, fmt.Sprintf("Para \\(r(u,v)=(u,v,%s)\\), qual é a componente x de \\(r_u\\times r_v\\)? (digite um número)", w5Combined([]int{a, b}, []string{"u", "v"})), strconv.Itoa(-a),
+			fmt.Sprintf("\\(r_u=(1,0,%d)\\) e \\(r_v=(0,1,%d)\\). O produto vetorial deles é \\(%s\\), então a componente x é %d.", a, b, w5Vec(-a, -b, 1), -a), f)
 	case 2:
-		return w5C(kp, fmt.Sprintf("For the reparametrised surface \\(r(u,v)=(v,u,%s)\\), what is the z-component of \\(r_u\\times r_v\\)? (enter a number)", w5Combined([]int{a, b}, []string{"u", "v"})), "-1",
-			fmt.Sprintf("Swap the parameters: \\(r_u=(0,1,%d)\\) and \\(r_v=(1,0,%d)\\). The cross product is \\(%s\\), so the z-component is -1.", b, a, w5Vec(a, b, -1)), f)
+		return w5C(kp, fmt.Sprintf("Para a superfície reparametrizada \\(r(u,v)=(v,u,%s)\\), qual é a componente z de \\(r_u\\times r_v\\)? (digite um número)", w5Combined([]int{a, b}, []string{"u", "v"})), "-1",
+			fmt.Sprintf("Troque os parâmetros: \\(r_u=(0,1,%d)\\) e \\(r_v=(1,0,%d)\\). O produto vetorial é \\(%s\\), então a componente z é -1.", b, a, w5Vec(a, b, -1)), f)
 	default:
 		c := w5CNZ(-4, 4)
 		w5CI(f, "c", c)
@@ -142,8 +142,8 @@ func w5Orientation(kp int) generator.Problem {
 		if c > 0 {
 			up = 1
 		}
-		return w5C(kp, fmt.Sprintf("A surface has normal vector \\((%d,%d,%d)\\). Is this the upward orientation? Enter 1 for yes and 0 for no.", a, b, c), strconv.Itoa(up),
-			fmt.Sprintf("The upward orientation has a positive z-component. Here the z-component is %d, so the answer is %d.", c, up), f)
+		return w5C(kp, fmt.Sprintf("Uma superfície tem vetor normal \\((%d,%d,%d)\\). Esta é a orientação para cima? Digite 1 para sim e 0 para não.", a, b, c), strconv.Itoa(up),
+			fmt.Sprintf("A orientação para cima tem componente z positiva. Aqui a componente z é %d, então a resposta é %d.", c, up), f)
 	}
 }
 
@@ -159,16 +159,16 @@ func w5OrientedFlux(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		ans := -a*p - b*q + r
-		return w5C(kp, fmt.Sprintf("The surface \\(z=%s\\) over the unit square is oriented upward. For \\(F=%s\\), what is the flux? (enter a number)", w5Combined([]int{a, b}, []string{"x", "y"}), w5Vec(p, q, r)), strconv.Itoa(ans),
-			fmt.Sprintf("The upward normal is \\(%s\\). Dotting with F gives \\((%d)(%d)+(%d)(%d)+(1)(%d)=%d\\).", w5Vec(-a, -b, 1), -a, p, -b, q, r, ans), f)
+		return w5C(kp, fmt.Sprintf("A superfície \\(z=%s\\) sobre o quadrado unitário está orientada para cima. Para \\(F=%s\\), qual é o fluxo? (digite um número)", w5Combined([]int{a, b}, []string{"x", "y"}), w5Vec(p, q, r)), strconv.Itoa(ans),
+			fmt.Sprintf("A normal para cima é \\(%s\\). O produto escalar com F dá \\((%d)(%d)+(%d)(%d)+(1)(%d)=%d\\).", w5Vec(-a, -b, 1), -a, p, -b, q, r, ans), f)
 	case 2:
 		ans := a*p + b*q - r
-		return w5C(kp, fmt.Sprintf("The same graph \\(z=%s\\) is now oriented downward. For \\(F=%s\\), what is the flux? (enter a number)", w5Combined([]int{a, b}, []string{"x", "y"}), w5Vec(p, q, r)), strconv.Itoa(ans),
-			fmt.Sprintf("The downward normal is \\(%s\\). Dotting with F gives \\((%d)(%d)+(%d)(%d)+(-1)(%d)=%d\\).", w5Vec(a, b, -1), a, p, b, q, r, ans), f)
+		return w5C(kp, fmt.Sprintf("O mesmo gráfico \\(z=%s\\) agora está orientado para baixo. Para \\(F=%s\\), qual é o fluxo? (digite um número)", w5Combined([]int{a, b}, []string{"x", "y"}), w5Vec(p, q, r)), strconv.Itoa(ans),
+			fmt.Sprintf("A normal para baixo é \\(%s\\). O produto escalar com F dá \\((%d)(%d)+(%d)(%d)+(-1)(%d)=%d\\).", w5Vec(a, b, -1), a, p, b, q, r, ans), f)
 	default:
 		f["surface"] = "vertical"
-		return w5C(kp, fmt.Sprintf("The unit square is parametrised by \\(r(u,v)=(u,0,v)\\) with \\(0\\le u,v\\le 1\\). For \\(F=%s\\), what is the oriented flux using \\(r_u\\times r_v\\)? (enter a number)", w5Vec(p, q, r)), strconv.Itoa(-q),
-			fmt.Sprintf("\\(r_u\\times r_v=(0,-1,0)\\). Its dot product with F is \\((-1)(%d)=%d\\).", q, -q), f)
+		return w5C(kp, fmt.Sprintf("O quadrado unitário é parametrizado por \\(r(u,v)=(u,0,v)\\) com \\(0\\le u,v\\le 1\\). Para \\(F=%s\\), qual é o fluxo orientado usando \\(r_u\\times r_v\\)? (digite um número)", w5Vec(p, q, r)), strconv.Itoa(-q),
+			fmt.Sprintf("\\(r_u\\times r_v=(0,-1,0)\\). Seu produto escalar com F é \\((-1)(%d)=%d\\).", q, -q), f)
 	}
 }
 
@@ -185,8 +185,8 @@ func w5DifferentialForm(kp int) generator.Problem {
 		w5CI(f, "q", q)
 		w5CI(f, "r", r)
 		ans := a*p + b*q + c*r
-		return w5C(kp, fmt.Sprintf("Evaluate the 1-form \\(%s\\) on the vector \\(%s\\). (enter a number)", w5Combined([]int{a, b, c}, []string{"dx", "dy", "dz"}), w5Vec(p, q, r)), strconv.Itoa(ans),
-			fmt.Sprintf("A 1-form pairs with a vector by a dot product: \\((%d)(%d)+(%d)(%d)+(%d)(%d)=%d\\).", a, p, b, q, c, r, ans), f)
+		return w5C(kp, fmt.Sprintf("Calcule a 1-forma \\(%s\\) sobre o vetor \\(%s\\). (digite um número)", w5Combined([]int{a, b, c}, []string{"dx", "dy", "dz"}), w5Vec(p, q, r)), strconv.Itoa(ans),
+			fmt.Sprintf("Uma 1-forma se combina com um vetor por meio de um produto escalar: \\((%d)(%d)+(%d)(%d)+(%d)(%d)=%d\\).", a, p, b, q, c, r, ans), f)
 	case 2:
 		u1, u2, u3 := w5CNZ(-3, 3), w5CNZ(-3, 3), w5CNZ(-3, 3)
 		v1, v2, v3 := w5CNZ(-3, 3), w5CNZ(-3, 3), w5CNZ(-3, 3)
@@ -196,8 +196,8 @@ func w5DifferentialForm(kp int) generator.Problem {
 		d2 := u3*v1 - u1*v3
 		d3 := u1*v2 - u2*v1
 		ans := a*d1 + b*d2 + c*d3
-		return w5C(kp, fmt.Sprintf("Evaluate \\(%s\\) on \\(u=%s\\) and \\(v=%s\\). (enter a number)", w5Combined([]int{a, b, c}, []string{"dy\\wedge dz", "dz\\wedge dx", "dx\\wedge dy"}), w5Vec(u1, u2, u3), w5Vec(v1, v2, v3)), strconv.Itoa(ans),
-			fmt.Sprintf("The three coordinate determinants are %d, %d and %d. The value is \\((%d)(%d)+(%d)(%d)+(%d)(%d)=%d\\).", d1, d2, d3, a, d1, b, d2, c, d3, ans), f)
+		return w5C(kp, fmt.Sprintf("Calcule \\(%s\\) em \\(u=%s\\) e \\(v=%s\\). (insira um número)", w5Combined([]int{a, b, c}, []string{"dy\\wedge dz", "dz\\wedge dx", "dx\\wedge dy"}), w5Vec(u1, u2, u3), w5Vec(v1, v2, v3)), strconv.Itoa(ans),
+			fmt.Sprintf("Os três determinantes de coordenadas são %d, %d e %d. O valor é \\((%d)(%d)+(%d)(%d)+(%d)(%d)=%d\\).", d1, d2, d3, a, d1, b, d2, c, d3, ans), f)
 	default:
 		n := w5CR(3, 7)
 		k := w5CR(1, n-1)
@@ -207,8 +207,8 @@ func w5DifferentialForm(kp int) generator.Problem {
 		for i := 1; i <= k; i++ {
 			ans = ans * (n - k + i) / i
 		}
-		return w5C(kp, fmt.Sprintf("How many independent \\(k\\)-form components are there on \\(\\mathbb{R}^{%d}\\) when \\(k=%d\\)? (enter a number)", n, k), strconv.Itoa(ans),
-			fmt.Sprintf("A \\(k\\)-form on \\(\\mathbb{R}^{%d}\\) is determined by its values on ordered \\(k\\)-tuples, so the count is \\(\\binom{%d}{%d}=%d\\).", n, n, k, ans), f)
+		return w5C(kp, fmt.Sprintf("Quantas componentes independentes de uma \\(k\\)-forma existem em \\(\\mathbb{R}^{%d}\\) quando \\(k=%d\\)? (insira um número)", n, k), strconv.Itoa(ans),
+			fmt.Sprintf("Uma \\(k\\)-forma em \\(\\mathbb{R}^{%d}\\) é determinada por seus valores em \\(k\\)-uplas ordenadas, então a contagem é \\(\\binom{%d}{%d}=%d\\).", n, n, k, ans), f)
 	}
 }
 
@@ -222,19 +222,19 @@ func w5WedgeProduct(kp int) generator.Problem {
 	det := a*d - b*c
 	switch kp {
 	case 1:
-		return w5C(kp, fmt.Sprintf("What is the coefficient of \\(dx\\wedge dy\\) in \\((%s)\\wedge(%s)\\)? (enter a number)", w5Combined([]int{a, b}, []string{"dx", "dy"}), w5Combined([]int{c, d}, []string{"dx", "dy"})), strconv.Itoa(det),
-			fmt.Sprintf("The coefficient is the 2x2 determinant \\((%d)(%d)-(%d)(%d)=%d\\).", a, d, b, c, det), f)
+		return w5C(kp, fmt.Sprintf("Qual é o coeficiente de \\(dx\\wedge dy\\) em \\((%s)\\wedge(%s)\\)? (insira um número)", w5Combined([]int{a, b}, []string{"dx", "dy"}), w5Combined([]int{c, d}, []string{"dx", "dy"})), strconv.Itoa(det),
+			fmt.Sprintf("O coeficiente é o determinante 2x2 \\((%d)(%d)-(%d)(%d)=%d\\).", a, d, b, c, det), f)
 	case 2:
-		return w5C(kp, fmt.Sprintf("What is the coefficient of \\(dy\\wedge dx\\) in \\((%s)\\wedge(%s)\\)? (enter a number)", w5Combined([]int{a, b}, []string{"dx", "dy"}), w5Combined([]int{c, d}, []string{"dx", "dy"})), strconv.Itoa(-det),
-			fmt.Sprintf("The wedge product is antisymmetric, so \\(dy\\wedge dx=-dx\\wedge dy\\). The coefficient is \\(-(%d)=%d\\).", det, -det), f)
+		return w5C(kp, fmt.Sprintf("Qual é o coeficiente de \\(dy\\wedge dx\\) em \\((%s)\\wedge(%s)\\)? (insira um número)", w5Combined([]int{a, b}, []string{"dx", "dy"}), w5Combined([]int{c, d}, []string{"dx", "dy"})), strconv.Itoa(-det),
+			fmt.Sprintf("O produto wedge é antissimétrico, então \\(dy\\wedge dx=-dx\\wedge dy\\). O coeficiente é \\(-(%d)=%d\\).", det, -det), f)
 	default:
 		p, q, r := w5CNZ(-3, 3), w5CNZ(-3, 3), w5CNZ(-3, 3)
 		w5CI(f, "p", p)
 		w5CI(f, "q", q)
 		w5CI(f, "r", r)
 		ans := b*r - c*q
-		return w5C(kp, fmt.Sprintf("For \\(\\omega=%s\\) and \\(\\eta=%s\\), what is the coefficient of \\(dy\\wedge dz\\) in \\(\\omega\\wedge\\eta\\)? (enter a number)", w5Combined([]int{a, b, c}, []string{"dx", "dy", "dz"}), w5Combined([]int{p, q, r}, []string{"dx", "dy", "dz"})), strconv.Itoa(ans),
-			fmt.Sprintf("Collect the \\(dy\\wedge dz\\) terms: \\((%d)(%d)-(%d)(%d)=%d\\).", b, r, c, q, ans), f)
+		return w5C(kp, fmt.Sprintf("Para \\(\\omega=%s\\) e \\(\\eta=%s\\), qual é o coeficiente de \\(dy\\wedge dz\\) em \\(\\omega\\wedge\\eta\\)? (insira um número)", w5Combined([]int{a, b, c}, []string{"dx", "dy", "dz"}), w5Combined([]int{p, q, r}, []string{"dx", "dy", "dz"})), strconv.Itoa(ans),
+			fmt.Sprintf("Reúna os termos \\(dy\\wedge dz\\): \\((%d)(%d)-(%d)(%d)=%d\\).", b, r, c, q, ans), f)
 	}
 }
 
@@ -246,13 +246,13 @@ func w5ExteriorDerivative(kp int) generator.Problem {
 	w5CI(f, "c", c)
 	switch kp {
 	case 1:
-		return w5C(kp, fmt.Sprintf("For \\(f=%s\\), what is the coefficient of \\(dx\\) in \\(df\\)? (enter a number)", w5Combined([]int{a, b, c}, []string{"x", "y", "z"})), strconv.Itoa(a),
-			fmt.Sprintf("\\(df=f_x\\,dx+f_y\\,dy+f_z\\,dz\\). Differentiate with respect to x: the coefficient is %d.", a), f)
+		return w5C(kp, fmt.Sprintf("Para \\(f=%s\\), qual é o coeficiente de \\(dx\\) em \\(df\\)? (insira um número)", w5Combined([]int{a, b, c}, []string{"x", "y", "z"})), strconv.Itoa(a),
+			fmt.Sprintf("\\(df=f_x\\,dx+f_y\\,dy+f_z\\,dz\\). Derive em relação a x: o coeficiente é %d.", a), f)
 	case 2:
-		return w5C(kp, fmt.Sprintf("For \\(\\omega=%s\\), what is the coefficient of \\(dx\\wedge dy\\) in \\(d\\omega\\)? (enter a number)", w5Combined([]int{a, b, c}, []string{"y\\,dx", "x\\,dy", "z\\,dz"})), strconv.Itoa(b-a),
-			fmt.Sprintf("\\(d(a y\\,dx)=a\\,dy\\wedge dx=-a\\,dx\\wedge dy\\) and \\(d(b x\\,dy)=b\\,dx\\wedge dy\\). The coefficient is \\(%s=%d\\).", w5Sub(b, a), b-a), f)
+		return w5C(kp, fmt.Sprintf("Para \\(\\omega=%s\\), qual é o coeficiente de \\(dx\\wedge dy\\) em \\(d\\omega\\)? (insira um número)", w5Combined([]int{a, b, c}, []string{"y\\,dx", "x\\,dy", "z\\,dz"})), strconv.Itoa(b-a),
+			fmt.Sprintf("\\(d(a y\\,dx)=a\\,dy\\wedge dx=-a\\,dx\\wedge dy\\) e \\(d(b x\\,dy)=b\\,dx\\wedge dy\\). O coeficiente é \\(%s=%d\\).", w5Sub(b, a), b-a), f)
 	default:
-		return w5C(kp, fmt.Sprintf("For \\(\\eta=%s\\), what is the coefficient of \\(dx\\wedge dy\\wedge dz\\) in \\(d\\eta\\)? (enter a number)", w5Combined([]int{a, b, c}, []string{"x\\,dy\\wedge dz", "y\\,dz\\wedge dx", "z\\,dx\\wedge dy"})), strconv.Itoa(a+b+c),
-			fmt.Sprintf("Differentiate each coefficient and use cyclic permutations. The three contributions are %d, %d and %d, with sum %d.", a, b, c, a+b+c), f)
+		return w5C(kp, fmt.Sprintf("Para \\(\\eta=%s\\), qual é o coeficiente de \\(dx\\wedge dy\\wedge dz\\) em \\(d\\eta\\)? (insira um número)", w5Combined([]int{a, b, c}, []string{"x\\,dy\\wedge dz", "y\\,dz\\wedge dx", "z\\,dx\\wedge dy"})), strconv.Itoa(a+b+c),
+			fmt.Sprintf("Derive cada coeficiente e use permutações cíclicas. As três contribuições são %d, %d e %d, com soma %d.", a, b, c, a+b+c), f)
 	}
 }

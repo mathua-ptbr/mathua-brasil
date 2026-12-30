@@ -34,7 +34,7 @@ func conceptDistinct(correct string, candidates ...string) []string {
 			return out
 		}
 	}
-	for _, spare := range []string{"yes", "no", "none of these", "0", "1", "2"} {
+	for _, spare := range []string{"sim", "não", "nenhuma destas", "0", "1", "2"} {
 		if len(out) == 3 {
 			break
 		}
@@ -67,9 +67,9 @@ func conceptPickMC(claims []conceptClaim) generator.Problem {
 func opposite(answer string) string {
 	switch answer {
 	case "yes":
-		return "no"
+		return "não"
 	case "no":
-		return "yes"
+		return "sim"
 	}
 	return ""
 }
@@ -88,22 +88,22 @@ func computedConceptClaims(id string) []conceptClaim {
 		d := 2 + rand.Intn(3)
 		return []conceptClaim{
 			{
-				question:    fmt.Sprintf("Is f(x) = x^{%d} Riemann integrable on [0, 1]?", p),
-				correct:     "yes",
-				reason:      fmt.Sprintf("x^{%d} is continuous on the closed interval [0, 1], so it is Riemann integrable.", p),
-				distractors: []string{"no"},
+				question:    fmt.Sprintf("f(x) = x^{%d} é integrável à Riemann em [0, 1]?", p),
+				correct:     "sim",
+				reason:      fmt.Sprintf("x^{%d} é contínua no intervalo fechado [0, 1], logo é integrável à Riemann.", p),
+				distractors: []string{"não"},
 			},
 			{
-				question:    fmt.Sprintf("Is f(x) = 1/(x - %d)^{%d} Riemann integrable on [%d, %d]?", a, d, a, b),
-				correct:     "no",
-				reason:      fmt.Sprintf("It is unbounded near x = %d, so no Riemann sum can converge.", a),
-				distractors: []string{"yes"},
+				question:    fmt.Sprintf("f(x) = 1/(x - %d)^{%d} é integrável à Riemann em [%d, %d]?", a, d, a, b),
+				correct:     "não",
+				reason:      fmt.Sprintf("Ela é ilimitada perto de x = %d, então nenhuma soma de Riemann pode convergir.", a),
+				distractors: []string{"sim"},
 			},
 			{
-				question:    fmt.Sprintf("Is a bounded function with exactly %d discontinuities on [0, 1] Riemann integrable?", jumps),
-				correct:     "yes",
-				reason:      fmt.Sprintf("Finitely many discontinuities, here %d, cannot prevent integrability for a bounded function.", jumps),
-				distractors: []string{"no"},
+				question:    fmt.Sprintf("Uma função limitada com exatamente %d descontinuidades em [0, 1] é integrável à Riemann?", jumps),
+				correct:     "sim",
+				reason:      fmt.Sprintf("Uma quantidade finita de descontinuidades, aqui %d, não pode impedir a integrabilidade de uma função limitada.", jumps),
+				distractors: []string{"não"},
 			},
 		}
 	case "calc.limit.little_o":
@@ -112,22 +112,22 @@ func computedConceptClaims(id string) []conceptClaim {
 		c := 2 + rand.Intn(7)
 		return []conceptClaim{
 			{
-				question:    fmt.Sprintf("Is x^{%d} = o(x^{%d}) as x → ∞?", p, p+d),
-				correct:     "yes",
-				reason:      fmt.Sprintf("x^{%d}/x^{%d} = 1/x^{%d} → 0, which is exactly what little-o requires.", p, p+d, d),
-				distractors: []string{"no"},
+				question:    fmt.Sprintf("x^{%d} = o(x^{%d}) quando x → ∞?", p, p+d),
+				correct:     "sim",
+				reason:      fmt.Sprintf("x^{%d}/x^{%d} = 1/x^{%d} → 0, que é exatamente o que o o-pequeno exige.", p, p+d, d),
+				distractors: []string{"não"},
 			},
 			{
-				question:    fmt.Sprintf("Is x^{%d} = o(x^{%d}) as x → ∞?", p+d, p),
-				correct:     "no",
-				reason:      fmt.Sprintf("The ratio x^{%d}/x^{%d} = x^{%d} grows without bound, so it is not bounded, let alone tending to 0.", p+d, p, d),
-				distractors: []string{"yes"},
+				question:    fmt.Sprintf("x^{%d} = o(x^{%d}) quando x → ∞?", p+d, p),
+				correct:     "não",
+				reason:      fmt.Sprintf("A razão x^{%d}/x^{%d} = x^{%d} cresce sem limite, então não é limitada, muito menos tende a 0.", p+d, p, d),
+				distractors: []string{"sim"},
 			},
 			{
-				question:    fmt.Sprintf("If f = o(g) as x → ∞, must f = O(g) as x → ∞ for g(x) = x^{%d}?", c),
-				correct:     "yes",
-				reason:      "A ratio tending to 0 is bounded, and bounded ratio is the definition of big-O.",
-				distractors: []string{"no"},
+				question:    fmt.Sprintf("Se f = o(g) quando x → ∞, então f = O(g) quando x → ∞ para g(x) = x^{%d}?", c),
+				correct:     "sim",
+				reason:      "Uma razão que tende a 0 é limitada, e razão limitada é a definição de O-grande.",
+				distractors: []string{"não"},
 			},
 		}
 	case "calc.limit.weierstrass":
@@ -136,22 +136,22 @@ func computedConceptClaims(id string) []conceptClaim {
 		b := a + 1 + rand.Intn(6)
 		return []conceptClaim{
 			{
-				question:    fmt.Sprintf("Does the extreme value theorem apply to f(x) = x^{%d} on [%d, %d]?", p, a, b),
-				correct:     "yes",
-				reason:      fmt.Sprintf("x^{%d} is continuous and [%d, %d] is closed and bounded, so the maximum and minimum are attained.", p, a, b),
-				distractors: []string{"no"},
+				question:    fmt.Sprintf("O teorema do valor extremo se aplica a f(x) = x^{%d} em [%d, %d]?", p, a, b),
+				correct:     "sim",
+				reason:      fmt.Sprintf("x^{%d} é contínua e [%d, %d] é fechado e limitado, então o máximo e o mínimo são atingidos.", p, a, b),
+				distractors: []string{"não"},
 			},
 			{
-				question:    fmt.Sprintf("Does the extreme value theorem apply to f(x) = 1/(x - %d) on (%d, %d]?", a, a, b),
-				correct:     "no",
-				reason:      fmt.Sprintf("The interval (%d, %d] is not closed, and the function is unbounded near %d.", a, b, a),
-				distractors: []string{"yes"},
+				question:    fmt.Sprintf("O teorema do valor extremo se aplica a f(x) = 1/(x - %d) em (%d, %d]?", a, a, b),
+				correct:     "não",
+				reason:      fmt.Sprintf("O intervalo (%d, %d] não é fechado, e a função é ilimitada perto de %d.", a, b, a),
+				distractors: []string{"sim"},
 			},
 			{
-				question:    fmt.Sprintf("Does the extreme value theorem apply to f(x) = |x - %d| on [%d, %d]?", a, a, b),
-				correct:     "yes",
-				reason:      fmt.Sprintf("|x - %d| is continuous on the closed bounded interval [%d, %d], so it attains both extremes.", a, a, b),
-				distractors: []string{"no"},
+				question:    fmt.Sprintf("O teorema do valor extremo se aplica a f(x) = |x - %d| em [%d, %d]?", a, a, b),
+				correct:     "sim",
+				reason:      fmt.Sprintf("|x - %d| é contínua no intervalo fechado e limitado [%d, %d], então ela atinge ambos os extremos.", a, a, b),
+				distractors: []string{"não"},
 			},
 		}
 	case "calc.seq.cauchy":
@@ -159,22 +159,22 @@ func computedConceptClaims(id string) []conceptClaim {
 		p := 1 + rand.Intn(3)
 		return []conceptClaim{
 			{
-				question:    fmt.Sprintf("Is the sequence a_n = 1/n^{%d} Cauchy?", p),
-				correct:     "yes",
-				reason:      fmt.Sprintf("1/n^{%d} converges to 0, and every convergent sequence is Cauchy.", p),
-				distractors: []string{"no"},
+				question:    fmt.Sprintf("A sequência a_n = 1/n^{%d} é de Cauchy?", p),
+				correct:     "sim",
+				reason:      fmt.Sprintf("1/n^{%d} converge para 0, e toda sequência convergente é de Cauchy.", p),
+				distractors: []string{"não"},
 			},
 			{
-				question:    fmt.Sprintf("Is the sequence a_n = n^{%d} Cauchy?", p),
-				correct:     "no",
-				reason:      fmt.Sprintf("Terms of n^{%d} separate without bound, so no tail stays within a fixed epsilon.", p),
-				distractors: []string{"yes"},
+				question:    fmt.Sprintf("A sequência a_n = n^{%d} é de Cauchy?", p),
+				correct:     "não",
+				reason:      fmt.Sprintf("Os termos de n^{%d} se separam sem limite, então nenhuma cauda permanece dentro de um épsilon fixo.", p),
+				distractors: []string{"sim"},
 			},
 			{
-				question:    fmt.Sprintf("Is the sequence a_n = (%d n + 1)/n Cauchy?", n),
-				correct:     "yes",
-				reason:      fmt.Sprintf("(%d n + 1)/n tends to %d, so it converges and is therefore Cauchy.", n, n),
-				distractors: []string{"no"},
+				question:    fmt.Sprintf("A sequência a_n = (%d n + 1)/n é de Cauchy?", n),
+				correct:     "sim",
+				reason:      fmt.Sprintf("(%d n + 1)/n tende a %d, logo converge e, portanto, é de Cauchy.", n, n),
+				distractors: []string{"não"},
 			},
 		}
 	case "calc.seq.bounded":
@@ -182,22 +182,22 @@ func computedConceptClaims(id string) []conceptClaim {
 		p := 1 + rand.Intn(3)
 		return []conceptClaim{
 			{
-				question:    fmt.Sprintf("Is the sequence a_n = (-1)^n/%d bounded?", n),
-				correct:     "yes",
-				reason:      fmt.Sprintf("Every term lies between -1/%d and 1/%d.", n, n),
-				distractors: []string{"no"},
+				question:    fmt.Sprintf("A sequência a_n = (-1)^n/%d é limitada?", n),
+				correct:     "sim",
+				reason:      fmt.Sprintf("Cada termo está entre -1/%d e 1/%d.", n, n),
+				distractors: []string{"não"},
 			},
 			{
-				question:    fmt.Sprintf("Is the sequence a_n = n^{%d} bounded?", p),
-				correct:     "no",
-				reason:      fmt.Sprintf("n^{%d} grows without bound, so no constant bounds it.", p),
-				distractors: []string{"yes"},
+				question:    fmt.Sprintf("A sequência a_n = n^{%d} é limitada?", p),
+				correct:     "não",
+				reason:      fmt.Sprintf("n^{%d} cresce sem limite, então nenhuma constante a limita.", p),
+				distractors: []string{"sim"},
 			},
 			{
-				question:    fmt.Sprintf("Is the sequence a_n = %d sin(n)/n bounded?", n),
-				correct:     "yes",
-				reason:      fmt.Sprintf("|%d sin(n)/n| ≤ %d, so the sequence is bounded and in fact tends to 0.", n, n),
-				distractors: []string{"no"},
+				question:    fmt.Sprintf("A sequência a_n = %d sin(n)/n é limitada?", n),
+				correct:     "sim",
+				reason:      fmt.Sprintf("|%d sin(n)/n| ≤ %d, então a sequência é limitada e, de fato, tende a 0.", n, n),
+				distractors: []string{"não"},
 			},
 		}
 	case "calc.series.function_series":
@@ -206,50 +206,50 @@ func computedConceptClaims(id string) []conceptClaim {
 		m := 2 + rand.Intn(3)
 		return []conceptClaim{
 			{
-				question:    fmt.Sprintf("Does Σ x^n/n^{%d} converge uniformly on [-%d, %d]?", p, r, r),
-				correct:     "yes",
-				reason:      fmt.Sprintf("On [-%d, %d] the terms are bounded by %d^n/n^{%d}, whose sum converges, so the M-test applies.", r, r, r, p),
-				distractors: []string{"no"},
+				question:    fmt.Sprintf("Σ x^n/n^{%d} converge uniformemente em [-%d, %d]?", p, r, r),
+				correct:     "sim",
+				reason:      fmt.Sprintf("Em [-%d, %d] os termos são limitados por %d^n/n^{%d}, cuja soma converge, então o teste M se aplica.", r, r, r, p),
+				distractors: []string{"não"},
 			},
 			{
-				question:    "Does Σ x^n converge uniformly on [0, 1]?",
-				correct:     "no",
-				reason:      "The partial sums converge pointwise but the remainder near x = 1 stays large, so the convergence is not uniform.",
-				distractors: []string{"yes"},
+				question:    "Σ x^n converge uniformemente em [0, 1]?",
+				correct:     "não",
+				reason:      "As somas parciais convergem ponto a ponto, mas o resto perto de x = 1 permanece grande, então a convergência não é uniforme.",
+				distractors: []string{"sim"},
 			},
 			{
-				question:    fmt.Sprintf("Does Σ 1/n^{%d} converge, as the M-test needs?", m),
-				correct:     "yes",
-				reason:      fmt.Sprintf("It is a p-series with exponent %d > 1, so it converges.", m),
-				distractors: []string{"no"},
+				question:    fmt.Sprintf("Σ 1/n^{%d} converge, como o teste M exige?", m),
+				correct:     "sim",
+				reason:      fmt.Sprintf("É uma p-série com expoente %d > 1, logo converge.", m),
+				distractors: []string{"não"},
 			},
 		}
 	case "calc.integral.p_test":
 		p := 1 + rand.Intn(6)
 		q := 1 + rand.Intn(3)
 		lower := 2 + rand.Intn(7)
-		verdict, because := "yes", "converges"
+		verdict, because := "sim", "converges"
 		if p == 1 {
-			verdict, because = "no", "diverges"
+			verdict, because = "não", "diverges"
 		}
 		return []conceptClaim{
 			{
-				question:    fmt.Sprintf("Does the integral of x^{-%d} over [%d, ∞) converge?", p, lower),
+				question:    fmt.Sprintf("A integral de x^{-%d} em [%d, ∞) converge?", p, lower),
 				correct:     verdict,
-				reason:      fmt.Sprintf("The p-integral converges exactly when the exponent exceeds 1; here it is %d, so it %s.", p, because),
+				reason:      fmt.Sprintf("A p-integral converge exatamente quando o expoente é maior que 1; aqui ele é %d, então ela %s.", p, because),
 				distractors: []string{opposite(verdict)},
 			},
 			{
-				question:    fmt.Sprintf("Does the integral of x^{-%d} over (0, 1] converge?", q),
-				correct:     "yes",
-				reason:      fmt.Sprintf("At the endpoint 0 the integral converges when the exponent is below 1; here it is %d.", q),
-				distractors: []string{"no"},
+				question:    fmt.Sprintf("A integral de x^{-%d} em (0, 1] converge?", q),
+				correct:     "sim",
+				reason:      fmt.Sprintf("No extremo 0 a integral converge quando o expoente é menor que 1; aqui ele é %d.", q),
+				distractors: []string{"não"},
 			},
 			{
-				question:    fmt.Sprintf("Does the integral of x^{-%d} over (0, 1] converge?", q+2),
-				correct:     "no",
-				reason:      fmt.Sprintf("An exponent of %d exceeds 1, and near 0 that makes the integral diverge.", q+2),
-				distractors: []string{"yes"},
+				question:    fmt.Sprintf("A integral de x^{-%d} em (0, 1] converge?", q+2),
+				correct:     "não",
+				reason:      fmt.Sprintf("Um expoente de %d é maior que 1, e perto de 0 isso faz a integral divergir.", q+2),
+				distractors: []string{"sim"},
 			},
 		}
 	}
@@ -263,25 +263,25 @@ func computedCurveSketchClaims() []conceptClaim {
 	a := 1 + rand.Intn(6)
 	claims := []conceptClaim{
 		{
-			question: fmt.Sprintf("Where is the inflection point of \\(f(x)=x^{3}+%dx^{2}\\)?", 3*a),
+			question: fmt.Sprintf("Onde está o ponto de inflexão de \\(f(x)=x^{3}+%dx^{2}\\)?", 3*a),
 			correct:  fmt.Sprintf("-%d", a),
 			distractors: conceptDistinct(fmt.Sprintf("-%d", a),
 				"0", fmt.Sprintf("%d", a), fmt.Sprintf("%d", 3*a)),
-			reason: fmt.Sprintf("\\(f''(x) = 6x + %d\\), which vanishes at \\(x=%d\\) and changes sign there.", 6*a, -a),
+			reason: fmt.Sprintf("\\(f''(x) = 6x + %d\\), que se anula em \\(x=%d\\) e troca de sinal nesse ponto.", 6*a, -a),
 		},
 		{
-			question: fmt.Sprintf("Is \\(f(x)=x^{%d}\\) increasing on \\((0, \\infty)\\)?", n),
-			correct:  "yes",
-			distractors: conceptDistinct("yes",
-				"no"),
-			reason: fmt.Sprintf("\\(f'(x) = %dx^{%d} > 0\\) for \\(x>0\\), so the function increases there.", n, n-1),
+			question: fmt.Sprintf("\\(f(x)=x^{%d}\\) é crescente em \\((0, \\infty)\\)?", n),
+			correct:  "sim",
+			distractors: conceptDistinct("sim",
+				"não"),
+			reason: fmt.Sprintf("\\(f'(x) = %dx^{%d} > 0\\) para \\(x>0\\), então a função é crescente nesse intervalo.", n, n-1),
 		},
 		{
-			question: fmt.Sprintf("Does \\(f(x)=1/(x-%d)\\) have a vertical asymptote at \\(x=%d\\)?", a, a),
-			correct:  "yes",
-			distractors: conceptDistinct("yes",
-				"no"),
-			reason: fmt.Sprintf("As \\(x \\to %d\\) the denominator tends to zero and the values grow without bound, so \\(x=%d\\) is a vertical asymptote.", a, a),
+			question: fmt.Sprintf("\\(f(x)=1/(x-%d)\\) tem uma assíntota vertical em \\(x=%d\\)?", a, a),
+			correct:  "sim",
+			distractors: conceptDistinct("sim",
+				"não"),
+			reason: fmt.Sprintf("Quando \\(x \\to %d\\) o denominador tende a zero e os valores crescem sem limite, então \\(x=%d\\) é uma assíntota vertical.", a, a),
 		},
 	}
 	return claims

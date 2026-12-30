@@ -70,9 +70,9 @@ func (g *orderElementGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	a := 1 + rand.Intn(n-1)
 	order := n / abstractGCD(a, n)
 	return generator.Problem{
-		Question: fmt.Sprintf("In the additive group of integers modulo %d, the order of the element %d is the smallest positive k with k times %d congruent to 0 modulo %d. What is that order?", n, a, a, n),
+		Question: fmt.Sprintf("No grupo aditivo dos inteiros módulo %d, a ordem do elemento %d é o menor k positivo com k vezes %d congruente a 0 módulo %d. Qual é essa ordem?", n, a, a, n),
 		Answer:   fmt.Sprintf("%d", order),
-		Explanation: fmt.Sprintf("The multiples of %d modulo %d repeat with period %d divided by the greatest common divisor of %d and %d, which is %d. So the order is %d.",
+		Explanation: fmt.Sprintf("Os múltiplos de %d módulo %d se repetem com período %d dividido pelo máximo divisor comum de %d e %d, que é %d. Então a ordem é %d.",
 			a, n, n, a, n, abstractGCD(a, n), order),
 		Facts: map[string]string{
 			"n": fmt.Sprintf("%d", n), "a": fmt.Sprintf("%d", a), "answer": fmt.Sprintf("%d", order),
@@ -94,9 +94,9 @@ func (g *lagrangeIndexGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	}
 	group := subgroup * index
 	return generator.Problem{
-		Question: fmt.Sprintf("A group G has order %d and H is a subgroup of order %d. By Lagrange's theorem, what is the index of H in G, that is, the number of distinct left cosets of H?", group, subgroup),
+		Question: fmt.Sprintf("Um grupo G tem ordem %d e H é um subgrupo de ordem %d. Pelo teorema de Lagrange, qual é o índice de H em G, ou seja, o número de classes laterais à esquerda distintas de H?", group, subgroup),
 		Answer:   fmt.Sprintf("%d", index),
-		Explanation: fmt.Sprintf("Lagrange's theorem gives the order of G as the product of the order of H and the number of cosets, so the index is %d divided by %d, which is %d.",
+		Explanation: fmt.Sprintf("O teorema de Lagrange dá a ordem de G como o produto da ordem de H pelo número de classes laterais, então o índice é %d dividido por %d, que é %d.",
 			group, subgroup, index),
 		Facts: map[string]string{
 			"group_order": fmt.Sprintf("%d", group), "subgroup_order": fmt.Sprintf("%d", subgroup),
@@ -115,9 +115,9 @@ func (g *cyclicGeneratorsGen) Generate(ctx generator.GeneratorContext) generator
 	n := 5 + rand.Intn(32)
 	phi := abstractTotient(n)
 	return generator.Problem{
-		Question: fmt.Sprintf("The cyclic group of order %d is written additively as the integers modulo %d. How many of its elements generate the whole group?", n, n),
+		Question: fmt.Sprintf("O grupo cíclico de ordem %d é escrito aditivamente como os inteiros módulo %d. Quantos de seus elementos geram o grupo todo?", n, n),
 		Answer:   fmt.Sprintf("%d", phi),
-		Explanation: fmt.Sprintf("An element generates the cyclic group exactly when it is coprime to %d, and Euler's totient counts those residues: there are %d of them.",
+		Explanation: fmt.Sprintf("Um elemento gera o grupo cíclico exatamente quando é coprimo com %d, e a função totiente de Euler conta esses resíduos: há %d deles.",
 			n, phi),
 		Facts: map[string]string{
 			"n": fmt.Sprintf("%d", n), "phi": fmt.Sprintf("%d", phi), "answer": fmt.Sprintf("%d", phi),
@@ -138,16 +138,16 @@ func (g *symmetricOrderGen) Generate(ctx generator.GeneratorContext) generator.P
 	var q string
 	switch rand.Intn(3) {
 	case 0:
-		q = fmt.Sprintf("How many permutations are there of a set with %d elements, that is, what is the order of the symmetric group on %d letters?", n, n)
+		q = fmt.Sprintf("Quantas permutações existem de um conjunto com %d elementos, ou seja, qual é a ordem do grupo simétrico em %d letras?", n, n)
 	case 1:
-		q = fmt.Sprintf("What is the order of the symmetric group S_{%d} of all bijections on a set of %d elements?", n, n)
+		q = fmt.Sprintf("Qual é a ordem do grupo simétrico S_{%d} de todas as bijeções em um conjunto de %d elementos?", n, n)
 	default:
-		q = fmt.Sprintf("In abstract algebra, the symmetric group on %d symbols is denoted S_{%d}. How many elements does S_{%d} contain?", n, n, n)
+		q = fmt.Sprintf("Em álgebra abstrata, o grupo simétrico em %d símbolos é denotado por S_{%d}. Quantos elementos S_{%d} contém?", n, n, n)
 	}
 	return generator.Problem{
 		Question: q,
 		Answer:   fmt.Sprintf("%d", order),
-		Explanation: fmt.Sprintf("A permutation is an arrangement of the %d letters, and there are %d of them, so the symmetric group has order %d.",
+		Explanation: fmt.Sprintf("Uma permutação é um arranjo das %d letras, e há %d delas, então o grupo simétrico tem ordem %d.",
 			n, order, order),
 		Facts: map[string]string{
 			"n": fmt.Sprintf("%d", n), "answer": fmt.Sprintf("%d", order),
@@ -165,9 +165,9 @@ func (g *dihedralOrderGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	n := 3 + rand.Intn(22)
 	order := 2 * n
 	return generator.Problem{
-		Question: fmt.Sprintf("The dihedral group of a regular %d-gon consists of its rotations and reflections. What is the order of that group?", n),
+		Question: fmt.Sprintf("O grupo diedral de um %d-gono regular consiste em suas rotações e reflexões. Qual é a ordem desse grupo?", n),
 		Answer:   fmt.Sprintf("%d", order),
-		Explanation: fmt.Sprintf("There are %d rotations, one for each multiple of the central angle, and %d reflections, one through each vertex or edge midpoint, so the order is %d.",
+		Explanation: fmt.Sprintf("Há %d rotações, uma para cada múltiplo do ângulo central, e %d reflexões, uma por cada vértice ou ponto médio de aresta, então a ordem é %d.",
 			n, n, order),
 		Facts: map[string]string{
 			"n": fmt.Sprintf("%d", n), "answer": fmt.Sprintf("%d", order),
@@ -193,9 +193,9 @@ func (g *orbitSizeGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	}
 	group := stabilizer * orbit
 	return generator.Problem{
-		Question: fmt.Sprintf("A group of order %d acts on a set, and the stabilizer of a point has order %d. By the orbit-stabilizer theorem, how many points lie in that point's orbit?", group, stabilizer),
+		Question: fmt.Sprintf("Um grupo de ordem %d age sobre um conjunto, e o estabilizador de um ponto tem ordem %d. Pelo teorema órbita-estabilizador, quantos pontos estão na órbita desse ponto?", group, stabilizer),
 		Answer:   fmt.Sprintf("%d", orbit),
-		Explanation: fmt.Sprintf("The orbit-stabilizer theorem says the size of the group is the size of the orbit times the size of the stabilizer, so the orbit has %d divided by %d points, which is %d.",
+		Explanation: fmt.Sprintf("O teorema órbita-estabilizador diz que o tamanho do grupo é o tamanho da órbita vezes o tamanho do estabilizador, então a órbita tem %d dividido por %d pontos, que é %d.",
 			group, stabilizer, orbit),
 		Facts: map[string]string{
 			"group_order": fmt.Sprintf("%d", group), "stabilizer_order": fmt.Sprintf("%d", stabilizer),
@@ -218,9 +218,9 @@ func (g *kernelSizeGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	}
 	group := image * kernel
 	return generator.Problem{
-		Question: fmt.Sprintf("A homomorphism is defined on a group of order %d and its image has order %d. What is the order of its kernel?", group, image),
+		Question: fmt.Sprintf("Um homomorfismo é definido em um grupo de ordem %d e sua imagem tem ordem %d. Qual é a ordem do seu núcleo?", group, image),
 		Answer:   fmt.Sprintf("%d", kernel),
-		Explanation: fmt.Sprintf("The first isomorphism theorem identifies the image with the quotient by the kernel, so the order of the group is the order of the kernel times the order of the image. The kernel therefore has %d divided by %d elements, which is %d.",
+		Explanation: fmt.Sprintf("O primeiro teorema do isomorfismo identifica a imagem com o quociente pelo núcleo, então a ordem do grupo é a ordem do núcleo vezes a ordem da imagem. O núcleo, portanto, tem %d dividido por %d elementos, que é %d.",
 			group, image, kernel),
 		Facts: map[string]string{
 			"group_order": fmt.Sprintf("%d", group), "image_order": fmt.Sprintf("%d", image),
@@ -239,9 +239,9 @@ func (g *automorphismCountGen) Generate(ctx generator.GeneratorContext) generato
 	n := 5 + rand.Intn(32)
 	phi := abstractTotient(n)
 	return generator.Problem{
-		Question: fmt.Sprintf("An automorphism of the cyclic group of order %d sends a generator to another generator. How many automorphisms does that group have?", n),
+		Question: fmt.Sprintf("Um automorfismo do grupo cíclico de ordem %d leva um gerador a outro gerador. Quantos automorfismos esse grupo tem?", n),
 		Answer:   fmt.Sprintf("%d", phi),
-		Explanation: fmt.Sprintf("Choosing the image of one generator determines the automorphism, and the image must also be a generator, so the count is the number of generators, which is Euler's totient of %d, namely %d.",
+		Explanation: fmt.Sprintf("Escolher a imagem de um gerador determina o automorfismo, e a imagem também deve ser um gerador, então a contagem é o número de geradores, que é a função totiente de Euler de %d, ou seja, %d.",
 			n, phi),
 		Facts: map[string]string{
 			"n": fmt.Sprintf("%d", n), "phi": fmt.Sprintf("%d", phi), "answer": fmt.Sprintf("%d", phi),
@@ -266,9 +266,9 @@ func (g *euclideanGCDGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	b := v * gFactor
 	divisor := gFactor
 	return generator.Problem{
-		Question: fmt.Sprintf("Use the Euclidean algorithm to find the greatest common divisor of %d and %d.", a, b),
+		Question: fmt.Sprintf("Use o algoritmo de Euclides para encontrar o máximo divisor comum de %d e %d.", a, b),
 		Answer:   fmt.Sprintf("%d", divisor),
-		Explanation: fmt.Sprintf("Replacing the larger number by its remainder on division by the smaller, and repeating, ends at the greatest common divisor. For %d and %d that divisor is %d.",
+		Explanation: fmt.Sprintf("Substituindo o número maior pelo seu resto na divisão pelo menor, e repetindo, chega-se ao máximo divisor comum. Para %d e %d esse divisor é %d.",
 			a, b, divisor),
 		Facts: map[string]string{
 			"a": fmt.Sprintf("%d", a), "b": fmt.Sprintf("%d", b), "answer": fmt.Sprintf("%d", divisor),
@@ -330,9 +330,9 @@ func (g *sylowSubgroupGen) Generate(ctx generator.GeneratorContext) generator.Pr
 			}
 		}
 		c := forcedCases[rand.Intn(len(forcedCases))]
-		q := fmt.Sprintf("A group G has order %d (%d * %d). By the Sylow theorems, the number n_%d of Sylow %d-subgroups must divide %d and satisfy n_%d ≡ 1 (mod %d). How many Sylow %d-subgroups does G have?",
+		q := fmt.Sprintf("Um grupo G tem ordem %d (%d * %d). Pelos teoremas de Sylow, o número n_%d de %d-subgrupos de Sylow deve dividir %d e satisfazer n_%d ≡ 1 (mod %d). Quantos %d-subgrupos de Sylow G tem?",
 			c.groupOrder, c.pk, c.m, c.p, c.p, c.m, c.p, c.p, c.p)
-		exp := fmt.Sprintf("By the third Sylow theorem, n_%d divides %d and n_%d ≡ 1 (mod %d). The only positive divisor of %d congruent to 1 modulo %d is 1, so G has exactly 1 Sylow %d-subgroup (which is therefore normal).",
+		exp := fmt.Sprintf("Pelo terceiro teorema de Sylow, n_%d divide %d e n_%d ≡ 1 (mod %d). O único divisor positivo de %d congruente a 1 módulo %d é 1, então G tem exatamente 1 %d-subgrupo de Sylow (que, portanto, é normal).",
 			c.p, c.m, c.p, c.p, c.m, c.p, c.p)
 		return generator.Problem{
 			Question:    q,
@@ -348,8 +348,8 @@ func (g *sylowSubgroupGen) Generate(ctx generator.GeneratorContext) generator.Pr
 
 	c := cases[rand.Intn(len(cases))]
 	if mode == 0 {
-		q := fmt.Sprintf("A finite group G has order %d. By the first Sylow theorem, what is the order of a Sylow %d-subgroup of G?", c.groupOrder, c.p)
-		exp := fmt.Sprintf("The prime factorization of %d has %d^k = %d with gcd(%d, %d/%d) = 1. By Sylow's theorem, a Sylow %d-subgroup has maximum prime-power order %d.",
+		q := fmt.Sprintf("Um grupo finito G tem ordem %d. Pelo primeiro teorema de Sylow, qual é a ordem de um %d-subgrupo de Sylow de G?", c.groupOrder, c.p)
+		exp := fmt.Sprintf("A fatoração em primos de %d tem %d^k = %d com mdc(%d, %d/%d) = 1. Pelo teorema de Sylow, um %d-subgrupo de Sylow tem ordem máxima de potência de primo %d.",
 			c.groupOrder, c.p, c.pk, c.p, c.groupOrder, c.pk, c.p, c.pk)
 		return generator.Problem{
 			Question:    q,
@@ -365,8 +365,8 @@ func (g *sylowSubgroupGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	}
 
 	// mode == 2: index [G : P]
-	q := fmt.Sprintf("A group G has order %d and P is a Sylow %d-subgroup of order %d. What is the index [G : P] of P in G?", c.groupOrder, c.p, c.pk)
-	exp := fmt.Sprintf("By Lagrange's theorem, the index [G : P] is |G| / |P| = %d / %d = %d.", c.groupOrder, c.pk, c.m)
+	q := fmt.Sprintf("Um grupo G tem ordem %d e P é um %d-subgrupo de Sylow de ordem %d. Qual é o índice [G : P] de P em G?", c.groupOrder, c.p, c.pk)
+	exp := fmt.Sprintf("Pelo teorema de Lagrange, o índice [G : P] é |G| / |P| = %d / %d = %d.", c.groupOrder, c.pk, c.m)
 	return generator.Problem{
 		Question:    q,
 		Answer:      fmt.Sprintf("%d", c.m),

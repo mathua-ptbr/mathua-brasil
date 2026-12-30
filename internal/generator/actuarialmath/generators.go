@@ -20,56 +20,56 @@ type waveGen struct {
 }
 
 var waveConcepts = []waveGen{
-	{id: "act.surv.future_lifetime", label: "Future lifetime random variable and survival probabilities", kinds: [3]string{"surv_future_tp", "surv_future_fail", "surv_future_ex"}},
-	{id: "act.surv.force_mortality", label: "Force of mortality and hazard integration", kinds: [3]string{"force_mu", "force_survival_interval", "force_from_tp"}},
-	{id: "act.surv.curtate_lifetime", label: "Curtate future lifetime and life expectancy", kinds: [3]string{"curtate_pmf", "curtate_temp_ex", "curtate_var"}},
-	{id: "act.surv.life_tables", label: "Life tables and radix survivorship counts", kinds: [3]string{"life_table_qx", "life_table_deferred", "life_table_mx"}},
-	{id: "act.surv.fractional_udd", label: "Uniform distribution of deaths fractional-age assumption", kinds: [3]string{"udd_sp", "udd_death_interval", "udd_mu"}},
-	{id: "act.surv.constant_force", label: "Constant force and Balducci fractional-age assumptions", kinds: [3]string{"cf_mu_from_q", "cf_tp", "balducci_sp"}},
-	{id: "act.surv.gompertz_makeham", label: "Gompertz and Makeham mortality laws", kinds: [3]string{"gm_gompertz", "gm_makeham", "gm_survive"}},
-	{id: "act.surv.select_ultimate", label: "Select-and-ultimate mortality tables", kinds: [3]string{"select_q_duration", "select_two_year_survival", "select_ultimate_survival"}},
-	{id: "act.surv.central_death_rate", label: "Central death rate and exposure estimation", kinds: [3]string{"cdr_from_exposure", "cdr_udd_from_q", "cdr_se"}},
-	{id: "act.surv.de_moivre_weibull", label: "De Moivre and Weibull survival models", kinds: [3]string{"dm_tp", "dm_mu_frac", "weibull_surv"}},
-	{id: "act.lc.whole_life_ins", label: "Whole-life insurance present value", kinds: [3]string{"wl_ax_geom", "wl_ax_identity", "wl_benefit_pv"}},
-	{id: "act.lc.term_endowment", label: "Term, pure endowment and endowment insurances", kinds: [3]string{"te_term", "te_pure", "te_endow"}},
-	{id: "act.lc.ins_variance", label: "Variance of insurance present value and rule of moments", kinds: [3]string{"var_wl_second_moment", "var_wl_variance", "var_term_benefit"}},
-	{id: "act.lc.life_annuities_due", label: "Life annuities-due and annuities-immediate", kinds: [3]string{"ann_due_whole", "ann_imm_whole", "ann_due_temp"}},
-	{id: "act.lc.annuity_insurance_rel", label: "Annuity-insurance identity and continuous annuities", kinds: [3]string{"rel_discrete_A_from_a", "rel_continuous_A_from_a", "rel_a_from_A"}},
-	{id: "act.lc.mthly_payments", label: "Monthly and m-thly payable annuities and Woolhouse", kinds: [3]string{"mth_d_factor", "mth_annuity_udd", "mth_woolhouse"}},
-	{id: "act.lc.varying_benefits", label: "Increasing and decreasing insurances and annuities", kinds: [3]string{"inc_insurance", "inc_annuity_due", "dec_term_insurance"}},
-	{id: "act.lc.joint_life", label: "Joint-life and last-survivor statuses", kinds: [3]string{"joint_survival_t", "joint_annuity_due", "last_survivor_insurance"}},
-	{id: "act.lc.reversionary_contingent", label: "Reversionary annuities and contingent insurances", kinds: [3]string{"rev_annuity", "contingent_ins", "contingent_event_prob"}},
-	{id: "act.lc.multiple_decrement", label: "Multiple-decrement models and associated single decrements", kinds: [3]string{"md_multi_prob", "md_associated", "md_term_epv"}},
-	{id: "act.pr.equivalence_principle", label: "Equivalence principle and net level premiums", kinds: [3]string{"eq_whole_premium", "eq_term_premium", "eq_limited_premium"}},
-	{id: "act.pr.loss_at_issue", label: "Future loss-at-issue random variable", kinds: [3]string{"loss_realized", "loss_expected", "loss_variance"}},
-	{id: "act.pr.gross_premiums", label: "Gross premiums, expenses and profit loading", kinds: [3]string{"gross_premium_load", "gross_premium_profit", "gross_premium_term"}},
-	{id: "act.pr.prospective_reserves", label: "Prospective policy values and net premium reserves", kinds: [3]string{"res_prospective_given_P", "res_prospective_term", "res_prospective_from_issue"}},
-	{id: "act.pr.retrospective_reserves", label: "Retrospective reserves and equivalence equality", kinds: [3]string{"res_retro_components", "res_pure_endowment_factor", "res_accum_premium"}},
-	{id: "act.pr.recursion_reserves", label: "Recursive reserve relations and net amount at risk", kinds: [3]string{"rec_forward", "rec_backward", "rec_mortality_charge"}},
-	{id: "act.pr.thiele_de", label: "Thiele's differential equation for continuous reserves", kinds: [3]string{"thiele_derivative", "thiele_equilibrium", "thiele_solution"}},
-	{id: "act.pr.hattendorff", label: "Hattendorff's theorem and annual loss orthogonality", kinds: [3]string{"hatt_two_year_var", "hatt_orthogonality_sum", "hatt_one_year_var"}},
-	{id: "act.pr.markov_multistate", label: "Markov multi-state insurance models", kinds: [3]string{"markov_two_step", "markov_expected_duration", "markov_benefit_epv"}},
-	{id: "act.pr.profit_testing", label: "Cash-flow profit testing and asset shares", kinds: [3]string{"profit_annual", "profit_pv_signature", "profit_asset_share"}},
-	{id: "act.loss.frequency_severity", label: "Claim frequency and severity distributions", kinds: [3]string{"fs_expected_loss", "fs_variance_aggregate", "fs_excess_over_d"}},
-	{id: "act.loss.individual_risk", label: "Individual risk model for fixed portfolios", kinds: [3]string{"ind_mean_homog", "ind_var_homog", "ind_two_class"}},
-	{id: "act.loss.collective_risk", label: "Collective risk model and compound distributions", kinds: [3]string{"coll_variance_general", "coll_poisson_gamma_var", "coll_zero_prob"}},
-	{id: "act.loss.compound_poisson", label: "Compound Poisson additivity and thinning", kinds: [3]string{"cp_sum_mean", "cp_sum_variance", "cp_thin_mean"}},
-	{id: "act.loss.compound_negbin", label: "Poisson-gamma mixing and compound negative binomial", kinds: [3]string{"nb_freq_variance", "nb_aggregate_variance", "nb_zero_prob"}},
-	{id: "act.loss.panjer_recursion", label: "Ab0 class and Panjer recursion for aggregate claims", kinds: [3]string{"panjer_poisson_P2", "panjer_nb_P2", "panjer_binomial_P2"}},
-	{id: "act.loss.deductibles", label: "Ordinary and franchise deductibles and loss elimination", kinds: [3]string{"ded_ordinary_payment", "ded_franchise_payment", "ded_ler"}},
-	{id: "act.loss.policy_limits", label: "Policy limits, coinsurance and limited expected value", kinds: [3]string{"limit_lev", "limit_ded_limit", "limit_coinsurance"}},
-	{id: "act.loss.reinsurance_xl", label: "Quota-share and excess-of-loss reinsurance", kinds: [3]string{"re_quota_share", "re_xl_recovery", "re_quota_xl"}},
-	{id: "act.loss.stop_loss", label: "Aggregate stop-loss reinsurance and heavy tails", kinds: [3]string{"sl_exp_recovery", "sl_lev_premium", "sl_two_point"}},
-	{id: "act.cr.limited_fluctuation", label: "Limited fluctuation classical credibility", kinds: [3]string{"lf_full_credibility", "lf_partial_z", "lf_weighted_estimate"}},
-	{id: "act.cr.bayesian_credibility", label: "Exact Bayesian credibility and conjugate priors", kinds: [3]string{"bayes_poisson_gamma_mean", "bayes_poisson_gamma_sd", "bayes_binomial_beta_mean"}},
-	{id: "act.cr.buhlmann", label: "Buhlmann linear empirical Bayes credibility", kinds: [3]string{"buhl_z", "buhl_premium", "buhl_k_from_params"}},
-	{id: "act.cr.buhlmann_straub", label: "Buhlmann-Straub exposure-weighted credibility", kinds: [3]string{"bs_z", "bs_estimate", "bs_aggregated_z"}},
-	{id: "act.cr.cramer_lundberg", label: "Cramer-Lundberg classical surplus process", kinds: [3]string{"cl_premium_rate", "cl_expected_surplus", "cl_first_claim_surplus"}},
-	{id: "act.cr.adjustment_coeff", label: "Net profit condition and Lundberg adjustment coefficient", kinds: [3]string{"ac_exponential_R", "ac_mgf_at_R", "ac_theta_target"}},
-	{id: "act.cr.lundberg_ruin", label: "Lundberg inequality and exact exponential ruin", kinds: [3]string{"lr_lundberg_bound", "lr_exact_ruin", "lr_capital_target"}},
-	{id: "act.cr.var", label: "Value-at-Risk quantile capital measure", kinds: [3]string{"var_normal", "var_exponential", "var_compound_poisson_approx"}},
-	{id: "act.cr.tvar_es", label: "Tail Value-at-Risk and expected shortfall", kinds: [3]string{"tvar_normal", "tvar_exponential", "tvar_two_point"}},
-	{id: "act.cr.coherent_risk", label: "Artzner axioms and coherent risk measures", kinds: [3]string{"coherent_shift_scale", "coherent_subadditivity", "coherent_convex_combo"}},
+	{id: "act.surv.future_lifetime", label: "Variável aleatória de tempo de vida futuro e probabilidades de sobrevivência", kinds: [3]string{"surv_future_tp", "surv_future_fail", "surv_future_ex"}},
+	{id: "act.surv.force_mortality", label: "Força de mortalidade e integração do risco", kinds: [3]string{"force_mu", "force_survival_interval", "force_from_tp"}},
+	{id: "act.surv.curtate_lifetime", label: "Tempo de vida futuro abreviado e expectativa de vida", kinds: [3]string{"curtate_pmf", "curtate_temp_ex", "curtate_var"}},
+	{id: "act.surv.life_tables", label: "Tábuas de vida e contagens de sobrevivência pela raiz", kinds: [3]string{"life_table_qx", "life_table_deferred", "life_table_mx"}},
+	{id: "act.surv.fractional_udd", label: "Suposição de distribuição uniforme de mortes em idades fracionárias", kinds: [3]string{"udd_sp", "udd_death_interval", "udd_mu"}},
+	{id: "act.surv.constant_force", label: "Suposições de força constante e de Balducci para idades fracionárias", kinds: [3]string{"cf_mu_from_q", "cf_tp", "balducci_sp"}},
+	{id: "act.surv.gompertz_makeham", label: "Leis de mortalidade de Gompertz e Makeham", kinds: [3]string{"gm_gompertz", "gm_makeham", "gm_survive"}},
+	{id: "act.surv.select_ultimate", label: "Tábuas de mortalidade seletas e finais", kinds: [3]string{"select_q_duration", "select_two_year_survival", "select_ultimate_survival"}},
+	{id: "act.surv.central_death_rate", label: "Taxa central de mortalidade e estimação de exposição", kinds: [3]string{"cdr_from_exposure", "cdr_udd_from_q", "cdr_se"}},
+	{id: "act.surv.de_moivre_weibull", label: "Modelos de sobrevivência de De Moivre e Weibull", kinds: [3]string{"dm_tp", "dm_mu_frac", "weibull_surv"}},
+	{id: "act.lc.whole_life_ins", label: "Valor presente de seguro de vida inteira", kinds: [3]string{"wl_ax_geom", "wl_ax_identity", "wl_benefit_pv"}},
+	{id: "act.lc.term_endowment", label: "Seguros temporários, de dote puro e de dote", kinds: [3]string{"te_term", "te_pure", "te_endow"}},
+	{id: "act.lc.ins_variance", label: "Variância do valor presente do seguro e regra dos momentos", kinds: [3]string{"var_wl_second_moment", "var_wl_variance", "var_term_benefit"}},
+	{id: "act.lc.life_annuities_due", label: "Anuidades antecipadas e anuidades postecipadas", kinds: [3]string{"ann_due_whole", "ann_imm_whole", "ann_due_temp"}},
+	{id: "act.lc.annuity_insurance_rel", label: "Identidade anuidade-seguro e anuidades contínuas", kinds: [3]string{"rel_discrete_A_from_a", "rel_continuous_A_from_a", "rel_a_from_A"}},
+	{id: "act.lc.mthly_payments", label: "Anuidades pagáveis mensalmente e m-ésima e Woolhouse", kinds: [3]string{"mth_d_factor", "mth_annuity_udd", "mth_woolhouse"}},
+	{id: "act.lc.varying_benefits", label: "Seguros e anuidades crescentes e decrescentes", kinds: [3]string{"inc_insurance", "inc_annuity_due", "dec_term_insurance"}},
+	{id: "act.lc.joint_life", label: "Status de vida conjunta e de último sobrevivente", kinds: [3]string{"joint_survival_t", "joint_annuity_due", "last_survivor_insurance"}},
+	{id: "act.lc.reversionary_contingent", label: "Anuidades reversíveis e seguros contingentes", kinds: [3]string{"rev_annuity", "contingent_ins", "contingent_event_prob"}},
+	{id: "act.lc.multiple_decrement", label: "Modelos de múltiplos decrementos e decrementos únicos associados", kinds: [3]string{"md_multi_prob", "md_associated", "md_term_epv"}},
+	{id: "act.pr.equivalence_principle", label: "Princípio de equivalência e prêmios líquidos nivelados", kinds: [3]string{"eq_whole_premium", "eq_term_premium", "eq_limited_premium"}},
+	{id: "act.pr.loss_at_issue", label: "Variável aleatória de perda futura na emissão", kinds: [3]string{"loss_realized", "loss_expected", "loss_variance"}},
+	{id: "act.pr.gross_premiums", label: "Prêmios brutos, despesas e carregamento de lucro", kinds: [3]string{"gross_premium_load", "gross_premium_profit", "gross_premium_term"}},
+	{id: "act.pr.prospective_reserves", label: "Provisões prospectivas e reservas de prêmio líquido", kinds: [3]string{"res_prospective_given_P", "res_prospective_term", "res_prospective_from_issue"}},
+	{id: "act.pr.retrospective_reserves", label: "Reservas retrospectivas e igualdade de equivalência", kinds: [3]string{"res_retro_components", "res_pure_endowment_factor", "res_accum_premium"}},
+	{id: "act.pr.recursion_reserves", label: "Relações recursivas de reservas e montante líquido em risco", kinds: [3]string{"rec_forward", "rec_backward", "rec_mortality_charge"}},
+	{id: "act.pr.thiele_de", label: "Equação diferencial de Thiele para reservas contínuas", kinds: [3]string{"thiele_derivative", "thiele_equilibrium", "thiele_solution"}},
+	{id: "act.pr.hattendorff", label: "Teorema de Hattendorff e ortogonalidade da perda anual", kinds: [3]string{"hatt_two_year_var", "hatt_orthogonality_sum", "hatt_one_year_var"}},
+	{id: "act.pr.markov_multistate", label: "Modelos de seguro multiestado de Markov", kinds: [3]string{"markov_two_step", "markov_expected_duration", "markov_benefit_epv"}},
+	{id: "act.pr.profit_testing", label: "Teste de lucro por fluxo de caixa e cotas de ativos", kinds: [3]string{"profit_annual", "profit_pv_signature", "profit_asset_share"}},
+	{id: "act.loss.frequency_severity", label: "Distribuições de frequência e severidade de sinistros", kinds: [3]string{"fs_expected_loss", "fs_variance_aggregate", "fs_excess_over_d"}},
+	{id: "act.loss.individual_risk", label: "Modelo de risco individual para carteiras fixas", kinds: [3]string{"ind_mean_homog", "ind_var_homog", "ind_two_class"}},
+	{id: "act.loss.collective_risk", label: "Modelo de risco coletivo e distribuições compostas", kinds: [3]string{"coll_variance_general", "coll_poisson_gamma_var", "coll_zero_prob"}},
+	{id: "act.loss.compound_poisson", label: "Aditividade e afinamento do processo de Poisson composto", kinds: [3]string{"cp_sum_mean", "cp_sum_variance", "cp_thin_mean"}},
+	{id: "act.loss.compound_negbin", label: "Mistura Poisson-gama e binomial negativa composta", kinds: [3]string{"nb_freq_variance", "nb_aggregate_variance", "nb_zero_prob"}},
+	{id: "act.loss.panjer_recursion", label: "Classe Ab0 e recursão de Panjer para sinistros agregados", kinds: [3]string{"panjer_poisson_P2", "panjer_nb_P2", "panjer_binomial_P2"}},
+	{id: "act.loss.deductibles", label: "Franquias ordinária e franchise e eliminação de perdas", kinds: [3]string{"ded_ordinary_payment", "ded_franchise_payment", "ded_ler"}},
+	{id: "act.loss.policy_limits", label: "Limites de apólice, cosseguro e valor esperado limitado", kinds: [3]string{"limit_lev", "limit_ded_limit", "limit_coinsurance"}},
+	{id: "act.loss.reinsurance_xl", label: "Resseguro de quota-parte e excesso de perdas", kinds: [3]string{"re_quota_share", "re_xl_recovery", "re_quota_xl"}},
+	{id: "act.loss.stop_loss", label: "Resseguro de stop-loss agregado e caudas pesadas", kinds: [3]string{"sl_exp_recovery", "sl_lev_premium", "sl_two_point"}},
+	{id: "act.cr.limited_fluctuation", label: "Credibilidade clássica de flutuação limitada", kinds: [3]string{"lf_full_credibility", "lf_partial_z", "lf_weighted_estimate"}},
+	{id: "act.cr.bayesian_credibility", label: "Credibilidade bayesiana exata e distribuições a priori conjugadas", kinds: [3]string{"bayes_poisson_gamma_mean", "bayes_poisson_gamma_sd", "bayes_binomial_beta_mean"}},
+	{id: "act.cr.buhlmann", label: "Credibilidade de Buhlmann empírica linear", kinds: [3]string{"buhl_z", "buhl_premium", "buhl_k_from_params"}},
+	{id: "act.cr.buhlmann_straub", label: "Credibilidade de Buhlmann-Straub ponderada pela exposição", kinds: [3]string{"bs_z", "bs_estimate", "bs_aggregated_z"}},
+	{id: "act.cr.cramer_lundberg", label: "Processo de superávit clássico de Cramer-Lundberg", kinds: [3]string{"cl_premium_rate", "cl_expected_surplus", "cl_first_claim_surplus"}},
+	{id: "act.cr.adjustment_coeff", label: "Condição de lucro líquido e coeficiente de ajustamento de Lundberg", kinds: [3]string{"ac_exponential_R", "ac_mgf_at_R", "ac_theta_target"}},
+	{id: "act.cr.lundberg_ruin", label: "Desigualdade de Lundberg e ruína exponencial exata", kinds: [3]string{"lr_lundberg_bound", "lr_exact_ruin", "lr_capital_target"}},
+	{id: "act.cr.var", label: "Medida de capital quantílica Value-at-Risk", kinds: [3]string{"var_normal", "var_exponential", "var_compound_poisson_approx"}},
+	{id: "act.cr.tvar_es", label: "Tail Value-at-Risk e perda esperada", kinds: [3]string{"tvar_normal", "tvar_exponential", "tvar_two_point"}},
+	{id: "act.cr.coherent_risk", label: "Axiomas de Artzner e medidas de risco coerentes", kinds: [3]string{"coherent_shift_scale", "coherent_subadditivity", "coherent_convex_combo"}},
 }
 
 func Register(reg *generator.Registry) {
@@ -98,8 +98,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		tS := strconv.Itoa(t)
 		ansVal := float64(omega-x-t) / float64(omega-x)
 		ansStr := roundFixed(ansVal, 4)
-		question := fmt.Sprintf("Under a De Moivre survival law with limiting age omega = %s, a life aged x = %s is observed for t = %s years. Compute the conditional probability of surviving those t years. Round to 4 decimal places.", omegaS, xS, tS)
-		explanation := fmt.Sprintf("De Moivre survival is linear, so the conditional survival probability is (omega - x - t)/(omega - x). Substituting omega = %s, x = %s and t = %s gives %s.", omegaS, xS, tS, ansStr)
+		question := fmt.Sprintf("Sob uma lei de sobrevivência de De Moivre com idade limite omega = %s, uma vida com idade x = %s é observada por t = %s anos. Calcule a probabilidade condicional de sobreviver esses t anos. Arredonde para 4 casas decimais.", omegaS, xS, tS)
+		explanation := fmt.Sprintf("A sobrevivência de De Moivre é linear, então a probabilidade condicional de sobrevivência é (omega - x - t)/(omega - x). Substituindo omega = %s, x = %s e t = %s obtém-se %s.", omegaS, xS, tS, ansStr)
 		params := map[string]string{
 			"omega": omegaS,
 			"x":     xS,
@@ -119,8 +119,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		alphaS := strconv.Itoa(alpha)
 		ansVal := math.Pow(float64(omega-x-t)/float64(omega-x), float64(alpha)) - math.Pow(float64(omega-x-t-u)/float64(omega-x), float64(alpha))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A survival model has $S(y) = ((omega - y)/omega)^alpha$ for 0 <= y < omega, with omega = %s, alpha = %s and current age x = %s. Compute the probability that the life survives t = %s years and then dies within the following u = %s years. Round to 5 decimal places.", omegaS, alphaS, xS, tS, uS)
-		explanation := fmt.Sprintf("The required deferred failure probability is S(x+t)/S(x) - S(x+t+u)/S(x). With omega = %s, x = %s, t = %s, u = %s and alpha = %s, the two survival ratios evaluate to give %s.", omegaS, xS, tS, uS, alphaS, ansStr)
+		question := fmt.Sprintf("Um modelo de sobrevivência tem $S(y) = ((omega - y)/omega)^alpha$ para 0 <= y < omega, com omega = %s, alpha = %s e idade atual x = %s. Calcule a probabilidade de a vida sobreviver t = %s anos e então morrer dentro dos u = %s anos seguintes. Arredonde para 5 casas decimais.", omegaS, alphaS, xS, tS, uS)
+		explanation := fmt.Sprintf("A probabilidade de falha diferida requerida é S(x+t)/S(x) - S(x+t+u)/S(x). Com omega = %s, x = %s, t = %s, u = %s e alpha = %s, as duas razões de sobrevivência resultam em %s.", omegaS, xS, tS, uS, alphaS, ansStr)
 		params := map[string]string{
 			"omega": omegaS,
 			"x":     xS,
@@ -138,8 +138,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		alphaS := strconv.Itoa(alpha)
 		ansVal := float64(omega-x) / float64(alpha+1)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("For a life aged x = %s with limiting age omega = %s and survival function proportional to $(omega - y)^alpha$ where alpha = %s, compute the complete expectation of future lifetime. Round to 2 decimal places.", xS, omegaS, alphaS)
-		explanation := fmt.Sprintf("Integrating the survival function from age x to omega gives $E[T_x] = (omega - x)/(alpha + 1)$. With omega = %s, x = %s and alpha = %s, the complete expectation is %s years.", omegaS, xS, alphaS, ansStr)
+		question := fmt.Sprintf("Para uma vida com idade x = %s com idade limite omega = %s e função de sobrevivência proporcional a $(omega - y)^alpha$ onde alpha = %s, calcule a esperança completa de vida futura. Arredonde para 2 casas decimais.", xS, omegaS, alphaS)
+		explanation := fmt.Sprintf("Integrando a função de sobrevivência da idade x até omega obtém-se $E[T_x] = (omega - x)/(alpha + 1)$. Com omega = %s, x = %s e alpha = %s, a esperança completa é %s anos.", omegaS, xS, alphaS, ansStr)
 		params := map[string]string{
 			"omega": omegaS,
 			"x":     xS,
@@ -155,8 +155,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		alphaS := strconv.Itoa(alpha)
 		ansVal := float64(alpha) / float64(omega-x)
 		ansStr := roundFixed(ansVal, 4)
-		question := fmt.Sprintf("A survival function is $S(y) = ((omega - y)/omega)^alpha$ with omega = %s and alpha = %s. Compute the force of mortality at age x = %s. Round to 4 decimal places.", omegaS, alphaS, xS)
-		explanation := fmt.Sprintf("Taking minus the logarithmic derivative of S gives mu(x) = alpha/(omega - x). Substituting omega = %s, x = %s and alpha = %s gives %s per year.", omegaS, xS, alphaS, ansStr)
+		question := fmt.Sprintf("Uma função de sobrevivência é $S(y) = ((omega - y)/omega)^alpha$ com omega = %s e alpha = %s. Calcule a força de mortalidade na idade x = %s. Arredonde para 4 casas decimais.", omegaS, alphaS, xS)
+		explanation := fmt.Sprintf("Tomando o negativo da derivada logarítmica de S obtém-se mu(x) = alpha/(omega - x). Substituindo omega = %s, x = %s e alpha = %s obtém-se %s por ano.", omegaS, xS, alphaS, ansStr)
 		params := map[string]string{
 			"omega": omegaS,
 			"x":     xS,
@@ -176,8 +176,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		tS := strconv.Itoa(t)
 		ansVal := math.Exp(-(aF*float64(t) + bF*(float64(x)*float64(t)+float64(t*t)/2.0)))
 		ansStr := roundFixed(ansVal, 4)
-		question := fmt.Sprintf("The force of mortality at age y is mu(y) = a + b y with a = %s and b = %s, where a and b use per-year units. Compute the probability that a life aged x = %s survives t = %s years. Round to 4 decimal places.", a, b, xS, tS)
-		explanation := fmt.Sprintf("The cumulative hazard from age x to age x + t is the integral of a + b y, which equals $a t + b (x t + t^2/2)$. With a = %s, b = %s, x = %s and t = %s, the survival probability is exp(-H) = %s.", a, b, xS, tS, ansStr)
+		question := fmt.Sprintf("A força de mortalidade na idade y é mu(y) = a + b y com a = %s e b = %s, onde a e b usam unidades por ano. Calcule a probabilidade de uma vida com idade x = %s sobreviver t = %s anos. Arredonde para 4 casas decimais.", a, b, xS, tS)
+		explanation := fmt.Sprintf("O risco acumulado da idade x até a idade x + t é a integral de a + b y, que é igual a $a t + b (x t + t^2/2)$. Com a = %s, b = %s, x = %s e t = %s, a probabilidade de sobrevivência é exp(-H) = %s.", a, b, xS, tS, ansStr)
 		params := map[string]string{
 			"a": a,
 			"b": b,
@@ -195,8 +195,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := -math.Log(pF) / float64(t)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("Under a constant force of mortality, a life aged x = %s has probability p = %s of surviving t = %s years. Compute the constant force of mortality. Round to 5 decimal places.", xS, p, tS)
-		explanation := fmt.Sprintf("Constant force gives survival exp(-mu t), so mu = -ln(p)/t. With p = %s and t = %s, this yields %s per year.", p, tS, ansStr)
+		question := fmt.Sprintf("Sob força de mortalidade constante, uma vida com idade x = %s tem probabilidade p = %s de sobreviver t = %s anos. Calcule a força de mortalidade constante. Arredonde para 5 casas decimais.", xS, p, tS)
+		explanation := fmt.Sprintf("Uma força constante dá sobrevivência exp(-mu t), então mu = -ln(p)/t. Com p = %s e t = %s, isso resulta em %s por ano.", p, tS, ansStr)
 		params := map[string]string{
 			"p": p,
 			"t": tS,
@@ -213,8 +213,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		kS := strconv.Itoa(k)
 		ansVal := math.Pow(pF, float64(k)) * (1.0 - pF)
 		ansStr := roundFixed(ansVal, 6)
-		question := fmt.Sprintf("For a life aged x = %s, the annual survival probability is p = %s and curtate future lifetime K counts completed years lived. Compute the probability that K equals k = %s. Round to 6 decimal places.", xS, p, kS)
-		explanation := fmt.Sprintf("The curtate probability is $p^k (1 - p)$. With p = %s and k = %s, the probability is %s.", p, kS, ansStr)
+		question := fmt.Sprintf("Para uma vida com idade x = %s, a probabilidade anual de sobrevivência é p = %s e o tempo de vida futuro truncado K conta os anos completos vividos. Calcule a probabilidade de K ser igual a k = %s. Arredonde para 6 casas decimais.", xS, p, kS)
+		explanation := fmt.Sprintf("A probabilidade truncada é $p^k (1 - p)$. Com p = %s e k = %s, a probabilidade é %s.", p, kS, ansStr)
 		params := map[string]string{
 			"p": p,
 			"x": xS,
@@ -231,8 +231,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := pF * (1.0 - math.Pow(pF, float64(n))) / (1.0 - pF)
 		ansStr := roundFixed(ansVal, 4)
-		question := fmt.Sprintf("A life aged x = %s has constant annual survival probability p = %s. Compute the temporary curtate expectation of life over n = %s years, defined as the sum of k-year survival probabilities for k from 1 through n. Round to 4 decimal places.", xS, p, nS)
-		explanation := fmt.Sprintf("Summing $p^k$ for k from 1 through n gives $p (1 - p^n)/(1 - p)$. With p = %s and n = %s, the temporary curtate expectation is %s years.", p, nS, ansStr)
+		question := fmt.Sprintf("Uma vida com idade x = %s tem probabilidade anual de sobrevivência constante p = %s. Calcule a expectativa de vida truncada temporária ao longo de n = %s anos, definida como a soma das probabilidades de sobrevivência de k anos para k de 1 até n. Arredonde para 4 casas decimais.", xS, p, nS)
+		explanation := fmt.Sprintf("Somando $p^k$ para k de 1 até n obtém-se $p (1 - p^n)/(1 - p)$. Com p = %s e n = %s, a expectativa truncada temporária é %s anos.", p, nS, ansStr)
 		params := map[string]string{
 			"p": p,
 			"n": nS,
@@ -247,8 +247,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := pF / ((1.0 - pF) * (1.0 - pF))
 		ansStr := roundFixed(ansVal, 4)
-		question := fmt.Sprintf("A life aged x = %s has constant annual survival probability p = %s, so the curtate future lifetime is geometric on the nonnegative integers. Compute its variance. Round to 4 decimal places.", xS, p)
-		explanation := fmt.Sprintf("For a geometric curtate lifetime with annual survival p, the variance is $p/(1 - p)^2$. With p = %s, the variance is %s years squared.", p, ansStr)
+		question := fmt.Sprintf("Uma vida com idade x = %s tem probabilidade anual de sobrevivência constante p = %s, então o tempo de vida futuro truncado é geométrico nos inteiros não negativos. Calcule sua variância. Arredonde para 4 casas decimais.", xS, p)
+		explanation := fmt.Sprintf("Para um tempo de vida truncado geométrico com sobrevivência anual p, a variância é $p/(1 - p)^2$. Com p = %s, a variância é %s anos ao quadrado.", p, ansStr)
 		params := map[string]string{
 			"p": p,
 			"x": xS,
@@ -263,8 +263,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := float64(dx) / float64(lx)
 		ansStr := roundFixed(ansVal, 4)
-		question := fmt.Sprintf("In a life table at age x = %s, $l_x$ = %s survivors and $d_x$ = %s one-year deaths are recorded. Compute the one-year death probability $q_x$. Round to 4 decimal places.", xS, lxS, dxS)
-		explanation := fmt.Sprintf("The life table relation is $q_x$ = $d_x$ / $l_x$. With $d_x$ = %s and $l_x$ = %s, the one-year death probability is %s.", dxS, lxS, ansStr)
+		question := fmt.Sprintf("Em uma tábua de mortalidade na idade x = %s, registram-se $l_x$ = %s sobreviventes e $d_x$ = %s mortes em um ano. Calcule a probabilidade de morte em um ano $q_x$. Arredonde para 4 casas decimais.", xS, lxS, dxS)
+		explanation := fmt.Sprintf("A relação da tábua de mortalidade é $q_x$ = $d_x$ / $l_x$. Com $d_x$ = %s e $l_x$ = %s, a probabilidade de morte em um ano é %s.", dxS, lxS, ansStr)
 		params := map[string]string{
 			"lx": lxS,
 			"dx": dxS,
@@ -286,8 +286,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		uS := strconv.Itoa(u)
 		ansVal := float64(lxt-lxtu) / float64(lx)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("At age x = %s, $l_x$ = %s survivors are recorded. After t = %s years the count is $l_(x+t)$ = %s; after a further u = %s years it is $l_(x+t+u)$ = %s. Compute the probability that a life aged x dies between ages x + t and x + t + u. Round to 5 decimal places.", xS, lxS, tS, lxtS, uS, lxtuS)
-		explanation := fmt.Sprintf("The probability of dying in the deferred interval is ($l_(x+t)$ - $l_(x+t+u)$)/$l_x$. With $l_(x+t)$ = %s, $l_(x+t+u)$ = %s and $l_x$ = %s, this equals %s.", lxtS, lxtuS, lxS, ansStr)
+		question := fmt.Sprintf("Na idade x = %s, registram-se $l_x$ = %s sobreviventes. Após t = %s anos a contagem é $l_(x+t)$ = %s; após mais u = %s anos é $l_(x+t+u)$ = %s. Calcule a probabilidade de uma vida com idade x morrer entre as idades x + t e x + t + u. Arredonde para 5 casas decimais.", xS, lxS, tS, lxtS, uS, lxtuS)
+		explanation := fmt.Sprintf("A probabilidade de morrer no intervalo diferido é ($l_(x+t)$ - $l_(x+t+u)$)/$l_x$. Com $l_(x+t)$ = %s, $l_(x+t+u)$ = %s e $l_x$ = %s, isso é igual a %s.", lxtS, lxtuS, lxS, ansStr)
 		params := map[string]string{
 			"lx":   lxS,
 			"lxt":  lxtS,
@@ -306,8 +306,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := float64(dx) / (float64(lx) - float64(dx)/2.0)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A life table at age x = %s has $l_x$ = %s survivors and $d_x$ = %s deaths during the year. Assuming uniform distribution of deaths, compute the central death rate $m_x$. Round to 5 decimal places.", xS, lxS, dxS)
-		explanation := fmt.Sprintf("Under uniform distribution of deaths the average exposure is $l_x$ - $d_x$/2, so $m_x$ = $d_x$/($l_x$ - $d_x$/2). With $d_x$ = %s and $l_x$ = %s, the central death rate is %s.", dxS, lxS, ansStr)
+		question := fmt.Sprintf("Uma tábua de mortalidade na idade x = %s tem $l_x$ = %s sobreviventes e $d_x$ = %s mortes durante o ano. Assumindo distribuição uniforme de mortes, calcule a taxa central de mortalidade $m_x$. Arredonde para 5 casas decimais.", xS, lxS, dxS)
+		explanation := fmt.Sprintf("Sob distribuição uniforme de mortes, a exposição média é $l_x$ - $d_x$/2, então $m_x$ = $d_x$/($l_x$ - $d_x$/2). Com $d_x$ = %s e $l_x$ = %s, a taxa central de mortalidade é %s.", dxS, lxS, ansStr)
 		params := map[string]string{
 			"lx": lxS,
 			"dx": dxS,
@@ -325,8 +325,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := 1.0 - sF*qF
 		ansStr := roundFixed(ansVal, 4)
-		question := fmt.Sprintf("A life aged x = %s has one-year death probability q = %s. Under the uniform distribution of deaths assumption, compute the probability of surviving s = %s years. Round to 4 decimal places.", xS, q, s)
-		explanation := fmt.Sprintf("Under UDD the survival probability to fractional year s is 1 - s q. With s = %s and q = %s, this gives %s.", s, q, ansStr)
+		question := fmt.Sprintf("Uma vida com idade x = %s tem probabilidade de morte em um ano q = %s. Sob a hipótese de distribuição uniforme de mortes, calcule a probabilidade de sobreviver s = %s anos. Arredonde para 4 casas decimais.", xS, q, s)
+		explanation := fmt.Sprintf("Sob DUM, a probabilidade de sobrevivência até o ano fracionário s é 1 - s q. Com s = %s e q = %s, isso dá %s.", s, q, ansStr)
 		params := map[string]string{
 			"q": q,
 			"s": s,
@@ -347,8 +347,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := (tF - sF) * qF
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("For a life aged x = %s with one-year death probability q = %s, use the uniform distribution of deaths assumption. Compute the probability of dying between ages x + s and x + t where s = %s and t = %s years. Round to 5 decimal places.", xS, q, s, t)
-		explanation := fmt.Sprintf("Under UDD the probability of death in any subinterval of length t - s inside the year is (t - s) q. With s = %s, t = %s and q = %s, the probability is %s.", s, t, q, ansStr)
+		question := fmt.Sprintf("Para uma vida com idade x = %s com probabilidade de morte em um ano q = %s, use a hipótese de distribuição uniforme de mortes. Calcule a probabilidade de morrer entre as idades x + s e x + t, onde s = %s e t = %s anos. Arredonde para 5 casas decimais.", xS, q, s, t)
+		explanation := fmt.Sprintf("Sob DUM, a probabilidade de morte em qualquer subintervalo de comprimento t - s dentro do ano é (t - s) q. Com s = %s, t = %s e q = %s, a probabilidade é %s.", s, t, q, ansStr)
 		params := map[string]string{
 			"q": q,
 			"s": s,
@@ -367,8 +367,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := qF / (1.0 - sF*qF)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A life aged x = %s has one-year death probability q = %s. Under the uniform distribution of deaths assumption, compute the force of mortality at age x + s with s = %s. Round to 5 decimal places.", xS, q, s)
-		explanation := fmt.Sprintf("Differentiating the linear survival function under UDD gives mu(x+s) = q/(1 - s q). With q = %s and s = %s, the force is %s per year.", q, s, ansStr)
+		question := fmt.Sprintf("Uma vida com idade x = %s tem probabilidade de morte em um ano q = %s. Sob a hipótese de distribuição uniforme de mortes, calcule a força de mortalidade na idade x + s com s = %s. Arredonde para 5 casas decimais.", xS, q, s)
+		explanation := fmt.Sprintf("Derivando a função de sobrevivência linear sob DUM obtém-se mu(x+s) = q/(1 - s q). Com q = %s e s = %s, a força é %s por ano.", q, s, ansStr)
 		params := map[string]string{
 			"q": q,
 			"s": s,
@@ -383,8 +383,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := -math.Log(1.0 - qF)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A life aged x = %s has one-year death probability q = %s and the force of mortality is constant throughout the year. Compute the constant force of mortality. Round to 5 decimal places.", xS, q)
-		explanation := fmt.Sprintf("Constant force implies p = exp(-mu), so mu = -ln(1 - q). With q = %s, the force of mortality is %s per year.", q, ansStr)
+		question := fmt.Sprintf("Uma vida com idade x = %s tem probabilidade de morte em um ano q = %s e a força de mortalidade é constante ao longo do ano. Calcule a força de mortalidade constante. Arredonde para 5 casas decimais.", xS, q)
+		explanation := fmt.Sprintf("Força constante implica p = exp(-mu), então mu = -ln(1 - q). Com q = %s, a força de mortalidade é %s por ano.", q, ansStr)
 		params := map[string]string{
 			"q": q,
 			"x": xS,
@@ -400,8 +400,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := math.Pow(1.0-qF, float64(t))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("Under a constant force of mortality, a life aged x = %s has one-year death probability q = %s. Compute the probability of surviving t = %s years. Round to 5 decimal places.", xS, q, tS)
-		explanation := fmt.Sprintf("With constant force the annual survival probability is 1 - q, so t-year survival is $(1 - q)^t$. With q = %s and t = %s, the probability is %s.", q, tS, ansStr)
+		question := fmt.Sprintf("Sob força de mortalidade constante, uma vida com idade x = %s tem probabilidade de morte em um ano q = %s. Calcule a probabilidade de sobreviver t = %s anos. Arredonde para 5 casas decimais.", xS, q, tS)
+		explanation := fmt.Sprintf("Com força constante, a probabilidade anual de sobrevivência é 1 - q, então a sobrevivência de t anos é $(1 - q)^t$. Com q = %s e t = %s, a probabilidade é %s.", q, tS, ansStr)
 		params := map[string]string{
 			"q": q,
 			"t": tS,
@@ -419,8 +419,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := (1.0 - qF) / (1.0 - (1.0-sF)*qF)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A life aged x = %s has one-year death probability q = %s. Under the Balducci fractional-age assumption, compute the probability of surviving s = %s years. Round to 5 decimal places.", xS, q, s)
-		explanation := fmt.Sprintf("Balducci interpolation gives s-year survival p/(1 - (1 - s) q) with p = 1 - q. With q = %s and s = %s, the survival probability is %s.", q, s, ansStr)
+		question := fmt.Sprintf("Uma vida com idade x = %s tem probabilidade de morte em um ano q = %s. Sob a hipótese fracionária de Balducci, calcule a probabilidade de sobreviver s = %s anos. Arredonde para 5 casas decimais.", xS, q, s)
+		explanation := fmt.Sprintf("A interpolação de Balducci dá a sobrevivência de s anos p/(1 - (1 - s) q) com p = 1 - q. Com q = %s e s = %s, a probabilidade de sobrevivência é %s.", q, s, ansStr)
 		params := map[string]string{
 			"q": q,
 			"s": s,
@@ -438,8 +438,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := BF * math.Pow(cF, float64(x))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A Gompertz mortality law has force of mortality mu(x) = B $c^x$ with B = %s and c = %s. Compute the force of mortality at age x = %s. Round to 5 decimal places.", B, c, xS)
-		explanation := fmt.Sprintf("Substituting B = %s, c = %s and x = %s into B $c^x$ gives %s per year.", B, c, xS, ansStr)
+		question := fmt.Sprintf("Uma lei de mortalidade de Gompertz tem força de mortalidade mu(x) = B $c^x$ com B = %s e c = %s. Calcule a força de mortalidade na idade x = %s. Arredonde para 5 casas decimais.", B, c, xS)
+		explanation := fmt.Sprintf("Substituindo B = %s, c = %s e x = %s em B $c^x$ obtém-se %s por ano.", B, c, xS, ansStr)
 		params := map[string]string{
 			"B": B,
 			"c": c,
@@ -460,8 +460,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := AF + BF*math.Pow(cF, float64(x))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A Makeham mortality law has force mu(x) = A + B $c^x$ with A = %s, B = %s and c = %s. Compute the force of mortality at age x = %s. Round to 5 decimal places.", A, B, c, xS)
-		explanation := fmt.Sprintf("Adding the constant A to the Gompertz term gives mu(x) = A + B $c^x$. With A = %s, B = %s, c = %s and x = %s, the force is %s per year.", A, B, c, xS, ansStr)
+		question := fmt.Sprintf("Uma lei de mortalidade de Makeham tem força mu(x) = A + B $c^x$ com A = %s, B = %s e c = %s. Calcule a força de mortalidade na idade x = %s. Arredonde para 5 casas decimais.", A, B, c, xS)
+		explanation := fmt.Sprintf("Somando a constante A ao termo de Gompertz obtém-se mu(x) = A + B $c^x$. Com A = %s, B = %s, c = %s e x = %s, a força é %s por ano.", A, B, c, xS, ansStr)
 		params := map[string]string{
 			"A": A,
 			"B": B,
@@ -482,8 +482,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		tS := strconv.Itoa(t)
 		ansVal := math.Exp(-BF * math.Pow(cF, float64(x)) * (math.Pow(cF, float64(t)) - 1.0) / math.Log(cF))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A Gompertz force mu(y) = B $c^y$ has B = %s and c = %s. Compute the probability that a life aged x = %s survives t = %s years. Round to 5 decimal places.", B, c, xS, tS)
-		explanation := fmt.Sprintf("Integrating B $c^y$ from age x to x + t gives cumulative hazard B $c^x$ ($c^t$ - 1)/ln c. With B = %s, c = %s, x = %s and t = %s, survival is exp(-H) = %s.", B, c, xS, tS, ansStr)
+		question := fmt.Sprintf("Uma força de Gompertz mu(y) = B $c^y$ tem B = %s e c = %s. Calcule a probabilidade de uma vida com idade x = %s sobreviver t = %s anos. Arredonde para 5 casas decimais.", B, c, xS, tS)
+		explanation := fmt.Sprintf("Integrando B $c^y$ da idade x até x + t obtém-se o risco acumulado B $c^x$ ($c^t$ - 1)/ln c. Com B = %s, c = %s, x = %s e t = %s, a sobrevivência é exp(-H) = %s.", B, c, xS, tS, ansStr)
 		params := map[string]string{
 			"B": B,
 			"c": c,
@@ -504,8 +504,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := q0F * math.Pow(rF, float64(s))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A select mortality table has $q_[x]$ = %s at selection age x = %s. During the select period mortality declines by factor r = %s for each additional policy duration. Compute $q_[x]$+s for duration s = %s. Round to 5 decimal places.", q0, xS, r, sS)
-		explanation := fmt.Sprintf("Select mortality at duration s is $q_[x]$ times $r^s$. With $q_[x]$ = %s, r = %s and s = %s, the one-year death probability is %s.", q0, r, sS, ansStr)
+		question := fmt.Sprintf("Uma tábua de mortalidade seleta tem $q_[x]$ = %s na idade de seleção x = %s. Durante o período seletivo a mortalidade diminui por um fator r = %s para cada duração adicional da apólice. Calcule $q_[x]$+s para a duração s = %s. Arredonde para 5 casas decimais.", q0, xS, r, sS)
+		explanation := fmt.Sprintf("A mortalidade seleta na duração s é $q_[x]$ vezes $r^s$. Com $q_[x]$ = %s, r = %s e s = %s, a probabilidade de morte em um ano é %s.", q0, r, sS, ansStr)
 		params := map[string]string{
 			"q0": q0,
 			"r":  r,
@@ -524,8 +524,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := (1.0 - q0F) * (1.0 - q1F)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A two-year select table at selection age x = %s gives $q_[x]$ = %s and $q_[x]+1$ = %s. Compute the probability that a newly selected life survives the full two-year select period. Round to 5 decimal places.", xS, q0, q1)
-		explanation := fmt.Sprintf("The two-year survival probability is (1 - $q_[x]$)(1 - $q_[x]+1$). With $q_[x]$ = %s and $q_[x]+1$ = %s, the product is %s.", q0, q1, ansStr)
+		question := fmt.Sprintf("Uma tábua seleta de dois anos na idade de seleção x = %s dá $q_[x]$ = %s e $q_[x]+1$ = %s. Calcule a probabilidade de uma vida recém-selecionada sobreviver ao período seletivo completo de dois anos. Arredonde para 5 casas decimais.", xS, q0, q1)
+		explanation := fmt.Sprintf("A probabilidade de sobrevivência de dois anos é (1 - $q_[x]$)(1 - $q_[x]+1$). Com $q_[x]$ = %s e $q_[x]+1$ = %s, o produto é %s.", q0, q1, ansStr)
 		params := map[string]string{
 			"q0": q0,
 			"q1": q1,
@@ -546,8 +546,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := (1.0 - q0F) * (1.0 - q1F) * (1.0 - q2F)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A select-and-ultimate table has a two-year select period. For a life selected at age x = %s, the select rates are $q_[x]$ = %s and $q_[x]+1$ = %s; the ultimate rate at age x + 2 is $q_(x+2)$ = %s. Compute the probability of surviving three years from selection. Round to 5 decimal places.", xS, q0, q1, q2)
-		explanation := fmt.Sprintf("Survival for three years multiplies the three annual survival factors (1 - $q_[x]$)(1 - $q_[x]+1$)(1 - $q_(x+2)$). With the given rates this equals %s.", ansStr)
+		question := fmt.Sprintf("Uma tábua select-and-ultimate tem um período de seleção de dois anos. Para uma vida selecionada na idade x = %s, as taxas de seleção são $q_[x]$ = %s e $q_[x]+1$ = %s; a taxa ultimate na idade x + 2 é $q_(x+2)$ = %s. Calcule a probabilidade de sobreviver três anos a partir da seleção. Arredonde para 5 casas decimais.", xS, q0, q1, q2)
+		explanation := fmt.Sprintf("A sobrevivência por três anos multiplica os três fatores anuais de sobrevivência (1 - $q_[x]$)(1 - $q_[x]+1$)(1 - $q_(x+2)$). Com as taxas dadas, isso é igual a %s.", ansStr)
 		params := map[string]string{
 			"q0": q0,
 			"q1": q1,
@@ -564,8 +564,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := float64(d) / float64(E)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A mortality study at age x = %s observes d = %s deaths over central exposure E = %s person-years. Compute the central death rate $m_x$. Round to 5 decimal places.", xS, dS, ES)
-		explanation := fmt.Sprintf("The central death rate is deaths divided by central exposure, $m_x$ = d/E. With d = %s and E = %s, the rate is %s per person-year.", dS, ES, ansStr)
+		question := fmt.Sprintf("Um estudo de mortalidade na idade x = %s observa d = %s mortes em exposição central E = %s pessoas-anos. Calcule a taxa central de mortalidade $m_x$. Arredonde para 5 casas decimais.", xS, dS, ES)
+		explanation := fmt.Sprintf("A taxa central de mortalidade é o número de mortes dividido pela exposição central, $m_x$ = d/E. Com d = %s e E = %s, a taxa é %s por pessoa-ano.", dS, ES, ansStr)
 		params := map[string]string{
 			"d": dS,
 			"E": ES,
@@ -580,8 +580,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := qF / (1.0 - qF/2.0)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A life aged x = %s has one-year death probability q = %s. Under the uniform distribution of deaths assumption, compute the central death rate $m_x$. Round to 5 decimal places.", xS, q)
-		explanation := fmt.Sprintf("Under UDD the average exposure per survivor is 1 - q/2, so $m_x$ = q/(1 - q/2). With q = %s, the central death rate is %s.", q, ansStr)
+		question := fmt.Sprintf("Uma vida com idade x = %s tem probabilidade de morte em um ano q = %s. Sob a suposição de distribuição uniforme de mortes, calcule a taxa central de mortalidade $m_x$. Arredonde para 5 casas decimais.", xS, q)
+		explanation := fmt.Sprintf("Sob a DUM, a exposição média por sobrevivente é 1 - q/2, então $m_x$ = q/(1 - q/2). Com q = %s, a taxa central de mortalidade é %s.", q, ansStr)
 		params := map[string]string{
 			"q": q,
 			"x": xS,
@@ -596,8 +596,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := math.Sqrt(float64(d)) / float64(E)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A mortality study at age x = %s observes d = %s deaths over exposure E = %s person-years. Treating the death count as Poisson with variance d, compute the standard error of the estimated central death rate d/E. Round to 5 decimal places.", xS, dS, ES)
-		explanation := fmt.Sprintf("For a Poisson death count d, the estimated variance of d/E is $d/E^2$, so the standard error is sqrt(d)/E. With d = %s and E = %s, this equals %s.", dS, ES, ansStr)
+		question := fmt.Sprintf("Um estudo de mortalidade na idade x = %s observa d = %s mortes em exposição E = %s pessoas-anos. Tratando o número de mortes como Poisson com variância d, calcule o erro padrão da taxa central de mortalidade estimada d/E. Arredonde para 5 casas decimais.", xS, dS, ES)
+		explanation := fmt.Sprintf("Para um número de mortes d com distribuição de Poisson, a variância estimada de d/E é $d/E^2$, então o erro padrão é sqrt(d)/E. Com d = %s e E = %s, isso é igual a %s.", dS, ES, ansStr)
 		params := map[string]string{
 			"d": dS,
 			"E": ES,
@@ -613,8 +613,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		tS := strconv.Itoa(t)
 		ansVal := float64(omega-x-t) / float64(omega-x)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("Under De Moivre law with limiting age omega = %s, a life aged x = %s is followed for t = %s years. Compute the probability of surviving to age x + t. Round to 5 decimal places.", omegaS, xS, tS)
-		explanation := fmt.Sprintf("Under De Moivre law the survival probability from age x to x + t is (omega - x - t)/(omega - x). With omega = %s, x = %s and t = %s, this gives %s.", omegaS, xS, tS, ansStr)
+		question := fmt.Sprintf("Sob a lei de De Moivre com idade limite ômega = %s, uma vida com idade x = %s é acompanhada por t = %s anos. Calcule a probabilidade de sobreviver até a idade x + t. Arredonde para 5 casas decimais.", omegaS, xS, tS)
+		explanation := fmt.Sprintf("Sob a lei de De Moivre, a probabilidade de sobrevivência da idade x até x + t é (ômega - x - t)/(ômega - x). Com ômega = %s, x = %s e t = %s, isso dá %s.", omegaS, xS, tS, ansStr)
 		params := map[string]string{
 			"omega": omegaS,
 			"x":     xS,
@@ -631,8 +631,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		s := fmt.Sprintf("%.1f", sF)
 		ansVal := 1.0 / (float64(omega) - float64(x) - sF)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("Under De Moivre law with limiting age omega = %s, compute the force of mortality at age x + s where x = %s and s = %s. Round to 5 decimal places.", omegaS, xS, s)
-		explanation := fmt.Sprintf("For De Moivre law mu(y) = 1/(omega - y). At y = x + s this is 1/(omega - x - s). With omega = %s, x = %s and s = %s, the force is %s per year.", omegaS, xS, s, ansStr)
+		question := fmt.Sprintf("Sob a lei de De Moivre com idade limite ômega = %s, calcule a força de mortalidade na idade x + s, onde x = %s e s = %s. Arredonde para 5 casas decimais.", omegaS, xS, s)
+		explanation := fmt.Sprintf("Para a lei de De Moivre, mu(y) = 1/(ômega - y). Em y = x + s, isso é 1/(ômega - x - s). Com ômega = %s, x = %s e s = %s, a força é %s por ano.", omegaS, xS, s, ansStr)
 		params := map[string]string{
 			"omega": omegaS,
 			"x":     xS,
@@ -649,8 +649,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		tS := strconv.Itoa(t)
 		ansVal := math.Exp(-math.Pow(float64(t)/float64(lam), kF))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A Weibull survival model has scale parameter lambda = %s and shape parameter k = %s. Compute the probability of surviving t = %s years. Round to 5 decimal places.", lamS, k, tS)
-		explanation := fmt.Sprintf("Weibull survival is $exp(-(t/lambda)^k)$. With lambda = %s, k = %s and t = %s, the survival probability is %s.", lamS, k, tS, ansStr)
+		question := fmt.Sprintf("Um modelo de sobrevivência de Weibull tem parâmetro de escala lambda = %s e parâmetro de forma k = %s. Calcule a probabilidade de sobreviver t = %s anos. Arredonde para 5 casas decimais.", lamS, k, tS)
+		explanation := fmt.Sprintf("A sobrevivência de Weibull é $exp(-(t/lambda)^k)$. Com lambda = %s, k = %s e t = %s, a probabilidade de sobrevivência é %s.", lamS, k, tS, ansStr)
 		params := map[string]string{
 			"lam": lamS,
 			"k":   k,
@@ -668,8 +668,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := (1.0 - pF) * (1.0 / (1.0 + iF)) / (1.0 - pF*(1.0/(1.0+iF)))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A whole-life insurance pays 1 at the end of the year of death of a life aged x = %s. Annual survival is p = %s and the annual effective interest rate is i = %s. Compute the actuarial present value $A_x$. Round to 5 decimal places.", xS, p, i)
-		explanation := fmt.Sprintf("With q = 1 - p and v = 1/(1 + i), the whole-life present value is q v/(1 - p v). Substituting p = %s and i = %s gives %s.", p, i, ansStr)
+		question := fmt.Sprintf("Um seguro de vida inteira paga 1 no final do ano da morte de uma vida com idade x = %s. A sobrevivência anual é p = %s e a taxa de juros efetiva anual é i = %s. Calcule o valor atuarial presente $A_x$. Arredonde para 5 casas decimais.", xS, p, i)
+		explanation := fmt.Sprintf("Com q = 1 - p e v = 1/(1 + i), o valor presente de vida inteira é q v/(1 - p v). Substituindo p = %s e i = %s, obtém-se %s.", p, i, ansStr)
 		params := map[string]string{
 			"p": p,
 			"i": i,
@@ -687,8 +687,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := 1.0 - (iF/(1.0+iF))*aF
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("For a whole-life insurance on a life aged x = %s, the whole-life annuity-due is %s and the annual effective interest rate is i = %s. Use the annuity-insurance identity to compute the whole-life insurance present value per unit of benefit. Round to 5 decimal places.", xS, a, i)
-		explanation := fmt.Sprintf("The identity $A_x$ = 1 - d times the annuity-due uses d = i/(1 + i). With i = %s and annuity-due %s, the insurance value is %s.", i, a, ansStr)
+		question := fmt.Sprintf("Para um seguro de vida inteira sobre uma vida com idade x = %s, a anuidade antecipada de vida inteira é %s e a taxa de juros efetiva anual é i = %s. Use a identidade anuidade-seguro para calcular o valor presente do seguro de vida inteira por unidade de benefício. Arredonde para 5 casas decimais.", xS, a, i)
+		explanation := fmt.Sprintf("A identidade $A_x$ = 1 - d vezes a anuidade antecipada usa d = i/(1 + i). Com i = %s e anuidade antecipada %s, o valor do seguro é %s.", i, a, ansStr)
 		params := map[string]string{
 			"a": a,
 			"i": i,
@@ -708,8 +708,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := float64(B) * (1.0 - pF) * (1.0 / (1.0 + iF)) / (1.0 - pF*(1.0/(1.0+iF)))
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A whole-life policy on a life aged x = %s pays a benefit of B = %s at the end of the year of death. Annual survival is p = %s and the annual effective interest rate is i = %s. Compute the single benefit premium. Round to 2 decimal places.", xS, BS, p, i)
-		explanation := fmt.Sprintf("The benefit premium is B times the unit whole-life insurance value, where the unit value is q v/(1 - p v) with q = 1 - p and v = 1/(1 + i). With B = %s, p = %s and i = %s, the premium is %s.", BS, p, i, ansStr)
+		question := fmt.Sprintf("Uma apólice de vida inteira sobre uma vida com idade x = %s paga um benefício de B = %s no final do ano da morte. A sobrevivência anual é p = %s e a taxa de juros efetiva anual é i = %s. Calcule o prêmio único de benefício. Arredonde para 2 casas decimais.", xS, BS, p, i)
+		explanation := fmt.Sprintf("O prêmio de benefício é B vezes o valor unitário do seguro de vida inteira, onde o valor unitário é q v/(1 - p v) com q = 1 - p e v = 1/(1 + i). Com B = %s, p = %s e i = %s, o prêmio é %s.", BS, p, i, ansStr)
 		params := map[string]string{
 			"B": BS,
 			"p": p,
@@ -730,8 +730,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := (1.0 - pF) * (1.0 / (1.0 + iF)) * (1.0 - math.Pow(pF*(1.0/(1.0+iF)), float64(n))) / (1.0 - pF*(1.0/(1.0+iF)))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("An n-year term insurance on a life aged x = %s pays 1 at the end of the year of death if death occurs within n = %s years. Annual survival is p = %s and the annual effective interest rate is i = %s. Compute the term insurance actuarial present value. Round to 5 decimal places.", xS, nS, p, i)
-		explanation := fmt.Sprintf("The term insurance value is q v (1 - $(p v)^n$)/(1 - p v) with q = 1 - p and v = 1/(1 + i). Substituting p = %s, i = %s and n = %s gives %s.", p, i, nS, ansStr)
+		question := fmt.Sprintf("Um seguro temporário de n anos sobre uma vida com idade x = %s paga 1 no final do ano da morte se a morte ocorrer dentro de n = %s anos. A sobrevivência anual é p = %s e a taxa de juros efetiva anual é i = %s. Calcule o valor atuarial presente do seguro temporário. Arredonde para 5 casas decimais.", xS, nS, p, i)
+		explanation := fmt.Sprintf("O valor do seguro temporário é q v (1 - $(p v)^n$)/(1 - p v) com q = 1 - p e v = 1/(1 + i). Substituindo p = %s, i = %s e n = %s, obtém-se %s.", p, i, nS, ansStr)
 		params := map[string]string{
 			"p": p,
 			"i": i,
@@ -752,8 +752,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := math.Pow(pF*(1.0/(1.0+iF)), float64(n))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("An n-year pure endowment on a life aged x = %s pays 1 only if the life survives n = %s years. Annual survival is p = %s and the annual effective interest rate is i = %s. Compute the pure endowment actuarial present value. Round to 5 decimal places.", xS, nS, p, i)
-		explanation := fmt.Sprintf("The pure endowment value is n-year survival times $v^n$, which equals $(p v)^n$ with v = 1/(1 + i). With p = %s, i = %s and n = %s, the value is %s.", p, i, nS, ansStr)
+		question := fmt.Sprintf("Uma dotação pura de n anos sobre uma vida com idade x = %s paga 1 apenas se a vida sobreviver n = %s anos. A sobrevivência anual é p = %s e a taxa de juros efetiva anual é i = %s. Calcule o valor atuarial presente da dotação pura. Arredonde para 5 casas decimais.", xS, nS, p, i)
+		explanation := fmt.Sprintf("O valor da dotação pura é a sobrevivência de n anos vezes $v^n$, que é igual a $(p v)^n$ com v = 1/(1 + i). Com p = %s, i = %s e n = %s, o valor é %s.", p, i, nS, ansStr)
 		params := map[string]string{
 			"p": p,
 			"i": i,
@@ -774,8 +774,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := (1.0-pF)*(1.0/(1.0+iF))*(1.0-math.Pow(pF*(1.0/(1.0+iF)), float64(n)))/(1.0-pF*(1.0/(1.0+iF))) + math.Pow(pF*(1.0/(1.0+iF)), float64(n))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("An n-year endowment insurance on a life aged x = %s pays 1 at the end of the year of death within n = %s years or at maturity if the life survives. Annual survival is p = %s and the annual effective interest rate is i = %s. Compute the endowment insurance actuarial present value. Round to 5 decimal places.", xS, nS, p, i)
-		explanation := fmt.Sprintf("Endowment insurance equals term insurance plus a pure endowment. With p = %s, i = %s and n = %s, the present value is %s.", p, i, nS, ansStr)
+		question := fmt.Sprintf("Um seguro de dotação de n anos sobre uma vida com idade x = %s paga 1 no final do ano da morte dentro de n = %s anos ou no vencimento se a vida sobreviver. A sobrevivência anual é p = %s e a taxa de juros efetiva anual é i = %s. Calcule o valor atuarial presente do seguro de dotação. Arredonde para 5 casas decimais.", xS, nS, p, i)
+		explanation := fmt.Sprintf("O seguro de dotação é igual ao seguro temporário mais uma dotação pura. Com p = %s, i = %s e n = %s, o valor presente é %s.", p, i, nS, ansStr)
 		params := map[string]string{
 			"p": p,
 			"i": i,
@@ -794,8 +794,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := (1.0 - pF) * math.Pow(1.0/(1.0+iF), 2.0) / (1.0 - pF*math.Pow(1.0/(1.0+iF), 2.0))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("For a whole-life insurance paying 1 at the end of the year of death of a life aged x = %s, annual survival is p = %s and the annual effective interest rate is i = %s. Compute the second moment of the present value random variable. Round to 5 decimal places.", xS, p, i)
-		explanation := fmt.Sprintf("The rule of moments evaluates the whole-life insurance formula at doubled discount $v^2$, giving $q v^2/(1 - p v^2)$ with q = 1 - p and v = 1/(1 + i). With p = %s and i = %s, the second moment is %s.", p, i, ansStr)
+		question := fmt.Sprintf("Para um seguro de vida inteira que paga 1 no final do ano da morte de uma vida com idade x = %s, a sobrevivência anual é p = %s e a taxa de juros efetiva anual é i = %s. Calcule o segundo momento da variável aleatória do valor presente. Arredonde para 5 casas decimais.", xS, p, i)
+		explanation := fmt.Sprintf("A regra dos momentos avalia a fórmula do seguro de vida inteira com desconto dobrado $v^2$, dando $q v^2/(1 - p v^2)$ com q = 1 - p e v = 1/(1 + i). Com p = %s e i = %s, o segundo momento é %s.", p, i, ansStr)
 		params := map[string]string{
 			"p": p,
 			"i": i,
@@ -817,8 +817,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		A2 := q * v * v / (1.0 - pF*v*v)
 		ansVal := A2 - A1*A1
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("For a whole-life insurance paying 1 at the end of the year of death of a life aged x = %s, annual survival is p = %s and the annual effective interest rate is i = %s. Compute the variance of the present value random variable. Round to 5 decimal places.", xS, p, i)
-		explanation := fmt.Sprintf("The variance is the second moment minus the square of the mean, using A = q v/(1 - p v) and second moment $q v^2/(1 - p v^2)$. With p = %s and i = %s, the variance is %s.", p, i, ansStr)
+		question := fmt.Sprintf("Para um seguro de vida inteira que paga 1 no final do ano da morte de uma vida com idade x = %s, a sobrevivência anual é p = %s e a taxa de juros efetiva anual é i = %s. Calcule a variância da variável aleatória do valor presente. Arredonde para 5 casas decimais.", xS, p, i)
+		explanation := fmt.Sprintf("A variância é o segundo momento menos o quadrado da média, usando A = q v/(1 - p v) e segundo momento $q v^2/(1 - p v^2)$. Com p = %s e i = %s, a variância é %s.", p, i, ansStr)
 		params := map[string]string{
 			"p": p,
 			"i": i,
@@ -846,8 +846,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		E2 := q * v * v * (1.0 - math.Pow(r2, float64(n))) / (1.0 - r2)
 		ansVal := float64(B) * float64(B) * (E2 - E1*E1)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("An n-year term insurance on a life aged x = %s pays B = %s at the end of the year of death within n = %s years. Annual survival is p = %s and the annual effective interest rate is i = %s. Compute the variance of the present value random variable. Round to 2 decimal places.", xS, BS, nS, p, i)
-		explanation := fmt.Sprintf("The term variance is $B^2 (E[Z^2] - E[Z]^2)$, where E[Z] uses v and $E[Z^2]$ uses $v^2$ in the same term insurance formula. With B = %s, p = %s, i = %s and n = %s, the variance is %s.", BS, p, i, nS, ansStr)
+		question := fmt.Sprintf("Um seguro temporário de n anos sobre uma vida com idade x = %s paga B = %s no final do ano da morte dentro de n = %s anos. A sobrevivência anual é p = %s e a taxa de juros efetiva anual é i = %s. Calcule a variância da variável aleatória do valor presente. Arredonde para 2 casas decimais.", xS, BS, nS, p, i)
+		explanation := fmt.Sprintf("A variância do seguro temporário é $B^2 (E[Z^2] - E[Z]^2)$, onde E[Z] usa v e $E[Z^2]$ usa $v^2$ na mesma fórmula do seguro temporário. Com B = %s, p = %s, i = %s e n = %s, a variância é %s.", BS, p, i, nS, ansStr)
 		params := map[string]string{
 			"B": BS,
 			"p": p,
@@ -867,8 +867,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := 1.0 / (1.0 - pF*(1.0/(1.0+iF)))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A whole-life annuity-due on a life aged x = %s pays 1 at the start of each year while the life survives. Annual survival is p = %s and the annual effective interest rate is i = %s. Compute the actuarial present value. Round to 5 decimal places.", xS, p, i)
-		explanation := fmt.Sprintf("Summing $(p v)^k$ over k >= 0 gives 1/(1 - p v) with v = 1/(1 + i). With p = %s and i = %s, the annuity-due value is %s.", p, i, ansStr)
+		question := fmt.Sprintf("Uma anuidade antecipada de vida inteira sobre uma vida com idade x = %s paga 1 no início de cada ano enquanto a vida sobreviver. A sobrevivência anual é p = %s e a taxa de juros efetiva anual é i = %s. Calcule o valor atuarial presente. Arredonde para 5 casas decimais.", xS, p, i)
+		explanation := fmt.Sprintf("Somando $(p v)^k$ para k >= 0, obtém-se 1/(1 - p v) com v = 1/(1 + i). Com p = %s e i = %s, o valor da anuidade antecipada é %s.", p, i, ansStr)
 		params := map[string]string{
 			"p": p,
 			"i": i,
@@ -886,8 +886,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := pF * (1.0 / (1.0 + iF)) / (1.0 - pF*(1.0/(1.0+iF)))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A whole-life annuity-immediate on a life aged x = %s pays 1 at the end of each year while the life survives. Annual survival is p = %s and the annual effective interest rate is i = %s. Compute the actuarial present value. Round to 5 decimal places.", xS, p, i)
-		explanation := fmt.Sprintf("A whole-life annuity-immediate equals the annuity-due minus the first payment, giving p v/(1 - p v) with v = 1/(1 + i). With p = %s and i = %s, the value is %s.", p, i, ansStr)
+		question := fmt.Sprintf("Uma anuidade postecipada de vida inteira sobre uma vida com idade x = %s paga 1 no final de cada ano enquanto a vida sobreviver. A sobrevivência anual é p = %s e a taxa de juros efetiva anual é i = %s. Calcule o valor atuarial presente. Arredonde para 5 casas decimais.", xS, p, i)
+		explanation := fmt.Sprintf("Uma anuidade vitalícia postecipada é igual à anuidade antecipada menos o primeiro pagamento, resultando em p v/(1 - p v) com v = 1/(1 + i). Com p = %s e i = %s, o valor é %s.", p, i, ansStr)
 		params := map[string]string{
 			"p": p,
 			"i": i,
@@ -907,8 +907,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := (1.0 - math.Pow(pF*(1.0/(1.0+iF)), float64(n))) / (1.0 - pF*(1.0/(1.0+iF)))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("An n-year temporary life annuity-due on a life aged x = %s pays 1 at the start of each year while the life survives, for at most n = %s payments. Annual survival is p = %s and the annual effective interest rate is i = %s. Compute the actuarial present value. Round to 5 decimal places.", xS, nS, p, i)
-		explanation := fmt.Sprintf("The temporary annuity-due sums $(p v)^k$ for k from 0 to n - 1, giving (1 - $(p v)^n$)/(1 - p v). With p = %s, i = %s and n = %s, the value is %s.", p, i, nS, ansStr)
+		question := fmt.Sprintf("Uma anuidade vitalícia temporária antecipada de n anos sobre uma vida com idade x = %s paga 1 no início de cada ano enquanto a vida sobreviver, por no máximo n = %s pagamentos. A sobrevivência anual é p = %s e a taxa de juros efetiva anual é i = %s. Calcule o valor presente atuarial. Arredonde para 5 casas decimais.", xS, nS, p, i)
+		explanation := fmt.Sprintf("A anuidade temporária antecipada soma $(p v)^k$ para k de 0 a n - 1, resultando em (1 - $(p v)^n$)/(1 - p v). Com p = %s, i = %s e n = %s, o valor é %s.", p, i, nS, ansStr)
 		params := map[string]string{
 			"p": p,
 			"i": i,
@@ -927,8 +927,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := 1.0 - (iF/(1.0+iF))*aF
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("For a life aged x = %s, the whole-life annuity-due is %s and the annual effective interest rate is i = %s. Compute the matching whole-life insurance present value using the discrete annuity-insurance identity. Round to 5 decimal places.", xS, a, i)
-		explanation := fmt.Sprintf("The identity is $A_x$ = 1 - d times the annuity-due with d = i/(1 + i). With i = %s and annuity-due %s, the insurance value is %s.", i, a, ansStr)
+		question := fmt.Sprintf("Para uma vida com idade x = %s, a anuidade vitalícia antecipada é %s e a taxa de juros efetiva anual é i = %s. Calcule o valor presente do seguro vitalício correspondente usando a identidade discreta anuidade-seguro. Arredonde para 5 casas decimais.", xS, a, i)
+		explanation := fmt.Sprintf("A identidade é $A_x$ = 1 - d vezes a anuidade antecipada com d = i/(1 + i). Com i = %s e anuidade antecipada %s, o valor do seguro é %s.", i, a, ansStr)
 		params := map[string]string{
 			"a": a,
 			"i": i,
@@ -946,8 +946,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := 1.0 - math.Log(1.0+iF)*aF
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("For a life aged x = %s, the continuous whole-life annuity has value a-bar = %s and the annual effective interest rate is i = %s. Compute the continuous whole-life insurance value using the continuous annuity-insurance identity. Round to 5 decimal places.", xS, a, i)
-		explanation := fmt.Sprintf("The continuous identity is A-bar = 1 - delta times the continuous annuity, where delta = ln(1 + i). With i = %s and continuous annuity %s, the value is %s.", i, a, ansStr)
+		question := fmt.Sprintf("Para uma vida com idade x = %s, a anuidade vitalícia contínua tem valor a-bar = %s e a taxa de juros efetiva anual é i = %s. Calcule o valor do seguro vitalício contínuo usando a identidade contínua anuidade-seguro. Arredonde para 5 casas decimais.", xS, a, i)
+		explanation := fmt.Sprintf("A identidade contínua é A-bar = 1 - delta vezes a anuidade contínua, onde delta = ln(1 + i). Com i = %s e anuidade contínua %s, o valor é %s.", i, a, ansStr)
 		params := map[string]string{
 			"a": a,
 			"i": i,
@@ -965,8 +965,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := (1.0 - AF) / (iF / (1.0 + iF))
 		ansStr := roundFixed(ansVal, 4)
-		question := fmt.Sprintf("For a life aged x = %s, the whole-life insurance present value per unit is A = %s and the annual effective interest rate is i = %s. Use the annuity-insurance identity to compute the whole-life annuity-due. Round to 4 decimal places.", xS, A, i)
-		explanation := fmt.Sprintf("Rearranging A = 1 - d a gives a = (1 - A)/d with d = i/(1 + i). With A = %s and i = %s, the annuity-due is %s.", A, i, ansStr)
+		question := fmt.Sprintf("Para uma vida com idade x = %s, o valor presente do seguro vitalício por unidade é A = %s e a taxa de juros efetiva anual é i = %s. Use a identidade anuidade-seguro para calcular a anuidade vitalícia antecipada. Arredonde para 4 casas decimais.", xS, A, i)
+		explanation := fmt.Sprintf("Reorganizando A = 1 - d a obtém-se a = (1 - A)/d com d = i/(1 + i). Com A = %s e i = %s, a anuidade antecipada é %s.", A, i, ansStr)
 		params := map[string]string{
 			"A": A,
 			"i": i,
@@ -983,8 +983,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := float64(m) * (1.0 - math.Pow(1.0+iF, -1.0/float64(m)))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("The annual effective interest rate is i = %s and payments are made m = %s times per year for a policy on a life aged x = %s. Compute the nominal m-thly discount factor $d^(m)$. Round to 5 decimal places.", i, mS, xS)
-		explanation := fmt.Sprintf("The m-thly discount factor is m times $(1 - (1 + i)^(-1/m))$. With i = %s and m = %s, this equals %s.", i, mS, ansStr)
+		question := fmt.Sprintf("A taxa de juros efetiva anual é i = %s e os pagamentos são feitos m = %s vezes por ano para uma apólice sobre uma vida com idade x = %s. Calcule o fator de desconto nominal m-ésimo $d^(m)$. Arredonde para 5 casas decimais.", i, mS, xS)
+		explanation := fmt.Sprintf("O fator de desconto m-ésimo é m vezes $(1 - (1 + i)^(-1/m))$. Com i = %s e m = %s, isso é igual a %s.", i, mS, ansStr)
 		params := map[string]string{
 			"i": i,
 			"m": mS,
@@ -1007,8 +1007,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		AM := (iF / iM) * AF
 		ansVal := (1.0 - AM) / dM
 		ansStr := roundFixed(ansVal, 4)
-		question := fmt.Sprintf("For a life aged x = %s with whole-life insurance present value A = %s and annual effective interest rate i = %s, compute the m-thly whole-life annuity-due with m = %s payments per year using the uniform distribution of deaths relation. Round to 4 decimal places.", xS, A, i, mS)
-		explanation := fmt.Sprintf("Under UDD the m-thly insurance equals $(i/i^(m)) A$, and the m-thly annuity-due equals $(1 - A^(m))/d^(m)$, where $i^(m)$ = m($(1 + i)^(1/m)$ - 1) and $d^(m)$ = m$(1 - (1 + i)^(-1/m))$. With A = %s, i = %s and m = %s, the annuity value is %s.", A, i, mS, ansStr)
+		question := fmt.Sprintf("Para uma vida com idade x = %s com valor presente do seguro vitalício A = %s e taxa de juros efetiva anual i = %s, calcule a anuidade vitalícia antecipada m-ésima com m = %s pagamentos por ano usando a relação de distribuição uniforme de mortes. Arredonde para 4 casas decimais.", xS, A, i, mS)
+		explanation := fmt.Sprintf("Sob a DUM, o seguro m-ésimo é igual a $(i/i^(m)) A$, e a anuidade antecipada m-ésima é igual a $(1 - A^(m))/d^(m)$, onde $i^(m)$ = m($(1 + i)^(1/m)$ - 1) e $d^(m)$ = m$(1 - (1 + i)^(-1/m))$. Com A = %s, i = %s e m = %s, o valor da anuidade é %s.", A, i, mS, ansStr)
 		params := map[string]string{
 			"A": A,
 			"i": i,
@@ -1032,8 +1032,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := aF - float64(m-1)/(2.0*float64(m)) - (float64(m*m)-1.0)/(12.0*float64(m*m))*(muF+math.Log(1.0+iF))
 		ansStr := roundFixed(ansVal, 4)
-		question := fmt.Sprintf("For a life aged x = %s, the annual annuity-due is %s, the force of mortality is mu = %s and the annual effective interest rate is i = %s. Apply the Woolhouse approximation to compute the m-thly annuity-due with m = %s. Round to 4 decimal places.", xS, a, mu, i, mS)
-		explanation := fmt.Sprintf("The Woolhouse approximation is the annual annuity-due minus (m - 1)/(2m) minus ($(m^2 - 1)/(12 m^2)$)(mu + delta), where delta = ln(1 + i). With the given values and m = %s, the approximation is %s.", mS, ansStr)
+		question := fmt.Sprintf("Para uma vida com idade x = %s, a anuidade antecipada anual é %s, a força de mortalidade é mu = %s e a taxa de juros efetiva anual é i = %s. Aplique a aproximação de Woolhouse para calcular a anuidade antecipada m-ésima com m = %s. Arredonde para 4 casas decimais.", xS, a, mu, i, mS)
+		explanation := fmt.Sprintf("A aproximação de Woolhouse é a anuidade antecipada anual menos (m - 1)/(2m) menos ($(m^2 - 1)/(12 m^2)$)(mu + delta), onde delta = ln(1 + i). Com os valores dados e m = %s, a aproximação é %s.", mS, ansStr)
 		params := map[string]string{
 			"a":  a,
 			"mu": mu,
@@ -1053,8 +1053,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := (1.0 - pF) * (1.0 / (1.0 + iF)) / math.Pow(1.0-pF*(1.0/(1.0+iF)), 2.0)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("An increasing whole-life insurance on a life aged x = %s pays k at the end of policy year k if death occurs that year. Annual survival is p = %s and the annual effective interest rate is i = %s. Compute the actuarial present value. Round to 5 decimal places.", xS, p, i)
-		explanation := fmt.Sprintf("The increasing whole-life value is q v times the sum of (k + 1)$(p v)^k$, which closes to $q v/(1 - p v)^2$. With p = %s and i = %s, the value is %s.", p, i, ansStr)
+		question := fmt.Sprintf("Um seguro vitalício crescente sobre uma vida com idade x = %s paga k no final do ano de apólice k se a morte ocorrer naquele ano. A sobrevivência anual é p = %s e a taxa de juros efetiva anual é i = %s. Calcule o valor presente atuarial. Arredonde para 5 casas decimais.", xS, p, i)
+		explanation := fmt.Sprintf("O valor do seguro vitalício crescente é q v vezes a soma de (k + 1)$(p v)^k$, que converge para $q v/(1 - p v)^2$. Com p = %s e i = %s, o valor é %s.", p, i, ansStr)
 		params := map[string]string{
 			"p": p,
 			"i": i,
@@ -1072,8 +1072,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := 1.0 / math.Pow(1.0-pF*(1.0/(1.0+iF)), 2.0)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("An increasing whole-life annuity-due on a life aged x = %s pays k at the start of year k for k = 1, 2 and so on while the life survives. Annual survival is p = %s and the annual effective interest rate is i = %s. Compute the actuarial present value. Round to 5 decimal places.", xS, p, i)
-		explanation := fmt.Sprintf("The increasing annuity-due sums (k + 1)$(p v)^k$, which closes to $1/(1 - p v)^2$. With p = %s and i = %s, the value is %s.", p, i, ansStr)
+		question := fmt.Sprintf("Uma anuidade vitalícia crescente antecipada sobre uma vida com idade x = %s paga k no início do ano k para k = 1, 2 e assim por diante enquanto a vida sobreviver. A sobrevivência anual é p = %s e a taxa de juros efetiva anual é i = %s. Calcule o valor presente atuarial. Arredonde para 5 casas decimais.", xS, p, i)
+		explanation := fmt.Sprintf("A anuidade crescente antecipada soma (k + 1)$(p v)^k$, que converge para $1/(1 - p v)^2$. Com p = %s e i = %s, o valor é %s.", p, i, ansStr)
 		params := map[string]string{
 			"p": p,
 			"i": i,
@@ -1097,8 +1097,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		nn := float64(n)
 		ansVal := q * v * (nn - (nn+1.0)*r + math.Pow(r, nn+1.0)) / ((1.0 - r) * (1.0 - r))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A decreasing n-year term insurance on a life aged x = %s pays n - k on death in policy year k + 1 for k from 0 through n - 1, with n = %s. Annual survival is p = %s and the annual effective interest rate is i = %s. Compute the actuarial present value. Round to 5 decimal places.", xS, nS, p, i)
-		explanation := fmt.Sprintf("The decreasing term value is q v times the sum of $(n - k) r^k$ with r = p v, which closes to $q v (n - (n + 1)r + r^{n+1})/(1 - r)^2$. With p = %s, i = %s and n = %s, the value is %s.", p, i, nS, ansStr)
+		question := fmt.Sprintf("Um seguro temporário decrescente de n anos sobre uma vida com idade x = %s paga n - k em caso de morte no ano de apólice k + 1 para k de 0 a n - 1, com n = %s. A sobrevivência anual é p = %s e a taxa de juros efetiva anual é i = %s. Calcule o valor presente atuarial. Arredonde para 5 casas decimais.", xS, nS, p, i)
+		explanation := fmt.Sprintf("O valor do seguro temporário decrescente é q v vezes a soma de $(n - k) r^k$ com r = p v, que converge para $q v (n - (n + 1)r + r^{n+1})/(1 - r)^2$. Com p = %s, i = %s e n = %s, o valor é %s.", p, i, nS, ansStr)
 		params := map[string]string{
 			"p": p,
 			"i": i,
@@ -1121,8 +1121,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		yS := strconv.Itoa(y)
 		ansVal := math.Pow(p1F*p2F, float64(t))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("Two independent lives aged x = %s and y = %s have annual survival probabilities p1 = %s and p2 = %s. Compute the probability that the joint-life status survives t = %s years. Round to 5 decimal places.", xS, yS, p1, p2, tS)
-		explanation := fmt.Sprintf("The joint-life status survives t years only when both independent lives survive, so the probability is $(p1 p2)^t$. With p1 = %s, p2 = %s and t = %s, this is %s.", p1, p2, tS, ansStr)
+		question := fmt.Sprintf("Duas vidas independentes com idades x = %s e y = %s têm probabilidades de sobrevivência anual p1 = %s e p2 = %s. Calcule a probabilidade de o status de vida conjunta sobreviver t = %s anos. Arredonde para 5 casas decimais.", xS, yS, p1, p2, tS)
+		explanation := fmt.Sprintf("O status de vida conjunta sobrevive t anos apenas quando ambas as vidas independentes sobrevivem, então a probabilidade é $(p1 p2)^t$. Com p1 = %s, p2 = %s e t = %s, isso é %s.", p1, p2, tS, ansStr)
 		params := map[string]string{
 			"p1": p1,
 			"p2": p2,
@@ -1147,8 +1147,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		yS := strconv.Itoa(y)
 		ansVal := 1.0 / (1.0 - p1F*p2F*(1.0/(1.0+iF)))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A joint-life annuity-due pays 1 at the start of each year while both of two independent lives aged x = %s and y = %s are alive. Their annual survival probabilities are p1 = %s and p2 = %s and the annual effective interest rate is i = %s. Compute the actuarial present value. Round to 5 decimal places.", xS, yS, p1, p2, i)
-		explanation := fmt.Sprintf("The joint survival probability each year is p1 p2, so the annuity-due equals 1/(1 - p1 p2 v) with v = 1/(1 + i). Substituting the given values gives %s.", ansStr)
+		question := fmt.Sprintf("Uma anuidade antecipada de vida conjunta paga 1 no início de cada ano enquanto ambas as duas vidas independentes com idades x = %s e y = %s estiverem vivas. Suas probabilidades de sobrevivência anual são p1 = %s e p2 = %s e a taxa de juros efetiva anual é i = %s. Calcule o valor presente atuarial. Arredonde para 5 casas decimais.", xS, yS, p1, p2, i)
+		explanation := fmt.Sprintf("A probabilidade de sobrevivência conjunta a cada ano é p1 p2, então a anuidade antecipada é igual a 1/(1 - p1 p2 v) com v = 1/(1 + i). Substituindo os valores dados obtém-se %s.", ansStr)
 		params := map[string]string{
 			"p1": p1,
 			"p2": p2,
@@ -1178,8 +1178,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		Af := (1.0 - pj) * v / (1.0 - pj*v)
 		ansVal := A1 + A2 - Af
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A last-survivor insurance pays 1 at the end of the year of the second death of two independent lives aged x = %s and y = %s. Annual survival probabilities are p1 = %s and p2 = %s, and the annual effective interest rate is i = %s. Compute the actuarial present value. Round to 5 decimal places.", xS, yS, p1, p2, i)
-		explanation := fmt.Sprintf("The last-survivor value equals the two single-life insurance values minus the first-death joint insurance value. With p1 = %s, p2 = %s and i = %s, the value is %s.", p1, p2, i, ansStr)
+		question := fmt.Sprintf("Um seguro de último sobrevivente paga 1 no final do ano da segunda morte de duas vidas independentes com idades x = %s e y = %s. As probabilidades de sobrevivência anual são p1 = %s e p2 = %s, e a taxa de juros efetiva anual é i = %s. Calcule o valor presente atuarial. Arredonde para 5 casas decimais.", xS, yS, p1, p2, i)
+		explanation := fmt.Sprintf("O valor do seguro de último sobrevivente é igual aos dois valores de seguro de vida individual menos o valor do seguro conjunto de primeira morte. Com p1 = %s, p2 = %s e i = %s, o valor é %s.", p1, p2, i, ansStr)
 		params := map[string]string{
 			"p1": p1,
 			"p2": p2,
@@ -1204,8 +1204,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		yS := strconv.Itoa(y)
 		ansVal := 1.0/(1.0-pyF*(1.0/(1.0+iF))) - 1.0/(1.0-pxF*pyF*(1.0/(1.0+iF)))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A reversionary annuity-due pays 1 at the start of each year to a life aged y = %s only after the death of another independent life aged x = %s. Their annual survival probabilities are px = %s and py = %s; the annual effective interest rate is i = %s. Compute the actuarial present value. Round to 5 decimal places.", yS, xS, px, py, i)
-		explanation := fmt.Sprintf("The reversionary annuity equals the single-life annuity-due for y minus the joint-life annuity-due for x and y. With px = %s, py = %s and i = %s, the value is %s.", px, py, i, ansStr)
+		question := fmt.Sprintf("Uma anuidade antecipada reversível paga 1 no início de cada ano a uma vida com idade y = %s somente após a morte de outra vida independente com idade x = %s. Suas probabilidades de sobrevivência anual são px = %s e py = %s; a taxa de juros efetiva anual é i = %s. Calcule o valor presente atuarial. Arredonde para 5 casas decimais.", yS, xS, px, py, i)
+		explanation := fmt.Sprintf("A anuidade reversível é igual à anuidade antecipada de vida individual para y menos a anuidade antecipada de vida conjunta para x e y. Com px = %s, py = %s e i = %s, o valor é %s.", px, py, i, ansStr)
 		params := map[string]string{
 			"px": px,
 			"py": py,
@@ -1230,8 +1230,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		yS := strconv.Itoa(y)
 		ansVal := (1.0 - pxF) * pyF * (1.0 / (1.0 + iF)) / (1.0 - pxF*pyF*(1.0/(1.0+iF)))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A contingent insurance pays 1 at the end of the year in which life x = %s dies, provided life y = %s is still alive at that time. The lives are independent with annual survival probabilities px = %s and py = %s; the annual effective interest rate is i = %s. Compute the actuarial present value. Round to 5 decimal places.", xS, yS, px, py, i)
-		explanation := fmt.Sprintf("Summing over death years gives qx py v/(1 - px py v), where qx = 1 - px and v = 1/(1 + i). With px = %s, py = %s and i = %s, the value is %s.", px, py, i, ansStr)
+		question := fmt.Sprintf("Um seguro contingente paga 1 no final do ano em que a vida x = %s morre, desde que a vida y = %s ainda esteja viva naquele momento. As vidas são independentes com probabilidades de sobrevivência anual px = %s e py = %s; a taxa de juros efetiva anual é i = %s. Calcule o valor presente atuarial. Arredonde para 5 casas decimais.", xS, yS, px, py, i)
+		explanation := fmt.Sprintf("Somando ao longo dos anos de morte obtém-se qx py v/(1 - px py v), onde qx = 1 - px e v = 1/(1 + i). Com px = %s, py = %s e i = %s, o valor é %s.", px, py, i, ansStr)
 		params := map[string]string{
 			"px": px,
 			"py": py,
@@ -1253,8 +1253,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		yS := strconv.Itoa(y)
 		ansVal := (1.0 - pxF) * pyF / (1.0 - pxF*pyF)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("Two independent lives aged x = %s and y = %s have annual survival probabilities px = %s and py = %s. Compute the probability that x dies during a policy year and y survives to the end of that same year. Round to 5 decimal places.", xS, yS, px, py)
-		explanation := fmt.Sprintf("Summing the mutually exclusive death-year events gives qx py/(1 - px py), where qx = 1 - px. With px = %s and py = %s, the probability is %s.", px, py, ansStr)
+		question := fmt.Sprintf("Duas vidas independentes com idades x = %s e y = %s têm probabilidades de sobrevivência anual px = %s e py = %s. Calcule a probabilidade de x morrer durante um ano de apólice e y sobreviver até o final desse mesmo ano. Arredonde para 5 casas decimais.", xS, yS, px, py)
+		explanation := fmt.Sprintf("Somando os eventos mutuamente exclusivos de ano de morte obtém-se qx py/(1 - px py), onde qx = 1 - px. Com px = %s e py = %s, a probabilidade é %s.", px, py, ansStr)
 		params := map[string]string{
 			"px": px,
 			"py": py,
@@ -1277,8 +1277,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		ps := math.Exp(-M)
 		ansVal := (md / M) * (1.0 - ps)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A multiple-decrement model for a life aged x = %s has independent single decrement probabilities qd = %s for death and qw = %s for withdrawal. Treat the associated forces as constant over the year and compute the multiple-decrement probability of death during the year. Round to 5 decimal places.", xS, qd, qw)
-		explanation := fmt.Sprintf("The independent forces are minus logarithms of the single survival probabilities. With qd = %s and qw = %s, the total survival is $exp(-(mu_d + mu_w))$ and the multiple-decrement death probability is $mu_d$/($mu_d$ + $mu_w$) times one minus total survival, giving %s.", qd, qw, ansStr)
+		question := fmt.Sprintf("Um modelo de múltiplos decrementos para uma vida com idade x = %s tem probabilidades independentes de decremento único qd = %s para morte e qw = %s para saída. Trate as forças associadas como constantes ao longo do ano e calcule a probabilidade de morte por múltiplos decrementos durante o ano. Arredonde para 5 casas decimais.", xS, qd, qw)
+		explanation := fmt.Sprintf("As forças independentes são os logaritmos negativos das probabilidades de sobrevivência únicas. Com qd = %s e qw = %s, a sobrevivência total é $exp(-(mu_d + mu_w))$ e a probabilidade de morte por múltiplos decrementos é $mu_d$/($mu_d$ + $mu_w$) vezes um menos a sobrevivência total, resultando em %s.", qd, qw, ansStr)
 		params := map[string]string{
 			"qd": qd,
 			"qw": qw,
@@ -1296,8 +1296,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := 1.0 - math.Pow(1.0-(qdF+qwF), qdF/(qdF+qwF))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A multiple-decrement table for a life aged x = %s reports multiple-decrement probabilities qd = %s for death and qw = %s for withdrawal during the year. Under constant forces within the year, recover the associated single decrement probability of death. Round to 5 decimal places.", xS, qd, qw)
-		explanation := fmt.Sprintf("With total decrement probability q = qd + qw and total survival 1 - q, the associated single death probability is $1 - (1 - q)^{qd/q}$. With qd = %s and qw = %s, this equals %s.", qd, qw, ansStr)
+		question := fmt.Sprintf("Uma tábua de múltiplos decrementos para uma vida com idade x = %s reporta probabilidades de múltiplos decrementos qd = %s para morte e qw = %s para retirada durante o ano. Sob forças constantes dentro do ano, recupere a probabilidade de decremento único associada à morte. Arredonde para 5 casas decimais.", xS, qd, qw)
+		explanation := fmt.Sprintf("Com probabilidade de decremento total q = qd + qw e sobrevivência total 1 - q, a probabilidade de morte única associada é $1 - (1 - q)^{qd/q}$. Com qd = %s e qw = %s, isso é igual a %s.", qd, qw, ansStr)
 		params := map[string]string{
 			"qd": qd,
 			"qw": qw,
@@ -1326,8 +1326,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		v := 1.0 / (1.0 + iF)
 		ansVal := float64(B) * v * qdt
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A one-year term insurance on a life aged x = %s pays B = %s at year end if death occurs during the year. The multiple-decrement model has single decrement probabilities qd = %s for death and qw = %s for withdrawal, and the annual effective interest rate is i = %s. Compute the net single premium using constant forces within the year. Round to 2 decimal places.", xS, BS, qd, qw, i)
-		explanation := fmt.Sprintf("The multiple-decrement death probability under constant forces is $(mu_d/(mu_d + mu_w))(1 - exp(-(mu_d + mu_w)))$, where each force is minus the logarithm of its single survival probability. Discounting B times that probability at v = 1/(1 + i) with qd = %s, qw = %s and B = %s gives %s.", qd, qw, BS, ansStr)
+		question := fmt.Sprintf("Um seguro temporário de um ano para uma vida com idade x = %s paga B = %s no final do ano se a morte ocorrer durante o ano. O modelo de múltiplos decrementos tem probabilidades de decremento único qd = %s para morte e qw = %s para retirada, e a taxa de juros efetiva anual é i = %s. Calcule o prêmio único líquido usando forças constantes dentro do ano. Arredonde para 2 casas decimais.", xS, BS, qd, qw, i)
+		explanation := fmt.Sprintf("A probabilidade de morte por múltiplos decrementos sob forças constantes é $(mu_d/(mu_d + mu_w))(1 - exp(-(mu_d + mu_w)))$, onde cada força é o negativo do logaritmo de sua probabilidade de sobrevivência única. Descontando B vezes essa probabilidade a v = 1/(1 + i) com qd = %s, qw = %s e B = %s, obtém-se %s.", qd, qw, BS, ansStr)
 		params := map[string]string{
 			"qd": qd,
 			"qw": qw,
@@ -1349,8 +1349,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := float64(B) * AF / aF
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A whole-life insurance on a life aged x = %s has face amount B = %s, actuarial present value A = %s per unit of benefit and whole-life annuity-due %s. Using the equivalence principle, compute the net level annual premium. Round to 2 decimal places.", xS, BS, A, a)
-		explanation := fmt.Sprintf("The equivalence principle equates the present value of premiums to the present value of benefits, giving B A divided by the annuity-due. With B = %s, A = %s and annuity-due %s, the net premium is %s.", BS, A, a, ansStr)
+		question := fmt.Sprintf("Um seguro de vida inteira para uma vida com idade x = %s tem capital segurado B = %s, valor atuarial presente A = %s por unidade de benefício e anuidade vitalícia antecipada %s. Usando o princípio de equivalência, calcule o prêmio anual nivelado líquido. Arredonde para 2 casas decimais.", xS, BS, A, a)
+		explanation := fmt.Sprintf("O princípio de equivalência iguala o valor presente dos prêmios ao valor presente dos benefícios, resultando em B A dividido pela anuidade antecipada. Com B = %s, A = %s e anuidade antecipada %s, o prêmio líquido é %s.", BS, A, a, ansStr)
 		params := map[string]string{
 			"B": BS,
 			"A": A,
@@ -1373,8 +1373,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := float64(B) * AF / aF
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("An n-year term insurance on a life aged x = %s with n = %s has face amount B = %s, term insurance value A = %s per unit and temporary annuity-due %s. Compute the net level annual premium by the equivalence principle. Round to 2 decimal places.", xS, nS, BS, A, a)
-		explanation := fmt.Sprintf("The net level annual premium equals B A divided by the temporary annuity-due. With B = %s, A = %s and annuity-due %s, the premium is %s.", BS, A, a, ansStr)
+		question := fmt.Sprintf("Um seguro temporário de n anos para uma vida com idade x = %s com n = %s tem capital segurado B = %s, valor do seguro temporário A = %s por unidade e anuidade temporária antecipada %s. Calcule o prêmio anual nivelado líquido pelo princípio de equivalência. Arredonde para 2 casas decimais.", xS, nS, BS, A, a)
+		explanation := fmt.Sprintf("O prêmio anual nivelado líquido é igual a B A dividido pela anuidade temporária antecipada. Com B = %s, A = %s e anuidade antecipada %s, o prêmio é %s.", BS, A, a, ansStr)
 		params := map[string]string{
 			"B": BS,
 			"A": A,
@@ -1398,8 +1398,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := float64(B) * AF / aF
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A whole-life policy on a life aged x = %s has face amount B = %s and whole-life insurance value A = %s per unit. Net premiums are payable only for h = %s years, with h-year temporary annuity-due %s. Compute the net limited-premium annual amount. Round to 2 decimal places.", xS, BS, A, hS, a)
-		explanation := fmt.Sprintf("Equating benefits B A to premiums paid over h years gives premium B A divided by the h-year annuity-due. With B = %s, A = %s and annuity-due %s, the premium is %s.", BS, A, a, ansStr)
+		question := fmt.Sprintf("Uma apólice de vida inteira para uma vida com idade x = %s tem capital segurado B = %s e valor do seguro de vida inteira A = %s por unidade. Os prêmios líquidos são pagáveis apenas por h = %s anos, com anuidade temporária antecipada de h anos %s. Calcule o valor anual do prêmio líquido limitado. Arredonde para 2 casas decimais.", xS, BS, A, hS, a)
+		explanation := fmt.Sprintf("Igualando os benefícios B A aos prêmios pagos ao longo de h anos, obtém-se o prêmio B A dividido pela anuidade antecipada de h anos. Com B = %s, A = %s e anuidade antecipada %s, o prêmio é %s.", BS, A, a, ansStr)
 		params := map[string]string{
 			"B": BS,
 			"A": A,
@@ -1422,8 +1422,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := float64(B)*math.Pow(1.0/(1.0+iF), float64(n)) - float64(P)*(1.0-math.Pow(1.0/(1.0+iF), float64(n)))/(iF/(1.0+iF))
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A whole-life policy on a life aged x = %s pays B = %s at the end of the year of death and has annual premium P = %s paid at the start of each year. If death occurs at the end of year n = %s and the interest rate is i = %s, compute the realized loss at issue. Round to 2 decimal places.", xS, BS, PS, nS, i)
-		explanation := fmt.Sprintf("With v = 1/(1 + i) and d = i/(1 + i), the loss is B $v^n$ minus P times the n-year annuity-due (1 - $v^n$)/d. With B = %s, P = %s, i = %s and n = %s, the loss is %s.", BS, PS, i, nS, ansStr)
+		question := fmt.Sprintf("Uma apólice de vida inteira para uma vida com idade x = %s paga B = %s no final do ano da morte e tem prêmio anual P = %s pago no início de cada ano. Se a morte ocorre no final do ano n = %s e a taxa de juros é i = %s, calcule a perda realizada na emissão. Arredonde para 2 casas decimais.", xS, BS, PS, nS, i)
+		explanation := fmt.Sprintf("Com v = 1/(1 + i) e d = i/(1 + i), a perda é B $v^n$ menos P vezes a anuidade antecipada de n anos (1 - $v^n$)/d. Com B = %s, P = %s, i = %s e n = %s, a perda é %s.", BS, PS, i, nS, ansStr)
 		params := map[string]string{
 			"B": BS,
 			"P": PS,
@@ -1447,8 +1447,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := float64(B)*AF - float64(P)*aF
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A whole-life policy on a life aged x = %s has face amount B = %s, whole-life insurance value A = %s per unit and annuity-due %s. The annual premium actually charged is P = %s. Compute the expected loss at issue. Round to 2 decimal places.", xS, BS, A, a, PS)
-		explanation := fmt.Sprintf("The expected loss equals the expected present value of benefits minus premiums, B A - P a. With B = %s, A = %s, P = %s and annuity-due %s, the expected loss is %s.", BS, A, PS, a, ansStr)
+		question := fmt.Sprintf("Uma apólice de vida inteira para uma vida com idade x = %s tem capital segurado B = %s, valor do seguro de vida inteira A = %s por unidade e anuidade antecipada %s. O prêmio anual efetivamente cobrado é P = %s. Calcule a perda esperada na emissão. Arredonde para 2 casas decimais.", xS, BS, A, a, PS)
+		explanation := fmt.Sprintf("A perda esperada é igual ao valor presente esperado dos benefícios menos os prêmios, B A - P a. Com B = %s, A = %s, P = %s e anuidade antecipada %s, a perda esperada é %s.", BS, A, PS, a, ansStr)
 		params := map[string]string{
 			"B": BS,
 			"A": A,
@@ -1476,8 +1476,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		A2 := q * v * v / (1.0 - pF*v*v)
 		ansVal := math.Pow(float64(B)+float64(P)/(iF/(1.0+iF)), 2.0) * (A2 - A1*A1)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A whole-life policy on a life aged x = %s pays B = %s at the end of the year of death and charges annual premium P = %s at the start of each year. Annual survival is p = %s and the annual effective interest rate is i = %s. Compute the variance of the loss at issue. Round to 2 decimal places.", xS, BS, PS, p, i)
-		explanation := fmt.Sprintf("The loss is an affine function of the discounted death benefit, so its variance is $(B + P/d)^2$ times the variance of the unit whole-life benefit, where d = i/(1 + i) and the unit variance is the second moment $q v^2/(1 - p v^2)$ minus the square of q v/(1 - p v). With B = %s, P = %s, p = %s and i = %s, the variance is %s.", BS, PS, p, i, ansStr)
+		question := fmt.Sprintf("Uma apólice de vida inteira para uma vida com idade x = %s paga B = %s no final do ano da morte e cobra prêmio anual P = %s no início de cada ano. A sobrevivência anual é p = %s e a taxa de juros efetiva anual é i = %s. Calcule a variância da perda na emissão. Arredonde para 2 casas decimais.", xS, BS, PS, p, i)
+		explanation := fmt.Sprintf("A perda é uma função afim do benefício por morte descontado, então sua variância é $(B + P/d)^2$ vezes a variância do benefício unitário de vida inteira, onde d = i/(1 + i) e a variância unitária é o segundo momento $q v^2/(1 - p v^2)$ menos o quadrado de q v/(1 - p v). Com B = %s, P = %s, p = %s e i = %s, a variância é %s.", BS, PS, p, i, ansStr)
 		params := map[string]string{
 			"B": BS,
 			"P": PS,
@@ -1506,8 +1506,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := (float64(B)*AF + float64(E0) + float64(e)*aF) / ((1.0 - cF) * aF)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A whole-life policy on a life aged x = %s has face amount B = %s, insurance value A = %s per unit and annual annuity-due %s. Expenses are an initial amount E0 = %s at issue, a fixed annual expense e = %s and commission c = %s as a fraction of each premium. Compute the level gross premium. Round to 2 decimal places.", xS, BS, A, a, E0S, eS, c)
-		explanation := fmt.Sprintf("Setting gross premium G times the annuity-due equal to benefits plus initial expenses plus annual expenses and commission gives G = (B A + E0 + e a)/((1 - c) a). With the given values and c = %s, the gross premium is %s.", c, ansStr)
+		question := fmt.Sprintf("Uma apólice de vida inteira para uma vida com idade x = %s tem capital segurado B = %s, valor do seguro A = %s por unidade e anuidade anual antecipada %s. As despesas são um valor inicial E0 = %s na emissão, uma despesa anual fixa e = %s e comissão c = %s como fração de cada prêmio. Calcule o prêmio bruto nivelado. Arredonde para 2 casas decimais.", xS, BS, A, a, E0S, eS, c)
+		explanation := fmt.Sprintf("Igualando o prêmio bruto G vezes a anuidade antecipada aos benefícios mais despesas iniciais mais despesas anuais e comissão, obtém-se G = (B A + E0 + e a)/((1 - c) a). Com os valores dados e c = %s, o prêmio bruto é %s.", c, ansStr)
 		params := map[string]string{
 			"B":  BS,
 			"A":  A,
@@ -1537,8 +1537,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := float64(B) * AF / ((1.0 - cF - rF) * aF)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A whole-life policy on a life aged x = %s has face amount B = %s, insurance value A = %s per unit and annual annuity-due %s. Expenses are c = %s of each premium and the insurer targets a profit margin r = %s of each premium. Compute the level gross premium. Round to 2 decimal places.", xS, BS, A, a, c, r)
-		explanation := fmt.Sprintf("Benefits B A plus expense and profit shares of premium give G a = B A + (c + r) G a, so G = B A/((1 - c - r) a). With c = %s, r = %s and the given policy values, the gross premium is %s.", c, r, ansStr)
+		question := fmt.Sprintf("Uma apólice de vida inteira para uma vida com idade x = %s tem capital segurado B = %s, valor do seguro A = %s por unidade e anuidade anual antecipada %s. As despesas são c = %s de cada prêmio e a seguradora visa uma margem de lucro r = %s de cada prêmio. Calcule o prêmio bruto nivelado. Arredonde para 2 casas decimais.", xS, BS, A, a, c, r)
+		explanation := fmt.Sprintf("Os benefícios B A mais as parcelas de despesa e lucro do prêmio dão G a = B A + (c + r) G a, então G = B A/((1 - c - r) a). Com c = %s, r = %s e os valores dados da apólice, o prêmio bruto é %s.", c, r, ansStr)
 		params := map[string]string{
 			"B": BS,
 			"A": A,
@@ -1567,8 +1567,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := (float64(B)*AF + float64(E0) + float64(e)*aF) / aF
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("An n-year term policy on a life aged x = %s with n = %s has face amount B = %s, term insurance value A = %s per unit and temporary annuity-due %s. Expenses are an initial outlay E0 = %s and fixed annual expenses e = %s per year. Compute the level gross premium. Round to 2 decimal places.", xS, nS, BS, A, a, E0S, eS)
-		explanation := fmt.Sprintf("The gross premium G satisfies G a = B A + E0 + e a, so G = (B A + E0 + e a)/a. With B = %s, A = %s, E0 = %s, e = %s and annuity-due %s, the premium is %s.", BS, A, E0S, eS, a, ansStr)
+		question := fmt.Sprintf("Uma apólice temporária de n anos para uma vida com idade x = %s com n = %s tem capital segurado B = %s, valor do seguro temporário A = %s por unidade e anuidade temporária antecipada %s. As despesas são um desembolso inicial E0 = %s e despesas anuais fixas e = %s por ano. Calcule o prêmio bruto nivelado. Arredonde para 2 casas decimais.", xS, nS, BS, A, a, E0S, eS)
+		explanation := fmt.Sprintf("O prêmio bruto G satisfaz G a = B A + E0 + e a, então G = (B A + E0 + e a)/a. Com B = %s, A = %s, E0 = %s, e = %s e anuidade antecipada %s, o prêmio é %s.", BS, A, E0S, eS, a, ansStr)
 		params := map[string]string{
 			"B":  BS,
 			"A":  A,
@@ -1596,8 +1596,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := float64(B)*AF - float64(P)*aF
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("At policy duration t = %s of a whole-life policy issued at age x = %s, the face amount is B = %s, the future insurance value is A = %s per unit and the future annuity-due is %s. The annual net premium is P = %s. Compute the prospective net premium reserve. Round to 2 decimal places.", tS, xS, BS, A, a, PS)
-		explanation := fmt.Sprintf("The prospective reserve is the future benefit value minus future premiums, V = B A - P a. With B = %s, A = %s, P = %s and annuity-due %s, the reserve is %s.", BS, A, PS, a, ansStr)
+		question := fmt.Sprintf("Na duração da apólice t = %s de uma apólice de vida inteira emitida na idade x = %s, o capital segurado é B = %s, o valor futuro do seguro é A = %s por unidade e a anuidade futura antecipada é %s. O prêmio anual líquido é P = %s. Calcule a reserva prospectiva de prêmio líquido. Arredonde para 2 casas decimais.", tS, xS, BS, A, a, PS)
+		explanation := fmt.Sprintf("A reserva prospectiva é o valor futuro do benefício menos os prêmios futuros, V = B A - P a. Com B = %s, A = %s, P = %s e anuidade antecipada %s, a reserva é %s.", BS, A, PS, a, ansStr)
 		params := map[string]string{
 			"B": BS,
 			"A": A,
@@ -1626,8 +1626,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := float64(B)*AF - float64(P)*aF
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("For a term policy issued at age x = %s with original term n = %s, at duration t = %s the remaining face amount is B = %s, the remaining term insurance value is A = %s per unit and the remaining annuity-due is %s. The annual net premium is P = %s. Compute the prospective reserve. Round to 2 decimal places.", xS, nS, tS, BS, A, a, PS)
-		explanation := fmt.Sprintf("The prospective reserve for the remaining term coverage is B A minus P times the remaining annuity-due. With B = %s, A = %s, P = %s and annuity-due %s, the reserve is %s.", BS, A, PS, a, ansStr)
+		question := fmt.Sprintf("Para uma apólice temporária emitida na idade x = %s com prazo original n = %s, na duração t = %s o capital segurado restante é B = %s, o valor restante do seguro temporário é A = %s por unidade e a anuidade antecipada restante é %s. O prêmio anual líquido é P = %s. Calcule a reserva prospectiva. Arredonde para 2 casas decimais.", xS, nS, tS, BS, A, a, PS)
+		explanation := fmt.Sprintf("A reserva prospectiva para a cobertura temporária restante é B A menos P vezes a anuidade antecipada restante. Com B = %s, A = %s, P = %s e anuidade antecipada %s, a reserva é %s.", BS, A, PS, a, ansStr)
 		params := map[string]string{
 			"B": BS,
 			"A": A,
@@ -1659,8 +1659,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := float64(B)*AtF - (float64(B)*A0F/a0F)*atF
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A whole-life policy issued at age x = %s has face amount B = %s, issue insurance value A0 = %s per unit and issue annuity-due %s. At duration t = %s the future insurance value is At = %s per unit and the future annuity-due is %s. Compute the prospective net premium reserve. Round to 2 decimal places.", xS, BS, A0, a0, tS, At, at)
-		explanation := fmt.Sprintf("First use equivalence at issue to get P = B A0/a0. Then the prospective reserve at duration t is B At - P times the future annuity-due. With B = %s, A0 = %s, a0 = %s, At = %s and future annuity-due %s, the reserve is %s.", BS, A0, a0, At, at, ansStr)
+		question := fmt.Sprintf("Uma apólice de vida inteira emitida na idade x = %s tem capital segurado B = %s, valor do seguro na emissão A0 = %s por unidade e anuidade antecipada na emissão %s. Na duração t = %s o valor futuro do seguro é At = %s por unidade e a anuidade futura antecipada é %s. Calcule a reserva prospectiva de prêmio líquido. Arredonde para 2 casas decimais.", xS, BS, A0, a0, tS, At, at)
+		explanation := fmt.Sprintf("Primeiro use a equivalência na emissão para obter P = B A0/a0. Então a reserva prospectiva na duração t é B At - P vezes a anuidade futura antecipada. Com B = %s, A0 = %s, a0 = %s, At = %s e anuidade futura antecipada %s, a reserva é %s.", BS, A0, a0, At, at, ansStr)
 		params := map[string]string{
 			"B":  BS,
 			"A0": A0,
@@ -1691,8 +1691,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := (float64(P)*aF - float64(B)*AF) / EF
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("At duration t = %s of a policy issued at age x = %s, past net premiums are P = %s per year, the past annuity-due is %s, the past term insurance value is A = %s per unit and the face amount is B = %s. The t-year pure endowment factor is %s. Compute the retrospective reserve. Round to 2 decimal places.", tS, xS, PS, a, A, BS, E)
-		explanation := fmt.Sprintf("Accumulating past premiums minus past benefits and dividing by the pure endowment factor gives V = (P a - B A)/E. With P = %s, annuity-due %s, B = %s, past insurance value %s and factor %s, the retrospective reserve is %s.", PS, a, BS, A, E, ansStr)
+		question := fmt.Sprintf("Na duração t = %s de uma apólice emitida na idade x = %s, os prêmios líquidos passados são P = %s por ano, a anuidade antecipada passada é %s, o valor passado do seguro temporário é A = %s por unidade e o capital segurado é B = %s. O fator de dote puro de t anos é %s. Calcule a reserva retrospectiva. Arredonde para 2 casas decimais.", tS, xS, PS, a, A, BS, E)
+		explanation := fmt.Sprintf("Acumular os prêmios passados menos os benefícios passados e dividir pelo fator de dote puro dá V = (P a - B A)/E. Com P = %s, anuidade antecipada %s, B = %s, valor passado do seguro %s e fator %s, a reserva retrospectiva é %s.", PS, a, BS, A, E, ansStr)
 		params := map[string]string{
 			"P": PS,
 			"B": BS,
@@ -1716,8 +1716,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := math.Pow(pF*(1.0/(1.0+iF)), float64(t))
 		ansStr := roundFixed(ansVal, 6)
-		question := fmt.Sprintf("For a life aged x = %s with annual survival probability p = %s and annual effective interest rate i = %s, compute the t-year pure endowment factor for t = %s years. Round to 6 decimal places.", xS, p, i, tS)
-		explanation := fmt.Sprintf("The pure endowment factor is t-year survival times $v^t$, which equals $(p v)^t$ with v = 1/(1 + i). With p = %s, i = %s and t = %s, the factor is %s.", p, i, tS, ansStr)
+		question := fmt.Sprintf("Para uma vida com idade x = %s com probabilidade de sobrevivência anual p = %s e taxa de juros efetiva anual i = %s, calcule o fator de dote puro de t anos para t = %s anos. Arredonde para 6 casas decimais.", xS, p, i, tS)
+		explanation := fmt.Sprintf("O fator de dote puro é a sobrevivência de t anos vezes $v^t$, que é igual a $(p v)^t$ com v = 1/(1 + i). Com p = %s, i = %s e t = %s, o fator é %s.", p, i, tS, ansStr)
 		params := map[string]string{
 			"p": p,
 			"i": i,
@@ -1743,8 +1743,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := float64(P) * aF * math.Pow(1.0+iF, float64(t)) / psF
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A policy issued at age x = %s has annual net premium P = %s and past annuity-due %s. The annual effective interest rate is i = %s, the probability of surviving to duration t = %s is ps = %s; the policy is still in force. Compute the accumulated past premiums per survivor at duration t. Round to 2 decimal places.", xS, PS, a, i, tS, ps)
-		explanation := fmt.Sprintf("Accumulating the present value of past premiums to time t and dividing by survival probability gives P a $(1 + i)^t$/ps. With P = %s, annuity-due %s, i = %s, ps = %s and t = %s, the accumulated amount per survivor is %s.", PS, a, i, ps, tS, ansStr)
+		question := fmt.Sprintf("Uma apólice emitida na idade x = %s tem prêmio anual líquido P = %s e anuidade antecipada passada %s. A taxa de juros efetiva anual é i = %s, a probabilidade de sobreviver até a duração t = %s é ps = %s; a apólice ainda está em vigor. Calcule os prêmios passados acumulados por sobrevivente na duração t. Arredonde para 2 casas decimais.", xS, PS, a, i, tS, ps)
+		explanation := fmt.Sprintf("Acumular o valor presente dos prêmios passados até o tempo t e dividir pela probabilidade de sobrevivência dá P a $(1 + i)^t$/ps. Com P = %s, anuidade antecipada %s, i = %s, ps = %s e t = %s, o valor acumulado por sobrevivente é %s.", PS, a, i, ps, tS, ansStr)
 		params := map[string]string{
 			"P":  PS,
 			"a":  a,
@@ -1771,8 +1771,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := ((float64(Vt)+float64(P))*(1.0+iF) - qF*float64(B)) / (1.0 - qF)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("At duration t of a policy on a life aged x + t = %s, the reserve is V = %s, the annual net premium is P = %s and the face amount is B = %s. One-year death probability is q = %s and the annual effective interest rate is i = %s. Compute next year's reserve V at t + 1 from the reserve recursion. Round to 2 decimal places.", xS, VtS, PS, BS, q, i)
-		explanation := fmt.Sprintf("The one-year recursion is (V + P)(1 + i) = q B + (1 - q) $V_next$. With V = %s, P = %s, i = %s, q = %s and B = %s, solving for $V_next$ gives %s.", VtS, PS, i, q, BS, ansStr)
+		question := fmt.Sprintf("Na duração t de uma apólice para uma vida com idade x + t = %s, a reserva é V = %s, o prêmio anual líquido é P = %s e o capital segurado é B = %s. A probabilidade de morte em um ano é q = %s e a taxa de juros efetiva anual é i = %s. Calcule a reserva do próximo ano V em t + 1 a partir da recursão da reserva. Arredonde para 2 casas decimais.", xS, VtS, PS, BS, q, i)
+		explanation := fmt.Sprintf("A recursão de um ano é (V + P)(1 + i) = q B + (1 - q) $V_next$. Com V = %s, P = %s, i = %s, q = %s e B = %s, resolvendo para $V_next$ obtém-se %s.", VtS, PS, i, q, BS, ansStr)
 		params := map[string]string{
 			"Vt": VtS,
 			"P":  PS,
@@ -1799,8 +1799,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := (qF*float64(B)+(1.0-qF)*float64(Vnext))/(1.0+iF) - float64(P)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("At duration t + 1 for a policy on a life aged x + t = %s, the reserve is $V_next$ = %s, the annual net premium is P = %s and the face amount is B = %s. One-year death probability is q = %s and the annual effective interest rate is i = %s. Compute the prior reserve V at duration t by solving the recursion backward. Round to 2 decimal places.", xS, VnextS, PS, BS, q, i)
-		explanation := fmt.Sprintf("Rearranging (V + P)(1 + i) = q B + (1 - q) $V_next$ gives V = (q B + (1 - q) $V_next$)/(1 + i) - P. With $V_next$ = %s, P = %s, q = %s, B = %s and i = %s, the prior reserve is %s.", VnextS, PS, q, BS, i, ansStr)
+		question := fmt.Sprintf("Na duração t + 1 para uma apólice de uma vida com idade x + t = %s, a reserva é $V_next$ = %s, o prêmio líquido anual é P = %s e o capital segurado é B = %s. A probabilidade de morte em um ano é q = %s e a taxa de juros efetiva anual é i = %s. Calcule a reserva anterior V na duração t resolvendo a recursão para trás. Arredonde para 2 casas decimais.", xS, VnextS, PS, BS, q, i)
+		explanation := fmt.Sprintf("Reorganizando (V + P)(1 + i) = q B + (1 - q) $V_next$ obtém-se V = (q B + (1 - q) $V_next$)/(1 + i) - P. Com $V_next$ = %s, P = %s, q = %s, B = %s e i = %s, a reserva anterior é %s.", VnextS, PS, q, BS, i, ansStr)
 		params := map[string]string{
 			"Vnext": VnextS,
 			"P":     PS,
@@ -1825,8 +1825,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := qF * (float64(B) - float64(V)) / (1.0 + iF)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("At duration t for a policy on a life aged x + t = %s, the face amount is B = %s, the reserve is V = %s, one-year death probability is q = %s and the annual effective interest rate is i = %s. Compute the present value of the expected mortality charge for the coming year, $(1 + i)^(-1) q (B - V)$. Round to 2 decimal places.", xS, BS, VS, q, i)
-		explanation := fmt.Sprintf("The net amount at risk is B - V, so the expected present value of the mortality charge is q (B - V)/(1 + i). With B = %s, V = %s, q = %s and i = %s, the charge is %s.", BS, VS, q, i, ansStr)
+		question := fmt.Sprintf("Na duração t para uma apólice de uma vida com idade x + t = %s, o capital segurado é B = %s, a reserva é V = %s, a probabilidade de morte em um ano é q = %s e a taxa de juros efetiva anual é i = %s. Calcule o valor presente do encargo de mortalidade esperado para o próximo ano, $(1 + i)^(-1) q (B - V)$. Arredonde para 2 casas decimais.", xS, BS, VS, q, i)
+		explanation := fmt.Sprintf("O valor líquido em risco é B - V, então o valor presente esperado do encargo de mortalidade é q (B - V)/(1 + i). Com B = %s, V = %s, q = %s e i = %s, o encargo é %s.", BS, VS, q, i, ansStr)
 		params := map[string]string{
 			"B": BS,
 			"V": VS,
@@ -1852,8 +1852,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := deltaF*float64(V) + float64(P) - muF*(float64(B)-float64(V))
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("At duration t of a continuous policy on a life aged x + t = %s, the reserve is V = %s, the force of interest is delta = %s, the continuous premium rate is P = %s, the force of mortality is mu = %s and the death benefit is B = %s. Compute the Thiele derivative dV/dt. Round to 2 decimal places.", xS, VS, delta, PS, mu, BS)
-		explanation := fmt.Sprintf("Thiele's differential equation gives dV/dt = delta V + P - mu (B - V). With V = %s, delta = %s, P = %s, mu = %s and B = %s, the derivative is %s.", VS, delta, PS, mu, BS, ansStr)
+		question := fmt.Sprintf("Na duração t de uma apólice contínua de uma vida com idade x + t = %s, a reserva é V = %s, a força de juros é delta = %s, a taxa de prêmio contínua é P = %s, a força de mortalidade é mu = %s e o capital por morte é B = %s. Calcule a derivada de Thiele dV/dt. Arredonde para 2 casas decimais.", xS, VS, delta, PS, mu, BS)
+		explanation := fmt.Sprintf("A equação diferencial de Thiele dá dV/dt = delta V + P - mu (B - V). Com V = %s, delta = %s, P = %s, mu = %s e B = %s, a derivada é %s.", VS, delta, PS, mu, BS, ansStr)
 		params := map[string]string{
 			"V":     VS,
 			"delta": delta,
@@ -1878,8 +1878,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := (muF*float64(B) - float64(P)) / (muF + deltaF)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A continuous policy on a life aged x + t = %s has constant force of mortality mu = %s, force of interest delta = %s, continuous premium rate P = %s and death benefit B = %s. Compute the equilibrium reserve at which the Thiele derivative is zero. Round to 2 decimal places.", xS, mu, delta, PS, BS)
-		explanation := fmt.Sprintf("Setting dV/dt = delta V + P - mu (B - V) equal to zero gives V = (mu B - P)/(mu + delta). With mu = %s, B = %s, P = %s and delta = %s, the equilibrium reserve is %s.", mu, BS, PS, delta, ansStr)
+		question := fmt.Sprintf("Uma apólice contínua de uma vida com idade x + t = %s tem força de mortalidade constante mu = %s, força de juros delta = %s, taxa de prêmio contínua P = %s e capital por morte B = %s. Calcule a reserva de equilíbrio na qual a derivada de Thiele é zero. Arredonde para 2 casas decimais.", xS, mu, delta, PS, BS)
+		explanation := fmt.Sprintf("Igualando dV/dt = delta V + P - mu (B - V) a zero obtém-se V = (mu B - P)/(mu + delta). Com mu = %s, B = %s, P = %s e delta = %s, a reserva de equilíbrio é %s.", mu, BS, PS, delta, ansStr)
 		params := map[string]string{
 			"mu":    mu,
 			"B":     BS,
@@ -1908,8 +1908,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		Vstar := (muF*float64(B) - float64(P)) / (muF + deltaF)
 		ansVal := Vstar + (float64(V0)-Vstar)*math.Exp((muF+deltaF)*float64(t))
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A continuous policy on a life aged x = %s starts with reserve V0 = %s at duration 0. The force of mortality is mu = %s, the force of interest is delta = %s, the premium rate is P = %s and the death benefit is B = %s. Using Thiele's equation with constant forces, compute the reserve at t = %s years. Round to 2 decimal places.", xS, V0S, mu, delta, PS, BS, tS)
-		explanation := fmt.Sprintf("Write Vstar = (mu B - P)/(mu + delta). The linear Thiele equation has solution V(t) = Vstar + (V0 - Vstar) exp((mu + delta) t). With the given values and t = %s, the reserve is %s.", tS, ansStr)
+		question := fmt.Sprintf("Uma apólice contínua de uma vida com idade x = %s começa com reserva V0 = %s na duração 0. A força de mortalidade é mu = %s, a força de juros é delta = %s, a taxa de prêmio é P = %s e o capital por morte é B = %s. Usando a equação de Thiele com forças constantes, calcule a reserva em t = %s anos. Arredonde para 2 casas decimais.", xS, V0S, mu, delta, PS, BS, tS)
+		explanation := fmt.Sprintf("Escreva Vstar = (mu B - P)/(mu + delta). A equação linear de Thiele tem solução V(t) = Vstar + (V0 - Vstar) exp((mu + delta) t). Com os valores dados e t = %s, a reserva é %s.", tS, ansStr)
 		params := map[string]string{
 			"V0":    V0S,
 			"B":     BS,
@@ -1939,8 +1939,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		v := 1.0 / (1.0 + iF)
 		ansVal := math.Pow(v, 2.0)*q0F*(1.0-q0F)*math.Pow(float64(B)-float64(V1), 2.0) + math.Pow(v, 4.0)*(1.0-q0F)*q1F*(1.0-q1F)*math.Pow(float64(B), 2.0)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A two-year term policy on a life aged x = %s pays B = %s at the end of the year of death, has reserve V1 = %s after year one and zero after year two. One-year death probabilities are q0 = %s and q1 = %s; the annual effective interest rate is i = %s. Compute the variance of the loss at issue using Hattendorff's theorem. Round to 2 decimal places.", xS, BS, V1S, q0, q1, i)
-		explanation := fmt.Sprintf("Hattendorff's theorem makes the two annual loss components uncorrelated, so their variances add. The first-year term is $v^2$ q0 (1 - q0)$(B - V1)^2$ and the second-year term is $v^4$ (1 - q0) q1 (1 - q1) $B^2$, with v = 1/(1 + i). With the given values the total variance is %s.", ansStr)
+		question := fmt.Sprintf("Uma apólice temporária de dois anos de uma vida com idade x = %s paga B = %s no final do ano de morte, tem reserva V1 = %s após o primeiro ano e zero após o segundo ano. As probabilidades de morte em um ano são q0 = %s e q1 = %s; a taxa de juros efetiva anual é i = %s. Calcule a variância da perda na emissão usando o teorema de Hattendorff. Arredonde para 2 casas decimais.", xS, BS, V1S, q0, q1, i)
+		explanation := fmt.Sprintf("O teorema de Hattendorff torna as duas componentes anuais de perda não correlacionadas, então suas variâncias se somam. O termo do primeiro ano é $v^2$ q0 (1 - q0)$(B - V1)^2$ e o termo do segundo ano é $v^4$ (1 - q0) q1 (1 - q1) $B^2$, com v = 1/(1 + i). Com os valores dados a variância total é %s.", ansStr)
 		params := map[string]string{
 			"B":  BS,
 			"q0": q0,
@@ -1964,8 +1964,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := v1F + v2F + v3F
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("For a policy on a life aged x = %s, three annual allocated loss random variables have variances v1 = %s, v2 = %s and v3 = %s. By Hattendorff's theorem these annual losses are pairwise uncorrelated. Compute the variance of their sum. Round to 2 decimal places.", xS, v1, v2, v3)
-		explanation := fmt.Sprintf("Pairwise zero covariance means the variance of the sum is the sum of the variances. Adding %s, %s and %s gives %s.", v1, v2, v3, ansStr)
+		question := fmt.Sprintf("Para uma apólice de uma vida com idade x = %s, três variáveis aleatórias de perda anual alocada têm variâncias v1 = %s, v2 = %s e v3 = %s. Pelo teorema de Hattendorff essas perdas anuais são dois a dois não correlacionadas. Calcule a variância de sua soma. Arredonde para 2 casas decimais.", xS, v1, v2, v3)
+		explanation := fmt.Sprintf("Covariância dois a dois nula significa que a variância da soma é a soma das variâncias. Somando %s, %s e %s obtém-se %s.", v1, v2, v3, ansStr)
 		params := map[string]string{
 			"v1": v1,
 			"v2": v2,
@@ -1988,8 +1988,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := math.Pow(1.0/(1.0+iF), 2.0) * qF * (1.0 - qF) * math.Pow(float64(B)-float64(V), 2.0)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("For a policy on a life aged x + t = %s, the death benefit is B = %s, the reserve at the end of the year is V = %s, one-year death probability is q = %s and the annual effective interest rate is i = %s. Compute the variance of the annual loss for this policy year. Round to 2 decimal places.", xS, BS, VS, q, i)
-		explanation := fmt.Sprintf("Conditional on being alive at the start of the year, the annual loss variance is $v^2$ q (1 - q)$(B - V)^2$ with v = 1/(1 + i). With B = %s, V = %s, q = %s and i = %s, the variance is %s.", BS, VS, q, i, ansStr)
+		question := fmt.Sprintf("Para uma apólice de uma vida com idade x + t = %s, o capital por morte é B = %s, a reserva no final do ano é V = %s, a probabilidade de morte em um ano é q = %s e a taxa de juros efetiva anual é i = %s. Calcule a variância da perda anual para este ano de apólice. Arredonde para 2 casas decimais.", xS, BS, VS, q, i)
+		explanation := fmt.Sprintf("Condicionado a estar vivo no início do ano, a variância da perda anual é $v^2$ q (1 - q)$(B - V)^2$ com v = 1/(1 + i). Com B = %s, V = %s, q = %s e i = %s, a variância é %s.", BS, VS, q, i, ansStr)
 		params := map[string]string{
 			"B": BS,
 			"V": VS,
@@ -2009,8 +2009,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := padF * ((1.0 - padF) + (1.0 - pdaF))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A two-state disability model for a life aged x = %s has one-year transition probability pad = %s from active to disabled and pda = %s from disabled to active. Compute the probability of moving from active to disabled over two years. Round to 5 decimal places.", xS, pad, pda)
-		explanation := fmt.Sprintf("A two-step path can stay active then become disabled, or become disabled then remain disabled, giving pad (1 - pad) + pad (1 - pda). With pad = %s and pda = %s, the probability is %s.", pad, pda, ansStr)
+		question := fmt.Sprintf("Um modelo de invalidez de dois estados para uma vida com idade x = %s tem probabilidade de transição em um ano pad = %s de ativo para inválido e pda = %s de inválido para ativo. Calcule a probabilidade de passar de ativo para inválido ao longo de dois anos. Arredonde para 5 casas decimais.", xS, pad, pda)
+		explanation := fmt.Sprintf("Um caminho de dois passos pode permanecer ativo e então tornar-se inválido, ou tornar-se inválido e então permanecer inválido, dando pad (1 - pad) + pad (1 - pda). Com pad = %s e pda = %s, a probabilidade é %s.", pad, pda, ansStr)
 		params := map[string]string{
 			"pad": pad,
 			"pda": pda,
@@ -2025,8 +2025,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := 1.0 / (1.0 - pddF)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A multi-state model for a life aged x = %s has one-year probability pdd = %s of remaining in the disabled state and otherwise leaves that state. Compute the expected number of years spent in the disabled state starting from entry. Round to 2 decimal places.", xS, pdd)
-		explanation := fmt.Sprintf("The number of years in the state is geometric with leave probability 1 - pdd, so its mean is 1/(1 - pdd). With pdd = %s, the expected duration is %s years.", pdd, ansStr)
+		question := fmt.Sprintf("Um modelo multiestado para uma vida com idade x = %s tem probabilidade em um ano pdd = %s de permanecer no estado inválido e caso contrário deixa esse estado. Calcule o número esperado de anos passados no estado inválido a partir da entrada. Arredonde para 2 casas decimais.", xS, pdd)
+		explanation := fmt.Sprintf("O número de anos no estado é geométrico com probabilidade de saída 1 - pdd, então sua média é 1/(1 - pdd). Com pdd = %s, a duração esperada é %s anos.", pdd, ansStr)
 		params := map[string]string{
 			"pdd": pdd,
 			"x":   xS,
@@ -2045,8 +2045,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := float64(B) * (1.0 / (1.0 + iF)) * padF
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("In a multi-state model for a life aged x = %s, a disability benefit B = %s is paid at the end of the year if the life moves from active to disabled during that year. The one-year transition probability is pad = %s and the annual effective interest rate is i = %s. Compute the present value of that one-year disability benefit. Round to 2 decimal places.", xS, BS, pad, i)
-		explanation := fmt.Sprintf("The expected discounted benefit for the year is B v pad with v = 1/(1 + i). With B = %s, pad = %s and i = %s, the present value is %s.", BS, pad, i, ansStr)
+		question := fmt.Sprintf("Em um modelo multiestado para uma vida com idade x = %s, um benefício por invalidez B = %s é pago no final do ano se a vida passa de ativo para inválido durante esse ano. A probabilidade de transição em um ano é pad = %s e a taxa de juros efetiva anual é i = %s. Calcule o valor presente desse benefício por invalidez de um ano. Arredonde para 2 casas decimais.", xS, BS, pad, i)
+		explanation := fmt.Sprintf("O benefício descontado esperado para o ano é B v pad com v = 1/(1 + i). Com B = %s, pad = %s e i = %s, o valor presente é %s.", BS, pad, i, ansStr)
 		params := map[string]string{
 			"B":   BS,
 			"pad": pad,
@@ -2075,8 +2075,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := (float64(V0)+float64(G)-float64(E))*(1.0+iF) - qF*float64(B) - (1.0-qF)*float64(V1)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("In a profit test for a policy on a life aged x = %s, the starting reserve is V0 = %s, gross premium is G = %s, expense is E = %s, interest rate is i = %s, one-year death probability is q = %s, death benefit is B = %s and ending reserve is V1 = %s. Compute the annual profit. Round to 2 decimal places.", xS, V0S, GS, ES, i, q, BS, V1S)
-		explanation := fmt.Sprintf("The annual profit is (V0 + G - E)(1 + i) minus q B minus (1 - q) V1. Substituting V0 = %s, G = %s, E = %s, i = %s, q = %s, B = %s and V1 = %s gives %s.", V0S, GS, ES, i, q, BS, V1S, ansStr)
+		question := fmt.Sprintf("Em um teste de lucro para uma apólice de uma vida com idade x = %s, a reserva inicial é V0 = %s, o prêmio bruto é G = %s, a despesa é E = %s, a taxa de juros é i = %s, a probabilidade de morte em um ano é q = %s, o capital por morte é B = %s e a reserva final é V1 = %s. Calcule o lucro anual. Arredonde para 2 casas decimais.", xS, V0S, GS, ES, i, q, BS, V1S)
+		explanation := fmt.Sprintf("O lucro anual é (V0 + G - E)(1 + i) menos q B menos (1 - q) V1. Substituindo V0 = %s, G = %s, E = %s, i = %s, q = %s, B = %s e V1 = %s obtém-se %s.", V0S, GS, ES, i, q, BS, V1S, ansStr)
 		params := map[string]string{
 			"V0": V0S,
 			"G":  GS,
@@ -2102,8 +2102,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := float64(pr1)/(1.0+iF) + float64(pr2)/math.Pow(1.0+iF, 2.0) + float64(pr3)/math.Pow(1.0+iF, 3.0)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A profit test for a policy on a life aged x = %s projects profits pr1 = %s at the end of year 1, pr2 = %s at the end of year 2 and pr3 = %s at the end of year 3. The risk discount rate is i = %s. Compute the present value of the profit signature. Round to 2 decimal places.", xS, pr1S, pr2S, pr3S, i)
-		explanation := fmt.Sprintf("Discounting each profit by $v^t$ with v = 1/(1 + i) gives pr1 v + pr2 $v^2$ + pr3 $v^3$. With profits %s, %s and %s and i = %s, the present value is %s.", pr1S, pr2S, pr3S, i, ansStr)
+		question := fmt.Sprintf("Um teste de lucro para uma apólice de uma vida com idade x = %s projeta lucros pr1 = %s no final do ano 1, pr2 = %s no final do ano 2 e pr3 = %s no final do ano 3. A taxa de desconto de risco é i = %s. Calcule o valor presente da assinatura de lucro. Arredonde para 2 casas decimais.", xS, pr1S, pr2S, pr3S, i)
+		explanation := fmt.Sprintf("Descontando cada lucro por $v^t$ com v = 1/(1 + i) obtém-se pr1 v + pr2 $v^2$ + pr3 $v^3$. Com os lucros %s, %s e %s e i = %s, o valor presente é %s.", pr1S, pr2S, pr3S, i, ansStr)
 		params := map[string]string{
 			"pr1": pr1S,
 			"pr2": pr2S,
@@ -2131,8 +2131,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		xS := strconv.Itoa(x)
 		ansVal := ((float64(AS0)+float64(G)-float64(E))*(1.0+iF) - qF*float64(B)) / (1.0 - qF)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("At the start of a policy year for a life aged x = %s, the asset share is AS0 = %s, premium is G = %s and expense is E = %s. Interest rate is i = %s, one-year death probability is q = %s and death benefit is B = %s. Compute the end-of-year asset share per surviving policy. Round to 2 decimal places.", xS, AS0S, GS, ES, i, q, BS)
-		explanation := fmt.Sprintf("Rolling forward the asset share gives (AS0 + G - E)(1 + i) minus q B, all divided by survival probability 1 - q. With the given values the asset share is %s.", ansStr)
+		question := fmt.Sprintf("No início de um ano de apólice para uma vida com idade x = %s, a participação nos ativos é AS0 = %s, o prêmio é G = %s e a despesa é E = %s. A taxa de juros é i = %s, a probabilidade de morte em um ano é q = %s e o capital por morte é B = %s. Calcule a participação nos ativos no final do ano por apólice sobrevivente. Arredonde para 2 casas decimais.", xS, AS0S, GS, ES, i, q, BS)
+		explanation := fmt.Sprintf("Rolando a participação nos ativos para frente obtém-se (AS0 + G - E)(1 + i) menos q B, tudo dividido pela probabilidade de sobrevivência 1 - q. Com os valores dados a participação nos ativos é %s.", ansStr)
 		params := map[string]string{
 			"AS0": AS0S,
 			"G":   GS,
@@ -2153,8 +2153,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		thetaS := strconv.Itoa(theta)
 		ansVal := float64(n) * lamF * float64(theta)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A portfolio contains n = %s independent policies. Each policy has Poisson claim count with mean lambda = %s and exponential claim severity with mean theta = %s. Compute the expected aggregate claim amount for the portfolio. Round to 2 decimal places.", nS, lam, thetaS)
-		explanation := fmt.Sprintf("For each policy the expected aggregate claim is lambda times theta, and independence sums expectations across the n policies. With n = %s, lambda = %s and theta = %s, the expected aggregate loss is %s.", nS, lam, thetaS, ansStr)
+		question := fmt.Sprintf("Uma carteira contém n = %s apólices independentes. Cada apólice tem número de sinistros de Poisson com média lambda = %s e severidade de sinistro exponencial com média theta = %s. Calcule o valor esperado do montante agregado de sinistros da carteira. Arredonde para 2 casas decimais.", nS, lam, thetaS)
+		explanation := fmt.Sprintf("Para cada apólice o sinistro agregado esperado é lambda vezes theta, e a independência soma as esperanças ao longo das n apólices. Com n = %s, lambda = %s e theta = %s, a perda agregada esperada é %s.", nS, lam, thetaS, ansStr)
 		params := map[string]string{
 			"n":     nS,
 			"lam":   lam,
@@ -2171,8 +2171,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		thetaS := strconv.Itoa(theta)
 		ansVal := float64(n) * 2.0 * lamF * float64(theta) * float64(theta)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A portfolio contains n = %s independent policies. Each policy has Poisson claim count with mean lambda = %s and exponential claim severity with mean theta = %s. Compute the variance of the portfolio aggregate claim amount. Round to 2 decimal places.", nS, lam, thetaS)
-		explanation := fmt.Sprintf("For one policy the variance is lambda times the severity second moment, and an exponential severity with mean theta has second moment 2 $theta^2$. Multiplying by n = %s with lambda = %s and theta = %s gives variance %s.", nS, lam, thetaS, ansStr)
+		question := fmt.Sprintf("Uma carteira contém n = %s apólices independentes. Cada apólice tem número de sinistros de Poisson com média lambda = %s e severidade de sinistro exponencial com média theta = %s. Calcule a variância do montante agregado de sinistros da carteira. Arredonde para 2 casas decimais.", nS, lam, thetaS)
+		explanation := fmt.Sprintf("Para uma apólice a variância é lambda vezes o segundo momento da severidade, e uma severidade exponencial com média theta tem segundo momento 2 $theta^2$. Multiplicando por n = %s com lambda = %s e theta = %s obtém-se a variância %s.", nS, lam, thetaS, ansStr)
 		params := map[string]string{
 			"n":     nS,
 			"lam":   lam,
@@ -2191,8 +2191,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		dS := strconv.Itoa(d)
 		ansVal := float64(n) * lamF * float64(theta) * math.Exp(-float64(d)/float64(theta))
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A portfolio has n = %s independent policies, each with Poisson claim count mean lambda = %s and exponential claim severity mean theta = %s. Every claim is subject to an ordinary deductible d = %s. Compute the expected aggregate amount paid by the insurer after the deductible. Round to 2 decimal places.", nS, lam, thetaS, dS)
-		explanation := fmt.Sprintf("For an exponential severity the expected payment above deductible d is theta exp(-d/theta), so the portfolio expectation is n lambda theta exp(-d/theta). With n = %s, lambda = %s, theta = %s and d = %s, the expected payment is %s.", nS, lam, thetaS, dS, ansStr)
+		question := fmt.Sprintf("Uma carteira tem n = %s apólices independentes, cada uma com número de sinistros de Poisson de média lambda = %s e severidade de sinistro exponencial de média theta = %s. Todo sinistro está sujeito a uma franquia ordinária d = %s. Calcule o valor esperado do montante agregado pago pela seguradora após a franquia. Arredonde para 2 casas decimais.", nS, lam, thetaS, dS)
+		explanation := fmt.Sprintf("Para uma severidade exponencial o pagamento esperado acima da franquia d é theta exp(-d/theta), então a esperança da carteira é n lambda theta exp(-d/theta). Com n = %s, lambda = %s, theta = %s e d = %s, o pagamento esperado é %s.", nS, lam, thetaS, dS, ansStr)
 		params := map[string]string{
 			"n":     nS,
 			"lam":   lam,
@@ -2210,8 +2210,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		cS := strconv.Itoa(c)
 		ansVal := float64(n) * qF * float64(c)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A portfolio has n = %s independent homogeneous policies. Each policy generates a claim with probability q = %s and the claim amount is fixed at c = %s when it occurs. Compute the expected aggregate loss. Round to 2 decimal places.", nS, q, cS)
-		explanation := fmt.Sprintf("Each policy has expected loss q c and independence sums expectations, so the portfolio mean is n q c. With n = %s, q = %s and c = %s, the expected aggregate loss is %s.", nS, q, cS, ansStr)
+		question := fmt.Sprintf("Uma carteira tem n = %s apólices independentes e homogêneas. Cada apólice gera um sinistro com probabilidade q = %s e o valor do sinistro é fixo em c = %s quando ocorre. Calcule a perda agregada esperada. Arredonde para 2 casas decimais.", nS, q, cS)
+		explanation := fmt.Sprintf("Cada apólice tem perda esperada q c e a independência soma as esperanças, então a média da carteira é n q c. Com n = %s, q = %s e c = %s, a perda agregada esperada é %s.", nS, q, cS, ansStr)
 		params := map[string]string{
 			"n": nS,
 			"q": q,
@@ -2228,8 +2228,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		cS := strconv.Itoa(c)
 		ansVal := float64(n) * qF * (1.0 - qF) * float64(c) * float64(c)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A portfolio has n = %s independent homogeneous policies. Each policy generates a fixed claim amount c = %s with probability q = %s and zero otherwise. Compute the variance of aggregate loss. Round to 2 decimal places.", nS, cS, q)
-		explanation := fmt.Sprintf("Each policy has variance q (1 - q) $c^2$ and independence sums variances, so the portfolio variance is n q (1 - q) $c^2$. With n = %s, q = %s and c = %s, the variance is %s.", nS, q, cS, ansStr)
+		question := fmt.Sprintf("Uma carteira tem n = %s apólices independentes e homogêneas. Cada apólice gera um valor de sinistro fixo c = %s com probabilidade q = %s e zero caso contrário. Calcule a variância da perda agregada. Arredonde para 2 casas decimais.", nS, cS, q)
+		explanation := fmt.Sprintf("Cada apólice tem variância q (1 - q) $c^2$ e a independência soma as variâncias, então a variância da carteira é n q (1 - q) $c^2$. Com n = %s, q = %s e c = %s, a variância é %s.", nS, q, cS, ansStr)
 		params := map[string]string{
 			"n": nS,
 			"q": q,
@@ -2253,8 +2253,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		c2S := strconv.Itoa(c2)
 		ansVal := float64(n1)*q1F*float64(c1) + float64(n2)*q2F*float64(c2)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("An individual risk portfolio has two independent classes. Class 1 has n1 = %s policies with claim probability q1 = %s and fixed claim c1 = %s. Class 2 has n2 = %s policies with claim probability q2 = %s and fixed claim c2 = %s. Compute the expected aggregate loss. Round to 2 decimal places.", n1S, q1, c1S, n2S, q2, c2S)
-		explanation := fmt.Sprintf("Expected aggregate loss adds the class means n1 q1 c1 and n2 q2 c2. With the given class sizes, probabilities and claim amounts, the total expected loss is %s.", ansStr)
+		question := fmt.Sprintf("Uma carteira de riscos individuais tem duas classes independentes. A classe 1 tem n1 = %s apólices com probabilidade de sinistro q1 = %s e sinistro fixo c1 = %s. A classe 2 tem n2 = %s apólices com probabilidade de sinistro q2 = %s e sinistro fixo c2 = %s. Calcule a perda agregada esperada. Arredonde para 2 casas decimais.", n1S, q1, c1S, n2S, q2, c2S)
+		explanation := fmt.Sprintf("A perda agregada esperada soma as médias das classes n1 q1 c1 e n2 q2 c2. Com os tamanhos de classe, probabilidades e valores de sinistro dados, a perda esperada total é %s.", ansStr)
 		params := map[string]string{
 			"n1": n1S,
 			"q1": q1,
@@ -2277,8 +2277,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		vXS := strconv.Itoa(vX)
 		ansVal := mNF*float64(vX) + vNF*float64(mX)*float64(mX)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("In a collective risk model the claim count has mean mN = %s and variance vN = %s. Independent claim severity has mean mX = %s and variance vX = %s. Compute the variance of aggregate claims. Round to 2 decimal places.", mN, vN, mXS, vXS)
-		explanation := fmt.Sprintf("The law of total variance gives $Var(S) = E[N] Var(X) + Var(N) E[X]^2$. Substituting mN = %s, vN = %s, mX = %s and vX = %s yields %s.", mN, vN, mXS, vXS, ansStr)
+		question := fmt.Sprintf("Em um modelo de risco coletivo, o número de sinistros tem média mN = %s e variância vN = %s. A severidade dos sinistros, independente, tem média mX = %s e variância vX = %s. Calcule a variância dos sinistros agregados. Arredonde para 2 casas decimais.", mN, vN, mXS, vXS)
+		explanation := fmt.Sprintf("A lei da variância total dá $Var(S) = E[N] Var(X) + Var(N) E[X]^2$. Substituindo mN = %s, vN = %s, mX = %s e vX = %s obtém-se %s.", mN, vN, mXS, vXS, ansStr)
 		params := map[string]string{
 			"mN": mN,
 			"vN": vN,
@@ -2296,8 +2296,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		thetaS := strconv.Itoa(theta)
 		ansVal := lamF * float64(alpha) * float64(alpha+1) * float64(theta) * float64(theta)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("Aggregate claims form a compound Poisson model with Poisson frequency mean lambda = %s and gamma severity with shape alpha = %s and scale theta = %s. Compute the variance of aggregate claims. Round to 2 decimal places.", lam, alphaS, thetaS)
-		explanation := fmt.Sprintf("A gamma severity with shape alpha and scale theta has mean alpha theta and variance alpha $theta^2$, so its second moment is alpha (alpha + 1) $theta^2$. Compound Poisson variance equals lambda times the severity second moment, giving %s for lambda = %s, alpha = %s and theta = %s.", ansStr, lam, alphaS, thetaS)
+		question := fmt.Sprintf("Os sinistros agregados formam um modelo de Poisson composto com frequência de Poisson de média lambda = %s e severidade gama com forma alpha = %s e escala theta = %s. Calcule a variância dos sinistros agregados. Arredonde para 2 casas decimais.", lam, alphaS, thetaS)
+		explanation := fmt.Sprintf("Uma severidade gama com forma alpha e escala theta tem média alpha theta e variância alpha $theta^2$, então seu segundo momento é alpha (alpha + 1) $theta^2$. A variância de Poisson composto é igual a lambda vezes o segundo momento da severidade, resultando em %s para lambda = %s, alpha = %s e theta = %s.", ansStr, lam, alphaS, thetaS)
 		params := map[string]string{
 			"lam":   lam,
 			"alpha": alphaS,
@@ -2312,8 +2312,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		lam := fmt.Sprintf("%.4f", lamF)
 		ansVal := math.Exp(-float64(n) * lamF)
 		ansStr := roundFixed(ansVal, 4)
-		question := fmt.Sprintf("A portfolio has n = %s independent policies, each with Poisson claim count mean lambda = %s per policy per year. Compute the probability that the portfolio has zero claims in a year. Round to 4 decimal places.", nS, lam)
-		explanation := fmt.Sprintf("The sum of independent Poisson counts has mean n lambda, so the probability of zero claims is exp(-n lambda). With n = %s and lambda = %s, the probability is %s.", nS, lam, ansStr)
+		question := fmt.Sprintf("Uma carteira tem n = %s apólices independentes, cada uma com número de sinistros de Poisson de média lambda = %s por apólice por ano. Calcule a probabilidade de a carteira ter zero sinistros em um ano. Arredonde para 4 casas decimais.", nS, lam)
+		explanation := fmt.Sprintf("A soma de contagens de Poisson independentes tem média n lambda, então a probabilidade de zero sinistros é exp(-n lambda). Com n = %s e lambda = %s, a probabilidade é %s.", nS, lam, ansStr)
 		params := map[string]string{
 			"n":   nS,
 			"lam": lam,
@@ -2332,8 +2332,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		mu2S := strconv.Itoa(mu2)
 		ansVal := lam1F*float64(mu1) + lam2F*float64(mu2)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("Two independent compound Poisson portfolios are combined. Portfolio 1 has rate lambda1 = %s and exponential severity mean mu1 = %s. Portfolio 2 has rate lambda2 = %s and exponential severity mean mu2 = %s. Compute the expected aggregate loss of the combined portfolio. Round to 2 decimal places.", lam1, mu1S, lam2, mu2S)
-		explanation := fmt.Sprintf("The combined model is compound Poisson with rate lambda1 + lambda2 and a severity mixture, so its mean is lambda1 mu1 + lambda2 mu2. With the given rates and means the expected combined loss is %s.", ansStr)
+		question := fmt.Sprintf("Duas carteiras independentes de Poisson composto são combinadas. A carteira 1 tem taxa lambda1 = %s e severidade exponencial de média mu1 = %s. A carteira 2 tem taxa lambda2 = %s e severidade exponencial de média mu2 = %s. Calcule a perda agregada esperada da carteira combinada. Arredonde para 2 casas decimais.", lam1, mu1S, lam2, mu2S)
+		explanation := fmt.Sprintf("O modelo combinado é Poisson composto com taxa lambda1 + lambda2 e uma mistura de severidades, então sua média é lambda1 mu1 + lambda2 mu2. Com as taxas e médias dadas, a perda combinada esperada é %s.", ansStr)
 		params := map[string]string{
 			"lam1": lam1,
 			"mu1":  mu1S,
@@ -2354,8 +2354,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		theta2S := strconv.Itoa(theta2)
 		ansVal := lam1F*2.0*float64(theta1)*float64(theta1) + lam2F*2.0*float64(theta2)*float64(theta2)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("Two independent compound Poisson portfolios are combined. Portfolio 1 has rate lambda1 = %s and exponential severity mean theta1 = %s. Portfolio 2 has rate lambda2 = %s and exponential severity mean theta2 = %s. Compute the variance of the combined aggregate loss. Round to 2 decimal places.", lam1, theta1S, lam2, theta2S)
-		explanation := fmt.Sprintf("Independent variances add, and for exponential severity the second moment is 2 $theta^2$, so each compound Poisson variance is lambda times 2 $theta^2$. Summing with lambda1 = %s, theta1 = %s, lambda2 = %s and theta2 = %s gives %s.", lam1, theta1S, lam2, theta2S, ansStr)
+		question := fmt.Sprintf("Duas carteiras independentes de Poisson composto são combinadas. A carteira 1 tem taxa lambda1 = %s e severidade exponencial de média theta1 = %s. A carteira 2 tem taxa lambda2 = %s e severidade exponencial de média theta2 = %s. Calcule a variância da perda agregada combinada. Arredonde para 2 casas decimais.", lam1, theta1S, lam2, theta2S)
+		explanation := fmt.Sprintf("Variâncias independentes se somam, e para severidade exponencial o segundo momento é 2 $theta^2$, então cada variância de Poisson composto é lambda vezes 2 $theta^2$. Somando com lambda1 = %s, theta1 = %s, lambda2 = %s e theta2 = %s obtém-se %s.", lam1, theta1S, lam2, theta2S, ansStr)
 		params := map[string]string{
 			"lam1":   lam1,
 			"theta1": theta1S,
@@ -2374,8 +2374,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		muS := strconv.Itoa(mu)
 		ansVal := lamF * pF * float64(mu)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A compound Poisson loss process has rate lambda = %s and claim amounts with mean mu = %s. Each claim is independently classified as type A with probability p = %s, which thins the process. Compute the expected aggregate loss of type A claims only. Round to 2 decimal places.", lam, muS, p)
-		explanation := fmt.Sprintf("Thinning makes type A claims compound Poisson with rate lambda p, so their expected aggregate loss is lambda p mu. With lambda = %s, p = %s and mu = %s, the expected loss is %s.", lam, p, muS, ansStr)
+		question := fmt.Sprintf("Um processo de perda de Poisson composto tem taxa lambda = %s e valores de sinistro com média mu = %s. Cada sinistro é classificado independentemente como tipo A com probabilidade p = %s, o que afina o processo. Calcule a perda agregada esperada apenas dos sinistros do tipo A. Arredonde para 2 casas decimais.", lam, muS, p)
+		explanation := fmt.Sprintf("O afinamento faz os sinistros do tipo A serem Poisson composto com taxa lambda p, então sua perda agregada esperada é lambda p mu. Com lambda = %s, p = %s e mu = %s, a perda esperada é %s.", lam, p, muS, ansStr)
 		params := map[string]string{
 			"lam": lam,
 			"p":   p,
@@ -2390,8 +2390,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		theta := fmt.Sprintf("%.2f", thetaF)
 		ansVal := float64(alpha) * thetaF * (1.0 + thetaF)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("Claim frequency N is a Poisson-gamma mixture: conditional on lambda, N is Poisson with mean lambda; lambda follows a gamma distribution with shape alpha = %s and scale theta = %s. Compute the variance of N. Round to 2 decimal places.", alphaS, theta)
-		explanation := fmt.Sprintf("Poisson-gamma mixing gives a negative binomial frequency with mean alpha theta and variance alpha theta (1 + theta). With alpha = %s and theta = %s, the variance is %s.", alphaS, theta, ansStr)
+		question := fmt.Sprintf("A frequência de sinistros N é uma mistura Poisson-gama: condicional a lambda, N é Poisson com média lambda; lambda segue uma distribuição gama com forma alpha = %s e escala theta = %s. Calcule a variância de N. Arredonde para 2 casas decimais.", alphaS, theta)
+		explanation := fmt.Sprintf("A mistura Poisson-gama dá uma frequência binomial negativa com média alpha theta e variância alpha theta (1 + theta). Com alpha = %s e theta = %s, a variância é %s.", alphaS, theta, ansStr)
 		params := map[string]string{
 			"alpha": alphaS,
 			"theta": theta,
@@ -2409,8 +2409,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		sigmaS := strconv.Itoa(sigma)
 		ansVal := float64(alpha)*thetaF*float64(sigma)*float64(sigma) + float64(alpha)*thetaF*(1.0+thetaF)*float64(mu)*float64(mu)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("Aggregate claims have frequency N from a Poisson-gamma mixture with shape alpha = %s and scale theta = %s. Independent severity has mean mu = %s and standard deviation sigma = %s. Compute the variance of aggregate claims. Round to 2 decimal places.", alphaS, theta, muS, sigmaS)
-		explanation := fmt.Sprintf("The frequency has mean alpha theta and variance alpha theta (1 + theta), so the compound variance is mean times severity variance plus frequency variance times mean severity squared. With alpha = %s, theta = %s, mu = %s and sigma = %s, the variance is %s.", alphaS, theta, muS, sigmaS, ansStr)
+		question := fmt.Sprintf("Os sinistros agregados têm frequência N de uma mistura Poisson-gama com forma alpha = %s e escala theta = %s. A severidade independente tem média mu = %s e desvio padrão sigma = %s. Calcule a variância dos sinistros agregados. Arredonde para 2 casas decimais.", alphaS, theta, muS, sigmaS)
+		explanation := fmt.Sprintf("A frequência tem média alpha theta e variância alpha theta (1 + theta), então a variância composta é a média vezes a variância da severidade mais a variância da frequência vezes a média da severidade ao quadrado. Com alpha = %s, theta = %s, mu = %s e sigma = %s, a variância é %s.", alphaS, theta, muS, sigmaS, ansStr)
 		params := map[string]string{
 			"alpha": alphaS,
 			"theta": theta,
@@ -2426,8 +2426,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		theta := fmt.Sprintf("%.3f", thetaF)
 		ansVal := math.Pow(1.0+thetaF, -float64(alpha))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("Claim frequency N follows a Poisson-gamma mixture with gamma shape alpha = %s and scale theta = %s, so N has a negative binomial distribution. Compute the probability that N equals zero. Round to 5 decimal places.", alphaS, theta)
-		explanation := fmt.Sprintf("Averaging the Poisson zero probability exp(-lambda) over a gamma mixing distribution gives $(1 + theta)^(-alpha)$. With alpha = %s and theta = %s, the zero-claim probability is %s.", alphaS, theta, ansStr)
+		question := fmt.Sprintf("A frequência de sinistros N segue uma mistura Poisson-gama com forma gama alpha = %s e escala theta = %s, então N tem distribuição binomial negativa. Calcule a probabilidade de N ser igual a zero. Arredonde para 5 casas decimais.", alphaS, theta)
+		explanation := fmt.Sprintf("Fazendo a média da probabilidade de zero de Poisson exp(-lambda) sobre uma distribuição de mistura gama obtém-se $(1 + theta)^(-alpha)$. Com alpha = %s e theta = %s, a probabilidade de zero sinistros é %s.", alphaS, theta, ansStr)
 		params := map[string]string{
 			"alpha": alphaS,
 			"theta": theta,
@@ -2444,8 +2444,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		P1 := lamF * f1F * P0
 		ansVal := 0.5*lamF*f1F*P1 + lamF*(1.0-f1F)*P0
 		ansStr := roundFixed(ansVal, 6)
-		question := fmt.Sprintf("Aggregate claims S follow a compound Poisson model with rate lambda = %s. Each claim severity is 1 with probability f1 = %s and 2 with probability 1 - f1. Apply the Panjer recursion to compute P(S = 2). Round to 6 decimal places.", lam, f1)
-		explanation := fmt.Sprintf("For Poisson frequency the Panjer parameters are a = 0 and b = lambda. Recursion gives P(S = 0) = exp(-lambda), P(S = 1) = lambda f1 P(S = 0) and P(S = 2) = (lambda/2) f1 P(S = 1) + lambda (1 - f1) P(S = 0). With lambda = %s and f1 = %s, P(S = 2) is %s.", lam, f1, ansStr)
+		question := fmt.Sprintf("Os sinistros agregados S seguem um modelo de Poisson composto com taxa lambda = %s. Cada severidade de sinistro é 1 com probabilidade f1 = %s e 2 com probabilidade 1 - f1. Aplique a recursão de Panjer para calcular P(S = 2). Arredonde para 6 casas decimais.", lam, f1)
+		explanation := fmt.Sprintf("Para frequência de Poisson, os parâmetros de Panjer são a = 0 e b = lambda. A recursão dá P(S = 0) = exp(-lambda), P(S = 1) = lambda f1 P(S = 0) e P(S = 2) = (lambda/2) f1 P(S = 1) + lambda (1 - f1) P(S = 0). Com lambda = %s e f1 = %s, P(S = 2) é %s.", lam, f1, ansStr)
 		params := map[string]string{
 			"lam": lam,
 			"f1":  f1,
@@ -2466,8 +2466,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		P1 := (a + b) * f1F * P0
 		ansVal := (a+b/2.0)*f1F*P1 + (a+b)*(1.0-f1F)*P0
 		ansStr := roundFixed(ansVal, 6)
-		question := fmt.Sprintf("Aggregate claims S follow a compound negative binomial model with shape r = %s and scale parameter yielding success probability p = %s. Each claim severity is 1 with probability f1 = %s and 2 with probability 1 - f1. Apply the Panjer recursion to compute P(S = 2). Round to 6 decimal places.", rS, p, f1)
-		explanation := fmt.Sprintf("For negative binomial frequency the Panjer parameters are a = 1 - p and b = (r - 1)(1 - p). Starting from P(S = 0) = $p^r$, the recursion gives P(S = 1) = (a + b) f1 P(S = 0) and P(S = 2) = (a + b/2) f1 P(S = 1) + (a + b)(1 - f1) P(S = 0). With r = %s, p = %s and f1 = %s, the result is %s.", rS, p, f1, ansStr)
+		question := fmt.Sprintf("Os sinistros agregados S seguem um modelo binomial negativo composto com forma r = %s e parâmetro de escala que resulta em probabilidade de sucesso p = %s. Cada severidade de sinistro é 1 com probabilidade f1 = %s e 2 com probabilidade 1 - f1. Aplique a recursão de Panjer para calcular P(S = 2). Arredonde para 6 casas decimais.", rS, p, f1)
+		explanation := fmt.Sprintf("Para frequência binomial negativa, os parâmetros de Panjer são a = 1 - p e b = (r - 1)(1 - p). Partindo de P(S = 0) = $p^r$, a recursão dá P(S = 1) = (a + b) f1 P(S = 0) e P(S = 2) = (a + b/2) f1 P(S = 1) + (a + b)(1 - f1) P(S = 0). Com r = %s, p = %s e f1 = %s, o resultado é %s.", rS, p, f1, ansStr)
 		params := map[string]string{
 			"r":  rS,
 			"p":  p,
@@ -2489,8 +2489,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		P1 := (a + b) * f1F * P0
 		ansVal := (a+b/2.0)*f1F*P1 + (a+b)*(1.0-f1F)*P0
 		ansStr := roundFixed(ansVal, 6)
-		question := fmt.Sprintf("Aggregate claims S follow a compound binomial model with claim count Binomial(n, p) where n = %s and p = %s. Each claim severity is 1 with probability f1 = %s and 2 with probability 1 - f1. Apply the Panjer recursion to compute P(S = 2). Round to 6 decimal places.", nS, p, f1)
-		explanation := fmt.Sprintf("For binomial frequency the Panjer parameters are a = -p/(1 - p) and b = (n + 1)p/(1 - p). With P(S = 0) = $(1 - p)^n$, the recursion gives P(S = 1) = (a + b) f1 P(S = 0) and P(S = 2) = (a + b/2) f1 P(S = 1) + (a + b)(1 - f1) P(S = 0). With n = %s, p = %s and f1 = %s, the result is %s.", nS, p, f1, ansStr)
+		question := fmt.Sprintf("Os sinistros agregados S seguem um modelo binomial composto com número de sinistros Binomial(n, p) onde n = %s e p = %s. Cada severidade de sinistro é 1 com probabilidade f1 = %s e 2 com probabilidade 1 - f1. Aplique a recursão de Panjer para calcular P(S = 2). Arredonde para 6 casas decimais.", nS, p, f1)
+		explanation := fmt.Sprintf("Para frequência binomial, os parâmetros de Panjer são a = -p/(1 - p) e b = (n + 1)p/(1 - p). Com P(S = 0) = $(1 - p)^n$, a recursão dá P(S = 1) = (a + b) f1 P(S = 0) e P(S = 2) = (a + b/2) f1 P(S = 1) + (a + b)(1 - f1) P(S = 0). Com n = %s, p = %s e f1 = %s, o resultado é %s.", nS, p, f1, ansStr)
 		params := map[string]string{
 			"n":  nS,
 			"p":  p,
@@ -2506,8 +2506,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		dS := strconv.Itoa(d)
 		ansVal := float64(n) * float64(theta) * math.Exp(-float64(d)/float64(theta))
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A risk has expected claim count n = %s per year and exponential claim severity with mean theta = %s. Each claim carries an ordinary deductible d = %s, so the insurer pays the excess above d. Compute the expected annual insurer payment. Round to 2 decimal places.", nS, thetaS, dS)
-		explanation := fmt.Sprintf("For exponential severity the expected payment per claim above an ordinary deductible is theta exp(-d/theta), so the annual expected payment is n theta exp(-d/theta). With n = %s, theta = %s and d = %s, this is %s.", nS, thetaS, dS, ansStr)
+		question := fmt.Sprintf("Um risco tem número esperado de sinistros n = %s por ano e severidade exponencial de média theta = %s. Cada sinistro tem uma franquia ordinária d = %s, então a seguradora paga o excesso acima de d. Calcule o pagamento anual esperado da seguradora. Arredonde para 2 casas decimais.", nS, thetaS, dS)
+		explanation := fmt.Sprintf("Para severidade exponencial, o pagamento esperado por sinistro acima de uma franquia ordinária é theta exp(-d/theta), então o pagamento anual esperado é n theta exp(-d/theta). Com n = %s, theta = %s e d = %s, isso é %s.", nS, thetaS, dS, ansStr)
 		params := map[string]string{
 			"n":     nS,
 			"theta": thetaS,
@@ -2523,8 +2523,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		dS := strconv.Itoa(d)
 		ansVal := float64(n) * (float64(d) + float64(theta)) * math.Exp(-float64(d)/float64(theta))
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A risk has expected claim count n = %s per year and exponential claim severity with mean theta = %s. Each claim carries a franchise deductible d = %s: a claim below d pays zero and a claim above d pays the full claim. Compute the expected annual insurer payment. Round to 2 decimal places.", nS, thetaS, dS)
-		explanation := fmt.Sprintf("For exponential severity the expected payment under a franchise deductible is E[X times indicator X > d] = (d + theta) exp(-d/theta). Multiplying by n = %s with theta = %s and d = %s gives %s.", nS, thetaS, dS, ansStr)
+		question := fmt.Sprintf("Um risco tem número esperado de sinistros n = %s por ano e severidade exponencial de média theta = %s. Cada sinistro tem uma franquia com participação d = %s: um sinistro abaixo de d paga zero e um sinistro acima de d paga o valor total do sinistro. Calcule o pagamento anual esperado da seguradora. Arredonde para 2 casas decimais.", nS, thetaS, dS)
+		explanation := fmt.Sprintf("Para severidade exponencial, o pagamento esperado sob uma franquia com participação é E[X vezes indicador X > d] = (d + theta) exp(-d/theta). Multiplicando por n = %s com theta = %s e d = %s obtém-se %s.", nS, thetaS, dS, ansStr)
 		params := map[string]string{
 			"n":     nS,
 			"theta": thetaS,
@@ -2538,8 +2538,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		dS := strconv.Itoa(d)
 		ansVal := 1.0 - math.Exp(-float64(d)/float64(theta))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A loss severity is exponential with mean theta = %s. An ordinary deductible d = %s is applied to each loss. Compute the loss elimination ratio, defined as expected eliminated loss divided by expected ground-up loss. Round to 5 decimal places.", thetaS, dS)
-		explanation := fmt.Sprintf("For exponential severity the expected eliminated loss is theta (1 - exp(-d/theta)) while expected ground-up loss is theta, so the loss elimination ratio is 1 - exp(-d/theta). With theta = %s and d = %s, the ratio is %s.", thetaS, dS, ansStr)
+		question := fmt.Sprintf("Uma severidade de perda é exponencial com média theta = %s. Uma franquia ordinária d = %s é aplicada a cada perda. Calcule a razão de eliminação de perda, definida como a perda eliminada esperada dividida pela perda bruta esperada. Arredonde para 5 casas decimais.", thetaS, dS)
+		explanation := fmt.Sprintf("Para severidade exponencial, a perda eliminada esperada é theta (1 - exp(-d/theta)), enquanto a perda bruta esperada é theta, então a razão de eliminação de perda é 1 - exp(-d/theta). Com theta = %s e d = %s, a razão é %s.", thetaS, dS, ansStr)
 		params := map[string]string{
 			"theta": thetaS,
 			"d":     dS,
@@ -2552,8 +2552,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		uS := strconv.Itoa(u)
 		ansVal := float64(theta) * (1.0 - math.Exp(-float64(u)/float64(theta)))
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A loss severity is exponential with mean theta = %s. A policy limit caps each loss at u = %s. Compute the limited expected value E[min(X, u)]. Round to 2 decimal places.", thetaS, uS)
-		explanation := fmt.Sprintf("For exponential severity the limited expected value at limit u is theta (1 - exp(-u/theta)). With theta = %s and u = %s, the limited expected value is %s.", thetaS, uS, ansStr)
+		question := fmt.Sprintf("Uma severidade de perda é exponencial com média theta = %s. Um limite de apólice limita cada perda em u = %s. Calcule o valor esperado limitado E[min(X, u)]. Arredonde para 2 casas decimais.", thetaS, uS)
+		explanation := fmt.Sprintf("Para severidade exponencial, o valor esperado limitado no limite u é theta (1 - exp(-u/theta)). Com theta = %s e u = %s, o valor esperado limitado é %s.", thetaS, uS, ansStr)
 		params := map[string]string{
 			"theta": thetaS,
 			"u":     uS,
@@ -2568,8 +2568,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		uS := strconv.Itoa(u)
 		ansVal := float64(theta) * (math.Exp(-float64(d)/float64(theta)) - math.Exp(-float64(u)/float64(theta)))
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A loss severity is exponential with mean theta = %s. A policy has an ordinary deductible d = %s and a maximum covered loss u = %s, so the insurer pays the excess of loss over d up to the point where loss reaches u. Compute the expected insurer payment per loss. Round to 2 decimal places.", thetaS, dS, uS)
-		explanation := fmt.Sprintf("The payment is the ordinary deductible layer expected payment minus the layer above u, which for exponential severity equals theta [exp(-d/theta) - exp(-u/theta)]. With theta = %s, d = %s and u = %s, the expected payment is %s.", thetaS, dS, uS, ansStr)
+		question := fmt.Sprintf("Uma severidade de perda é exponencial com média theta = %s. Uma apólice tem uma franquia ordinária d = %s e uma perda máxima coberta u = %s, então a seguradora paga o excesso de perda acima de d até o ponto em que a perda atinge u. Calcule o pagamento esperado da seguradora por perda. Arredonde para 2 casas decimais.", thetaS, dS, uS)
+		explanation := fmt.Sprintf("O pagamento é o pagamento esperado da camada de franquia ordinária menos a camada acima de u, que para severidade exponencial é igual a theta [exp(-d/theta) - exp(-u/theta)]. Com theta = %s, d = %s e u = %s, o pagamento esperado é %s.", thetaS, dS, uS, ansStr)
 		params := map[string]string{
 			"theta": thetaS,
 			"d":     dS,
@@ -2586,8 +2586,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		c := fmt.Sprintf("%.2f", cF)
 		ansVal := cF * float64(theta) * math.Exp(-float64(d)/float64(theta))
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A loss severity is exponential with mean theta = %s. The policy applies an ordinary deductible d = %s and a coinsurance share c = %s of the remaining loss. Compute the expected insurer payment per loss. Round to 2 decimal places.", thetaS, dS, c)
-		explanation := fmt.Sprintf("The insurer pays coinsurance share c of the excess above d, whose expectation for exponential severity is theta exp(-d/theta). With theta = %s, d = %s and c = %s, the expected payment is %s.", thetaS, dS, c, ansStr)
+		question := fmt.Sprintf("Uma severidade de perda é exponencial com média theta = %s. A apólice aplica uma franquia ordinária d = %s e uma cota de cosseguro c = %s da perda restante. Calcule o pagamento esperado da seguradora por perda. Arredonde para 2 casas decimais.", thetaS, dS, c)
+		explanation := fmt.Sprintf("A seguradora paga a cota de cosseguro c do excesso acima de d, cuja esperança para severidade exponencial é theta exp(-d/theta). Com theta = %s, d = %s e c = %s, o pagamento esperado é %s.", thetaS, dS, c, ansStr)
 		params := map[string]string{
 			"theta": thetaS,
 			"d":     dS,
@@ -2601,8 +2601,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		qS := strconv.Itoa(q)
 		ansVal := float64(E) * float64(q) / 100.0
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A primary portfolio has expected ground-up aggregate loss E = %s. A quota-share treaty cedes q = %s percent of every loss to a reinsurer. Compute the reinsurer expected loss. Round to 2 decimal places.", ES, qS)
-		explanation := fmt.Sprintf("The reinsurer receives share q/100 of every claim, so its expected loss is (q/100) times E. With E = %s and q = %s percent, the reinsurer expected loss is %s.", ES, qS, ansStr)
+		question := fmt.Sprintf("Uma carteira primária tem perda agregada bruta esperada E = %s. Um tratado de quota-parte cede q = %s por cento de cada perda a um ressegurador. Calcule a perda esperada do ressegurador. Arredonde para 2 casas decimais.", ES, qS)
+		explanation := fmt.Sprintf("O ressegurador recebe a parte q/100 de cada sinistro, então sua perda esperada é (q/100) vezes E. Com E = %s e q = %s por cento, a perda esperada do ressegurador é %s.", ES, qS, ansStr)
 		params := map[string]string{
 			"E": ES,
 			"q": qS,
@@ -2619,8 +2619,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		LS := strconv.Itoa(L)
 		ansVal := float64(n) * float64(theta) * (math.Exp(-float64(a)/float64(theta)) - math.Exp(-float64(a+L)/float64(theta)))
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A primary insurer expects n = %s claims with exponential severity mean theta = %s. A per-loss excess-of-loss treaty attaches at a = %s with cover limit L = %s. Compute the expected aggregate reinsurance recovery. Round to 2 decimal places.", nS, thetaS, aS, LS)
-		explanation := fmt.Sprintf("For one exponential loss the expected recovery on the layer from a to a + L is theta [exp(-a/theta) - exp(-(a + L)/theta)]. Multiplying by n = %s with theta = %s, a = %s and L = %s gives %s.", nS, thetaS, aS, LS, ansStr)
+		question := fmt.Sprintf("Uma seguradora primária espera n = %s sinistros com severidade exponencial média theta = %s. Um tratado de excesso de perda por perda fixa a retenção em a = %s com limite de cobertura L = %s. Calcule a recuperação agregada esperada de resseguro. Arredonde para 2 casas decimais.", nS, thetaS, aS, LS)
+		explanation := fmt.Sprintf("Para uma perda exponencial, a recuperação esperada na camada de a até a + L é theta [exp(-a/theta) - exp(-(a + L)/theta)]. Multiplicando por n = %s com theta = %s, a = %s e L = %s, obtém-se %s.", nS, thetaS, aS, LS, ansStr)
 		params := map[string]string{
 			"n":     nS,
 			"theta": thetaS,
@@ -2640,8 +2640,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		q := fmt.Sprintf("%.2f", qF)
 		ansVal := qF * float64(theta) * (math.Exp(-float64(a)/float64(theta)) - math.Exp(-float64(a+L)/float64(theta)))
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A single exponential claim has severity mean theta = %s. A treaty attaches an excess-of-loss layer at a = %s with cover limit L = %s, and the reinsurer also cedes a quota-share fraction q = %s of that layer payment. Compute the expected payment by the quota-share reinsurer per loss. Round to 2 decimal places.", thetaS, aS, LS, q)
-		explanation := fmt.Sprintf("The expected excess-of-loss recovery per loss is theta [exp(-a/theta) - exp(-(a + L)/theta)], and the quota share takes fraction q of it. With theta = %s, a = %s, L = %s and q = %s, the expected payment is %s.", thetaS, aS, LS, q, ansStr)
+		question := fmt.Sprintf("Um único sinistro exponencial tem severidade média theta = %s. Um tratado fixa uma camada de excesso de perda em a = %s com limite de cobertura L = %s, e o ressegurador também cede uma fração de quota-parte q = %s do pagamento dessa camada. Calcule o pagamento esperado pelo ressegurador de quota-parte por perda. Arredonde para 2 casas decimais.", thetaS, aS, LS, q)
+		explanation := fmt.Sprintf("A recuperação esperada de excesso de perda por perda é theta [exp(-a/theta) - exp(-(a + L)/theta)], e a quota-parte toma a fração q dela. Com theta = %s, a = %s, L = %s e q = %s, o pagamento esperado é %s.", thetaS, aS, LS, q, ansStr)
 		params := map[string]string{
 			"theta": thetaS,
 			"a":     aS,
@@ -2656,8 +2656,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		AS := strconv.Itoa(A)
 		ansVal := float64(mu) * math.Exp(-float64(A)/float64(mu))
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("Aggregate annual loss S is modeled as exponential with mean mu = %s. An aggregate stop-loss treaty attaches at A = %s and pays max(S - A, 0). Compute the expected reinsurance recovery. Round to 2 decimal places.", muS, AS)
-		explanation := fmt.Sprintf("For an exponential aggregate with mean mu the stop-loss transform is mu exp(-A/mu). With mu = %s and attachment A = %s, the expected recovery is %s.", muS, AS, ansStr)
+		question := fmt.Sprintf("A perda anual agregada S é modelada como exponencial com média mu = %s. Um tratado de stop-loss agregado fixa a retenção em A = %s e paga max(S - A, 0). Calcule a recuperação esperada de resseguro. Arredonde para 2 casas decimais.", muS, AS)
+		explanation := fmt.Sprintf("Para um agregado exponencial com média mu, a transformada de stop-loss é mu exp(-A/mu). Com mu = %s e retenção A = %s, a recuperação esperada é %s.", muS, AS, ansStr)
 		params := map[string]string{
 			"mu": muS,
 			"A":  AS,
@@ -2670,8 +2670,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		SLS := strconv.Itoa(SL)
 		ansVal := float64(E_total) - float64(SL)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("An aggregate loss variable has ground-up expected loss $E_total$ = %s. At a stop-loss attachment A, the stop-loss premium E[max(S - A, 0)] equals SL = %s. Use the stop-loss identity to compute the limited expected value E[min(S, A)]. Round to 2 decimal places.", E_totalS, SLS)
-		explanation := fmt.Sprintf("The stop-loss identity states E[(S - A)+] = E[S] - E[min(S, A)], so the limited expected value equals E[S] minus the stop-loss premium. Subtracting SL = %s from $E_total$ = %s gives %s.", SLS, E_totalS, ansStr)
+		question := fmt.Sprintf("Uma variável de perda agregada tem perda bruta esperada $E_total$ = %s. Em uma retenção de stop-loss A, o prêmio de stop-loss E[max(S - A, 0)] é igual a SL = %s. Use a identidade de stop-loss para calcular o valor esperado limitado E[min(S, A)]. Arredonde para 2 casas decimais.", E_totalS, SLS)
+		explanation := fmt.Sprintf("A identidade de stop-loss afirma que E[(S - A)+] = E[S] - E[min(S, A)], então o valor esperado limitado é igual a E[S] menos o prêmio de stop-loss. Subtraindo SL = %s de $E_total$ = %s, obtém-se %s.", SLS, E_totalS, ansStr)
 		params := map[string]string{
 			"E_total": E_totalS,
 			"SL":      SLS,
@@ -2687,8 +2687,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		AS := strconv.Itoa(A)
 		ansVal := (1.0 - p0F) * (float64(L) - float64(A))
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("Aggregate annual loss equals 0 with probability p0 = %s and equals L = %s with probability 1 - p0. An aggregate stop-loss treaty attaches at A = %s with A below L. Compute the expected stop-loss recovery max(S - A, 0). Round to 2 decimal places.", p0, LS, AS)
-		explanation := fmt.Sprintf("The recovery is zero when S = 0 and equals L - A when S = L, so its expectation is (1 - p0)(L - A). With p0 = %s, L = %s and A = %s, the expected recovery is %s.", p0, LS, AS, ansStr)
+		question := fmt.Sprintf("A perda anual agregada é igual a 0 com probabilidade p0 = %s e é igual a L = %s com probabilidade 1 - p0. Um tratado de stop-loss agregado fixa a retenção em A = %s com A abaixo de L. Calcule a recuperação esperada de stop-loss max(S - A, 0). Arredonde para 2 casas decimais.", p0, LS, AS)
+		explanation := fmt.Sprintf("A recuperação é zero quando S = 0 e é igual a L - A quando S = L, então sua esperança é (1 - p0)(L - A). Com p0 = %s, L = %s e A = %s, a recuperação esperada é %s.", p0, LS, AS, ansStr)
 		params := map[string]string{
 			"p0": p0,
 			"L":  LS,
@@ -2705,8 +2705,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		confS := strconv.Itoa(conf)
 		ansVal := math.Pow(lfNormalZ(conf)/(float64(k)/100.0), 2.0) * cvF * cvF
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A claim severity distribution has coefficient of variation cv = %s. Using limited fluctuation credibility at confidence level conf = %s percent and tolerance k = %s percent of the mean, compute the full credibility exposure standard $n_F$. Use z = 1.645 for 90 percent and z = 1.96 for 95 percent. Round to 2 decimal places.", cv, confS, kS)
-		explanation := fmt.Sprintf("The full credibility standard is $n_F = (z/k)^2$ times $cv^2$, where k is entered as a fraction. With cv = %s, k = %s percent and conf = %s percent, the required exposure is %s.", cv, kS, confS, ansStr)
+		question := fmt.Sprintf("Uma distribuição de severidade de sinistro tem coeficiente de variação cv = %s. Usando credibilidade de flutuação limitada com nível de confiança conf = %s por cento e tolerância k = %s por cento da média, calcule o padrão de exposição de credibilidade total $n_F$. Use z = 1.645 para 90 por cento e z = 1.96 para 95 por cento. Arredonde para 2 casas decimais.", cv, confS, kS)
+		explanation := fmt.Sprintf("O padrão de credibilidade total é $n_F = (z/k)^2$ vezes $cv^2$, onde k é inserido como fração. Com cv = %s, k = %s por cento e conf = %s por cento, a exposição necessária é %s.", cv, kS, confS, ansStr)
 		params := map[string]string{
 			"cv":   cv,
 			"k":    kS,
@@ -2727,8 +2727,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		nF := math.Pow(z/(float64(k)/100.0), 2.0) * cvF * cvF
 		ansVal := math.Sqrt(float64(n) / nF)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A risk has n = %s exposure units and coefficient of variation cv = %s. Full credibility is defined at confidence level conf = %s percent with tolerance k = %s percent. Using z = 1.645 for 90 percent and z = 1.96 for 95 percent, compute the partial credibility factor Z = sqrt(n/$n_F$). Round to 5 decimal places.", nS, cv, confS, kS)
-		explanation := fmt.Sprintf("First compute $n_F$ = $(z/k)^2$ $cv^2$, then take Z = sqrt(n/$n_F$). With n = %s, cv = %s, tolerance k = %s percent and conf = %s percent, the partial credibility factor is %s.", nS, cv, kS, confS, ansStr)
+		question := fmt.Sprintf("Um risco tem n = %s unidades de exposição e coeficiente de variação cv = %s. A credibilidade total é definida no nível de confiança conf = %s por cento com tolerância k = %s por cento. Usando z = 1.645 para 90 por cento e z = 1.96 para 95 por cento, calcule o fator de credibilidade parcial Z = sqrt(n/$n_F$). Arredonde para 5 casas decimais.", nS, cv, confS, kS)
+		explanation := fmt.Sprintf("Primeiro calcule $n_F$ = $(z/k)^2$ $cv^2$, depois tome Z = sqrt(n/$n_F$). Com n = %s, cv = %s, tolerância k = %s por cento e conf = %s por cento, o fator de credibilidade parcial é %s.", nS, cv, kS, confS, ansStr)
 		params := map[string]string{
 			"n":    nS,
 			"cv":   cv,
@@ -2746,8 +2746,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		priorS := strconv.Itoa(prior)
 		ansVal := ZF*float64(obs) + (1.0-ZF)*float64(prior)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A credibility procedure gives weight Z = %s to a risk's observed mean claim cost obs = %s. The collective prior mean is prior = %s. Compute the credibility-weighted estimate. Round to 2 decimal places.", Z, obsS, priorS)
-		explanation := fmt.Sprintf("The credibility estimate weights the observed mean by Z and the prior mean by 1 - Z, giving Z obs + (1 - Z) prior. With Z = %s, obs = %s and prior = %s, the estimate is %s.", Z, obsS, priorS, ansStr)
+		question := fmt.Sprintf("Um procedimento de credibilidade atribui peso Z = %s ao custo médio de sinistro observado do risco obs = %s. A média prévia coletiva é prior = %s. Calcule a estimativa ponderada por credibilidade. Arredonde para 2 casas decimais.", Z, obsS, priorS)
+		explanation := fmt.Sprintf("A estimativa de credibilidade pondera a média observada por Z e a média prévia por 1 - Z, resultando em Z obs + (1 - Z) prior. Com Z = %s, obs = %s e prior = %s, a estimativa é %s.", Z, obsS, priorS, ansStr)
 		params := map[string]string{
 			"Z":     Z,
 			"obs":   obsS,
@@ -2765,8 +2765,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		ES := strconv.Itoa(E)
 		ansVal := float64(alpha+X) / float64(beta+E)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A claim frequency prior is Gamma(alpha, beta) with shape alpha = %s and rate beta = %s. Over exposure E = %s years, X = %s claims are observed with Poisson likelihood. Compute the posterior mean claim frequency. Round to 5 decimal places.", alphaS, betaS, ES, XS)
-		explanation := fmt.Sprintf("The conjugate Poisson-gamma posterior is Gamma(alpha + X, beta + E), whose mean is (alpha + X)/(beta + E). With alpha = %s, beta = %s, X = %s and E = %s, the posterior mean is %s.", alphaS, betaS, XS, ES, ansStr)
+		question := fmt.Sprintf("Uma priori de frequência de sinistros é Gamma(alpha, beta) com forma alpha = %s e taxa beta = %s. Ao longo de exposição E = %s anos, X = %s sinistros são observados com verossimilhança de Poisson. Calcule a média posterior da frequência de sinistros. Arredonde para 5 casas decimais.", alphaS, betaS, ES, XS)
+		explanation := fmt.Sprintf("A posteriori conjugada Poisson-gama é Gamma(alpha + X, beta + E), cuja média é (alpha + X)/(beta + E). Com alpha = %s, beta = %s, X = %s e E = %s, a média posterior é %s.", alphaS, betaS, XS, ES, ansStr)
 		params := map[string]string{
 			"alpha": alphaS,
 			"beta":  betaS,
@@ -2785,8 +2785,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		ES := strconv.Itoa(E)
 		ansVal := math.Sqrt(float64(alpha+X)) / float64(beta+E)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A claim frequency prior is Gamma(alpha, beta) with shape alpha = %s and rate beta = %s. Over exposure E = %s years, X = %s claims are observed with Poisson likelihood. Compute the standard deviation of the posterior claim frequency. Round to 5 decimal places.", alphaS, betaS, ES, XS)
-		explanation := fmt.Sprintf("The posterior is Gamma(alpha + X, beta + E), whose variance is (alpha + X)/$(beta + E)^2$. With alpha = %s, beta = %s, X = %s and E = %s, the posterior standard deviation is sqrt(alpha + X)/(beta + E) = %s.", alphaS, betaS, XS, ES, ansStr)
+		question := fmt.Sprintf("Uma priori de frequência de sinistros é Gamma(alpha, beta) com forma alpha = %s e taxa beta = %s. Ao longo de exposição E = %s anos, X = %s sinistros são observados com verossimilhança de Poisson. Calcule o desvio padrão da frequência posterior de sinistros. Arredonde para 5 casas decimais.", alphaS, betaS, ES, XS)
+		explanation := fmt.Sprintf("A posteriori é Gamma(alpha + X, beta + E), cuja variância é (alpha + X)/$(beta + E)^2$. Com alpha = %s, beta = %s, X = %s e E = %s, o desvio padrão posterior é sqrt(alpha + X)/(beta + E) = %s.", alphaS, betaS, XS, ES, ansStr)
 		params := map[string]string{
 			"alpha": alphaS,
 			"beta":  betaS,
@@ -2805,8 +2805,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		XS := strconv.Itoa(X)
 		ansVal := float64(a+X) / float64(a+b+n)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A claim probability prior is Beta(a, b) with a = %s and b = %s. A portfolio of n = %s independent risks produces X = %s claims. Compute the posterior mean claim probability. Round to 5 decimal places.", aS, bS, nS, XS)
-		explanation := fmt.Sprintf("The conjugate binomial-beta posterior is Beta(a + X, b + n - X), whose mean is (a + X)/(a + b + n). With a = %s, b = %s, n = %s and X = %s, the posterior mean is %s.", aS, bS, nS, XS, ansStr)
+		question := fmt.Sprintf("Uma priori de probabilidade de sinistro é Beta(a, b) com a = %s e b = %s. Uma carteira de n = %s riscos independentes produz X = %s sinistros. Calcule a média posterior da probabilidade de sinistro. Arredonde para 5 casas decimais.", aS, bS, nS, XS)
+		explanation := fmt.Sprintf("A posteriori conjugada binomial-beta é Beta(a + X, b + n - X), cuja média é (a + X)/(a + b + n). Com a = %s, b = %s, n = %s e X = %s, a média posterior é %s.", aS, bS, nS, XS, ansStr)
 		params := map[string]string{
 			"a": aS,
 			"b": bS,
@@ -2822,8 +2822,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		k := fmt.Sprintf("%.2f", kF)
 		ansVal := float64(n) / (float64(n) + kF)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A risk has n = %s years of experience and the structural parameter k equals EPV divided by VHM is k = %s. Compute the Buhlmann credibility factor Z = n/(n + k). Round to 5 decimal places.", nS, k)
-		explanation := fmt.Sprintf("The Buhlmann credibility factor is n/(n + k). With n = %s and k = %s, the factor is %s.", nS, k, ansStr)
+		question := fmt.Sprintf("Um risco tem n = %s anos de experiência e o parâmetro estrutural k é igual a EPV dividido por VHM, ou seja, k = %s. Calcule o fator de credibilidade de Buhlmann Z = n/(n + k). Arredonde para 5 casas decimais.", nS, k)
+		explanation := fmt.Sprintf("O fator de credibilidade de Buhlmann é n/(n + k). Com n = %s e k = %s, o fator é %s.", nS, k, ansStr)
 		params := map[string]string{
 			"n": nS,
 			"k": k,
@@ -2841,8 +2841,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		collS := strconv.Itoa(coll)
 		ansVal := float64(n)/(float64(n)+kF)*float64(obs) + (1.0-float64(n)/(float64(n)+kF))*float64(coll)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A risk has n = %s years of experience and Buhlmann parameter k = %s. Its sample mean is obs = %s and the collective mean is coll = %s. Compute the credibility premium. Round to 2 decimal places.", nS, k, obsS, collS)
-		explanation := fmt.Sprintf("The credibility factor is Z = n/(n + k), and the premium is Z obs + (1 - Z) coll. With n = %s, k = %s, obs = %s and coll = %s, the credibility premium is %s.", nS, k, obsS, collS, ansStr)
+		question := fmt.Sprintf("Um risco tem n = %s anos de experiência e parâmetro de Buhlmann k = %s. Sua média amostral é obs = %s e a média coletiva é coll = %s. Calcule o prêmio de credibilidade. Arredonde para 2 casas decimais.", nS, k, obsS, collS)
+		explanation := fmt.Sprintf("O fator de credibilidade é Z = n/(n + k), e o prêmio é Z obs + (1 - Z) coll. Com n = %s, k = %s, obs = %s e coll = %s, o prêmio de credibilidade é %s.", nS, k, obsS, collS, ansStr)
 		params := map[string]string{
 			"n":    nS,
 			"k":    k,
@@ -2857,8 +2857,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		VHMS := strconv.Itoa(VHM)
 		ansVal := float64(EPV) / float64(VHM)
 		ansStr := roundFixed(ansVal, 4)
-		question := fmt.Sprintf("In a Buhlmann credibility model the expected process variance is EPV = %s and the variance of hypothetical means is VHM = %s. Compute the structural parameter k used in the credibility factor. Round to 4 decimal places.", EPVS, VHMS)
-		explanation := fmt.Sprintf("The Buhlmann structural parameter is the ratio of expected process variance to variance of hypothetical means, k = EPV/VHM. With EPV = %s and VHM = %s, the parameter is %s.", EPVS, VHMS, ansStr)
+		question := fmt.Sprintf("Em um modelo de credibilidade de Bühlmann, a variância esperada do processo é EPV = %s e a variância das médias hipotéticas é VHM = %s. Calcule o parâmetro estrutural k usado no fator de credibilidade. Arredonde para 4 casas decimais.", EPVS, VHMS)
+		explanation := fmt.Sprintf("O parâmetro estrutural de Bühlmann é a razão entre a variância esperada do processo e a variância das médias hipotéticas, k = EPV/VHM. Com EPV = %s e VHM = %s, o parâmetro é %s.", EPVS, VHMS, ansStr)
 		params := map[string]string{
 			"EPV": EPVS,
 			"VHM": VHMS,
@@ -2872,8 +2872,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		k := fmt.Sprintf("%.2f", kF)
 		ansVal := float64(m) / (float64(m) + kF)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A risk has exposure m = %s and Buhlmann-Straub parameter k = %s. Compute the exposure-weighted credibility factor Z = m/(m + k). Round to 5 decimal places.", mS, k)
-		explanation := fmt.Sprintf("Buhlmann-Straub uses the exposure-weighted factor m/(m + k). With m = %s and k = %s, the factor is %s.", mS, k, ansStr)
+		question := fmt.Sprintf("Um risco tem exposição m = %s e parâmetro de Bühlmann-Straub k = %s. Calcule o fator de credibilidade ponderado pela exposição Z = m/(m + k). Arredonde para 5 casas decimais.", mS, k)
+		explanation := fmt.Sprintf("Bühlmann-Straub usa o fator ponderado pela exposição m/(m + k). Com m = %s e k = %s, o fator é %s.", mS, k, ansStr)
 		params := map[string]string{
 			"m": mS,
 			"k": k,
@@ -2891,8 +2891,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		collS := strconv.Itoa(coll)
 		ansVal := float64(m)/(float64(m)+kF)*float64(obs) + (1.0-float64(m)/(float64(m)+kF))*float64(coll)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A risk has exposure m = %s and Buhlmann-Straub parameter k = %s. Its exposure-weighted mean is obs = %s and the collective mean is coll = %s. Compute the Buhlmann-Straub credibility estimate. Round to 2 decimal places.", mS, k, obsS, collS)
-		explanation := fmt.Sprintf("The credibility weight is Z = m/(m + k), and the estimate is Z obs + (1 - Z) coll. With m = %s, k = %s, obs = %s and coll = %s, the estimate is %s.", mS, k, obsS, collS, ansStr)
+		question := fmt.Sprintf("Um risco tem exposição m = %s e parâmetro de Bühlmann-Straub k = %s. Sua média ponderada pela exposição é obs = %s e a média coletiva é coll = %s. Calcule a estimativa de credibilidade de Bühlmann-Straub. Arredonde para 2 casas decimais.", mS, k, obsS, collS)
+		explanation := fmt.Sprintf("O peso de credibilidade é Z = m/(m + k), e a estimativa é Z obs + (1 - Z) coll. Com m = %s, k = %s, obs = %s e coll = %s, a estimativa é %s.", mS, k, obsS, collS, ansStr)
 		params := map[string]string{
 			"m":    mS,
 			"k":    k,
@@ -2910,8 +2910,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		k := fmt.Sprintf("%.2f", kF)
 		ansVal := float64(m1+m2) / (float64(m1+m2) + kF)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("Two exposure groups of a risk have exposures m1 = %s and m2 = %s. The Buhlmann-Straub parameter is k = %s. Compute the credibility factor for the combined exposure. Round to 5 decimal places.", m1S, m2S, k)
-		explanation := fmt.Sprintf("Combined exposure m1 + m2 enters the Buhlmann-Straub factor as (m1 + m2)/(m1 + m2 + k). With m1 = %s, m2 = %s and k = %s, the factor is %s.", m1S, m2S, k, ansStr)
+		question := fmt.Sprintf("Dois grupos de exposição de um risco têm exposições m1 = %s e m2 = %s. O parâmetro de Bühlmann-Straub é k = %s. Calcule o fator de credibilidade para a exposição combinada. Arredonde para 5 casas decimais.", m1S, m2S, k)
+		explanation := fmt.Sprintf("A exposição combinada m1 + m2 entra no fator de Bühlmann-Straub como (m1 + m2)/(m1 + m2 + k). Com m1 = %s, m2 = %s e k = %s, o fator é %s.", m1S, m2S, k, ansStr)
 		params := map[string]string{
 			"m1": m1S,
 			"m2": m2S,
@@ -2928,8 +2928,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		thetaS := strconv.Itoa(theta)
 		ansVal := (1.0 + float64(theta)/100.0) * lamF * float64(mu)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A classical surplus process has Poisson claim arrival rate lambda = %s and exponential claim severity mean mu = %s. The insurer uses a relative safety loading theta = %s percent. Compute the premium rate c per year. Round to 2 decimal places.", lam, muS, thetaS)
-		explanation := fmt.Sprintf("The premium rate is c = (1 + theta) lambda mu with theta expressed as a decimal fraction. With lambda = %s, mu = %s and safety loading %s percent, the premium rate is %s.", lam, muS, thetaS, ansStr)
+		question := fmt.Sprintf("Um processo de superávit clássico tem taxa de chegada de sinistros de Poisson lambda = %s e média de severidade exponencial mu = %s. A seguradora usa um carregamento de segurança relativo theta = %s por cento. Calcule a taxa de prêmio c por ano. Arredonde para 2 casas decimais.", lam, muS, thetaS)
+		explanation := fmt.Sprintf("A taxa de prêmio é c = (1 + theta) lambda mu, com theta expresso como fração decimal. Com lambda = %s, mu = %s e carregamento de segurança %s por cento, a taxa de prêmio é %s.", lam, muS, thetaS, ansStr)
 		params := map[string]string{
 			"lam":   lam,
 			"mu":    muS,
@@ -2950,8 +2950,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		tS := strconv.Itoa(t)
 		ansVal := float64(u) + (float64(theta)/100.0)*lamF*float64(mu)*float64(t)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A classical surplus process starts with initial capital u = %s. Claim arrival rate is lambda = %s, exponential severity mean is mu = %s and the relative safety loading is theta = %s percent. Compute the expected surplus at time t = %s years. Round to 2 decimal places.", uS, lam, muS, thetaS, tS)
-		explanation := fmt.Sprintf("The premium rate is (1 + theta) lambda mu, so the expected surplus drift is theta lambda mu. Thus E[U(t)] = u + theta lambda mu t. With u = %s, lambda = %s, mu = %s, loading %s percent and t = %s, the expected surplus is %s.", uS, lam, muS, thetaS, tS, ansStr)
+		question := fmt.Sprintf("Um processo de superávit clássico começa com capital inicial u = %s. A taxa de chegada de sinistros é lambda = %s, a média de severidade exponencial é mu = %s e o carregamento de segurança relativo é theta = %s por cento. Calcule o superávit esperado no tempo t = %s anos. Arredonde para 2 casas decimais.", uS, lam, muS, thetaS, tS)
+		explanation := fmt.Sprintf("A taxa de prêmio é (1 + theta) lambda mu, então a deriva esperada do superávit é theta lambda mu. Assim, E[U(t)] = u + theta lambda mu t. Com u = %s, lambda = %s, mu = %s, carregamento %s por cento e t = %s, o superávit esperado é %s.", uS, lam, muS, thetaS, tS, ansStr)
 		params := map[string]string{
 			"u":     uS,
 			"lam":   lam,
@@ -2972,8 +2972,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		thetaS := strconv.Itoa(theta)
 		ansVal := float64(u) + (1.0+float64(theta)/100.0)*float64(mu)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A classical surplus process starts with initial capital u = %s. Claim arrival rate is lambda = %s, exponential severity mean is mu = %s and the relative safety loading is theta = %s percent. Given that the first claim has not yet occurred, compute the expected surplus just before that first claim arrives. Round to 2 decimal places.", uS, lam, muS, thetaS)
-		explanation := fmt.Sprintf("The first arrival time has mean 1/lambda, so premium accumulated is c/lambda = (1 + theta) mu. The expected surplus just before the first claim is u + (1 + theta) mu. With u = %s, mu = %s and loading %s percent, this is %s.", uS, muS, thetaS, ansStr)
+		question := fmt.Sprintf("Um processo de superávit clássico começa com capital inicial u = %s. A taxa de chegada de sinistros é lambda = %s, a média de severidade exponencial é mu = %s e o carregamento de segurança relativo é theta = %s por cento. Dado que o primeiro sinistro ainda não ocorreu, calcule o superávit esperado imediatamente antes de o primeiro sinistro chegar. Arredonde para 2 casas decimais.", uS, lam, muS, thetaS)
+		explanation := fmt.Sprintf("O tempo até a primeira chegada tem média 1/lambda, então o prêmio acumulado é c/lambda = (1 + theta) mu. O superávit esperado imediatamente antes do primeiro sinistro é u + (1 + theta) mu. Com u = %s, mu = %s e carregamento %s por cento, isso é %s.", uS, muS, thetaS, ansStr)
 		params := map[string]string{
 			"u":     uS,
 			"lam":   lam,
@@ -2988,8 +2988,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		thetaS := strconv.Itoa(theta)
 		ansVal := (float64(theta) / 100.0) / ((1.0 + float64(theta)/100.0) * float64(mu))
 		ansStr := roundFixed(ansVal, 8)
-		question := fmt.Sprintf("A compound Poisson surplus process has exponential claim severity mean mu = %s and relative safety loading theta = %s percent. Compute the Lundberg adjustment coefficient R. Round to 8 decimal places.", muS, thetaS)
-		explanation := fmt.Sprintf("For exponential claims the adjustment coefficient solves R = theta/((1 + theta) mu) with theta as a fraction. With mu = %s and loading %s percent, the coefficient is %s per unit of capital.", muS, thetaS, ansStr)
+		question := fmt.Sprintf("Um processo de superávit de Poisson composto tem média de severidade exponencial mu = %s e carregamento de segurança relativo theta = %s por cento. Calcule o coeficiente de ajustamento de Lundberg R. Arredonde para 8 casas decimais.", muS, thetaS)
+		explanation := fmt.Sprintf("Para sinistros exponenciais, o coeficiente de ajustamento resolve R = theta/((1 + theta) mu), com theta como fração. Com mu = %s e carregamento %s por cento, o coeficiente é %s por unidade de capital.", muS, thetaS, ansStr)
 		params := map[string]string{
 			"mu":    muS,
 			"theta": thetaS,
@@ -3003,8 +3003,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		R := fmt.Sprintf("%.6f", RF)
 		ansVal := 1.0 / (1.0 - float64(mu)*RF)
 		ansStr := roundFixed(ansVal, 4)
-		question := fmt.Sprintf("A claim severity distribution is exponential with mean mu = %s. Evaluate its moment generating function $M_X(R)$ at R = %s, where R is below the singularity 1/mu. Round to 4 decimal places.", muS, R)
-		explanation := fmt.Sprintf("For exponential severity the moment generating function is $M_X(R)$ = 1/(1 - mu R) whenever mu R is less than 1. With mu = %s and R = %s, the value is %s.", muS, R, ansStr)
+		question := fmt.Sprintf("Uma distribuição de severidade de sinistros é exponencial com média mu = %s. Calcule sua função geradora de momentos $M_X(R)$ em R = %s, onde R está abaixo da singularidade 1/mu. Arredonde para 4 casas decimais.", muS, R)
+		explanation := fmt.Sprintf("Para severidade exponencial, a função geradora de momentos é $M_X(R)$ = 1/(1 - mu R) sempre que mu R for menor que 1. Com mu = %s e R = %s, o valor é %s.", muS, R, ansStr)
 		params := map[string]string{
 			"mu": muS,
 			"R":  R,
@@ -3019,8 +3019,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		muR := float64(mu) * RF
 		ansVal := muR / (1.0 - muR)
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A compound Poisson model has exponential claim severity mean mu = %s. The insurer wants a Lundberg adjustment coefficient R = %s. Compute the required relative safety loading theta as a decimal. Round to 5 decimal places.", muS, R)
-		explanation := fmt.Sprintf("The adjustment coefficient satisfies R = theta/((1 + theta) mu). Solving for theta gives theta = mu R/(1 - mu R). With mu = %s and R = %s, the required safety loading is %s.", muS, R, ansStr)
+		question := fmt.Sprintf("Um modelo de Poisson composto tem média de severidade exponencial mu = %s. A seguradora deseja um coeficiente de ajustamento de Lundberg R = %s. Calcule o carregamento de segurança relativo theta necessário como decimal. Arredonde para 5 casas decimais.", muS, R)
+		explanation := fmt.Sprintf("O coeficiente de ajustamento satisfaz R = theta/((1 + theta) mu). Resolvendo para theta, obtém-se theta = mu R/(1 - mu R). Com mu = %s e R = %s, o carregamento de segurança necessário é %s.", muS, R, ansStr)
 		params := map[string]string{
 			"mu": muS,
 			"R":  R,
@@ -3037,8 +3037,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		R := thetaF / ((1.0 + thetaF) * float64(mu))
 		ansVal := math.Exp(-R * float64(u))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A compound Poisson surplus process has exponential claim severity mean mu = %s, relative safety loading theta = %s percent and initial capital u = %s. Compute the Lundberg inequality upper bound exp(-R u) for the probability of ultimate ruin. Round to 5 decimal places.", muS, thetaS, uS)
-		explanation := fmt.Sprintf("For exponential claims the adjustment coefficient is R = theta/((1 + theta) mu) with theta as a fraction. The Lundberg bound is exp(-R u). With mu = %s, loading %s percent and u = %s, the bound is %s.", muS, thetaS, uS, ansStr)
+		question := fmt.Sprintf("Um processo de superávit de Poisson composto tem média de severidade exponencial mu = %s, carregamento de segurança relativo theta = %s por cento e capital inicial u = %s. Calcule o limite superior da desigualdade de Lundberg exp(-R u) para a probabilidade de ruína última. Arredonde para 5 casas decimais.", muS, thetaS, uS)
+		explanation := fmt.Sprintf("Para sinistros exponenciais, o coeficiente de ajustamento é R = theta/((1 + theta) mu), com theta como fração. O limite de Lundberg é exp(-R u). Com mu = %s, carregamento %s por cento e u = %s, o limite é %s.", muS, thetaS, uS, ansStr)
 		params := map[string]string{
 			"mu":    muS,
 			"theta": thetaS,
@@ -3056,8 +3056,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		R := thetaF / ((1.0 + thetaF) * float64(mu))
 		ansVal := (1.0 / (1.0 + thetaF)) * math.Exp(-R*float64(u))
 		ansStr := roundFixed(ansVal, 5)
-		question := fmt.Sprintf("A compound Poisson surplus process has exponential claim severity mean mu = %s, relative safety loading theta = %s percent and initial capital u = %s. Compute the exact ultimate ruin probability. Round to 5 decimal places.", muS, thetaS, uS)
-		explanation := fmt.Sprintf("For exponential claims the exact ruin probability is (1/(1 + theta)) exp(-R u), where R = theta/((1 + theta) mu) and theta is a fraction. With mu = %s, loading %s percent and u = %s, the ruin probability is %s.", muS, thetaS, uS, ansStr)
+		question := fmt.Sprintf("Um processo de superávit de Poisson composto tem média de severidade exponencial mu = %s, carregamento de segurança relativo theta = %s por cento e capital inicial u = %s. Calcule a probabilidade exata de ruína última. Arredonde para 5 casas decimais.", muS, thetaS, uS)
+		explanation := fmt.Sprintf("Para sinistros exponenciais, a probabilidade exata de ruína é (1/(1 + theta)) exp(-R u), onde R = theta/((1 + theta) mu) e theta é uma fração. Com mu = %s, carregamento %s por cento e u = %s, a probabilidade de ruína é %s.", muS, thetaS, uS, ansStr)
 		params := map[string]string{
 			"mu":    muS,
 			"theta": thetaS,
@@ -3075,8 +3075,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		thetaF := float64(theta) / 100.0
 		ansVal := (1.0 + thetaF) * float64(mu) / thetaF * math.Log(1.0/((1.0+thetaF)*targetF))
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A compound Poisson surplus process has exponential claim severity mean mu = %s and relative safety loading theta = %s percent. Compute the initial capital u needed so that the exact ultimate ruin probability is at most target = %s. Round to 2 decimal places.", muS, thetaS, target)
-		explanation := fmt.Sprintf("Setting (1/(1 + theta)) exp(-R u) equal to target and using R = theta/((1 + theta) mu) gives u = ((1 + theta) mu/theta) ln(1/((1 + theta) target)). With mu = %s, loading %s percent and target %s, the required capital is %s.", muS, thetaS, target, ansStr)
+		question := fmt.Sprintf("Um processo de superávit de Poisson composto tem média de severidade exponencial mu = %s e carregamento de segurança relativo theta = %s por cento. Calcule o capital inicial u necessário para que a probabilidade exata de ruína última seja no máximo target = %s. Arredonde para 2 casas decimais.", muS, thetaS, target)
+		explanation := fmt.Sprintf("Igualando (1/(1 + theta)) exp(-R u) a target e usando R = theta/((1 + theta) mu), obtém-se u = ((1 + theta) mu/theta) ln(1/((1 + theta) target)). Com mu = %s, carregamento %s por cento e target %s, o capital necessário é %s.", muS, thetaS, target, ansStr)
 		params := map[string]string{
 			"mu":     muS,
 			"theta":  thetaS,
@@ -3092,8 +3092,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		confS := strconv.Itoa(conf)
 		ansVal := float64(mu) + normalQuantile(conf)*float64(sigma)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A loss distribution is normal with mean mu = %s and standard deviation sigma = %s. Compute the Value-at-Risk at conf = %s percent confidence. Use z = 1.282 for 90 percent, z = 1.645 for 95 percent and z = 2.326 for 99 percent. Round to 2 decimal places.", muS, sigmaS, confS)
-		explanation := fmt.Sprintf("The normal Value-at-Risk is mu + z sigma. With mu = %s, sigma = %s and conf = %s percent, using the stated z value gives %s.", muS, sigmaS, confS, ansStr)
+		question := fmt.Sprintf("Uma distribuição de perdas é normal com média mu = %s e desvio padrão sigma = %s. Calcule o Valor em Risco (VaR) com conf = %s por cento de confiança. Use z = 1,282 para 90 por cento, z = 1,645 para 95 por cento e z = 2,326 para 99 por cento. Arredonde para 2 casas decimais.", muS, sigmaS, confS)
+		explanation := fmt.Sprintf("O Valor em Risco normal é mu + z sigma. Com mu = %s, sigma = %s e conf = %s por cento, usando o valor de z indicado, obtém-se %s.", muS, sigmaS, confS, ansStr)
 		params := map[string]string{
 			"mu":    muS,
 			"sigma": sigmaS,
@@ -3108,8 +3108,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		alpha := fmt.Sprintf("%.2f", alphaF)
 		ansVal := -float64(theta) * math.Log(1.0-alphaF)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A loss severity is exponential with mean theta = %s. Compute its Value-at-Risk at confidence level alpha = %s. Round to 2 decimal places.", thetaS, alpha)
-		explanation := fmt.Sprintf("For exponential severity the Value-at-Risk satisfies exp(-VaR/theta) = 1 - alpha, so VaR = -theta ln(1 - alpha). With theta = %s and alpha = %s, the Value-at-Risk is %s.", thetaS, alpha, ansStr)
+		question := fmt.Sprintf("Uma severidade de perda é exponencial com média theta = %s. Calcule seu Valor em Risco (VaR) no nível de confiança alpha = %s. Arredonde para 2 casas decimais.", thetaS, alpha)
+		explanation := fmt.Sprintf("Para severidade exponencial, o Valor em Risco satisfaz exp(-VaR/theta) = 1 - alpha, então VaR = -theta ln(1 - alpha). Com theta = %s e alpha = %s, o Valor em Risco é %s.", thetaS, alpha, ansStr)
 		params := map[string]string{
 			"theta": thetaS,
 			"alpha": alpha,
@@ -3125,8 +3125,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		confS := strconv.Itoa(conf)
 		ansVal := lamF*float64(theta) + normalQuantile(conf)*float64(theta)*math.Sqrt(2.0*lamF)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("Aggregate claims follow a compound Poisson model with rate lambda = %s and exponential severity mean theta = %s. Use the normal approximation to the aggregate distribution and conf = %s percent confidence to compute the Value-at-Risk. Use z = 1.282 for 90 percent, z = 1.645 for 95 percent and z = 2.326 for 99 percent. Round to 2 decimal places.", lam, thetaS, confS)
-		explanation := fmt.Sprintf("The compound Poisson mean is lambda theta and variance is 2 lambda $theta^2$. The normal approximation gives VaR = lambda theta + z theta sqrt(2 lambda). With lambda = %s, theta = %s and conf = %s percent, the approximation is %s.", lam, thetaS, confS, ansStr)
+		question := fmt.Sprintf("Os sinistros agregados seguem um modelo de Poisson composto com taxa lambda = %s e média de severidade exponencial theta = %s. Use a aproximação normal para a distribuição agregada e conf = %s por cento de confiança para calcular o Valor em Risco. Use z = 1,282 para 90 por cento, z = 1,645 para 95 por cento e z = 2,326 para 99 por cento. Arredonde para 2 casas decimais.", lam, thetaS, confS)
+		explanation := fmt.Sprintf("A média de Poisson composto é lambda theta e a variância é 2 lambda $theta^2$. A aproximação normal dá VaR = lambda theta + z theta sqrt(2 lambda). Com lambda = %s, theta = %s e conf = %s por cento, a aproximação é %s.", lam, thetaS, confS, ansStr)
 		params := map[string]string{
 			"lam":   lam,
 			"theta": thetaS,
@@ -3142,8 +3142,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		confS := strconv.Itoa(conf)
 		ansVal := float64(mu) + float64(sigma)*normalDensity(normalQuantile(conf))/(1.0-float64(conf)/100.0)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A loss distribution is normal with mean mu = %s and standard deviation sigma = %s. Compute the Tail Value-at-Risk at conf = %s percent confidence using the normal formula with z = 1.282 for 90 percent, z = 1.645 for 95 percent and z = 2.326 for 99 percent. Round to 2 decimal places.", muS, sigmaS, confS)
-		explanation := fmt.Sprintf("For a normal loss, TVaR is mu + sigma times phi(z)/(1 - alpha), where phi is the standard normal density and alpha = conf/100. With mu = %s, sigma = %s and conf = %s percent, TVaR is %s.", muS, sigmaS, confS, ansStr)
+		question := fmt.Sprintf("Uma distribuição de perdas é normal com média mu = %s e desvio padrão sigma = %s. Calcule o Valor em Risco Condicional (TVaR) com conf = %s por cento de confiança usando a fórmula normal com z = 1,282 para 90 por cento, z = 1,645 para 95 por cento e z = 2,326 para 99 por cento. Arredonde para 2 casas decimais.", muS, sigmaS, confS)
+		explanation := fmt.Sprintf("Para uma perda normal, o TVaR é mu + sigma vezes phi(z)/(1 - alpha), onde phi é a densidade normal padrão e alpha = conf/100. Com mu = %s, sigma = %s e conf = %s por cento, o TVaR é %s.", muS, sigmaS, confS, ansStr)
 		params := map[string]string{
 			"mu":    muS,
 			"sigma": sigmaS,
@@ -3158,8 +3158,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		alpha := fmt.Sprintf("%.2f", alphaF)
 		ansVal := float64(theta) * (1.0 - math.Log(1.0-alphaF))
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A loss severity is exponential with mean theta = %s. Compute its Tail Value-at-Risk at confidence level alpha = %s. Round to 2 decimal places.", thetaS, alpha)
-		explanation := fmt.Sprintf("By the memoryless property the conditional excess over VaR has mean theta, so TVaR = VaR + theta = theta (1 - ln(1 - alpha)). With theta = %s and alpha = %s, TVaR is %s.", thetaS, alpha, ansStr)
+		question := fmt.Sprintf("Uma severidade de perda é exponencial com média theta = %s. Calcule seu Valor em Risco Condicional (TVaR) no nível de confiança alpha = %s. Arredonde para 2 casas decimais.", thetaS, alpha)
+		explanation := fmt.Sprintf("Pela propriedade sem memória, o excesso condicional sobre o VaR tem média theta, então TVaR = VaR + theta = theta (1 - ln(1 - alpha)). Com theta = %s e alpha = %s, o TVaR é %s.", thetaS, alpha, ansStr)
 		params := map[string]string{
 			"theta": thetaS,
 			"alpha": alpha,
@@ -3176,8 +3176,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		LS := strconv.Itoa(L)
 		ansVal := (1.0 - p0F) * float64(L) / (1.0 - alphaF)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("Aggregate annual loss equals 0 with probability p0 = %s and equals L = %s with probability 1 - p0. Compute the expected shortfall at confidence level alpha = %s, where alpha is below p0. Round to 2 decimal places.", p0, LS, alpha)
-		explanation := fmt.Sprintf("Because alpha is below p0, the Value-at-Risk is zero and the tail event is the loss L with probability 1 - p0. Expected shortfall is therefore (1 - p0) L/(1 - alpha). With p0 = %s, L = %s and alpha = %s, the shortfall is %s.", p0, LS, alpha, ansStr)
+		question := fmt.Sprintf("A perda anual agregada é igual a 0 com probabilidade p0 = %s e é igual a L = %s com probabilidade 1 - p0. Calcule a perda esperada no nível de confiança alpha = %s, em que alpha é menor que p0. Arredonde para 2 casas decimais.", p0, LS, alpha)
+		explanation := fmt.Sprintf("Como alpha é menor que p0, o Valor em Risco é zero e o evento da cauda é a perda L com probabilidade 1 - p0. Portanto, a perda esperada é (1 - p0) L/(1 - alpha). Com p0 = %s, L = %s e alpha = %s, a perda esperada é %s.", p0, LS, alpha, ansStr)
 		params := map[string]string{
 			"alpha": alpha,
 			"p0":    p0,
@@ -3194,8 +3194,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		cS := strconv.Itoa(c)
 		ansVal := float64(aF*float64(rho)) + float64(c)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("A coherent risk measure assigns capital rho = %s to a loss variable X. The portfolio loss is scaled by a = %s and shifted by a deterministic amount c = %s, so Y = a X + c. Use translation invariance and positive homogeneity to compute the risk measure of Y. Round to 2 decimal places.", rhoS, a, cS)
-		explanation := fmt.Sprintf("Coherence gives rho(a X + c) = a rho(X) + c for a >= 0. With rho = %s, scale a = %s and shift c = %s, the required capital is %s.", rhoS, a, cS, ansStr)
+		question := fmt.Sprintf("Uma medida de risco coerente atribui capital rho = %s a uma variável de perda X. A perda da carteira é escalonada por a = %s e deslocada por um valor determinístico c = %s, de modo que Y = a X + c. Use a invariância por translação e a homogeneidade positiva para calcular a medida de risco de Y. Arredonde para 2 casas decimais.", rhoS, a, cS)
+		explanation := fmt.Sprintf("A coerência fornece rho(a X + c) = a rho(X) + c para a >= 0. Com rho = %s, escala a = %s e deslocamento c = %s, o capital exigido é %s.", rhoS, a, cS, ansStr)
 		params := map[string]string{
 			"rho": rhoS,
 			"a":   a,
@@ -3211,8 +3211,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		rho12S := strconv.Itoa(rho12)
 		ansVal := float64(rho1) + float64(rho2) - float64(rho12)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("Two risks have individual risk capitals rho1 = %s and rho2 = %s. Their combined portfolio has capital rho12 = %s. Compute the diversification benefit rho1 + rho2 - rho12. Round to 2 decimal places.", rho1S, rho2S, rho12S)
-		explanation := fmt.Sprintf("Subadditivity allows the combined capital to be at most the sum of individual capitals, and the difference is the diversification benefit rho1 + rho2 - rho12. With rho1 = %s, rho2 = %s and rho12 = %s, the benefit is %s.", rho1S, rho2S, rho12S, ansStr)
+		question := fmt.Sprintf("Dois riscos têm capitais de risco individuais rho1 = %s e rho2 = %s. A carteira combinada tem capital rho12 = %s. Calcule o benefício de diversificação rho1 + rho2 - rho12. Arredonde para 2 casas decimais.", rho1S, rho2S, rho12S)
+		explanation := fmt.Sprintf("A subaditividade permite que o capital combinado seja no máximo a soma dos capitais individuais, e a diferença é o benefício de diversificação rho1 + rho2 - rho12. Com rho1 = %s, rho2 = %s e rho12 = %s, o benefício é %s.", rho1S, rho2S, rho12S, ansStr)
 		params := map[string]string{
 			"rho1":  rho1S,
 			"rho2":  rho2S,
@@ -3229,8 +3229,8 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		w := fmt.Sprintf("%.2f", wF)
 		ansVal := wF*float64(r1) + (1.0-wF)*float64(r2)
 		ansStr := roundFixed(ansVal, 2)
-		question := fmt.Sprintf("Two coherent risk measures assign capitals r1 = %s and r2 = %s to the same loss variable. A weighted risk measure uses weight w = %s on the first measure and 1 - w on the second. Compute the convex combination risk capital. Round to 2 decimal places.", r1S, r2S, w)
-		explanation := fmt.Sprintf("A convex combination of coherent risk measures remains coherent and has value w r1 + (1 - w) r2. With r1 = %s, r2 = %s and w = %s, the capital is %s.", r1S, r2S, w, ansStr)
+		question := fmt.Sprintf("Duas medidas de risco coerentes atribuem capitais r1 = %s e r2 = %s à mesma variável de perda. Uma medida de risco ponderada usa peso w = %s na primeira medida e 1 - w na segunda. Calcule o capital de risco da combinação convexa. Arredonde para 2 casas decimais.", r1S, r2S, w)
+		explanation := fmt.Sprintf("Uma combinação convexa de medidas de risco coerentes permanece coerente e tem valor w r1 + (1 - w) r2. Com r1 = %s, r2 = %s e w = %s, o capital é %s.", r1S, r2S, w, ansStr)
 		params := map[string]string{
 			"r1": r1S,
 			"r2": r2S,
@@ -3238,7 +3238,7 @@ func generateKind(kind, conceptID, label string, kp int) generator.Problem {
 		}
 		return mk("coherent_convex_combo", conceptID, label, kp, question, ansStr, explanation, params)
 	}
-	return mk(kind, conceptID, label, kp, "Unknown actuarial family.", "0", "No family was selected.", nil)
+	return mk(kind, conceptID, label, kp, "Família atuarial desconhecida.", "0", "Nenhuma família foi selecionada.", nil)
 }
 
 func limit(lo, hi int) int {

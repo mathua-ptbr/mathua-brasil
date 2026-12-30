@@ -16,9 +16,9 @@ func genRealizationsKP1(cid string, kp int) generator.Problem {
 	x0 := limit(1, 50)
 	val := float64(x0) * math.Exp(-float64(decay*tT))
 	ans := fmt2(val)
-	q := fmt.Sprintf("A scalar state equation is $\\dot{x} = -%d x$ with initial state $x(0) = %d$. Using the matrix exponential $e^{At}$, find $x(%d)$ rounded to 2 decimal places.", decay, x0, tT)
-	ex := fmt.Sprintf("Here $A = -%d$, so $e^{At} = e^{-%d t}$. At $t = %d$ the state is $%d e^{-%d} = %s$.", decay, decay, tT, x0, decay*tT, ans)
-	return mkProblem(cid, "ss_scalar_decay", kp, q, ans, ex, meta("state units", "state", "continuous state transition x(t) = exp(At) x(0)", "(t, x(t))", "autonomous stable scalar linear system", "larger decay rate drives the state to zero faster"), map[string]string{"a": strconv.Itoa(decay), "T": strconv.Itoa(tT), "x0": strconv.Itoa(x0)})
+	q := fmt.Sprintf("Uma equação de estado escalar é $\\dot{x} = -%d x$ com estado inicial $x(0) = %d$. Usando a exponencial matricial $e^{At}$, encontre $x(%d)$ arredondado para 2 casas decimais.", decay, x0, tT)
+	ex := fmt.Sprintf("Aqui $A = -%d$, então $e^{At} = e^{-%d t}$. Em $t = %d$ o estado é $%d e^{-%d} = %s$.", decay, decay, tT, x0, decay*tT, ans)
+	return mkProblem(cid, "ss_scalar_decay", kp, q, ans, ex, meta("unidades de estado", "state", "transição de estado contínua x(t) = exp(At) x(0)", "(t, x(t))", "sistema linear escalar autônomo estável", "taxa de decaimento maior leva o estado a zero mais rápido"), map[string]string{"a": strconv.Itoa(decay), "T": strconv.Itoa(tT), "x0": strconv.Itoa(x0)})
 }
 
 func genRealizationsKP2(cid string, kp int) generator.Problem {
@@ -27,9 +27,9 @@ func genRealizationsKP2(cid string, kp int) generator.Problem {
 	tT := limit(1, 10)
 	val := float64(x0) * math.Cos(float64(w*tT))
 	ans := fmt2(val)
-	q := fmt.Sprintf("A state-space oscillator has $A = \\begin{pmatrix}0 & 1 \\\\ -%d^2 & 0\\end{pmatrix}$ and initial state $x(0) = [%d, 0]^T$. Find the first state component $x_1(%d)$ rounded to 2 decimal places.", w, x0, tT)
-	ex := fmt.Sprintf("The matrix exponential of this oscillator is $\\begin{pmatrix}\\cos(%d t) & \\sin(%d t)/%d \\\\ -%d\\sin(%d t) & \\cos(%d t)\\end{pmatrix}$. Thus $x_1(%d) = %d\\cos(%d \\times %d) = %s$.", w, w, w, w, w, w, tT, x0, w, tT, ans)
-	return mkProblem(cid, "ss_oscillator_cos", kp, q, ans, ex, meta("state units", "state", "harmonic state matrix rotates the phase plane", "(t, x(t))", "undamped linear oscillator with zero initial velocity", "at t = 0 the value equals the initial position"), map[string]string{"x0": strconv.Itoa(x0), "w": strconv.Itoa(w), "T": strconv.Itoa(tT)})
+	q := fmt.Sprintf("Um oscilador em espaço de estados tem $A = \\begin{pmatrix}0 & 1 \\\\ -%d^2 & 0\\end{pmatrix}$ e estado inicial $x(0) = [%d, 0]^T$. Encontre a primeira componente de estado $x_1(%d)$ arredondada para 2 casas decimais.", w, x0, tT)
+	ex := fmt.Sprintf("A exponencial matricial deste oscilador é $\\begin{pmatrix}\\cos(%d t) & \\sin(%d t)/%d \\\\ -%d\\sin(%d t) & \\cos(%d t)\\end{pmatrix}$. Assim, $x_1(%d) = %d\\cos(%d \\times %d) = %s$.", w, w, w, w, w, w, tT, x0, w, tT, ans)
+	return mkProblem(cid, "ss_oscillator_cos", kp, q, ans, ex, meta("unidades de estado", "state", "a matriz de estado harmônica rotaciona o plano de fase", "(t, x(t))", "oscilador linear sem amortecimento com velocidade inicial nula", "em t = 0 o valor é igual à posição inicial"), map[string]string{"x0": strconv.Itoa(x0), "w": strconv.Itoa(w), "T": strconv.Itoa(tT)})
 }
 
 func genRealizationsKP3(cid string, kp int) generator.Problem {
@@ -39,9 +39,9 @@ func genRealizationsKP3(cid string, kp int) generator.Problem {
 	level := limit(1, 20)
 	val := float64(c*b*level) / float64(a)
 	ans := fmt2(val)
-	q := fmt.Sprintf("A state-space model is $\\dot{x} = -%d x + %d u$ with output $y = %d x$. For a constant input $u = %d$, find the steady-state output rounded to 2 decimal places.", a, b, c, level)
-	ex := fmt.Sprintf("Steady state requires $\\dot{x} = 0$, so $x_{ss} = \\frac{%d \\times %d}{%d} = %s$. The output is $y_{ss} = %d x_{ss} = %s$.", b, level, a, fmtClean(float64(b*level)/float64(a)), c, ans)
-	return mkProblem(cid, "ss_dc_gain", kp, q, ans, ex, meta("output units", "output amplitude", "constant steady state solves 0 = Ax + Bu", "(t, x(t))", "stable linear state equation with constant input", "zero feedthrough puts all DC output through the state"), map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "u": strconv.Itoa(level)})
+	q := fmt.Sprintf("Um modelo em espaço de estados é $\\dot{x} = -%d x + %d u$ com saída $y = %d x$. Para uma entrada constante $u = %d$, encontre a saída em regime permanente arredondada para 2 casas decimais.", a, b, c, level)
+	ex := fmt.Sprintf("O regime permanente exige $\\dot{x} = 0$, então $x_{ss} = \\frac{%d \\times %d}{%d} = %s$. A saída é $y_{ss} = %d x_{ss} = %s$.", b, level, a, fmtClean(float64(b*level)/float64(a)), c, ans)
+	return mkProblem(cid, "ss_dc_gain", kp, q, ans, ex, meta("unidades de saída", "amplitude de saída", "o regime permanente constante resolve 0 = Ax + Bu", "(t, x(t))", "equação de estado linear estável com entrada constante", "transmissão direta nula coloca toda a saída CC através do estado"), map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "u": strconv.Itoa(level)})
 }
 
 // 42. sigctrl.ss.similarity_canonical
@@ -54,9 +54,9 @@ func genSimilarityKP1(cid string, kp int) generator.Problem {
 	tr := a + d
 	det := a*d - b*c
 	ans := tr*tr - 2*det
-	q := fmt.Sprintf("A $2 \\times 2$ state matrix is $A = \\begin{pmatrix}%d & %d \\\\ %d & %d\\end{pmatrix}$. Find the trace of $A^2$, which is invariant under similarity transformations.", a, b, c, d)
-	ex := fmt.Sprintf("For any $2 \\times 2$ matrix, $\\operatorname{tr}(A^2) = (\\operatorname{tr} A)^2 - 2\\det A$. Here $\\operatorname{tr} A = %d$ and $\\det A = %d\\times%d - %d\\times%d = %d$, so $\\operatorname{tr}(A^2) = %d^2 - 2(%d) = %d$.", tr, a, d, b, c, det, tr, det, ans)
-	return mkProblem(cid, "sim_trace_a2", kp, q, strconv.Itoa(ans), ex, meta("trace", "dimensionless", "trace of A^2 equals sum of squared eigenvalues", "(state space)", "real 2x2 state matrix under similarity", "a diagonal matrix gives the sum of squared diagonal entries"), map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "d": strconv.Itoa(d)})
+	q := fmt.Sprintf("Uma matriz de estado $2 \\times 2$ é $A = \\begin{pmatrix}%d & %d \\\\ %d & %d\\end{pmatrix}$. Encontre o traço de $A^2$, que é invariante sob transformações de similaridade.", a, b, c, d)
+	ex := fmt.Sprintf("Para qualquer matriz $2 \\times 2$, $\\operatorname{tr}(A^2) = (\\operatorname{tr} A)^2 - 2\\det A$. Aqui $\\operatorname{tr} A = %d$ e $\\det A = %d\\times%d - %d\\times%d = %d$, então $\\operatorname{tr}(A^2) = %d^2 - 2(%d) = %d$.", tr, a, d, b, c, det, tr, det, ans)
+	return mkProblem(cid, "sim_trace_a2", kp, q, strconv.Itoa(ans), ex, meta("trace", "dimensionless", "o traço de A^2 é igual à soma dos autovalores ao quadrado", "(espaço de estados)", "matriz de estado real 2x2 sob similaridade", "uma matriz diagonal fornece a soma dos quadrados das entradas diagonais"), map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "d": strconv.Itoa(d)})
 }
 
 func genSimilarityKP2(cid string, kp int) generator.Problem {
@@ -65,9 +65,9 @@ func genSimilarityKP2(cid string, kp int) generator.Problem {
 	c := limit(-10, 15)
 	d := limit(-10, 15)
 	ans := -(a + d)
-	q := fmt.Sprintf("A $2 \\times 2$ state matrix is $A = \\begin{pmatrix}%d & %d \\\\ %d & %d\\end{pmatrix}$. Find the coefficient of $s$ in the characteristic polynomial $\\det(sI - A)$.", a, b, c, d)
-	ex := fmt.Sprintf("For a $2 \\times 2$ matrix $\\det(sI - A) = s^2 - (\\operatorname{tr} A)s + \\det A$. The coefficient of $s$ is $-(%d + %d) = %d$.", a, d, ans)
-	return mkProblem(cid, "sim_char_s_coeff", kp, q, strconv.Itoa(ans), ex, meta("coefficient", "polynomial coefficient", "coefficient of s equals negative trace", "(state space)", "real 2x2 state matrix", "zero trace makes the characteristic polynomial even in s"), map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "d": strconv.Itoa(d)})
+	q := fmt.Sprintf("Uma matriz de estado $2 \\times 2$ é $A = \\begin{pmatrix}%d & %d \\\\ %d & %d\\end{pmatrix}$. Encontre o coeficiente de $s$ no polinômio característico $\\det(sI - A)$.", a, b, c, d)
+	ex := fmt.Sprintf("Para uma matriz $2 \\times 2$, $\\det(sI - A) = s^2 - (\\operatorname{tr} A)s + \\det A$. O coeficiente de $s$ é $-(%d + %d) = %d$.", a, d, ans)
+	return mkProblem(cid, "sim_char_s_coeff", kp, q, strconv.Itoa(ans), ex, meta("coefficient", "coeficiente do polinômio", "o coeficiente de s é igual ao negativo do traço", "(espaço de estados)", "matriz de estado real 2x2", "traço nulo torna o polinômio característico par em s"), map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "d": strconv.Itoa(d)})
 }
 
 func genSimilarityKP3(cid string, kp int) generator.Problem {
@@ -75,9 +75,9 @@ func genSimilarityKP3(cid string, kp int) generator.Problem {
 	a1 := limit(-5, 20)
 	a0 := limit(-5, 20)
 	ans := -a2
-	q := fmt.Sprintf("A third-order controllable canonical realization has characteristic polynomial $s^3 + (%d)s^2 + (%d)s + (%d)$. Its state matrix is the companion matrix with ones on the superdiagonal and negative coefficients in the last row. Find the trace of that state matrix.", a2, a1, a0)
-	ex := fmt.Sprintf("The companion matrix has diagonal entries $0$, $0$ and $-(%d)$ because the $s^2$ coefficient enters the last diagonal entry. Hence the trace equals $-(%d) = %d$, matching the invariant negative sum of eigenvalues.", a2, a2, ans)
-	return mkProblem(cid, "canon_companion_trace", kp, q, strconv.Itoa(ans), ex, meta("trace", "dimensionless", "companion matrix last row holds negative polynomial coefficients", "(state space)", "monic cubic characteristic polynomial with real coefficients", "the trace always equals negative the quadratic coefficient for any similar realization"), map[string]string{"a2": strconv.Itoa(a2), "a1": strconv.Itoa(a1), "a0": strconv.Itoa(a0)})
+	q := fmt.Sprintf("Uma realização canônica controlável de terceira ordem tem polinômio característico $s^3 + (%d)s^2 + (%d)s + (%d)$. Sua matriz de estado é a matriz companheira com uns na superdiagonal e coeficientes negativos na última linha. Encontre o traço dessa matriz de estado.", a2, a1, a0)
+	ex := fmt.Sprintf("A matriz companheira tem entradas diagonais $0$, $0$ e $-(%d)$ porque o coeficiente de $s^2$ entra na última entrada diagonal. Logo, o traço é igual a $-(%d) = %d$, coincidindo com o invariante negativo da soma dos autovalores.", a2, a2, ans)
+	return mkProblem(cid, "canon_companion_trace", kp, q, strconv.Itoa(ans), ex, meta("trace", "dimensionless", "a última linha da matriz companheira contém os coeficientes negativos do polinômio", "(espaço de estados)", "polinômio característico cúbico mônico com coeficientes reais", "o traço é sempre igual ao negativo do coeficiente quadrático para qualquer realização similar"), map[string]string{"a2": strconv.Itoa(a2), "a1": strconv.Itoa(a1), "a0": strconv.Itoa(a0)})
 }
 
 // 43. sigctrl.ss.controllability
@@ -88,9 +88,9 @@ func genControllabilityKP1(cid string, kp int) generator.Problem {
 	l1 := limit(-5, 5)
 	l2 := l1 + limit(1, 8)
 	ans := b1 * b2 * (l2 - l1)
-	q := fmt.Sprintf("A diagonal two-state system has $A = \\operatorname{diag}(%d, %d)$ and input vector $B = [%d, %d]^T$. Find the determinant of the Kalman controllability matrix $[B\\; AB]$.", l1, l2, b1, b2)
-	ex := fmt.Sprintf("Here $AB = [%d \\times %d, %d \\times %d]^T$. The controllability matrix determinant is $%d \\times %d \\times (%d - %d) = %d$.", l1, b1, l2, b2, b1, b2, l2, l1, ans)
-	return mkProblem(cid, "ctl_diag_det", kp, q, strconv.Itoa(ans), ex, meta("determinant", "dimensionless", "controllability matrix columns are B, AB", "(state space)", "diagonal system with distinct eigenvalues and nonzero input entries", "a zero input entry makes the determinant vanish and loses a mode"), map[string]string{"b1": strconv.Itoa(b1), "b2": strconv.Itoa(b2), "l1": strconv.Itoa(l1), "l2": strconv.Itoa(l2)})
+	q := fmt.Sprintf("Um sistema diagonal de dois estados tem $A = \\operatorname{diag}(%d, %d)$ e vetor de entrada $B = [%d, %d]^T$. Encontre o determinante da matriz de controlabilidade de Kalman $[B\\; AB]$.", l1, l2, b1, b2)
+	ex := fmt.Sprintf("Aqui $AB = [%d \\times %d, %d \\times %d]^T$. O determinante da matriz de controlabilidade é $%d \\times %d \\times (%d - %d) = %d$.", l1, b1, l2, b2, b1, b2, l2, l1, ans)
+	return mkProblem(cid, "ctl_diag_det", kp, q, strconv.Itoa(ans), ex, meta("determinant", "dimensionless", "as colunas da matriz de controlabilidade são B, AB", "(espaço de estados)", "sistema diagonal com autovalores distintos e entradas de entrada não nulas", "uma entrada de entrada nula anula o determinante e perde um modo"), map[string]string{"b1": strconv.Itoa(b1), "b2": strconv.Itoa(b2), "l1": strconv.Itoa(l1), "l2": strconv.Itoa(l2)})
 }
 
 func genControllabilityKP2(cid string, kp int) generator.Problem {
@@ -98,9 +98,9 @@ func genControllabilityKP2(cid string, kp int) generator.Problem {
 	b := limit(1, 20)
 	val := float64(b*b) / float64(2*a)
 	ans := fmt2(val)
-	q := fmt.Sprintf("A scalar state system has $A = -%d$ and $B = %d$. Find the infinite-horizon controllability Gramian $W_c = \\int_0^{\\infty}e^{At}B^2e^{At}\\,dt$ rounded to 2 decimal places.", a, b)
-	ex := fmt.Sprintf("Since $e^{At} = e^{-%d t}$, $W_c = \\int_0^{\\infty}%d^2 e^{-%d t}\\,dt = \\frac{%d}{%d} = %s$.", a, b, 2*a, b*b, 2*a, ans)
-	return mkProblem(cid, "ctl_gramian_scalar", kp, q, ans, ex, meta("state^2*time", "gramian", "Gramian measures minimum control energy", "(state space)", "stable scalar continuous system", "larger input gain increases the Gramian quadratically"), map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b)})
+	q := fmt.Sprintf("Um sistema de estado escalar tem $A = -%d$ e $B = %d$. Encontre a gramiana de controlabilidade de horizonte infinito $W_c = \\int_0^{\\infty}e^{At}B^2e^{At}\\,dt$ arredondada para 2 casas decimais.", a, b)
+	ex := fmt.Sprintf("Como $e^{At} = e^{-%d t}$, $W_c = \\int_0^{\\infty}%d^2 e^{-%d t}\\,dt = \\frac{%d}{%d} = %s$.", a, b, 2*a, b*b, 2*a, ans)
+	return mkProblem(cid, "ctl_gramian_scalar", kp, q, ans, ex, meta("estado^2*tempo", "gramian", "a gramiana mede a energia mínima de controle", "(espaço de estados)", "sistema escalar contínuo estável", "um ganho de entrada maior aumenta a gramiana quadraticamente"), map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b)})
 }
 
 func genControllabilityKP3(cid string, kp int) generator.Problem {
@@ -109,9 +109,9 @@ func genControllabilityKP3(cid string, kp int) generator.Problem {
 	c := limit(-5, 8)
 	p := pickNonZero(-6, 8)
 	ans := p * (b - a - c*p)
-	q := fmt.Sprintf("A two-state system has $A = \\begin{pmatrix}%d & %d \\\\ 0 & %d\\end{pmatrix}$ and $B = [1, %d]^T$. Find the determinant of the Kalman controllability matrix $[B\\; AB]$ for the rank test.", a, c, b, p)
-	ex := fmt.Sprintf("Here $AB = [%d + (%d)(%d), %d \\times %d]^T$. The determinant is $1 \\times (%d)(%d) - (%d)(%d + (%d)(%d)) = %d$.", a, c, p, b, p, b, p, p, a, c, p, ans)
-	return mkProblem(cid, "ctl_triangular_det", kp, q, strconv.Itoa(ans), ex, meta("determinant", "dimensionless", "controllability matrix is [B, AB]", "(state space)", "upper triangular state matrix with input vector [1, p]^T", "a zero determinant means the pair fails the rank test"), map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "p": strconv.Itoa(p)})
+	q := fmt.Sprintf("Um sistema de dois estados tem $A = \\begin{pmatrix}%d & %d \\\\ 0 & %d\\end{pmatrix}$ e $B = [1, %d]^T$. Encontre o determinante da matriz de controlabilidade de Kalman $[B\\; AB]$ para o teste de posto.", a, c, b, p)
+	ex := fmt.Sprintf("Aqui $AB = [%d + (%d)(%d), %d \\times %d]^T$. O determinante é $1 \\times (%d)(%d) - (%d)(%d + (%d)(%d)) = %d$.", a, c, p, b, p, b, p, p, a, c, p, ans)
+	return mkProblem(cid, "ctl_triangular_det", kp, q, strconv.Itoa(ans), ex, meta("determinant", "dimensionless", "a matriz de controlabilidade é [B, AB]", "(espaço de estados)", "matriz de estado triangular superior com vetor de entrada [1, p]^T", "um determinante nulo significa que o par falha no teste de posto"), map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "p": strconv.Itoa(p)})
 }
 
 // 44. sigctrl.ss.observability
@@ -122,9 +122,9 @@ func genObservabilityKP1(cid string, kp int) generator.Problem {
 	l1 := limit(-5, 5)
 	l2 := l1 + limit(1, 8)
 	ans := c1 * c2 * (l2 - l1)
-	q := fmt.Sprintf("A diagonal two-state system has $A = \\operatorname{diag}(%d, %d)$ and output row $C = [%d, %d]$. Find the determinant of the observability matrix $[C; CA]$ used in the observability rank test.", l1, l2, c1, c2)
-	ex := fmt.Sprintf("The two rows of the observability matrix are $[%d, %d]$ and $[%d \\times %d, %d \\times %d]$. Its determinant is $%d \\times %d \\times (%d - %d) = %d$.", c1, c2, c1, l1, c2, l2, c1, c2, l2, l1, ans)
-	return mkProblem(cid, "obs_diag_det", kp, q, strconv.Itoa(ans), ex, meta("determinant", "dimensionless", "observability matrix rows are C and CA", "(state space)", "diagonal system with distinct eigenvalues and nonzero output entries", "a zero output entry makes a mode unobservable"), map[string]string{"c1": strconv.Itoa(c1), "c2": strconv.Itoa(c2), "l1": strconv.Itoa(l1), "l2": strconv.Itoa(l2)})
+	q := fmt.Sprintf("Um sistema diagonal de dois estados tem $A = \\operatorname{diag}(%d, %d)$ e linha de saída $C = [%d, %d]$. Encontre o determinante da matriz de observabilidade $[C; CA]$ usada no teste de posto de observabilidade.", l1, l2, c1, c2)
+	ex := fmt.Sprintf("As duas linhas da matriz de observabilidade são $[%d, %d]$ e $[%d \\times %d, %d \\times %d]$. Seu determinante é $%d \\times %d \\times (%d - %d) = %d$.", c1, c2, c1, l1, c2, l2, c1, c2, l2, l1, ans)
+	return mkProblem(cid, "obs_diag_det", kp, q, strconv.Itoa(ans), ex, meta("determinant", "dimensionless", "as linhas da matriz de observabilidade são C e CA", "(espaço de estados)", "sistema diagonal com autovalores distintos e entradas de saída não nulas", "uma entrada de saída nula torna um modo não observável"), map[string]string{"c1": strconv.Itoa(c1), "c2": strconv.Itoa(c2), "l1": strconv.Itoa(l1), "l2": strconv.Itoa(l2)})
 }
 
 func genObservabilityKP2(cid string, kp int) generator.Problem {
@@ -132,9 +132,9 @@ func genObservabilityKP2(cid string, kp int) generator.Problem {
 	c := limit(1, 20)
 	val := float64(c*c) / float64(2*a)
 	ans := fmt2(val)
-	q := fmt.Sprintf("A scalar state system has $A = -%d$ and output $y = %d x$. Find the observability Gramian $W_o = \\int_0^{\\infty}e^{A^T t}C^T C e^{At}\\,dt$ rounded to 2 decimal places.", a, c)
-	ex := fmt.Sprintf("With $A = -%d$ and $C = %d$, the integrand is $%d^2 e^{-%d t}$. Integrating gives $\\frac{%d}{%d} = %s$.", a, c, c, 2*a, c*c, 2*a, ans)
-	return mkProblem(cid, "obs_gramian_scalar", kp, q, ans, ex, meta("state^2*time", "gramian", "observability Gramian is dual to the controllability Gramian", "(state space)", "stable scalar continuous system", "stronger output gain improves observability quadratically"), map[string]string{"a": strconv.Itoa(a), "c": strconv.Itoa(c)})
+	q := fmt.Sprintf("Um sistema de estado escalar tem $A = -%d$ e saída $y = %d x$. Encontre a gramiana de observabilidade $W_o = \\int_0^{\\infty}e^{A^T t}C^T C e^{At}\\,dt$ arredondada para 2 casas decimais.", a, c)
+	ex := fmt.Sprintf("Com $A = -%d$ e $C = %d$, o integrando é $%d^2 e^{-%d t}$. Integrando, obtém-se $\\frac{%d}{%d} = %s$.", a, c, c, 2*a, c*c, 2*a, ans)
+	return mkProblem(cid, "obs_gramian_scalar", kp, q, ans, ex, meta("estado^2*tempo", "gramian", "o gramiano de observabilidade é dual ao gramiano de controlabilidade", "(espaço de estados)", "sistema escalar contínuo estável", "um ganho de saída maior melhora a observabilidade quadraticamente"), map[string]string{"a": strconv.Itoa(a), "c": strconv.Itoa(c)})
 }
 
 func genObservabilityKP3(cid string, kp int) generator.Problem {
@@ -144,9 +144,9 @@ func genObservabilityKP3(cid string, kp int) generator.Problem {
 	p := limit(-5, 8)
 	qval := pickNonZero(-6, 8)
 	ans := qval * (p*(b-a) - qval*c)
-	q := fmt.Sprintf("A two-state system has $A = \\begin{pmatrix}%d & 0 \\\\ %d & %d\\end{pmatrix}$ and output row $C = [%d, %d]$. Find the determinant of the observability matrix $[C; CA]$ for the observability rank test.", a, c, b, p, qval)
-	ex := fmt.Sprintf("Here $CA = [%d \\times %d + %d \\times %d, %d \\times %d]$. The determinant of the two-row observability matrix is $%d \\times %d \\times (%d - %d) - %d \\times %d \\times %d = %d$.", p, a, qval, c, qval, b, p, qval, b, a, qval, qval, c, ans)
-	return mkProblem(cid, "obs_triangular_det", kp, q, strconv.Itoa(ans), ex, meta("determinant", "dimensionless", "observability matrix stacks C and CA", "(state space)", "lower triangular state matrix with two output weights", "zero determinant means an unobservable mode exists"), map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "p": strconv.Itoa(p), "q": strconv.Itoa(qval)})
+	q := fmt.Sprintf("Um sistema de dois estados tem $A = \\begin{pmatrix}%d & 0 \\\\ %d & %d\\end{pmatrix}$ e linha de saída $C = [%d, %d]$. Encontre o determinante da matriz de observabilidade $[C; CA]$ para o teste de posto de observabilidade.", a, c, b, p, qval)
+	ex := fmt.Sprintf("Aqui $CA = [%d \\times %d + %d \\times %d, %d \\times %d]$. O determinante da matriz de observabilidade de duas linhas é $%d \\times %d \\times (%d - %d) - %d \\times %d \\times %d = %d$.", p, a, qval, c, qval, b, p, qval, b, a, qval, qval, c, ans)
+	return mkProblem(cid, "obs_triangular_det", kp, q, strconv.Itoa(ans), ex, meta("determinant", "dimensionless", "a matriz de observabilidade empilha C e CA", "(espaço de estados)", "matriz de estados triangular inferior com dois pesos de saída", "determinante nulo significa que existe um modo não observável"), map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "p": strconv.Itoa(p), "q": strconv.Itoa(qval)})
 }
 
 // 45. sigctrl.ss.kalman_decomp
@@ -158,18 +158,18 @@ func genKalmanDecompKP1(cid string, kp int) generator.Problem {
 	k := m + limit(1, 4)
 	l := limit(1, 4)
 	ans := k - m + l
-	q := fmt.Sprintf("A transfer function has the factored form $H(s) = \\frac{(s + %d)^%d}{(s + %d)^%d(s + %d)^%d}$ with distinct positive numbers %d and %d. After cancelling common factors, find the order of a minimal realization.", a, m, a, k, b, l, a, b)
-	ex := fmt.Sprintf("The common factor $(s + %d)$ cancels to leave $(s + %d)^{%d}$ in the denominator plus $(s + %d)^{%d}$. The minimal order is $(%d - %d) + %d = %d$.", a, a, k-m, b, l, k, m, l, ans)
-	return mkProblem(cid, "kd_pole_cancel_order", kp, q, strconv.Itoa(ans), ex, meta("states", "order", "minimal order counts uncancelled denominator factors", "(s, H(s))", "scalar rational transfer function with repeated real factors", "all cancellable factors removed yields the McMillan degree"), map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "m": strconv.Itoa(m), "k": strconv.Itoa(k), "l": strconv.Itoa(l)})
+	q := fmt.Sprintf("Uma função de transferência tem a forma fatorada $H(s) = \\frac{(s + %d)^%d}{(s + %d)^%d(s + %d)^%d}$ com números positivos distintos %d e %d. Após cancelar fatores comuns, encontre a ordem de uma realização minimal.", a, m, a, k, b, l, a, b)
+	ex := fmt.Sprintf("O fator comum $(s + %d)$ cancela, deixando $(s + %d)^{%d}$ no denominador mais $(s + %d)^{%d}$. A ordem minimal é $(%d - %d) + %d = %d$.", a, a, k-m, b, l, k, m, l, ans)
+	return mkProblem(cid, "kd_pole_cancel_order", kp, q, strconv.Itoa(ans), ex, meta("states", "order", "a ordem minimal conta os fatores do denominador não cancelados", "(s, H(s))", "função de transferência racional escalar com fatores reais repetidos", "remover todos os fatores canceláveis resulta no grau de McMillan"), map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "m": strconv.Itoa(m), "k": strconv.Itoa(k), "l": strconv.Itoa(l)})
 }
 
 func genKalmanDecompKP2(cid string, kp int) generator.Problem {
 	n := limit(2, 12)
 	r := limit(1, n-1)
 	ans := n - r
-	q := fmt.Sprintf("A linear system has state dimension $n = %d$ and observability matrix rank $r = %d$. Find the dimension of the unobservable subspace in its Kalman decomposition.", n, r)
-	ex := fmt.Sprintf("The observability matrix maps the state space to output history. Its kernel has dimension $n - r = %d - %d = %d$, which is the unobservable subspace.", n, r, ans)
-	return mkProblem(cid, "kd_unobs_dim", kp, q, strconv.Itoa(ans), ex, meta("states", "count", "unobservable subspace is the nullspace of the observability matrix", "(state space)", "finite-dimensional linear system with state dimension n", "full observability rank r = n leaves zero unobservable states"), map[string]string{"n": strconv.Itoa(n), "r": strconv.Itoa(r)})
+	q := fmt.Sprintf("Um sistema linear tem dimensão de estado $n = %d$ e posto da matriz de observabilidade $r = %d$. Encontre a dimensão do subespaço não observável em sua decomposição de Kalman.", n, r)
+	ex := fmt.Sprintf("A matriz de observabilidade mapeia o espaço de estados para o histórico de saídas. Seu núcleo tem dimensão $n - r = %d - %d = %d$, que é o subespaço não observável.", n, r, ans)
+	return mkProblem(cid, "kd_unobs_dim", kp, q, strconv.Itoa(ans), ex, meta("states", "count", "o subespaço não observável é o núcleo da matriz de observabilidade", "(espaço de estados)", "sistema linear de dimensão finita com dimensão de estado n", "posto de observabilidade completo r = n deixa zero estados não observáveis"), map[string]string{"n": strconv.Itoa(n), "r": strconv.Itoa(r)})
 }
 
 func genKalmanDecompKP3(cid string, kp int) generator.Problem {
@@ -194,9 +194,9 @@ func genKalmanDecompKP3(cid string, kp int) generator.Problem {
 	if b4 != 0 && c4 != 0 {
 		count++
 	}
-	q := fmt.Sprintf("A diagonal four-state realization has $A = \\operatorname{diag}(-1, -2, -3, -4)$, input vector $B = [%d, %d, %d, %d]^T$ and output row $C = [%d, %d, %d, %d]$. Find the order of its minimal realization.", b1, b2, b3, b4, c1, c2, c3, c4)
-	ex := fmt.Sprintf("Each diagonal mode $i$ appears in the transfer function only when both $b_i$ and $c_i$ are nonzero. Modes 1 through 4 have products %d, %d, %d and %d, so the minimal order is %d.", b1*c1, b2*c2, b3*c3, b4*c4, count)
-	return mkProblem(cid, "kd_diag_minimal_modes", kp, q, strconv.Itoa(count), ex, meta("states", "order", "minimal order counts controllable and observable modes", "(state space)", "diagonal distinct-pole realization with scalar input and output", "a mode with zero input or zero output disappears from the transfer function"), map[string]string{"b1": strconv.Itoa(b1), "b2": strconv.Itoa(b2), "b3": strconv.Itoa(b3), "b4": strconv.Itoa(b4), "c1": strconv.Itoa(c1), "c2": strconv.Itoa(c2), "c3": strconv.Itoa(c3), "c4": strconv.Itoa(c4)})
+	q := fmt.Sprintf("Uma realização diagonal de quatro estados tem $A = \\operatorname{diag}(-1, -2, -3, -4)$, vetor de entrada $B = [%d, %d, %d, %d]^T$ e linha de saída $C = [%d, %d, %d, %d]$. Encontre a ordem de sua realização minimal.", b1, b2, b3, b4, c1, c2, c3, c4)
+	ex := fmt.Sprintf("Cada modo diagonal $i$ aparece na função de transferência apenas quando tanto $b_i$ quanto $c_i$ são não nulos. Os modos 1 a 4 têm produtos %d, %d, %d e %d, então a ordem minimal é %d.", b1*c1, b2*c2, b3*c3, b4*c4, count)
+	return mkProblem(cid, "kd_diag_minimal_modes", kp, q, strconv.Itoa(count), ex, meta("states", "order", "a ordem minimal conta os modos controláveis e observáveis", "(espaço de estados)", "realização diagonal com polos distintos e entrada e saída escalares", "um modo com entrada nula ou saída nula desaparece da função de transferência"), map[string]string{"b1": strconv.Itoa(b1), "b2": strconv.Itoa(b2), "b3": strconv.Itoa(b3), "b4": strconv.Itoa(b4), "c1": strconv.Itoa(c1), "c2": strconv.Itoa(c2), "c3": strconv.Itoa(c3), "c4": strconv.Itoa(c4)})
 }
 
 // 46. sigctrl.ss.pole_placement
@@ -207,9 +207,9 @@ func genPolePlacementKP1(cid string, kp int) generator.Problem {
 	p := a + limit(1, 15)
 	val := float64(p-a) / float64(b)
 	ans := fmt2(val)
-	q := fmt.Sprintf("A scalar state system is $\\dot{x} = -%d x + %d u$ with state feedback $u = -k x$. Find the feedback gain $k$ that places the closed-loop pole at $s = -%d$ rounded to 2 decimal places.", a, b, p)
-	ex := fmt.Sprintf("The closed-loop pole satisfies $-(%d + %d k) = -%d$. Solving gives $k = \\frac{%d - %d}{%d} = %s$.", a, b, p, p, a, b, ans)
-	return mkProblem(cid, "pp_scalar_gain", kp, q, ans, ex, meta("gain", "input/state", "state feedback uses u = -k x", "(t, x(t))", "controllable scalar continuous system", "pole placement requires a nonzero input gain b"), map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "p": strconv.Itoa(p)})
+	q := fmt.Sprintf("Um sistema escalar de estados é $\\dot{x} = -%d x + %d u$ com realimentação de estados $u = -k x$. Encontre o ganho de realimentação $k$ que posiciona o polo de malha fechada em $s = -%d$ arredondado para 2 casas decimais.", a, b, p)
+	ex := fmt.Sprintf("O polo de malha fechada satisfaz $-(%d + %d k) = -%d$. Resolvendo, obtém-se $k = \\frac{%d - %d}{%d} = %s$.", a, b, p, p, a, b, ans)
+	return mkProblem(cid, "pp_scalar_gain", kp, q, ans, ex, meta("gain", "entrada/estado", "a realimentação de estados usa u = -k x", "(t, x(t))", "sistema contínuo escalar controlável", "o posicionamento de polos exige um ganho de entrada b não nulo"), map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "p": strconv.Itoa(p)})
 }
 
 func genPolePlacementKP2(cid string, kp int) generator.Problem {
@@ -218,9 +218,9 @@ func genPolePlacementKP2(cid string, kp int) generator.Problem {
 	p1 := limit(1, 10)
 	p2 := limit(1, 10)
 	ans := p1*p2 - a0
-	q := fmt.Sprintf("A controllable canonical system has $A = \\begin{pmatrix}0 & 1 \\\\ -%d & -%d\\end{pmatrix}$ and $B = [0, 1]^T$. State feedback $u = -k_1 x_1 - k_2 x_2$ must place the closed-loop poles at $s = -%d$ and $s = -%d$. Find $k_1$.", a0, a1, p1, p2)
-	ex := fmt.Sprintf("The desired characteristic polynomial is $(s + %d)(s + %d) = s^2 + %ds + %d$. Matching the constant term to $%d + k_1$ gives $k_1 = %d - %d = %d$.", p1, p2, p1+p2, p1*p2, a0, p1*p2, a0, ans)
-	return mkProblem(cid, "pp_companion_k1", kp, q, strconv.Itoa(ans), ex, meta("gain", "input/state", "state feedback subtracts K from the companion last row", "(state space)", "controllable companion pair with desired real stable poles", "setting desired poles to the open-loop values returns k1 and k2 to zero"), map[string]string{"a0": strconv.Itoa(a0), "a1": strconv.Itoa(a1), "p1": strconv.Itoa(p1), "p2": strconv.Itoa(p2)})
+	q := fmt.Sprintf("Um sistema canônico controlável tem $A = \\begin{pmatrix}0 & 1 \\\\ -%d & -%d\\end{pmatrix}$ e $B = [0, 1]^T$. A realimentação de estados $u = -k_1 x_1 - k_2 x_2$ deve posicionar os polos de malha fechada em $s = -%d$ e $s = -%d$. Encontre $k_1$.", a0, a1, p1, p2)
+	ex := fmt.Sprintf("O polinômio característico desejado é $(s + %d)(s + %d) = s^2 + %ds + %d$. Igualando o termo constante a $%d + k_1$, obtém-se $k_1 = %d - %d = %d$.", p1, p2, p1+p2, p1*p2, a0, p1*p2, a0, ans)
+	return mkProblem(cid, "pp_companion_k1", kp, q, strconv.Itoa(ans), ex, meta("gain", "entrada/estado", "a realimentação de estados subtrai K da última linha da forma companheira", "(espaço de estados)", "par companheiro controlável com polos reais estáveis desejados", "definir os polos desejados como os valores de malha aberta retorna k1 e k2 a zero"), map[string]string{"a0": strconv.Itoa(a0), "a1": strconv.Itoa(a1), "p1": strconv.Itoa(p1), "p2": strconv.Itoa(p2)})
 }
 
 func genPolePlacementKP3(cid string, kp int) generator.Problem {
@@ -229,9 +229,9 @@ func genPolePlacementKP3(cid string, kp int) generator.Problem {
 	p1 := limit(1, 10)
 	p2 := limit(1, 10)
 	ans := p1 + p2 - a1
-	q := fmt.Sprintf("A controllable canonical system has $A = \\begin{pmatrix}0 & 1 \\\\ -%d & -%d\\end{pmatrix}$ and $B = [0, 1]^T$. State feedback $u = -k_1 x_1 - k_2 x_2$ must place the closed-loop poles at $s = -%d$ and $s = -%d$. Find $k_2$.", a0, a1, p1, p2)
-	ex := fmt.Sprintf("The desired characteristic polynomial is $s^2 + %ds + %d$. Matching the linear coefficient to $%d + k_2$ gives $k_2 = %d - %d = %d$.", p1+p2, p1*p2, a1, p1+p2, a1, ans)
-	return mkProblem(cid, "pp_companion_k2", kp, q, strconv.Itoa(ans), ex, meta("gain", "input/state", "state feedback shifts the companion matrix trace by k2", "(state space)", "controllable companion pair with desired real stable poles", "a larger desired decay sum increases k2"), map[string]string{"a0": strconv.Itoa(a0), "a1": strconv.Itoa(a1), "p1": strconv.Itoa(p1), "p2": strconv.Itoa(p2)})
+	q := fmt.Sprintf("Um sistema canônico controlável tem $A = \\begin{pmatrix}0 & 1 \\\\ -%d & -%d\\end{pmatrix}$ e $B = [0, 1]^T$. A realimentação de estados $u = -k_1 x_1 - k_2 x_2$ deve posicionar os polos de malha fechada em $s = -%d$ e $s = -%d$. Encontre $k_2$.", a0, a1, p1, p2)
+	ex := fmt.Sprintf("O polinômio característico desejado é $s^2 + %ds + %d$. Igualando o coeficiente linear a $%d + k_2$, obtemos $k_2 = %d - %d = %d$.", p1+p2, p1*p2, a1, p1+p2, a1, ans)
+	return mkProblem(cid, "pp_companion_k2", kp, q, strconv.Itoa(ans), ex, meta("gain", "entrada/estado", "a realimentação de estados desloca o traço da matriz companheira em k2", "(espaço de estados)", "par companheiro controlável com polos reais estáveis desejados", "uma soma de decaimento desejada maior aumenta k2"), map[string]string{"a0": strconv.Itoa(a0), "a1": strconv.Itoa(a1), "p1": strconv.Itoa(p1), "p2": strconv.Itoa(p2)})
 }
 
 // 47. sigctrl.ss.luenberger_observer
@@ -242,9 +242,9 @@ func genLuenbergerKP1(cid string, kp int) generator.Problem {
 	p := a + limit(1, 15)
 	val := float64(p-a) / float64(c)
 	ans := fmt2(val)
-	q := fmt.Sprintf("A scalar plant has $\\dot{x} = -%d x + b u$ and measurement $y = %d x$. A Luenberger observer uses gain $L = l$. Find $l$ so the estimation-error pole is at $s = -%d$ rounded to 2 decimal places.", a, c, p)
-	ex := fmt.Sprintf("The error dynamics have rate $-(%d + %d l)$. Setting $%d + %d l = %d$ gives $l = \\frac{%d - %d}{%d} = %s$.", a, c, a, c, p, p, a, c, ans)
-	return mkProblem(cid, "obs_scalar_gain", kp, q, ans, ex, meta("gain", "observer correction", "error dynamics are A - LC", "(state space)", "observable scalar plant with nonzero output gain", "a faster error pole requires a larger observer gain"), map[string]string{"a": strconv.Itoa(a), "c": strconv.Itoa(c), "p": strconv.Itoa(p)})
+	q := fmt.Sprintf("Uma planta escalar tem $\\dot{x} = -%d x + b u$ e medição $y = %d x$. Um observador de Luenberger usa ganho $L = l$. Encontre $l$ para que o polo do erro de estimação esteja em $s = -%d$, arredondado para 2 casas decimais.", a, c, p)
+	ex := fmt.Sprintf("A dinâmica do erro tem taxa $-(%d + %d l)$. Igualando $%d + %d l = %d$, obtemos $l = \\frac{%d - %d}{%d} = %s$.", a, c, a, c, p, p, a, c, ans)
+	return mkProblem(cid, "obs_scalar_gain", kp, q, ans, ex, meta("gain", "correção do observador", "a dinâmica do erro é A - LC", "(espaço de estados)", "planta escalar observável com ganho de saída não nulo", "um polo de erro mais rápido exige um ganho de observador maior"), map[string]string{"a": strconv.Itoa(a), "c": strconv.Itoa(c), "p": strconv.Itoa(p)})
 }
 
 func genLuenbergerKP2(cid string, kp int) generator.Problem {
@@ -253,9 +253,9 @@ func genLuenbergerKP2(cid string, kp int) generator.Problem {
 	tT := limit(1, 6)
 	val := float64(e0) * math.Exp(-float64(lam*tT))
 	ans := fmt2(val)
-	q := fmt.Sprintf("A Luenberger observer has initial estimation error %d and error decay rate %d per second. Find the error magnitude at time %d s rounded to 2 decimal places.", e0, lam, tT)
-	ex := fmt.Sprintf("The estimation error evolves as $e(t) = %d e^{-%d t}$. At $t = %d$ s this gives $%d e^{-%d} = %s$.", e0, lam, tT, e0, lam*tT, ans)
-	return mkProblem(cid, "obs_error_decay", kp, q, ans, ex, meta("state units", "estimation error", "observer error decays exponentially when A - LC is stable", "(t, e(t))", "stable observer error dynamics with decoupled scalar rate", "faster decay reduces the error toward zero sooner"), map[string]string{"e0": strconv.Itoa(e0), "lam": strconv.Itoa(lam), "T": strconv.Itoa(tT)})
+	q := fmt.Sprintf("Um observador de Luenberger tem erro de estimação inicial %d e taxa de decaimento do erro de %d por segundo. Encontre a magnitude do erro no instante %d s, arredondada para 2 casas decimais.", e0, lam, tT)
+	ex := fmt.Sprintf("O erro de estimação evolui como $e(t) = %d e^{-%d t}$. Em $t = %d$ s, isso dá $%d e^{-%d} = %s$.", e0, lam, tT, e0, lam*tT, ans)
+	return mkProblem(cid, "obs_error_decay", kp, q, ans, ex, meta("unidades de estado", "erro de estimação", "o erro do observador decai exponencialmente quando A - LC é estável", "(t, e(t))", "dinâmica estável do erro do observador com taxa escalar desacoplada", "um decaimento mais rápido reduz o erro em direção a zero mais cedo"), map[string]string{"e0": strconv.Itoa(e0), "lam": strconv.Itoa(lam), "T": strconv.Itoa(tT)})
 }
 
 func genLuenbergerKP3(cid string, kp int) generator.Problem {
@@ -265,9 +265,9 @@ func genLuenbergerKP3(cid string, kp int) generator.Problem {
 	p2 := limit(1, 10)
 	l1 := p1 + p2 - a1
 	ans := p1*p2 - a0 - l1*a1
-	q := fmt.Sprintf("A companion plant has $A = \\begin{pmatrix}0 & 1 \\\\ -%d & -%d\\end{pmatrix}$ and $C = [1, 0]$. A Luenberger observer with gain $L = [l_1, l_2]^T$ must place the error poles at $s = -%d$ and $s = -%d$. Find $l_2$.", a0, a1, p1, p2)
-	ex := fmt.Sprintf("The error characteristic polynomial is $s^2 + (%d + l_1)s + l_1 \\times %d + %d + l_2$. Matching gives $l_1 = %d + %d - %d = %d$, then $l_2 = %d \\times %d - %d - %d \\times %d = %d$.", a1, a1, a0, p1, p2, a1, l1, p1, p2, a0, l1, a1, ans)
-	return mkProblem(cid, "obs_companion_l2", kp, q, strconv.Itoa(ans), ex, meta("gain", "observer correction", "observer gain places poles of A - LC", "(state space)", "observable companion plant with measurement at first state", "an observer with poles at plant poles reduces the correction to zero"), map[string]string{"a0": strconv.Itoa(a0), "a1": strconv.Itoa(a1), "p1": strconv.Itoa(p1), "p2": strconv.Itoa(p2)})
+	q := fmt.Sprintf("Uma planta companheira tem $A = \\begin{pmatrix}0 & 1 \\\\ -%d & -%d\\end{pmatrix}$ e $C = [1, 0]$. Um observador de Luenberger com ganho $L = [l_1, l_2]^T$ deve posicionar os polos do erro em $s = -%d$ e $s = -%d$. Encontre $l_2$.", a0, a1, p1, p2)
+	ex := fmt.Sprintf("O polinômio característico do erro é $s^2 + (%d + l_1)s + l_1 \\times %d + %d + l_2$. Igualando, obtemos $l_1 = %d + %d - %d = %d$, então $l_2 = %d \\times %d - %d - %d \\times %d = %d$.", a1, a1, a0, p1, p2, a1, l1, p1, p2, a0, l1, a1, ans)
+	return mkProblem(cid, "obs_companion_l2", kp, q, strconv.Itoa(ans), ex, meta("gain", "correção do observador", "o ganho do observador posiciona os polos de A - LC", "(espaço de estados)", "planta companheira observável com medição no primeiro estado", "um observador com polos nos polos da planta reduz a correção a zero"), map[string]string{"a0": strconv.Itoa(a0), "a1": strconv.Itoa(a1), "p1": strconv.Itoa(p1), "p2": strconv.Itoa(p2)})
 }
 
 // 48. sigctrl.ss.separation_principle
@@ -278,9 +278,9 @@ func genSeparationKP1(cid string, kp int) generator.Problem {
 	q1 := limit(1, 15)
 	q2 := limit(1, 15)
 	ans := -(p1 + p2 + q1 + q2)
-	q := fmt.Sprintf("By the separation principle, state feedback places controller poles at $s = -%d$ and $s = -%d$ while an observer places estimation-error poles at $s = -%d$ and $s = -%d$. Find the sum of all four closed-loop eigenvalues.", p1, p2, q1, q2)
-	ex := fmt.Sprintf("The combined characteristic polynomial is the product $(s + %d)(s + %d)(s + %d)(s + %d)$. Its eigenvalues are $- %d$, $- %d$, $- %d$ and $- %d$, whose sum is $%d$.", p1, p2, q1, q2, p1, p2, q1, q2, ans)
-	return mkProblem(cid, "sep_pole_sum", kp, q, strconv.Itoa(ans), ex, meta("eigenvalue sum", "1/s", "eigenvalues are the negatives of the listed decay rates", "(state space)", "controller and observer designed independently for the same plant", "the combined spectrum is the union of controller and observer spectra"), map[string]string{"p1": strconv.Itoa(p1), "p2": strconv.Itoa(p2), "q1": strconv.Itoa(q1), "q2": strconv.Itoa(q2)})
+	q := fmt.Sprintf("Pelo princípio da separação, a realimentação de estados posiciona os polos do controlador em $s = -%d$ e $s = -%d$, enquanto um observador posiciona os polos do erro de estimação em $s = -%d$ e $s = -%d$. Encontre a soma de todos os quatro autovalores de malha fechada.", p1, p2, q1, q2)
+	ex := fmt.Sprintf("O polinômio característico combinado é o produto $(s + %d)(s + %d)(s + %d)(s + %d)$. Seus autovalores são $- %d$, $- %d$, $- %d$ e $- %d$, cuja soma é $%d$.", p1, p2, q1, q2, p1, p2, q1, q2, ans)
+	return mkProblem(cid, "sep_pole_sum", kp, q, strconv.Itoa(ans), ex, meta("soma dos autovalores", "1/s", "os autovalores são os opostos das taxas de decaimento listadas", "(espaço de estados)", "controlador e observador projetados independentemente para a mesma planta", "o espectro combinado é a união dos espectros do controlador e do observador"), map[string]string{"p1": strconv.Itoa(p1), "p2": strconv.Itoa(p2), "q1": strconv.Itoa(q1), "q2": strconv.Itoa(q2)})
 }
 
 func genSeparationKP2(cid string, kp int) generator.Problem {
@@ -298,9 +298,9 @@ func genSeparationKP2(cid string, kp int) generator.Problem {
 	if q2 < minRate {
 		minRate = q2
 	}
-	q := fmt.Sprintf("An output-feedback controller places state-feedback poles at $s = -%d$ and $s = -%d$ and observer poles at $s = -%d$ and $s = -%d$. Find the smallest distance in 1/s from any combined closed-loop eigenvalue to the imaginary axis.", p1, p2, q1, q2)
-	ex := fmt.Sprintf("The combined poles are the union of the two sets by the separation principle. The smallest decay rate among %d, %d, %d and %d is %d, giving distance %d from the imaginary axis.", p1, p2, q1, q2, minRate, minRate)
-	return mkProblem(cid, "sep_margin_min", kp, q, strconv.Itoa(minRate), ex, meta("1/s", "decay rate", "distance to imaginary axis is the least pole magnitude", "(state space)", "stable controller and observer spectra designed separately", "the slowest pole determines the asymptotic settling rate"), map[string]string{"p1": strconv.Itoa(p1), "p2": strconv.Itoa(p2), "q1": strconv.Itoa(q1), "q2": strconv.Itoa(q2)})
+	q := fmt.Sprintf("Um controlador por realimentação de saída posiciona os polos de realimentação de estados em $s = -%d$ e $s = -%d$ e os polos do observador em $s = -%d$ e $s = -%d$. Encontre a menor distância em 1/s de qualquer autovalor combinado de malha fechada ao eixo imaginário.", p1, p2, q1, q2)
+	ex := fmt.Sprintf("Os polos combinados são a união dos dois conjuntos pelo princípio da separação. A menor taxa de decaimento entre %d, %d, %d e %d é %d, dando distância %d do eixo imaginário.", p1, p2, q1, q2, minRate, minRate)
+	return mkProblem(cid, "sep_margin_min", kp, q, strconv.Itoa(minRate), ex, meta("1/s", "taxa de decaimento", "a distância ao eixo imaginário é a menor magnitude de polo", "(espaço de estados)", "espectros estáveis de controlador e observador projetados separadamente", "o polo mais lento determina a taxa de acomodação assintótica"), map[string]string{"p1": strconv.Itoa(p1), "p2": strconv.Itoa(p2), "q1": strconv.Itoa(q1), "q2": strconv.Itoa(q2)})
 }
 
 func genSeparationKP3(cid string, kp int) generator.Problem {
@@ -309,9 +309,9 @@ func genSeparationKP3(cid string, kp int) generator.Problem {
 	q1 := limit(1, 15)
 	q2 := limit(1, 15)
 	ans := p1 * p2 * q1 * q2
-	q := fmt.Sprintf("An output-feedback system combines state-feedback poles at $s = -%d$ and $s = -%d$ with observer poles at $s = -%d$ and $s = -%d$. Find the constant term of the combined fourth-order characteristic polynomial.", p1, p2, q1, q2)
-	ex := fmt.Sprintf("The combined polynomial is $(s + %d)(s + %d)(s + %d)(s + %d)$. Its constant term is the product $%d \\times %d \\times %d \\times %d = %d$.", p1, p2, q1, q2, p1, p2, q1, q2, ans)
-	return mkProblem(cid, "sep_char_constant", kp, q, strconv.Itoa(ans), ex, meta("constant term", "1/s^4", "constant term equals product of pole magnitudes", "(state space)", "output feedback with independently placed controller and observer poles", "all poles on the imaginary axis makes the constant term zero"), map[string]string{"p1": strconv.Itoa(p1), "p2": strconv.Itoa(p2), "q1": strconv.Itoa(q1), "q2": strconv.Itoa(q2)})
+	q := fmt.Sprintf("Um sistema por realimentação de saída combina polos de realimentação de estados em $s = -%d$ e $s = -%d$ com polos do observador em $s = -%d$ e $s = -%d$. Encontre o termo constante do polinômio característico combinado de quarta ordem.", p1, p2, q1, q2)
+	ex := fmt.Sprintf("O polinômio combinado é $(s + %d)(s + %d)(s + %d)(s + %d)$. Seu termo constante é o produto $%d \\times %d \\times %d \\times %d = %d$.", p1, p2, q1, q2, p1, p2, q1, q2, ans)
+	return mkProblem(cid, "sep_char_constant", kp, q, strconv.Itoa(ans), ex, meta("termo constante", "1/s^4", "termo constante é igual ao produto dos módulos dos polos", "(espaço de estados)", "realimentação de saída com polos do controlador e do observador posicionados independentemente", "todos os polos no eixo imaginário tornam o termo constante nulo"), map[string]string{"p1": strconv.Itoa(p1), "p2": strconv.Itoa(p2), "q1": strconv.Itoa(q1), "q2": strconv.Itoa(q2)})
 }
 
 // 49. sigctrl.ss.lyapunov_control
@@ -321,9 +321,9 @@ func genLyapunovKP1(cid string, kp int) generator.Problem {
 	q := limit(1, 30)
 	val := float64(q) / float64(2*a)
 	ans := fmt2(val)
-	qstr := fmt.Sprintf("A scalar stable system has $A = -%d$. Solve the continuous Lyapunov equation $A^T P + P A = -Q$ for $P$ when $Q = %d > 0$, rounded to 2 decimal places.", a, q)
-	ex := fmt.Sprintf("With scalar quantities, $-2 \\times %d P = -%d$, so $P = \\frac{%d}{2 \\times %d} = %s$.", a, q, q, a, ans)
-	return mkProblem(cid, "lyap_scalar_p", kp, qstr, ans, ex, meta("solution matrix", "state^2", "positive definite P certifies asymptotic stability", "(state space)", "stable scalar continuous system with positive Q", "larger Q or weaker damping increases the Lyapunov solution P"), map[string]string{"a": strconv.Itoa(a), "q": strconv.Itoa(q)})
+	qstr := fmt.Sprintf("Um sistema escalar estável tem $A = -%d$. Resolva a equação de Lyapunov contínua $A^T P + P A = -Q$ para $P$ quando $Q = %d > 0$, arredondado para 2 casas decimais.", a, q)
+	ex := fmt.Sprintf("Com grandezas escalares, $-2 \\times %d P = -%d$, logo $P = \\frac{%d}{2 \\times %d} = %s$.", a, q, q, a, ans)
+	return mkProblem(cid, "lyap_scalar_p", kp, qstr, ans, ex, meta("matriz solução", "estado^2", "P positiva definida certifica estabilidade assintótica", "(espaço de estados)", "sistema escalar contínuo estável com Q positivo", "Q maior ou amortecimento mais fraco aumenta a solução de Lyapunov P"), map[string]string{"a": strconv.Itoa(a), "q": strconv.Itoa(q)})
 }
 
 func genLyapunovKP2(cid string, kp int) generator.Problem {
@@ -333,9 +333,9 @@ func genLyapunovKP2(cid string, kp int) generator.Problem {
 	q2 := limit(1, 20)
 	val := float64(q1)/float64(2*a) + float64(q2)/float64(2*b)
 	ans := fmt2(val)
-	q := fmt.Sprintf("A diagonal stable system has $A = \\operatorname{diag}(-%d, -%d)$ and $Q = \\operatorname{diag}(%d, %d)$ in $A^T P + P A = -Q$. Find the trace of the symmetric solution matrix $P$ rounded to 2 decimal places.", a, b, q1, q2)
-	ex := fmt.Sprintf("The diagonal entries solve $P_{11} = \\frac{%d}{2 \\times %d}$ and $P_{22} = \\frac{%d}{2 \\times %d}$. Their sum is $%s$.", q1, a, q2, b, ans)
-	return mkProblem(cid, "lyap_diag_trace", kp, q, ans, ex, meta("solution matrix", "state^2", "P is symmetric and positive definite for stable diagonal A", "(state space)", "decoupled stable two-state system with diagonal Q", "a mode with zero weight q leaves its diagonal entry zero"), map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "q1": strconv.Itoa(q1), "q2": strconv.Itoa(q2)})
+	q := fmt.Sprintf("Um sistema diagonal estável tem $A = \\operatorname{diag}(-%d, -%d)$ e $Q = \\operatorname{diag}(%d, %d)$ em $A^T P + P A = -Q$. Encontre o traço da matriz solução simétrica $P$ arredondado para 2 casas decimais.", a, b, q1, q2)
+	ex := fmt.Sprintf("As entradas diagonais resolvem $P_{11} = \\frac{%d}{2 \\times %d}$ e $P_{22} = \\frac{%d}{2 \\times %d}$. A soma delas é $%s$.", q1, a, q2, b, ans)
+	return mkProblem(cid, "lyap_diag_trace", kp, q, ans, ex, meta("matriz solução", "estado^2", "P é simétrica e positiva definida para A diagonal estável", "(espaço de estados)", "sistema de dois estados desacoplado e estável com Q diagonal", "um modo com peso q nulo deixa sua entrada diagonal nula"), map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "q1": strconv.Itoa(q1), "q2": strconv.Itoa(q2)})
 }
 
 func genLyapunovKP3(cid string, kp int) generator.Problem {
@@ -345,9 +345,9 @@ func genLyapunovKP3(cid string, kp int) generator.Problem {
 	q := limit(1, 40)
 	val := float64(q) / (1.0 - a*a)
 	ans := fmt2(val)
-	qstr := fmt.Sprintf("A scalar discrete-time system has $A = %s$ with $|A| < 1$. Solve the discrete Lyapunov equation $A P A^T - P = -Q$ for $P$ when $Q = %d > 0$, rounded to 2 decimal places.", aStr, q)
-	ex := fmt.Sprintf("The scalar equation gives $(%s^2 - 1)P = -%d$, so $P = \\frac{%d}{1 - %s^2} = %s$.", aStr, q, q, aStr, ans)
-	return mkProblem(cid, "lyap_discrete_p", kp, qstr, ans, ex, meta("solution matrix", "state^2", "discrete Lyapunov equation uses A P A^T - P = -Q", "(state space)", "stable discrete-time scalar system with |A| < 1", "A approaching one makes the solution P diverge"), map[string]string{"a": aStr, "q": strconv.Itoa(q)})
+	qstr := fmt.Sprintf("Um sistema escalar de tempo discreto tem $A = %s$ com $|A| < 1$. Resolva a equação de Lyapunov discreta $A P A^T - P = -Q$ para $P$ quando $Q = %d > 0$, arredondado para 2 casas decimais.", aStr, q)
+	ex := fmt.Sprintf("A equação escalar fornece $(%s^2 - 1)P = -%d$, logo $P = \\frac{%d}{1 - %s^2} = %s$.", aStr, q, q, aStr, ans)
+	return mkProblem(cid, "lyap_discrete_p", kp, qstr, ans, ex, meta("matriz solução", "estado^2", "a equação de Lyapunov discreta usa A P A^T - P = -Q", "(espaço de estados)", "sistema escalar de tempo discreto estável com |A| < 1", "A se aproximando de um faz a solução P divergir"), map[string]string{"a": aStr, "q": strconv.Itoa(q)})
 }
 
 // 50. sigctrl.ss.kalman_hinf
@@ -359,9 +359,9 @@ func genKalmanHinfKP1(cid string, kp int) generator.Problem {
 	r := limit(1, 20)
 	val := (float64(r) / float64(b*b)) * (-float64(a) + math.Sqrt(float64(a*a)+float64(b*b*q)/float64(r)))
 	ans := fmt2(val)
-	qstr := fmt.Sprintf("A scalar continuous-time LQR problem has $A = -%d$, $B = %d$, state weight $Q = %d$ and control weight $R = %d$. Solve the scalar algebraic Riccati equation $-2 \\times %d P - \\frac{%d^2}{%d}P^2 + %d = 0$ for its positive solution $P$ rounded to 2 decimal places.", a, b, q, r, a, b, r, q)
-	ex := fmt.Sprintf("The positive root is $P = \\frac{R}{B^2}\\left(-A + \\sqrt{A^2 + \\frac{B^2 Q}{R}}\\right) = \\frac{%d}{%d}\\left(%d + \\sqrt{%d + \\frac{%d \\times %d}{%d}}\\right) = %s$.", r, b*b, a, a*a, b*b, q, r, ans)
-	return mkProblem(cid, "hinf_care_scalar", kp, qstr, ans, ex, meta("Riccati solution", "cost-to-go weight", "positive stabilizing solution of the algebraic Riccati equation", "(state space)", "scalar LQR with positive state and control weights", "increasing control weight R lowers the Riccati solution"), map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "q": strconv.Itoa(q), "r": strconv.Itoa(r)})
+	qstr := fmt.Sprintf("Um problema LQR escalar de tempo contínuo tem $A = -%d$, $B = %d$, peso de estado $Q = %d$ e peso de controle $R = %d$. Resolva a equação de Riccati algébrica escalar $-2 \\times %d P - \\frac{%d^2}{%d}P^2 + %d = 0$ para sua solução positiva $P$ arredondada para 2 casas decimais.", a, b, q, r, a, b, r, q)
+	ex := fmt.Sprintf("A raiz positiva é $P = \\frac{R}{B^2}\\left(-A + \\sqrt{A^2 + \\frac{B^2 Q}{R}}\\right) = \\frac{%d}{%d}\\left(%d + \\sqrt{%d + \\frac{%d \\times %d}{%d}}\\right) = %s$.", r, b*b, a, a*a, b*b, q, r, ans)
+	return mkProblem(cid, "hinf_care_scalar", kp, qstr, ans, ex, meta("solução de Riccati", "peso do custo futuro", "solução estabilizante positiva da equação de Riccati algébrica", "(espaço de estados)", "LQR escalar com pesos de estado e controle positivos", "aumentar o peso de controle R diminui a solução de Riccati"), map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "q": strconv.Itoa(q), "r": strconv.Itoa(r)})
 }
 
 func genKalmanHinfKP2(cid string, kp int) generator.Problem {
@@ -371,9 +371,9 @@ func genKalmanHinfKP2(cid string, kp int) generator.Problem {
 	r := limit(1, 20)
 	val := (float64(r) / float64(c*c)) * (-float64(a) + math.Sqrt(float64(a*a)+float64(c*c*q)/float64(r)))
 	ans := fmt2(val)
-	qstr := fmt.Sprintf("A scalar continuous-time Kalman-Bucy filter has plant $A = -%d$, measurement gain $C = %d$, process-noise intensity $Q = %d$ and measurement-noise intensity $R = %d$. Solve the steady-state Riccati equation $-2 \\times %d P - \\frac{%d^2}{%d}P^2 + %d = 0$ for the estimation-error variance $P$ rounded to 2 decimal places.", a, c, q, r, a, c, r, q)
-	ex := fmt.Sprintf("The positive steady-state variance is $P = \\frac{R}{C^2}\\left(-A + \\sqrt{A^2 + \\frac{C^2 Q}{R}}\\right) = \\frac{%d}{%d}\\left(%d + \\sqrt{%d + \\frac{%d \\times %d}{%d}}\\right) = %s$.", r, c*c, a, a*a, c*c, q, r, ans)
-	return mkProblem(cid, "hinf_kalman_var", kp, qstr, ans, ex, meta("variance", "state^2", "steady-state estimation error variance solves the filter Riccati equation", "(state space)", "linear Gaussian plant with white process and measurement noise", "lower measurement noise R lowers the error variance"), map[string]string{"a": strconv.Itoa(a), "c": strconv.Itoa(c), "q": strconv.Itoa(q), "r": strconv.Itoa(r)})
+	qstr := fmt.Sprintf("Um filtro de Kalman-Bucy escalar de tempo contínuo tem planta $A = -%d$, ganho de medição $C = %d$, intensidade de ruído de processo $Q = %d$ e intensidade de ruído de medição $R = %d$. Resolva a equação de Riccati de regime permanente $-2 \\times %d P - \\frac{%d^2}{%d}P^2 + %d = 0$ para a variância do erro de estimação $P$ arredondada para 2 casas decimais.", a, c, q, r, a, c, r, q)
+	ex := fmt.Sprintf("A variância positiva de regime permanente é $P = \\frac{R}{C^2}\\left(-A + \\sqrt{A^2 + \\frac{C^2 Q}{R}}\\right) = \\frac{%d}{%d}\\left(%d + \\sqrt{%d + \\frac{%d \\times %d}{%d}}\\right) = %s$.", r, c*c, a, a*a, c*c, q, r, ans)
+	return mkProblem(cid, "hinf_kalman_var", kp, qstr, ans, ex, meta("variance", "estado^2", "a variância do erro de estimação em regime permanente resolve a equação de Riccati do filtro", "(espaço de estados)", "planta linear gaussiana com ruído branco de processo e de medição", "ruído de medição R menor diminui a variância do erro"), map[string]string{"a": strconv.Itoa(a), "c": strconv.Itoa(c), "q": strconv.Itoa(q), "r": strconv.Itoa(r)})
 }
 
 func genKalmanHinfKP3(cid string, kp int) generator.Problem {
@@ -382,7 +382,7 @@ func genKalmanHinfKP3(cid string, kp int) generator.Problem {
 	msStr := fmtClean(ms)
 	val := 1.0 / ms
 	ans := fmt2(val)
-	q := fmt.Sprintf("A feedback loop has peak sensitivity magnitude $M_s = %s$. By the small-gain robustness condition, find the largest multiplicative uncertainty norm that guarantees robust stability, rounded to 2 decimal places.", msStr)
-	ex := fmt.Sprintf("Robust stability requires the uncertainty norm to stay below $1/M_s$, so the bound is $1/%s = %s$.", msStr, ans)
-	return mkProblem(cid, "hinf_uncertainty_limit", kp, q, ans, ex, meta("gain", "dimensionless", "small-gain theorem bounds uncertainty by reciprocal of closed-loop gain", "(omega, M_s)", "stable nominal loop with bounded peak sensitivity", "a larger peak sensitivity permits less model uncertainty"), map[string]string{"Ms": msStr})
+	q := fmt.Sprintf("Um laço de realimentação tem magnitude de sensibilidade de pico $M_s = %s$. Pela condição de robustez do pequeno ganho, encontre a maior norma de incerteza multiplicativa que garante estabilidade robusta, arredondada para 2 casas decimais.", msStr)
+	ex := fmt.Sprintf("A estabilidade robusta exige que a norma da incerteza fique abaixo de $1/M_s$, então o limite é $1/%s = %s$.", msStr, ans)
+	return mkProblem(cid, "hinf_uncertainty_limit", kp, q, ans, ex, meta("gain", "dimensionless", "o teorema do pequeno ganho limita a incerteza pelo recíproco do ganho de malha fechada", "(ômega, M_s)", "malha nominal estável com sensibilidade de pico limitada", "uma sensibilidade de pico maior permite menos incerteza de modelo"), map[string]string{"Ms": msStr})
 }

@@ -28,7 +28,7 @@ func pivotal3(weights [3]int, player, quota int) int {
 var cooperativeConcepts = []concept{
 	{
 		id:    "games.coop.tu_games",
-		label: "Transferable-utility coalitional games",
+		label: "Jogos de coalizão com utilidade transferível",
 		families: [3]family{
 			{
 				kind:   "coop_tu_coalition_value",
@@ -36,8 +36,8 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["a"]*p["k"] + p["b"]*p["k"]*(p["k"]-1)/2
 				},
-				question:    "A transferable-utility game assigns a coalition S the value v(S) equal to {a} times its size plus {b} times the number of unordered pairs inside S. Find v(S) for a coalition of {k} players.",
-				explanation: "The coalition has {k} members and {k}·({k}-1)/2 unordered pairs. Substituting gives {a}·{k}+{b}·{k}·({k}-1)/2 = {answer}.",
+				question:    "Um jogo de utilidade transferível atribui a uma coalizão S o valor v(S) igual a {a} vezes seu tamanho mais {b} vezes o número de pares não ordenados dentro de S. Encontre v(S) para uma coalizão de {k} jogadores.",
+				explanation: "A coalizão tem {k} membros e {k}·({k}-1)/2 pares não ordenados. Substituindo, obtém-se {a}·{k}+{b}·{k}·({k}-1)/2 = {answer}.",
 			},
 			{
 				kind:   "coop_tu_cost_saving",
@@ -45,8 +45,8 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["k"]*p["F"] - p["F"]
 				},
-				question:    "A transferable-utility cost game assigns a coalition S the cost {F} plus {m} per member. Find the cost saving from forming one coalition of {k} players relative to all {k} players acting as singletons.",
-				explanation: "Singleton costs sum to {k}·({F}+{m}) while the coalition costs {F}+{m}·{k}. Their difference is {k}·{F}-{F} = {answer}; the marginal cost {m} cancels.",
+				question:    "Um jogo de custo com utilidade transferível atribui a uma coalizão S o custo {F} mais {m} por membro. Encontre a economia de custo ao formar uma coalizão de {k} jogadores em relação a todos os {k} jogadores agindo como singletons.",
+				explanation: "Os custos dos singletons somam {k}·({F}+{m}) enquanto a coalizão custa {F}+{m}·{k}. A diferença é {k}·{F}-{F} = {answer}; o custo marginal {m} se cancela.",
 			},
 			{
 				kind:   "coop_tu_distinguished_containing",
@@ -58,14 +58,14 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return ipow(2, p["n"]-p["k"])
 				},
-				question:    "A transferable-utility game has {n} players, of whom {k} are distinguished. Find the number of coalitions that contain all {k} distinguished players.",
-				explanation: "Each of the other {n}-{k} players may be included or excluded independently, so the count is 2 to the power ({n}-{k}) = {answer}.",
+				question:    "Um jogo de utilidade transferível tem {n} jogadores, dos quais {k} são distinguidos. Encontre o número de coalizões que contêm todos os {k} jogadores distinguidos.",
+				explanation: "Cada um dos outros {n}-{k} jogadores pode ser incluído ou excluído independentemente, então a contagem é 2 elevado a ({n}-{k}) = {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.coop.core_imputations",
-		label: "Imputations and the core of a coalitional game",
+		label: "Imputações e o núcleo de um jogo de coalizão",
 		families: [3]family{
 			{
 				kind:   "coop_core_max_x3",
@@ -77,8 +77,8 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["V"] - p["v1"] - p["v2"]
 				},
-				question:    "A three-player cooperative game has grand-coalition value {V} and singleton values {v1}, {v2} and {v3}. Find the largest payoff player 3 can receive in an imputation that is efficient and individually rational for players 1 and 2.",
-				explanation: "Efficiency gives x3 = {V}-x1-x2. The smallest allowed payoffs to players 1 and 2 are {v1} and {v2}, so the largest x3 is {V}-{v1}-{v2} = {answer}, which is at least {v3}.",
+				question:    "Um jogo cooperativo de três jogadores tem valor da grande coalizão {V} e valores de singletons {v1}, {v2} e {v3}. Encontre o maior pagamento que o jogador 3 pode receber em uma imputação que seja eficiente e individualmente racional para os jogadores 1 e 2.",
+				explanation: "A eficiência dá x3 = {V}-x1-x2. Os menores pagamentos permitidos aos jogadores 1 e 2 são {v1} e {v2}, então o maior x3 é {V}-{v1}-{v2} = {answer}, que é pelo menos {v3}.",
 			},
 			{
 				kind:   "coop_core_min_x2",
@@ -86,8 +86,8 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return maxInt(p["v12"]-p["x1"], p["v2"])
 				},
-				question:    "In a three-player cooperative game the coalition of players 1 and 2 has value {v12}, player 1 receives {x1} and player 2 has singleton value {v2}. Find the smallest payoff to player 2 that satisfies both individual rationality and the core constraint for their pair coalition.",
-				explanation: "Individual rationality requires x2 at least {v2}, and the core constraint x1+x2 at least {v12} requires x2 at least {v12}-{x1}. The tighter lower bound is {answer}.",
+				question:    "Em um jogo cooperativo de três jogadores, a coalizão dos jogadores 1 e 2 tem valor {v12}, o jogador 1 recebe {x1} e o jogador 2 tem valor de singleton {v2}. Encontre o menor pagamento ao jogador 2 que satisfaz tanto a racionalidade individual quanto a restrição do núcleo para sua coalizão de par.",
+				explanation: "A racionalidade individual exige x2 pelo menos {v2}, e a restrição do núcleo x1+x2 pelo menos {v12} exige x2 pelo menos {v12}-{x1}. O limite inferior mais restritivo é {answer}.",
 			},
 			{
 				kind:   "coop_core_min_grand",
@@ -99,14 +99,14 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return 3 * p["p"] / 2
 				},
-				question:    "A symmetric three-player cooperative game gives every two-player coalition value {p}. Find the minimum integer grand-coalition value for which the equal split lies in the core.",
-				explanation: "Under the equal split a pair receives two thirds of the grand value V, and the core requires 2V/3 to be at least {p}. Thus V must be at least 3·{p}/2 = {answer}.",
+				question:    "Um jogo cooperativo simétrico de três jogadores dá a cada coalizão de dois jogadores o valor {p}. Encontre o valor mínimo inteiro da grande coalizão para o qual a divisão igualitária está no núcleo.",
+				explanation: "Sob a divisão igualitária, um par recebe dois terços do valor da grande coalizão V, e o núcleo exige que 2V/3 seja pelo menos {p}. Assim, V deve ser pelo menos 3·{p}/2 = {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.coop.bondareva_shapley",
-		label: "Balanced collections and the Bondareva-Shapley theorem",
+		label: "Coleções balanceadas e o teorema de Bondareva-Shapley",
 		families: [3]family{
 			{
 				kind:   "coop_bs_balanced_weight",
@@ -118,8 +118,8 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return 3 * p["p"] / 2
 				},
-				question:    "Consider the balanced collection that assigns weight 1/2 to each of the three two-player coalitions of a three-player game. Each pair has value {p}. Find the weighted sum of coalition values in the Bondareva-Shapley inequality.",
-				explanation: "Three pairs each carry weight 1/2 and value {p}, so the weighted sum is 3·{p}/2 = {answer}.",
+				question:    "Considere a coleção balanceada que atribui peso 1/2 a cada uma das três coalizões de dois jogadores de um jogo de três jogadores. Cada par tem valor {p}. Encontre a soma ponderada dos valores das coalizões na desigualdade de Bondareva-Shapley.",
+				explanation: "Três pares, cada um com peso 1/2 e valor {p}, então a soma ponderada é 3·{p}/2 = {answer}.",
 			},
 			{
 				kind:   "coop_bs_surplus",
@@ -131,8 +131,8 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["V"] - 3*p["p"]/2
 				},
-				question:    "A three-player game has grand-coalition value {V} and every pair has value {p}. For the balanced collection with weight 1/2 on each pair, find the grand value minus the weighted sum of pair values.",
-				explanation: "The weighted pair sum is 3·{p}/2. Subtracting it from {V} gives {answer}; a nonnegative value means this balanced inequality holds.",
+				question:    "Um jogo de três jogadores tem valor da grande coalizão {V} e cada par tem valor {p}. Para a coleção balanceada com peso 1/2 em cada par, encontre o valor da grande coalizão menos a soma ponderada dos valores dos pares.",
+				explanation: "A soma ponderada dos pares é 3·{p}/2. Subtraindo-a de {V} obtém-se {answer}; um valor não negativo significa que essa desigualdade balanceada é válida.",
 			},
 			{
 				kind:   "coop_bs_gap",
@@ -144,14 +144,14 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return maxInt(0, 3*p["p"]/2-p["V"])
 				},
-				question:    "A three-player game has pair values {p} and grand-coalition value {V}. Find the minimum increase in the grand-coalition value needed to satisfy the Bondareva-Shapley inequality for the balanced collection that puts weight 1/2 on each pair.",
-				explanation: "The inequality requires {V} to be at least 3·{p}/2. The shortfall, capped at zero, is {answer}.",
+				question:    "Um jogo de três jogadores tem valores de pares {p} e valor da grande coalizão {V}. Encontre o aumento mínimo no valor da grande coalizão necessário para satisfazer a desigualdade de Bondareva-Shapley para a coleção balanceada que coloca peso 1/2 em cada par.",
+				explanation: "A desigualdade exige que {V} seja pelo menos 3·{p}/2. A diferença, limitada a zero, é {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.coop.shapley_value",
-		label: "Shapley value and marginal contributions",
+		label: "Valor de Shapley e contribuições marginais",
 		families: [3]family{
 			{
 				kind:   "coop_shapley_3player",
@@ -165,8 +165,8 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return (2*p["v1"] + (p["v12"] - p["v2"]) + (p["v13"] - p["v3"]) + 2*(p["vN"]-p["v23"])) / 6
 				},
-				question:    "A three-player transferable-utility game has v(1)={v1}, v(2)={v2}, v(3)={v3}, v(12)={v12}, v(13)={v13}, v(23)={v23} and v(123)={vN}. Find the Shapley value of player 1.",
-				explanation: "The Shapley value of player 1 averages marginal contributions with weights determined by ordering positions. The calculation gives {answer}.",
+				question:    "Um jogo de utilidade transferível de três jogadores tem v(1)={v1}, v(2)={v2}, v(3)={v3}, v(12)={v12}, v(13)={v13}, v(23)={v23} e v(123)={vN}. Encontre o valor de Shapley do jogador 1.",
+				explanation: "O valor de Shapley do jogador 1 faz a média das contribuições marginais com pesos determinados pelas posições na ordenação. O cálculo dá {answer}.",
 			},
 			{
 				kind:   "coop_shapley_quadratic",
@@ -174,8 +174,8 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["a"] + p["b"]*p["n"]
 				},
-				question:    "An {n}-player transferable-utility game gives every coalition S the value {a} times the size of S plus {b} times the square of the size of S. Find the Shapley value of any player.",
-				explanation: "Adding a player to a coalition of size k contributes {a}+{b}·(2k+1). In a random ordering k is uniform on 0 through {n}-1, and averaging 2k+1 gives {n}. Thus each player receives {a}+{b}·{n} = {answer}.",
+				question:    "Um jogo de utilidade transferível de {n} jogadores dá a cada coalizão S o valor {a} vezes o tamanho de S mais {b} vezes o quadrado do tamanho de S. Encontre o valor de Shapley de qualquer jogador.",
+				explanation: "Adicionar um jogador a uma coalizão de tamanho k contribui com {a}+{b}·(2k+1). Em uma ordenação aleatória, k é uniforme de 0 a {n}-1, e a média de 2k+1 dá {n}. Assim, cada jogador recebe {a}+{b}·{n} = {answer}.",
 			},
 			{
 				kind:   "coop_shapley_linearity",
@@ -183,14 +183,14 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["a"] + p["b"]
 				},
-				question:    "Player 1 has Shapley value {a} in the game v and Shapley value {b} in the game w. Find player 1's Shapley value in the sum game v+w.",
-				explanation: "The Shapley value is linear in the characteristic function, so the values add: {a}+{b} = {answer}.",
+				question:    "O jogador 1 tem valor de Shapley {a} no jogo v e valor de Shapley {b} no jogo w. Encontre o valor de Shapley do jogador 1 no jogo soma v+w.",
+				explanation: "O valor de Shapley é linear na função característica, então os valores se somam: {a}+{b} = {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.coop.banzhaf_index",
-		label: "Weighted voting games and Banzhaf power index",
+		label: "Jogos de votação ponderada e índice de poder de Banzhaf",
 		families: [3]family{
 			{
 				kind:   "coop_banzhaf_pivotal_count",
@@ -204,8 +204,8 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return pivotal3([3]int{p["w1"], p["w2"], p["w3"]}, 0, p["q"])
 				},
-				question:    "A weighted voting game has player weights {w1}, {w2} and {w3} with quota {q}. Find the raw Banzhaf pivotal count of player 1, the number of coalitions of the other players for which player 1 is pivotal.",
-				explanation: "Player 1 is pivotal for a coalition of others when their combined weight is below {q} but adding {w1} reaches or exceeds {q}. Enumerating the four coalitions of players 2 and 3 gives {answer}.",
+				question:    "Um jogo de votação ponderada tem pesos de jogadores {w1}, {w2} e {w3} com quota {q}. Encontre a contagem bruta de pivô de Banzhaf do jogador 1, o número de coalizões dos outros jogadores para as quais o jogador 1 é pivô.",
+				explanation: "O jogador 1 é pivô para uma coalizão dos outros quando o peso combinado deles é menor que {q} mas adicionar {w1} atinge ou ultrapassa {q}. Enumerar as quatro coalizões dos jogadores 2 e 3 dá {answer}.",
 			},
 			{
 				kind:   "coop_banzhaf_total_pivotal",
@@ -220,8 +220,8 @@ var cooperativeConcepts = []concept{
 					w := [3]int{p["w1"], p["w2"], p["w3"]}
 					return pivotal3(w, 0, p["q"]) + pivotal3(w, 1, p["q"]) + pivotal3(w, 2, p["q"])
 				},
-				question:    "A weighted voting game has weights {w1}, {w2} and {w3} with quota {q}. Find the total raw Banzhaf pivotal count summed over all three players.",
-				explanation: "For each player, count coalitions of the other two that fall short of {q} but reach {q} when that player joins. Summing the three raw counts gives {answer}.",
+				question:    "Um jogo de votação ponderada tem pesos {w1}, {w2} e {w3} com quota {q}. Encontre a contagem bruta total de pivô de Banzhaf somada sobre todos os três jogadores.",
+				explanation: "Para cada jogador, conte as coalizões dos outros dois que ficam abaixo de {q} mas atingem {q} quando esse jogador se junta. Somando as três contagens brutas obtém-se {answer}.",
 			},
 			{
 				kind:   "coop_banzhaf_index_percent",
@@ -241,14 +241,14 @@ var cooperativeConcepts = []concept{
 					}
 					return (100*raw1 + total/2) / total
 				},
-				question:    "A weighted voting game has weights {w1}, {w2} and {w3} with quota {q}. Find player 1's normalized Banzhaf power index expressed as a percentage rounded to the nearest whole percent.",
-				explanation: "Player 1's raw pivotal count is divided by the sum of all three raw pivotal counts and multiplied by 100. Rounding to the nearest whole percent gives {answer} percent.",
+				question:    "Um jogo de votação ponderada tem pesos {w1}, {w2} e {w3} com quota {q}. Encontre o índice de poder de Banzhaf normalizado do jogador 1 expresso como porcentagem arredondada para o inteiro mais próximo.",
+				explanation: "A contagem pivotal bruta do Jogador 1 é dividida pela soma das três contagens pivotais brutas e multiplicada por 100. O arredondamento para o percentual inteiro mais próximo dá {answer} por cento.",
 			},
 		},
 	},
 	{
 		id:    "games.coop.nucleolus",
-		label: "Excess vectors and the nucleolus",
+		label: "Vetores de excesso e o nucleolus",
 		families: [3]family{
 			{
 				kind:   "coop_nuc_excess",
@@ -256,8 +256,8 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["vS"] - p["x1"] - p["x2"]
 				},
-				question:    "A coalition S has worth {vS} and an allocation gives its two members {x1} and {x2}. Find the excess e(S,x) = v(S) - x(S) of the coalition.",
-				explanation: "The coalition receives {x1}+{x2}, so its excess is {vS}-({x1}+{x2}) = {answer}.",
+				question:    "Uma coalizão S tem valor {vS} e uma alocação dá a seus dois membros {x1} e {x2}. Encontre o excesso e(S,x) = v(S) - x(S) da coalizão.",
+				explanation: "A coalizão recebe {x1}+{x2}, então seu excesso é {vS}-({x1}+{x2}) = {answer}.",
 			},
 			{
 				kind:   "coop_nuc_least_core_excess",
@@ -269,8 +269,8 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["p"] - 2*p["V"]/3
 				},
-				question:    "A symmetric three-player game has grand-coalition value {V} and every pair has value {p}. Under the equal division allocation, find the excess of a two-player coalition.",
-				explanation: "Each player receives {V}/3, so a pair receives 2·{V}/3. Its excess is {p}-2·{V}/3 = {answer}.",
+				question:    "Um jogo simétrico de três jogadores tem valor da grande coalizão {V} e todo par tem valor {p}. Sob a alocação de divisão igualitária, encontre o excesso de uma coalizão de dois jogadores.",
+				explanation: "Cada jogador recebe {V}/3, então um par recebe 2·{V}/3. Seu excesso é {p}-2·{V}/3 = {answer}.",
 			},
 			{
 				kind:   "coop_nuc_symmetric_share",
@@ -282,14 +282,14 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["V"] / p["n"]
 				},
-				question:    "In a symmetric {n}-player transferable-utility game with grand-coalition value {V}, find the payoff each player receives under the nucleolus.",
-				explanation: "Symmetry makes the nucleolus equal division of the grand value, so each of the {n} players receives {V}/{n} = {answer}.",
+				question:    "Em um jogo simétrico de {n} jogadores com utilidade transferível e valor da grande coalizão {V}, encontre o pagamento que cada jogador recebe sob o nucleolus.",
+				explanation: "A simetria faz o nucleolus ser a divisão igualitária do valor da grande coalizão, então cada um dos {n} jogadores recebe {V}/{n} = {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.coop.convex_games",
-		label: "Supermodular convex cooperative games",
+		label: "Jogos cooperativos convexos supermodulares",
 		families: [3]family{
 			{
 				kind:   "coop_convex_marginal",
@@ -297,8 +297,8 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["a"] + p["b"]*(2*p["k"]+1)
 				},
-				question:    "A convex cooperative game gives every coalition S the value {a} times its size plus {b} times the square of its size. Find the marginal contribution of a new player to an existing coalition of size {k}.",
-				explanation: "The difference v(S union i)-v(S) with |S|={k} is {a}+{b}·((k+1) squared-k squared) = {a}+{b}·(2·{k}+1) = {answer}.",
+				question:    "Um jogo cooperativo convexo dá a cada coalizão S o valor {a} vezes seu tamanho mais {b} vezes o quadrado de seu tamanho. Encontre a contribuição marginal de um novo jogador para uma coalizão existente de tamanho {k}.",
+				explanation: "A diferença v(S união i)-v(S) com |S|={k} é {a}+{b}·((k+1) ao quadrado-k ao quadrado) = {a}+{b}·(2·{k}+1) = {answer}.",
 			},
 			{
 				kind:   "coop_convex_shapley",
@@ -306,8 +306,8 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["a"] + p["b"]*p["n"]
 				},
-				question:    "An {n}-player convex game assigns coalition S the value {a} times its size plus {b} times its squared size. Find any player's Shapley value.",
-				explanation: "Averaging the increasing marginal contributions {a}+{b}·(2k+1) over k equal to 0 through {n}-1 gives {a}+{b}·{n} = {answer}.",
+				question:    "Um jogo convexo de {n} jogadores atribui à coalizão S o valor {a} vezes seu tamanho mais {b} vezes seu tamanho ao quadrado. Encontre o valor de Shapley de qualquer jogador.",
+				explanation: "Fazendo a média das contribuições marginais crescentes {a}+{b}·(2k+1) para k de 0 a {n}-1 obtém-se {a}+{b}·{n} = {answer}.",
 			},
 			{
 				kind:   "coop_convex_core_slack",
@@ -319,14 +319,14 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["b"] * p["k"] * (p["n"] - p["k"])
 				},
-				question:    "An {n}-player convex game gives coalition S value a·|S|+{b}·|S| squared and gives each player its Shapley payoff. Find the surplus of a coalition of {k} players over the value v(S) it could earn alone.",
-				explanation: "Each player receives a+{b}·{n}, so the coalition receives {k}·(a+{b}·{n}). Subtracting a·{k}+{b}·{k} squared leaves {b}·{k}·({n}-{k}) = {answer}.",
+				question:    "Um jogo convexo de {n} jogadores dá à coalizão S o valor a·|S|+{b}·|S| ao quadrado e dá a cada jogador seu pagamento de Shapley. Encontre o excedente de uma coalizão de {k} jogadores sobre o valor v(S) que ela poderia obter sozinha.",
+				explanation: "Cada jogador recebe a+{b}·{n}, então a coalizão recebe {k}·(a+{b}·{n}). Subtraindo a·{k}+{b}·{k} ao quadrado resta {b}·{k}·({n}-{k}) = {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.coop.stable_matching",
-		label: "Two-sided matching and Gale-Shapley deferred acceptance",
+		label: "Emparelhamento bilateral e aceitação diferida de Gale-Shapley",
 		families: [3]family{
 			{
 				kind:   "coop_match_partial_matching",
@@ -338,8 +338,8 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return falling(p["m"], p["n"])
 				},
-				question:    "A one-to-one matching market has {n} men and {m} women. Find the number of matchings that pair every man with a distinct woman.",
-				explanation: "The first man has {m} choices, the next has {m}-1 and so on for {n} men. This falling product equals {answer}.",
+				question:    "Um mercado de emparelhamento um a um tem {n} homens e {m} mulheres. Encontre o número de emparelhamentos que associam cada homem a uma mulher distinta.",
+				explanation: "O primeiro homem tem {m} escolhas, o próximo tem {m}-1 e assim por diante para {n} homens. Esse produto decrescente é igual a {answer}.",
 			},
 			{
 				kind:   "coop_match_blocking_pairs",
@@ -347,8 +347,8 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["n"] * (p["n"] - 1)
 				},
-				question:    "A stable matching has matched all {n} men to {n} women. Find the number of unmatched man-woman pairs that could potentially block the matching.",
-				explanation: "There are {n}·{n} man-woman pairs in total, of which {n} are matched. The remaining {n}·{n}-{n} = {answer} pairs are the candidates for blocking.",
+				question:    "Um emparelhamento estável associou todos os {n} homens a {n} mulheres. Encontre o número de pares homem-mulher não emparelhados que poderiam potencialmente bloquear o emparelhamento.",
+				explanation: "Há {n}·{n} pares homem-mulher no total, dos quais {n} estão emparelhados. Os {n}·{n}-{n} = {answer} pares restantes são os candidatos a bloquear.",
 			},
 			{
 				kind:   "coop_match_max_proposals",
@@ -356,14 +356,14 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["n"] * p["n"]
 				},
-				question:    "Gale-Shapley deferred acceptance runs with {n} men and {n} women, and no man proposes to the same woman twice. Find the upper bound on the total number of proposals.",
-				explanation: "Each of the {n} men can propose to at most {n} women once each, so the total number of proposals is at most {n}·{n} = {answer}.",
+				question:    "A aceitação diferida de Gale-Shapley é executada com {n} homens e {n} mulheres, e nenhum homem propõe à mesma mulher duas vezes. Encontre o limite superior do número total de propostas.",
+				explanation: "Cada um dos {n} homens pode propor a no máximo {n} mulheres uma vez cada, então o número total de propostas é no máximo {n}·{n} = {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.coop.top_trading_cycles",
-		label: "House allocation and top trading cycles",
+		label: "Alocação de casas e ciclos de troca principais",
 		families: [3]family{
 			{
 				kind:   "coop_ttc_remaining_agents",
@@ -375,8 +375,8 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["n"] - p["k"]
 				},
-				question:    "In a top trading cycles market with {n} agents, the first cycle identified by the algorithm contains {k} agents. Find the number of agents still waiting for a house after that cycle is removed.",
-				explanation: "The cycle assigns houses to and removes its {k} members, leaving {n}-{k} = {answer} agents.",
+				question:    "Em um mercado de ciclos de troca principais com {n} agentes, o primeiro ciclo identificado pelo algoritmo contém {k} agentes. Encontre o número de agentes que ainda aguardam uma casa após a remoção desse ciclo.",
+				explanation: "O ciclo atribui casas a seus {k} membros e os remove, deixando {n}-{k} = {answer} agentes.",
 			},
 			{
 				kind:   "coop_ttc_assignments",
@@ -388,8 +388,8 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return falling(p["m"], p["n"])
 				},
-				question:    "A house allocation problem has {m} houses and {n} agents, and each agent must receive a distinct house. Find the number of possible assignments.",
-				explanation: "The agents receive distinct houses, so the number of assignments is {m}·({m}-1)·... with {n} factors, which equals {answer}.",
+				question:    "Um problema de alocação de casas tem {m} casas e {n} agentes, e cada agente deve receber uma casa distinta. Encontre o número de atribuições possíveis.",
+				explanation: "Os agentes recebem casas distintas, então o número de atribuições é {m}·({m}-1)·... com {n} fatores, que é igual a {answer}.",
 			},
 			{
 				kind:   "coop_ttc_preference_lists",
@@ -401,14 +401,14 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return falling(p["m"], p["k"])
 				},
-				question:    "A house allocation market has {m} houses, and one top-trading-cycles participant submits an ordered list of {k} distinct houses. Find the number of possible ordered lists.",
-				explanation: "Choosing an ordered list of {k} distinct houses from {m} gives {m}·({m}-1)·... with {k} factors, which is {answer}.",
+				question:    "Um mercado de alocação de casas tem {m} casas, e um participante de ciclos de troca principais envia uma lista ordenada de {k} casas distintas. Encontre o número de listas ordenadas possíveis.",
+				explanation: "Escolher uma lista ordenada de {k} casas distintas entre {m} dá {m}·({m}-1)·... com {k} fatores, que é {answer}.",
 			},
 		},
 	},
 	{
 		id:    "games.coop.coalition_formation",
-		label: "Hedonic games and coalition structure stability",
+		label: "Jogos hedônicos e estabilidade da estrutura de coalizões",
 		families: [3]family{
 			{
 				kind:   "coop_coal_per_member",
@@ -416,8 +416,8 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["a"] + p["b"]*p["k"]
 				},
-				question:    "In a hedonic game a coalition of size {k} generates total value {a}·{k}+{b}·{k} squared and divides it equally among its members. Find each member's payoff.",
-				explanation: "Total value is {k}·({a}+{b}·{k}), so dividing equally among {k} members gives {a}+{b}·{k} = {answer}.",
+				question:    "Em um jogo hedônico, uma coalizão de tamanho {k} gera valor total {a}·{k}+{b}·{k} ao quadrado e o divide igualmente entre seus membros. Encontre o pagamento de cada membro.",
+				explanation: "O valor total é {k}·({a}+{b}·{k}), então dividir igualmente entre {k} membros dá {a}+{b}·{k} = {answer}.",
 			},
 			{
 				kind:   "coop_coal_deviation_gain",
@@ -425,8 +425,8 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return (p["B"] - p["C"]) - (p["B"] - p["C"]*p["k"])
 				},
-				question:    "A player in a coalition of size {k} receives payoff {B}-{C}·{k}. Leaving forms a singleton coalition with payoff {B}-{C}. Find the payoff gain from leaving the coalition.",
-				explanation: "The singleton payoff minus the current payoff is ({B}-{C})-({B}-{C}·{k}) = {C}·({k}-1) = {answer}.",
+				question:    "Um jogador em uma coalizão de tamanho {k} recebe pagamento {B}-{C}·{k}. Sair forma uma coalizão unitária com pagamento {B}-{C}. Encontre o ganho de pagamento ao sair da coalizão.",
+				explanation: "O pagamento unitário menos o pagamento atual é ({B}-{C})-({B}-{C}·{k}) = {C}·({k}-1) = {answer}.",
 			},
 			{
 				kind:   "coop_coal_structure_count",
@@ -438,8 +438,8 @@ var cooperativeConcepts = []concept{
 				compute: func(p map[string]int) int {
 					return p["n"] / p["k"]
 				},
-				question:    "A coalition structure partitions {n} players into disjoint coalitions of size {k}. Find the number of coalitions in the structure.",
-				explanation: "Dividing the {n} players into groups of {k} produces {n}/{k} = {answer} coalitions.",
+				question:    "Uma estrutura de coalizão particiona {n} jogadores em coalizões disjuntas de tamanho {k}. Encontre o número de coalizões na estrutura.",
+				explanation: "Dividir os {n} jogadores em grupos de {k} produz {n}/{k} = {answer} coalizões.",
 			},
 		},
 	},

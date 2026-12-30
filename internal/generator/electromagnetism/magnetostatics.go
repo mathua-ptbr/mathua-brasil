@@ -10,16 +10,16 @@ import (
 
 func magnetostaticsConcepts() []emGen {
 	return []emGen{
-		{id: "em.mag.lorentz_force", label: "Magnetic Lorentz force and cyclotron motion", gen: genLorentzForce},
-		{id: "em.mag.force_on_currents", label: "Magnetic force and torque on current loops", gen: genForceOnCurrents},
-		{id: "em.mag.biot_savart", label: "Biot-Savart law for steady currents", gen: genBiotSavart},
-		{id: "em.mag.ampere_law", label: "Ampere's circuital law and magnetostatic curl", gen: genAmpereLaw},
-		{id: "em.mag.vector_potential", label: "Magnetic vector potential and Coulomb gauge", gen: genVectorPotential},
-		{id: "em.mag.magnetic_dipoles", label: "Magnetic dipole moments and far fields", gen: genMagneticDipoles},
-		{id: "em.mag.magnetization_bound", label: "Magnetization and bound currents", gen: genMagnetizationBound},
-		{id: "em.mag.auxiliary_field_h", label: "Auxiliary magnetic field H and linear media", gen: genAuxiliaryFieldH},
-		{id: "em.mag.magnetic_boundary", label: "Magnetostatic boundary conditions across media", gen: genMagneticBoundary},
-		{id: "em.mag.ferromagnetism", label: "Paramagnetism, diamagnetism and ferromagnetism", gen: genFerromagnetism},
+		{id: "em.mag.lorentz_force", label: "Força magnética de Lorentz e movimento ciclotrônico", gen: genLorentzForce},
+		{id: "em.mag.force_on_currents", label: "Força e torque magnéticos em espiras de corrente", gen: genForceOnCurrents},
+		{id: "em.mag.biot_savart", label: "Lei de Biot-Savart para correntes estacionárias", gen: genBiotSavart},
+		{id: "em.mag.ampere_law", label: "Lei circuital de Ampère e rotacional magnetostático", gen: genAmpereLaw},
+		{id: "em.mag.vector_potential", label: "Potencial vetor magnético e calibre de Coulomb", gen: genVectorPotential},
+		{id: "em.mag.magnetic_dipoles", label: "Momentos de dipolo magnético e campos distantes", gen: genMagneticDipoles},
+		{id: "em.mag.magnetization_bound", label: "Magnetização e correntes ligadas", gen: genMagnetizationBound},
+		{id: "em.mag.auxiliary_field_h", label: "Campo magnético auxiliar H e meios lineares", gen: genAuxiliaryFieldH},
+		{id: "em.mag.magnetic_boundary", label: "Condições de contorno magnetostáticas entre meios", gen: genMagneticBoundary},
+		{id: "em.mag.ferromagnetism", label: "Paramagnetismo, diamagnetismo e ferromagnetismo", gen: genFerromagnetism},
 	}
 }
 
@@ -34,15 +34,15 @@ func genLorentzForce(kp int) generator.Problem {
 		fMn := float64(qUc*vKms*bMt) * 1e-3 * math.Sin(deg2rad(float64(theta)))
 		ansStr := fmt2(fMn)
 		return makeProblem("mag_lorentz_force", kp,
-			fmt.Sprintf(`A particle of charge $q = %d\,\mu\text{C}$ moves at %d km/s through a uniform magnetic field of magnitude %d mT at an angle of %d degrees to the field. Compute the magnitude of the magnetic Lorentz force on the particle in millinewtons (mN). Round to 2 decimal places.`, qUc, vKms, bMt, theta),
+			fmt.Sprintf(`Uma partícula de carga $q = %d\,\mu\text{C}$ se move a %d km/s através de um campo magnético uniforme de módulo %d mT formando um ângulo de %d graus com o campo. Calcule o módulo da força magnética de Lorentz sobre a partícula em milinewtons (mN). Arredonde para 2 casas decimais.`, qUc, vKms, bMt, theta),
 			ansStr,
-			fmt.Sprintf(`Using $F_B = |q| v B \sin\theta = (%d \times 10^{-6}\text{ C})(%d \times 10^3\text{ m/s})(%d \times 10^{-3}\text{ T})\sin(%d^\circ)$ gives $F_B = %s$ mN.`, qUc, vKms, bMt, theta, ansStr),
+			fmt.Sprintf(`Usando $F_B = |q| v B \sin\theta = (%d \times 10^{-6}\text{ C})(%d \times 10^3\text{ m/s})(%d \times 10^{-3}\text{ T})\sin(%d^\circ)$ obtém-se $F_B = %s$ mN.`, qUc, vKms, bMt, theta, ansStr),
 			physicsMeta{
 				unit: "mN", dimension: "M L T^-2",
-				signConvention: "magnitude of q(v x B) using right-hand rule",
-				coordinates:    "angle theta between velocity v and uniform field B",
-				modelValidity:  "point charge moving in a uniform magnetic field (zero work done)",
-				limitingCase:   "F_B = 0 for parallel motion theta = 0; maximum at theta = 90 degrees",
+				signConvention: "módulo de q(v x B) usando a regra da mão direita",
+				coordinates:    "ângulo teta entre a velocidade v e o campo uniforme B",
+				modelValidity:  "carga puntiforme em movimento num campo magnético uniforme (trabalho nulo)",
+				limitingCase:   "F_B = 0 para movimento paralelo teta = 0; máximo em teta = 90 graus",
 			},
 			map[string]string{"q_uC": strconv.Itoa(qUc), "v_kms": strconv.Itoa(vKms), "B_mT": strconv.Itoa(bMt), "theta_deg": strconv.Itoa(theta)},
 		)
@@ -55,15 +55,15 @@ func genLorentzForce(kp int) generator.Problem {
 		rCm := (float64(m26) * 1e-26) * (float64(v5) * 1e5) / (1.6e-19 * (float64(bMt) * 1e-3)) * 100.0
 		ansStr := fmt2(rCm)
 		return makeProblem("mag_lorentz_cyclotron", kp,
-			fmt.Sprintf(`A singly charged ion ($q = 1.6 \times 10^{-19}\text{ C}$) of mass $%d \times 10^{-26}\text{ kg}$ enters a uniform %d mT magnetic field perpendicularly at speed $%d \times 10^5\text{ m/s}$. Compute its circular cyclotron orbit radius in centimeters (cm). Round to 2 decimal places.`, m26, bMt, v5),
+			fmt.Sprintf(`Um íon com carga única ($q = 1.6 \times 10^{-19}\text{ C}$) de massa $%d \times 10^{-26}\text{ kg}$ entra perpendicularmente num campo magnético uniforme de %d mT com velocidade $%d \times 10^5\text{ m/s}$. Calcule o raio da órbita circular ciclotrônica em centímetros (cm). Arredonde para 2 casas decimais.`, m26, bMt, v5),
 			ansStr,
-			fmt.Sprintf(`Setting $|q|vB = mv^2/r$ yields $r = mv/(|q|B) = (%d \times 10^{-26})(%d \times 10^5) / ((1.6 \times 10^{-19})(%d \times 10^{-3})) = %s$ cm.`, m26, v5, bMt, ansStr),
+			fmt.Sprintf(`Igualando $|q|vB = mv^2/r$ obtém-se $r = mv/(|q|B) = (%d \times 10^{-26})(%d \times 10^5) / ((1.6 \times 10^{-19})(%d \times 10^{-3})) = %s$ cm.`, m26, v5, bMt, ansStr),
 			physicsMeta{
 				unit: "cm", dimension: "L",
-				signConvention: "positive orbit radius for perpendicular injection",
-				coordinates:    "circular orbit in plane perpendicular to uniform B",
-				modelValidity:  "non-relativistic cyclotron motion (v << c)",
-				limitingCase:   "r grows linearly with momentum mv and shrinks inversely with B",
+				signConvention: "raio de órbita positivo para injeção perpendicular",
+				coordinates:    "órbita circular no plano perpendicular ao campo B uniforme",
+				modelValidity:  "movimento ciclotrônico não relativístico (v << c)",
+				limitingCase:   "r cresce linearmente com o momento mv e diminui inversamente com B",
 			},
 			map[string]string{"m_1e26kg": strconv.Itoa(m26), "B_mT": strconv.Itoa(bMt), "v_1e5ms": strconv.Itoa(v5)},
 		)
@@ -74,15 +74,15 @@ func genLorentzForce(kp int) generator.Problem {
 		vKms := (float64(eKvm) * 1e3) / (float64(bMt) * 1e-3) / 1000.0
 		ansStr := fmt2(vKms)
 		return makeProblem("mag_lorentz_selector", kp,
-			fmt.Sprintf(`A crossed-field velocity selector applies a uniform electric field of %d kV/m perpendicular to a uniform magnetic field of %d mT. Compute the speed of undeflected charged particles passing straight through the selector in km/s. Round to 2 decimal places.`, eKvm, bMt),
+			fmt.Sprintf(`Um seletor de velocidades de campos cruzados aplica um campo elétrico uniforme de %d kV/m perpendicular a um campo magnético uniforme de %d mT. Calcule a velocidade de partículas carregadas não desviadas que passam em linha reta pelo seletor em km/s. Arredonde para 2 casas decimais.`, eKvm, bMt),
 			ansStr,
-			fmt.Sprintf(`Zero net Lorentz force requires $qE = qvB$, giving $v = E/B = (%d \times 10^3\text{ V/m}) / (%d \times 10^{-3}\text{ T}) = %s$ km/s, independent of $q$ and $m$.`, eKvm, bMt, ansStr),
+			fmt.Sprintf(`Força de Lorentz resultante nula exige $qE = qvB$, resultando em $v = E/B = (%d \times 10^3\text{ V/m}) / (%d \times 10^{-3}\text{ T}) = %s$ km/s, independente de $q$ e $m$.`, eKvm, bMt, ansStr),
 			physicsMeta{
 				unit: "km/s", dimension: "L T^-1",
-				signConvention: "selected speed along E x B direction",
-				coordinates:    "mutually orthogonal E, B and beam velocity v",
-				modelValidity:  "crossed uniform fields with v = E/B < c",
-				limitingCase:   "independent of particle charge sign or mass",
+				signConvention: "velocidade selecionada ao longo da direção E x B",
+				coordinates:    "E, B e velocidade do feixe v mutuamente ortogonais",
+				modelValidity:  "campos uniformes cruzados com v = E/B < c",
+				limitingCase:   "independente do sinal da carga ou da massa da partícula",
 			},
 			map[string]string{"E_kVm": strconv.Itoa(eKvm), "B_mT": strconv.Itoa(bMt)},
 		)
@@ -100,15 +100,15 @@ func genForceOnCurrents(kp int) generator.Problem {
 		fMn := float64(curr) * (float64(lenCm) / 100.0) * float64(bMt) * math.Sin(deg2rad(float64(theta)))
 		ansStr := fmt2(fMn)
 		return makeProblem("mag_curr_wire_force", kp,
-			fmt.Sprintf(`A straight rigid wire of length %d cm carries steady current %d A through a uniform %d mT magnetic field at angle %d degrees to the field lines. Compute the magnitude of the magnetic force on the wire in millinewtons (mN). Round to 2 decimal places.`, lenCm, curr, bMt, theta),
+			fmt.Sprintf(`Um fio rígido reto de comprimento %d cm conduz corrente estacionária de %d A através de um campo magnético uniforme de %d mT formando um ângulo de %d graus com as linhas de campo. Calcule o módulo da força magnética sobre o fio em milinewtons (mN). Arredonde para 2 casas decimais.`, lenCm, curr, bMt, theta),
 			ansStr,
-			fmt.Sprintf(`Applying $F = I L B \sin\theta = (%d\text{ A})(%s\text{ m})(%d \times 10^{-3}\text{ T})\sin(%d^\circ)$ gives $F = %s$ mN.`, curr, fmt2(float64(lenCm)/100.0), bMt, theta, ansStr),
+			fmt.Sprintf(`Aplicando $F = I L B \sin\theta = (%d\text{ A})(%s\text{ m})(%d \times 10^{-3}\text{ T})\sin(%d^\circ)$ obtém-se $F = %s$ mN.`, curr, fmt2(float64(lenCm)/100.0), bMt, theta, ansStr),
 			physicsMeta{
 				unit: "mN", dimension: "M L T^-2",
-				signConvention: "force direction follows I(L x B) right-hand rule",
-				coordinates:    "straight wire segment at angle theta to uniform B",
-				modelValidity:  "steady current in a uniform magnetic field",
-				limitingCase:   "F = 0 when wire is parallel to B; F = I L B when perpendicular",
+				signConvention: "a direção da força segue a regra da mão direita I(L x B)",
+				coordinates:    "segmento de fio reto formando ângulo teta com o campo B uniforme",
+				modelValidity:  "corrente estacionária em um campo magnético uniforme",
+				limitingCase:   "F = 0 quando o fio é paralelo a B; F = I L B quando perpendicular",
 			},
 			map[string]string{"L_cm": strconv.Itoa(lenCm), "I_A": strconv.Itoa(curr), "B_mT": strconv.Itoa(bMt), "theta_deg": strconv.Itoa(theta)},
 		)
@@ -122,15 +122,15 @@ func genForceOnCurrents(kp int) generator.Problem {
 		tauMnm := float64(turns*curr*areaCm2*bMt) * 1e-4 * math.Sin(deg2rad(float64(theta)))
 		ansStr := fmt2(tauMnm)
 		return makeProblem("mag_curr_loop_torque", kp,
-			fmt.Sprintf(`A planar coil of %d turns and area %d $\text{cm}^2$ carries steady current %d A in a uniform %d mT magnetic field. The coil's area normal makes an angle of %d degrees with the field. Compute the magnitude of the magnetic torque on the coil in $\text{mN}\cdot\text{m}$. Round to 2 decimal places.`, turns, areaCm2, curr, bMt, theta),
+			fmt.Sprintf(`Uma bobina plana de %d espiras e área %d $\text{cm}^2$ conduz uma corrente estacionária de %d A em um campo magnético uniforme de %d mT. A normal à área da bobina forma um ângulo de %d graus com o campo. Calcule o módulo do torque magnético sobre a bobina em $\text{mN}\cdot\text{m}$. Arredonde para 2 casas decimais.`, turns, areaCm2, curr, bMt, theta),
 			ansStr,
-			fmt.Sprintf(`Magnetic torque is $\tau = N I A B \sin\theta = (%d)(%d\text{ A})(%d \times 10^{-4}\text{ m}^2)(%d \times 10^{-3}\text{ T})\sin(%d^\circ) = %s$ $\text{mN}\cdot\text{m}$.`, turns, curr, areaCm2, bMt, theta, ansStr),
+			fmt.Sprintf(`O torque magnético é $\tau = N I A B \sin\theta = (%d)(%d\text{ A})(%d \times 10^{-4}\text{ m}^2)(%d \times 10^{-3}\text{ T})\sin(%d^\circ) = %s$ $\text{mN}\cdot\text{m}$.`, turns, curr, areaCm2, bMt, theta, ansStr),
 			physicsMeta{
 				unit: "mN m", dimension: "M L^2 T^-2",
-				signConvention: "torque tau = mu x B rotates normal n-hat toward B",
-				coordinates:    "angle theta between loop area normal and uniform field B",
-				modelValidity:  "rigid planar current coil in uniform magnetic field",
-				limitingCase:   "tau = 0 when normal aligns with B; peaks when loop plane is parallel to B",
+				signConvention: "torque tau = mu x B gira a normal n-hat em direção a B",
+				coordinates:    "ângulo theta entre a normal à área da espira e o campo uniforme B",
+				modelValidity:  "bobina de corrente plana rígida em campo magnético uniforme",
+				limitingCase:   "tau = 0 quando a normal se alinha com B; máximo quando o plano da espira é paralelo a B",
 			},
 			map[string]string{"N": strconv.Itoa(turns), "A_cm2": strconv.Itoa(areaCm2), "I_A": strconv.Itoa(curr), "B_mT": strconv.Itoa(bMt), "theta_deg": strconv.Itoa(theta)},
 		)
@@ -142,15 +142,15 @@ func genForceOnCurrents(kp int) generator.Problem {
 		fPerL := 20.0 * float64(i1*i2) / float64(dCm)
 		ansStr := fmt2(fPerL)
 		return makeProblem("mag_curr_parallel_wires", kp,
-			fmt.Sprintf(`Two long straight parallel wires separated by %d cm carry steady currents $I_1 = %d\text{ A}$ and $I_2 = %d\text{ A}$ in the same direction. Using $\mu_0/(2\pi) = 2 \times 10^{-7}\text{ T}\cdot\text{m/A}$, compute the magnitude of the attractive magnetic force per unit length between the wires in $\mu\text{N/m}$. Round to 2 decimal places.`, dCm, i1, i2),
+			fmt.Sprintf(`Dois fios retos paralelos longos separados por %d cm conduzem correntes estacionárias $I_1 = %d\text{ A}$ e $I_2 = %d\text{ A}$ no mesmo sentido. Usando $\mu_0/(2\pi) = 2 \times 10^{-7}\text{ T}\cdot\text{m/A}$, calcule o módulo da força magnética atrativa por unidade de comprimento entre os fios em $\mu\text{N/m}$. Arredonde para 2 casas decimais.`, dCm, i1, i2),
 			ansStr,
-			fmt.Sprintf(`Applying $F/L = \mu_0 I_1 I_2 / (2\pi d) = (2 \times 10^{-7})(%d)(%d) / (%s\text{ m})$ gives %s $\mu\text{N/m}$.`, i1, i2, fmt2(float64(dCm)/100.0), ansStr),
+			fmt.Sprintf(`Aplicando $F/L = \mu_0 I_1 I_2 / (2\pi d) = (2 \times 10^{-7})(%d)(%d) / (%s\text{ m})$ obtém-se %s $\mu\text{N/m}$.`, i1, i2, fmt2(float64(dCm)/100.0), ansStr),
 			physicsMeta{
 				unit: "uN/m", dimension: "M T^-2",
-				signConvention: "attractive for parallel currents; repulsive for antiparallel currents",
-				coordinates:    "perpendicular separation d between parallel infinite wires",
-				modelValidity:  "wire length L >> d with steady currents in vacuum",
-				limitingCase:   "force per length decays as 1/d",
+				signConvention: "atrativa para correntes paralelas; repulsiva para correntes antiparalelas",
+				coordinates:    "separação perpendicular d entre fios paralelos infinitos",
+				modelValidity:  "comprimento do fio L >> d com correntes estacionárias no vácuo",
+				limitingCase:   "força por comprimento decai como 1/d",
 			},
 			map[string]string{"d_cm": strconv.Itoa(dCm), "I1_A": strconv.Itoa(i1), "I2_A": strconv.Itoa(i2)},
 		)
@@ -166,15 +166,15 @@ func genBiotSavart(kp int) generator.Problem {
 		bUt := 20.0 * float64(curr) / float64(rCm)
 		ansStr := fmt2(bUt)
 		return makeProblem("mag_bs_straight_wire", kp,
-			fmt.Sprintf(`A very long straight wire carries steady current %d A in vacuum. Using $\mu_0/(2\pi) = 2 \times 10^{-7}\text{ T}\cdot\text{m/A}$, compute the magnetic field magnitude at perpendicular distance %d cm from the wire in microteslas ($\mu\text{T}$). Round to 2 decimal places.`, curr, rCm),
+			fmt.Sprintf(`Um fio reto muito longo conduz uma corrente estacionária de %d A no vácuo. Usando $\mu_0/(2\pi) = 2 \times 10^{-7}\text{ T}\cdot\text{m/A}$, calcule o módulo do campo magnético a uma distância perpendicular de %d cm do fio em microteslas ($\mu\text{T}$). Arredonde para 2 casas decimais.`, curr, rCm),
 			ansStr,
-			fmt.Sprintf(`By the Biot-Savart law for an infinite wire, $B = \mu_0 I / (2\pi r) = (2 \times 10^{-7})(%d) / (%s\text{ m}) = %s$ $\mu\text{T}$.`, curr, fmt2(float64(rCm)/100.0), ansStr),
+			fmt.Sprintf(`Pela lei de Biot-Savart para um fio infinito, $B = \mu_0 I / (2\pi r) = (2 \times 10^{-7})(%d) / (%s\text{ m}) = %s$ $\mu\text{T}$.`, curr, fmt2(float64(rCm)/100.0), ansStr),
 			physicsMeta{
 				unit: "uT", dimension: "M T^-2 I^-1",
-				signConvention: "azimuthal field direction given by right-hand grip rule around current",
-				coordinates:    "cylindrical radial distance r from wire axis",
-				modelValidity:  "long straight steady-current wire in vacuum (L >> r)",
-				limitingCase:   "B decays as 1/r as r -> infinity",
+				signConvention: "direção azimutal do campo dada pela regra da mão direita em torno da corrente",
+				coordinates:    "distância radial cilíndrica r do eixo do fio",
+				modelValidity:  "fio reto longo com corrente estacionária no vácuo (L >> r)",
+				limitingCase:   "B decai como 1/r quando r -> infinito",
 			},
 			map[string]string{"I_A": strconv.Itoa(curr), "r_cm": strconv.Itoa(rCm)},
 		)
@@ -186,15 +186,15 @@ func genBiotSavart(kp int) generator.Problem {
 		bUt := 10.0 * float64(curr) * deg2rad(float64(phiDeg)) / float64(rCm)
 		ansStr := fmt2(bUt)
 		return makeProblem("mag_bs_circular_arc", kp,
-			fmt.Sprintf(`A circular wire arc of radius %d cm subtends a central angle of %d degrees and carries steady current %d A (with straight radial leads pointing away from the center). Using $\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}$, compute the magnetic field magnitude at the center of curvature in $\mu\text{T}$. Round to 2 decimal places.`, rCm, phiDeg, curr),
+			fmt.Sprintf(`Um arco circular de fio de raio %d cm subentende um ângulo central de %d graus e conduz uma corrente estacionária de %d A (com terminais radiais retos apontando para fora do centro). Usando $\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}$, calcule o módulo do campo magnético no centro de curvatura em $\mu\text{T}$. Arredonde para 2 casas decimais.`, rCm, phiDeg, curr),
 			ansStr,
-			fmt.Sprintf(`Radial leads contribute zero field at the center. Converting %d degrees to radians and applying $B = \mu_0 I \phi / (4\pi R)$ with $R = %s$ m gives $B = %s$ $\mu\text{T}$.`, phiDeg, fmt2(float64(rCm)/100.0), ansStr),
+			fmt.Sprintf(`Os terminais radiais contribuem com campo nulo no centro. Convertendo %d graus para radianos e aplicando $B = \mu_0 I \phi / (4\pi R)$ com $R = %s$ m obtém-se $B = %s$ $\mu\text{T}$.`, phiDeg, fmt2(float64(rCm)/100.0), ansStr),
 			physicsMeta{
 				unit: "uT", dimension: "M T^-2 I^-1",
-				signConvention: "field perpendicular to arc plane via right-hand curl rule",
-				coordinates:    "center of curvature of circular arc of radius R",
-				modelValidity:  "steady filamentary current arc in vacuum",
-				limitingCase:   "reduces to full-loop center field mu_0 I / (2R) at phi = 360 degrees",
+				signConvention: "campo perpendicular ao plano do arco pela regra da mão direita",
+				coordinates:    "centro de curvatura do arco circular de raio R",
+				modelValidity:  "arco de corrente filamentar estacionária no vácuo",
+				limitingCase:   "reduz-se ao campo no centro da espira completa mu_0 I / (2R) em phi = 360 graus",
 			},
 			map[string]string{"R_cm": strconv.Itoa(rCm), "phi_deg": strconv.Itoa(phiDeg), "I_A": strconv.Itoa(curr)},
 		)
@@ -208,15 +208,15 @@ func genBiotSavart(kp int) generator.Problem {
 		bUt := (float64(turns) * constMu0 * float64(curr) * rM * rM / (2.0 * math.Pow(zM*zM+rM*rM, 1.5))) * 1e6
 		ansStr := fmt2(bUt)
 		return makeProblem("mag_bs_loop_axis", kp,
-			fmt.Sprintf(`A circular coil of %d tightly wound turns and radius %d cm carries steady current %d A in vacuum. Using $\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}$, compute the axial magnetic field magnitude at distance $z = %d\text{ cm}$ along the symmetry axis in $\mu\text{T}$. Round to 2 decimal places.`, turns, rCm, curr, zCm),
+			fmt.Sprintf(`Uma bobina circular de %d espiras firmemente enroladas e raio %d cm conduz uma corrente estacionária de %d A no vácuo. Usando $\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}$, calcule o módulo do campo magnético axial a uma distância $z = %d\text{ cm}$ ao longo do eixo de simetria em $\mu\text{T}$. Arredonde para 2 casas decimais.`, turns, rCm, curr, zCm),
 			ansStr,
-			fmt.Sprintf(`By Biot-Savart on the loop axis, $B_z = N \mu_0 I R^2 / (2(z^2 + R^2)^{3/2})$. Substituting $R = %s$ m and $z = %s$ m yields $B_z = %s$ $\mu\text{T}$.`, fmt2(rM), fmt2(zM), ansStr),
+			fmt.Sprintf(`Pela lei de Biot-Savart no eixo da espira, $B_z = N \mu_0 I R^2 / (2(z^2 + R^2)^{3/2})$. Substituindo $R = %s$ m e $z = %s$ m obtém-se $B_z = %s$ $\mu\text{T}$.`, fmt2(rM), fmt2(zM), ansStr),
 			physicsMeta{
 				unit: "uT", dimension: "M T^-2 I^-1",
-				signConvention: "axial field along loop normal given by right-hand rule",
-				coordinates:    "cylindrical symmetry axis z perpendicular to coil plane",
-				modelValidity:  "thin circular steady-current coil in vacuum",
-				limitingCase:   "peaks at z = 0 as N mu_0 I/(2R); decays as dipole 1/z^3 for z >> R",
+				signConvention: "campo axial ao longo da normal da espira dado pela regra da mão direita",
+				coordinates:    "eixo de simetria cilíndrica z perpendicular ao plano da bobina",
+				modelValidity:  "bobina circular fina com corrente estacionária no vácuo",
+				limitingCase:   "máximo em z = 0 como N mu_0 I/(2R); decai como dipolo 1/z^3 para z >> R",
 			},
 			map[string]string{"N": strconv.Itoa(turns), "R_cm": strconv.Itoa(rCm), "I_A": strconv.Itoa(curr), "z_cm": strconv.Itoa(zCm)},
 		)
@@ -236,15 +236,15 @@ func genAmpereLaw(kp int) generator.Problem {
 		circ := constMu0 * float64(i1-i2) * 1e6
 		ansStr := fmt2(circ)
 		return makeProblem("mag_amp_circulation", kp,
-			fmt.Sprintf(`An oriented closed Amperian loop encloses two long wires carrying steady currents $I_1 = %d\text{ A}$ in the positive right-hand direction and $I_2 = %d\text{ A}$ in the opposite direction, while a third wire carrying $I_3 = %d\text{ A}$ lies outside the loop. Using $\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}$, compute the closed line integral $\oint \mathbf{B}\cdot d\mathbf{l}$ in $\mu\text{T}\cdot\text{m}$. Round to 2 decimal places.`, i1, i2, i3),
+			fmt.Sprintf(`Uma curva amperiana fechada orientada envolve dois fios longos conduzindo correntes estacionárias $I_1 = %d\text{ A}$ no sentido positivo da regra da mão direita e $I_2 = %d\text{ A}$ no sentido oposto, enquanto um terceiro fio conduzindo $I_3 = %d\text{ A}$ está fora da curva. Usando $\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}$, calcule a integral de linha fechada $\oint \mathbf{B}\cdot d\mathbf{l}$ em $\mu\text{T}\cdot\text{m}$. Arredonde para 2 casas decimais.`, i1, i2, i3),
 			ansStr,
-			fmt.Sprintf(`Only enclosed currents contribute: $I_{\text{enc}} = %d - %d = %d$ A. Ampere's law gives $\oint \mathbf{B}\cdot d\mathbf{l} = \mu_0 I_{\text{enc}} = %s$ $\mu\text{T}\cdot\text{m}$.`, i1, i2, i1-i2, ansStr),
+			fmt.Sprintf(`Apenas correntes enlaçadas contribuem: $I_{\text{enc}} = %d - %d = %d$ A. A lei de Ampère dá $\oint \mathbf{B}\cdot d\mathbf{l} = \mu_0 I_{\text{enc}} = %s$ $\mu\text{T}\cdot\text{m}$.`, i1, i2, i1-i2, ansStr),
 			physicsMeta{
 				unit: "uT m", dimension: "M L T^-2 I^-1",
-				signConvention: "currents piercing surface along right-hand normal are positive",
-				coordinates:    "closed oriented Amperian contour in 3D space",
-				modelValidity:  "steady magnetostatic currents (div J = 0)",
-				limitingCase:   "external wire I_3 contributes zero net circulation",
+				signConvention: "correntes que atravessam a superfície ao longo da normal da regra da mão direita são positivas",
+				coordinates:    "contorno amperiano fechado e orientado no espaço 3D",
+				modelValidity:  "correntes magnetostáticas estacionárias (div J = 0)",
+				limitingCase:   "o fio externo I_3 contribui com circulação líquida nula",
 			},
 			map[string]string{"I1_A": strconv.Itoa(i1), "I2_A": strconv.Itoa(i2), "I3_A": strconv.Itoa(i3)},
 		)
@@ -256,15 +256,15 @@ func genAmpereLaw(kp int) generator.Problem {
 		bMt := 0.2 * float64(curr*rSmallMm) / float64(rBigMm*rBigMm)
 		ansStr := fmt2(bMt)
 		return makeProblem("mag_amp_inside_wire", kp,
-			fmt.Sprintf(`A long solid cylindrical conductor of radius %d mm carries uniform steady current %d A. Using $\mu_0/(2\pi) = 2 \times 10^{-7}\text{ T}\cdot\text{m/A}$, compute the magnetic field magnitude inside the wire at radial distance %d mm from the axis in milliteslas (mT). Round to 2 decimal places.`, rBigMm, curr, rSmallMm),
+			fmt.Sprintf(`Um longo condutor cilíndrico maciço de raio %d mm transporta uma corrente estacionária uniforme de %d A. Usando $\mu_0/(2\pi) = 2 \times 10^{-7}\text{ T}\cdot\text{m/A}$, calcule o módulo do campo magnético no interior do fio a uma distância radial de %d mm do eixo, em militeslas (mT). Arredonde para 2 casas decimais.`, rBigMm, curr, rSmallMm),
 			ansStr,
-			fmt.Sprintf(`Enclosed current is $I(r^2/R^2)$, so Ampere's law gives $B(r) = \mu_0 I r / (2\pi R^2) = (2 \times 10^{-7})(%d)(%d \times 10^{-3}) / (%d \times 10^{-3})^2 = %s$ mT.`, curr, rSmallMm, rBigMm, ansStr),
+			fmt.Sprintf(`A corrente enlaçada é $I(r^2/R^2)$, então a lei de Ampère dá $B(r) = \mu_0 I r / (2\pi R^2) = (2 \times 10^{-7})(%d)(%d \times 10^{-3}) / (%d \times 10^{-3})^2 = %s$ mT.`, curr, rSmallMm, rBigMm, ansStr),
 			physicsMeta{
 				unit: "mT", dimension: "M T^-2 I^-1",
-				signConvention: "azimuthal field following right-hand rule with current",
-				coordinates:    "cylindrical radial coordinate r < R inside wire",
-				modelValidity:  "uniform steady current density in long cylindrical conductor",
-				limitingCase:   "B(0) = 0 on axis; matches exterior field at r = R",
+				signConvention: "campo azimutal seguindo a regra da mão direita com a corrente",
+				coordinates:    "coordenada radial cilíndrica r < R no interior do fio",
+				modelValidity:  "densidade de corrente estacionária uniforme em condutor cilíndrico longo",
+				limitingCase:   "B(0) = 0 no eixo; coincide com o campo exterior em r = R",
 			},
 			map[string]string{"R_mm": strconv.Itoa(rBigMm), "I_A": strconv.Itoa(curr), "r_mm": strconv.Itoa(rSmallMm)},
 		)
@@ -276,15 +276,15 @@ func genAmpereLaw(kp int) generator.Problem {
 		bMt := constMu0 * (float64(turns) / (float64(lenCm) / 100.0)) * float64(curr) * 1e3
 		ansStr := fmt2(bMt)
 		return makeProblem("mag_amp_solenoid", kp,
-			fmt.Sprintf(`A long air-core solenoid of length %d cm has %d uniformly wound turns and carries steady current %d A. Using $\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}$, compute the uniform interior axial magnetic field magnitude in milliteslas (mT). Round to 2 decimal places.`, lenCm, turns, curr),
+			fmt.Sprintf(`Um longo solenoide de núcleo de ar de comprimento %d cm tem %d espiras uniformemente enroladas e transporta uma corrente estacionária de %d A. Usando $\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}$, calcule o módulo do campo magnético axial uniforme no interior, em militeslas (mT). Arredonde para 2 casas decimais.`, lenCm, turns, curr),
 			ansStr,
-			fmt.Sprintf(`Turn density is $n = N/L = %d / %s$ $\text{m}^{-1}$. Ampere's law gives $B = \mu_0 n I = %s$ mT.`, turns, fmt2(float64(lenCm)/100.0), ansStr),
+			fmt.Sprintf(`A densidade de espiras é $n = N/L = %d / %s$ $\text{m}^{-1}$. A lei de Ampère dá $B = \mu_0 n I = %s$ mT.`, turns, fmt2(float64(lenCm)/100.0), ansStr),
 			physicsMeta{
 				unit: "mT", dimension: "M T^-2 I^-1",
-				signConvention: "uniform axial field oriented by right-hand curl around windings",
-				coordinates:    "interior axis of long solenoid (L >> R)",
-				modelValidity:  "ideal long solenoid with negligible exterior field",
-				limitingCase:   "field drops to half strength (1/2) mu_0 n I at open ends",
+				signConvention: "campo axial uniforme orientado pela regra da mão direita em torno das espiras",
+				coordinates:    "eixo interior de um solenoide longo (L >> R)",
+				modelValidity:  "solenoide longo ideal com campo exterior desprezível",
+				limitingCase:   "o campo cai para metade (1/2) mu_0 n I nas extremidades abertas",
 			},
 			map[string]string{"L_cm": strconv.Itoa(lenCm), "N": strconv.Itoa(turns), "I_A": strconv.Itoa(curr)},
 		)
@@ -308,15 +308,15 @@ func genVectorPotential(kp int) generator.Problem {
 		}
 		ansStr := strconv.Itoa(bz)
 		return makeProblem("mag_vecpot_curl", kp,
-			fmt.Sprintf(`A magnetic vector potential in $\text{mT}\cdot\text{m}$ is given by $\mathbf{A}(x, y) = (%d y^2 + %d x)\,\hat{\mathbf{x}} + (%d x^2 + %d y)\,\hat{\mathbf{y}}$ (coordinates in meters). Compute the magnetic field component $B_z = (\nabla \times \mathbf{A})_z$ at $(%d\text{ m}, %d\text{ m})$ in milliteslas (mT). (enter an exact number)`, ax, bx, ay, by, x0, y0),
+			fmt.Sprintf(`Um potencial vetor magnético em $\text{mT}\cdot\text{m}$ é dado por $\mathbf{A}(x, y) = (%d y^2 + %d x)\,\hat{\mathbf{x}} + (%d x^2 + %d y)\,\hat{\mathbf{y}}$ (coordenadas em metros). Calcule a componente do campo magnético $B_z = (\nabla \times \mathbf{A})_z$ em $(%d\text{ m}, %d\text{ m})$ em militeslas (mT). (insira um número exato)`, ax, bx, ay, by, x0, y0),
 			ansStr,
-			fmt.Sprintf(`Evaluating $B_z = \partial A_y/\partial x - \partial A_x/\partial y = 2(%d)x - 2(%d)y$ at $(%d, %d)$ gives $B_z = %s$ mT.`, ay, ax, x0, y0, ansStr),
+			fmt.Sprintf(`Avaliando $B_z = \partial A_y/\partial x - \partial A_x/\partial y = 2(%d)x - 2(%d)y$ em $(%d, %d)$ obtém-se $B_z = %s$ mT.`, ay, ax, x0, y0, ansStr),
 			physicsMeta{
 				unit: "mT", dimension: "M T^-2 I^-1",
-				signConvention: "right-handed Cartesian curl B_z = dA_y/dx - dA_x/dy",
-				coordinates:    "2D Cartesian xy-plane in meters",
-				modelValidity:  "smooth magnetic vector potential with div B = 0 identically",
-				limitingCase:   "purely longitudinal terms bx*x x-hat and by*y y-hat have zero curl",
+				signConvention: "rotacional cartesiano destro B_z = dA_y/dx - dA_x/dy",
+				coordinates:    "plano cartesiano xy 2D em metros",
+				modelValidity:  "potencial vetor magnético suave com div B = 0 identicamente",
+				limitingCase:   "termos puramente longitudinais bx*x x-hat e by*y y-hat têm rotacional nulo",
 			},
 			map[string]string{"ax": strconv.Itoa(ax), "bx": strconv.Itoa(bx), "ay": strconv.Itoa(ay), "by": strconv.Itoa(by), "x0": strconv.Itoa(x0), "y0": strconv.Itoa(y0)},
 		)
@@ -327,15 +327,15 @@ func genVectorPotential(kp int) generator.Problem {
 		phiMwb := float64(aPhi) * 2.0 * math.Pi * (float64(rCm) / 100.0)
 		ansStr := fmt2(phiMwb)
 		return makeProblem("mag_vecpot_stokes_flux", kp,
-			fmt.Sprintf(`Around a circular loop of radius %d cm centered on a long solenoid, the azimuthal magnetic vector potential has constant magnitude $A_\phi = %d\text{ mT}\cdot\text{m}$. Using Stokes' theorem $\Phi_B = \oint \mathbf{A}\cdot d\mathbf{l}$, compute the magnetic flux enclosed by the loop in milliwebers (mWb). Round to 2 decimal places.`, rCm, aPhi),
+			fmt.Sprintf(`Em torno de uma espira circular de raio %d cm centrada em um longo solenoide, o potencial vetor magnético azimutal tem módulo constante $A_\phi = %d\text{ mT}\cdot\text{m}$. Usando o teorema de Stokes $\Phi_B = \oint \mathbf{A}\cdot d\mathbf{l}$, calcule o fluxo magnético enlaçado pela espira em miliwebers (mWb). Arredonde para 2 casas decimais.`, rCm, aPhi),
 			ansStr,
-			fmt.Sprintf(`Integrating constant $A_\phi$ around circumference $2\pi r$ with $r = %s$ m gives $\Phi_B = 2\pi r A_\phi = %s$ mWb.`, fmt2(float64(rCm)/100.0), ansStr),
+			fmt.Sprintf(`Integrando a constante $A_\phi$ ao longo da circunferência $2\pi r$ com $r = %s$ m obtém-se $\Phi_B = 2\pi r A_\phi = %s$ mWb.`, fmt2(float64(rCm)/100.0), ansStr),
 			physicsMeta{
 				unit: "mWb", dimension: "M L^2 T^-2 I^-1",
-				signConvention: "positive flux paired with counterclockwise A_phi via right-hand rule",
-				coordinates:    "circular contour of radius r centered on solenoid axis",
-				modelValidity:  "Stokes theorem holds even where B = 0 outside the solenoid",
-				limitingCase:   "A_phi decays as 1/r outside the solenoid so 2 pi r A_phi stays constant",
+				signConvention: "fluxo positivo associado a A_phi anti-horário pela regra da mão direita",
+				coordinates:    "contorno circular de raio r centrado no eixo do solenoide",
+				modelValidity:  "o teorema de Stokes vale mesmo onde B = 0 fora do solenoide",
+				limitingCase:   "A_phi decai como 1/r fora do solenoide, então 2 pi r A_phi permanece constante",
 			},
 			map[string]string{"r_cm": strconv.Itoa(rCm), "Aphi_mTm": strconv.Itoa(aPhi)},
 		)
@@ -346,15 +346,15 @@ func genVectorPotential(kp int) generator.Problem {
 		aPhi := 0.5 * float64(bMt) * (float64(rCm) / 100.0)
 		ansStr := fmt2(aPhi)
 		return makeProblem("mag_vecpot_uniform_gauge", kp,
-			fmt.Sprintf(`A uniform magnetic field $\mathbf{B} = %d\hat{\mathbf{z}}\text{ mT}$ is represented in the symmetric Coulomb gauge $\mathbf{A} = \frac{1}{2}(\mathbf{B}\times\mathbf{r})$ satisfying $\nabla\cdot\mathbf{A} = 0$. Compute the magnitude of $\mathbf{A}$ at cylindrical radius $r = %d\text{ cm}$ in $\text{mT}\cdot\text{m}$. Round to 2 decimal places.`, bMt, rCm),
+			fmt.Sprintf(`Um campo magnético uniforme $\mathbf{B} = %d\hat{\mathbf{z}}\text{ mT}$ é representado no gauge de Coulomb simétrico $\mathbf{A} = \frac{1}{2}(\mathbf{B}\times\mathbf{r})$ satisfazendo $\nabla\cdot\mathbf{A} = 0$. Calcule o módulo de $\mathbf{A}$ no raio cilíndrico $r = %d\text{ cm}$ em $\text{mT}\cdot\text{m}$. Arredonde para 2 casas decimais.`, bMt, rCm),
 			ansStr,
-			fmt.Sprintf(`In the symmetric Coulomb gauge, $|\mathbf{A}| = \frac{1}{2} B r = 0.5(%d\text{ mT})(%s\text{ m}) = %s$ $\text{mT}\cdot\text{m}$.`, bMt, fmt2(float64(rCm)/100.0), ansStr),
+			fmt.Sprintf(`No gauge de Coulomb simétrico, $|\mathbf{A}| = \frac{1}{2} B r = 0.5(%d\text{ mT})(%s\text{ m}) = %s$ $\text{mT}\cdot\text{m}$.`, bMt, fmt2(float64(rCm)/100.0), ansStr),
 			physicsMeta{
 				unit: "mT m", dimension: "M L T^-2 I^-1",
-				signConvention: "azimuthal vector potential along +phi-hat for B along +z",
-				coordinates:    "cylindrical radius r perpendicular to uniform field B",
-				modelValidity:  "symmetric Coulomb gauge representation of uniform static B",
-				limitingCase:   "A vanishes on the z-axis (r = 0) and satisfies div A = 0 everywhere",
+				signConvention: "potencial vetor azimutal ao longo de +phi-hat para B ao longo de +z",
+				coordinates:    "raio cilíndrico r perpendicular ao campo uniforme B",
+				modelValidity:  "representação simétrica no gauge de Coulomb de um B estático uniforme",
+				limitingCase:   "A se anula no eixo z (r = 0) e satisfaz div A = 0 em todos os pontos",
 			},
 			map[string]string{"B_mT": strconv.Itoa(bMt), "r_cm": strconv.Itoa(rCm)},
 		)
@@ -371,15 +371,15 @@ func genMagneticDipoles(kp int) generator.Problem {
 		mVal := float64(turns*curr) * math.Pi * rM * rM
 		ansStr := fmt2(mVal)
 		return makeProblem("mag_dip_moment", kp,
-			fmt.Sprintf(`A circular coil of %d turns and radius %d cm carries steady current %d A. Compute the magnitude of its magnetic dipole moment $m$ in $\text{A}\cdot\text{m}^2$. Round to 2 decimal places.`, turns, rCm, curr),
+			fmt.Sprintf(`Uma bobina circular de %d espiras e raio %d cm conduz uma corrente estacionária de %d A. Calcule o módulo do seu momento de dipolo magnético $m$ em $\text{A}\cdot\text{m}^2$. Arredonde para 2 casas decimais.`, turns, rCm, curr),
 			ansStr,
-			fmt.Sprintf(`Loop area is $A = \pi R^2 = \pi(%s\text{ m})^2$, so $m = N I A = (%d)(%d)\pi(%s)^2 = %s$ $\text{A}\cdot\text{m}^2$.`, fmt2(rM), turns, curr, fmt2(rM), ansStr),
+			fmt.Sprintf(`A área da espira é $A = \pi R^2 = \pi(%s\text{ m})^2$, logo $m = N I A = (%d)(%d)\pi(%s)^2 = %s$ $\text{A}\cdot\text{m}^2$.`, fmt2(rM), turns, curr, fmt2(rM), ansStr),
 			physicsMeta{
 				unit: "A m^2", dimension: "I L^2",
-				signConvention: "m points along right-hand normal to current circulation",
-				coordinates:    "planar circular coil of radius R",
-				modelValidity:  "steady filamentary current loop",
-				limitingCase:   "m scales quadratically with radius R",
+				signConvention: "m aponta ao longo da normal pela regra da mão direita em relação à circulação da corrente",
+				coordinates:    "bobina circular plana de raio R",
+				modelValidity:  "espira de corrente filamentar estacionária",
+				limitingCase:   "m escala quadraticamente com o raio R",
 			},
 			map[string]string{"N": strconv.Itoa(turns), "R_cm": strconv.Itoa(rCm), "I_A": strconv.Itoa(curr)},
 		)
@@ -392,15 +392,15 @@ func genMagneticDipoles(kp int) generator.Problem {
 		bUt := 0.2 * mVal / (rM * rM * rM)
 		ansStr := fmt2(bUt)
 		return makeProblem("mag_dip_far_field", kp,
-			fmt.Sprintf(`A small magnetic dipole of moment $m = %s\text{ A}\cdot\text{m}^2$ sits at the origin in vacuum. Using $\mu_0/(4\pi) = 10^{-7}\text{ T}\cdot\text{m/A}$, compute the on-axis far magnetic field magnitude at distance %d cm in $\mu\text{T}$. Round to 2 decimal places.`, fmt1(mVal), rCm),
+			fmt.Sprintf(`Um pequeno dipolo magnético de momento $m = %s\text{ A}\cdot\text{m}^2$ está na origem no vácuo. Usando $\mu_0/(4\pi) = 10^{-7}\text{ T}\cdot\text{m/A}$, calcule o módulo do campo magnético distante no eixo a uma distância de %d cm em $\mu\text{T}$. Arredonde para 2 casas decimais.`, fmt1(mVal), rCm),
 			ansStr,
-			fmt.Sprintf(`On the dipole axis ($\theta = 0$), $B_{\text{axial}} = (\mu_0/4\pi)(2m/r^3) = 10^{-7}(2 \times %s) / (%s)^3 = %s$ $\mu\text{T}$.`, fmt1(mVal), fmt2(rM), ansStr),
+			fmt.Sprintf(`No eixo do dipolo ($\theta = 0$), $B_{\text{axial}} = (\mu_0/4\pi)(2m/r^3) = 10^{-7}(2 \times %s) / (%s)^3 = %s$ $\mu\text{T}$.`, fmt1(mVal), fmt2(rM), ansStr),
 			physicsMeta{
 				unit: "uT", dimension: "M T^-2 I^-1",
-				signConvention: "axial field points parallel to dipole moment m",
-				coordinates:    "axial distance r >> loop radius",
-				modelValidity:  "far-field magnetic dipole approximation in vacuum",
-				limitingCase:   "twice the equatorial field at equal distance; decays as 1/r^3",
+				signConvention: "o campo axial aponta paralelamente ao momento de dipolo m",
+				coordinates:    "distância axial r >> raio da espira",
+				modelValidity:  "aproximação de dipolo magnético de campo distante no vácuo",
+				limitingCase:   "o dobro do campo equatorial a igual distância; decai como 1/r^3",
 			},
 			map[string]string{"m_Am2": fmt1(mVal), "r_cm": strconv.Itoa(rCm)},
 		)
@@ -414,15 +414,15 @@ func genMagneticDipoles(kp int) generator.Problem {
 		workMj := mVal * float64(bMt) * (math.Cos(deg2rad(float64(th1))) - math.Cos(deg2rad(float64(th2))))
 		ansStr := fmt2(workMj)
 		return makeProblem("mag_dip_work", kp,
-			fmt.Sprintf(`A magnetic dipole of moment $m = %s\text{ A}\cdot\text{m}^2$ sits in a uniform %d mT magnetic field. Compute the external work required to rotate the dipole from angle %d degrees to angle %d degrees relative to $\mathbf{B}$ in millijoules (mJ). Round to 2 decimal places.`, fmt1(mVal), bMt, th1, th2),
+			fmt.Sprintf(`Um dipolo magnético de momento $m = %s\text{ A}\cdot\text{m}^2$ está em um campo magnético uniforme de %d mT. Calcule o trabalho externo necessário para girar o dipolo do ângulo %d graus para o ângulo %d graus em relação a $\mathbf{B}$ em milijoules (mJ). Arredonde para 2 casas decimais.`, fmt1(mVal), bMt, th1, th2),
 			ansStr,
-			fmt.Sprintf(`From $U(\theta) = -m B \cos\theta$, external work is $W = U(%d^\circ) - U(%d^\circ) = m B (\cos %d^\circ - \cos %d^\circ) = %s$ mJ.`, th2, th1, th1, th2, ansStr),
+			fmt.Sprintf(`De $U(\theta) = -m B \cos\theta$, o trabalho externo é $W = U(%d^\circ) - U(%d^\circ) = m B (\cos %d^\circ - \cos %d^\circ) = %s$ mJ.`, th2, th1, th1, th2, ansStr),
 			physicsMeta{
 				unit: "mJ", dimension: "M L^2 T^-2",
-				signConvention: "positive external work rotates dipole away from alignment with B",
-				coordinates:    "polar angle theta between m and uniform B",
-				modelValidity:  "rigid magnetic dipole in uniform static magnetic field",
-				limitingCase:   "full spin flip from 0 to 180 degrees requires W = 2 m B",
+				signConvention: "trabalho externo positivo gira o dipolo para longe do alinhamento com B",
+				coordinates:    "ângulo polar theta entre m e o campo B uniforme",
+				modelValidity:  "dipolo magnético rígido em campo magnético estático uniforme",
+				limitingCase:   "inversão completa do spin de 0 a 180 graus requer W = 2 m B",
 			},
 			map[string]string{"m_Am2": fmt1(mVal), "B_mT": strconv.Itoa(bMt), "theta1_deg": strconv.Itoa(th1), "theta2_deg": strconv.Itoa(th2)},
 		)
@@ -437,15 +437,15 @@ func genMagnetizationBound(kp int) generator.Problem {
 		kb := float64(mKam) * math.Sin(deg2rad(float64(theta)))
 		ansStr := fmt2(kb)
 		return makeProblem("mag_bound_kb", kp,
-			fmt.Sprintf(`A uniformly magnetized permanent magnet has magnetization magnitude $M = %d\text{ kA/m}$ oriented at angle %d degrees to the outward unit normal $\hat{\mathbf{n}}$ of a flat boundary face. Compute the magnitude of the bound surface current density $K_b$ on that face in kA/m. Round to 2 decimal places.`, mKam, theta),
+			fmt.Sprintf(`Um ímã permanente uniformemente magnetizado tem módulo de magnetização $M = %d\text{ kA/m}$ orientado a um ângulo de %d graus em relação ao vetor unitário normal externo $\hat{\mathbf{n}}$ de uma face plana de contorno. Calcule o módulo da densidade de corrente superficial ligada $K_b$ nessa face em kA/m. Arredonde para 2 casas decimais.`, mKam, theta),
 			ansStr,
-			fmt.Sprintf(`Using $\mathbf{K}_b = \mathbf{M} \times \hat{\mathbf{n}}$, the magnitude is $K_b = M \sin\theta = (%d)\sin(%d^\circ) = %s$ kA/m.`, mKam, theta, ansStr),
+			fmt.Sprintf(`Usando $\mathbf{K}_b = \mathbf{M} \times \hat{\mathbf{n}}$, o módulo é $K_b = M \sin\theta = (%d)\sin(%d^\circ) = %s$ kA/m.`, mKam, theta, ansStr),
 			physicsMeta{
 				unit: "kA/m", dimension: "I L^-1",
-				signConvention: "right-hand cross product M x n-hat with outward normal",
-				coordinates:    "angle theta between magnetization M and outward face normal",
-				modelValidity:  "macroscopic magnetized boundary surface",
-				limitingCase:   "K_b = 0 when M is perpendicular to face; K_b = M when parallel to face",
+				signConvention: "produto vetorial pela regra da mão direita M x n-hat com a normal externa",
+				coordinates:    "ângulo theta entre a magnetização M e a normal externa da face",
+				modelValidity:  "superfície de contorno magnetizada macroscópica",
+				limitingCase:   "K_b = 0 quando M é perpendicular à face; K_b = M quando paralelo à face",
 			},
 			map[string]string{"M_kAm": strconv.Itoa(mKam), "theta_deg": strconv.Itoa(theta)},
 		)
@@ -456,15 +456,15 @@ func genMagnetizationBound(kp int) generator.Problem {
 		jbz := 3.0 * float64(kCoeff) * (float64(sCm) / 100.0)
 		ansStr := fmt2(jbz)
 		return makeProblem("mag_bound_jb", kp,
-			fmt.Sprintf(`A long cylindrical magnetic rod along the $z$-axis carries azimuthal magnetization $\mathbf{M}(s) = k s^2\,\hat{\boldsymbol{\phi}}$ with $k = %d\text{ kA/m}^3$ ($s$ in meters). Compute the axial bound volume current density $J_{b,z} = (\nabla \times \mathbf{M})_z$ at radius $s = %d\text{ cm}$ in $\text{kA/m}^2$. Round to 2 decimal places.`, kCoeff, sCm),
+			fmt.Sprintf(`Uma barra magnética cilíndrica longa ao longo do eixo $z$ possui magnetização azimutal $\mathbf{M}(s) = k s^2\,\hat{\boldsymbol{\phi}}$ com $k = %d\text{ kA/m}^3$ ($s$ em metros). Calcule a densidade de corrente volumétrica ligada axial $J_{b,z} = (\nabla \times \mathbf{M})_z$ no raio $s = %d\text{ cm}$ em $\text{kA/m}^2$. Arredonde para 2 casas decimais.`, kCoeff, sCm),
 			ansStr,
-			fmt.Sprintf(`In cylindrical coordinates, $J_{b,z} = \frac{1}{s}\frac{d(s M_\phi)}{ds} = 3 k s = 3(%d)(%s\text{ m}) = %s$ $\text{kA/m}^2$.`, kCoeff, fmt2(float64(sCm)/100.0), ansStr),
+			fmt.Sprintf(`Em coordenadas cilíndricas, $J_{b,z} = \frac{1}{s}\frac{d(s M_\phi)}{ds} = 3 k s = 3(%d)(%s\text{ m}) = %s$ $\text{kA/m}^2$.`, kCoeff, fmt2(float64(sCm)/100.0), ansStr),
 			physicsMeta{
 				unit: "kA/m^2", dimension: "I L^-2",
-				signConvention: "positive J_b,z along +z from cylindrical curl of azimuthal M",
-				coordinates:    "cylindrical radial coordinate s in meters",
-				modelValidity:  "smooth macroscopic magnetization inside cylinder",
-				limitingCase:   "J_b = 0 on axis s = 0; net volume plus surface bound current sums to zero",
+				signConvention: "J_b,z positivo ao longo de +z a partir do rotacional cilíndrico de M azimutal",
+				coordinates:    "coordenada radial cilíndrica s em metros",
+				modelValidity:  "magnetização macroscópica suave no interior do cilindro",
+				limitingCase:   "J_b = 0 no eixo s = 0; a soma da corrente ligada volumétrica com a superficial é zero",
 			},
 			map[string]string{"k_kAm3": strconv.Itoa(kCoeff), "s_cm": strconv.Itoa(sCm)},
 		)
@@ -478,15 +478,15 @@ func genMagnetizationBound(kp int) generator.Problem {
 		mTot := (float64(mKam) * 1e3) * math.Pi * rM * rM * lM
 		ansStr := fmt2(mTot)
 		return makeProblem("mag_bound_cyl_moment", kp,
-			fmt.Sprintf(`A uniformly magnetized cylindrical bar magnet of radius %d cm and length %d cm has axial magnetization $M = %d\text{ kA/m}$. Compute the total magnetic dipole moment of the magnet in $\text{A}\cdot\text{m}^2$. Round to 2 decimal places.`, rCm, lenCm, mKam),
+			fmt.Sprintf(`Um ímã de barra cilíndrico uniformemente magnetizado de raio %d cm e comprimento %d cm tem magnetização axial $M = %d\text{ kA/m}$. Calcule o momento de dipolo magnético total do ímã em $\text{A}\cdot\text{m}^2$. Arredonde para 2 casas decimais.`, rCm, lenCm, mKam),
 			ansStr,
-			fmt.Sprintf(`Cylinder volume is $\mathcal{V} = \pi R^2 L = \pi(%s\text{ m})^2(%s\text{ m})$, giving $m_{\text{tot}} = M\mathcal{V} = %s$ $\text{A}\cdot\text{m}^2$.`, fmt2(rM), fmt2(lM), ansStr),
+			fmt.Sprintf(`O volume do cilindro é $\mathcal{V} = \pi R^2 L = \pi(%s\text{ m})^2(%s\text{ m})$, resultando em $m_{\text{tot}} = M\mathcal{V} = %s$ $\text{A}\cdot\text{m}^2$.`, fmt2(rM), fmt2(lM), ansStr),
 			physicsMeta{
 				unit: "A m^2", dimension: "I L^2",
-				signConvention: "total magnetic moment aligned with uniform axial magnetization",
-				coordinates:    "cylindrical magnet of radius R and length L",
-				modelValidity:  "uniformly magnetized rigid body",
-				limitingCase:   "equivalent to solenoid surface current K_b = M around side wall",
+				signConvention: "momento magnético total alinhado com a magnetização axial uniforme",
+				coordinates:    "ímã cilíndrico de raio R e comprimento L",
+				modelValidity:  "corpo rígido uniformemente magnetizado",
+				limitingCase:   "equivalente à corrente superficial de solenoide K_b = M ao redor da parede lateral",
 			},
 			map[string]string{"R_cm": strconv.Itoa(rCm), "L_cm": strconv.Itoa(lenCm), "M_kAm": strconv.Itoa(mKam)},
 		)
@@ -502,15 +502,15 @@ func genAuxiliaryFieldH(kp int) generator.Problem {
 		hVal := float64(turns*curr) / (2.0 * math.Pi * (float64(rCm) / 100.0))
 		ansStr := fmt2(hVal)
 		return makeProblem("mag_h_toroid", kp,
-			fmt.Sprintf(`A toroidal coil of %d turns and mean radius %d cm carries steady free current %d A around a linear magnetic core. Compute the magnitude of the auxiliary magnetic field $H$ at the mean radius in A/m. Round to 2 decimal places.`, turns, rCm, curr),
+			fmt.Sprintf(`Uma bobina toroidal de %d espiras e raio médio %d cm conduz uma corrente livre estacionária %d A em torno de um núcleo magnético linear. Calcule o módulo do campo magnético auxiliar $H$ no raio médio em A/m. Arredonde para 2 casas decimais.`, turns, rCm, curr),
 			ansStr,
-			fmt.Sprintf(`By Ampere's law for free currents $\oint \mathbf{H}\cdot d\mathbf{l} = N I$, we have $H = N I / (2\pi r) = (%d)(%d) / (2\pi \times %s\text{ m}) = %s$ A/m.`, turns, curr, fmt2(float64(rCm)/100.0), ansStr),
+			fmt.Sprintf(`Pela lei de Ampère para correntes livres $\oint \mathbf{H}\cdot d\mathbf{l} = N I$, temos $H = N I / (2\pi r) = (%d)(%d) / (2\pi \times %s\text{ m}) = %s$ A/m.`, turns, curr, fmt2(float64(rCm)/100.0), ansStr),
 			physicsMeta{
 				unit: "A/m", dimension: "I L^-1",
-				signConvention: "azimuthal H follows right-hand rule around windings",
-				coordinates:    "toroidal centerline radius r",
-				modelValidity:  "closely wound symmetric toroid (independent of linear core permeability)",
-				limitingCase:   "H = 0 outside the toroidal winding",
+				signConvention: "H azimutal segue a regra da mão direita ao redor das espiras",
+				coordinates:    "raio da linha central toroidal r",
+				modelValidity:  "toroide simétrico firmemente enrolado (independente da permeabilidade do núcleo linear)",
+				limitingCase:   "H = 0 fora do enrolamento toroidal",
 			},
 			map[string]string{"N": strconv.Itoa(turns), "r_cm": strconv.Itoa(rCm), "I_A": strconv.Itoa(curr)},
 		)
@@ -521,15 +521,15 @@ func genAuxiliaryFieldH(kp int) generator.Problem {
 		bMt := constMu0 * float64(mur*hAm) * 1e3
 		ansStr := fmt2(bMt)
 		return makeProblem("mag_h_linear_b", kp,
-			fmt.Sprintf(`Inside a linear isotropic magnetic core of relative permeability $\mu_r = %d$, the auxiliary magnetic field has magnitude $H = %d\text{ A/m}$. Using $\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}$, compute the total magnetic field $B$ in milliteslas (mT). Round to 2 decimal places.`, mur, hAm),
+			fmt.Sprintf(`Dentro de um núcleo magnético linear e isotrópico de permeabilidade relativa $\mu_r = %d$, o campo magnético auxiliar tem módulo $H = %d\text{ A/m}$. Usando $\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}$, calcule o campo magnético total $B$ em militeslas (mT). Arredonde para 2 casas decimais.`, mur, hAm),
 			ansStr,
-			fmt.Sprintf(`In a linear isotropic medium, $B = \mu_0 \mu_r H = (4\pi \times 10^{-7})(%d)(%d) = %s$ mT.`, mur, hAm, ansStr),
+			fmt.Sprintf(`Em um meio linear e isotrópico, $B = \mu_0 \mu_r H = (4\pi \times 10^{-7})(%d)(%d) = %s$ mT.`, mur, hAm, ansStr),
 			physicsMeta{
 				unit: "mT", dimension: "M T^-2 I^-1",
-				signConvention: "B aligns parallel to H for positive permeability",
-				coordinates:    "interior of uniform linear magnetic core",
-				modelValidity:  "linear isotropic magnetic medium below saturation",
-				limitingCase:   "reduces to B = mu_0 H in vacuum (mu_r = 1)",
+				signConvention: "B se alinha paralelamente a H para permeabilidade positiva",
+				coordinates:    "interior de núcleo magnético linear uniforme",
+				modelValidity:  "meio magnético linear e isotrópico abaixo da saturação",
+				limitingCase:   "reduz-se a B = mu_0 H no vácuo (mu_r = 1)",
 			},
 			map[string]string{"mu_r": strconv.Itoa(mur), "H_Am": strconv.Itoa(hAm)},
 		)
@@ -540,15 +540,15 @@ func genAuxiliaryFieldH(kp int) generator.Problem {
 		mKam := float64((mur-1)*hAm) / 1000.0
 		ansStr := fmt2(mKam)
 		return makeProblem("mag_h_magnetization", kp,
-			fmt.Sprintf(`A linear soft magnetic material of relative permeability $\mu_r = %d$ experiences an interior auxiliary field $H = %d\text{ A/m}$. Compute the induced magnetization magnitude $M$ in kA/m. Round to 2 decimal places.`, mur, hAm),
+			fmt.Sprintf(`Um material magnético mole linear de permeabilidade relativa $\mu_r = %d$ experimenta um campo auxiliar interior $H = %d\text{ A/m}$. Calcule o módulo da magnetização induzida $M$ em kA/m. Arredonde para 2 casas decimais.`, mur, hAm),
 			ansStr,
-			fmt.Sprintf(`Magnetic susceptibility is $\chi_m = \mu_r - 1 = %d$, so $M = \chi_m H = (%d)(%d\text{ A/m}) = %s$ kA/m.`, mur-1, mur-1, hAm, ansStr),
+			fmt.Sprintf(`A suscetibilidade magnética é $\chi_m = \mu_r - 1 = %d$, então $M = \chi_m H = (%d)(%d\text{ A/m}) = %s$ kA/m.`, mur-1, mur-1, hAm, ansStr),
 			physicsMeta{
 				unit: "kA/m", dimension: "I L^-1",
-				signConvention: "M = (mu_r - 1) H aligns with H for mu_r > 1",
-				coordinates:    "interior of linear isotropic magnetic medium",
-				modelValidity:  "linear susceptibility regime M = chi_m H",
-				limitingCase:   "M = 0 in vacuum where mu_r = 1",
+				signConvention: "M = (mu_r - 1) H se alinha com H para mu_r > 1",
+				coordinates:    "interior de meio magnético linear e isotrópico",
+				modelValidity:  "regime de suscetibilidade linear M = chi_m H",
+				limitingCase:   "M = 0 no vácuo onde mu_r = 1",
 			},
 			map[string]string{"mu_r": strconv.Itoa(mur), "H_Am": strconv.Itoa(hAm)},
 		)
@@ -567,15 +567,15 @@ func genMagneticBoundary(kp int) generator.Problem {
 		h2n := float64(h1n*mu1) / float64(mu2)
 		ansStr := fmt2(h2n)
 		return makeProblem("mag_bc_normal_h", kp,
-			fmt.Sprintf(`A magnetic field crosses a flat boundary from medium 1 ($\mu_{r1} = %d$) into medium 2 ($\mu_{r2} = %d$). If the normal auxiliary field component in medium 1 is $H_{1\perp} = %d\text{ A/m}$, compute the normal component $H_{2\perp}$ in medium 2 in A/m. Round to 2 decimal places.`, mu1, mu2, h1n),
+			fmt.Sprintf(`Um campo magnético atravessa uma fronteira plana do meio 1 ($\mu_{r1} = %d$) para o meio 2 ($\mu_{r2} = %d$). Se a componente normal do campo auxiliar no meio 1 é $H_{1\perp} = %d\text{ A/m}$, calcule a componente normal $H_{2\perp}$ no meio 2 em A/m. Arredonde para 2 casas decimais.`, mu1, mu2, h1n),
 			ansStr,
-			fmt.Sprintf(`Continuity of $B_\perp$ requires $\mu_{r2} H_{2\perp} = \mu_{r1} H_{1\perp}$, giving $H_{2\perp} = (%d/%d)(%d) = %s$ A/m.`, mu1, mu2, h1n, ansStr),
+			fmt.Sprintf(`A continuidade de $B_\perp$ exige $\mu_{r2} H_{2\perp} = \mu_{r1} H_{1\perp}$, resultando em $H_{2\perp} = (%d/%d)(%d) = %s$ A/m.`, mu1, mu2, h1n, ansStr),
 			physicsMeta{
 				unit: "A/m", dimension: "I L^-1",
-				signConvention: "normal component along unit normal from medium 1 to medium 2",
-				coordinates:    "normal axis across planar magnetic boundary",
-				modelValidity:  "linear magnetic media obeying div B = 0",
-				limitingCase:   "H_2perp = H_1perp when mu_r1 = mu_r2",
+				signConvention: "componente normal ao longo do vetor unitário normal do meio 1 para o meio 2",
+				coordinates:    "eixo normal através da fronteira magnética plana",
+				modelValidity:  "meios magnéticos lineares obedecendo div B = 0",
+				limitingCase:   "H_2perp = H_1perp quando mu_r1 = mu_r2",
 			},
 			map[string]string{"mur1": strconv.Itoa(mu1), "mur2": strconv.Itoa(mu2), "H1n_Am": strconv.Itoa(h1n)},
 		)
@@ -592,15 +592,15 @@ func genMagneticBoundary(kp int) generator.Problem {
 		b2 := math.Hypot(b2n, b2t)
 		ansStr := fmt2(b2)
 		return makeProblem("mag_bc_total_b", kp,
-			fmt.Sprintf(`At a free-current-free flat interface from medium 1 ($\mu_{r1} = %d$) into medium 2 ($\mu_{r2} = %d$), the magnetic field in medium 1 has normal component $B_{1\perp} = %d\text{ mT}$ and tangential component $B_{1\parallel} = %d\text{ mT}$. Compute the total magnetic field magnitude $B_2$ in medium 2 in milliteslas (mT). Round to 2 decimal places.`, mu1, mu2, b1n, b1t),
+			fmt.Sprintf(`Em uma interface plana livre de correntes livres do meio 1 ($\mu_{r1} = %d$) para o meio 2 ($\mu_{r2} = %d$), o campo magnético no meio 1 tem componente normal $B_{1\perp} = %d\text{ mT}$ e componente tangencial $B_{1\parallel} = %d\text{ mT}$. Calcule o módulo do campo magnético total $B_2$ no meio 2 em militeslas (mT). Arredonde para 2 casas decimais.`, mu1, mu2, b1n, b1t),
 			ansStr,
-			fmt.Sprintf(`Continuity of $B_\perp$ gives $B_{2\perp} = %d$ mT, and continuity of $H_\parallel$ ($\mathbf{K}_f = \mathbf{0}$) gives $B_{2\parallel} = (\mu_{r2}/\mu_{r1})B_{1\parallel} = %s$ mT. Thus $B_2 = \sqrt{B_{2\perp}^2 + B_{2\parallel}^2} = %s$ mT.`, b1n, fmt2(b2t), ansStr),
+			fmt.Sprintf(`A continuidade de $B_\perp$ dá $B_{2\perp} = %d$ mT, e a continuidade de $H_\parallel$ ($\mathbf{K}_f = \mathbf{0}$) dá $B_{2\parallel} = (\mu_{r2}/\mu_{r1})B_{1\parallel} = %s$ mT. Assim, $B_2 = \sqrt{B_{2\perp}^2 + B_{2\parallel}^2} = %s$ mT.`, b1n, fmt2(b2t), ansStr),
 			physicsMeta{
 				unit: "mT", dimension: "M T^-2 I^-1",
-				signConvention: "positive resultant magnitude from orthogonal boundary components",
-				coordinates:    "normal and tangential axes at planar magnetic interface",
-				modelValidity:  "linear isotropic media with zero free surface current K_f = 0",
-				limitingCase:   "B_2 = B_1 when mu_r1 = mu_r2",
+				signConvention: "módulo resultante positivo a partir de componentes ortogonais na fronteira",
+				coordinates:    "eixos normal e tangencial na interface magnética plana",
+				modelValidity:  "meios lineares e isotrópicos com corrente superficial livre nula K_f = 0",
+				limitingCase:   "B_2 = B_1 quando mu_r1 = mu_r2",
 			},
 			map[string]string{"mur1": strconv.Itoa(mu1), "mur2": strconv.Itoa(mu2), "B1n_mT": strconv.Itoa(b1n), "B1t_mT": strconv.Itoa(b1t)},
 		)
@@ -614,15 +614,15 @@ func genMagneticBoundary(kp int) generator.Problem {
 		th2 := math.Atan(float64(mu2)/float64(mu1)*math.Tan(deg2rad(float64(th1)))) * 180.0 / math.Pi
 		ansStr := fmt2(th2)
 		return makeProblem("mag_bc_refraction", kp,
-			fmt.Sprintf(`Magnetic field lines cross a free-current-free flat boundary from medium 1 ($\mu_{r1} = %d$) into medium 2 ($\mu_{r2} = %d$), entering at angle $\theta_1 = %d\text{ degrees}$ from the interface normal. Compute the refracted angle $\theta_2$ from the normal in medium 2 in degrees. Round to 2 decimal places.`, mu1, mu2, th1),
+			fmt.Sprintf(`Linhas de campo magnético atravessam uma fronteira plana livre de correntes livres do meio 1 ($\mu_{r1} = %d$) para o meio 2 ($\mu_{r2} = %d$), entrando com ângulo $\theta_1 = %d\text{ graus}$ em relação à normal à interface. Calcule o ângulo refratado $\theta_2$ em relação à normal no meio 2 em graus. Arredonde para 2 casas decimais.`, mu1, mu2, th1),
 			ansStr,
-			fmt.Sprintf(`The magnetostatic refraction law $\tan\theta_2 = (\mu_{r2}/\mu_{r1})\tan\theta_1 = (%d/%d)\tan(%d^\circ)$ yields $\theta_2 = %s$ degrees.`, mu2, mu1, th1, ansStr),
+			fmt.Sprintf(`A lei de refração magnetostática $\tan\theta_2 = (\mu_{r2}/\mu_{r1})\tan\theta_1 = (%d/%d)\tan(%d^\circ)$ resulta em $\theta_2 = %s$ graus.`, mu2, mu1, th1, ansStr),
 			physicsMeta{
 				unit: "deg", dimension: "1",
-				signConvention: "angles measured from interface normal in [0, 90) degrees",
-				coordinates:    "normal axis of planar interface between magnetic media",
-				modelValidity:  "current-free interface between linear isotropic magnetic media",
-				limitingCase:   "theta_2 -> 90 degrees as mu_r2/mu_r1 -> infinity (flux guiding)",
+				signConvention: "ângulos medidos a partir da normal à interface em [0, 90) graus",
+				coordinates:    "eixo normal da interface plana entre meios magnéticos",
+				modelValidity:  "interface livre de corrente entre meios magnéticos lineares isotrópicos",
+				limitingCase:   "theta_2 -> 90 graus quando mu_r2/mu_r1 -> infinito (guia de fluxo)",
 			},
 			map[string]string{"mur1": strconv.Itoa(mu1), "mur2": strconv.Itoa(mu2), "theta1_deg": strconv.Itoa(th1)},
 		)
@@ -640,15 +640,15 @@ func genFerromagnetism(kp int) generator.Problem {
 		mAm := (curieC / float64(tempK)) * float64(hKam) * 1000.0
 		ansStr := fmt2(mAm)
 		return makeProblem("mag_ferro_curie", kp,
-			fmt.Sprintf(`A dilute paramagnetic salt with Curie constant $C = %s\text{ K}$ is held at absolute temperature %d K in an applied auxiliary magnetic field $H = %d\text{ kA/m}$. Using Curie's law, compute the induced magnetization $M$ in A/m. Round to 2 decimal places.`, fmt1(curieC), tempK, hKam),
+			fmt.Sprintf(`Um sal paramagnético diluído com constante de Curie $C = %s\text{ K}$ é mantido à temperatura absoluta %d K em um campo magnético auxiliar aplicado $H = %d\text{ kA/m}$. Usando a lei de Curie, calcule a magnetização induzida $M$ em A/m. Arredonde para 2 casas decimais.`, fmt1(curieC), tempK, hKam),
 			ansStr,
-			fmt.Sprintf(`Curie's law gives $\chi_m = C/T = %s / %d$ and $M = \chi_m H = (%s/%d)(%d \times 10^3\text{ A/m}) = %s$ A/m.`, fmt1(curieC), tempK, fmt1(curieC), tempK, hKam, ansStr),
+			fmt.Sprintf(`A lei de Curie dá $\chi_m = C/T = %s / %d$ e $M = \chi_m H = (%s/%d)(%d \times 10^3\text{ A/m}) = %s$ A/m.`, fmt1(curieC), tempK, fmt1(curieC), tempK, hKam, ansStr),
 			physicsMeta{
 				unit: "A/m", dimension: "I L^-1",
-				signConvention: "positive M aligned with applied H for paramagnetic response",
-				coordinates:    "uniform applied magnetic field in weak-field thermal equilibrium",
-				modelValidity:  "weak-field Curie regime m B << k_B T above any ordering temperature",
-				limitingCase:   "M -> 0 as T -> infinity; saturates instead of diverging as T -> 0",
+				signConvention: "M positivo alinhado com H aplicado para resposta paramagnética",
+				coordinates:    "campo magnético aplicado uniforme em equilíbrio térmico de campo fraco",
+				modelValidity:  "regime de Curie de campo fraco m B << k_B T acima de qualquer temperatura de ordenamento",
+				limitingCase:   "M -> 0 quando T -> infinito; satura em vez de divergir quando T -> 0",
 			},
 			map[string]string{"C_K": fmt1(curieC), "T_K": strconv.Itoa(tempK), "H_kAm": strconv.Itoa(hKam)},
 		)
@@ -663,15 +663,15 @@ func genFerromagnetism(kp int) generator.Problem {
 		phiMwb := constMu0 * float64(mur*turns) * curr * (float64(areaCm2) * 1e-4) / (float64(lenCm) * 1e-2) * 1e3
 		ansStr := fmt2(phiMwb)
 		return makeProblem("mag_ferro_core_flux", kp,
-			fmt.Sprintf(`A closed soft-iron toroidal core of mean path length %d cm, cross-sectional area %d $\text{cm}^2$ and effective relative permeability $\mu_r = %d$ is wound with %d turns carrying %s A. Using $\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}$, compute the total magnetic flux $\Phi_B$ in the core in milliwebers (mWb). Round to 2 decimal places.`, lenCm, areaCm2, mur, turns, fmt1(curr)),
+			fmt.Sprintf(`Um núcleo toroidal fechado de ferro doce com comprimento médio do caminho %d cm, área de seção transversal %d $\text{cm}^2$ e permeabilidade relativa efetiva $\mu_r = %d$ é enrolado com %d espiras conduzindo %s A. Usando $\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}$, calcule o fluxo magnético total $\Phi_B$ no núcleo em miliwebers (mWb). Arredonde para 2 casas decimais.`, lenCm, areaCm2, mur, turns, fmt1(curr)),
 			ansStr,
-			fmt.Sprintf(`Core magnetic field is $B = \mu_0 \mu_r N I / \ell$, so $\Phi_B = B A = \mu_0 \mu_r N I A / \ell = %s$ mWb.`, ansStr),
+			fmt.Sprintf(`O campo magnético no núcleo é $B = \mu_0 \mu_r N I / \ell$, então $\Phi_B = B A = \mu_0 \mu_r N I A / \ell = %s$ mWb.`, ansStr),
 			physicsMeta{
 				unit: "mWb", dimension: "M L^2 T^-2 I^-1",
-				signConvention: "positive flux circulating around closed ferromagnetic core",
-				coordinates:    "closed toroidal magnetic circuit of mean length l",
-				modelValidity:  "linear unsaturated operating point of soft ferromagnetic core",
-				limitingCase:   "flux scales directly with mu_r until domain saturation sets in",
+				signConvention: "fluxo positivo circulando em torno do núcleo ferromagnético fechado",
+				coordinates:    "circuito magnético toroidal fechado de comprimento médio l",
+				modelValidity:  "ponto de operação linear não saturado de núcleo ferromagnético doce",
+				limitingCase:   "o fluxo escala diretamente com mu_r até que a saturação dos domínios ocorra",
 			},
 			map[string]string{"l_cm": strconv.Itoa(lenCm), "A_cm2": strconv.Itoa(areaCm2), "mu_r": strconv.Itoa(mur), "N": strconv.Itoa(turns), "I_A": fmt1(curr)},
 		)
@@ -688,15 +688,15 @@ func genFerromagnetism(kp int) generator.Problem {
 		bGapMt := constMu0 * float64(turns) * curr / lEff * 1e3
 		ansStr := fmt2(bGapMt)
 		return makeProblem("mag_ferro_air_gap", kp,
-			fmt.Sprintf(`A ferromagnetic core of mean core length %d cm and $\mu_r = %d$ has a narrow air gap of length %s mm and is wound with %d turns carrying %s A. Neglecting fringing and using $\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}$, compute the magnetic field $B$ inside the air gap in milliteslas (mT). Round to 2 decimal places.`, lenCm, mur, fmt1(gMm), turns, fmt1(curr)),
+			fmt.Sprintf(`Um núcleo ferromagnético de comprimento médio do núcleo %d cm e $\mu_r = %d$ tem um entreferro estreito de comprimento %s mm e é enrolado com %d espiras conduzindo %s A. Desprezando o espraiamento e usando $\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}$, calcule o campo magnético $B$ dentro do entreferro em militeslas (mT). Arredonde para 2 casas decimais.`, lenCm, mur, fmt1(gMm), turns, fmt1(curr)),
 			ansStr,
-			fmt.Sprintf(`From magnetic circuit reluctance, $B = \mu_0 N I / (\ell_c / \mu_r + g)$ with effective air length $\ell_{\text{eff}} = %s$ mm, giving $B = %s$ mT.`, fmt2(lEff*1e3), ansStr),
+			fmt.Sprintf(`Da relutância do circuito magnético, $B = \mu_0 N I / (\ell_c / \mu_r + g)$ com comprimento efetivo do ar $\ell_{\text{eff}} = %s$ mm, resultando em $B = %s$ mT.`, fmt2(lEff*1e3), ansStr),
 			physicsMeta{
 				unit: "mT", dimension: "M T^-2 I^-1",
-				signConvention: "uniform magnetic field across narrow air gap",
-				coordinates:    "series magnetic circuit of core plus air gap",
-				modelValidity:  "narrow air gap g << sqrt(A) with negligible fringing and linear core",
-				limitingCase:   "gap dominates when g >> l_c / mu_r; reduces to closed core as g -> 0",
+				signConvention: "campo magnético uniforme através do entreferro estreito",
+				coordinates:    "circuito magnético em série de núcleo mais entreferro",
+				modelValidity:  "entreferro estreito g << sqrt(A) com espraiamento desprezível e núcleo linear",
+				limitingCase:   "o entreferro domina quando g >> l_c / mu_r; reduz-se ao núcleo fechado quando g -> 0",
 			},
 			map[string]string{"lc_cm": strconv.Itoa(lenCm), "mu_r": strconv.Itoa(mur), "g_mm": fmt1(gMm), "N": strconv.Itoa(turns), "I_A": fmt1(curr)},
 		)

@@ -33,7 +33,7 @@ func (g *w7MLGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	case "gradient_boosting":
 		return w7GradientBoosting(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w7M(o int, q, a, ex string, f map[string]string) generator.Problem {
@@ -74,8 +74,8 @@ func w7Lasso(kp int) generator.Problem {
 		f["w1"] = strconv.Itoa(w1)
 		f["w2"] = strconv.Itoa(w2)
 		ans := lambda * (w7Abs(w1) + w7Abs(w2))
-		return w7M(kp, fmt.Sprintf("A lasso model has penalty \\(\\lambda=%d\\) and weights \\(w_1=%d\\), \\(w_2=%d\\). What is the L1 penalty \\(\\lambda(|w_1|+|w_2|)\\)?", lambda, w1, w2), strconv.Itoa(ans),
-			"Add the absolute weights and multiply by lambda.", f)
+		return w7M(kp, fmt.Sprintf("Um modelo lasso tem penalidade \\(\\lambda=%d\\) e pesos \\(w_1=%d\\), \\(w_2=%d\\). Qual é a penalidade L1 \\(\\lambda(|w_1|+|w_2|)\\)?", lambda, w1, w2), strconv.Itoa(ans),
+			"Some os pesos absolutos e multiplique por lambda.", f)
 	case 2:
 		c := w7MR(-6, 6)
 		lambda := w7MR(1, 6)
@@ -88,8 +88,8 @@ func w7Lasso(kp int) generator.Problem {
 		if w7Abs(c) <= lambda {
 			ans = 0
 		}
-		return w7M(kp, fmt.Sprintf("In a one-dimensional lasso problem the least-squares correlation is %d and the penalty is \\(\\lambda=%d\\). What is the soft-thresholded coefficient?", c, lambda), strconv.Itoa(ans),
-			"The lasso coefficient is the soft threshold \\(\\operatorname{sign}(c)\\max(|c|-\\lambda,0)\\).", f)
+		return w7M(kp, fmt.Sprintf("Em um problema lasso unidimensional, a correlação de mínimos quadrados é %d e a penalidade é \\(\\lambda=%d\\). Qual é o coeficiente com limiar suave?", c, lambda), strconv.Itoa(ans),
+			"O coeficiente lasso é o limiar suave \\(\\operatorname{sign}(c)\\max(|c|-\\lambda,0)\\).", f)
 	default:
 		x := w7MR(1, 4)
 		w := w7MR(-3, 3)
@@ -101,8 +101,8 @@ func w7Lasso(kp int) generator.Problem {
 		f["lambda"] = strconv.Itoa(lambda)
 		r := y - x*w
 		ans := r*r + 2*lambda*w7Abs(w)
-		return w7M(kp, fmt.Sprintf("A one-dimensional lasso has \\(x=%d\\), weight \\(w=%d\\), target \\(y=%d\\) and penalty \\(\\lambda=%d\\). What is twice the objective \\(\\tfrac12(y-xw)^2+\\lambda|w|\\)?", x, w, y, lambda), strconv.Itoa(ans),
-			"Twice the objective is \\((y-xw)^2+2\\lambda|w|\\).", f)
+		return w7M(kp, fmt.Sprintf("Um lasso unidimensional tem \\(x=%d\\), peso \\(w=%d\\), alvo \\(y=%d\\) e penalidade \\(\\lambda=%d\\). Qual é o dobro do objetivo \\(\\tfrac12(y-xw)^2+\\lambda|w|\\)?", x, w, y, lambda), strconv.Itoa(ans),
+			"O dobro do objetivo é \\((y-xw)^2+2\\lambda|w|\\).", f)
 	}
 }
 
@@ -114,8 +114,8 @@ func w7GradientBoosting(kp int) generator.Problem {
 		pred := w7MR(0, 5)
 		f["y"] = strconv.Itoa(y)
 		f["pred"] = strconv.Itoa(pred)
-		return w7M(kp, fmt.Sprintf("A gradient-boosting model predicts %d for a target value %d. What is the residual \\(y-\\hat y\\)?", pred, y), strconv.Itoa(y-pred),
-			"The residual is the target minus the current prediction.", f)
+		return w7M(kp, fmt.Sprintf("Um modelo de gradient boosting prevê %d para um valor alvo %d. Qual é o resíduo \\(y-\\hat y\\)?", pred, y), strconv.Itoa(y-pred),
+			"O resíduo é o alvo menos a previsão atual.", f)
 	case 2:
 		y := w7MR(6, 16)
 		pred := w7MR(0, 5)
@@ -128,8 +128,8 @@ func w7GradientBoosting(kp int) generator.Problem {
 		f["den"] = strconv.Itoa(den)
 		res := y - pred
 		ans := pred + res/den
-		return w7M(kp, fmt.Sprintf("A gradient-boosting model has prediction %d, target %d and learning rate \\(1/%d\\). What is the updated prediction after fitting the residual exactly?", pred, y, den), strconv.Itoa(ans),
-			"Add the residual divided by the learning-rate denominator.", f)
+		return w7M(kp, fmt.Sprintf("Um modelo de gradient boosting tem previsão %d, alvo %d e taxa de aprendizado \\(1/%d\\). Qual é a previsão atualizada após ajustar o resíduo exatamente?", pred, y, den), strconv.Itoa(ans),
+			"Some o resíduo dividido pelo denominador da taxa de aprendizado.", f)
 	default:
 		base := w7MR(0, 5)
 		r1 := w7MR(-4, 4)
@@ -141,7 +141,7 @@ func w7GradientBoosting(kp int) generator.Problem {
 		f["r1"] = strconv.Itoa(r1)
 		f["r2"] = strconv.Itoa(r2)
 		ans := base + (r1+r2)/2
-		return w7M(kp, fmt.Sprintf("A gradient-boosting model starts at %d. Two trees fit residuals %d and %d with learning rate \\(1/2\\). What is the final prediction?", base, r1, r2), strconv.Itoa(ans),
-			"Add half of each residual to the base prediction.", f)
+		return w7M(kp, fmt.Sprintf("Um modelo de gradient boosting começa em %d. Duas árvores ajustam resíduos %d e %d com taxa de aprendizado \\(1/2\\). Qual é a previsão final?", base, r1, r2), strconv.Itoa(ans),
+			"Some metade de cada resíduo à previsão base.", f)
 	}
 }

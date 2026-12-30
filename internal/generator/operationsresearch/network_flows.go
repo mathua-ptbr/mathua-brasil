@@ -9,16 +9,16 @@ import (
 
 func networkFlowConcepts() []orGen {
 	return []orGen{
-		{id: "or.net.min_cost_flow", label: "Minimum-cost network flow and total unimodularity", gen: genMinCostFlow},
-		{id: "or.net.network_simplex", label: "Spanning-tree bases and network simplex", gen: genNetworkSimplex},
-		{id: "or.net.transportation_assign", label: "Transportation and assignment problems", gen: genTransportationAssign},
-		{id: "or.net.multicommodity", label: "Multi-commodity flow and LP relaxations", gen: genMulticommodity},
-		{id: "or.net.cpm_scheduling", label: "Critical path method and activity slack", gen: genCPMScheduling},
-		{id: "or.net.pert_uncertainty", label: "PERT stochastic project scheduling", gen: genPERTUncertainty},
-		{id: "or.net.time_cost_crashing", label: "Project crashing and time-cost tradeoffs", gen: genTimeCostCrashing},
-		{id: "or.net.facility_location", label: "Uncapacitated and capacitated facility location", gen: genFacilityLocation},
-		{id: "or.net.tsp_vrp", label: "Traveling salesman and vehicle routing formulations", gen: genTSPVRP},
-		{id: "or.net.steiner_network_design", label: "Fixed-charge network design and cut inequalities", gen: genSteinerDesign},
+		{id: "or.net.min_cost_flow", label: "Fluxo em redes de custo mínimo e unimodularidade total", gen: genMinCostFlow},
+		{id: "or.net.network_simplex", label: "Bases de árvore geradora e simplex de rede", gen: genNetworkSimplex},
+		{id: "or.net.transportation_assign", label: "Problemas de transporte e designação", gen: genTransportationAssign},
+		{id: "or.net.multicommodity", label: "Fluxo multicommodity e relaxações de PL", gen: genMulticommodity},
+		{id: "or.net.cpm_scheduling", label: "Método do caminho crítico e folga de atividades", gen: genCPMScheduling},
+		{id: "or.net.pert_uncertainty", label: "Programação estocástica de projetos PERT", gen: genPERTUncertainty},
+		{id: "or.net.time_cost_crashing", label: "Compressão de projetos e tradeoffs de tempo-custo", gen: genTimeCostCrashing},
+		{id: "or.net.facility_location", label: "Localização de instalações sem e com capacidade", gen: genFacilityLocation},
+		{id: "or.net.tsp_vrp", label: "Formulações do caixeiro viajante e de roteamento de veículos", gen: genTSPVRP},
+		{id: "or.net.steiner_network_design", label: "Projeto de rede com custo fixo e desigualdades de corte", gen: genSteinerDesign},
 	}
 }
 
@@ -36,24 +36,24 @@ func genMinCostFlow(kp int) generator.Problem {
 		} else {
 			cost = cA*uA + cB*(F-uA)
 		}
-		q := fmt.Sprintf("A minimum-cost flow instance must send $F = %d$ units from source to sink across two parallel arcs. Arc A has capacity %d and unit cost %d, while arc B has capacity %d and unit cost %d. What is the minimum total routing cost?", F, uA, cA, uB, cB)
-		ex := fmt.Sprintf("Arc A is cheaper (%d < %d), so fill it first. Sending %d units costs %d times %d plus %d times %d = %d when Arc A is exhausted and %d when all units fit on Arc A.", cA, cB, F, cA, minInt(F, uA), cB, maxInt(F-uA, 0), cost, cost)
+		q := fmt.Sprintf("Uma instância de fluxo de custo mínimo deve enviar $F = %d$ unidades da origem ao destino por dois arcos paralelos. O arco A tem capacidade %d e custo unitário %d, enquanto o arco B tem capacidade %d e custo unitário %d. Qual é o custo total mínimo de roteamento?", F, uA, cA, uB, cB)
+		ex := fmt.Sprintf("O arco A é mais barato (%d < %d), então preencha-o primeiro. Enviar %d unidades custa %d vezes %d mais %d vezes %d = %d quando o arco A se esgota e %d quando todas as unidades cabem no arco A.", cA, cB, F, cA, minInt(F, uA), cB, maxInt(F-uA, 0), cost, cost)
 		return mkInt("mcf_parallel_arc_cost", kp, q, cost, ex, map[string]int{"F": F, "uA": uA, "cA": cA, "uB": uB, "cB": cB}, "cost")
 	case 2:
 		c := limit(1, 60)
 		piU := limit(-20, 20)
 		piV := limit(-20, 20)
 		rc := c + piU - piV
-		q := fmt.Sprintf("In the network simplex method, an arc from node $u$ to node $v$ has unit cost %d. The current node potentials are $\\pi_u = %d$ and $\\pi_v = %d$. Compute the reduced cost $c_{uv} + \\pi_u - \\pi_v$ of this arc.", c, piU, piV)
-		ex := fmt.Sprintf("Substitute the data: %d + (%d) - (%d) = %d. A negative reduced cost would make the arc an improving candidate for entering the basis.", c, piU, piV, rc)
-		return mkInt("mcf_reduced_cost", kp, q, rc, ex, map[string]int{"c": c, "piU": piU, "piV": piV}, "reduced cost")
+		q := fmt.Sprintf("No método simplex de rede, um arco do nó $u$ ao nó $v$ tem custo unitário %d. Os potenciais atuais dos nós são $\\pi_u = %d$ e $\\pi_v = %d$. Calcule o custo reduzido $c_{uv} + \\pi_u - \\pi_v$ desse arco.", c, piU, piV)
+		ex := fmt.Sprintf("Substitua os dados: %d + (%d) - (%d) = %d. Um custo reduzido negativo tornaria o arco um candidato promissor para entrar na base.", c, piU, piV, rc)
+		return mkInt("mcf_reduced_cost", kp, q, rc, ex, map[string]int{"c": c, "piU": piU, "piV": piV}, "custo reduzido")
 	default:
 		outflow := limit(5, 50)
 		demand := limit(5, 40)
 		inflow := limit(1, outflow+demand-1)
 		supply := outflow + demand - inflow
-		q := fmt.Sprintf("At a transshipment node of a minimum-cost flow network, the current flow enters with %d units, leaves with %d units and satisfies local demand %d. Using the flow-conservation balance, how many external units must be supplied to the node?", inflow, outflow, demand)
-		ex := fmt.Sprintf("Conservation requires inflow + external supply = outflow + demand, so external supply is %d + %d - %d = %d. Integer supplies and demands keep the node-arc constraint matrix integral under total unimodularity.", outflow, demand, inflow, supply)
+		q := fmt.Sprintf("Em um nó de transbordo de uma rede de fluxo de custo mínimo, o fluxo atual entra com %d unidades, sai com %d unidades e satisfaz a demanda local %d. Usando o balanço de conservação de fluxo, quantas unidades externas devem ser fornecidas ao nó?", inflow, outflow, demand)
+		ex := fmt.Sprintf("A conservação exige entrada + fornecimento externo = saída + demanda, então o fornecimento externo é %d + %d - %d = %d. Fornecimentos e demandas inteiros mantêm a matriz de restrições nó-arco integral sob unimodularidade total.", outflow, demand, inflow, supply)
 		return mkInt("mcf_node_supply", kp, q, supply, ex, map[string]int{"inflow": inflow, "outflow": outflow, "demand": demand}, "units")
 	}
 }
@@ -80,16 +80,16 @@ func genNetworkSimplex(kp int) generator.Problem {
 		m := n - 1 + extra
 		k := limit(0, extra)
 		nonbasic := m - (n - 1) - k
-		q := fmt.Sprintf("A connected network has %d nodes and %d arcs. A network simplex spanning-tree basis has %d tree arcs and %d of the nonbasic arcs are currently fixed at their upper bounds. How many nonbasic arcs remain at their lower bounds?", n, m, n-1, k)
-		ex := fmt.Sprintf("A spanning tree on %d nodes uses %d arcs, leaving %d - %d = %d nonbasic arcs. Of those, %d are at upper bounds, so %d - %d = %d remain at lower bounds.", n, n-1, m, n-1, m-(n-1), k, m-(n-1), k, nonbasic)
+		q := fmt.Sprintf("Uma rede conexa tem %d nós e %d arcos. Uma base de árvore geradora do simplex de rede tem %d arcos da árvore e %d dos arcos não básicos estão atualmente fixados em seus limites superiores. Quantos arcos não básicos permanecem em seus limites inferiores?", n, m, n-1, k)
+		ex := fmt.Sprintf("Uma árvore geradora em %d nós usa %d arcos, deixando %d - %d = %d arcos não básicos. Desses, %d estão nos limites superiores, então %d - %d = %d permanecem nos limites inferiores.", n, n-1, m, n-1, m-(n-1), k, m-(n-1), k, nonbasic)
 		return mkInt("nsimplex_nonbasic_lower", kp, q, nonbasic, ex, map[string]int{"n": n, "m": m, "k": k}, "arcs")
 	case 2:
 		cEnter := limit(2, 50)
 		cLeave := limit(1, 40)
 		theta := limit(1, 20)
 		delta := theta * (cEnter - cLeave)
-		q := fmt.Sprintf("A network simplex pivot pushes %d units of flow around a fundamental cycle. The entering arc has unit cost %d and the reverse of the leaving arc has unit cost %d. Compute the change in total objective cost after the pivot.", theta, cEnter, cLeave)
-		ex := fmt.Sprintf("Each unit shifted on the cycle changes cost by %d - %d = %d, so the total change is %d times %d = %d. A negative value is an improving pivot.", cEnter, cLeave, cEnter-cLeave, theta, cEnter-cLeave, delta)
+		q := fmt.Sprintf("Um pivô do simplex de rede empurra %d unidades de fluxo ao longo de um ciclo fundamental. O arco que entra tem custo unitário %d e o reverso do arco que sai tem custo unitário %d. Calcule a variação no custo objetivo total após o pivô.", theta, cEnter, cLeave)
+		ex := fmt.Sprintf("Cada unidade deslocada no ciclo altera o custo em %d - %d = %d, então a variação total é %d vezes %d = %d. Um valor negativo é um pivô promissor.", cEnter, cLeave, cEnter-cLeave, theta, cEnter-cLeave, delta)
 		return mkInt("nsimplex_pivot_delta", kp, q, delta, ex, map[string]int{"theta": theta, "cEnter": cEnter, "cLeave": cLeave}, "cost")
 	default:
 		F := limit(1, 20)
@@ -97,8 +97,8 @@ func genNetworkSimplex(kp int) generator.Problem {
 		c2 := limit(1, 30)
 		c3 := limit(1, 30)
 		cost := F * (c1 + c2 + c3)
-		q := fmt.Sprintf("In a spanning-tree basis, the unique tree path from source to sink traverses three arcs with unit costs %d, %d and %d. The path carries %d units of flow. What is the total cost of this path flow?", c1, c2, c3, F)
-		ex := fmt.Sprintf("The path unit cost is %d + %d + %d = %d and multiplying by the flow %d gives %d.", c1, c2, c3, c1+c2+c3, F, cost)
+		q := fmt.Sprintf("Em uma base de árvore geradora, o caminho único na árvore da origem ao destino percorre três arcos com custos unitários %d, %d e %d. O caminho transporta %d unidades de fluxo. Qual é o custo total desse fluxo no caminho?", c1, c2, c3, F)
+		ex := fmt.Sprintf("O custo unitário do caminho é %d + %d + %d = %d e multiplicar pelo fluxo %d dá %d.", c1, c2, c3, c1+c2+c3, F, cost)
 		return mkInt("nsimplex_tree_path_cost", kp, q, cost, ex, map[string]int{"F": F, "c1": c1, "c2": c2, "c3": c3}, "cost")
 	}
 }
@@ -109,8 +109,8 @@ func genTransportationAssign(kp int) generator.Problem {
 		m := limit(2, 60)
 		n := limit(2, 60)
 		basic := m + n - 1
-		q := fmt.Sprintf("A balanced transportation problem has %d supply sources and %d demand destinations. How many basic cells does a nondegenerate basic feasible solution have in the transportation tableau?", m, n)
-		ex := fmt.Sprintf("A transportation basis spans the %d + %d node rows and columns, so it has %d + %d - 1 = %d basic cells.", m, n, m, n, basic)
+		q := fmt.Sprintf("Um problema de transporte balanceado tem %d fontes de oferta e %d destinos de demanda. Quantas células básicas tem uma solução básica viável não degenerada no quadro de transporte?", m, n)
+		ex := fmt.Sprintf("Uma base de transporte abrange as %d + %d linhas e colunas de nós, então tem %d + %d - 1 = %d células básicas.", m, n, m, n, basic)
 		return mkInt("transport_basic_cells", kp, q, basic, ex, map[string]int{"m": m, "n": n}, "cells")
 	case 2:
 		n := limit(6, 45)
@@ -121,16 +121,16 @@ func genTransportationAssign(kp int) generator.Problem {
 		}
 		noun := pickStr([]string{"workers", "inspectors", "crews", "analysts", "technicians"})
 		task := pickStr([]string{"jobs", "sites", "projects", "machines", "routes"})
-		q := fmt.Sprintf("An assignment model must place %d distinct %s into %d distinct %s, with at most one item assigned to each slot. How many injective assignments are possible?", k, noun, n, task)
-		ex := fmt.Sprintf("The first item has %d choices and the second has %d. Continuing for %d factors gives the falling factorial %d times %d and so on = %d.", n, n-1, k, n, n-1, assign)
+		q := fmt.Sprintf("Um modelo de designação deve colocar %d %s distintos em %d %s distintos, com no máximo um item designado a cada posição. Quantas designações injetoras são possíveis?", k, noun, n, task)
+		ex := fmt.Sprintf("O primeiro item tem %d escolhas e o segundo tem %d. Continuando por %d fatores, obtém-se o fatorial decrescente %d vezes %d e assim por diante = %d.", n, n-1, k, n, n-1, assign)
 		return mkInt("assign_injections", kp, q, assign, ex, map[string]int{"n": n, "k": k}, "assignments")
 	default:
 		s1 := limit(5, 50)
 		s2 := limit(5, 50)
 		d := limit(5, s1+s2-1)
 		dummy := s1 + s2 - d
-		q := fmt.Sprintf("A transportation problem has two sources with supplies %d and %d and total destination demand %d. To balance the tableau, how much demand must a dummy destination absorb?", s1, s2, d)
-		ex := fmt.Sprintf("Total supply is %d + %d = %d, which exceeds demand %d by %d. The dummy destination receives exactly %d units.", s1, s2, s1+s2, d, dummy, dummy)
+		q := fmt.Sprintf("Um problema de transporte tem duas fontes com ofertas %d e %d e demanda total dos destinos %d. Para balancear o quadro, quanta demanda um destino fictício deve absorver?", s1, s2, d)
+		ex := fmt.Sprintf("A oferta total é %d + %d = %d, que excede a demanda %d em %d. O destino fictício recebe exatamente %d unidades.", s1, s2, s1+s2, d, dummy, dummy)
 		return mkInt("transport_dummy_demand", kp, q, dummy, ex, map[string]int{"s1": s1, "s2": s2, "d": d}, "units")
 	}
 }
@@ -142,16 +142,16 @@ func genMulticommodity(kp int) generator.Problem {
 		d2 := limit(1, 50)
 		C := limit(1, 120)
 		best := minInt(d1+d2, C)
-		q := fmt.Sprintf("Two commodities require %d and %d units of flow through a shared arc whose capacity is %d. In the linear relaxation of the multi-commodity flow formulation, what is the maximum total flow that the shared arc can carry?", d1, d2, C)
-		ex := fmt.Sprintf("Total demand is %d + %d = %d and the shared capacity is %d, so the shared-arc flow cannot exceed min(%d, %d) = %d.", d1, d2, d1+d2, C, d1+d2, C, best)
+		q := fmt.Sprintf("Duas commodities exigem %d e %d unidades de fluxo por um arco compartilhado cuja capacidade é %d. Na relaxação linear da formulação de fluxo multicommodity, qual é o fluxo total máximo que o arco compartilhado pode transportar?", d1, d2, C)
+		ex := fmt.Sprintf("A demanda total é %d + %d = %d e a capacidade compartilhada é %d, então o fluxo no arco compartilhado não pode exceder min(%d, %d) = %d.", d1, d2, d1+d2, C, d1+d2, C, best)
 		return mkInt("mcf_shared_arc_cap", kp, q, best, ex, map[string]int{"d1": d1, "d2": d2, "C": C}, "units")
 	case 2:
 		inflow := limit(5, 50)
 		supply := limit(5, 30)
 		demand := limit(1, inflow+supply-1)
 		outflow := inflow + supply - demand
-		q := fmt.Sprintf("For commodity $k$ at a common node, the incoming flow is %d units and the node injects supply %d. If local withdrawal is %d, what outflow keeps commodity-$k$ conservation satisfied?", inflow, supply, demand)
-		ex := fmt.Sprintf("Conservation for commodity $k$ gives outflow = inflow + supply - demand = %d + %d - %d = %d.", inflow, supply, demand, outflow)
+		q := fmt.Sprintf("Para a commodity $k$ em um nó comum, o fluxo de entrada é %d unidades e o nó injeta oferta %d. Se a retirada local é %d, qual fluxo de saída mantém a conservação da commodity $k$ satisfeita?", inflow, supply, demand)
+		ex := fmt.Sprintf("A conservação para a commodity $k$ dá saída = entrada + oferta - demanda = %d + %d - %d = %d.", inflow, supply, demand, outflow)
 		return mkInt("mcf_commodity_balance", kp, q, outflow, ex, map[string]int{"inflow": inflow, "supply": supply, "demand": demand}, "units")
 	default:
 		d1 := limit(1, 40)
@@ -159,8 +159,8 @@ func genMulticommodity(kp int) generator.Problem {
 		c1 := limit(1, 30)
 		c2 := limit(1, 30)
 		cost := d1*c1 + d2*c2
-		q := fmt.Sprintf("A two-commodity flow solution routes %d units of commodity 1 at unit cost %d and %d units of commodity 2 at unit cost %d with no shared-arc coupling cost. What is the total variable cost?", d1, c1, d2, c2)
-		ex := fmt.Sprintf("Total variable cost is additive across commodities: %d times %d plus %d times %d = %d.", d1, c1, d2, c2, cost)
+		q := fmt.Sprintf("Uma solução de fluxo de duas commodities roteia %d unidades da commodity 1 a custo unitário %d e %d unidades da commodity 2 a custo unitário %d sem custo de acoplamento no arco compartilhado. Qual é o custo variável total?", d1, c1, d2, c2)
+		ex := fmt.Sprintf("O custo variável total é aditivo entre as commodities: %d vezes %d mais %d vezes %d = %d.", d1, c1, d2, c2, cost)
 		return mkInt("mcf_two_commodity_cost", kp, q, cost, ex, map[string]int{"d1": d1, "d2": d2, "c1": c1, "c2": c2}, "cost")
 	}
 }
@@ -173,26 +173,26 @@ func genCPMScheduling(kp int) generator.Problem {
 		c := limit(2, 40)
 		d := limit(2, 40)
 		proj := maxInt(a+b, c+d)
-		q := fmt.Sprintf("A project network has two parallel paths from start to finish. The first path contains activities of durations %d and %d; the second contains activities of durations %d and %d. What is the project completion time?", a, b, c, d)
-		ex := fmt.Sprintf("The path lengths are %d + %d = %d and %d + %d = %d. The critical path is the longer one, so the project duration is max(%d, %d) = %d.", a, b, a+b, c, d, c+d, a+b, c+d, proj)
-		return mkInt("cpm_parallel_makespan", kp, q, proj, ex, map[string]int{"a": a, "b": b, "c": c, "d": d}, "time units")
+		q := fmt.Sprintf("Uma rede de projeto tem dois caminhos paralelos do início ao fim. O primeiro caminho contém atividades de durações %d e %d; o segundo contém atividades de durações %d e %d. Qual é o tempo de conclusão do projeto?", a, b, c, d)
+		ex := fmt.Sprintf("Os comprimentos dos caminhos são %d + %d = %d e %d + %d = %d. O caminho crítico é o mais longo, então a duração do projeto é max(%d, %d) = %d.", a, b, a+b, c, d, c+d, a+b, c+d, proj)
+		return mkInt("cpm_parallel_makespan", kp, q, proj, ex, map[string]int{"a": a, "b": b, "c": c, "d": d}, "unidades de tempo")
 	case 2:
 		ES := limit(0, 30)
 		d := limit(2, 20)
 		slack := limit(0, 15)
 		LF := ES + d + slack
-		q := fmt.Sprintf("In a CPM network an activity has earliest start %d, duration %d and latest finish %d. Compute its total slack $LF - EF$.", ES, d, LF)
-		ex := fmt.Sprintf("Its earliest finish is EF = %d + %d = %d, so total slack is LF - EF = %d - %d = %d, matching LF - d - ES.", ES, d, ES+d, LF, ES+d, slack)
-		return mkInt("cpm_activity_slack", kp, q, slack, ex, map[string]int{"ES": ES, "d": d, "LF": LF}, "time units")
+		q := fmt.Sprintf("Em uma rede CPM, uma atividade tem início mais cedo %d, duração %d e término mais tarde %d. Calcule sua folga total $LF - EF$.", ES, d, LF)
+		ex := fmt.Sprintf("Seu término mais cedo é EF = %d + %d = %d, então a folga total é LF - EF = %d - %d = %d, coincidindo com LF - d - ES.", ES, d, ES+d, LF, ES+d, slack)
+		return mkInt("cpm_activity_slack", kp, q, slack, ex, map[string]int{"ES": ES, "d": d, "LF": LF}, "unidades de tempo")
 	default:
 		a := limit(2, 40)
 		b := limit(2, 40)
 		c := limit(2, 40)
 		proj := maxInt(a+b, c)
 		slack := proj - c
-		q := fmt.Sprintf("A project has two parallel paths: one with activity durations %d and %d in series, the other a single activity of duration %d. How much can the single-activity path be delayed before it changes the project completion time?", a, b, c)
-		ex := fmt.Sprintf("The series path lasts %d + %d = %d and the single activity lasts %d. Project time is max(%d, %d) = %d, so the single activity has slack %d - %d = %d.", a, b, a+b, c, a+b, c, proj, proj, c, slack)
-		return mkInt("cpm_short_path_slack", kp, q, slack, ex, map[string]int{"a": a, "b": b, "c": c}, "time units")
+		q := fmt.Sprintf("Um projeto tem dois caminhos paralelos: um com durações de atividades %d e %d em série, o outro uma única atividade de duração %d. Quanto o caminho de atividade única pode ser atrasado antes de alterar o tempo de conclusão do projeto?", a, b, c)
+		ex := fmt.Sprintf("O caminho em série dura %d + %d = %d e a atividade única dura %d. O tempo do projeto é max(%d, %d) = %d, então a atividade única tem folga %d - %d = %d.", a, b, a+b, c, a+b, c, proj, proj, c, slack)
+		return mkInt("cpm_short_path_slack", kp, q, slack, ex, map[string]int{"a": a, "b": b, "c": c}, "unidades de tempo")
 	}
 }
 
@@ -203,9 +203,9 @@ func genPERTUncertainty(kp int) generator.Problem {
 		b := a + limit(2, 30)
 		m := limit(a, b)
 		te := (float64(a) + 4*float64(m) + float64(b)) / 6.0
-		q := fmt.Sprintf("A PERT activity has optimistic time %d, most likely time %d and pessimistic time %d. Compute its expected duration $(a + 4m + b)/6$.", a, m, b)
-		ex := fmt.Sprintf("The weighted average is (%d + 4 times %d + %d) divided by 6 = %.2f.", a, m, b, te)
-		return mkF2("pert_expected_time", kp, q, te, ex, map[string]int{"a": a, "m": m, "b": b}, "time units")
+		q := fmt.Sprintf("Uma atividade PERT tem tempo otimista %d, tempo mais provável %d e tempo pessimista %d. Calcule sua duração esperada $(a + 4m + b)/6$.", a, m, b)
+		ex := fmt.Sprintf("A média ponderada é (%d + 4 vezes %d + %d) dividido por 6 = %.2f.", a, m, b, te)
+		return mkF2("pert_expected_time", kp, q, te, ex, map[string]int{"a": a, "m": m, "b": b}, "unidades de tempo")
 	case 2:
 		a1 := limit(1, 30)
 		b1 := a1 + limit(2, 30)
@@ -214,9 +214,9 @@ func genPERTUncertainty(kp int) generator.Problem {
 		v1 := (float64(b1-a1) / 6.0) * (float64(b1-a1) / 6.0)
 		v2 := (float64(b2-a2) / 6.0) * (float64(b2-a2) / 6.0)
 		v := v1 + v2
-		q := fmt.Sprintf("A PERT path contains two independent activities with optimistic and pessimistic ranges (%d, %d) and (%d, %d). Using $((b-a)/6)^2$ for each activity variance, compute the path duration variance.", a1, b1, a2, b2)
-		ex := fmt.Sprintf("The activity variances are ((%d - %d)/6)^2 = %.4f and ((%d - %d)/6)^2 = %.4f. Independence adds them to %.4f.", b1, a1, v1, b2, a2, v2, v)
-		return mkF4("pert_path_variance", kp, q, v, ex, map[string]int{"a1": a1, "b1": b1, "a2": a2, "b2": b2}, "time^2")
+		q := fmt.Sprintf("Um caminho PERT contém duas atividades independentes com intervalos otimista e pessimista (%d, %d) e (%d, %d). Usando $((b-a)/6)^2$ para a variância de cada atividade, calcule a variância da duração do caminho.", a1, b1, a2, b2)
+		ex := fmt.Sprintf("As variâncias das atividades são ((%d - %d)/6)^2 = %.4f e ((%d - %d)/6)^2 = %.4f. A independência as soma para %.4f.", b1, a1, v1, b2, a2, v2, v)
+		return mkF4("pert_path_variance", kp, q, v, ex, map[string]int{"a1": a1, "b1": b1, "a2": a2, "b2": b2}, "tempo^2")
 	default:
 		a := limit(1, 30)
 		b := a + limit(2, 30)
@@ -225,8 +225,8 @@ func genPERTUncertainty(kp int) generator.Problem {
 		mean := (float64(a) + 4*float64(m) + float64(b)) / 6.0
 		sd := float64(b-a) / 6.0
 		z := (float64(T) - mean) / sd
-		q := fmt.Sprintf("A critical PERT activity has optimistic time %d, most likely time %d and pessimistic time %d. For a target duration %d, compute the standardized z-score $(T - (a+4m+b)/6)/((b-a)/6)$.", a, m, b, T)
-		ex := fmt.Sprintf("The mean is (%.2f), the standard deviation is %.2f and z = (%d - %.2f)/%.2f = %.2f.", mean, sd, T, mean, sd, z)
+		q := fmt.Sprintf("Uma atividade crítica PERT tem tempo otimista %d, tempo mais provável %d e tempo pessimista %d. Para uma duração alvo %d, calcule o escore z padronizado $(T - (a+4m+b)/6)/((b-a)/6)$.", a, m, b, T)
+		ex := fmt.Sprintf("A média é (%.2f), o desvio padrão é %.2f e z = (%d - %.2f)/%.2f = %.2f.", mean, sd, T, mean, sd, z)
 		return mkF2("pert_z_score", kp, q, z, ex, map[string]int{"a": a, "m": m, "b": b, "T": T}, "dimensionless")
 	}
 }
@@ -238,8 +238,8 @@ func genTimeCostCrashing(kp int) generator.Problem {
 		c := limit(5, 50)
 		x := limit(1, 10)
 		total := normalCost + c*x
-		q := fmt.Sprintf("An activity has normal cost %d and can be crashed by %d time units at a linear crashing cost of %d per unit. What is the total cost after crashing by that amount?", normalCost, x, c)
-		ex := fmt.Sprintf("Crashing adds %d times %d = %d to the normal cost, giving %d + %d = %d.", c, x, c*x, normalCost, c*x, total)
+		q := fmt.Sprintf("Uma atividade tem custo normal %d e pode ser comprimida em %d unidades de tempo a um custo de compressão linear de %d por unidade. Qual é o custo total após comprimir nessa quantidade?", normalCost, x, c)
+		ex := fmt.Sprintf("A compressão adiciona %d vezes %d = %d ao custo normal, resultando em %d + %d = %d.", c, x, c*x, normalCost, c*x, total)
 		return mkInt("crash_linear_cost", kp, q, total, ex, map[string]int{"normalCost": normalCost, "c": c, "x": x}, "cost")
 	case 2:
 		nt := limit(5, 30)
@@ -247,9 +247,9 @@ func genTimeCostCrashing(kp int) generator.Problem {
 		nc := limit(20, 100)
 		slope := limit(5, 50)
 		cc := nc + slope*(nt-ct)
-		q := fmt.Sprintf("An activity has normal time %d at cost %d and crash time %d at cost %d. Compute its linear crash-cost slope (crash cost minus normal cost) divided by (normal time minus crash time).", nt, nc, ct, cc)
-		ex := fmt.Sprintf("The cost increase is %d - %d = %d and the time reduction is %d - %d = %d, so the slope is %d / %d = %d per unit time.", cc, nc, cc-nc, nt, ct, nt-ct, cc-nc, nt-ct, slope)
-		return mkInt("crash_slope", kp, q, slope, ex, map[string]int{"nt": nt, "ct": ct, "nc": nc, "cc": cc}, "cost per time unit")
+		q := fmt.Sprintf("Uma atividade tem tempo normal %d a um custo %d e tempo de compressão %d a um custo %d. Calcule sua inclinação de custo de compressão linear (custo de compressão menos custo normal) dividida por (tempo normal menos tempo de compressão).", nt, nc, ct, cc)
+		ex := fmt.Sprintf("O aumento de custo é %d - %d = %d e a redução de tempo é %d - %d = %d, então a inclinação é %d / %d = %d por unidade de tempo.", cc, nc, cc-nc, nt, ct, nt-ct, cc-nc, nt-ct, slope)
+		return mkInt("crash_slope", kp, q, slope, ex, map[string]int{"nt": nt, "ct": ct, "nc": nc, "cc": cc}, "custo por unidade de tempo")
 	default:
 		costs := []int{}
 		seen := map[int]bool{}
@@ -278,8 +278,8 @@ func genTimeCostCrashing(kp int) generator.Problem {
 			total += take * a.cost
 			rem -= take
 		}
-		q := fmt.Sprintf("Three serial activities can be crashed: activity 1 costs %d per day and allows at most %d days, activity 2 costs %d per day and allows at most %d days and activity 3 costs %d per day and allows at most %d days. What is the minimum cost to shorten the project by %d days?", c1, a1, c2, a2, c3, a3, r)
-		ex := fmt.Sprintf("Sort crash costs from cheapest to most expensive (%d, %d, %d) and crash up to each capacity until all %d days are recovered. The minimum crashing cost is %d.", acts[0].cost, acts[1].cost, acts[2].cost, r, total)
+		q := fmt.Sprintf("Três atividades em série podem ser comprimidas: a atividade 1 custa %d por dia e permite no máximo %d dias, a atividade 2 custa %d por dia e permite no máximo %d dias e a atividade 3 custa %d por dia e permite no máximo %d dias. Qual é o custo mínimo para encurtar o projeto em %d dias?", c1, a1, c2, a2, c3, a3, r)
+		ex := fmt.Sprintf("Ordene os custos de compressão do mais barato ao mais caro (%d, %d, %d) e comprima até cada capacidade até que todos os %d dias sejam recuperados. O custo mínimo de compressão é %d.", acts[0].cost, acts[1].cost, acts[2].cost, r, total)
 		return mkInt("crash_greedy_min_cost", kp, q, total, ex, map[string]int{"c1": c1, "c2": c2, "c3": c3, "a1": a1, "a2": a2, "a3": a3, "r": r}, "cost")
 	}
 }
@@ -292,8 +292,8 @@ func genFacilityLocation(kp int) generator.Problem {
 		d := limit(10, 100)
 		c := limit(1, 20)
 		total := k*f + d*c
-		q := fmt.Sprintf("An uncapacitated facility location solution opens %d facilities. Each opened facility has fixed cost %d and total demand %d is shipped at unit transportation cost %d. What is the total cost?", k, f, d, c)
-		ex := fmt.Sprintf("Fixed cost is %d times %d = %d and transport cost is %d times %d = %d, so total cost is %d + %d = %d.", k, f, k*f, d, c, d*c, k*f, d*c, total)
+		q := fmt.Sprintf("Uma solução de localização de instalações sem capacidade abre %d instalações. Cada instalação aberta tem custo fixo %d e a demanda total %d é enviada a um custo de transporte unitário %d. Qual é o custo total?", k, f, d, c)
+		ex := fmt.Sprintf("O custo fixo é %d vezes %d = %d e o custo de transporte é %d vezes %d = %d, então o custo total é %d + %d = %d.", k, f, k*f, d, c, d*c, k*f, d*c, total)
 		return mkInt("facloc_ucfl_cost", kp, q, total, ex, map[string]int{"k": k, "f": f, "d": d, "c": c}, "cost")
 	case 2:
 		d := limit(10, 200)
@@ -301,8 +301,8 @@ func genFacilityLocation(kp int) generator.Problem {
 		f := limit(50, 500)
 		need := (d + cap - 1) / cap
 		total := need * f
-		q := fmt.Sprintf("A capacitated facility location model must serve demand %d using identical facilities of capacity %d and fixed opening cost %d each. What is the minimum total fixed cost?", d, cap, f)
-		ex := fmt.Sprintf("Each facility covers %d units, so at least ceil(%d / %d) = %d facilities are open. Their fixed cost is %d times %d = %d.", cap, d, cap, need, need, f, total)
+		q := fmt.Sprintf("Um modelo de localização de instalações com capacidade deve atender à demanda %d usando instalações idênticas de capacidade %d e custo fixo de abertura %d cada. Qual é o custo fixo total mínimo?", d, cap, f)
+		ex := fmt.Sprintf("Cada instalação cobre %d unidades, então pelo menos ceil(%d / %d) = %d instalações estão abertas. Seu custo fixo é %d vezes %d = %d.", cap, d, cap, need, need, f, total)
 		return mkInt("facloc_capacitated_cost", kp, q, total, ex, map[string]int{"d": d, "cap": cap, "f": f}, "cost")
 	default:
 		fA := limit(50, 400)
@@ -313,8 +313,8 @@ func genFacilityLocation(kp int) generator.Problem {
 		costA := fA + cA*d
 		costB := fB + cB*d
 		best := minInt(costA, costB)
-		q := fmt.Sprintf("A firm compares two sites for a single facility serving demand %d. Site A has fixed cost %d and unit transport cost %d; site B has fixed cost %d and unit transport cost %d. What is the minimum total cost?", d, fA, cA, fB, cB)
-		ex := fmt.Sprintf("Site A costs %d + %d times %d = %d and site B costs %d + %d times %d = %d. The lower total is %d.", fA, cA, d, costA, fB, cB, d, costB, best)
+		q := fmt.Sprintf("Uma empresa compara dois locais para uma única instalação que atende à demanda %d. O local A tem custo fixo %d e custo de transporte unitário %d; o local B tem custo fixo %d e custo de transporte unitário %d. Qual é o custo total mínimo?", d, fA, cA, fB, cB)
+		ex := fmt.Sprintf("O local A custa %d + %d vezes %d = %d e o local B custa %d + %d vezes %d = %d. O menor total é %d.", fA, cA, d, costA, fB, cB, d, costB, best)
 		return mkInt("facloc_two_site_choice", kp, q, best, ex, map[string]int{"fA": fA, "cA": cA, "fB": fB, "cB": cB, "d": d}, "cost")
 	}
 }
@@ -326,15 +326,15 @@ func genTSPVRP(kp int) generator.Problem {
 		k := limit(2, 6)
 		ways := chooseInt(n, k)
 		noun := pickStr([]string{"customers", "stops", "deliveries", "sites", "clients"})
-		q := fmt.Sprintf("A vehicle routing instance has %d %s. How many different choices exist for the subset of %d customers assigned to the first vehicle?", n, noun, k)
-		ex := fmt.Sprintf("The first vehicle receives an unordered subset of size %d from %d customers, giving the binomial coefficient C(%d, %d) = %d.", k, n, n, k, ways)
+		q := fmt.Sprintf("Uma instância de roteamento de veículos tem %d %s. Quantas escolhas diferentes existem para o subconjunto de %d clientes atribuídos ao primeiro veículo?", n, noun, k)
+		ex := fmt.Sprintf("O primeiro veículo recebe um subconjunto não ordenado de tamanho %d de %d clientes, resultando no coeficiente binomial C(%d, %d) = %d.", k, n, n, k, ways)
 		return mkInt("vrp_subset_choices", kp, q, ways, ex, map[string]int{"n": n, "k": k}, "subsets")
 	case 2:
 		n := limit(4, 16)
 		cons := powInt(2, n-1) - n - 1
-		ctx := pickStr([]string{"metric routing", "symmetric tour design", "vehicle routing", "network inspection", "delivery scheduling", "circuit planning", "field service routing", "cable layout"})
-		q := fmt.Sprintf("For a symmetric TSP formulation on %d cities in %s, how many distinct nontrivial subtour-elimination inequalities are needed when subsets of size 1, %d, n-1 and n are excluded and complementary subsets are identified?", n, ctx, n)
-		ex := fmt.Sprintf("There are 2^%d total subsets; removing the empty set, %d singletons, %d co-singletons and the full set leaves 2^%d - 2 - 2(%d) subsets. Pairing each subset with its complement divides by two, giving 2^(%d) - %d - 1 = %d.", n, n, n, n, n, n-1, n, cons)
+		ctx := pickStr([]string{"roteamento métrico", "projeto de tour simétrico", "roteamento de veículos", "inspeção de rede", "agendamento de entregas", "planejamento de circuito", "roteamento de serviço de campo", "layout de cabos"})
+		q := fmt.Sprintf("Para uma formulação simétrica do TSP em %d cidades em %s, quantas desigualdades distintas de eliminação de subciclos não triviais são necessárias quando subconjuntos de tamanho 1, %d, n-1 e n são excluídos e subconjuntos complementares são identificados?", n, ctx, n)
+		ex := fmt.Sprintf("Há 2^%d subconjuntos no total; removendo o conjunto vazio, %d singletons, %d co-singletons e o conjunto completo, restam 2^%d - 2 - 2(%d) subconjuntos. Emparelhar cada subconjunto com seu complemento divide por dois, resultando em 2^(%d) - %d - 1 = %d.", n, n, n, n, n, n-1, n, cons)
 		return mkInt("vrp_subtour_constraints", kp, q, cons, ex, map[string]int{"n": n}, "inequalities")
 	default:
 		d1 := limit(1, 30)
@@ -342,8 +342,8 @@ func genTSPVRP(kp int) generator.Problem {
 		d3 := limit(1, 30)
 		Q := limit(5, 50)
 		vehicles := (d1 + d2 + d3 + Q - 1) / Q
-		q := fmt.Sprintf("Three customers require deliveries of %d, %d and %d units. Each vehicle has capacity %d and may serve any subset of customers. What is the minimum number of vehicles needed?", d1, d2, d3, Q)
-		ex := fmt.Sprintf("Total demand is %d + %d + %d = %d, so at least ceil(%d / %d) = %d vehicles are required.", d1, d2, d3, d1+d2+d3, d1+d2+d3, Q, vehicles)
+		q := fmt.Sprintf("Três clientes exigem entregas de %d, %d e %d unidades. Cada veículo tem capacidade %d e pode atender qualquer subconjunto de clientes. Qual é o número mínimo de veículos necessários?", d1, d2, d3, Q)
+		ex := fmt.Sprintf("A demanda total é %d + %d + %d = %d, então pelo menos ceil(%d / %d) = %d veículos são necessários.", d1, d2, d3, d1+d2+d3, d1+d2+d3, Q, vehicles)
 		return mkInt("vrp_min_vehicles", kp, q, vehicles, ex, map[string]int{"d1": d1, "d2": d2, "d3": d3, "Q": Q}, "vehicles")
 	}
 }
@@ -356,16 +356,16 @@ func genSteinerDesign(kp int) generator.Problem {
 		c1 := limit(1, 20)
 		d := limit(5, 60)
 		total := f1 + f2 + c1*d
-		q := fmt.Sprintf("A fixed-charge network design opens two arcs with fixed charges %d and %d. It sends %d units of flow on the first arc at unit cost %d and no flow on the second. What is the total design and flow cost?", f1, f2, d, c1)
-		ex := fmt.Sprintf("Fixed charges sum to %d + %d = %d and flow cost is %d times %d = %d, giving total cost %d.", f1, f2, f1+f2, d, c1, d*c1, total)
+		q := fmt.Sprintf("Um projeto de rede com custo fixo abre dois arcos com custos fixos %d e %d. Ele envia %d unidades de fluxo no primeiro arco a um custo unitário %d e nenhum fluxo no segundo. Qual é o custo total de projeto e fluxo?", f1, f2, d, c1)
+		ex := fmt.Sprintf("Os custos fixos somam %d + %d = %d e o custo de fluxo é %d vezes %d = %d, resultando no custo total %d.", f1, f2, f1+f2, d, c1, d*c1, total)
 		return mkInt("steiner_fixed_charge_cost", kp, q, total, ex, map[string]int{"f1": f1, "f2": f2, "c1": c1, "d": d}, "cost")
 	case 2:
 		a := limit(2, 45)
 		b := limit(2, 45)
 		edges := a * b
-		kind := pickStr([]string{"a complete graph", "a dense transport network", "an all-pairs communication graph", "a fully connected facility graph"})
-		q := fmt.Sprintf("In %s with a node set of size %d and a second node set of size %d, how many edges cross the cut separating the two sets?", kind, a, b)
-		ex := fmt.Sprintf("Every node in the first set can pair with every node in the second, so the cut contains %d times %d = %d crossing edges.", a, b, edges)
+		kind := pickStr([]string{"um grafo completo", "uma rede de transporte densa", "um grafo de comunicação entre todos os pares", "um grafo de instalações totalmente conectado"})
+		q := fmt.Sprintf("Em %s com um conjunto de nós de tamanho %d e um segundo conjunto de nós de tamanho %d, quantas arestas cruzam o corte que separa os dois conjuntos?", kind, a, b)
+		ex := fmt.Sprintf("Cada nó do primeiro conjunto pode se emparelhar com cada nó do segundo, então o corte contém %d vezes %d = %d arestas de cruzamento.", a, b, edges)
 		return mkInt("steiner_cut_edges", kp, q, edges, ex, map[string]int{"a": a, "b": b}, "edges")
 	default:
 		d := limit(10, 200)
@@ -373,8 +373,8 @@ func genSteinerDesign(kp int) generator.Problem {
 		f := limit(50, 500)
 		arcs := (d + u - 1) / u
 		total := arcs * f
-		q := fmt.Sprintf("A fixed-charge network design must carry demand %d across parallel candidate arcs, each of capacity %d and fixed opening cost %d. What is the minimum opening cost if arc flows may be split?", d, u, f)
-		ex := fmt.Sprintf("At least ceil(%d / %d) = %d arcs are needed by capacity and each costs %d to open, so the minimum fixed cost is %d.", d, u, arcs, f, total)
+		q := fmt.Sprintf("Um projeto de rede com custo fixo deve transportar demanda %d por arcos candidatos paralelos, cada um com capacidade %d e custo fixo de abertura %d. Qual é o custo mínimo de abertura se os fluxos nos arcos puderem ser divididos?", d, u, f)
+		ex := fmt.Sprintf("Pela capacidade, são necessários pelo menos ceil(%d / %d) = %d arcos e cada um custa %d para abrir, então o custo fixo mínimo é %d.", d, u, arcs, f, total)
 		return mkInt("steiner_capacity_expansion", kp, q, total, ex, map[string]int{"d": d, "u": u, "f": f}, "cost")
 	}
 }

@@ -65,14 +65,14 @@ func (g *w9rSMOTEGen) Generate(ctx generator.GeneratorContext) (prob generator.P
 	switch kp {
 	case 1:
 		xnew := (x1 + x2) / 2
-		return w9rMP(kp, fmt.Sprintf("SMOTE averages the minority point \\((%d,%d)\\) and a neighbour \\((%d,%d)\\). What is the x-coordinate of the synthetic point? (enter a number)", x1, y1, x2, y2), strconv.Itoa(xnew),
-			fmt.Sprintf("The midpoint x-coordinate is \\((%d+%d)/2=%d\\).", x1, x2, xnew), f)
+		return w9rMP(kp, fmt.Sprintf("O SMOTE faz a média do ponto minoritário \\((%d,%d)\\) e de um vizinho \\((%d,%d)\\). Qual é a coordenada x do ponto sintético? (digite um número)", x1, y1, x2, y2), strconv.Itoa(xnew),
+			fmt.Sprintf("A coordenada x do ponto médio é \\((%d+%d)/2=%d\\).", x1, x2, xnew), f)
 	case 2:
-		return w9rMP(kp, fmt.Sprintf("SMOTE chooses from the %d nearest minority neighbours. How many neighbours are considered? (enter a number)", k), strconv.Itoa(k),
-			fmt.Sprintf("The neighbour count is %d.", k), f)
+		return w9rMP(kp, fmt.Sprintf("O SMOTE escolhe entre os %d vizinhos minoritários mais próximos. Quantos vizinhos são considerados? (digite um número)", k), strconv.Itoa(k),
+			fmt.Sprintf("O número de vizinhos é %d.", k), f)
 	default:
-		return w9rMP(kp, fmt.Sprintf("A minority class has %d examples. SMOTE creates %d synthetic examples. How many minority examples are there now? (enter a number)", m, n), strconv.Itoa(m+n),
-			fmt.Sprintf("The new total is \\(%d+%d=%d\\).", m, n, m+n), f)
+		return w9rMP(kp, fmt.Sprintf("Uma classe minoritária tem %d exemplos. O SMOTE cria %d exemplos sintéticos. Quantos exemplos minoritários existem agora? (digite um número)", m, n), strconv.Itoa(m+n),
+			fmt.Sprintf("O novo total é \\(%d+%d=%d\\).", m, n, m+n), f)
 	}
 }
 

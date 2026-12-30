@@ -54,10 +54,10 @@ func (g *mseConvertedGen) Generate(ctx generator.GeneratorContext) generator.Pro
 
 		ansStr := strconv.Itoa(mse)
 		return generator.Problem{
-			Question: fmt.Sprintf("A model predicts %d, %d and %d for three targets that are %d, %d and %d. What is the mean squared error?",
+			Question: fmt.Sprintf("Um modelo prevê %d, %d e %d para três alvos que são %d, %d e %d. Qual é o erro quadrático médio?",
 				p0, p1, p2, t0, t1, t2),
 			Answer: ansStr,
-			Explanation: fmt.Sprintf("The errors are %d, %d and %d. Their squares add to %d, and dividing by the three samples gives a mean squared error of %d.",
+			Explanation: fmt.Sprintf("Os erros são %d, %d e %d. Seus quadrados somam %d, e dividir pelas três amostras dá um erro quadrático médio de %d.",
 				d0, d1, d2, sumSq, mse),
 			Facts: map[string]string{
 				"predictions": fmt.Sprintf("%d, %d, %d", p0, p1, p2),
@@ -68,9 +68,9 @@ func (g *mseConvertedGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	}
 
 	return generator.Problem{
-		Question:    "A model predicts 1, 6 and 0 for three targets that are 3, 5 and 2. What is the mean squared error?",
+		Question:    "Um modelo prevê 1, 6 e 0 para três alvos que são 3, 5 e 2. Qual é o erro quadrático médio?",
 		Answer:      "3",
-		Explanation: "The errors are -2, 1 and -2. Their squares add to 9, and dividing by three gives a mean squared error of 3.",
+		Explanation: "Os erros são -2, 1 e -2. Seus quadrados somam 9, e dividindo por três obtém-se um erro quadrático médio de 3.",
 		Facts: map[string]string{
 			"predictions": "1, 6, 0",
 			"targets":     "3, 5, 2",
@@ -98,10 +98,10 @@ func (g *perceptronConvertedGen) Generate(ctx generator.GeneratorContext) genera
 		}
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("A perceptron has weights %d and %d and bias %d, and predicts +1 when the weighted sum plus the bias is positive. For how many of the points (1, 1), (2, 1) and (1, 2) does it predict +1?",
+		Question: fmt.Sprintf("Um perceptron tem pesos %d e %d e viés %d, e prevê +1 quando a soma ponderada mais o viés é positiva. Para quantos dos pontos (1, 1), (2, 1) e (1, 2) ele prevê +1?",
 			w1, w2, b),
 		Answer: fmt.Sprintf("%d", positives),
-		Explanation: fmt.Sprintf("The weighted sums plus the bias at (1, 1), (2, 1) and (1, 2) are %d, %d and %d, so %d of the three are positive.",
+		Explanation: fmt.Sprintf("As somas ponderadas mais o viés em (1, 1), (2, 1) e (1, 2) são %d, %d e %d, então %d dos três são positivas.",
 			w1+w2+b, 2*w1+w2+b, w1+2*w2+b, positives),
 		Facts: map[string]string{
 			"weights": fmt.Sprintf("%d, %d", w1, w2),
@@ -129,10 +129,10 @@ func (g *forwardPassConvertedGen) Generate(ctx generator.GeneratorContext) gener
 		out = 0
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("A neuron computes \\(%d \\cdot %d + %d \\cdot %d + %d\\) and then applies the rectifier, which replaces a negative value with zero. What is its output?",
+		Question: fmt.Sprintf("Um neurônio calcula \\(%d \\cdot %d + %d \\cdot %d + %d\\) e então aplica o retificador, que substitui um valor negativo por zero. Qual é a sua saída?",
 			w1, x1, w2, x2, b),
 		Answer: fmt.Sprintf("%d", out),
-		Explanation: fmt.Sprintf("The weighted sum plus the bias is %d. The rectifier leaves it unchanged when it is positive and returns zero otherwise, so the output is %d.",
+		Explanation: fmt.Sprintf("A soma ponderada mais o viés é %d. O retificador a deixa inalterada quando é positiva e retorna zero caso contrário, então a saída é %d.",
 			raw, out),
 		Facts: map[string]string{
 			"weights": fmt.Sprintf("%d, %d", w1, w2),
@@ -155,10 +155,10 @@ func (g *gradientDescentConvertedGen) Generate(ctx generator.GeneratorContext) g
 	rate := smallInt(1, 3)
 	next := weight - rate*gradient
 	return generator.Problem{
-		Question: fmt.Sprintf("A weight is %d, the gradient of the loss with respect to it is %d, and the learning rate is %d. What is the weight after one gradient-descent step?",
+		Question: fmt.Sprintf("Um peso é %d, o gradiente da perda em relação a ele é %d, e a taxa de aprendizado é %d. Qual é o peso após um passo de descida do gradiente?",
 			weight, gradient, rate),
 		Answer: fmt.Sprintf("%d", next),
-		Explanation: fmt.Sprintf("Gradient descent subtracts the learning rate times the gradient, so the new weight is %d minus %d times %d, which is %d.",
+		Explanation: fmt.Sprintf("A descida do gradiente subtrai a taxa de aprendizado vezes o gradiente, então o novo peso é %d menos %d vezes %d, que é %d.",
 			weight, rate, gradient, next),
 		Facts: map[string]string{
 			"weight":        fmt.Sprintf("%d", weight),
@@ -181,10 +181,10 @@ func (g *regularizationConvertedGen) Generate(ctx generator.GeneratorContext) ge
 	w2 := smallInt(-4, 4)
 	penalty := lambda * (w1*w1 + w2*w2)
 	return generator.Problem{
-		Question: fmt.Sprintf("L2 regularization with strength %d adds the penalty \\(\\lambda (w_1^2 + w_2^2)\\) to the loss. For weights %d and %d, what is the added penalty?",
+		Question: fmt.Sprintf("A regularização L2 com força %d adiciona a penalidade \\(\\lambda (w_1^2 + w_2^2)\\) à perda. Para pesos %d e %d, qual é a penalidade adicionada?",
 			lambda, w1, w2),
 		Answer: fmt.Sprintf("%d", penalty),
-		Explanation: fmt.Sprintf("The squared weights are %d and %d. Their sum is %d, and multiplying by the strength %d gives a penalty of %d.",
+		Explanation: fmt.Sprintf("Os pesos ao quadrado são %d e %d. Sua soma é %d, e multiplicando pela força %d obtém-se uma penalidade de %d.",
 			w1*w1, w2*w2, w1*w1+w2*w2, lambda, penalty),
 		Facts: map[string]string{
 			"lambda":  fmt.Sprintf("%d", lambda),
@@ -205,10 +205,10 @@ func (g *validationConvertedGen) Generate(ctx generator.GeneratorContext) genera
 	perFold := smallInt(8, 40)
 	samples := folds * perFold
 	return generator.Problem{
-		Question: fmt.Sprintf("A dataset has %d examples and is split into %d folds of equal size for cross-validation. How many examples are in each fold?",
+		Question: fmt.Sprintf("Um conjunto de dados tem %d exemplos e é dividido em %d partições de tamanho igual para validação cruzada. Quantos exemplos há em cada partição?",
 			samples, folds),
 		Answer: fmt.Sprintf("%d", perFold),
-		Explanation: fmt.Sprintf("Equal folds divide the %d examples into %d groups, so each fold holds %d examples.",
+		Explanation: fmt.Sprintf("Partições iguais dividem os %d exemplos em %d grupos, então cada partição contém %d exemplos.",
 			samples, folds, perFold),
 		Facts: map[string]string{
 			"samples":   fmt.Sprintf("%d", samples),
@@ -229,10 +229,10 @@ func (g *oneHotConvertedGen) Generate(ctx generator.GeneratorContext) generator.
 	categories := smallInt(4, 12)
 	columns := categories - 1
 	return generator.Problem{
-		Question: fmt.Sprintf("A categorical feature has %d categories. One-hot encoding with drop-first keeps one column fewer than the number of categories so that the columns are not collinear. How many columns does it use?",
+		Question: fmt.Sprintf("Uma característica categórica tem %d categorias. A codificação one-hot com drop-first mantém uma coluna a menos que o número de categorias, para que as colunas não sejam colineares. Quantas colunas ela usa?",
 			categories),
 		Answer: fmt.Sprintf("%d", columns),
-		Explanation: fmt.Sprintf("Without drop-first there would be %d columns, one per category. Dropping the first category leaves %d columns.",
+		Explanation: fmt.Sprintf("Sem drop-first haveria %d colunas, uma por categoria. Removendo a primeira categoria restam %d colunas.",
 			categories, columns),
 		Facts: map[string]string{
 			"categories": fmt.Sprintf("%d", categories),
@@ -257,10 +257,10 @@ func (g *cnnConvertedGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	outChannels := smallInt(4, 32)
 	parameters := (kernel*kernel*inChannels + 1) * outChannels
 	return generator.Problem{
-		Question: fmt.Sprintf("A convolutional layer has a %d by %d kernel, %d input channels, %d output channels and one bias per output channel. How many trainable parameters does it have?",
+		Question: fmt.Sprintf("Uma camada convolucional tem um kernel %d por %d, %d canais de entrada, %d canais de saída e um viés por canal de saída. Quantos parâmetros treináveis ela tem?",
 			kernel, kernel, inChannels, outChannels),
 		Answer: fmt.Sprintf("%d", parameters),
-		Explanation: fmt.Sprintf("Each output channel owns one kernel per input channel, so it has %d times %d weights plus one bias, which is %d. Across %d output channels that is %d parameters.",
+		Explanation: fmt.Sprintf("Cada canal de saída possui um kernel por canal de entrada, então tem %d vezes %d pesos mais um viés, que é %d. Em %d canais de saída isso dá %d parâmetros.",
 			kernel*kernel, inChannels, kernel*kernel*inChannels+1, outChannels, parameters),
 		Facts: map[string]string{
 			"kernel":       fmt.Sprintf("%d", kernel),
@@ -298,10 +298,10 @@ func (g *calibrationConvertedGen) Generate(ctx generator.GeneratorContext) gener
 	weighted := n1*g1 + n2*g2
 	ece := weighted / 100
 	return generator.Problem{
-		Question: fmt.Sprintf("A model is checked in two confidence bins. The first holds %d examples with %d percent accuracy at %d percent confidence; the second holds %d examples with %d percent accuracy at %d percent confidence. What is the expected calibration error, in percentage points?",
+		Question: fmt.Sprintf("Um modelo é verificado em duas faixas de confiança. A primeira contém %d exemplos com %d por cento de acurácia a %d por cento de confiança; a segunda contém %d exemplos com %d por cento de acurácia a %d por cento de confiança. Qual é o erro de calibração esperado, em pontos percentuais?",
 			n1, acc1, conf1, n2, acc2, conf2),
 		Answer: fmt.Sprintf("%d", ece),
-		Explanation: fmt.Sprintf("The gaps between accuracy and confidence are %d and %d points. Weighting them by the %d and %d examples and dividing by %d gives an expected calibration error of %d points.",
+		Explanation: fmt.Sprintf("As diferenças entre acurácia e confiança são %d e %d pontos. Ponderando-as pelos %d e %d exemplos e dividindo por %d obtém-se um erro de calibração esperado de %d pontos.",
 			g1, g2, n1, n2, n1+n2, ece),
 		Facts: map[string]string{
 			"bin_one": fmt.Sprintf("%d examples, %d accuracy, %d confidence", n1, acc1, conf1),
@@ -333,10 +333,10 @@ func (g *momentumConvertedGen) Generate(ctx generator.GeneratorContext) generato
 	nextVelocity := velocity/2 + gradient
 	next := weight - rate*nextVelocity
 	return generator.Problem{
-		Question: fmt.Sprintf("Momentum with factor 0.5 keeps a velocity of %d, the new gradient is %d, the learning rate is %d and the current weight is %d. With the update \\(v \\leftarrow 0.5v + g\\) and \\(w \\leftarrow w - \\alpha v\\), what is the new weight?",
+		Question: fmt.Sprintf("O momento com fator 0,5 mantém uma velocidade de %d, o novo gradiente é %d, a taxa de aprendizado é %d e o peso atual é %d. Com a atualização \\(v \\leftarrow 0.5v + g\\) e \\(w \\leftarrow w - \\alpha v\\), qual é o novo peso?",
 			velocity, gradient, rate, weight),
 		Answer: fmt.Sprintf("%d", next),
-		Explanation: fmt.Sprintf("The velocity becomes half of %d plus %d, which is %d. The weight then drops by %d times %d, so it becomes %d.",
+		Explanation: fmt.Sprintf("A velocidade se torna metade de %d mais %d, que é %d. O peso então cai %d vezes %d, então se torna %d.",
 			velocity, gradient, nextVelocity, rate, nextVelocity, next),
 		Facts: map[string]string{
 			"velocity":      fmt.Sprintf("%d", velocity),

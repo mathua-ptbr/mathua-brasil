@@ -61,22 +61,22 @@ var wave16FamiliesA = map[string][3]func() w16Trio{
 	"numa.eigen.hessenberg": {
 		func() w16Trio {
 			n := w16Limit(3, 12)
-			return w16Mk(fmt.Sprintf("A dense %d by %d matrix is reduced to upper Hessenberg form. How many entries strictly below the first subdiagonal become zero?", n, n),
+			return w16Mk(fmt.Sprintf("Uma matriz densa %d por %d é reduzida à forma de Hessenberg superior. Quantas entradas estritamente abaixo da primeira subdiagonal se tornam zero?", n, n),
 				(n-1)*(n-2)/2,
-				fmt.Sprintf("Rows 3 through %d have %d, %d, ..., 1 entries below the subdiagonal, which sum to %d.", n, n-2, n-3, (n-1)*(n-2)/2))
+				fmt.Sprintf("As linhas 3 até %d têm %d, %d, ..., 1 entradas abaixo da subdiagonal, que somam %d.", n, n-2, n-3, (n-1)*(n-2)/2))
 		},
 		func() w16Trio {
 			n := w16Limit(3, 12)
-			return w16Mk(fmt.Sprintf("An upper Hessenberg matrix has order %d. How many entries can be nonzero in total, counting the diagonal and the first subdiagonal?", n),
+			return w16Mk(fmt.Sprintf("Uma matriz de Hessenberg superior tem ordem %d. Quantas entradas podem ser não nulas no total, contando a diagonal e a primeira subdiagonal?", n),
 				n*(n+1)/2+(n-1),
-				fmt.Sprintf("The upper triangle has %d entries and the subdiagonal adds %d, giving %d.", n*(n+1)/2, n-1, n*(n+1)/2+(n-1)))
+				fmt.Sprintf("O triângulo superior tem %d entradas e a subdiagonal adiciona %d, resultando em %d.", n*(n+1)/2, n-1, n*(n+1)/2+(n-1)))
 		},
 		func() w16Trio {
 			n := w16Limit(4, 12)
 			k := w16Limit(1, n-2)
-			return w16Mk(fmt.Sprintf("A Householder reflector is applied to column %d of a %d by %d matrix during Hessenberg reduction. How many entries in that column does it zero?", k, n, n),
+			return w16Mk(fmt.Sprintf("Um refletor de Householder é aplicado à coluna %d de uma matriz %d por %d durante a redução de Hessenberg. Quantas entradas nessa coluna ele anula?", k, n, n),
 				n-k-1,
-				fmt.Sprintf("The reflector keeps rows 1 through %d, so rows %d through %d are zeroed, which is %d entries.", k+1, k+2, n, n-k-1))
+				fmt.Sprintf("O refletor mantém as linhas 1 até %d, então as linhas %d até %d são anuladas, o que corresponde a %d entradas.", k+1, k+2, n, n-k-1))
 		},
 	},
 	"numa.eigen.rayleigh": {
@@ -84,106 +84,106 @@ var wave16FamiliesA = map[string][3]func() w16Trio{
 			m := w16Limit(1, 8)
 			a := w16Limit(1, 9)
 			b := a + 5*m
-			return w16Mk(fmt.Sprintf("A diagonal matrix has entries %d and %d. What is the Rayleigh quotient at x = (2, 1)? (enter a number)", a, b),
+			return w16Mk(fmt.Sprintf("Uma matriz diagonal tem entradas %d e %d. Qual é o quociente de Rayleigh em x = (2, 1)? (digite um número)", a, b),
 				a+m,
-				fmt.Sprintf("The quotient is (4·%d + %d)/5 = (%d)/5 = %d.", a, b, 4*a+b, a+m))
+				fmt.Sprintf("O quociente é (4·%d + %d)/5 = (%d)/5 = %d.", a, b, 4*a+b, a+m))
 		},
 		func() w16Trio {
 			m := w16Limit(1, 8)
 			a := w16Limit(1, 9)
 			b := a + 5*m
-			return w16Mk(fmt.Sprintf("A diagonal matrix has entries %d and %d. What is the Rayleigh quotient at x = (0, 1)? (enter a number)", a, b),
+			return w16Mk(fmt.Sprintf("Uma matriz diagonal tem entradas %d e %d. Qual é o quociente de Rayleigh em x = (0, 1)? (digite um número)", a, b),
 				b,
-				fmt.Sprintf("The second component is the only nonzero one, so the quotient picks out the second eigenvalue %d.", b))
+				fmt.Sprintf("A segunda componente é a única não nula, então o quociente seleciona o segundo autovalor %d.", b))
 		},
 		func() w16Trio {
 			r := w16Limit(1, 4)
 			a := w16Limit(1, 9)
 			b := a + 10*r
-			return w16Mk(fmt.Sprintf("A diagonal matrix has entries %d and %d. What is the Rayleigh quotient at x = (1, 1)? (enter a number)", a, b),
+			return w16Mk(fmt.Sprintf("Uma matriz diagonal tem entradas %d e %d. Qual é o quociente de Rayleigh em x = (1, 1)? (digite um número)", a, b),
 				a+5*r,
-				fmt.Sprintf("The quotient is the average (%d + %d)/2 = %d.", a, b, a+5*r))
+				fmt.Sprintf("O quociente é a média (%d + %d)/2 = %d.", a, b, a+5*r))
 		},
 	},
 	"numa.eigen.lanczos": {
 		func() w16Trio {
 			k := w16Limit(2, 10)
-			return w16Mk(fmt.Sprintf("The Lanczos iteration runs for %d steps. How many matrix-vector products does it perform?", k), k,
-				fmt.Sprintf("Each step needs exactly one product with the operator, so %d steps need %d products.", k, k))
+			return w16Mk(fmt.Sprintf("A iteração de Lanczos executa %d passos. Quantos produtos matriz-vetor ela realiza?", k), k,
+				fmt.Sprintf("Cada passo precisa exatamente de um produto com o operador, então %d passos precisam de %d produtos.", k, k))
 		},
 		func() w16Trio {
 			k := w16Limit(2, 10)
-			return w16Mk(fmt.Sprintf("The Lanczos iteration runs for %d steps. How many entries does the resulting tridiagonal matrix store?", k),
+			return w16Mk(fmt.Sprintf("A iteração de Lanczos executa %d passos. Quantas entradas a matriz tridiagonal resultante armazena?", k),
 				2*k-1,
-				fmt.Sprintf("A %d by %d tridiagonal matrix has %d diagonal entries and %d off-diagonal entries, giving %d.", k, k, k, 2*(k-1), 2*k-1))
+				fmt.Sprintf("Uma matriz tridiagonal %d por %d tem %d entradas diagonais e %d entradas fora da diagonal, resultando em %d.", k, k, k, 2*(k-1), 2*k-1))
 		},
 		func() w16Trio {
 			k := w16Limit(2, 10)
 			nnz := w16Limit(5, 40)
-			return w16Mk(fmt.Sprintf("The operator has %d nonzeros and Lanczos runs for %d steps. How many multiply-add operations do the matrix-vector products cost in total?", nnz, k),
+			return w16Mk(fmt.Sprintf("O operador tem %d entradas não nulas e Lanczos executa %d passos. Quantas operações de multiplicação e adição os produtos matriz-vetor custam no total?", nnz, k),
 				k*nnz,
-				fmt.Sprintf("One product costs %d multiply-adds, so %d products cost %d.", nnz, k, k*nnz))
+				fmt.Sprintf("Um produto custa %d multiplicações e adições, então %d produtos custam %d.", nnz, k, k*nnz))
 		},
 	},
 	"numa.eigen.arnoldi": {
 		func() w16Trio {
 			k := w16Limit(2, 12)
-			return w16Mk(fmt.Sprintf("The Arnoldi iteration completes %d steps. How many scalar products does full orthogonalisation perform in total?", k),
+			return w16Mk(fmt.Sprintf("A iteração de Arnoldi completa %d passos. Quantos produtos escalares a ortogonalização completa realiza no total?", k),
 				k*(k+1)/2,
-				fmt.Sprintf("Step j performs j scalar products, so the total is 1 + 2 + ... + %d = %d.", k, k*(k+1)/2))
+				fmt.Sprintf("O passo j realiza j produtos escalares, então o total é 1 + 2 + ... + %d = %d.", k, k*(k+1)/2))
 		},
 		func() w16Trio {
 			k := w16Limit(2, 20)
-			return w16Mk(fmt.Sprintf("The Arnoldi iteration completes %d steps on a matrix of order 200. How many basis vectors must be stored?", k), k,
-				fmt.Sprintf("Each step adds one basis vector, so %d steps store %d vectors.", k, k))
+			return w16Mk(fmt.Sprintf("A iteração de Arnoldi completa %d passos em uma matriz de ordem 200. Quantos vetores de base devem ser armazenados?", k), k,
+				fmt.Sprintf("Cada passo adiciona um vetor de base, então %d passos armazenam %d vetores.", k, k))
 		},
 		func() w16Trio {
 			k := w16Limit(2, 12)
-			return w16Mk(fmt.Sprintf("Arnoldi runs for %d steps. How many entries can be nonzero in the resulting upper Hessenberg matrix?", k),
+			return w16Mk(fmt.Sprintf("Arnoldi executa %d passos. Quantas entradas podem ser não nulas na matriz de Hessenberg superior resultante?", k),
 				k*(k+1)/2+(k-1),
-				fmt.Sprintf("The upper triangle has %d entries and the subdiagonal adds %d, giving %d.", k*(k+1)/2, k-1, k*(k+1)/2+(k-1)))
+				fmt.Sprintf("O triângulo superior tem %d entradas e a subdiagonal adiciona %d, resultando em %d.", k*(k+1)/2, k-1, k*(k+1)/2+(k-1)))
 		},
 	},
 	"numa.eigen.jacobi_rotation": {
 		func() w16Trio {
 			n := w16Limit(3, 12)
-			return w16Mk(fmt.Sprintf("A symmetric matrix of order %d is diagonalised by Jacobi rotations. How many rotations does one full sweep perform?", n),
+			return w16Mk(fmt.Sprintf("Uma matriz simétrica de ordem %d é diagonalizada por rotações de Jacobi. Quantas rotações uma varredura completa realiza?", n),
 				n*(n-1)/2,
-				fmt.Sprintf("Every unordered pair of distinct indices is visited once, and there are %d such pairs.", n*(n-1)/2))
+				fmt.Sprintf("Cada par não ordenado de índices distintos é visitado uma vez, e há %d desses pares.", n*(n-1)/2))
 		},
 		func() w16Trio {
 			n := w16Limit(3, 12)
-			return w16Mk(fmt.Sprintf("A Jacobi rotation acts on rows p and q and on columns p and q of an %d by %d matrix. How many entries lie in those two rows and two columns?", n, n),
+			return w16Mk(fmt.Sprintf("Uma rotação de Jacobi atua nas linhas p e q e nas colunas p e q de uma matriz %d por %d. Quantas entradas estão nessas duas linhas e duas colunas?", n, n),
 				4*n-4,
-				fmt.Sprintf("Two full rows and two full columns contain 4n entries, and the four intersections are counted twice, so 4n - 4 = %d.", 4*n-4))
+				fmt.Sprintf("Duas linhas completas e duas colunas completas contêm 4n entradas, e as quatro interseções são contadas duas vezes, então 4n - 4 = %d.", 4*n-4))
 		},
 		func() w16Trio {
 			n := w16Limit(3, 12)
 			s := w16Limit(1, 4)
-			return w16Mk(fmt.Sprintf("A Jacobi sweep on a matrix of order %d performs %d rotations. How many rotations do %d sweeps perform?", n, n*(n-1)/2, s),
+			return w16Mk(fmt.Sprintf("Uma varredura de Jacobi em uma matriz de ordem %d realiza %d rotações. Quantas rotações %d varreduras realizam?", n, n*(n-1)/2, s),
 				s*n*(n-1)/2,
-				fmt.Sprintf("Each sweep has %d rotations, so %d sweeps have %d.", n*(n-1)/2, s, s*n*(n-1)/2))
+				fmt.Sprintf("Cada varredura tem %d rotações, então %d varreduras têm %d.", n*(n-1)/2, s, s*n*(n-1)/2))
 		},
 	},
 	"numa.eigen.deflation": {
 		func() w16Trio {
 			n := w16Limit(4, 12)
 			d := w16Limit(1, n-2)
-			return w16Mk(fmt.Sprintf("A matrix of order %d is deflated %d times. What is the order of the remaining problem?", n, d),
+			return w16Mk(fmt.Sprintf("Uma matriz de ordem %d é deflacionada %d vezes. Qual é a ordem do problema restante?", n, d),
 				n-d,
-				fmt.Sprintf("Each deflation removes one dimension, so %d - %d = %d remains.", n, d, n-d))
+				fmt.Sprintf("Cada deflação remove uma dimensão, então resta %d - %d = %d.", n, d, n-d))
 		},
 		func() w16Trio {
 			n := w16Limit(3, 12)
-			return w16Mk(fmt.Sprintf("A rank-one deflation updates a dense matrix of order %d. How many entries does the update touch?", n), n*n,
-				fmt.Sprintf("The update is a full %d by %d matrix, so it touches %d entries.", n, n, n*n))
+			return w16Mk(fmt.Sprintf("Uma deflação de posto um atualiza uma matriz densa de ordem %d. Quantas entradas a atualização toca?", n), n*n,
+				fmt.Sprintf("A atualização é uma matriz completa %d por %d, então ela toca %d entradas.", n, n, n*n))
 		},
 		func() w16Trio {
 			n := w16Limit(4, 12)
 			k := w16Limit(1, n-1)
-			return w16Mk(fmt.Sprintf("A matrix of order %d is to be reduced to a problem of order %d by deflation. How many eigenpairs must be deflated?", n, k),
+			return w16Mk(fmt.Sprintf("Uma matriz de ordem %d deve ser reduzida a um problema de ordem %d por deflação. Quantos pares de autovalores e autovetores devem ser deflacionados?", n, k),
 				n-k,
-				fmt.Sprintf("Deflation removes one eigenpair at a time, so %d - %d = %d pairs must be removed.", n, k, n-k))
+				fmt.Sprintf("A deflação remove um par de autovalores e autovetores por vez, então %d - %d = %d pares devem ser removidos.", n, k, n-k))
 		},
 	},
 	"numa.eigen.svd": {
@@ -194,8 +194,8 @@ var wave16FamiliesA = map[string][3]func() w16Trio{
 			if n < k {
 				k = n
 			}
-			return w16Mk(fmt.Sprintf("A %d by %d matrix is factored by the singular value decomposition. How many singular values does it have?", m, n), k,
-				fmt.Sprintf("The decomposition has min(%d, %d) = %d singular values.", m, n, k))
+			return w16Mk(fmt.Sprintf("Uma matriz %d por %d é fatorada pela decomposição em valores singulares. Quantos valores singulares ela tem?", m, n), k,
+				fmt.Sprintf("A decomposição tem min(%d, %d) = %d valores singulares.", m, n, k))
 		},
 		func() w16Trio {
 			m := w16Limit(3, 9)
@@ -205,8 +205,8 @@ var wave16FamiliesA = map[string][3]func() w16Trio{
 				k = n
 			}
 			r := w16Limit(1, k-1)
-			return w16Mk(fmt.Sprintf("A %d by %d matrix has rank %d. How many singular values are zero?", m, n, r), k-r,
-				fmt.Sprintf("There are %d singular values and %d are nonzero, so %d are zero.", k, r, k-r))
+			return w16Mk(fmt.Sprintf("Uma matriz %d por %d tem posto %d. Quantos valores singulares são nulos?", m, n, r), k-r,
+				fmt.Sprintf("Há %d valores singulares e %d são não nulos, então %d são nulos.", k, r, k-r))
 		},
 		func() w16Trio {
 			m := w16Limit(3, 9)
@@ -215,9 +215,9 @@ var wave16FamiliesA = map[string][3]func() w16Trio{
 			if n < k {
 				k = n
 			}
-			return w16Mk(fmt.Sprintf("A %d by %d matrix is stored as a rank-%d truncated SVD, with U, the singular values and V. How many numbers are stored in total?", m, n, k),
+			return w16Mk(fmt.Sprintf("Uma matriz %d por %d é armazenada como uma SVD truncada de posto %d, com U, os valores singulares e V. Quantos números são armazenados no total?", m, n, k),
 				k*(m+n+1),
-				fmt.Sprintf("U holds %d entries, the values hold %d and V holds %d, giving %d.", m*k, k, n*k, k*(m+n+1)))
+				fmt.Sprintf("U contém %d entradas, os valores contêm %d e V contém %d, resultando em %d.", m*k, k, n*k, k*(m+n+1)))
 		},
 	},
 	"numa.eigen.condition_svd": {
@@ -225,8 +225,8 @@ var wave16FamiliesA = map[string][3]func() w16Trio{
 			smin := w16Limit(1, 9)
 			c := w16Limit(2, 9)
 			smax := smin * c
-			return w16Mk(fmt.Sprintf("A matrix has largest singular value %d and smallest singular value %d. What is its 2-norm condition number?", smax, smin), c,
-				fmt.Sprintf("The condition number is %d/%d = %d.", smax, smin, c))
+			return w16Mk(fmt.Sprintf("Uma matriz tem maior valor singular %d e menor valor singular %d. Qual é o seu número de condição na norma 2?", smax, smin), c,
+				fmt.Sprintf("O número de condição é %d/%d = %d.", smax, smin, c))
 		},
 		func() w16Trio {
 			e := w16Limit(1, 6)
@@ -234,213 +234,213 @@ var wave16FamiliesA = map[string][3]func() w16Trio{
 			for i := 0; i < e; i++ {
 				c *= 10
 			}
-			return w16Mk(fmt.Sprintf("A matrix has condition number %d. About how many decimal digits of accuracy are lost when the data carries a relative error of one unit in the last place?", c), e,
-				fmt.Sprintf("Each factor of ten in the condition number costs about one decimal digit, and the ratio is 10^%d.", e))
+			return w16Mk(fmt.Sprintf("Uma matriz tem número de condição %d. Aproximadamente quantos dígitos decimais de precisão são perdidos quando os dados carregam um erro relativo de uma unidade na última posição?", c), e,
+				fmt.Sprintf("Cada fator de dez no número de condição custa cerca de um dígito decimal, e a razão é 10^%d.", e))
 		},
 		func() w16Trio {
 			smin := w16Limit(1, 6)
 			c := w16Limit(2, 9)
 			smax := smin * c
-			return w16Mk(fmt.Sprintf("A matrix has largest singular value %d and condition number %d. What is its smallest singular value?", smax, c), smin,
-				fmt.Sprintf("The smallest value is %d/%d = %d.", smax, c, smin))
+			return w16Mk(fmt.Sprintf("Uma matriz tem maior valor singular %d e número de condição %d. Qual é o seu menor valor singular?", smax, c), smin,
+				fmt.Sprintf("O menor valor é %d/%d = %d.", smax, c, smin))
 		},
 	},
 	"numa.eigen.generalized": {
 		func() w16Trio {
 			n := w16Limit(3, 9)
 			nullity := w16Limit(1, n-1)
-			return w16Mk(fmt.Sprintf("A generalized problem has order %d and its second matrix has nullity %d. How many infinite eigenvalues does the pencil have?", n, nullity), nullity,
-				fmt.Sprintf("Each null direction of the second matrix gives one infinite eigenvalue, so there are %d.", nullity))
+			return w16Mk(fmt.Sprintf("Um problema generalizado tem ordem %d e sua segunda matriz tem nulidade %d. Quantos autovalores infinitos o feixe tem?", n, nullity), nullity,
+				fmt.Sprintf("Cada direção nula da segunda matriz dá um autovalor infinito, então há %d.", nullity))
 		},
 		func() w16Trio {
 			n := w16Limit(2, 9)
-			return w16Mk(fmt.Sprintf("A symmetric positive definite matrix of order %d is Cholesky factored while reducing a generalized problem. How many entries does the triangular factor store?", n),
+			return w16Mk(fmt.Sprintf("Uma matriz simétrica positiva definida de ordem %d é fatorada por Cholesky ao reduzir um problema generalizado. Quantas entradas o fator triangular armazena?", n),
 				n*(n+1)/2,
-				fmt.Sprintf("A lower triangular factor stores 1 + 2 + ... + %d = %d entries.", n, n*(n+1)/2))
+				fmt.Sprintf("Um fator triangular inferior armazena 1 + 2 + ... + %d = %d entradas.", n, n*(n+1)/2))
 		},
 		func() w16Trio {
 			n := w16Limit(2, 9)
-			return w16Mk(fmt.Sprintf("A generalized problem of order %d is reduced to a standard eigenvalue problem. What is the order of the standard problem?", n), n,
-				fmt.Sprintf("The Cholesky congruence preserves the order, so the standard problem is also of order %d.", n))
+			return w16Mk(fmt.Sprintf("Um problema generalizado de ordem %d é reduzido a um problema de autovalores padrão. Qual é a ordem do problema padrão?", n), n,
+				fmt.Sprintf("A congruência de Cholesky preserva a ordem, então o problema padrão também é de ordem %d.", n))
 		},
 	},
 	"numa.eigen.sensitivity": {
 		func() w16Trio {
 			k := w16Limit(2, 12)
-			return w16Mk(fmt.Sprintf("The left and right eigenvectors of an eigenvalue satisfy v^T u = 1/%d. What is the condition number of that eigenvalue?", k), k,
-				fmt.Sprintf("The condition number is 1/|v^T u| = %d.", k))
+			return w16Mk(fmt.Sprintf("Os autovetores à esquerda e à direita de um autovalor satisfazem v^T u = 1/%d. Qual é o número de condição desse autovalor?", k), k,
+				fmt.Sprintf("O número de condição é 1/|v^T u| = %d.", k))
 		},
 		func() w16Trio {
 			k := w16Limit(2, 10)
 			e := w16Limit(1, 6)
-			return w16Mk(fmt.Sprintf("An eigenvalue has 1/|v^T u| = %d and the perturbation gives |v^T E u| = %d. What is the first-order shift |d lambda|?", k, e), e*k,
-				fmt.Sprintf("The shift is |v^T E u|/|v^T u| = %d · %d = %d.", e, k, e*k))
+			return w16Mk(fmt.Sprintf("Um autovalor tem 1/|v^T u| = %d e a perturbação dá |v^T E u| = %d. Qual é o deslocamento de primeira ordem |d lambda|?", k, e), e*k,
+				fmt.Sprintf("O deslocamento é |v^T E u|/|v^T u| = %d · %d = %d.", e, k, e*k))
 		},
 		func() w16Trio {
 			eps := w16Limit(1, 5)
 			k := w16Limit(2, 10)
 			delta := eps * k
-			return w16Mk(fmt.Sprintf("Two eigenvalues are separated by %d and the matrix perturbation has size %d. What is the largest eigenvalue condition number that still keeps the two resolvable?", delta, eps), k,
-				fmt.Sprintf("Resolvability needs the separation to exceed the condition number times the perturbation, so the bound is %d/%d = %d.", delta, eps, k))
+			return w16Mk(fmt.Sprintf("Dois autovalores estão separados por %d e a perturbação da matriz tem tamanho %d. Qual é o maior número de condição de autovalor que ainda mantém os dois resolvíveis?", delta, eps), k,
+				fmt.Sprintf("A resolubilidade exige que a separação exceda o número de condição vezes a perturbação, então o limite é %d/%d = %d.", delta, eps, k))
 		},
 	},
 	"numa.sparse.csr": {
 		func() w16Trio {
 			nnz := w16Limit(5, 60)
 			n := w16Limit(3, 12)
-			return w16Mk(fmt.Sprintf("A matrix with %d nonzeros and %d rows is stored in compressed sparse row form. How many numbers are stored in total?", nnz, n),
+			return w16Mk(fmt.Sprintf("Uma matriz com %d não nulos e %d linhas é armazenada na forma esparsa comprimida por linhas. Quantos números são armazenados no total?", nnz, n),
 				2*nnz+n+1,
-				fmt.Sprintf("Values and column indices hold %d each and the row pointers hold %d, giving %d.", nnz, n+1, 2*nnz+n+1))
+				fmt.Sprintf("Valores e índices de coluna contêm %d cada e os ponteiros de linha contêm %d, resultando em %d.", nnz, n+1, 2*nnz+n+1))
 		},
 		func() w16Trio {
 			nnz := w16Limit(5, 60)
 			n := w16Limit(3, 12)
-			return w16Mk(fmt.Sprintf("A compressed sparse row matrix has %d nonzeros and %d rows. How many entries does the row-pointer array hold?", nnz, n), n+1,
-				fmt.Sprintf("There is one pointer per row plus a final pointer, so %d + 1 = %d.", n, n+1))
+			return w16Mk(fmt.Sprintf("Uma matriz esparsa comprimida por linhas tem %d não nulos e %d linhas. Quantas entradas o vetor de ponteiros de linha contém?", nnz, n), n+1,
+				fmt.Sprintf("Há um ponteiro por linha mais um ponteiro final, então %d + 1 = %d.", n, n+1))
 		},
 		func() w16Trio {
 			m := w16Limit(3, 12)
 			n := w16Limit(3, 12)
 			nnz := w16Limit(2, m*n-1)
-			return w16Mk(fmt.Sprintf("A %d by %d matrix has %d nonzeros. How many numbers are saved by compressed sparse row storage compared with a dense array?", m, n, nnz),
+			return w16Mk(fmt.Sprintf("Uma matriz %d por %d tem %d não nulos. Quantos números são economizados pelo armazenamento esparso comprimido por linhas em comparação com um vetor denso?", m, n, nnz),
 				m*n-(2*nnz+n+1),
-				fmt.Sprintf("Dense storage holds %d numbers and compressed storage holds %d, so %d are saved.", m*n, 2*nnz+n+1, m*n-(2*nnz+n+1)))
+				fmt.Sprintf("O armazenamento denso contém %d números e o armazenamento comprimido contém %d, então %d são economizados.", m*n, 2*nnz+n+1, m*n-(2*nnz+n+1)))
 		},
 	},
 	"numa.sparse.csc": {
 		func() w16Trio {
 			nnz := w16Limit(5, 60)
 			n := w16Limit(3, 12)
-			return w16Mk(fmt.Sprintf("A matrix with %d nonzeros and %d columns is stored in compressed sparse column form. How many numbers are stored in total?", nnz, n),
+			return w16Mk(fmt.Sprintf("Uma matriz com %d elementos não nulos e %d colunas é armazenada na forma comprimida por colunas esparsas. Quantos números são armazenados no total?", nnz, n),
 				2*nnz+n+1,
-				fmt.Sprintf("Values and row indices hold %d each and the column pointers hold %d, giving %d.", nnz, n+1, 2*nnz+n+1))
+				fmt.Sprintf("Os valores e os índices de linha contêm %d cada e os ponteiros de coluna contêm %d, resultando em %d.", nnz, n+1, 2*nnz+n+1))
 		},
 		func() w16Trio {
 			n := w16Limit(3, 12)
-			return w16Mk(fmt.Sprintf("A compressed sparse column matrix has %d columns. How many entries does the column-pointer array hold?", n), n+1,
-				fmt.Sprintf("One pointer per column plus a final pointer gives %d + 1 = %d.", n, n+1))
+			return w16Mk(fmt.Sprintf("Uma matriz comprimida por colunas esparsas tem %d colunas. Quantas entradas o vetor de ponteiros de coluna contém?", n), n+1,
+				fmt.Sprintf("Um ponteiro por coluna mais um ponteiro final resulta em %d + 1 = %d.", n, n+1))
 		},
 		func() w16Trio {
 			m := w16Limit(3, 12)
 			n := w16Limit(3, 12)
 			nnz := w16Limit(2, m*n-1)
-			return w16Mk(fmt.Sprintf("A %d by %d matrix has %d nonzeros. How many entries does a dense array store that compressed sparse column storage omits?", m, n, nnz),
+			return w16Mk(fmt.Sprintf("Uma matriz %d por %d tem %d elementos não nulos. Quantas entradas um array denso armazena que o armazenamento comprimido por colunas esparsas omite?", m, n, nnz),
 				m*n-nnz,
-				fmt.Sprintf("Dense storage holds %d entries and only %d are nonzero, so %d zeros are omitted.", m*n, nnz, m*n-nnz))
+				fmt.Sprintf("O armazenamento denso contém %d entradas e apenas %d são não nulas, então %d zeros são omitidos.", m*n, nnz, m*n-nnz))
 		},
 	},
 	"numa.sparse.matvec": {
 		func() w16Trio {
 			nnz := w16Limit(5, 80)
-			return w16Mk(fmt.Sprintf("A sparse matrix has %d nonzeros. How many multiply-add operations does one matrix-vector product cost?", nnz), nnz,
-				fmt.Sprintf("Each nonzero contributes one multiplication and one addition, so the product costs %d multiply-adds.", nnz))
+			return w16Mk(fmt.Sprintf("Uma matriz esparsa tem %d elementos não nulos. Quantas operações de multiplicação e adição custa um produto matriz-vetor?", nnz), nnz,
+				fmt.Sprintf("Cada elemento não nulo contribui com uma multiplicação e uma adição, então o produto custa %d multiplicações e adições.", nnz))
 		},
 		func() w16Trio {
 			m := w16Limit(4, 20)
-			return w16Mk(fmt.Sprintf("A sparse matrix-vector product multiplies a matrix with %d rows. How many entries does the output vector have?", m), m,
-				fmt.Sprintf("Each row produces one output entry, so the output has %d entries.", m))
+			return w16Mk(fmt.Sprintf("Um produto matriz-vetor esparso multiplica uma matriz com %d linhas. Quantas entradas o vetor de saída tem?", m), m,
+				fmt.Sprintf("Cada linha produz uma entrada de saída, então a saída tem %d entradas.", m))
 		},
 		func() w16Trio {
 			m := w16Limit(4, 12)
 			n := w16Limit(4, 12)
 			nnz := m * n / 4
-			return w16Mk(fmt.Sprintf("A dense product on a %d by %d matrix costs %d multiply-adds. A sparse product on the same matrix costs %d. What percentage of the dense work does the sparse product use?", m, n, m*n, nnz),
+			return w16Mk(fmt.Sprintf("Um produto denso em uma matriz %d por %d custa %d multiplicações e adições. Um produto esparso na mesma matriz custa %d. Qual porcentagem do trabalho denso o produto esparso utiliza?", m, n, m*n, nnz),
 				25,
-				fmt.Sprintf("The ratio is %d/%d = 1/4, which is 25 percent.", nnz, m*n))
+				fmt.Sprintf("A razão é %d/%d = 1/4, que é 25 por cento.", nnz, m*n))
 		},
 	},
 	"numa.sparse.fill_in": {
 		func() w16Trio {
 			original := w16Limit(10, 60)
 			factor := original + w16Limit(5, 50)
-			return w16Mk(fmt.Sprintf("A sparse matrix has %d nonzeros and its LU factors hold %d. How many entries are fill-in?", original, factor), factor-original,
-				fmt.Sprintf("Fill is the factor count minus the original count: %d - %d = %d.", factor, original, factor-original))
+			return w16Mk(fmt.Sprintf("Uma matriz esparsa tem %d elementos não nulos e seus fatores LU contêm %d. Quantas entradas são preenchimento?", original, factor), factor-original,
+				fmt.Sprintf("O preenchimento é a contagem dos fatores menos a contagem original: %d - %d = %d.", factor, original, factor-original))
 		},
 		func() w16Trio {
 			d := w16Limit(3, 12)
-			return w16Mk(fmt.Sprintf("A pivot has %d remaining neighbours. How many new couplings between pairs of neighbours does eliminating it create?", d), d*(d-1)/2,
-				fmt.Sprintf("Every unordered pair of neighbours becomes coupled, and there are %d such pairs.", d*(d-1)/2))
+			return w16Mk(fmt.Sprintf("Um pivô tem %d vizinhos restantes. Quantos novos acoplamentos entre pares de vizinhos sua eliminação cria?", d), d*(d-1)/2,
+				fmt.Sprintf("Cada par não ordenado de vizinhos se torna acoplado, e existem %d tais pares.", d*(d-1)/2))
 		},
 		func() w16Trio {
 			original := w16Limit(2, 20) * 10
 			fill := original * w16Limit(1, 4) / 2
-			return w16Mk(fmt.Sprintf("A matrix has %d nonzeros and elimination creates %d fill entries. By what percentage does the factor storage grow?", original, fill), 100*fill/original,
-				fmt.Sprintf("The growth is %d/%d = %d percent.", fill, original, 100*fill/original))
+			return w16Mk(fmt.Sprintf("Uma matriz tem %d elementos não nulos e a eliminação cria %d entradas de preenchimento. Em qual porcentagem o armazenamento dos fatores cresce?", original, fill), 100*fill/original,
+				fmt.Sprintf("O crescimento é %d/%d = %d por cento.", fill, original, 100*fill/original))
 		},
 	},
 	"numa.sparse.ordering": {
 		func() w16Trio {
 			n := w16Limit(3, 15)
-			return w16Mk(fmt.Sprintf("A fill-reducing ordering permutes a matrix of order %d. How many entries does the permutation vector store?", n), n,
-				fmt.Sprintf("One new index is stored for each old index, so the vector holds %d entries.", n))
+			return w16Mk(fmt.Sprintf("Uma ordenação que reduz o preenchimento permuta uma matriz de ordem %d. Quantas entradas o vetor de permutação armazena?", n), n,
+				fmt.Sprintf("Um novo índice é armazenado para cada índice antigo, então o vetor contém %d entradas.", n))
 		},
 		func() w16Trio {
 			lo := w16Limit(1, 8)
 			hi := lo + w16Limit(1, 12)
-			return w16Mk(fmt.Sprintf("After reverse Cuthill-McKee ordering the smallest and largest nonzero row indices are %d and %d. What is the bandwidth?", lo, hi), hi-lo,
-				fmt.Sprintf("The bandwidth is the largest offset from the diagonal, %d - %d = %d.", hi, lo, hi-lo))
+			return w16Mk(fmt.Sprintf("Após a ordenação reversa de Cuthill-McKee, os menores e maiores índices de linha não nulos são %d e %d. Qual é a largura de banda?", lo, hi), hi-lo,
+				fmt.Sprintf("A largura de banda é o maior deslocamento em relação à diagonal, %d - %d = %d.", hi, lo, hi-lo))
 		},
 		func() w16Trio {
 			d := w16Limit(4, 20)
-			return w16Mk(fmt.Sprintf("A minimum-degree ordering inspects a graph and finds a vertex of degree %d. How many neighbours does the first pivot have?", d), d,
-				fmt.Sprintf("The pivot is chosen for its degree, so it has exactly %d neighbours.", d))
+			return w16Mk(fmt.Sprintf("Uma ordenação de grau mínimo inspeciona um grafo e encontra um vértice de grau %d. Quantos vizinhos o primeiro pivô tem?", d), d,
+				fmt.Sprintf("O pivô é escolhido por seu grau, então ele tem exatamente %d vizinhos.", d))
 		},
 	},
 	"numa.sparse.preconditioner": {
 		func() w16Trio {
 			n := w16Limit(10, 200)
-			return w16Mk(fmt.Sprintf("A Jacobi preconditioner is applied to a residual vector of length %d. How many divisions does one application perform?", n), n,
-				fmt.Sprintf("Each entry is divided by its diagonal entry, so the application performs %d divisions.", n))
+			return w16Mk(fmt.Sprintf("Um pré-condicionador de Jacobi é aplicado a um vetor residual de comprimento %d. Quantas divisões uma aplicação realiza?", n), n,
+				fmt.Sprintf("Cada entrada é dividida por sua entrada diagonal, então a aplicação realiza %d divisões.", n))
 		},
 		func() w16Trio {
 			n := w16Limit(10, 200)
-			return w16Mk(fmt.Sprintf("A diagonal preconditioner for a problem of order %d stores only the diagonal. How many numbers does it store?", n), n,
-				fmt.Sprintf("The diagonal has one entry per row, so it stores %d numbers.", n))
+			return w16Mk(fmt.Sprintf("Um pré-condicionador diagonal para um problema de ordem %d armazena apenas a diagonal. Quantos números ele armazena?", n), n,
+				fmt.Sprintf("A diagonal tem uma entrada por linha, então ela armazena %d números.", n))
 		},
 		func() w16Trio {
 			base := w16Limit(4, 20) * 4
 			f := w16Limit(2, 4)
-			return w16Mk(fmt.Sprintf("An iterative solver needs %d steps at condition number kappa. A preconditioner reduces the condition number by a factor of %d, and the step count scales with the square root of the condition number. How many steps are needed now?", base, f*f),
+			return w16Mk(fmt.Sprintf("Um solucionador iterativo precisa de %d passos com número de condição kappa. Um pré-condicionador reduz o número de condição por um fator de %d, e a contagem de passos escala com a raiz quadrada do número de condição. Quantos passos são necessários agora?", base, f*f),
 				base/f,
-				fmt.Sprintf("The step count scales with the root of the condition number, so a factor %d in the condition gives a factor %d in the steps: %d/%d = %d.", f*f, f, base, f, base/f))
+				fmt.Sprintf("A contagem de passos escala com a raiz do número de condição, então um fator %d no condicionamento dá um fator %d nos passos: %d/%d = %d.", f*f, f, base, f, base/f))
 		},
 	},
 	"numa.sparse.sparse_lu": {
 		func() w16Trio {
 			n := w16Limit(10, 100)
 			b := w16Limit(2, 8)
-			return w16Mk(fmt.Sprintf("A banded matrix of order %d has bandwidth %d in both directions. Sparse LU costs about n times the bandwidth squared. How many operations is that?", n, b), n*b*b,
-				fmt.Sprintf("The estimate is %d · %d squared = %d.", n, b, n*b*b))
+			return w16Mk(fmt.Sprintf("Uma matriz em banda de ordem %d tem largura de banda %d em ambas as direções. A LU esparsa custa aproximadamente n vezes a largura de banda ao quadrado. Quantas operações são essas?", n, b), n*b*b,
+				fmt.Sprintf("A estimativa é %d · %d ao quadrado = %d.", n, b, n*b*b))
 		},
 		func() w16Trio {
 			nnz := w16Limit(20, 80)
 			fill := w16Limit(5, 60)
-			return w16Mk(fmt.Sprintf("Sparse LU starts from %d nonzeros and creates %d fill entries. How many entries do the factors hold?", nnz, fill), nnz+fill,
-				fmt.Sprintf("The factors hold the original nonzeros plus the fill: %d + %d = %d.", nnz, fill, nnz+fill))
+			return w16Mk(fmt.Sprintf("A LU esparsa começa com %d elementos não nulos e cria %d entradas de preenchimento. Quantas entradas os fatores contêm?", nnz, fill), nnz+fill,
+				fmt.Sprintf("Os fatores contêm os elementos não nulos originais mais o preenchimento: %d + %d = %d.", nnz, fill, nnz+fill))
 		},
 		func() w16Trio {
 			factor := w16Limit(30, 120)
 			n := w16Limit(10, 25)
-			return w16Mk(fmt.Sprintf("The LU factors of a matrix of order %d hold %d entries. The diagonal accounts for %d of them. How many multipliers are stored?", n, factor, n), factor-n,
-				fmt.Sprintf("The triangular factors hold %d entries and %d sit on the diagonal, so %d multipliers remain.", factor, n, factor-n))
+			return w16Mk(fmt.Sprintf("Os fatores LU de uma matriz de ordem %d contêm %d entradas. A diagonal responde por %d delas. Quantos multiplicadores são armazenados?", n, factor, n), factor-n,
+				fmt.Sprintf("Os fatores triangulares contêm %d entradas e %d ficam na diagonal, então restam %d multiplicadores.", factor, n, factor-n))
 		},
 	},
 	"numa.sparse.multigrid": {
 		func() w16Trio {
 			levels := w16Limit(2, 10)
-			return w16Mk(fmt.Sprintf("A multigrid hierarchy coarsens a grid by a factor of two until one unknown remains. How many levels does a hierarchy starting from 2^%d fine points have?", levels), levels,
-				fmt.Sprintf("Halving %d times reaches one point, so the hierarchy has %d levels.", levels, levels))
+			return w16Mk(fmt.Sprintf("Uma hierarquia multigrid engrossa uma malha por um fator de dois até restar uma incógnita. Quantos níveis tem uma hierarquia que parte de 2^%d pontos finos?", levels), levels,
+				fmt.Sprintf("Dividir por dois %d vezes chega a um ponto, então a hierarquia tem %d níveis.", levels, levels))
 		},
 		func() w16Trio {
 			levels := w16Limit(3, 10)
 			n := 1 << levels
-			return w16Mk(fmt.Sprintf("A multigrid hierarchy starts from %d fine points and halves the count at every level down to one. How many points are stored across all levels?", n), 2*n-1,
-				fmt.Sprintf("The geometric sum %d + %d + ... + 1 equals %d.", n, n/2, 2*n-1))
+			return w16Mk(fmt.Sprintf("Uma hierarquia multigrid parte de %d pontos finos e divide a contagem pela metade a cada nível até chegar a um. Quantos pontos são armazenados em todos os níveis?", n), 2*n-1,
+				fmt.Sprintf("A soma geométrica %d + %d + ... + 1 é igual a %d.", n, n/2, 2*n-1))
 		},
 		func() w16Trio {
 			n := w16Limit(8, 64) * 16
-			return w16Mk(fmt.Sprintf("One multigrid V-cycle performs work proportional to the number of unknowns, with a constant factor of two across all levels. About how many work units does a cycle on %d unknowns cost?", n), 2*n,
-				fmt.Sprintf("The cost is twice the finest level, so 2 · %d = %d.", n, 2*n))
+			return w16Mk(fmt.Sprintf("Um ciclo V multigrid realiza trabalho proporcional ao número de incógnitas, com um fator constante de dois em todos os níveis. Aproximadamente quantas unidades de trabalho custa um ciclo sobre %d incógnitas?", n), 2*n,
+				fmt.Sprintf("O custo é o dobro do nível mais fino, então 2 · %d = %d.", n, 2*n))
 		},
 	},
 	"numa.sparse.banded": {
@@ -448,45 +448,45 @@ var wave16FamiliesA = map[string][3]func() w16Trio{
 			p := w16Limit(1, 5)
 			q := w16Limit(1, 5)
 			n := w16Limit(4, 20)
-			return w16Mk(fmt.Sprintf("A banded matrix of order %d has lower bandwidth %d and upper bandwidth %d. How many entries does banded storage hold?", n, p, q),
+			return w16Mk(fmt.Sprintf("Uma matriz em banda de ordem %d tem largura de banda inferior %d e largura de banda superior %d. Quantas entradas o armazenamento em banda contém?", n, p, q),
 				(p+q+1)*n,
-				fmt.Sprintf("The band has %d + %d + 1 = %d diagonals, so %d · %d = %d entries.", p, q, p+q+1, p+q+1, n, (p+q+1)*n))
+				fmt.Sprintf("A banda tem %d + %d + 1 = %d diagonais, então %d · %d = %d entradas.", p, q, p+q+1, p+q+1, n, (p+q+1)*n))
 		},
 		func() w16Trio {
 			p := w16Limit(1, 4)
 			q := w16Limit(1, 4)
 			n := w16Limit(4, 15)
-			return w16Mk(fmt.Sprintf("A %d by %d banded matrix has lower bandwidth %d and upper bandwidth %d. How many entries does banded storage omit compared with a dense array?", n, n, p, q),
+			return w16Mk(fmt.Sprintf("Uma matriz em banda %d por %d tem largura de banda inferior %d e largura de banda superior %d. Quantas entradas o armazenamento em banda omite em comparação com um arranjo denso?", n, n, p, q),
 				n*n-(p+q+1)*n,
-				fmt.Sprintf("Dense storage holds %d and the band holds %d, so %d entries are omitted.", n*n, (p+q+1)*n, n*n-(p+q+1)*n))
+				fmt.Sprintf("O armazenamento denso contém %d e a banda contém %d, então %d entradas são omitidas.", n*n, (p+q+1)*n, n*n-(p+q+1)*n))
 		},
 		func() w16Trio {
 			n := w16Limit(10, 50)
 			p := w16Limit(2, 6)
 			q := w16Limit(2, 6)
-			return w16Mk(fmt.Sprintf("Banded elimination on an order-%d matrix with bandwidths %d and %d costs about n times p times q. How many operations is that?", n, p, q), n*p*q,
-				fmt.Sprintf("The estimate is %d · %d · %d = %d.", n, p, q, n*p*q))
+			return w16Mk(fmt.Sprintf("A eliminação em banda em uma matriz de ordem %d com larguras de banda %d e %d custa cerca de n vezes p vezes q. Quantas operações são essas?", n, p, q), n*p*q,
+				fmt.Sprintf("A estimativa é %d · %d · %d = %d.", n, p, q, n*p*q))
 		},
 	},
 	"numa.sparse.drop_tolerance": {
 		func() w16Trio {
 			nnz := w16Limit(2, 10) * 100
 			drop := w16Limit(1, 5) * 10
-			return w16Mk(fmt.Sprintf("An incomplete factorisation starts from %d nonzeros and drops %d percent of them. How many entries are kept?", nnz, drop),
+			return w16Mk(fmt.Sprintf("Uma fatoração incompleta parte de %d elementos não nulos e descarta %d por cento deles. Quantas entradas são mantidas?", nnz, drop),
 				nnz*(100-drop)/100,
-				fmt.Sprintf("Keeping %d percent of %d gives %d entries.", 100-drop, nnz, nnz*(100-drop)/100))
+				fmt.Sprintf("Manter %d por cento de %d dá %d entradas.", 100-drop, nnz, nnz*(100-drop)/100))
 		},
 		func() w16Trio {
 			full := w16Limit(50, 200)
 			kept := w16Limit(10, full-1)
-			return w16Mk(fmt.Sprintf("A drop tolerance keeps %d entries out of %d. How many entries are discarded?", full, kept), full-kept,
-				fmt.Sprintf("The discarded count is %d - %d = %d.", full, kept, full-kept))
+			return w16Mk(fmt.Sprintf("Uma tolerância de descarte mantém %d entradas de %d. Quantas entradas são descartadas?", full, kept), full-kept,
+				fmt.Sprintf("A contagem descartada é %d - %d = %d.", full, kept, full-kept))
 		},
 		func() w16Trio {
 			full := w16Limit(4, 10) * 100
 			kept := full / w16Limit(2, 4)
-			return w16Mk(fmt.Sprintf("A full factor holds %d entries and the dropped factor holds %d. What percentage of the storage is saved?", full, kept), 100*(full-kept)/full,
-				fmt.Sprintf("The saving is (%d - %d)/%d = %d percent.", full, kept, full, 100*(full-kept)/full))
+			return w16Mk(fmt.Sprintf("Um fator completo contém %d entradas e o fator com descarte contém %d. Qual porcentagem do armazenamento é economizada?", full, kept), 100*(full-kept)/full,
+				fmt.Sprintf("A economia é (%d - %d)/%d = %d por cento.", full, kept, full, 100*(full-kept)/full))
 		},
 	},
 }

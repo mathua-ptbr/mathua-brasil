@@ -150,9 +150,9 @@ func (g *ivtValueGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	n := root + 1 + rand.Intn(2)
 	answer := strconv.Itoa(root)
 	return generator.Problem{
-		Question: fmt.Sprintf("The function \\(f(x) = x^{2} - %d\\) is continuous, and \\(f(0) < 0 < f(%d)\\). By the intermediate value theorem it has a root between 0 and %d. What is that root? (enter a number)", k, n, n),
+		Question: fmt.Sprintf("A função \\(f(x) = x^{2} - %d\\) é contínua, e \\(f(0) < 0 < f(%d)\\). Pelo teorema do valor intermediário, ela tem uma raiz entre 0 e %d. Qual é essa raiz? (digite um número)", k, n, n),
 		Answer:   answer,
-		Explanation: fmt.Sprintf("The root solves \\(x^{2} = %d\\), so \\(x = %d\\); it lies between 0 and %d, so the intermediate value theorem picks it out.",
+		Explanation: fmt.Sprintf("A raiz resolve \\(x^{2} = %d\\), então \\(x = %d\\); ela está entre 0 e %d, então o teorema do valor intermediário a identifica.",
 			k, root, n),
 		Facts: map[string]string{"k": strconv.Itoa(k), "n": strconv.Itoa(n), "answer": answer},
 	}
@@ -167,22 +167,22 @@ type limsupGen struct{}
 func (g *limsupGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	claims := []calcMCClaim{
 		{
-			q:           "The limit superior of a bounded sequence is...",
-			correct:     "the infimum over n of the supremum of the terms from n onward",
-			distractors: []string{"the supremum of the whole sequence", "the largest term of the sequence", "the limit of the largest subsequence"},
-			reason:      "It is the eventual upper envelope: the least number that the tail's supremum approaches as n grows.",
+			q:           "O limite superior de uma sequência limitada é...",
+			correct:     "o ínfimo sobre n do supremo dos termos a partir de n",
+			distractors: []string{"o supremo de toda a sequência", "o maior termo da sequência", "o limite da maior subsequência"},
+			reason:      "É o envelope superior eventual: o menor número do qual o supremo da cauda se aproxima conforme n cresce.",
 		},
 		{
-			q:           "For the sequence that alternates between -1 and 1, the limit superior and the limit inferior are...",
-			correct:     "1 and -1",
-			distractors: []string{"both 1", "both 0", "1 and 0"},
-			reason:      "Every tail has supremum 1 and infimum -1, so the shrinking bounds are 1 and -1.",
+			q:           "Para a sequência que alterna entre -1 e 1, o limite superior e o limite inferior são...",
+			correct:     "1 e -1",
+			distractors: []string{"ambos 1", "ambos 0", "1 e 0"},
+			reason:      "Toda cauda tem supremo 1 e ínfimo -1, então os limites decrescentes são 1 e -1.",
 		},
 		{
-			q:           "A bounded sequence converges exactly when...",
-			correct:     "its limit superior equals its limit inferior",
-			distractors: []string{"its limit superior is finite", "it has a convergent subsequence", "it is monotone"},
-			reason:      "Equality of the two shrinking bounds is the same as the tail of the sequence closing in on one value.",
+			q:           "Uma sequência limitada converge exatamente quando...",
+			correct:     "seu limite superior é igual ao seu limite inferior",
+			distractors: []string{"seu limite superior é finito", "ela tem uma subsequência convergente", "ela é monótona"},
+			reason:      "A igualdade dos dois limites decrescentes é o mesmo que a cauda da sequência se aproximar de um único valor.",
 		},
 	}
 	return calcPickMC(append(claims, computedThinClaims("calc.limit.limsup")...))
@@ -197,22 +197,22 @@ type oscillationGen struct{}
 func (g *oscillationGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	claims := []calcMCClaim{
 		{
-			q:           "The oscillation of a function on a set is...",
-			correct:     "the supremum of the function on the set minus its infimum on the set",
-			distractors: []string{"the largest value of the function on the set", "the number of jumps in the set", "the derivative's largest magnitude"},
-			reason:      "Oscillation measures the spread of the values, so it is the difference between the extremes.",
+			q:           "A oscilação de uma função em um conjunto é...",
+			correct:     "o supremo da função no conjunto menos seu ínfimo no conjunto",
+			distractors: []string{"o maior valor da função no conjunto", "o número de saltos no conjunto", "o maior módulo da derivada"},
+			reason:      "A oscilação mede a dispersão dos valores, então é a diferença entre os extremos.",
 		},
 		{
-			q:           "A function is continuous at a point exactly when...",
-			correct:     "its oscillation on intervals shrinking to the point tends to zero",
-			distractors: []string{"it is bounded near the point", "it has a one-sided limit there", "its values near the point are positive"},
-			reason:      "The oscillation is small exactly when nearby values are close to the value at the point, which is continuity.",
+			q:           "Uma função é contínua em um ponto exatamente quando...",
+			correct:     "sua oscilação em intervalos que se encolhem até o ponto tende a zero",
+			distractors: []string{"ela é limitada perto do ponto", "ela tem um limite lateral nesse ponto", "seus valores perto do ponto são positivos"},
+			reason:      "A oscilação é pequena exatamente quando valores próximos estão perto do valor no ponto, o que é a continuidade.",
 		},
 		{
-			q:           "The function \\(\\sin(1/x)\\) near 0 has...",
-			correct:     "oscillation 2 on every interval that contains 0",
-			distractors: []string{"oscillation 0 on every such interval", "oscillation 1 on every such interval", "finite oscillation only on small intervals"},
-			reason:      "The sine takes values arbitrarily close to both 1 and -1 in any neighbourhood of 0, so the spread is 2.",
+			q:           "A função \\(\\sin(1/x)\\) perto de 0 tem...",
+			correct:     "oscilação 2 em todo intervalo que contém 0",
+			distractors: []string{"oscilação 0 em todo intervalo desse tipo", "oscilação 1 em todo intervalo desse tipo", "oscilação finita apenas em intervalos pequenos"},
+			reason:      "O seno assume valores arbitrariamente próximos de 1 e de -1 em qualquer vizinhança de 0, então a amplitude é 2.",
 		},
 	}
 	return calcPickMC(append(claims, computedThinClaims("calc.limit.oscillation")...))
@@ -227,22 +227,22 @@ type inverseHyperbolicGen struct{}
 func (g *inverseHyperbolicGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	claims := []calcMCClaim{
 		{
-			q:           "The derivative of \\(\\operatorname{arsinh}(x)\\) is...",
+			q:           "A derivada de \\(\\operatorname{arsinh}(x)\\) é...",
 			correct:     "1/√(1+x²)",
 			distractors: []string{"1/√(x²−1)", "1/(1−x²)", "1/(1+x²)"},
-			reason:      "Inverting \\(x=\\sinh y\\) gives \\(dx/dy=\\cosh y\\) and \\(\\cosh^{2}y-\\sinh^{2}y=1\\), so \\(dy/dx=1/\\sqrt{1+x^{2}}\\).",
+			reason:      "Invertendo \\(x=\\sinh y\\), obtém-se \\(dx/dy=\\cosh y\\) e \\(\\cosh^{2}y-\\sinh^{2}y=1\\), logo \\(dy/dx=1/\\sqrt{1+x^{2}}\\).",
 		},
 		{
-			q:           "The derivative of \\(\\operatorname{artanh}(x)\\) for \\(|x|<1\\) is...",
+			q:           "A derivada de \\(\\operatorname{artanh}(x)\\) para \\(|x|<1\\) é...",
 			correct:     "1/(1−x²)",
 			distractors: []string{"1/(x²−1)", "1/√(1+x²)", "1/(1+x²)"},
-			reason:      "\\(dx/dy=\\cosh^{2}y\\) and \\(\\cosh^{2}y=1/(1-\\tanh^{2}y)\\), so \\(dy/dx=1/(1-x^{2})\\).",
+			reason:      "\\(dx/dy=\\cosh^{2}y\\) e \\(\\cosh^{2}y=1/(1-\\tanh^{2}y)\\), logo \\(dy/dx=1/(1-x^{2})\\).",
 		},
 		{
-			q:           "The derivative of \\(\\operatorname{arcosh}(x)\\) for \\(x>1\\) is...",
+			q:           "A derivada de \\(\\operatorname{arcosh}(x)\\) para \\(x>1\\) é...",
 			correct:     "1/√(x²−1)",
 			distractors: []string{"1/√(1+x²)", "1/√(1−x²)", "1/(1−x²)"},
-			reason:      "From \\(x=\\cosh y\\), \\(dx/dy=\\sinh y\\) with \\(\\sinh y=\\sqrt{x^{2}-1}\\) for positive y.",
+			reason:      "De \\(x=\\cosh y\\), \\(dx/dy=\\sinh y\\) com \\(\\sinh y=\\sqrt{x^{2}-1}\\) para y positivo.",
 		},
 	}
 	return calcPickMC(append(claims, computedThinClaims("calc.deriv.inverse_hyperbolic")...))
@@ -260,9 +260,9 @@ func (g *mvtApplicationsGen) Generate(ctx generator.GeneratorContext) generator.
 	distance := speed * hours
 	answer := strconv.Itoa(speed)
 	return generator.Problem{
-		Question: fmt.Sprintf("A car travels %d km in %d hours, its position being a differentiable function of time. The mean value theorem guarantees some instant at which its instantaneous speed equals its average speed. What is that speed, in km/h? (enter a number)", distance, hours),
+		Question: fmt.Sprintf("Um carro percorre %d km em %d horas, sendo sua posição uma função diferenciável do tempo. O teorema do valor médio garante algum instante em que sua velocidade instantânea é igual à sua velocidade média. Qual é essa velocidade, em km/h? (insira um número)", distance, hours),
 		Answer:   answer,
-		Explanation: fmt.Sprintf("The average speed is the distance over the time, %d/%d = %d km/h, and the theorem says the instantaneous speed equals it at some moment.",
+		Explanation: fmt.Sprintf("A velocidade média é a distância pelo tempo, %d/%d = %d km/h, e o teorema diz que a velocidade instantânea é igual a ela em algum momento.",
 			distance, hours, speed),
 		Facts: map[string]string{"distance": strconv.Itoa(distance), "hours": strconv.Itoa(hours), "speed": answer},
 	}
@@ -282,9 +282,9 @@ func (g *newtonConvergenceGen) Generate(ctx generator.GeneratorContext) generato
 	next := (float64(x0) + float64(k)/float64(x0)) / 2
 	answer := calcDec(next)
 	return generator.Problem{
-		Question: fmt.Sprintf("Newton's method for \\(f(x)=x^{2}-%d\\) uses \\(x_{n+1} = x_n - f(x_n)/f'(x_n)\\). Starting from \\(x_0 = %d\\), what is \\(x_1\\)? (enter a decimal)", k, x0),
+		Question: fmt.Sprintf("O método de Newton para \\(f(x)=x^{2}-%d\\) usa \\(x_{n+1} = x_n - f(x_n)/f'(x_n)\\). Partindo de \\(x_0 = %d\\), qual é \\(x_1\\)? (insira um decimal)", k, x0),
 		Answer:   answer,
-		Explanation: fmt.Sprintf("Here \\(f'(x)=2x\\), so \\(x_1 = x_0 - (x_0^{2}-%d)/(2x_0) = (x_0 + %d/x_0)/2 = %s\\) when rounded to six places.",
+		Explanation: fmt.Sprintf("Aqui \\(f'(x)=2x\\), logo \\(x_1 = x_0 - (x_0^{2}-%d)/(2x_0) = (x_0 + %d/x_0)/2 = %s\\) quando arredondado para seis casas.",
 			k, k, answer),
 		Facts: map[string]string{"k": strconv.Itoa(k), "x0": strconv.Itoa(x0), "answer": answer},
 	}
@@ -299,22 +299,22 @@ type convexJensenGen struct{}
 func (g *convexJensenGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	claims := []calcMCClaim{
 		{
-			q:           "A twice-differentiable function on an interval is convex exactly when...",
-			correct:     "its second derivative is nonnegative throughout the interval",
-			distractors: []string{"its first derivative is nonnegative", "it is increasing", "its second derivative changes sign once"},
-			reason:      "The bending upward that convexity describes is exactly the nonnegative second derivative.",
+			q:           "Uma função duas vezes diferenciável em um intervalo é convexa exatamente quando...",
+			correct:     "sua segunda derivada é não negativa em todo o intervalo",
+			distractors: []string{"sua primeira derivada é não negativa", "ela é crescente", "sua segunda derivada muda de sinal uma vez"},
+			reason:      "A curvatura para cima que a convexidade descreve é exatamente a segunda derivada não negativa.",
 		},
 		{
-			q:           "Jensen's inequality for a convex function f and weights that sum to one says...",
-			correct:     "the value at the weighted average is at most the weighted average of the values",
-			distractors: []string{"the value at the weighted average is at least the weighted average of the values", "the weighted average of the values equals the value at the average", "the function is increasing"},
-			reason:      "Convexity puts the graph below its chords, which is exactly Jensen's inequality.",
+			q:           "A desigualdade de Jensen para uma função convexa f e pesos que somam um diz...",
+			correct:     "o valor na média ponderada é no máximo a média ponderada dos valores",
+			distractors: []string{"o valor na média ponderada é no mínimo a média ponderada dos valores", "a média ponderada dos valores é igual ao valor na média", "a função é crescente"},
+			reason:      "A convexidade coloca o gráfico abaixo de suas cordas, o que é exatamente a desigualdade de Jensen.",
 		},
 		{
-			q:           "A convex function on an open interval...",
-			correct:     "is continuous there and lies below every chord between two of its points",
-			distractors: []string{"must be differentiable everywhere", "must be bounded", "must be increasing"},
-			reason:      "Convexity forces continuity on the open interval, but not differentiability or monotonicity; the chord condition is the definition's geometric face.",
+			q:           "Uma função convexa em um intervalo aberto...",
+			correct:     "é contínua ali e fica abaixo de toda corda entre dois de seus pontos",
+			distractors: []string{"deve ser diferenciável em todos os pontos", "deve ser limitada", "deve ser crescente"},
+			reason:      "A convexidade força a continuidade no intervalo aberto, mas não a diferenciabilidade nem a monotonicidade; a condição da corda é a face geométrica da definição.",
 		},
 	}
 	return calcPickMC(append(claims, computedThinClaims("calc.deriv.convex_jensen")...))
@@ -334,9 +334,9 @@ func (g *marginalAnalysisGen) Generate(ctx generator.GeneratorContext) generator
 	marginal := 2*a*x0 + b
 	answer := strconv.Itoa(marginal)
 	return generator.Problem{
-		Question: fmt.Sprintf("A firm's cost of producing \\(x\\) units is \\(C(x) = %dx^{2} + %dx + %d\\). The marginal cost is \\(C'(x)\\). What is the marginal cost at \\(x = %d\\)? (enter a number)", a, b, c, x0),
+		Question: fmt.Sprintf("O custo de uma empresa para produzir \\(x\\) unidades é \\(C(x) = %dx^{2} + %dx + %d\\). O custo marginal é \\(C'(x)\\). Qual é o custo marginal em \\(x = %d\\)? (insira um número)", a, b, c, x0),
 		Answer:   answer,
-		Explanation: fmt.Sprintf("Differentiating gives \\(C'(x) = %dx + %d\\), so at \\(x = %d\\) the marginal cost is %d.",
+		Explanation: fmt.Sprintf("Derivando, obtém-se \\(C'(x) = %dx + %d\\), então em \\(x = %d\\) o custo marginal é %d.",
 			2*a, b, x0, marginal),
 		Facts: map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "x0": strconv.Itoa(x0), "marginal": answer},
 	}
@@ -351,22 +351,22 @@ type epsilonDeltaDerivGen struct{}
 func (g *epsilonDeltaDerivGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	claims := []calcMCClaim{
 		{
-			q:           "The statement that \\(f'(a) = L\\) means...",
-			correct:     "for every ε > 0 there is δ > 0 such that 0 < |x−a| < δ makes the difference quotient within ε of L",
-			distractors: []string{"for every ε > 0 there is δ > 0 with |f(x)−f(a)| < ε whenever |x−a| < δ", "f is continuous at a", "the one-sided derivatives exist"},
-			reason:      "The derivative's defining limit is the epsilon-delta condition on the difference quotient, not on the function values.",
+			q:           "A afirmação de que \\(f'(a) = L\\) significa...",
+			correct:     "para todo ε > 0 existe δ > 0 tal que 0 < |x−a| < δ faz o quociente de diferenças ficar a menos de ε de L",
+			distractors: []string{"para todo ε > 0 existe δ > 0 com |f(x)−f(a)| < ε sempre que |x−a| < δ", "f é contínua em a", "as derivadas laterais existem"},
+			reason:      "O limite que define a derivada é a condição épsilon-delta sobre o quociente de diferenças, não sobre os valores da função.",
 		},
 		{
-			q:           "Differentiability of f at a point implies...",
-			correct:     "continuity there",
-			distractors: []string{"that the derivative is continuous there", "that f is increasing near the point", "that the second derivative exists there"},
-			reason:      "The difference quotient tending to a finite limit forces the change in f to tend to zero, which is continuity.",
+			q:           "A diferenciabilidade de f em um ponto implica...",
+			correct:     "continuidade ali",
+			distractors: []string{"que a derivada é contínua ali", "que f é crescente perto do ponto", "que a segunda derivada existe ali"},
+			reason:      "O quociente de diferenças tendendo a um limite finito força a variação de f a tender a zero, o que é a continuidade.",
 		},
 		{
-			q:           "Because the definition of the derivative uses a two-sided limit,...",
-			correct:     "the derivative can fail to exist at a corner even though both one-sided derivatives exist",
-			distractors: []string{"the derivative exists wherever both one-sided derivatives exist", "the derivative is always linear", "the function must be convex"},
-			reason:      "The absolute value has one-sided slopes -1 and 1 at 0; the two-sided limit sees the disagreement and does not exist.",
+			q:           "Como a definição da derivada usa um limite bilateral,...",
+			correct:     "a derivada pode não existir em um bico mesmo que ambas as derivadas laterais existam",
+			distractors: []string{"a derivada existe onde ambas as derivadas laterais existem", "a derivada é sempre linear", "a função deve ser convexa"},
+			reason:      "O valor absoluto tem inclinações laterais -1 e 1 em 0; o limite bilateral percebe a discordância e não existe.",
 		},
 	}
 	return calcPickMC(append(claims, computedThinClaims("calc.deriv.epsilon_delta_deriv")...))
@@ -394,9 +394,9 @@ func (g *binomialSeriesGen) Generate(ctx generator.GeneratorContext) generator.P
 	coeff := calcBinom(n, k)
 	answer := strconv.Itoa(coeff)
 	return generator.Problem{
-		Question:    fmt.Sprintf("In the binomial expansion of \\((1+x)^{%d}\\), what is the coefficient of \\(x^{%d}\\)? (enter a number)", n, k),
+		Question:    fmt.Sprintf("Na expansão binomial de \\((1+x)^{%d}\\), qual é o coeficiente de \\(x^{%d}\\)? (insira um número)", n, k),
 		Answer:      answer,
-		Explanation: fmt.Sprintf("The coefficient is the binomial coefficient C(%d, %d) = %d.", n, k, coeff),
+		Explanation: fmt.Sprintf("O coeficiente é o coeficiente binomial C(%d, %d) = %d.", n, k, coeff),
 		Facts:       map[string]string{"n": strconv.Itoa(n), "k": strconv.Itoa(k), "coeff": answer},
 	}
 }
@@ -413,9 +413,9 @@ func (g *cauchyProductGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	case 0:
 		coeff := n + 1
 		return generator.Problem{
-			Question: fmt.Sprintf("Multiply the two geometric series \\(1+x+x^{2}+\\cdots\\) and \\(1+x+x^{2}+\\cdots\\) as a Cauchy product. What is the coefficient of \\(x^{%d}\\) in the product? (enter a number)", n),
+			Question: fmt.Sprintf("Multiplique as duas séries geométricas \\(1+x+x^{2}+\\cdots\\) e \\(1+x+x^{2}+\\cdots\\) como um produto de Cauchy. Qual é o coeficiente de \\(x^{%d}\\) no produto? (insira um número)", n),
 			Answer:   strconv.Itoa(coeff),
-			Explanation: fmt.Sprintf("The coefficient of \\(x^{%d}\\) is the number of pairs of indices adding to it, 0+%d through %d+0, which is %d.",
+			Explanation: fmt.Sprintf("O coeficiente de \\(x^{%d}\\) é o número de pares de índices que somam esse valor, de 0+%d até %d+0, que é %d.",
 				n, n, n, coeff),
 			Facts: map[string]string{"n": strconv.Itoa(n), "shape": "unit", "coeff": strconv.Itoa(coeff)},
 		}
@@ -426,18 +426,18 @@ func (g *cauchyProductGen) Generate(ctx generator.GeneratorContext) generator.Pr
 			coeff = coeff*a + 1
 		}
 		return generator.Problem{
-			Question: fmt.Sprintf("Multiply \\(1+x+x^{2}+\\cdots\\) and \\(1+%dx+%d^{2}x^{2}+\\cdots\\) as a Cauchy product. What is the coefficient of \\(x^{%d}\\)? (enter a number)", a, a, n),
+			Question: fmt.Sprintf("Multiplique \\(1+x+x^{2}+\\cdots\\) e \\(1+%dx+%d^{2}x^{2}+\\cdots\\) como um produto de Cauchy. Qual é o coeficiente de \\(x^{%d}\\)? (insira um número)", a, a, n),
 			Answer:   strconv.Itoa(coeff),
-			Explanation: fmt.Sprintf("The coefficient is \\(1+%d+%d^{2}+\\cdots+%d^{%d} = %d\\).",
+			Explanation: fmt.Sprintf("O coeficiente é \\(1+%d+%d^{2}+\\cdots+%d^{%d} = %d\\).",
 				a, a, a, n, coeff),
 			Facts: map[string]string{"n": strconv.Itoa(n), "shape": "geometric", "a": strconv.Itoa(a), "coeff": strconv.Itoa(coeff)},
 		}
 	default:
 		coeff := n/2 + 1
 		return generator.Problem{
-			Question: fmt.Sprintf("Multiply \\(1+x+x^{2}+\\cdots\\) and \\(1+x^{2}+x^{4}+\\cdots\\) as a Cauchy product. What is the coefficient of \\(x^{%d}\\)? (enter a number)", n),
+			Question: fmt.Sprintf("Multiplique \\(1+x+x^{2}+\\cdots\\) e \\(1+x^{2}+x^{4}+\\cdots\\) como um produto de Cauchy. Qual é o coeficiente de \\(x^{%d}\\)? (insira um número)", n),
 			Answer:   strconv.Itoa(coeff),
-			Explanation: fmt.Sprintf("Only the even powers of the second series contribute, so the coefficient is the number of even integers from 0 to %d, which is %d.",
+			Explanation: fmt.Sprintf("Apenas as potências pares da segunda série contribuem, então o coeficiente é o número de inteiros pares de 0 a %d, que é %d.",
 				n, coeff),
 			Facts: map[string]string{"n": strconv.Itoa(n), "shape": "even", "coeff": strconv.Itoa(coeff)},
 		}
@@ -476,23 +476,23 @@ func (g *gammaFunctionGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	case 0:
 		// The recurrence is the idea; the factorial is the computation.
 		return generator.Problem{
-			Question:    fmt.Sprintf("Use \\(\\Gamma(n+1)=n\\Gamma(n)\\). What is \\(\\Gamma(%d)/\\Gamma(%d)\\)?", n+1, n),
+			Question:    fmt.Sprintf("Use \\(\\Gamma(n+1)=n\\Gamma(n)\\). Qual é \\(\\Gamma(%d)/\\Gamma(%d)\\)?", n+1, n),
 			Answer:      strconv.Itoa(n),
-			Explanation: fmt.Sprintf("\\(\\Gamma(%d)=%d\\,\\Gamma(%d)\\), so the ratio is %d.", n+1, n, n, n),
+			Explanation: fmt.Sprintf("\\(\\Gamma(%d)=%d\\,\\Gamma(%d)\\), então a razão é %d.", n+1, n, n, n),
 			Facts:       map[string]string{"n": strconv.Itoa(n), "shape": "ratio1"},
 		}
 	case 1:
 		return generator.Problem{
-			Question:    fmt.Sprintf("Use \\(\\Gamma(n+1)=n\\Gamma(n)\\) twice. What is \\(\\Gamma(%d)/\\Gamma(%d)\\)?", n+2, n),
+			Question:    fmt.Sprintf("Use \\(\\Gamma(n+1)=n\\Gamma(n)\\) duas vezes. Quanto é \\(\\Gamma(%d)/\\Gamma(%d)\\)?", n+2, n),
 			Answer:      strconv.Itoa(n * (n + 1)),
-			Explanation: fmt.Sprintf("\\(\\Gamma(%d)=(%d)(%d)\\Gamma(%d)\\), so the ratio is %d × %d = %d.", n+2, n+1, n, n, n+1, n, n*(n+1)),
+			Explanation: fmt.Sprintf("\\(\\Gamma(%d)=(%d)(%d)\\Gamma(%d)\\), então a razão é %d × %d = %d.", n+2, n+1, n, n, n+1, n, n*(n+1)),
 			Facts:       map[string]string{"n": strconv.Itoa(n), "shape": "ratio2"},
 		}
 	}
 	value := calcFact(n - 1)
 	answer := strconv.Itoa(value)
 	return generator.Problem{
-		Question:    fmt.Sprintf("The gamma function satisfies \\(\\Gamma(n) = (n-1)!\\) for positive integers. What is \\(\\Gamma(%d)\\)?", n),
+		Question:    fmt.Sprintf("A função gama satisfaz \\(\\Gamma(n) = (n-1)!\\) para inteiros positivos. Quanto é \\(\\Gamma(%d)\\)?", n),
 		Answer:      answer,
 		Explanation: fmt.Sprintf("\\(\\Gamma(%d) = %d! = %d\\).", n, n-1, value),
 		Facts:       map[string]string{"n": strconv.Itoa(n), "value": answer, "shape": "factorial"},
@@ -512,9 +512,9 @@ func (g *numericalErrorGen) Generate(ctx generator.GeneratorContext) generator.P
 	bound := float64(m*width*width*width) / (12 * float64(n*n))
 	answer := calcDec(bound)
 	return generator.Problem{
-		Question:    fmt.Sprintf("The trapezoid rule on n subintervals has error at most \\(M(b-a)^{3}/(12n^{2})\\), where \\(M\\) bounds \\(|f''|\\). For \\(M = %d\\), \\(b-a = %d\\) and \\(n = %d\\), what is that bound? (enter a decimal)", m, width, n),
+		Question:    fmt.Sprintf("A regra do trapézio em n subintervalos tem erro no máximo \\(M(b-a)^{3}/(12n^{2})\\), em que \\(M\\) limita \\(|f''|\\). Para \\(M = %d\\), \\(b-a = %d\\) e \\(n = %d\\), qual é esse limite? (insira um decimal)", m, width, n),
 		Answer:      answer,
-		Explanation: fmt.Sprintf("Substituting gives \\(%d \\cdot %d^{3}/(12 \\cdot %d^{2}) = %s\\).", m, width, n, answer),
+		Explanation: fmt.Sprintf("Substituindo, obtém-se \\(%d \\cdot %d^{3}/(12 \\cdot %d^{2}) = %s\\).", m, width, n, answer),
 		Facts:       map[string]string{"m": strconv.Itoa(m), "width": strconv.Itoa(width), "n": strconv.Itoa(n), "bound": answer},
 	}
 }
@@ -546,19 +546,19 @@ func (g *doublePolarGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	var question, explanation string
 	switch shape {
 	case "annulus":
-		question = fmt.Sprintf("Let \\(D\\) be the annulus \\(1 \\le r \\le %d\\) centred at the origin. The area of \\(D\\) is a multiple of \\(\\pi\\). What is that multiple, that is, \\(\\iint_D dA\\) divided by \\(\\pi\\)? (enter a number)", r)
-		explanation = fmt.Sprintf("In polar coordinates the area element is \\(r\\,dr\\,d\\theta\\), so the area is \\(\\int_0^{2\\pi}\\int_1^{%d} r\\,dr\\,d\\theta = \\pi \\cdot (%d - 1)\\), and the multiple is %d.", r, r*r, multiple)
+		question = fmt.Sprintf("Seja \\(D\\) a coroa circular \\(1 \\le r \\le %d\\) centrada na origem. A área de \\(D\\) é um múltiplo de \\(\\pi\\). Qual é esse múltiplo, ou seja, \\(\\iint_D dA\\) dividido por \\(\\pi\\)? (insira um número)", r)
+		explanation = fmt.Sprintf("Em coordenadas polares o elemento de área é \\(r\\,dr\\,d\\theta\\), então a área é \\(\\int_0^{2\\pi}\\int_1^{%d} r\\,dr\\,d\\theta = \\pi \\cdot (%d - 1)\\), e o múltiplo é %d.", r, r*r, multiple)
 	case "semicircle":
 		if r%2 == 0 {
 			answer = strconv.Itoa(multiple / 2)
 		} else {
 			answer = fmt.Sprintf("%d/2", multiple)
 		}
-		question = fmt.Sprintf("Let \\(D\\) be the upper half of the disk of radius %d centred at the origin, so \\(0 \\le \\theta \\le \\pi\\). The area of \\(D\\) is a multiple of \\(\\pi\\). What is that multiple? (enter a number or fraction)", r)
-		explanation = fmt.Sprintf("The area element is \\(r\\,dr\\,d\\theta\\), and the angle now runs over half a turn, so the area is \\(\\pi \\cdot %d^2 / 2 = \\pi \\cdot %s\\), giving %s.", r, answer, answer)
+		question = fmt.Sprintf("Seja \\(D\\) a metade superior do disco de raio %d centrado na origem, de modo que \\(0 \\le \\theta \\le \\pi\\). A área de \\(D\\) é um múltiplo de \\(\\pi\\). Qual é esse múltiplo? (insira um número ou fração)", r)
+		explanation = fmt.Sprintf("O elemento de área é \\(r\\,dr\\,d\\theta\\), e o ângulo agora percorre meia volta, então a área é \\(\\pi \\cdot %d^2 / 2 = \\pi \\cdot %s\\), o que dá %s.", r, answer, answer)
 	default:
-		question = fmt.Sprintf("Let \\(D\\) be the disk of radius %d centred at the origin. The area of \\(D\\) is a multiple of \\(\\pi\\). What is that multiple, that is, \\(\\iint_D dA\\) divided by \\(\\pi\\)? (enter a number)", r)
-		explanation = fmt.Sprintf("In polar coordinates the area element is \\(r\\,dr\\,d\\theta\\), so the area is \\(\\int_0^{2\\pi}\\int_0^{%d} r\\,dr\\,d\\theta = \\pi \\cdot %d\\), and the multiple is %d.", r, r*r, multiple)
+		question = fmt.Sprintf("Seja \\(D\\) o disco de raio %d centrado na origem. A área de \\(D\\) é um múltiplo de \\(\\pi\\). Qual é esse múltiplo, ou seja, \\(\\iint_D dA\\) dividido por \\(\\pi\\)? (insira um número)", r)
+		explanation = fmt.Sprintf("Em coordenadas polares o elemento de área é \\(r\\,dr\\,d\\theta\\), então a área é \\(\\int_0^{2\\pi}\\int_0^{%d} r\\,dr\\,d\\theta = \\pi \\cdot %d\\), e o múltiplo é %d.", r, r*r, multiple)
 	}
 	return generator.Problem{
 		Question:    question,
@@ -581,30 +581,30 @@ func (g *surfaceScalarGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	switch rand.Intn(4) {
 	case 0:
 		return generator.Problem{
-			Question:    fmt.Sprintf("Let \\(S\\) be the upper hemisphere of radius %d centred at the origin, with \\(z \\ge 0\\). Evaluate \\(\\iint_S z\\,dS\\) and divide by \\(\\pi\\). What is that number? (enter a number)", r),
+			Question:    fmt.Sprintf("Seja \\(S\\) o hemisfério superior de raio %d centrado na origem, com \\(z \\ge 0\\). Calcule \\(\\iint_S z\\,dS\\) e divida por \\(\\pi\\). Qual é esse número? (insira um número)", r),
 			Answer:      strconv.Itoa(r * r * r),
-			Explanation: fmt.Sprintf("On the hemisphere \\(z = %d\\cos\\varphi\\) and \\(dS = %d^{2}\\sin\\varphi\\,d\\varphi\\,d\\theta\\), so the integral is \\(2\\pi \\cdot %d^{3} \\cdot \\tfrac{1}{2} = \\pi \\cdot %d\\) and the multiple is %d.", r, r, r, r*r*r, r*r*r),
+			Explanation: fmt.Sprintf("No hemisfério \\(z = %d\\cos\\varphi\\) e \\(dS = %d^{2}\\sin\\varphi\\,d\\varphi\\,d\\theta\\), então a integral é \\(2\\pi \\cdot %d^{3} \\cdot \\tfrac{1}{2} = \\pi \\cdot %d\\) e o múltiplo é %d.", r, r, r, r*r*r, r*r*r),
 			Facts:       map[string]string{"shape": "hemisphere", "r": strconv.Itoa(r), "answer": strconv.Itoa(r * r * r)},
 		}
 	case 1:
 		return generator.Problem{
-			Question:    fmt.Sprintf("A sphere has radius %d. What is its surface area divided by \\(\\pi\\)? (enter a number)", r),
+			Question:    fmt.Sprintf("Uma esfera tem raio %d. Qual é a sua área de superfície dividida por \\(\\pi\\)? (insira um número)", r),
 			Answer:      strconv.Itoa(4 * r * r),
-			Explanation: fmt.Sprintf("The surface area of a sphere is \\(4\\pi r^{2}\\), so with \\(r = %d\\) the area divided by \\(\\pi\\) is \\(4 \\cdot %d = %d\\).", r, r*r, 4*r*r),
+			Explanation: fmt.Sprintf("A área de superfície de uma esfera é \\(4\\pi r^{2}\\), então com \\(r = %d\\) a área dividida por \\(\\pi\\) é \\(4 \\cdot %d = %d\\).", r, r*r, 4*r*r),
 			Facts:       map[string]string{"shape": "sphere", "r": strconv.Itoa(r), "answer": strconv.Itoa(4 * r * r)},
 		}
 	case 2:
 		return generator.Problem{
-			Question:    fmt.Sprintf("A disk has radius %d. What is its area divided by \\(\\pi\\)? (enter a number)", r),
+			Question:    fmt.Sprintf("Um disco tem raio %d. Qual é a sua área dividida por \\(\\pi\\)? (insira um número)", r),
 			Answer:      strconv.Itoa(r * r),
-			Explanation: fmt.Sprintf("The area of a disk is \\(\\pi r^{2}\\), so with \\(r = %d\\) the area divided by \\(\\pi\\) is %d.", r, r*r),
+			Explanation: fmt.Sprintf("A área de um disco é \\(\\pi r^{2}\\), então com \\(r = %d\\) a área dividida por \\(\\pi\\) é %d.", r, r*r),
 			Facts:       map[string]string{"shape": "disk", "r": strconv.Itoa(r), "answer": strconv.Itoa(r * r)},
 		}
 	default:
 		return generator.Problem{
-			Question:    fmt.Sprintf("A right circular cylinder has radius %d and height %d. What is its lateral surface area divided by \\(\\pi\\)? (enter a number)", r, r),
+			Question:    fmt.Sprintf("Um cilindro circular reto tem raio %d e altura %d. Qual é a sua área lateral dividida por \\(\\pi\\)? (insira um número)", r, r),
 			Answer:      strconv.Itoa(2 * r * r),
-			Explanation: fmt.Sprintf("The lateral surface area is \\(2\\pi r h\\), and with \\(r = h = %d\\) that is \\(2\\pi \\cdot %d\\), so the multiple of \\(\\pi\\) is %d.", r, r*r, 2*r*r),
+			Explanation: fmt.Sprintf("A área lateral é \\(2\\pi r h\\), e com \\(r = h = %d\\) isso é \\(2\\pi \\cdot %d\\), então o múltiplo de \\(\\pi\\) é %d.", r, r*r, 2*r*r),
 			Facts:       map[string]string{"shape": "cylinder", "r": strconv.Itoa(r), "answer": strconv.Itoa(2 * r * r)},
 		}
 	}
@@ -623,9 +623,9 @@ func (g *betaFunctionGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	den := calcFact(m + n - 1)
 	answer := calcFraction(num, den)
 	return generator.Problem{
-		Question: fmt.Sprintf("The beta function is \\(B(m,n) = (m-1)!(n-1)!/(m+n-1)!\\). What is \\(B(%d,%d)\\)? (enter a fraction or a whole number)", m, n),
+		Question: fmt.Sprintf("A função beta é \\(B(m,n) = (m-1)!(n-1)!/(m+n-1)!\\). Quanto é \\(B(%d,%d)\\)? (insira uma fração ou um número inteiro)", m, n),
 		Answer:   answer,
-		Explanation: fmt.Sprintf("\\(B(%d,%d) = %d!\\cdot%d!/(%d-1)! = %d/%d = %s\\) in lowest terms.",
+		Explanation: fmt.Sprintf("\\(B(%d,%d) = %d!\\cdot%d!/(%d-1)! = %d/%d = %s\\) na forma irredutível.",
 			m, n, m-1, n-1, m+n, num, den, answer),
 		Facts: map[string]string{"m": strconv.Itoa(m), "n": strconv.Itoa(n), "answer": answer},
 	}
@@ -644,9 +644,9 @@ func (g *consumerSurplusGen) Generate(ctx generator.GeneratorContext) generator.
 	surplus := qStar * qStar / 2
 	answer := strconv.Itoa(surplus)
 	return generator.Problem{
-		Question: fmt.Sprintf("Demand is \\(D(q) = %d - q\\) and the market price is \\(p = %d\\), so the quantity sold is where \\(D(q) = p\\). Consumer surplus is the area between the demand curve and the price line. What is it? (enter a number)", a, p),
+		Question: fmt.Sprintf("A demanda é \\(D(q) = %d - q\\) e o preço de mercado é \\(p = %d\\), então a quantidade vendida é onde \\(D(q) = p\\). O excedente do consumidor é a área entre a curva de demanda e a reta de preço. Qual é? (insira um número)", a, p),
 		Answer:   answer,
-		Explanation: fmt.Sprintf("The quantity is \\(q^{*} = %d\\), and consumer surplus is \\(\\int_0^{%d}(%d-q)\\,dq - %d\\cdot%d = %d\\).",
+		Explanation: fmt.Sprintf("A quantidade é \\(q^{*} = %d\\), e o excedente do consumidor é \\(\\int_0^{%d}(%d-q)\\,dq - %d\\cdot%d = %d\\).",
 			qStar, qStar, a, p, qStar, surplus),
 		Facts: map[string]string{"a": strconv.Itoa(a), "p": strconv.Itoa(p), "qstar": strconv.Itoa(qStar), "surplus": answer},
 	}
@@ -667,9 +667,9 @@ func (g *fourierCoefficientsGen) Generate(ctx generator.GeneratorContext) genera
 	value := sign * 2.0 / float64(n)
 	answer := calcDec(value)
 	return generator.Problem{
-		Question:    fmt.Sprintf("For \\(f(x) = x\\) on \\([-\\pi,\\pi]\\), the sine coefficient is \\(b_n = 2(-1)^{n+1}/n\\). What is \\(b_{%d}\\)? (enter a decimal)", n),
+		Question:    fmt.Sprintf("Para \\(f(x) = x\\) em \\([-\\pi,\\pi]\\), o coeficiente do seno é \\(b_n = 2(-1)^{n+1}/n\\). Quanto é \\(b_{%d}\\)? (insira um decimal)", n),
 		Answer:      answer,
-		Explanation: fmt.Sprintf("With \\(n = %d\\), \\(b_{%d} = 2(-1)^{%d}/%d = %s\\) to six places.", n, n, n+1, n, answer),
+		Explanation: fmt.Sprintf("Com \\(n = %d\\), \\(b_{%d} = 2(-1)^{%d}/%d = %s\\) com seis casas decimais.", n, n, n+1, n, answer),
 		Facts:       map[string]string{"n": strconv.Itoa(n), "b": answer},
 	}
 }
@@ -683,34 +683,34 @@ type lagrangeTwoGen struct{}
 func (g *lagrangeTwoGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	return calcPickMC([]calcMCClaim{
 		{
-			q:           "To find the extrema of \\(f\\) subject to the two constraints \\(g = 0\\) and \\(h = 0\\), the method of Lagrange multipliers solves...",
-			correct:     "grad f = λ grad g + μ grad h together with the two constraint equations",
-			distractors: []string{"grad f = λ grad g together with h = 0", "grad f = λ grad g × grad h", "grad f = 0 together with the two constraints"},
-			reason:      "At a constrained extremum the gradient of f lies in the plane spanned by the two constraint gradients, with one multiplier per constraint.",
+			q:           "Para encontrar os extremos de \\(f\\) sujeitos às duas restrições \\(g = 0\\) e \\(h = 0\\), o método dos multiplicadores de Lagrange resolve...",
+			correct:     "grad f = λ grad g + μ grad h junto com as duas equações de restrição",
+			distractors: []string{"grad f = λ grad g junto com h = 0", "grad f = λ grad g × grad h", "grad f = 0 junto com as duas restrições"},
+			reason:      "Em um extremo com restrições, o gradiente de f está no plano gerado pelos dois gradientes das restrições, com um multiplicador por restrição.",
 		},
 		{
-			q:           "In the two-constraint Lagrange system for three variables, the number of unknowns is...",
-			correct:     "five: the three coordinates and the two multipliers",
-			distractors: []string{"three: the coordinates only", "four: the coordinates and one multiplier", "six: the coordinates and three multipliers"},
-			reason:      "One multiplier is introduced per constraint, so three coordinates plus two multipliers match the five equations.",
+			q:           "No sistema de Lagrange com duas restrições para três variáveis, o número de incógnitas é...",
+			correct:     "cinco: as três coordenadas e os dois multiplicadores",
+			distractors: []string{"três: apenas as coordenadas", "quatro: as coordenadas e um multiplicador", "seis: as coordenadas e três multiplicadores"},
+			reason:      "Um multiplicador é introduzido por restrição, então três coordenadas mais dois multiplicadores correspondem às cinco equações.",
 		},
 		{
-			q:           "Saying \\(\\nabla f\\) lies in the span of \\(\\nabla g\\) and \\(\\nabla h\\) at a constrained extremum means...",
-			correct:     "f cannot be increased by any small step that keeps both constraints satisfied",
-			distractors: []string{"f is constant along the constraint set", "grad f = 0", "the constraints are linearly dependent"},
-			reason:      "If the gradient had a component outside that span, a small admissible step along the constraint intersection would change f, contradicting the extremum.",
+			q:           "Dizer que \\(\\nabla f\\) está no espaço gerado por \\(\\nabla g\\) e \\(\\nabla h\\) em um extremo com restrições significa que...",
+			correct:     "f não pode ser aumentada por nenhum passo pequeno que mantenha ambas as restrições satisfeitas",
+			distractors: []string{"f é constante ao longo do conjunto de restrições", "grad f = 0", "as restrições são linearmente dependentes"},
+			reason:      "Se o gradiente tivesse uma componente fora desse espaço gerado, um pequeno passo admissível ao longo da interseção das restrições mudaria f, contradizendo o extremo.",
 		},
 		{
-			q:           "For two constraints \\(g(x,y,z) = 0\\) and \\(h(x,y,z) = 0\\), the regularity condition required by the Lagrange multiplier method is that...",
-			correct:     "grad g and grad h are linearly independent (grad g × grad h ≠ 0)",
-			distractors: []string{"grad g and grad h are orthogonal", "grad g and grad h are parallel", "grad g = 0 and grad h = 0"},
-			reason:      "Linear independence of the constraint gradients ensures that the tangent spaces intersect transversally and define a smooth 1D curve.",
+			q:           "Para duas restrições \\(g(x,y,z) = 0\\) e \\(h(x,y,z) = 0\\), a condição de regularidade exigida pelo método dos multiplicadores de Lagrange é que...",
+			correct:     "grad g e grad h são linearmente independentes (grad g × grad h ≠ 0)",
+			distractors: []string{"grad g e grad h são ortogonais", "grad g e grad h são paralelos", "grad g = 0 e grad h = 0"},
+			reason:      "A independência linear dos gradientes das restrições garante que os espaços tangentes se intersectam transversalmente e definem uma curva suave 1D.",
 		},
 		{
-			q:           "Geometrically, when optimizing \\(f(x,y,z)\\) subject to \\(g(x,y,z) = 0\\) and \\(h(x,y,z) = 0\\), the gradient \\(\\nabla f\\) at an extremum must be...",
-			correct:     "orthogonal to the tangent line of the intersection curve of both constraint surfaces",
-			distractors: []string{"parallel to the tangent line of the intersection curve", "orthogonal to both surfaces simultaneously", "equal to the zero vector"},
-			reason:      "Any directional derivative along the intersection curve must vanish, so grad f is normal to the curve's tangent direction.",
+			q:           "Geometricamente, ao otimizar \\(f(x,y,z)\\) sujeita a \\(g(x,y,z) = 0\\) e \\(h(x,y,z) = 0\\), o gradiente \\(\\nabla f\\) em um extremo deve ser...",
+			correct:     "ortogonal à reta tangente da curva de interseção das duas superfícies de restrição",
+			distractors: []string{"paralelo à reta tangente da curva de interseção", "ortogonal às duas superfícies simultaneamente", "igual ao vetor nulo"},
+			reason:      "Qualquer derivada direcional ao longo da curva de interseção deve se anular, então grad f é normal à direção tangente da curva.",
 		},
 	})
 }
@@ -727,9 +727,9 @@ func (g *implicitFunctionGen) Generate(ctx generator.GeneratorContext) generator
 	k := x*x + y*y
 	slope := calcDec(-float64(x) / float64(y))
 	return generator.Problem{
-		Question: fmt.Sprintf("The equation \\(x^{2} + y^{2} = %d\\) defines \\(y\\) as a function of \\(x\\) near the point \\((x,y) = (%d,%d)\\). The implicit function theorem gives \\(dy/dx = -F_x/F_y\\). What is \\(dy/dx\\) there? (enter a decimal)", k, x, y),
+		Question: fmt.Sprintf("A equação \\(x^{2} + y^{2} = %d\\) define \\(y\\) como função de \\(x\\) perto do ponto \\((x,y) = (%d,%d)\\). O teorema da função implícita dá \\(dy/dx = -F_x/F_y\\). Qual é o valor de \\(dy/dx\\) nesse ponto? (insira um decimal)", k, x, y),
 		Answer:   slope,
-		Explanation: fmt.Sprintf("With \\(F = x^{2}+y^{2}-%d\\), \\(F_x = 2x = %d\\) and \\(F_y = 2y = %d\\), so \\(dy/dx = -%d/%d = %s\\).",
+		Explanation: fmt.Sprintf("Com \\(F = x^{2}+y^{2}-%d\\), \\(F_x = 2x = %d\\) e \\(F_y = 2y = %d\\), então \\(dy/dx = -%d/%d = %s\\).",
 			k, 2*x, 2*y, 2*x, 2*y, slope),
 		Facts: map[string]string{"x": strconv.Itoa(x), "y": strconv.Itoa(y), "k": strconv.Itoa(k), "slope": slope},
 	}
@@ -747,9 +747,9 @@ func (g *inverseFunctionGen) Generate(ctx generator.GeneratorContext) generator.
 	det := 4 * (x*x + y*y)
 	answer := strconv.Itoa(det)
 	return generator.Problem{
-		Question:    fmt.Sprintf("The map \\((u,v) = (x^{2}-y^{2},\\, 2xy)\\) has Jacobian determinant \\(4(x^{2}+y^{2})\\). The inverse function theorem says the map is locally invertible where that determinant is nonzero. What is the determinant at \\((x,y) = (%d,%d)\\)? (enter a number)", x, y),
+		Question:    fmt.Sprintf("A aplicação \\((u,v) = (x^{2}-y^{2},\\, 2xy)\\) tem determinante jacobiano \\(4(x^{2}+y^{2})\\). O teorema da função inversa diz que a aplicação é localmente invertível onde esse determinante é não nulo. Qual é o determinante em \\((x,y) = (%d,%d)\\)? (insira um número)", x, y),
 		Answer:      answer,
-		Explanation: fmt.Sprintf("\\(4(%d^{2}+%d^{2}) = %d\\), which is positive, so the map is locally invertible there.", x, y, det),
+		Explanation: fmt.Sprintf("\\(4(%d^{2}+%d^{2}) = %d\\), que é positivo, então a aplicação é localmente invertível nesse ponto.", x, y, det),
 		Facts:       map[string]string{"x": strconv.Itoa(x), "y": strconv.Itoa(y), "det": answer},
 	}
 }
@@ -777,9 +777,9 @@ func (g *eulerHomogeneousGen) Generate(ctx generator.GeneratorContext) generator
 	value := 3 * f
 	answer := strconv.Itoa(value)
 	return generator.Problem{
-		Question:    fmt.Sprintf("The function \\(f(x,y) = x^{3} + 3xy^{2}\\) is homogeneous of degree 3, so Euler's theorem gives \\(x f_x + y f_y = 3f\\). What is \\(x f_x + y f_y\\) at \\((x,y) = (%d,%d)\\)? (enter a number)", x, y),
+		Question:    fmt.Sprintf("A função \\(f(x,y) = x^{3} + 3xy^{2}\\) é homogênea de grau 3, então o teorema de Euler dá \\(x f_x + y f_y = 3f\\). Qual é o valor de \\(x f_x + y f_y\\) em \\((x,y) = (%d,%d)\\)? (insira um número)", x, y),
 		Answer:      answer,
-		Explanation: fmt.Sprintf("\\(f(%d,%d) = %d\\) and the sum is three times it, %d.", x, y, f, value),
+		Explanation: fmt.Sprintf("\\(f(%d,%d) = %d\\) e a soma é três vezes isso, %d.", x, y, f, value),
 		Facts:       map[string]string{"x": strconv.Itoa(x), "y": strconv.Itoa(y), "f": strconv.Itoa(f), "value": answer},
 	}
 }
@@ -803,9 +803,9 @@ func (g *lineScalarGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	value := float64(a) * float64(length) / 2
 	answer := calcDec(value)
 	return generator.Problem{
-		Question: fmt.Sprintf("Let \\(C\\) be the straight segment from \\((0,0)\\) to \\((%d,%d)\\). Evaluate the scalar line integral \\(\\int_C x\\,ds\\). (enter a decimal)", a, b),
+		Question: fmt.Sprintf("Seja \\(C\\) o segmento de reta de \\((0,0)\\) até \\((%d,%d)\\). Calcule a integral de linha escalar \\(\\int_C x\\,ds\\). (insira um decimal)", a, b),
 		Answer:   answer,
-		Explanation: fmt.Sprintf("The segment has length %d, and x averages %s along it, so the integral is %d times %s = %s.",
+		Explanation: fmt.Sprintf("O segmento tem comprimento %d, e x tem média %s ao longo dele, então a integral é %d vezes %s = %s.",
 			length, decimal(float64(a)/2, 2), length, decimal(float64(a)/2, 2), answer),
 		Facts: map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "length": strconv.Itoa(length), "answer": answer},
 	}
@@ -825,9 +825,9 @@ func (g *parametricSurfaceGen) Generate(ctx generator.GeneratorContext) generato
 	area := p * l.length
 	answer := strconv.Itoa(area)
 	return generator.Problem{
-		Question: fmt.Sprintf("A surface is parametrised by \\(\\mathbf{r}(u,v) = u\\,(%d,0,0) + v\\,(0,%d,%d)\\) over the unit square. Its area is \\(|\\mathbf{r}_u \\times \\mathbf{r}_v|\\). What is the area? (enter a number)", p, l.q, l.r),
+		Question: fmt.Sprintf("Uma superfície é parametrizada por \\(\\mathbf{r}(u,v) = u\\,(%d,0,0) + v\\,(0,%d,%d)\\) sobre o quadrado unitário. Sua área é \\(|\\mathbf{r}_u \\times \\mathbf{r}_v|\\). Qual é a área? (insira um número)", p, l.q, l.r),
 		Answer:   answer,
-		Explanation: fmt.Sprintf("The cross product of \\((%d,0,0)\\) and \\((0,%d,%d)\\) has length \\(%d\\sqrt{%d^{2}+%d^{2}} = %d \\cdot %d = %d\\).",
+		Explanation: fmt.Sprintf("O produto vetorial de \\((%d,0,0)\\) e \\((0,%d,%d)\\) tem comprimento \\(%d\\sqrt{%d^{2}+%d^{2}} = %d \\cdot %d = %d\\).",
 			p, l.q, l.r, p, l.q, l.r, p, l.length, area),
 		Facts: map[string]string{"p": strconv.Itoa(p), "q": strconv.Itoa(l.q), "r": strconv.Itoa(l.r), "area": answer},
 	}
@@ -846,9 +846,9 @@ func (g *fluxGeneralGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	flux := fz * s * t
 	answer := strconv.Itoa(flux)
 	return generator.Problem{
-		Question: fmt.Sprintf("The constant field \\(\\mathbf{F} = (2,3,%d)\\) passes through the rectangle \\(0 \\le x \\le %d\\), \\(0 \\le y \\le %d\\) in the plane \\(z = 0\\), oriented upward. What is the flux \\(\\iint \\mathbf{F}\\cdot\\mathbf{n}\\,dS\\)? (enter a number)", fz, s, t),
+		Question: fmt.Sprintf("O campo constante \\(\\mathbf{F} = (2,3,%d)\\) atravessa o retângulo \\(0 \\le x \\le %d\\), \\(0 \\le y \\le %d\\) no plano \\(z = 0\\), orientado para cima. Qual é o fluxo \\(\\iint \\mathbf{F}\\cdot\\mathbf{n}\\,dS\\)? (insira um número)", fz, s, t),
 		Answer:   answer,
-		Explanation: fmt.Sprintf("The upward normal is \\((0,0,1)\\), so only the z-component contributes, and it equals %d times the area \\(%d \\cdot %d = %d\\), giving %d.",
+		Explanation: fmt.Sprintf("A normal para cima é \\((0,0,1)\\), então apenas a componente z contribui, e ela é igual a %d vezes a área \\(%d \\cdot %d = %d\\), resultando em %d.",
 			fz, s, t, s*t, flux),
 		Facts: map[string]string{"s": strconv.Itoa(s), "t": strconv.Itoa(t), "fz": strconv.Itoa(fz), "flux": answer},
 	}

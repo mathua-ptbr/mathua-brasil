@@ -44,21 +44,21 @@ func (g *anatomyGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		a, b := limit(2, 9), limit(2, 9)
 		x, y := limit(1, 6), limit(1, 6)
 		answer := a*x*x + b*y
-		return at(kp, fmt.Sprintf("A model maximises f(x, y) = %d x^2 + %d y. Evaluate the objective at (x, y) = (%d, %d). (enter a number)", a, b, x, y), answer,
-			fmt.Sprintf("Substitute both values: %d·%d² + %d·%d = %d.", a, x, b, y, answer))
+		return at(kp, fmt.Sprintf("Um modelo maximiza f(x, y) = %d x^2 + %d y. Avalie a função objetivo em (x, y) = (%d, %d). (informe um número)", a, b, x, y), answer,
+			fmt.Sprintf("Substitua ambos os valores: %d·%d² + %d·%d = %d.", a, x, b, y, answer))
 	case 2:
 		a, b := limit(2, 9), limit(2, 9)
 		x, y := limit(1, 7), limit(1, 7)
 		c := limit(5, 40)
 		answer := a*x + b*y
-		return at(kp, fmt.Sprintf("A model has the constraint %d x + %d y ≤ %d. For the point (%d, %d), by how much does the left side fall short of the limit? Use a negative number when the point violates the constraint. (enter a number)", a, b, c, x, y), c-(a*x+b*y),
-			fmt.Sprintf("The left side is %d·%d + %d·%d = %d, so the slack is %d - %d = %d.", a, x, b, y, answer, c, answer, c-answer))
+		return at(kp, fmt.Sprintf("Um modelo tem a restrição %d x + %d y ≤ %d. Para o ponto (%d, %d), quanto o lado esquerdo fica abaixo do limite? Use um número negativo quando o ponto viola a restrição. (digite um número)", a, b, c, x, y), c-(a*x+b*y),
+			fmt.Sprintf("O lado esquerdo é %d·%d + %d·%d = %d, então a folga é %d - %d = %d.", a, x, b, y, answer, c, answer, c-answer))
 	default:
 		a, b, c := limit(2, 8), limit(2, 8), limit(1, 9)
 		x, y, z := limit(1, 5), limit(1, 5), limit(1, 5)
 		answer := a*x + b*y + c*z
-		return at(kp, fmt.Sprintf("A production plan chooses x, y and z to maximise %d x + %d y + %d z. Evaluate the objective at (%d, %d, %d). (enter a number)", a, b, c, x, y, z), answer,
-			fmt.Sprintf("Each coefficient multiplies its own variable: %d·%d + %d·%d + %d·%d = %d.", a, x, b, y, c, z, answer))
+		return at(kp, fmt.Sprintf("Um plano de produção escolhe x, y e z para maximizar %d x + %d y + %d z. Calcule o valor da função objetivo em (%d, %d, %d). (digite um número)", a, b, c, x, y, z), answer,
+			fmt.Sprintf("Cada coeficiente multiplica sua própria variável: %d·%d + %d·%d + %d·%d = %d.", a, x, b, y, c, z, answer))
 	}
 }
 
@@ -75,17 +75,17 @@ func (g *feasibleSetGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		a, b := limit(2, 9), limit(2, 9)
 		x, y := limit(1, 8), limit(1, 8)
 		c := limit(10, 60)
-		return at(kp, fmt.Sprintf("Test the point (%d, %d) against the single constraint %d x + %d y ≤ %d by computing the slack. (enter a number)", x, y, a, b, c), c-(a*x+b*y),
-			fmt.Sprintf("The slack is %d - (%d·%d + %d·%d) = %d. A negative slack means the point is infeasible.", c, a, x, b, y, c-a*x-b*y))
+		return at(kp, fmt.Sprintf("Teste o ponto (%d, %d) contra a única restrição %d x + %d y ≤ %d calculando a folga. (digite um número)", x, y, a, b, c), c-(a*x+b*y),
+			fmt.Sprintf("A folga é %d - (%d·%d + %d·%d) = %d. Uma folga negativa significa que o ponto é inviável.", c, a, x, b, y, c-a*x-b*y))
 	case 2:
 		low := limit(1, 10)
 		width := limit(4, 30)
-		return at(kp, fmt.Sprintf("A feasible set in one variable is defined by 2x ≥ %d and 2x ≤ %d. How wide is the feasible interval in units of x? (enter a number)", 2*low, 2*(low+width)), width,
-			fmt.Sprintf("Divide both bounds by 2: the interval is [%d, %d], whose width is %d.", low, low+width, width))
+		return at(kp, fmt.Sprintf("Um conjunto viável em uma variável é definido por 2x ≥ %d e 2x ≤ %d. Qual é a largura do intervalo viável em unidades de x? (digite um número)", 2*low, 2*(low+width)), width,
+			fmt.Sprintf("Divida ambos os limites por 2: o intervalo é [%d, %d], cuja largura é %d.", low, low+width, width))
 	default:
 		a, b := limit(2, 9), limit(10, 60)
-		return at(kp, fmt.Sprintf("A feasible set is x ≥ 0 and %d x ≤ %d with x a whole number. How many integer values of x are feasible? (enter a number)", a, b), b/a+1,
-			fmt.Sprintf("The largest feasible integer is ⌊%d / %d⌋ = %d, and x = 0 is allowed, so there are %d values.", b, a, b/a, b/a+1))
+		return at(kp, fmt.Sprintf("Um conjunto viável é x ≥ 0 e %d x ≤ %d com x um número inteiro. Quantos valores inteiros de x são viáveis? (digite um número)", a, b), b/a+1,
+			fmt.Sprintf("O maior inteiro viável é ⌊%d / %d⌋ = %d, e x = 0 é permitido, então há %d valores.", b, a, b/a, b/a+1))
 	}
 }
 
@@ -102,13 +102,13 @@ func (g *localGlobalGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		h, a := limit(1, 8), limit(1, 6)
 		p, q := limit(1, 10), limit(1, 10)
 		diff := a * ((p-h)*(p-h) - (q-h)*(q-h))
-		return at(kp, fmt.Sprintf("For f(x) = %d (x - %d)^2, compute f(%d) - f(%d). (enter a number)", a, h, p, q), diff,
-			fmt.Sprintf("The squares are %d and %d, so the difference is %d·(%d - %d) = %d.", (p-h)*(p-h), (q-h)*(q-h), a, (p-h)*(p-h), (q-h)*(q-h), diff))
+		return at(kp, fmt.Sprintf("Para f(x) = %d (x - %d)^2, calcule f(%d) - f(%d). (digite um número)", a, h, p, q), diff,
+			fmt.Sprintf("Os quadrados são %d e %d, então a diferença é %d·(%d - %d) = %d.", (p-h)*(p-h), (q-h)*(q-h), a, (p-h)*(p-h), (q-h)*(q-h), diff))
 	case 2:
 		h, k := limit(1, 9), limit(1, 12)
 		answer := k
-		return at(kp, fmt.Sprintf("A function has the form f(x) = 4 (x - %d)^2 + %d. What is the global minimum value? (enter a number)", h, k), answer,
-			fmt.Sprintf("The square is never negative, so the smallest value is the constant %d, reached at x = %d.", k, h))
+		return at(kp, fmt.Sprintf("Uma função tem a forma f(x) = 4 (x - %d)^2 + %d. Qual é o valor mínimo global? (digite um número)", h, k), answer,
+			fmt.Sprintf("O quadrado nunca é negativo, então o menor valor é a constante %d, atingida em x = %d.", k, h))
 	default:
 		a, b, c := limit(1, 4), limit(1, 4), limit(1, 4)
 		base := limit(1, 6)
@@ -119,8 +119,8 @@ func (g *localGlobalGen) Generate(ctx generator.GeneratorContext) generator.Prob
 				best = v
 			}
 		}
-		return at(kp, fmt.Sprintf("A function takes the values %d, %d and %d at three candidate points numbered 1 to 3. What is the smallest value among them? (enter a number)", a+base, b+base, c+base), best+base,
-			fmt.Sprintf("The smallest listed value is %d, so that candidate is the best of the three.", best+base))
+		return at(kp, fmt.Sprintf("Uma função assume os valores %d, %d e %d em três pontos candidatos numerados de 1 a 3. Qual é o menor valor entre eles? (digite um número)", a+base, b+base, c+base), best+base,
+			fmt.Sprintf("O menor valor listado é %d, então esse candidato é o melhor dos três.", best+base))
 	}
 }
 
@@ -138,18 +138,18 @@ func (g *convexSetGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		dx, dy := limit(1, 6), limit(1, 6)
 		x1, y1 := mx-dx, my-dy
 		x2, y2 := mx+dx, my+dy
-		return at(kp, fmt.Sprintf("Take the convex combination of (%d, %d) and (%d, %d) with weight 0.5 on the first point. What is the sum of the two coordinates of the result? (enter a number)", x1, y1, x2, y2), mx+my,
-			fmt.Sprintf("The midpoint is ((%d+%d)/2, (%d+%d)/2) = (%d, %d). Its coordinate sum is %d.", x1, x2, y1, y2, mx, my, mx+my))
+		return at(kp, fmt.Sprintf("Tome a combinação convexa de (%d, %d) e (%d, %d) com peso 0,5 no primeiro ponto. Qual é a soma das duas coordenadas do resultado? (digite um número)", x1, y1, x2, y2), mx+my,
+			fmt.Sprintf("O ponto médio é ((%d+%d)/2, (%d+%d)/2) = (%d, %d). A soma de suas coordenadas é %d.", x1, x2, y1, y2, mx, my, mx+my))
 	case 2:
 		a, b := limit(2, 9), limit(2, 9)
 		x, y := limit(1, 8), limit(1, 8)
-		return at(kp, fmt.Sprintf("The line %d x + %d y = c separates a set from a point. For the point (%d, %d), what is the value of the left side? (enter a number)", a, b, x, y), a*x+b*y,
-			fmt.Sprintf("Substitute the point: %d·%d + %d·%d = %d.", a, x, b, y, a*x+b*y))
+		return at(kp, fmt.Sprintf("A reta %d x + %d y = c separa um conjunto de um ponto. Para o ponto (%d, %d), qual é o valor do lado esquerdo? (digite um número)", a, b, x, y), a*x+b*y,
+			fmt.Sprintf("Substitua o ponto: %d·%d + %d·%d = %d.", a, x, b, y, a*x+b*y))
 	default:
 		a, b := limit(1, 9), limit(1, 9)
 		x, y := limit(1, 9), limit(1, 9)
-		return at(kp, fmt.Sprintf("A set consists of every point on one side of %d x + %d y ≤ 12. Compute the left side at (%d, %d) and report how much room the point has to the boundary. (enter a number)", a, b, x, y), 12-(a*x+b*y),
-			fmt.Sprintf("The margin is 12 - (%d·%d + %d·%d) = %d. A non-negative margin places the point inside.", a, x, b, y, 12-a*x-b*y))
+		return at(kp, fmt.Sprintf("Um conjunto consiste em todos os pontos de um lado de %d x + %d y ≤ 12. Calcule o lado esquerdo em (%d, %d) e informe quanto espaço o ponto tem até a fronteira. (digite um número)", a, b, x, y), 12-(a*x+b*y),
+			fmt.Sprintf("A margem é 12 - (%d·%d + %d·%d) = %d. Uma margem não negativa coloca o ponto dentro.", a, x, b, y, 12-a*x-b*y))
 	}
 }
 
@@ -164,19 +164,19 @@ func (g *strictConvexityGen) Generate(ctx generator.GeneratorContext) generator.
 	switch kp {
 	case 1:
 		a := limit(2, 40)
-		return at(kp, fmt.Sprintf("A twice differentiable function has constant second derivative %d on an interval. What is its second derivative at the midpoint? (enter a number)", a), a,
-			fmt.Sprintf("A constant second derivative stays %d at every point of the interval, and a positive value makes the function strictly convex.", a))
+		return at(kp, fmt.Sprintf("Uma função duas vezes diferenciável tem segunda derivada constante %d em um intervalo. Qual é sua segunda derivada no ponto médio? (digite um número)", a), a,
+			fmt.Sprintf("Uma segunda derivada constante permanece %d em todos os pontos do intervalo, e um valor positivo torna a função estritamente convexa.", a))
 	case 2:
 		h, k := limit(1, 12), limit(1, 12)
-		return at(kp, fmt.Sprintf("For f(x) = 7 (x - %d)^2 + %d, at which x does the unique minimiser occur? (enter a number)", h, k), h,
-			fmt.Sprintf("The squared term is zero only at x = %d, and it is positive everywhere else, so the minimiser is unique.", h))
+		return at(kp, fmt.Sprintf("Para f(x) = 7 (x - %d)^2 + %d, em qual x ocorre o minimizador único? (digite um número)", h, k), h,
+			fmt.Sprintf("O termo ao quadrado é zero apenas em x = %d, e é positivo em todos os outros pontos, então o minimizador é único.", h))
 	default:
 		a, gap := limit(1, 9), limit(1, 9)
 		b := a + 2*gap
 		mid := a + gap
 		answer := -gap * gap
-		return at(kp, fmt.Sprintf("For f(x) = x^2 on the interval from %d to %d, compute f(midpoint) minus the average of the endpoint values. (enter a number)", a, b), answer,
-			fmt.Sprintf("The midpoint is %d, so f(mid) = %d and the endpoint average is (%d + %d)/2 = %d. The difference is %d.", mid, mid*mid, a*a, b*b, (a*a+b*b)/2, answer))
+		return at(kp, fmt.Sprintf("Para f(x) = x^2 no intervalo de %d a %d, calcule f(ponto médio) menos a média dos valores nos extremos. (digite um número)", a, b), answer,
+			fmt.Sprintf("O ponto médio é %d, então f(meio) = %d e a média dos extremos é (%d + %d)/2 = %d. A diferença é %d.", mid, mid*mid, a*a, b*b, (a*a+b*b)/2, answer))
 	}
 }
 
@@ -193,17 +193,17 @@ func (g *subgradientGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		a, x := limit(1, 9), limit(1, 9)
 		g := limit(-4, 4)
 		margin := g*(x-a) - absInt(x-a)
-		return at(kp, fmt.Sprintf("For f(x) = |x - %d| and the point x = %d, test g = %d by computing g(x - a) - |x - a|. (enter a number)", a, x, g), margin,
-			fmt.Sprintf("The supporting-line test is g(x-a) - |x-a| = %d·%d - %d = %d. A non-positive value means g is a valid subgradient.", g, x-a, absInt(x-a), margin))
+		return at(kp, fmt.Sprintf("Para f(x) = |x - %d| e o ponto x = %d, teste g = %d calculando g(x - a) - |x - a|. (digite um número)", a, x, g), margin,
+			fmt.Sprintf("O teste da reta de suporte é g(x-a) - |x-a| = %d·%d - %d = %d. Um valor não positivo significa que g é um subgradiente válido.", g, x-a, absInt(x-a), margin))
 	case 2:
 		a, c := limit(1, 9), limit(1, 6)
-		return at(kp, fmt.Sprintf("For f(x) = %d |x - %d|, what is the largest subgradient at x = %d? (enter a number)", c, a, a), c,
-			fmt.Sprintf("At the kink the subdifferential is the interval [-%d, %d], so the largest member is %d.", c, c, c))
+		return at(kp, fmt.Sprintf("Para f(x) = %d |x - %d|, qual é o maior subgradiente em x = %d? (digite um número)", c, a, a), c,
+			fmt.Sprintf("No ponto anguloso o subdiferencial é o intervalo [-%d, %d], então o maior elemento é %d.", c, c, c))
 	default:
 		a := limit(1, 10)
 		x := a + limit(1, 8)
-		return at(kp, fmt.Sprintf("For f(x) = |x - %d| at the point x = %d, the supporting line has slope 1. What is its intercept, f(x) - 1·x? (enter a number)", a, x), absInt(x-a)-x,
-			fmt.Sprintf("The value is %d and the intercept is %d - %d = %d.", absInt(x-a), absInt(x-a), x, absInt(x-a)-x))
+		return at(kp, fmt.Sprintf("Para f(x) = |x - %d| no ponto x = %d, a reta de suporte tem inclinação 1. Qual é seu intercepto, f(x) - 1·x? (digite um número)", a, x), absInt(x-a)-x,
+			fmt.Sprintf("O valor é %d e o intercepto é %d - %d = %d.", absInt(x-a), absInt(x-a), x, absInt(x-a)-x))
 	}
 }
 
@@ -218,20 +218,20 @@ func (g *epigraphGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	switch kp {
 	case 1:
 		x, t := limit(-5, 5), limit(-5, 15)
-		return at(kp, fmt.Sprintf("For f(x) = x^2, how far above the graph is the point (%d, %d)? Compute t - x^2. (enter a number)", x, t), t-x*x,
-			fmt.Sprintf("At x = %d the graph value is %d, so t - f(x) = %d. A non-negative result places the point in the epigraph.", x, x*x, t-x*x))
+		return at(kp, fmt.Sprintf("Para f(x) = x^2, a que altura acima do gráfico está o ponto (%d, %d)? Calcule t - x^2. (digite um número)", x, t), t-x*x,
+			fmt.Sprintf("Em x = %d o valor do gráfico é %d, então t - f(x) = %d. Um resultado não negativo coloca o ponto no epígrafo.", x, x*x, t-x*x))
 	case 2:
 		r := limit(4, 100)
 		answer := 0
 		for (answer+1)*(answer+1) <= r {
 			answer++
 		}
-		return at(kp, fmt.Sprintf("The sublevel set is x^2 ≤ %d. What is the largest whole number x in it? (enter a number)", r), answer,
-			fmt.Sprintf("The largest square not exceeding %d is %d·%d, so the largest whole x is %d.", r, answer, answer, answer))
+		return at(kp, fmt.Sprintf("O conjunto de subnível é x^2 ≤ %d. Qual é o maior número inteiro x nele? (digite um número)", r), answer,
+			fmt.Sprintf("O maior quadrado que não excede %d é %d·%d, então o maior x inteiro é %d.", r, answer, answer, answer))
 	default:
 		a, b := limit(2, 9), limit(2, 9)
-		return at(kp, fmt.Sprintf("For f(x) = %d x^2 + %d x, compute the second difference f(1) + f(-1) - 2 f(0). (enter a number)", a, b), 2*a,
-			fmt.Sprintf("f(1) + f(-1) = %d + %d and 2 f(0) = 0, so the second difference is %d.", a+b, a-b, 2*a))
+		return at(kp, fmt.Sprintf("Para f(x) = %d x^2 + %d x, calcule a segunda diferença f(1) + f(-1) - 2 f(0). (digite um número)", a, b), 2*a,
+			fmt.Sprintf("f(1) + f(-1) = %d + %d e 2 f(0) = 0, então a segunda diferença é %d.", a+b, a-b, 2*a))
 	}
 }
 
@@ -246,22 +246,22 @@ func (g *coercivityGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	switch kp {
 	case 1:
 		a := limit(2, 40)
-		return at(kp, fmt.Sprintf("For f(x) = %d x^2 + 3x - 7, what is the limit of f(x)/x^2 as |x| grows without bound? (enter a number)", a), a,
-			fmt.Sprintf("Dividing by x^2 leaves %d + 3/x - 7/x^2, whose limit is %d. A positive limit confirms coercivity.", a, a))
+		return at(kp, fmt.Sprintf("Para f(x) = %d x^2 + 3x - 7, qual é o limite de f(x)/x^2 quando |x| cresce sem limite? (digite um número)", a), a,
+			fmt.Sprintf("Dividindo por x^2 resta %d + 3/x - 7/x^2, cujo limite é %d. Um limite positivo confirma a coercividade.", a, a))
 	case 2:
 		a, c := limit(1, 6), limit(1, 10)
 		h := limit(1, 8)
 		answer := c
-		return at(kp, fmt.Sprintf("For f(x) = %d (x - %d)^2 + %d, what is the minimum value? (enter a number)", a, h, c), answer,
-			fmt.Sprintf("The square vanishes at x = %d and is positive elsewhere, so the minimum is %d.", h, c))
+		return at(kp, fmt.Sprintf("Para f(x) = %d (x - %d)^2 + %d, qual é o valor mínimo? (digite um número)", a, h, c), answer,
+			fmt.Sprintf("O quadrado se anula em x = %d e é positivo nos demais pontos, então o mínimo é %d.", h, c))
 	default:
 		a, k, m := limit(1, 6), limit(1, 10), limit(1, 30)
 		x := 0
 		for a*x*x+k <= m {
 			x++
 		}
-		return at(kp, fmt.Sprintf("For f(x) = %d x^2 + %d with x ≥ 0, what is the smallest whole x for which f(x) exceeds %d? (enter a number)", a, k, m), x,
-			fmt.Sprintf("The smallest x with %d x^2 + %d > %d is %d.", a, k, m, x))
+		return at(kp, fmt.Sprintf("Para f(x) = %d x^2 + %d com x ≥ 0, qual é o menor x inteiro para o qual f(x) supera %d? (digite um número)", a, k, m), x,
+			fmt.Sprintf("O menor x com %d x^2 + %d > %d é %d.", a, k, m, x))
 	}
 }
 
@@ -284,18 +284,18 @@ func (g *firstOrderGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	case 1:
 		a, b := limit(1, 9), limit(1, 9)
 		x, y := limit(1, 6), limit(1, 6)
-		return at(kp, fmt.Sprintf("For f(x, y) = %d x^2 + %d y^2, what is the first component of the gradient at (%d, %d)? (enter a number)", a, b, x, y), 2*a*x,
-			fmt.Sprintf("The partial derivative in x is %d x, which at x = %d equals %d.", 2*a, x, 2*a*x))
+		return at(kp, fmt.Sprintf("Para f(x, y) = %d x^2 + %d y^2, qual é a primeira componente do gradiente em (%d, %d)? (digite um número)", a, b, x, y), 2*a*x,
+			fmt.Sprintf("A derivada parcial em x é %d x, que em x = %d vale %d.", 2*a, x, 2*a*x))
 	case 2:
 		a, k := limit(1, 8), limit(1, 10)
 		b := 2 * a * k
-		return at(kp, fmt.Sprintf("For f(x) = %d x^2 - %d x, at which x does the gradient vanish? (enter a number)", a, b), k,
-			fmt.Sprintf("Setting %d x - %d = 0 gives x = %d.", 2*a, b, k))
+		return at(kp, fmt.Sprintf("Para f(x) = %d x^2 - %d x, em qual x o gradiente se anula? (digite um número)", a, b), k,
+			fmt.Sprintf("Igualando %d x - %d = 0 obtém-se x = %d.", 2*a, b, k))
 	default:
 		gx, gy := limit(-6, 6), limit(-6, 6)
 		dx, dy := limit(-4, 4), limit(-4, 4)
-		return at(kp, fmt.Sprintf("At a point the gradient is (%d, %d). For the direction (%d, %d), what is the directional derivative? (enter a number)", gx, gy, dx, dy), gx*dx+gy*dy,
-			fmt.Sprintf("The directional derivative is the dot product %d·%d + %d·%d = %d. A negative value means the direction descends.", gx, dx, gy, dy, gx*dx+gy*dy))
+		return at(kp, fmt.Sprintf("Em um ponto o gradiente é (%d, %d). Para a direção (%d, %d), qual é a derivada direcional? (digite um número)", gx, gy, dx, dy), gx*dx+gy*dy,
+			fmt.Sprintf("A derivada direcional é o produto escalar %d·%d + %d·%d = %d. Um valor negativo significa que a direção desce.", gx, dx, gy, dy, gx*dx+gy*dy))
 	}
 }
 
@@ -310,18 +310,18 @@ func (g *secondOrderGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	switch kp {
 	case 1:
 		a, b := limit(1, 9), limit(1, 9)
-		return at(kp, fmt.Sprintf("For f(x, y) = %d x^2 + %d y^2, what is the Hessian entry in the x row and x column at any point? (enter a number)", a, b), 2*a,
-			fmt.Sprintf("The second partial in x is %d, so that Hessian entry is %d everywhere.", 2*a, 2*a))
+		return at(kp, fmt.Sprintf("Para f(x, y) = %d x^2 + %d y^2, qual é a entrada do hessiano na linha x e coluna x em qualquer ponto? (digite um número)", a, b), 2*a,
+			fmt.Sprintf("A segunda derivada parcial em x é %d, então essa entrada do hessiano é %d em todo lugar.", 2*a, 2*a))
 	case 2:
 		a, b := limit(1, 9), limit(1, 9)
 		det := 4 * a * b
-		return at(kp, fmt.Sprintf("At a stationary point of f(x, y) = %d x^2 + %d y^2, compute the determinant of the Hessian. (enter a number)", a, b), det,
-			fmt.Sprintf("The Hessian is diagonal with entries %d and %d, so its determinant is %d.", 2*a, 2*b, det))
+		return at(kp, fmt.Sprintf("Em um ponto estacionário de f(x, y) = %d x^2 + %d y^2, calcule o determinante do hessiano. (digite um número)", a, b), det,
+			fmt.Sprintf("O hessiano é diagonal com entradas %d e %d, então seu determinante é %d.", 2*a, 2*b, det))
 	default:
 		a, b, x, y := limit(1, 6), limit(1, 6), limit(1, 5), limit(1, 5)
 		answer := a*x*x - b*y*y
-		return at(kp, fmt.Sprintf("For f(x, y) = %d x^2 - %d y^2, evaluate f at the point (%d, %d). (enter a number)", a, b, x, y), answer,
-			fmt.Sprintf("Substitute both coordinates: %d·%d² - %d·%d² = %d. The Hessian has one positive and one negative eigenvalue, so the origin is a saddle.", a, x, b, y, answer))
+		return at(kp, fmt.Sprintf("Para f(x, y) = %d x^2 - %d y^2, avalie f no ponto (%d, %d). (digite um número)", a, b, x, y), answer,
+			fmt.Sprintf("Substitua ambas as coordenadas: %d·%d² - %d·%d² = %d. O hessiano tem um autovalor positivo e um negativo, então a origem é um ponto de sela.", a, x, b, y, answer))
 	}
 }
 

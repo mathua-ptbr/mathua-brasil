@@ -33,26 +33,26 @@ func (g *w21AndersonGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	case 1:
 		m := w21N(1, 30)
 		return w21P(kp,
-			fmt.Sprintf("Anderson acceleration stores the last %d residuals. How many residuals are kept? (enter a number)", m),
+			fmt.Sprintf("A aceleração de Anderson armazena os últimos %d resíduos. Quantos resíduos são mantidos? (digite um número)", m),
 			strconv.Itoa(m),
-			fmt.Sprintf("The history depth is the number of stored residuals, so %d are kept.", m),
+			fmt.Sprintf("A profundidade do histórico é o número de resíduos armazenados, então %d são mantidos.", m),
 			map[string]string{"m": strconv.Itoa(m)})
 	case 2:
 		beta := 10 * w21N(1, 9)
 		plain := 100 - beta
 		return w21P(kp,
-			fmt.Sprintf("A damping factor of %d percent is applied to the accelerated iterate. What percentage weight does the plain iterate receive? (enter a number)", beta),
+			fmt.Sprintf("Um fator de amortecimento de %d por cento é aplicado à iterada acelerada. Qual peso percentual a iterada simples recebe? (digite um número)", beta),
 			strconv.Itoa(plain),
-			fmt.Sprintf("The two weights sum to 100, so the plain iterate receives %d percent.", plain),
+			fmt.Sprintf("Os dois pesos somam 100, então a iterada simples recebe %d por cento.", plain),
 			map[string]string{"beta": strconv.Itoa(beta)})
 	default:
 		n := w21N(10, 100)
 		s := w21N(20, 60)
 		saved := (n*s + 99) / 100
 		return w21P(kp,
-			fmt.Sprintf("Plain iteration needs %d steps. Acceleration removes %d percent of them. How many steps are saved? (round up, enter a number)", n, s),
+			fmt.Sprintf("A iteração simples precisa de %d passos. A aceleração remove %d por cento deles. Quantos passos são economizados? (arredonde para cima, digite um número)", n, s),
 			strconv.Itoa(saved),
-			fmt.Sprintf("%d percent of %d is %d.%02d, which rounds up to %d steps.", s, n, n*s/100, n*s%100, saved),
+			fmt.Sprintf("%d por cento de %d é %d,%02d, que arredonda para cima para %d passos.", s, n, n*s/100, n*s%100, saved),
 			map[string]string{"n": strconv.Itoa(n), "s": strconv.Itoa(s)})
 	}
 }

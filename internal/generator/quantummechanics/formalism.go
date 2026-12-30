@@ -10,16 +10,16 @@ import (
 
 func formalismConcepts() []qmGen {
 	return []qmGen{
-		{id: "qm.form.dirac_braket", label: "Hilbert space and Dirac bra-ket notation", gen: genDiracBraKet},
-		{id: "qm.form.hermitian_observables", label: "Hermitian operators and spectral measurement", gen: genHermitianObservables},
-		{id: "qm.form.commutators_uncertainty", label: "Commutators and generalized uncertainty", gen: genCommutatorsUncertainty},
-		{id: "qm.form.time_evolution", label: "Unitary time evolution and Heisenberg picture", gen: genTimeEvolution},
-		{id: "qm.form.orbital_angmom", label: "Orbital angular momentum algebra", gen: genOrbitalAngMom},
-		{id: "qm.form.spherical_harmonics", label: "Spherical harmonics and angular wavefunctions", gen: genSphericalHarmonics},
-		{id: "qm.form.central_potentials", label: "Radial Schrodinger equation in central potentials", gen: genCentralPotentials},
-		{id: "qm.form.hydrogen_spectrum", label: "Hydrogen atom energy spectrum and degeneracy", gen: genHydrogenSpectrum},
-		{id: "qm.form.hydrogen_wavefunctions", label: "Hydrogen radial wavefunctions and orbital nodes", gen: genHydrogenWavefunctions},
-		{id: "qm.form.landau_levels", label: "Charged particle in a magnetic field and Landau levels", gen: genLandauLevels},
+		{id: "qm.form.dirac_braket", label: "Espaço de Hilbert e notação bra-ket de Dirac", gen: genDiracBraKet},
+		{id: "qm.form.hermitian_observables", label: "Operadores hermitianos e medição espectral", gen: genHermitianObservables},
+		{id: "qm.form.commutators_uncertainty", label: "Comutadores e incerteza generalizada", gen: genCommutatorsUncertainty},
+		{id: "qm.form.time_evolution", label: "Evolução temporal unitária e representação de Heisenberg", gen: genTimeEvolution},
+		{id: "qm.form.orbital_angmom", label: "Álgebra do momento angular orbital", gen: genOrbitalAngMom},
+		{id: "qm.form.spherical_harmonics", label: "Harmônicos esféricos e funções de onda angulares", gen: genSphericalHarmonics},
+		{id: "qm.form.central_potentials", label: "Equação de Schrödinger radial em potenciais centrais", gen: genCentralPotentials},
+		{id: "qm.form.hydrogen_spectrum", label: "Espectro de energia e degenerescência do átomo de hidrogênio", gen: genHydrogenSpectrum},
+		{id: "qm.form.hydrogen_wavefunctions", label: "Funções de onda radiais do hidrogênio e nós orbitais", gen: genHydrogenWavefunctions},
+		{id: "qm.form.landau_levels", label: "Partícula carregada em campo magnético e níveis de Landau", gen: genLandauLevels},
 	}
 }
 
@@ -31,15 +31,15 @@ func genDiracBraKet(kp int) generator.Problem {
 		normSq := a*a + b*b
 		ans := strconv.Itoa(normSq)
 		return makeProblem("bra_norm2", kp,
-			fmt.Sprintf(`A state vector is $|\psi\rangle = %d|1\rangle + i\,%d|2\rangle$ in an orthonormal basis. Compute its squared norm $\langle\psi|\psi\rangle$. Enter an integer.`, a, b),
+			fmt.Sprintf(`Um vetor de estado é $|\psi\rangle = %d|1\rangle + i\,%d|2\rangle$ em uma base ortonormal. Calcule sua norma ao quadrado $\langle\psi|\psi\rangle$. Insira um número inteiro.`, a, b),
 			ans,
-			fmt.Sprintf(`The dual bra is $\langle\psi| = %d\langle1| - i\,%d\langle2|$. Orthonormality leaves $\langle\psi|\psi\rangle = %d^2 + %d^2 = %s$.`, a, b, a, b, ans),
+			fmt.Sprintf(`O bra dual é $\langle\psi| = %d\langle1| - i\,%d\langle2|$. A ortonormalidade deixa $\langle\psi|\psi\rangle = %d^2 + %d^2 = %s$.`, a, b, a, b, ans),
 			physicsMeta{
-				unit: "1 (norm squared)", dimension: "1",
-				signConvention: "positive Hermitian norm with conjugate bra coefficients",
-				coordinates:    "two-dimensional complex Hilbert space with orthonormal basis {|1>, |2>}",
-				modelValidity:  "finite-dimensional complex inner-product space with Dirac notation",
-				limitingCase:   "norm vanishes only for the zero vector; global phase does not change it",
+				unit: "1 (norma ao quadrado)", dimension: "1",
+				signConvention: "norma hermitiana positiva com coeficientes bra conjugados",
+				coordinates:    "espaço de Hilbert complexo bidimensional com base ortonormal {|1>, |2>}",
+				modelValidity:  "espaço com produto interno complexo de dimensão finita com notação de Dirac",
+				limitingCase:   "a norma se anula apenas para o vetor nulo; a fase global não a altera",
 			},
 			map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b)},
 		)
@@ -51,15 +51,15 @@ func genDiracBraKet(kp int) generator.Problem {
 		inner := a*c + b*d
 		ans := strconv.Itoa(inner)
 		return makeProblem("bra_inner", kp,
-			fmt.Sprintf(`In an orthonormal basis two real kets are $|\psi\rangle = %d|1\rangle + %d|2\rangle$ and $|\phi\rangle = %d|1\rangle + %d|2\rangle$. Compute the inner product $\langle\phi|\psi\rangle$. Enter an integer.`, a, b, c, d),
+			fmt.Sprintf(`Em uma base ortonormal, dois kets reais são $|\psi\rangle = %d|1\rangle + %d|2\rangle$ e $|\phi\rangle = %d|1\rangle + %d|2\rangle$. Calcule o produto interno $\langle\phi|\psi\rangle$. Insira um número inteiro.`, a, b, c, d),
 			ans,
-			fmt.Sprintf(`Using orthonormality, $\langle\phi|\psi\rangle = (%d)(%d) + (%d)(%d) = %s$. Because all coefficients are real, the inner product is real and symmetric.`, c, a, d, b, ans),
+			fmt.Sprintf(`Usando a ortonormalidade, $\langle\phi|\psi\rangle = (%d)(%d) + (%d)(%d) = %s$. Como todos os coeficientes são reais, o produto interno é real e simétrico.`, c, a, d, b, ans),
 			physicsMeta{
-				unit: "1 (inner product)", dimension: "1",
-				signConvention: "conjugate-linear in the first argument and linear in the second argument",
-				coordinates:    "two-dimensional real subspace of an orthonormal Hilbert basis",
-				modelValidity:  "finite-dimensional Hermitian inner product with real components",
-				limitingCase:   "inner product is zero for orthogonal kets and equals the squared norm for equal kets",
+				unit: "1 (produto interno)", dimension: "1",
+				signConvention: "conjugado-linear no primeiro argumento e linear no segundo argumento",
+				coordinates:    "subespaço real bidimensional de uma base de Hilbert ortonormal",
+				modelValidity:  "produto interno hermitiano de dimensão finita com componentes reais",
+				limitingCase:   "o produto interno é zero para kets ortogonais e igual à norma ao quadrado para kets iguais",
 			},
 			map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "d": strconv.Itoa(d)},
 		)
@@ -69,15 +69,15 @@ func genDiracBraKet(kp int) generator.Problem {
 		prob := float64(a*a) / float64(a*a+b*b)
 		ans := fmt2(prob)
 		return makeProblem("bra_proj", kp,
-			fmt.Sprintf(`An unnormalized state is $|\psi\rangle = %d|1\rangle + %d|2\rangle$ in an orthonormal basis. Compute the Born probability of projecting onto $|1\rangle$, namely $|c_1|^2/(|c_1|^2 + |c_2|^2)$. Round to 2 decimal places.`, a, b),
+			fmt.Sprintf(`Um estado não normalizado é $|\psi\rangle = %d|1\rangle + %d|2\rangle$ em uma base ortonormal. Calcule a probabilidade de Born de projetar sobre $|1\rangle$, ou seja, $|c_1|^2/(|c_1|^2 + |c_2|^2)$. Arredonde para 2 casas decimais.`, a, b),
 			ans,
-			fmt.Sprintf(`Normalize by $N = %d^2 + %d^2 = %d$. The projection probability is $|c_1|^2/N = %d/%d = %s$.`, a, b, a*a+b*b, a*a, a*a+b*b, ans),
+			fmt.Sprintf(`Normalize por $N = %d^2 + %d^2 = %d$. A probabilidade de projeção é $|c_1|^2/N = %d/%d = %s$.`, a, b, a*a+b*b, a*a, a*a+b*b, ans),
 			physicsMeta{
-				unit: "1 (probability)", dimension: "1",
-				signConvention: "nonnegative projection probability bounded by one",
-				coordinates:    "two-dimensional orthonormal basis with rank-one projector |1><1|",
-				modelValidity:  "Born rule and completeness for a normalized finite-dimensional state",
-				limitingCase:   "probability approaches one as the second coefficient vanishes",
+				unit: "1 (probabilidade)", dimension: "1",
+				signConvention: "probabilidade de projeção não negativa limitada por um",
+				coordinates:    "base ortonormal bidimensional com projetor de posto um |1><1|",
+				modelValidity:  "regra de Born e completude para um estado normalizado de dimensão finita",
+				limitingCase:   "a probabilidade tende a um quando o segundo coeficiente se anula",
 			},
 			map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b)},
 		)
@@ -93,15 +93,15 @@ func genHermitianObservables(kp int) generator.Problem {
 		lower := 0.5*float64(a+d) - math.Sqrt(math.Pow(0.5*float64(a-d), 2)+float64(b*b))
 		ans := fmt2(lower)
 		return makeProblem("herm_eigen", kp,
-			fmt.Sprintf(`A two-level observable is represented in eV by the Hermitian matrix $A = \begin{pmatrix}%d & %d\\ %d & %d\end{pmatrix}$. Compute its lower eigenvalue in eV. Round to 2 decimal places.`, a, b, b, d),
+			fmt.Sprintf(`Um observável de dois níveis é representado em eV pela matriz hermitiana $A = \begin{pmatrix}%d & %d\\ %d & %d\end{pmatrix}$. Calcule seu autovalor inferior em eV. Arredonde para 2 casas decimais.`, a, b, b, d),
 			ans,
-			fmt.Sprintf(`For a real symmetric 2x2 matrix the eigenvalues are $(a+d)/2 \pm \sqrt{((a-d)/2)^2 + b^2}$. Here the lower eigenvalue is $\frac{%d+%d}{2} - \sqrt{\frac{(%d-%d)^2}{4} + %d^2} = %s$ eV.`, a, d, a, d, b, ans),
+			fmt.Sprintf(`Para uma matriz simétrica real 2x2, os autovalores são $(a+d)/2 \pm \sqrt{((a-d)/2)^2 + b^2}$. Aqui o autovalor inferior é $\frac{%d+%d}{2} - \sqrt{\frac{(%d-%d)^2}{4} + %d^2} = %s$ eV.`, a, d, a, d, b, ans),
 			physicsMeta{
 				unit: "eV", dimension: "M L^2 T^-2",
-				signConvention: "lower real eigenvalue of a Hermitian observable; eigenvalue order is algebraic",
-				coordinates:    "two-dimensional Hilbert space with Hermitian matrix basis",
-				modelValidity:  "Hermitian finite-dimensional observable with real spectrum",
-				limitingCase:   "eigenvalues coincide when (a-d)^2/4 + b^2 = 0; off-diagonal b splits degeneracy",
+				signConvention: "autovalor real inferior de um observável hermitiano; a ordem dos autovalores é algébrica",
+				coordinates:    "espaço de Hilbert bidimensional com base de matrizes hermitianas",
+				modelValidity:  "observável hermitiano de dimensão finita com espectro real",
+				limitingCase:   "os autovalores coincidem quando (a-d)^2/4 + b^2 = 0; o elemento fora da diagonal b quebra a degenerescência",
 			},
 			map[string]string{"a_eV": strconv.Itoa(a), "b_eV": strconv.Itoa(b), "d_eV": strconv.Itoa(d)},
 		)
@@ -113,15 +113,15 @@ func genHermitianObservables(kp int) generator.Problem {
 		avg := float64(a*c1*c1+d*c2*c2) / float64(c1*c1+c2*c2)
 		ans := fmt2(avg)
 		return makeProblem("herm_expect", kp,
-			fmt.Sprintf(`An observable has diagonal matrix elements $A_{11} = %d\,\text{eV}$ and $A_{22} = %d\,\text{eV}$ in an orthonormal basis. A state is proportional to $%d|1\rangle + %d|2\rangle$. Compute the expectation value $\langle A\rangle$ in eV. Round to 2 decimal places.`, a, d, c1, c2),
+			fmt.Sprintf(`Um observável tem elementos de matriz diagonais $A_{11} = %d\,\text{eV}$ e $A_{22} = %d\,\text{eV}$ em uma base ortonormal. Um estado é proporcional a $%d|1\rangle + %d|2\rangle$. Calcule o valor esperado $\langle A\rangle$ em eV. Arredonde para 2 casas decimais.`, a, d, c1, c2),
 			ans,
-			fmt.Sprintf(`With normalization $N = %d^2 + %d^2 = %d$, the expectation value is $\langle A\rangle = (%d \cdot %d + %d \cdot %d)/%d = %s$ eV.`, c1, c2, c1*c1+c2*c2, a, c1*c1, d, c2*c2, c1*c1+c2*c2, ans),
+			fmt.Sprintf(`Com normalização $N = %d^2 + %d^2 = %d$, o valor esperado é $\langle A\rangle = (%d \cdot %d + %d \cdot %d)/%d = %s$ eV.`, c1, c2, c1*c1+c2*c2, a, c1*c1, d, c2*c2, c1*c1+c2*c2, ans),
 			physicsMeta{
 				unit: "eV", dimension: "M L^2 T^-2",
-				signConvention: "real expectation value weighted by Born probabilities",
-				coordinates:    "two-level orthonormal basis with diagonal observable",
-				modelValidity:  "spectral decomposition of a Hermitian observable in a normalized state",
-				limitingCase:   "expectation equals an eigenvalue when the state is an eigenvector",
+				signConvention: "valor esperado real ponderado pelas probabilidades de Born",
+				coordinates:    "base ortonormal de dois níveis com observável diagonal",
+				modelValidity:  "decomposição espectral de um observável hermitiano em um estado normalizado",
+				limitingCase:   "o valor esperado é igual a um autovalor quando o estado é um autovetor",
 			},
 			map[string]string{"a_eV": strconv.Itoa(a), "d_eV": strconv.Itoa(d), "c1": strconv.Itoa(c1), "c2": strconv.Itoa(c2)},
 		)
@@ -133,15 +133,15 @@ func genHermitianObservables(kp int) generator.Problem {
 		variance := math.Pow(float64(a1-a2), 2) * float64(c1*c1*c2*c2) / math.Pow(float64(c1*c1+c2*c2), 2)
 		ans := fmt2(variance)
 		return makeProblem("herm_variance", kp,
-			fmt.Sprintf(`An observable has eigenvalues %d eV and %d eV. In an orthonormal eigenbasis a state is proportional to $%d|1\rangle + %d|2\rangle$. Compute the measurement variance $\sigma_A^2$ in $\text{eV}^2$. Round to 2 decimal places.`, a1, a2, c1, c2),
+			fmt.Sprintf(`Um observável tem autovalores %d eV e %d eV. Em uma base ortonormal de autovetores, um estado é proporcional a $%d|1\rangle + %d|2\rangle$. Calcule a variância da medida $\sigma_A^2$ em $\text{eV}^2$. Arredonde para 2 casas decimais.`, a1, a2, c1, c2),
 			ans,
-			fmt.Sprintf(`The outcome probabilities are $p_1 = %d/%d$ and $p_2 = %d/%d$. For two outcomes, variance is $p_1p_2(a_1-a_2)^2 = %s\,\text{eV}^2$.`, c1*c1, c1*c1+c2*c2, c2*c2, c1*c1+c2*c2, ans),
+			fmt.Sprintf(`As probabilidades dos resultados são $p_1 = %d/%d$ e $p_2 = %d/%d$. Para dois resultados, a variância é $p_1p_2(a_1-a_2)^2 = %s\,\text{eV}^2$.`, c1*c1, c1*c1+c2*c2, c2*c2, c1*c1+c2*c2, ans),
 			physicsMeta{
 				unit: "eV^2", dimension: "M^2 L^4 T^-4",
-				signConvention: "nonnegative variance of a Hermitian observable in a pure state",
-				coordinates:    "two-dimensional eigenspace with projectors onto outcomes 1 and 2",
-				modelValidity:  "Born statistics for a two-outcome projective measurement",
-				limitingCase:   "variance vanishes when the state is an eigenstate of the observable",
+				signConvention: "variância não negativa de um observável hermitiano em um estado puro",
+				coordinates:    "autoespaço bidimensional com projetores sobre os resultados 1 e 2",
+				modelValidity:  "estatística de Born para uma medida projetiva de dois resultados",
+				limitingCase:   "a variância se anula quando o estado é um autoestado do observável",
 			},
 			map[string]string{"a1_eV": strconv.Itoa(a1), "a2_eV": strconv.Itoa(a2), "c1": strconv.Itoa(c1), "c2": strconv.Itoa(c2)},
 		)
@@ -155,15 +155,15 @@ func genCommutatorsUncertainty(kp int) generator.Problem {
 		mag := 2.0 * constHBAR * float64(x0) * 1e-9 * 1e43
 		ans := fmt2(mag)
 		return makeProblem("comm_x2p", kp,
-			fmt.Sprintf(`Using the canonical commutator $[x,p] = i\hbar$, the identity $[x^2,p] = 2i\hbar x$ holds. For a state with $\langle x\rangle = %d\,\text{nm}$, compute the magnitude $|\langle[x^2,p]\rangle|$ in units of $10^{-43}\,\text{J}\cdot\text{s}\cdot\text{m}$. Round to 2 decimal places.`, x0),
+			fmt.Sprintf(`Usando o comutador canônico $[x,p] = i\hbar$, vale a identidade $[x^2,p] = 2i\hbar x$. Para um estado com $\langle x\rangle = %d\,\text{nm}$, calcule o módulo $|\langle[x^2,p]\rangle|$ em unidades de $10^{-43}\,\text{J}\cdot\text{s}\cdot\text{m}$. Arredonde para 2 casas decimais.`, x0),
 			ans,
-			fmt.Sprintf(`The magnitude is $2\hbar|\langle x\rangle|$. With $\langle x\rangle = %d \times 10^{-9}$ m and $\hbar = %s$ J$\cdot$s this equals $%s \times 10^{-43}$ J$\cdot$s$\cdot$m.`, x0, fmt2(constHBAR), ans),
+			fmt.Sprintf(`O módulo é $2\hbar|\langle x\rangle|$. Com $\langle x\rangle = %d \times 10^{-9}$ m e $\hbar = %s$ J$\cdot$s, isso é igual a $%s \times 10^{-43}$ J$\cdot$s$\cdot$m.`, x0, fmt2(constHBAR), ans),
 			physicsMeta{
 				unit: "10^-43 J s m", dimension: "M L^3 T^-1",
-				signConvention: "positive magnitude of the commutator expectation value",
-				coordinates:    "1D canonical coordinate x and momentum p",
-				modelValidity:  "canonical commutation relation with self-adjoint x and p on Schwartz states",
-				limitingCase:   "commutator vanishes for states localized at x = 0 or with zero <x>",
+				signConvention: "módulo positivo do valor esperado do comutador",
+				coordinates:    "coordenada canônica x e momento p em 1D",
+				modelValidity:  "relação de comutação canônica com x e p autoadjuntos em estados de Schwartz",
+				limitingCase:   "o comutador se anula para estados localizados em x = 0 ou com <x> nulo",
 			},
 			map[string]string{"x0_nm": strconv.Itoa(x0)},
 		)
@@ -173,15 +173,15 @@ func genCommutatorsUncertainty(kp int) generator.Problem {
 		v := (float64(p) * 1e-24) / (float64(mRatio) * constMe) / 1e5
 		ans := fmt2(v)
 		return makeProblem("comm_velocity", kp,
-			fmt.Sprintf(`For a 1D Hamiltonian $H = p^2/(2m) + V(x)$, the commutator $[H,x] = -i\hbar p/m$ gives $d\langle x\rangle/dt = \langle p\rangle/m$. A particle of mass $m = %d\,m_e$ has $\langle p\rangle = %d \times 10^{-24}\,\text{kg}\cdot\text{m/s}$. Compute $|d\langle x\rangle/dt|$ in units of $10^5\,\text{m/s}$. Round to 2 decimal places.`, mRatio, p),
+			fmt.Sprintf(`Para um hamiltoniano 1D $H = p^2/(2m) + V(x)$, o comutador $[H,x] = -i\hbar p/m$ dá $d\langle x\rangle/dt = \langle p\rangle/m$. Uma partícula de massa $m = %d\,m_e$ tem $\langle p\rangle = %d \times 10^{-24}\,\text{kg}\cdot\text{m/s}$. Calcule $|d\langle x\rangle/dt|$ em unidades de $10^5\,\text{m/s}$. Arredonde para 2 casas decimais.`, mRatio, p),
 			ans,
-			fmt.Sprintf(`Evaluate $\langle p\rangle/m = (%d \times 10^{-24})/(%d \times %s)$ kg m/s divided by kg. Converting to $10^5$ m/s gives $%s$.`, p, mRatio, fmt2(constMe), ans),
+			fmt.Sprintf(`Calcule $\langle p\rangle/m = (%d \times 10^{-24})/(%d \times %s)$ kg m/s dividido por kg. Convertendo para $10^5$ m/s, obtém-se $%s$.`, p, mRatio, fmt2(constMe), ans),
 			physicsMeta{
 				unit: "10^5 m/s", dimension: "L T^-1",
-				signConvention: "positive speed magnitude from the sign convention of [H,x] = -i hbar p/m",
-				coordinates:    "1D coordinate x with translation generator momentum p",
-				modelValidity:  "Ehrenfest relation for a real potential and normalizable wave packet",
-				limitingCase:   "velocity vanishes when mean momentum is zero; momentum is conserved for free motion",
+				signConvention: "módulo positivo da velocidade a partir da convenção de sinal de [H,x] = -i hbar p/m",
+				coordinates:    "coordenada x em 1D com momento p como gerador de translações",
+				modelValidity:  "relação de Ehrenfest para um potencial real e um pacote de onda normalizável",
+				limitingCase:   "a velocidade se anula quando o momento médio é zero; o momento é conservado no movimento livre",
 			},
 			map[string]string{"p_1e24": strconv.Itoa(p), "m_ratio": strconv.Itoa(mRatio)},
 		)
@@ -191,15 +191,15 @@ func genCommutatorsUncertainty(kp int) generator.Problem {
 		bound := float64(absInt(m)) / 2.0
 		ans := fmt2(bound)
 		return makeProblem("comm_robertson", kp,
-			fmt.Sprintf(`An angular-momentum eigenstate is $|l=%d, m=%d\rangle$. For the Robertson inequality $\sigma_{L_x}\sigma_{L_y} \ge (\hbar/2)|\langle L_z\rangle|$, compute the dimensionless lower bound in units of $\hbar^2$. Round to 2 decimal places.`, l, m),
+			fmt.Sprintf(`Um autoestado de momento angular é $|l=%d, m=%d\rangle$. Para a desigualdade de Robertson $\sigma_{L_x}\sigma_{L_y} \ge (\hbar/2)|\langle L_z\rangle|$, calcule o limite inferior adimensional em unidades de $\hbar^2$. Arredonde para 2 casas decimais.`, l, m),
 			ans,
-			fmt.Sprintf(`Here $\langle L_z\rangle = %d\hbar$, so the bound is $(\hbar/2)|%d\hbar| = %s\,\hbar^2$. Thus $\sigma_{L_x}\sigma_{L_y} \ge %s\,\hbar^2$.`, m, m, ans, ans),
+			fmt.Sprintf(`Aqui $\langle L_z\rangle = %d\hbar$, então o limite é $(\hbar/2)|%d\hbar| = %s\,\hbar^2$. Assim, $\sigma_{L_x}\sigma_{L_y} \ge %s\,\hbar^2$.`, m, m, ans, ans),
 			physicsMeta{
 				unit: "hbar^2", dimension: "M^2 L^4 T^-2",
-				signConvention: "nonnegative lower bound from absolute value of m",
-				coordinates:    "spherical angular-momentum eigenbasis |l,m>",
-				modelValidity:  "Robertson uncertainty relation from [Lx,Ly] = i hbar Lz",
-				limitingCase:   "bound vanishes for m = 0 where <Lz> is zero",
+				signConvention: "limite inferior não negativo a partir do valor absoluto de m",
+				coordinates:    "base de autoestados de momento angular esférico |l,m>",
+				modelValidity:  "relação de incerteza de Robertson a partir de [Lx,Ly] = i hbar Lz",
+				limitingCase:   "o limite se anula para m = 0, onde <Lz> é zero",
 			},
 			map[string]string{"l": strconv.Itoa(l), "m": strconv.Itoa(m)},
 		)
@@ -220,15 +220,15 @@ func genTimeEvolution(kp int) generator.Problem {
 		tPs := 2.0 * math.Pi * (constHBAR / constEV) / (float64(dE) * 1e-3) * 1e12
 		ans := fmt2(tPs)
 		return makeProblem("te_revival", kp,
-			fmt.Sprintf(`A two-level system has an energy splitting $\Delta E = %d\,\text{meV}$. Compute the full revival time of the relative phase, $T = 2\pi\hbar/\Delta E$, in ps. Round to 2 decimal places.`, dE),
+			fmt.Sprintf(`Um sistema de dois níveis tem um desdobramento de energia $\Delta E = %d\,\text{meV}$. Calcule o tempo completo de revival da fase relativa, $T = 2\pi\hbar/\Delta E$, em ps. Arredonde para 2 casas decimais.`, dE),
 			ans,
-			fmt.Sprintf(`Use $\hbar = %s$ eV$\cdot$s and $\Delta E = %d \times 10^{-3}$ eV. Then $T = 2\pi\hbar/\Delta E = %s$ ps.`, fmt2(constHBAR/constEV), dE, ans),
+			fmt.Sprintf(`Use $\hbar = %s$ eV$\cdot$s e $\Delta E = %d \times 10^{-3}$ eV. Então $T = 2\pi\hbar/\Delta E = %s$ ps.`, fmt2(constHBAR/constEV), dE, ans),
 			physicsMeta{
 				unit: "ps", dimension: "T",
-				signConvention: "positive period for a full 2pi phase revival",
-				coordinates:    "relative phase between two energy eigenstates",
-				modelValidity:  "unitary two-level evolution under a time-independent Hamiltonian",
-				limitingCase:   "revival time diverges as splitting -> 0 and shortens as splitting grows",
+				signConvention: "período positivo para um revival completo de fase de 2pi",
+				coordinates:    "fase relativa entre dois autoestados de energia",
+				modelValidity:  "evolução unitária de dois níveis sob um hamiltoniano independente do tempo",
+				limitingCase:   "o tempo de revival diverge quando o desdobramento -> 0 e encurta conforme o desdobramento cresce",
 			},
 			map[string]string{"deltaE_meV": strconv.Itoa(dE)},
 		)
@@ -239,15 +239,15 @@ func genTimeEvolution(kp int) generator.Problem {
 		dx := (float64(p) * 1e-24 / (float64(mRatio) * constMe)) * float64(t) * 1e-15 * 1e9
 		ans := fmt2(dx)
 		return makeProblem("te_heisenberg_disp", kp,
-			fmt.Sprintf(`In the Heisenberg picture a free particle satisfies $x_H(t) = x_0 + (p_0/m)t$. A particle of mass $m = %d\,m_e$ has $p_0 = %d \times 10^{-24}\,\text{kg}\cdot\text{m/s}$. Compute its displacement $(p_0/m)t$ after $t = %d\,\text{fs}$ in nm. Round to 2 decimal places.`, mRatio, p, t),
+			fmt.Sprintf(`Na representação de Heisenberg, uma partícula livre satisfaz $x_H(t) = x_0 + (p_0/m)t$. Uma partícula de massa $m = %d\,m_e$ tem $p_0 = %d \times 10^{-24}\,\text{kg}\cdot\text{m/s}$. Calcule seu deslocamento $(p_0/m)t$ após $t = %d\,\text{fs}$ em nm. Arredonde para 2 casas decimais.`, mRatio, p, t),
 			ans,
-			fmt.Sprintf(`Displacement is $p_0 t/m$. Substituting $p_0 = %d \times 10^{-24}$ kg$\cdot$m/s, $m = %d \times %s$ kg and $t = %s$ s gives $%s$ nm.`, p, mRatio, fmt2(constMe), fmt2(float64(t)*1e-15), ans),
+			fmt.Sprintf(`O deslocamento é $p_0 t/m$. Substituindo $p_0 = %d \times 10^{-24}$ kg$\cdot$m/s, $m = %d \times %s$ kg e $t = %s$ s, obtém-se $%s$ nm.`, p, mRatio, fmt2(constMe), fmt2(float64(t)*1e-15), ans),
 			physicsMeta{
 				unit: "nm", dimension: "L",
-				signConvention: "positive displacement along the direction of positive initial momentum",
-				coordinates:    "1D free-particle coordinate x in the Heisenberg picture",
-				modelValidity:  "free-particle Heisenberg operator evolution without external force",
-				limitingCase:   "displacement grows linearly with time and vanishes at t = 0",
+				signConvention: "deslocamento positivo ao longo da direção do momento inicial positivo",
+				coordinates:    "coordenada x de partícula livre 1D na representação de Heisenberg",
+				modelValidity:  "evolução do operador de Heisenberg de partícula livre sem força externa",
+				limitingCase:   "o deslocamento cresce linearmente com o tempo e se anula em t = 0",
 			},
 			map[string]string{"p_1e24": strconv.Itoa(p), "m_ratio": strconv.Itoa(mRatio), "t_fs": strconv.Itoa(t)},
 		)
@@ -258,15 +258,15 @@ func genTimeEvolution(kp int) generator.Problem {
 		sx := math.Cos(phase)
 		ans := fmt2(sx)
 		return makeProblem("te_larmor", kp,
-			fmt.Sprintf(`An electron spin starts in the $+x$ state and precesses about a uniform magnetic field $B = %d\,\text{mT}$ with Larmor frequency $\omega_L = g\mu_B B/\hbar = eB/m_e$ for $g = 2$. After $t = %d\,\text{ns}$, compute $\langle S_x(t)\rangle/(\hbar/2) = \cos(\omega_L t)$. Round to 2 decimal places.`, b, t),
+			fmt.Sprintf(`Um spin de elétron parte do estado $+x$ e precessa em torno de um campo magnético uniforme $B = %d\,\text{mT}$ com frequência de Larmor $\omega_L = g\mu_B B/\hbar = eB/m_e$ para $g = 2$. Após $t = %d\,\text{ns}$, calcule $\langle S_x(t)\rangle/(\hbar/2) = \cos(\omega_L t)$. Arredonde para 2 casas decimais.`, b, t),
 			ans,
-			fmt.Sprintf(`Compute $\omega_L t = (e/m_e)Bt = %s$ rad for $B = %s$ T and $t = %s$ s. Then $\langle S_x\rangle/(\hbar/2) = \cos(%s) = %s$.`, fmt2(phase), fmt2(float64(b)*1e-3), fmt2(float64(t)*1e-9), fmt2(phase), ans),
+			fmt.Sprintf(`Calcule $\omega_L t = (e/m_e)Bt = %s$ rad para $B = %s$ T e $t = %s$ s. Então $\langle S_x\rangle/(\hbar/2) = \cos(%s) = %s$.`, fmt2(phase), fmt2(float64(b)*1e-3), fmt2(float64(t)*1e-9), fmt2(phase), ans),
 			physicsMeta{
-				unit: "1 (ratio to hbar/2)", dimension: "1",
-				signConvention: "positive along +x; precession rotates spin in the xy-plane about B along z",
-				coordinates:    "spin vector in the xy-plane with static magnetic field along z",
-				modelValidity:  "spin-half Larmor precession with g = 2 and static uniform B field",
-				limitingCase:   "ratio oscillates between +1 and -1 with period 2pi/omega_L",
+				unit: "1 (razão em relação a hbar/2)", dimension: "1",
+				signConvention: "positivo ao longo de +x; a precessão gira o spin no plano xy em torno de B ao longo de z",
+				coordinates:    "vetor de spin no plano xy com campo magnético estático ao longo de z",
+				modelValidity:  "precessão de Larmor de spin meio com g = 2 e campo B uniforme estático",
+				limitingCase:   "a razão oscila entre +1 e -1 com período 2pi/omega_L",
 			},
 			map[string]string{"B_mT": strconv.Itoa(b), "t_ns": strconv.Itoa(t)},
 		)
@@ -285,15 +285,15 @@ func genOrbitalAngMom(kp int) generator.Problem {
 		lz := float64(m1+m2) / 2.0
 		ans := fmt2(lz)
 		return makeProblem("oa_lz_expect", kp,
-			fmt.Sprintf(`An orbital state is the equal superposition $(|l=%d, m_1=%d\rangle + |l=%d, m_2=%d\rangle)/\sqrt{2}$. Compute the expectation value $\langle L_z\rangle$ in units of $\hbar$. Round to 2 decimal places.`, l, m1, l, m2),
+			fmt.Sprintf(`Um estado orbital é a superposição igual $(|l=%d, m_1=%d\rangle + |l=%d, m_2=%d\rangle)/\sqrt{2}$. Calcule o valor esperado $\langle L_z\rangle$ em unidades de $\hbar$. Arredonde para 2 casas decimais.`, l, m1, l, m2),
 			ans,
-			fmt.Sprintf(`Each eigenket has $L_z$ eigenvalue $m\hbar$. The equal weights give $\langle L_z\rangle/\hbar = (m_1+m_2)/2 = (%d + %d)/2 = %s$.`, m1, m2, ans),
+			fmt.Sprintf(`Cada auto-ket tem autovalor de $L_z$ igual a $m\hbar$. Os pesos iguais dão $\langle L_z\rangle/\hbar = (m_1+m_2)/2 = (%d + %d)/2 = %s$.`, m1, m2, ans),
 			physicsMeta{
 				unit: "hbar", dimension: "M L^2 T^-1",
-				signConvention: "positive angular momentum about +z for positive m",
-				coordinates:    "spherical angular-momentum eigenbasis |l,m> on the sphere",
-				modelValidity:  "linear superposition of orbital angular-momentum eigenstates with common l",
-				limitingCase:   "expectation reduces to a single m when one coefficient dominates",
+				signConvention: "momento angular positivo em relação a +z para m positivo",
+				coordinates:    "base de autoestados de momento angular esférico |l,m> na esfera",
+				modelValidity:  "superposição linear de autoestados de momento angular orbital com mesmo l",
+				limitingCase:   "o valor esperado se reduz a um único m quando um coeficiente domina",
 			},
 			map[string]string{"l": strconv.Itoa(l), "m1": strconv.Itoa(m1), "m2": strconv.Itoa(m2)},
 		)
@@ -303,15 +303,15 @@ func genOrbitalAngMom(kp int) generator.Problem {
 		coeff := math.Sqrt(float64(l*(l+1) - m*(m+1)))
 		ans := fmt2(coeff)
 		return makeProblem("oa_ladder_coeff", kp,
-			fmt.Sprintf(`For the angular-momentum eigenstate $|l=%d, m=%d\rangle$, compute the ladder coefficient $c_+ = \sqrt{l(l+1)-m(m+1)}$ in $L_+|l,m\rangle = c_+\hbar|l,m+1\rangle$. Round to 2 decimal places.`, l, m),
+			fmt.Sprintf(`Para o autoestado de momento angular $|l=%d, m=%d\rangle$, calcule o coeficiente de escada $c_+ = \sqrt{l(l+1)-m(m+1)}$ em $L_+|l,m\rangle = c_+\hbar|l,m+1\rangle$. Arredonde para 2 casas decimais.`, l, m),
 			ans,
-			fmt.Sprintf(`Substitute $l = %d$ and $m = %d$: $c_+ = \sqrt{%d(%d) - %d(%d)}$. Evaluating the radical gives $c_+ = %s$.`, l, m, l, l+1, m, m+1, ans),
+			fmt.Sprintf(`Substitua $l = %d$ e $m = %d$: $c_+ = \sqrt{%d(%d) - %d(%d)}$. Avaliando o radical, obtém-se $c_+ = %s$.`, l, m, l, l+1, m, m+1, ans),
 			physicsMeta{
 				unit: "hbar", dimension: "M L^2 T^-1",
-				signConvention: "positive real rising-ladder coefficient for m below l",
-				coordinates:    "spherical angular-momentum eigenbasis |l,m>",
-				modelValidity:  "angular-momentum ladder algebra with L_+ = L_x + iL_y",
-				limitingCase:   "coefficient vanishes at the top state m = l; grows near the middle of the multiplet",
+				signConvention: "coeficiente real positivo da escada de subida para m abaixo de l",
+				coordinates:    "base de autoestados de momento angular esférico |l,m>",
+				modelValidity:  "álgebra de escada do momento angular com L_+ = L_x + iL_y",
+				limitingCase:   "o coeficiente se anula no estado superior m = l; cresce próximo do meio do multipleto",
 			},
 			map[string]string{"l": strconv.Itoa(l), "m": strconv.Itoa(m)},
 		)
@@ -321,15 +321,15 @@ func genOrbitalAngMom(kp int) generator.Problem {
 		angle := rad2deg(math.Acos(float64(m) / math.Sqrt(float64(l*(l+1)))))
 		ans := fmt2(angle)
 		return makeProblem("oa_cone_angle", kp,
-			fmt.Sprintf(`For an angular-momentum eigenstate $|l=%d, m=%d\rangle$, compute the minimum polar cone angle $\theta = \arccos[m/\sqrt{l(l+1)}]$ between the angular momentum vector and the z-axis in degrees. Round to 2 decimal places.`, l, m),
+			fmt.Sprintf(`Para um autoestado de momento angular $|l=%d, m=%d\rangle$, calcule o ângulo mínimo do cone polar $\theta = \arccos[m/\sqrt{l(l+1)}]$ entre o vetor de momento angular e o eixo z em graus. Arredonde para 2 casas decimais.`, l, m),
 			ans,
-			fmt.Sprintf(`The cosine is $m/\sqrt{l(l+1)} = %d/\sqrt{%d} = %s$. Taking the arccosine gives $\theta = %s^\circ$.`, m, l*(l+1), fmt2(float64(m)/math.Sqrt(float64(l*(l+1)))), ans),
+			fmt.Sprintf(`O cosseno é $m/\sqrt{l(l+1)} = %d/\sqrt{%d} = %s$. Tomando o arco cosseno, obtém-se $\theta = %s^\circ$.`, m, l*(l+1), fmt2(float64(m)/math.Sqrt(float64(l*(l+1)))), ans),
 			physicsMeta{
-				unit: "deg", dimension: "1 (angle)",
-				signConvention: "polar angle from +z for nonnegative magnetic quantum number m",
-				coordinates:    "spherical polar angle on the angular-momentum cone",
-				modelValidity:  "semiclassical vector-cone picture of an |l,m> eigenstate",
-				limitingCase:   "angle is 90 degrees at m = 0 and approaches a small angle for stretched large-l states",
+				unit: "deg", dimension: "1 (ângulo)",
+				signConvention: "ângulo polar a partir de +z para número quântico magnético m não negativo",
+				coordinates:    "ângulo polar esférico no cone de momento angular",
+				modelValidity:  "imagem vetorial semiclássica do cone para um autoestado |l,m>",
+				limitingCase:   "o ângulo é 90 graus em m = 0 e se aproxima de um ângulo pequeno para estados esticados de l grande",
 			},
 			map[string]string{"l": strconv.Itoa(l), "m": strconv.Itoa(m)},
 		)
@@ -346,15 +346,15 @@ func genSphericalHarmonics(kp int) generator.Problem {
 		avg := float64(c1*c1*l1*(l1+1)+c2*c2*l2*(l2+1)) / float64(c1*c1+c2*c2)
 		ans := fmt2(avg)
 		return makeProblem("sh_l2_expect", kp,
-			fmt.Sprintf(`An angular state is proportional to $%d\,Y_{%d}^{0}(\theta,\phi) + %d\,Y_{%d}^{0}(\theta,\phi)$. Using orthonormality of spherical harmonics, compute the expectation value $\langle L^2\rangle/\hbar^2$. Round to 2 decimal places.`, c1, l1, c2, l2),
+			fmt.Sprintf(`Um estado angular é proporcional a $%d\,Y_{%d}^{0}(\theta,\phi) + %d\,Y_{%d}^{0}(\theta,\phi)$. Usando a ortonormalidade dos harmônicos esféricos, calcule o valor esperado $\langle L^2\rangle/\hbar^2$. Arredonde para 2 casas decimais.`, c1, l1, c2, l2),
 			ans,
-			fmt.Sprintf(`Normalize by $N = %d^2 + %d^2 = %d$. The $L^2$ eigenvalues are $\hbar^2 l(l+1)$, so $\langle L^2\rangle/\hbar^2 = (%d \cdot %d + %d \cdot %d)/%d = %s$.`, c1, c2, c1*c1+c2*c2, c1*c1, l1*(l1+1), c2*c2, l2*(l2+1), c1*c1+c2*c2, ans),
+			fmt.Sprintf(`Normalize por $N = %d^2 + %d^2 = %d$. Os autovalores de $L^2$ são $\hbar^2 l(l+1)$, então $\langle L^2\rangle/\hbar^2 = (%d \cdot %d + %d \cdot %d)/%d = %s$.`, c1, c2, c1*c1+c2*c2, c1*c1, l1*(l1+1), c2*c2, l2*(l2+1), c1*c1+c2*c2, ans),
 			physicsMeta{
-				unit: "1 (ratio to hbar^2)", dimension: "1",
-				signConvention: "positive expectation value from nonnegative l(l+1) weights",
-				coordinates:    "spherical coordinates theta and phi on the unit sphere",
-				modelValidity:  "orthonormal spherical-harmonic expansion with fixed azimuthal m = 0",
-				limitingCase:   "expectation equals l1(l1+1) when the first coefficient dominates",
+				unit: "1 (razão em relação a hbar^2)", dimension: "1",
+				signConvention: "valor esperado positivo a partir de pesos l(l+1) não negativos",
+				coordinates:    "coordenadas esféricas theta e phi na esfera unitária",
+				modelValidity:  "expansão ortonormal em harmônicos esféricos com m azimutal fixo = 0",
+				limitingCase:   "o valor esperado é igual a l1(l1+1) quando o primeiro coeficiente domina",
 			},
 			map[string]string{"l1": strconv.Itoa(l1), "l2": strconv.Itoa(l2), "c1": strconv.Itoa(c1), "c2": strconv.Itoa(c2)},
 		)
@@ -364,15 +364,15 @@ func genSphericalHarmonics(kp int) generator.Problem {
 		nodes := l - absInt(m)
 		ans := strconv.Itoa(nodes)
 		return makeProblem("sh_polar_nodes", kp,
-			fmt.Sprintf(`A spherical harmonic $Y_l^m(\theta,\phi)$ has $l = %d$ and $m = %d$. Compute the number of polar conical angular nodes $l - |m|$. Enter an integer.`, l, m),
+			fmt.Sprintf(`Um harmônico esférico $Y_l^m(\theta,\phi)$ tem $l = %d$ e $m = %d$. Calcule o número de nós angulares cônicos polares $l - |m|$. Insira um número inteiro.`, l, m),
 			ans,
-			fmt.Sprintf(`The angular function has $|m|$ azimuthal planar nodes and $l - |m|$ polar nodes. Here $%d - |%d| = %s$.`, l, m, ans),
+			fmt.Sprintf(`A função angular tem $|m|$ nós planares azimutais e $l - |m|$ nós polares. Aqui $%d - |%d| = %s$.`, l, m, ans),
 			physicsMeta{
-				unit: "1 (node count)", dimension: "1",
-				signConvention: "nonnegative integer count of polar nodal cones from theta dependence",
-				coordinates:    "spherical angular coordinates theta and phi on S^2",
-				modelValidity:  "associated Legendre structure of the spherical harmonics with |m| <= l",
-				limitingCase:   "nodeless polar profile for stretched states with |m| = l; l polar nodes at m = 0",
+				unit: "1 (contagem de nós)", dimension: "1",
+				signConvention: "contagem inteira não negativa de cones nodais polares a partir da dependência em theta",
+				coordinates:    "coordenadas angulares esféricas theta e phi em S^2",
+				modelValidity:  "estrutura de Legendre associada dos harmônicos esféricos com |m| <= l",
+				limitingCase:   "perfil polar sem nós para estados esticados com |m| = l; l nós polares em m = 0",
 			},
 			map[string]string{"l": strconv.Itoa(l), "m": strconv.Itoa(m)},
 		)
@@ -382,15 +382,15 @@ func genSphericalHarmonics(kp int) generator.Problem {
 		prob := float64(c1*c1) / float64(c1*c1+c2*c2)
 		ans := fmt2(prob)
 		return makeProblem("sh_prob_l1", kp,
-			fmt.Sprintf(`A normalized angular state is built from an orthonormal combination proportional to $%d\,Y_1^0 + %d\,Y_2^0$. Compute the probability of measuring orbital angular momentum quantum number $l = 1$. Round to 2 decimal places.`, c1, c2),
+			fmt.Sprintf(`Um estado angular normalizado é construído a partir de uma combinação ortonormal proporcional a $%d\,Y_1^0 + %d\,Y_2^0$. Calcule a probabilidade de medir o número quântico de momento angular orbital $l = 1$. Arredonde para 2 casas decimais.`, c1, c2),
 			ans,
-			fmt.Sprintf(`Orthonormality makes the squared amplitudes additive: $P(l=1) = %d^2/(%d^2 + %d^2) = %s$.`, c1, c1, c2, ans),
+			fmt.Sprintf(`A ortonormalidade torna as amplitudes ao quadrado aditivas: $P(l=1) = %d^2/(%d^2 + %d^2) = %s$.`, c1, c1, c2, ans),
 			physicsMeta{
-				unit: "1 (probability)", dimension: "1",
-				signConvention: "nonnegative Born probability for the l = 1 subspace",
-				coordinates:    "orthonormal spherical-harmonic basis on S^2",
-				modelValidity:  "Born rule on a finite orthonormal superposition of angular eigenfunctions",
-				limitingCase:   "probability approaches one as the second coefficient vanishes",
+				unit: "1 (probabilidade)", dimension: "1",
+				signConvention: "probabilidade de Born não negativa para o subespaço l = 1",
+				coordinates:    "base ortonormal de harmônicos esféricos em S^2",
+				modelValidity:  "regra de Born em uma superposição ortonormal finita de autofunções angulares",
+				limitingCase:   "a probabilidade tende a um quando o segundo coeficiente se anula",
 			},
 			map[string]string{"c1": strconv.Itoa(c1), "c2": strconv.Itoa(c2)},
 		)
@@ -406,15 +406,15 @@ func genCentralPotentials(kp int) generator.Problem {
 		energy := wellEnergyEV(float64(n), float64(mRatio), float64(aPm)*1e-12)
 		ans := fmt2(energy)
 		return makeProblem("cp_sphere_well", kp,
-			fmt.Sprintf(`A particle of mass $m = %d\,m_e$ is confined in a 3D infinite spherical well of radius $a = %d\,\text{pm}$ in an $l = 0$ state with radial quantum number $n = %d$. Using $u(r) = rR(r)$ with $u(0) = u(a) = 0$, compute its energy in eV. Round to 2 decimal places.`, mRatio, aPm, n),
+			fmt.Sprintf(`Uma partícula de massa $m = %d\,m_e$ está confinada em um poço esférico infinito 3D de raio $a = %d\,\text{pm}$ em um estado $l = 0$ com número quântico radial $n = %d$. Usando $u(r) = rR(r)$ com $u(0) = u(a) = 0$, calcule sua energia em eV. Arredonde para 2 casas decimais.`, mRatio, aPm, n),
 			ans,
-			fmt.Sprintf(`The reduced radial function $u(r) = rR(r)$ obeys a 1D infinite-well equation on $[0,a]$, so $E_n = n^2\pi^2\hbar^2/(2ma^2)$. Substituting the given mass and radius gives $%s$ eV.`, ans),
+			fmt.Sprintf(`A função radial reduzida $u(r) = rR(r)$ obedece a uma equação de poço infinito 1D em $[0,a]$, então $E_n = n^2\pi^2\hbar^2/(2ma^2)$. Substituindo a massa e o raio dados, obtém-se $%s$ eV.`, ans),
 			physicsMeta{
 				unit: "eV", dimension: "M L^2 T^-2",
-				signConvention: "positive energy measured from zero potential inside the sphere",
-				coordinates:    "spherical radius r with l = 0 s-wave reduced radial coordinate u(r)",
-				modelValidity:  "infinite spherical well with Dirichlet boundary condition at r = a",
-				limitingCase:   "E_n scales as n^2 and 1/(m a^2); l = 0 ground state is nodeless",
+				signConvention: "energia positiva medida a partir do potencial zero dentro da esfera",
+				coordinates:    "raio esférico r com coordenada radial reduzida u(r) da onda s com l = 0",
+				modelValidity:  "poço esférico infinito com condição de contorno de Dirichlet em r = a",
+				limitingCase:   "E_n escala como n^2 e 1/(m a^2); o estado fundamental l = 0 não tem nós",
 			},
 			map[string]string{"n": strconv.Itoa(n), "m_ratio": strconv.Itoa(mRatio), "a_pm": strconv.Itoa(aPm)},
 		)
@@ -425,15 +425,15 @@ func genCentralPotentials(kp int) generator.Problem {
 		vCent := constHBAR * constHBAR * float64(l*(l+1)) / (2.0 * float64(mRatio) * constMe * math.Pow(float64(rPm)*1e-12, 2)) / constEV
 		ans := fmt2(vCent)
 		return makeProblem("cp_centrifugal", kp,
-			fmt.Sprintf(`A particle of mass $m = %d\,m_e$ has orbital angular momentum $l = %d$ at radius $r = %d\,\text{pm}$. Compute the centrifugal potential $V_{\text{cent}} = \hbar^2 l(l+1)/(2mr^2)$ in eV. Round to 2 decimal places.`, mRatio, l, rPm),
+			fmt.Sprintf(`Uma partícula de massa $m = %d\,m_e$ tem momento angular orbital $l = %d$ no raio $r = %d\,\text{pm}$. Calcule o potencial centrífugo $V_{\text{cent}} = \hbar^2 l(l+1)/(2mr^2)$ em eV. Arredonde para 2 casas decimais.`, mRatio, l, rPm),
 			ans,
-			fmt.Sprintf(`Substitute $l = %d$, $r = %s$ m and $m = %d \times %s$ kg into $V_{\text{cent}} = \hbar^2 l(l+1)/(2mr^2)$. Converting to eV gives $%s$ eV.`, l, fmt2(float64(rPm)*1e-12), mRatio, fmt2(constMe), ans),
+			fmt.Sprintf(`Substitua $l = %d$, $r = %s$ m e $m = %d \times %s$ kg em $V_{\text{cent}} = \hbar^2 l(l+1)/(2mr^2)$. Convertendo para eV, obtém-se $%s$ eV.`, l, fmt2(float64(rPm)*1e-12), mRatio, fmt2(constMe), ans),
 			physicsMeta{
 				unit: "eV", dimension: "M L^2 T^-2",
-				signConvention: "positive repulsive centrifugal barrier in the effective radial potential",
-				coordinates:    "spherical radial coordinate r from the potential center",
-				modelValidity:  "3D central potential separated in spherical harmonics with angular quantum number l",
-				limitingCase:   "centrifugal barrier vanishes for l = 0 and diverges as r -> 0 for l > 0",
+				signConvention: "barreira centrífuga repulsiva positiva no potencial radial efetivo",
+				coordinates:    "coordenada radial esférica r a partir do centro do potencial",
+				modelValidity:  "potencial central 3D separado em harmônicos esféricos com número quântico angular l",
+				limitingCase:   "a barreira centrífuga se anula para l = 0 e diverge quando r -> 0 para l > 0",
 			},
 			map[string]string{"l": strconv.Itoa(l), "m_ratio": strconv.Itoa(mRatio), "r_pm": strconv.Itoa(rPm)},
 		)
@@ -444,15 +444,15 @@ func genCentralPotentials(kp int) generator.Problem {
 		meanPm := constA0 * 1e12 / (2.0 * float64(z)) * float64(3*n*n-l*(l+1))
 		ans := fmt2(meanPm)
 		return makeProblem("cp_mean_radius", kp,
-			fmt.Sprintf(`A hydrogen-like ion has nuclear charge $Z = %d$ and an electron in state $n = %d$, $l = %d$. Compute the mean radius $\langle r\rangle_{nl} = (a_0/(2Z))[3n^2 - l(l+1)]$ in pm. Round to 2 decimal places.`, z, n, l),
+			fmt.Sprintf(`Um íon hidrogenoide tem carga nuclear $Z = %d$ e um elétron no estado $n = %d$, $l = %d$. Calcule o raio médio $\langle r\rangle_{nl} = (a_0/(2Z))[3n^2 - l(l+1)]$ em pm. Arredonde para 2 casas decimais.`, z, n, l),
 			ans,
-			fmt.Sprintf(`With $a_0 = %s$ pm, $Z = %d$, $n = %d$ and $l = %d$, the bracket is $3(%d) - %d(%d) = %d$. Dividing by $2Z$ and multiplying by $a_0$ gives $%s$ pm.`, fmt2(constA0*1e12), z, n, l, n*n, l, l+1, 3*n*n-l*(l+1), ans),
+			fmt.Sprintf(`Com $a_0 = %s$ pm, $Z = %d$, $n = %d$ e $l = %d$, o colchete é $3(%d) - %d(%d) = %d$. Dividindo por $2Z$ e multiplicando por $a_0$, obtém-se $%s$ pm.`, fmt2(constA0*1e12), z, n, l, n*n, l, l+1, 3*n*n-l*(l+1), ans),
 			physicsMeta{
 				unit: "pm", dimension: "L",
-				signConvention: "positive expectation value of radial distance from the nucleus",
-				coordinates:    "spherical radial coordinate r with hydrogenic |n,l,m> wavefunction",
-				modelValidity:  "Coulomb central potential with hydrogenic radial eigenfunctions",
-				limitingCase:   "mean radius grows as n^2/Z and decreases with larger l at fixed n",
+				signConvention: "valor esperado positivo da distância radial ao núcleo",
+				coordinates:    "coordenada radial esférica r com função de onda hidrogenoide |n,l,m>",
+				modelValidity:  "potencial central coulombiano com autofunções radiais hidrogenoides",
+				limitingCase:   "o raio médio cresce como n^2/Z e diminui com l maior para n fixo",
 			},
 			map[string]string{"n": strconv.Itoa(n), "l": strconv.Itoa(l), "Z": strconv.Itoa(z)},
 		)
@@ -467,15 +467,15 @@ func genHydrogenSpectrum(kp int) generator.Problem {
 		energy := -constRydbergEV * float64(z*z) / float64(n*n)
 		ans := fmt2(energy)
 		return makeProblem("hspec_energy", kp,
-			fmt.Sprintf(`A hydrogen-like ion has nuclear charge $Z = %d$ and the electron occupies principal quantum number $n = %d$. Compute the bound-state energy $E_n = -13.606\,Z^2/n^2\,\text{eV}$ in eV. Round to 2 decimal places.`, z, n),
+			fmt.Sprintf(`Um íon hidrogenoide tem carga nuclear $Z = %d$ e o elétron ocupa o número quântico principal $n = %d$. Calcule a energia do estado ligado $E_n = -13.606\,Z^2/n^2\,\text{eV}$ em eV. Arredonde para 2 casas decimais.`, z, n),
 			ans,
-			fmt.Sprintf(`Substitute $Z = %d$ and $n = %d$ into $E_n = -13.606 Z^2/n^2$. This gives $E_n = %s$ eV. The negative sign denotes a bound state relative to free-electron zero.`, z, n, ans),
+			fmt.Sprintf(`Substitua $Z = %d$ e $n = %d$ em $E_n = -13.606 Z^2/n^2$. Isso dá $E_n = %s$ eV. O sinal negativo indica um estado ligado em relação ao zero do elétron livre.`, z, n, ans),
 			physicsMeta{
 				unit: "eV", dimension: "M L^2 T^-2",
-				signConvention: "negative bound-state energy with zero at the ionization threshold",
-				coordinates:    "spherical Coulomb potential centered on the nucleus",
-				modelValidity:  "nonrelativistic hydrogenic atom with infinite nuclear mass",
-				limitingCase:   "E_n -> 0 as n -> infinity and deepens as Z grows",
+				signConvention: "energia negativa do estado ligado com zero no limiar de ionização",
+				coordinates:    "potencial coulombiano esférico centrado no núcleo",
+				modelValidity:  "átomo hidrogenoide não relativístico com massa nuclear infinita",
+				limitingCase:   "E_n -> 0 quando n -> infinito e se aprofunda conforme Z cresce",
 			},
 			map[string]string{"Z": strconv.Itoa(z), "n": strconv.Itoa(n)},
 		)
@@ -487,15 +487,15 @@ func genHydrogenSpectrum(kp int) generator.Problem {
 		lambdaNm := constH * constC / (deltaE * constEV) * 1e9
 		ans := fmt2(lambdaNm)
 		return makeProblem("hspec_transition", kp,
-			fmt.Sprintf(`An electron in a hydrogen-like ion with $Z = %d$ falls from $n_i = %d$ to $n_f = %d$. Compute the emitted photon wavelength in nm using $\Delta E = 13.606 Z^2(1/n_f^2 - 1/n_i^2)$ eV and $\lambda = hc/\Delta E$. Round to 2 decimal places.`, z, ni, nf),
+			fmt.Sprintf(`Um elétron em um íon hidrogenoide com $Z = %d$ decai de $n_i = %d$ para $n_f = %d$. Calcule o comprimento de onda do fóton emitido em nm usando $\Delta E = 13.606 Z^2(1/n_f^2 - 1/n_i^2)$ eV e $\lambda = hc/\Delta E$. Arredonde para 2 casas decimais.`, z, ni, nf),
 			ans,
-			fmt.Sprintf(`The transition energy is $\Delta E = 13.606(%d)^2(1/%d^2 - 1/%d^2) = %s$ eV. Converting through $\lambda = hc/\Delta E$ gives $%s$ nm.`, z, nf, ni, fmt2(deltaE), ans),
+			fmt.Sprintf(`A energia da transição é $\Delta E = 13.606(%d)^2(1/%d^2 - 1/%d^2) = %s$ eV. Convertendo por $\lambda = hc/\Delta E$ obtém-se $%s$ nm.`, z, nf, ni, fmt2(deltaE), ans),
 			physicsMeta{
 				unit: "nm", dimension: "L",
-				signConvention: "positive emitted wavelength for downward transition n_i > n_f",
-				coordinates:    "spherical hydrogenic levels labeled by principal quantum number n",
-				modelValidity:  "electric-dipole Rydberg transition in a hydrogen-like ion with infinite nuclear mass",
-				limitingCase:   "wavelength approaches the series limit as n_i -> infinity",
+				signConvention: "comprimento de onda emitido positivo para transição descendente n_i > n_f",
+				coordinates:    "níveis hidrogenoides esféricos rotulados pelo número quântico principal n",
+				modelValidity:  "transição de Rydberg de dipolo elétrico em um íon hidrogenoide com massa nuclear infinita",
+				limitingCase:   "o comprimento de onda se aproxima do limite da série quando n_i -> infinito",
 			},
 			map[string]string{"Z": strconv.Itoa(z), "nf": strconv.Itoa(nf), "ni": strconv.Itoa(ni)},
 		)
@@ -504,15 +504,15 @@ func genHydrogenSpectrum(kp int) generator.Problem {
 		cap := 2 * n * n
 		ans := strconv.Itoa(cap)
 		return makeProblem("hspec_degeneracy", kp,
-			fmt.Sprintf(`For a hydrogenic principal shell with $n = %d$, compute the spin-included electron capacity $2n^2$ counting orbital and spin degrees of freedom. Enter an integer.`, n),
+			fmt.Sprintf(`Para uma camada principal hidrogenoide com $n = %d$, calcule a capacidade eletrônica incluindo spin $2n^2$, contando os graus de liberdade orbital e de spin. Insira um número inteiro.`, n),
 			ans,
-			fmt.Sprintf(`For principal level $n$ the orbital states number $n^2$ and each admits two spin projections. Thus the shell capacity is $2n^2 = 2(%d)^2 = %s$.`, n, ans),
+			fmt.Sprintf(`Para o nível principal $n$, o número de estados orbitais é $n^2$ e cada um admite duas projeções de spin. Assim, a capacidade da camada é $2n^2 = 2(%d)^2 = %s$.`, n, ans),
 			physicsMeta{
-				unit: "1 (state count)", dimension: "1",
-				signConvention: "nonnegative integer degeneracy including electron spin",
-				coordinates:    "hydrogen-like energy-level manifold labeled by (n,l,m,s)",
-				modelValidity:  "Coulomb accidental l-degeneracy with spin degeneracy in the nonrelativistic atom",
-				limitingCase:   "n = 1 capacity is 2 electrons; degeneracy grows quadratically with n",
+				unit: "1 (contagem de estados)", dimension: "1",
+				signConvention: "degenerescência inteira não negativa incluindo o spin do elétron",
+				coordinates:    "conjunto de níveis de energia hidrogenoides rotulado por (n,l,m,s)",
+				modelValidity:  "degenerescência acidental em l de Coulomb com degenerescência de spin no átomo não relativístico",
+				limitingCase:   "a capacidade para n = 1 é 2 elétrons; a degenerescência cresce quadraticamente com n",
 			},
 			map[string]string{"n": strconv.Itoa(n)},
 		)
@@ -528,15 +528,15 @@ func genHydrogenWavefunctions(kp int) generator.Problem {
 		density := float64(z*z*z) / (math.Pi * math.Pow(float64(n)*a0Nm, 3) * 1000.0)
 		ans := fmt2(density)
 		return makeProblem("hwf_nuclear_density", kp,
-			fmt.Sprintf(`A hydrogen-like ion has nuclear charge $Z = %d$ and the electron occupies an ns orbital with principal quantum number $n = %d$. Compute the probability density at the nucleus $|\psi_{n00}(0)|^2 = Z^3/(\pi n^3 a_0^3)$ in units of $10^3\,\text{nm}^{-3}$. Round to 2 decimal places.`, z, n),
+			fmt.Sprintf(`Um íon hidrogenoide tem carga nuclear $Z = %d$ e o elétron ocupa um orbital ns com número quântico principal $n = %d$. Calcule a densidade de probabilidade no núcleo $|\psi_{n00}(0)|^2 = Z^3/(\pi n^3 a_0^3)$ em unidades de $10^3\,\text{nm}^{-3}$. Arredonde para 2 casas decimais.`, z, n),
 			ans,
-			fmt.Sprintf(`With $a_0 = %s$ nm, $Z = %d$ and $n = %d$, evaluate $Z^3/(\pi n^3 a_0^3)$ and express the result in $10^3\,\text{nm}^{-3}$. This gives $%s$.`, fmt2(a0Nm), z, n, ans),
+			fmt.Sprintf(`Com $a_0 = %s$ nm, $Z = %d$ e $n = %d$, calcule $Z^3/(\pi n^3 a_0^3)$ e expresse o resultado em $10^3\,\text{nm}^{-3}$. Isso dá $%s$.`, fmt2(a0Nm), z, n, ans),
 			physicsMeta{
 				unit: "10^3 nm^-3", dimension: "L^-3",
-				signConvention: "nonnegative probability density at r = 0 for s orbitals",
-				coordinates:    "spherical radius r with origin at the nucleus",
-				modelValidity:  "hydrogenic s-state wavefunction with point nucleus and infinite nuclear mass",
-				limitingCase:   "density scales as Z^3/n^3 and vanishes for states with l > 0",
+				signConvention: "densidade de probabilidade não negativa em r = 0 para orbitais s",
+				coordinates:    "raio esférico r com origem no núcleo",
+				modelValidity:  "função de onda hidrogenoide de estado s com núcleo pontual e massa nuclear infinita",
+				limitingCase:   "a densidade escala como Z^3/n^3 e se anula para estados com l > 0",
 			},
 			map[string]string{"Z": strconv.Itoa(z), "n": strconv.Itoa(n)},
 		)
@@ -546,15 +546,15 @@ func genHydrogenWavefunctions(kp int) generator.Problem {
 		nodes := n - l - 1
 		ans := strconv.Itoa(nodes)
 		return makeProblem("hwf_radial_nodes", kp,
-			fmt.Sprintf(`A hydrogenic orbital is labeled by principal quantum number $n = %d$ and orbital quantum number $l = %d$. Compute its number of finite radial nodes $n - l - 1$. Enter an integer.`, n, l),
+			fmt.Sprintf(`Um orbital hidrogenoide é rotulado pelo número quântico principal $n = %d$ e pelo número quântico orbital $l = %d$. Calcule seu número de nós radiais finitos $n - l - 1$. Insira um número inteiro.`, n, l),
 			ans,
-			fmt.Sprintf(`Radial nodes are zeros of the radial wavefunction at finite positive r. The count is $n - l - 1 = %d - %d - 1 = %s$.`, n, l, ans),
+			fmt.Sprintf(`Os nós radiais são zeros da função de onda radial em r positivo finito. A contagem é $n - l - 1 = %d - %d - 1 = %s$.`, n, l, ans),
 			physicsMeta{
-				unit: "1 (node count)", dimension: "1",
-				signConvention: "nonnegative integer count of finite radial zeros",
-				coordinates:    "spherical radial coordinate r > 0",
-				modelValidity:  "hydrogenic radial wavefunction R_nl(r) with associated Laguerre polynomial",
-				limitingCase:   "nodeless circular orbitals have l = n - 1; s states have n - 1 radial nodes",
+				unit: "1 (contagem de nós)", dimension: "1",
+				signConvention: "contagem inteira não negativa de zeros radiais finitos",
+				coordinates:    "coordenada radial esférica r > 0",
+				modelValidity:  "função de onda radial hidrogenoide R_nl(r) com polinômio de Laguerre associado",
+				limitingCase:   "orbitais circulares sem nós têm l = n - 1; estados s têm n - 1 nós radiais",
 			},
 			map[string]string{"n": strconv.Itoa(n), "l": strconv.Itoa(l)},
 		)
@@ -565,15 +565,15 @@ func genHydrogenWavefunctions(kp int) generator.Problem {
 		meanPm := constA0 * 1e12 / (2.0 * float64(z)) * float64(3*n*n-l*(l+1))
 		ans := fmt2(meanPm)
 		return makeProblem("hwf_mean_radius", kp,
-			fmt.Sprintf(`A hydrogenic electron occupies state $n = %d$, $l = %d$ around a nucleus of charge $Z = %d$. Compute the mean radius $\langle r\rangle = (a_0/(2Z))[3n^2 - l(l+1)]$ in pm. Round to 2 decimal places.`, n, l, z),
+			fmt.Sprintf(`Um elétron hidrogenoide ocupa o estado $n = %d$, $l = %d$ em torno de um núcleo de carga $Z = %d$. Calcule o raio médio $\langle r\rangle = (a_0/(2Z))[3n^2 - l(l+1)]$ em pm. Arredonde para 2 casas decimais.`, n, l, z),
 			ans,
-			fmt.Sprintf(`With $a_0 = %s$ pm, insert $Z = %d$, $n = %d$ and $l = %d$ into the hydrogenic expectation formula. The bracket is $%d$ and $\langle r\rangle = %s$ pm.`, fmt2(constA0*1e12), z, n, l, 3*n*n-l*(l+1), ans),
+			fmt.Sprintf(`Com $a_0 = %s$ pm, insira $Z = %d$, $n = %d$ e $l = %d$ na fórmula da esperança hidrogenoide. O colchete é $%d$ e $\langle r\rangle = %s$ pm.`, fmt2(constA0*1e12), z, n, l, 3*n*n-l*(l+1), ans),
 			physicsMeta{
 				unit: "pm", dimension: "L",
-				signConvention: "positive mean radial distance from the nucleus",
-				coordinates:    "spherical radial coordinate r for hydrogenic |n,l,m> states",
-				modelValidity:  "Coulomb hydrogenic radial distribution with l <= n-1",
-				limitingCase:   "outer shells have larger mean radius; more eccentric l has smaller <r> at fixed n",
+				signConvention: "distância radial média positiva em relação ao núcleo",
+				coordinates:    "coordenada radial esférica r para estados hidrogenoides |n,l,m>",
+				modelValidity:  "distribuição radial hidrogenoide de Coulomb com l <= n-1",
+				limitingCase:   "camadas externas têm raio médio maior; l mais excêntrico tem <r> menor com n fixo",
 			},
 			map[string]string{"n": strconv.Itoa(n), "l": strconv.Itoa(l), "Z": strconv.Itoa(z)},
 		)
@@ -588,15 +588,15 @@ func genLandauLevels(kp int) generator.Problem {
 		x0Nm := constHBAR * float64(k) * 1e8 / (constQE * float64(b) * 1e-3) * 1e9
 		ans := fmt2(x0Nm)
 		return makeProblem("landau_guiding", kp,
-			fmt.Sprintf(`A charged particle moves in a uniform magnetic field $B = %d\,\text{mT}$ with Landau-gauge wavevector $k_y = %d \times 10^8\,\text{m}^{-1}$. Compute the guiding-center coordinate $x_0 = \hbar k_y/(qB)$ in nm for $|q| = e$. Round to 2 decimal places.`, b, k),
+			fmt.Sprintf(`Uma partícula carregada se move em um campo magnético uniforme $B = %d\,\text{mT}$ com vetor de onda no gauge de Landau $k_y = %d \times 10^8\,\text{m}^{-1}$. Calcule a coordenada do centro-guia $x_0 = \hbar k_y/(qB)$ em nm para $|q| = e$. Arredonde para 2 casas decimais.`, b, k),
 			ans,
-			fmt.Sprintf(`Use $x_0 = \hbar k_y/(eB)$ with $k_y = %d \times 10^8\,\text{m}^{-1}$ and $B = %s$ T. This gives $x_0 = %s$ nm.`, k, fmt2(float64(b)*1e-3), ans),
+			fmt.Sprintf(`Use $x_0 = \hbar k_y/(eB)$ com $k_y = %d \times 10^8\,\text{m}^{-1}$ e $B = %s$ T. Isso dá $x_0 = %s$ nm.`, k, fmt2(float64(b)*1e-3), ans),
 			physicsMeta{
 				unit: "nm", dimension: "L",
-				signConvention: "positive guiding-center coordinate for positive ky and positive B along +z",
-				coordinates:    "Landau gauge A = (0, Bx, 0) with y-momentum plane waves",
-				modelValidity:  "2D charged particle in a uniform perpendicular magnetic field in Landau gauge",
-				limitingCase:   "x0 -> 0 as ky -> 0 and shifts inversely with magnetic field",
+				signConvention: "coordenada positiva do centro-guia para ky positivo e B positivo ao longo de +z",
+				coordinates:    "gauge de Landau A = (0, Bx, 0) com ondas planas de momento em y",
+				modelValidity:  "partícula carregada 2D em um campo magnético uniforme perpendicular no gauge de Landau",
+				limitingCase:   "x0 -> 0 quando ky -> 0 e varia inversamente com o campo magnético",
 			},
 			map[string]string{"k_y_1e8": strconv.Itoa(k), "B_mT": strconv.Itoa(b)},
 		)
@@ -607,15 +607,15 @@ func genLandauLevels(kp int) generator.Problem {
 		rN := lB * math.Sqrt(float64(2*n+1))
 		ans := fmt2(rN)
 		return makeProblem("landau_orbit_radius", kp,
-			fmt.Sprintf(`An electron occupies Landau level $n = %d$ in a magnetic field $B = %d\,\text{T}$. Compute the cyclotron orbit radius $r_n = l_B\sqrt{2n+1}$ in nm, where $l_B = \sqrt{\hbar/(eB)}$. Round to 2 decimal places.`, n, b),
+			fmt.Sprintf(`Um elétron ocupa o nível de Landau $n = %d$ em um campo magnético $B = %d\,\text{T}$. Calcule o raio da órbita ciclotrônica $r_n = l_B\sqrt{2n+1}$ em nm, onde $l_B = \sqrt{\hbar/(eB)}$. Arredonde para 2 casas decimais.`, n, b),
 			ans,
-			fmt.Sprintf(`The magnetic length is $l_B = \sqrt{\hbar/(e \cdot %d)} = %s$ nm. Multiplying by $\sqrt{2(%d)+1}$ gives $r_n = %s$ nm.`, b, fmt2(lB), n, ans),
+			fmt.Sprintf(`O comprimento magnético é $l_B = \sqrt{\hbar/(e \cdot %d)} = %s$ nm. Multiplicando por $\sqrt{2(%d)+1}$ obtém-se $r_n = %s$ nm.`, b, fmt2(lB), n, ans),
 			physicsMeta{
 				unit: "nm", dimension: "L",
-				signConvention: "positive cyclotron orbit radius from the magnetic length scale",
-				coordinates:    "2D plane perpendicular to the magnetic field B along z",
-				modelValidity:  "nonrelativistic charged particle in a uniform magnetic field with Landau quantization",
-				limitingCase:   "radius grows as sqrt(n) and shrinks as sqrt(B) increases",
+				signConvention: "raio positivo da órbita ciclotrônica a partir da escala de comprimento magnético",
+				coordinates:    "plano 2D perpendicular ao campo magnético B ao longo de z",
+				modelValidity:  "partícula carregada não relativística em um campo magnético uniforme com quantização de Landau",
+				limitingCase:   "o raio cresce como sqrt(n) e diminui conforme sqrt(B) aumenta",
 			},
 			map[string]string{"B_T": strconv.Itoa(b), "n": strconv.Itoa(n)},
 		)
@@ -625,15 +625,15 @@ func genLandauLevels(kp int) generator.Problem {
 		nu := 4.135667696 * float64(density) / float64(b)
 		ans := fmt2(nu)
 		return makeProblem("landau_filling", kp,
-			fmt.Sprintf(`A two-dimensional electron gas has areal density $n_e = %d \times 10^{11}\,\text{cm}^{-2}$ in a perpendicular magnetic field $B = %d\,\text{T}$. Compute the Landau filling factor $\nu = n_e h/(eB)$. Round to 2 decimal places.`, density, b),
+			fmt.Sprintf(`Um gás de elétrons bidimensional tem densidade superficial $n_e = %d \times 10^{11}\,\text{cm}^{-2}$ em um campo magnético perpendicular $B = %d\,\text{T}$. Calcule o fator de preenchimento de Landau $\nu = n_e h/(eB)$. Arredonde para 2 casas decimais.`, density, b),
 			ans,
-			fmt.Sprintf(`Convert $n_e$ to $%d \times 10^{15}\,\text{m}^{-2}$. Then $\nu = n_e h/(eB) = (h/e)(%d \times 10^{15})/%d = %s$.`, density, density, b, ans),
+			fmt.Sprintf(`Converta $n_e$ para $%d \times 10^{15}\,\text{m}^{-2}$. Então $\nu = n_e h/(eB) = (h/e)(%d \times 10^{15})/%d = %s$.`, density, density, b, ans),
 			physicsMeta{
-				unit: "1 (filling factor)", dimension: "1",
-				signConvention: "nonnegative dimensionless filling factor counting filled Landau levels",
-				coordinates:    "2D electron plane perpendicular to uniform magnetic field B",
-				modelValidity:  "2D degenerate electron gas in the integer quantum Hall single-particle picture",
-				limitingCase:   "nu is integer at filled Landau levels and grows linearly with density or inverse B",
+				unit: "1 (fator de preenchimento)", dimension: "1",
+				signConvention: "fator de preenchimento adimensional não negativo contando níveis de Landau preenchidos",
+				coordinates:    "plano de elétrons 2D perpendicular ao campo magnético uniforme B",
+				modelValidity:  "gás de elétrons degenerado 2D no quadro de partícula única do efeito Hall quântico inteiro",
+				limitingCase:   "nu é inteiro em níveis de Landau preenchidos e cresce linearmente com a densidade ou com o inverso de B",
 			},
 			map[string]string{"n_e_1e11": strconv.Itoa(density), "B_T": strconv.Itoa(b)},
 		)

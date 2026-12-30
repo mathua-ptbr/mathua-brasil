@@ -15,14 +15,14 @@ func newtFirstForceFree(cid string, kp int) generator.Problem {
 	vx := rNonZero(-18, 22)
 	t := rInt(3, 25)
 	xf := x0 + vx*t
-	q := fmt.Sprintf("A space probe experiences zero net external force in an inertial frame. At $t = 0$ it is at $x_0 = %d\\text{ m}$ moving at constant velocity $v_x = %d\\text{ m/s}$. What is its position $x$ in meters at $t = %d\\text{ s}$? (enter a number)", x0, vx, t)
-	ex := fmt.Sprintf("By Newton's first law, zero net force maintains constant velocity, so $x(%d) = %d + (%d)(%d) = %d\\text{ m}$.", t, x0, vx, t, xf)
+	q := fmt.Sprintf("Uma sonda espacial experimenta força externa resultante nula em um referencial inercial. Em $t = 0$ ela está em $x_0 = %d\\text{ m}$ movendo-se com velocidade constante $v_x = %d\\text{ m/s}$. Qual é a sua posição $x$ em metros em $t = %d\\text{ s}$? (insira um número)", x0, vx, t)
+	ex := fmt.Sprintf("Pela primeira lei de Newton, força resultante nula mantém a velocidade constante, logo $x(%d) = %d + (%d)(%d) = %d\\text{ m}$.", t, x0, vx, t, xf)
 	return mkProblem(cid, kp, "newt_first_drift", q, strconv.Itoa(xf), ex,
 		map[string]string{"x0": strconv.Itoa(x0), "vx": strconv.Itoa(vx), "t": strconv.Itoa(t)},
 		physicsMeta{
-			unit: "m", dimension: "L", signConvention: "+x rightward",
-			coordinates: "1D inertial Cartesian (x)", modelValidity: "inertial reference frame, zero net external force",
-			limitingCase: "vx = 0 keeps the probe at rest at x0 forever",
+			unit: "m", dimension: "L", signConvention: "+x para a direita",
+			coordinates: "cartesiano inercial 1D (x)", modelValidity: "referencial inercial, força externa resultante nula",
+			limitingCase: "vx = 0 mantém a sonda em repouso em x0 para sempre",
 		})
 }
 
@@ -39,14 +39,14 @@ func newtFirstEquilibrant(cid string, kp int) generator.Problem {
 	eyF := -(fy1 + fy2)
 	mag := math.Hypot(float64(exF), float64(eyF))
 	ansStr := fmtRound2(mag)
-	q := fmt.Sprintf("Two horizontal forces $\\mathbf{F}_1 = (%d, %d)\\text{ N}$ and $\\mathbf{F}_2 = (%d, %d)\\text{ N}$ act on a puck moving at constant velocity across frictionless ice. Find the magnitude in newtons of the third balancing force $\\mathbf{F}_3$ required for translational equilibrium. Round to 2 decimal places.", fx1, fy1, fx2, fy2)
-	ex := fmt.Sprintf("Equilibrium requires $\\mathbf{F}_3 = -(\\mathbf{F}_1 + \\mathbf{F}_2) = (%d, %d)\\text{ N}$, whose magnitude is $\\sqrt{(%d)^2 + (%d)^2} = %s\\text{ N}$.", exF, eyF, exF, eyF, ansStr)
+	q := fmt.Sprintf("Duas forças horizontais $\\mathbf{F}_1 = (%d, %d)\\text{ N}$ e $\\mathbf{F}_2 = (%d, %d)\\text{ N}$ atuam sobre um disco que se move com velocidade constante em gelo sem atrito. Encontre a magnitude em newtons da terceira força de equilíbrio $\\mathbf{F}_3$ necessária para o equilíbrio de translação. Arredonde para 2 casas decimais.", fx1, fy1, fx2, fy2)
+	ex := fmt.Sprintf("O equilíbrio exige $\\mathbf{F}_3 = -(\\mathbf{F}_1 + \\mathbf{F}_2) = (%d, %d)\\text{ N}$, cuja magnitude é $\\sqrt{(%d)^2 + (%d)^2} = %s\\text{ N}$.", exF, eyF, exF, eyF, ansStr)
 	return mkProblem(cid, kp, "newt_first_equilibrant", q, ansStr, ex,
 		map[string]string{"fx1": strconv.Itoa(fx1), "fy1": strconv.Itoa(fy1), "fx2": strconv.Itoa(fx2), "fy2": strconv.Itoa(fy2)},
 		physicsMeta{
-			unit: "N", dimension: "M*L*T^-2", signConvention: "+x east, +y north",
-			coordinates: "2D inertial Cartesian (x, y)", modelValidity: "inertial frame, translational equilibrium sum F = 0",
-			limitingCase: "F1 = -F2 gives F3 = 0",
+			unit: "N", dimension: "M*L*T^-2", signConvention: "+x leste, +y norte",
+			coordinates: "Cartesiano inercial 2D (x, y)", modelValidity: "referencial inercial, equilíbrio de translação soma F = 0",
+			limitingCase: "F1 = -F2 resulta em F3 = 0",
 		})
 }
 
@@ -59,14 +59,14 @@ func newtFirstSteadyCruise(cid string, kp int) generator.Problem {
 	w := m * g
 	mag := math.Hypot(float64(fd), float64(w))
 	ansStr := fmtRound2(mag)
-	q := fmt.Sprintf("A cargo drone of mass $m = %d\\text{ kg}$ cruises horizontally at steady speed $v = %d\\text{ m/s}$ ($g = 10\\text{ m/s}^2$) against a horizontal air drag of $F_d = %d\\text{ N}$. Find the magnitude of the total rotor thrust in newtons. Round to 2 decimal places.", m, v, fd)
-	ex := fmt.Sprintf("At constant velocity, net force is zero, so $T_x = %d\\text{ N}$ and $T_y = mg = %d\\text{ N}$. Thrust magnitude is $\\sqrt{%d^2 + %d^2} = %s\\text{ N}$.", fd, w, fd, w, ansStr)
+	q := fmt.Sprintf("Um drone de carga de massa $m = %d\\text{ kg}$ voa horizontalmente a velocidade constante $v = %d\\text{ m/s}$ ($g = 10\\text{ m/s}^2$) contra uma resistência do ar horizontal de $F_d = %d\\text{ N}$. Encontre o módulo do empuxo total dos rotores em newtons. Arredonde para 2 casas decimais.", m, v, fd)
+	ex := fmt.Sprintf("A velocidade constante, a força resultante é nula, então $T_x = %d\\text{ N}$ e $T_y = mg = %d\\text{ N}$. O módulo do empuxo é $\\sqrt{%d^2 + %d^2} = %s\\text{ N}$.", fd, w, fd, w, ansStr)
 	return mkProblem(cid, kp, "newt_first_cruise", q, ansStr, ex,
 		map[string]string{"m": strconv.Itoa(m), "v": strconv.Itoa(v), "fd": strconv.Itoa(fd), "g": "10"},
 		physicsMeta{
-			unit: "N", dimension: "M*L*T^-2", signConvention: "+x forward, +y upward",
-			coordinates: "2D inertial Cartesian (x, y)", modelValidity: "constant velocity in inertial frame, uniform g",
-			limitingCase: "Fd -> 0 leaves purely vertical hover thrust T = mg",
+			unit: "N", dimension: "M*L*T^-2", signConvention: "+x para frente, +y para cima",
+			coordinates: "Cartesiano inercial 2D (x, y)", modelValidity: "velocidade constante em referencial inercial, g uniforme",
+			limitingCase: "Fd -> 0 deixa empuxo de pairar puramente vertical T = mg",
 		})
 }
 
@@ -85,14 +85,14 @@ func newtSecondVectorAcc(cid string, kp int) generator.Problem {
 	fy := float64(fy1 + fy2)
 	acc := math.Hypot(fx, fy) / float64(m)
 	ansStr := fmtRound2(acc)
-	q := fmt.Sprintf("Two horizontal forces $\\mathbf{F}_1 = (%d, %d)\\text{ N}$ and $\\mathbf{F}_2 = (%d, %d)\\text{ N}$ act on a block of mass $m = %d\\text{ kg}$ on a frictionless plane. Find the magnitude of its acceleration in $\\text{m/s}^2$. Round to 2 decimal places.", fx1, fy1, fx2, fy2, m)
-	ex := fmt.Sprintf("Net force is $\\mathbf{F}_{\\text{net}} = (%d, %d)\\text{ N}$ with magnitude $\\sqrt{(%d)^2 + (%d)^2}$. Dividing by $m = %d\\text{ kg}$ gives $a = %s\\text{ m/s}^2$.", fx1+fx2, fy1+fy2, fx1+fx2, fy1+fy2, m, ansStr)
+	q := fmt.Sprintf("Duas forças horizontais $\\mathbf{F}_1 = (%d, %d)\\text{ N}$ e $\\mathbf{F}_2 = (%d, %d)\\text{ N}$ atuam sobre um bloco de massa $m = %d\\text{ kg}$ em um plano sem atrito. Encontre o módulo de sua aceleração em $\\text{m/s}^2$. Arredonde para 2 casas decimais.", fx1, fy1, fx2, fy2, m)
+	ex := fmt.Sprintf("A força resultante é $\\mathbf{F}_{\\text{net}} = (%d, %d)\\text{ N}$ com módulo $\\sqrt{(%d)^2 + (%d)^2}$. Dividindo por $m = %d\\text{ kg}$ obtém-se $a = %s\\text{ m/s}^2$.", fx1+fx2, fy1+fy2, fx1+fx2, fy1+fy2, m, ansStr)
 	return mkProblem(cid, kp, "newt_second_vec_acc", q, ansStr, ex,
 		map[string]string{"m": strconv.Itoa(m), "fx1": strconv.Itoa(fx1), "fy1": strconv.Itoa(fy1), "fx2": strconv.Itoa(fx2), "fy2": strconv.Itoa(fy2)},
 		physicsMeta{
-			unit: "m/s^2", dimension: "L*T^-2", signConvention: "nonnegative acceleration magnitude",
-			coordinates: "2D inertial Cartesian (x, y)", modelValidity: "constant mass, inertial frame, v << c",
-			limitingCase: "F1 + F2 = 0 gives a = 0",
+			unit: "m/s^2", dimension: "L*T^-2", signConvention: "módulo da aceleração não negativo",
+			coordinates: "Cartesiano inercial 2D (x, y)", modelValidity: "massa constante, referencial inercial, v << c",
+			limitingCase: "F1 + F2 = 0 resulta em a = 0",
 		})
 }
 
@@ -105,14 +105,14 @@ func newtSecondTimeVarying(cid string, kp int) generator.Problem {
 	t := rInt(2, 16)
 	v := float64(v0) + (0.5*float64(c*t*t)+float64(f0*t))/float64(m)
 	ansStr := fmtRound2(v)
-	q := fmt.Sprintf("A sled of mass $m = %d\\text{ kg}$ moves on a frictionless track with initial velocity $v_0 = %d\\text{ m/s}$ at $t = 0$. A horizontal force $F_x(t) = %d t + %d$ (in newtons, $t$ in seconds) pushes it forward. Find its velocity $v_x$ in m/s at $t = %d\\text{ s}$. Round to 2 decimal places.", m, v0, c, f0, t)
-	ex := fmt.Sprintf("Integrating $a_x(t) = F_x(t)/m$ from 0 to %d gives $\\Delta v = (\\frac{1}{2}(%d)(%d)^2 + %d(%d))/%d$, so $v_x(%d) = %s\\text{ m/s}$.", t, c, t, f0, t, m, t, ansStr)
+	q := fmt.Sprintf("Um trenó de massa $m = %d\\text{ kg}$ se move em uma pista sem atrito com velocidade inicial $v_0 = %d\\text{ m/s}$ em $t = 0$. Uma força horizontal $F_x(t) = %d t + %d$ (em newtons, $t$ em segundos) o empurra para frente. Encontre sua velocidade $v_x$ em m/s em $t = %d\\text{ s}$. Arredonde para 2 casas decimais.", m, v0, c, f0, t)
+	ex := fmt.Sprintf("Integrando $a_x(t) = F_x(t)/m$ de 0 a %d obtém-se $\\Delta v = (\\frac{1}{2}(%d)(%d)^2 + %d(%d))/%d$, então $v_x(%d) = %s\\text{ m/s}$.", t, c, t, f0, t, m, t, ansStr)
 	return mkProblem(cid, kp, "newt_second_time_v", q, ansStr, ex,
 		map[string]string{"m": strconv.Itoa(m), "v0": strconv.Itoa(v0), "c": strconv.Itoa(c), "f0": strconv.Itoa(f0), "t": strconv.Itoa(t)},
 		physicsMeta{
-			unit: "m/s", dimension: "L*T^-1", signConvention: "+x forward",
-			coordinates: "1D inertial Cartesian (x)", modelValidity: "constant mass, time-dependent force, v << c",
-			limitingCase: "c = 0 recovers constant-acceleration v0 + (f0/m)*t",
+			unit: "m/s", dimension: "L*T^-1", signConvention: "+x para frente",
+			coordinates: "cartesiano inercial 1D (x)", modelValidity: "massa constante, força dependente do tempo, v << c",
+			limitingCase: "c = 0 recupera aceleração constante v0 + (f0/m)*t",
 		})
 }
 
@@ -122,14 +122,14 @@ func newtSecondElevator(cid string, kp int) generator.Problem {
 	ay := rNonZero(-8, 12)
 	g := 10
 	N := m * (g + ay)
-	q := fmt.Sprintf("A passenger of mass $m = %d\\text{ kg}$ stands on a scale inside an elevator accelerating vertically at $a_y = %d\\text{ m/s}^2$ (positive upward, $g = 10\\text{ m/s}^2$). What normal force in newtons does the scale read? (enter a number)", m, ay)
-	ex := fmt.Sprintf("Applying $N - mg = m a_y$ gives $N = m(g + a_y) = %d(10 + (%d)) = %d\\text{ N}$.", m, ay, N)
+	q := fmt.Sprintf("Um passageiro de massa $m = %d\\text{ kg}$ está sobre uma balança dentro de um elevador que acelera verticalmente a $a_y = %d\\text{ m/s}^2$ (positivo para cima, $g = 10\\text{ m/s}^2$). Qual força normal em newtons a balança indica? (insira um número)", m, ay)
+	ex := fmt.Sprintf("Aplicando $N - mg = m a_y$ obtém-se $N = m(g + a_y) = %d(10 + (%d)) = %d\\text{ N}$.", m, ay, N)
 	return mkProblem(cid, kp, "newt_second_elevator", q, strconv.Itoa(N), ex,
 		map[string]string{"m": strconv.Itoa(m), "ay": strconv.Itoa(ay), "g": "10"},
 		physicsMeta{
-			unit: "N", dimension: "M*L*T^-2", signConvention: "+y upward",
-			coordinates: "1D vertical inertial axis (y)", modelValidity: "ay > -g so passenger remains in contact with scale",
-			limitingCase: "ay = -g (free fall) gives N = 0; ay = 0 gives N = mg",
+			unit: "N", dimension: "M*L*T^-2", signConvention: "+y para cima",
+			coordinates: "Eixo inercial vertical 1D (y)", modelValidity: "ay > -g então o passageiro permanece em contato com a balança",
+			limitingCase: "ay = -g (queda livre) resulta em N = 0; ay = 0 resulta em N = mg",
 		})
 }
 
@@ -143,14 +143,14 @@ func newtThirdCoupledBlocks(cid string, kp int) generator.Problem {
 	a := rInt(2, 15)
 	F := M * a
 	f23 := m3 * a
-	q := fmt.Sprintf("Three blocks of masses $m_1 = %d\\text{ kg}$, $m_2 = %d\\text{ kg}$ and $m_3 = %d\\text{ kg}$ sit in contact in a row on a frictionless horizontal floor. A horizontal push $F = %d\\text{ N}$ is applied to the left face of $m_1$. What is the magnitude of the contact force in newtons exerted by $m_3$ back on $m_2$? (enter a number)", m1, m2, m3, F)
-	ex := fmt.Sprintf("The shared acceleration is $a = F/(m_1 + m_2 + m_3) = %d/%d = %d\\text{ m/s}^2$. Block 3 requires forward contact force $F_{23} = m_3 a = %d(%d) = %d\\text{ N}$, and by Newton's third law $m_3$ pushes back on $m_2$ with %d N.", F, M, a, m3, a, f23, f23)
+	q := fmt.Sprintf("Três blocos de massas $m_1 = %d\\text{ kg}$, $m_2 = %d\\text{ kg}$ e $m_3 = %d\\text{ kg}$ estão em contato em fila sobre um piso horizontal sem atrito. Uma força horizontal $F = %d\\text{ N}$ é aplicada à face esquerda de $m_1$. Qual é o módulo da força de contato em newtons exercida por $m_3$ de volta sobre $m_2$? (insira um número)", m1, m2, m3, F)
+	ex := fmt.Sprintf("A aceleração comum é $a = F/(m_1 + m_2 + m_3) = %d/%d = %d\\text{ m/s}^2$. O bloco 3 requer força de contato para frente $F_{23} = m_3 a = %d(%d) = %d\\text{ N}$, e pela terceira lei de Newton $m_3$ empurra de volta $m_2$ com %d N.", F, M, a, m3, a, f23, f23)
 	return mkProblem(cid, kp, "newt_third_contact", q, strconv.Itoa(f23), ex,
 		map[string]string{"m1": strconv.Itoa(m1), "m2": strconv.Itoa(m2), "m3": strconv.Itoa(m3), "F": strconv.Itoa(F)},
 		physicsMeta{
-			unit: "N", dimension: "M*L*T^-2", signConvention: "magnitude of mutual action-reaction force",
-			coordinates: "1D horizontal Cartesian (x)", modelValidity: "rigid blocks in contact, zero floor friction",
-			limitingCase: "m3 -> 0 gives F23 -> 0",
+			unit: "N", dimension: "M*L*T^-2", signConvention: "módulo da força mútua de ação e reação",
+			coordinates: "Cartesiano horizontal 1D (x)", modelValidity: "blocos rígidos em contato, atrito nulo com o piso",
+			limitingCase: "m3 -> 0 resulta em F23 -> 0",
 		})
 }
 
@@ -164,14 +164,14 @@ func newtThirdRecoilAcc(cid string, kp int) generator.Problem {
 	a1 := rInt(2, 24)
 	a2 := float64(m1*a1) / float64(m2)
 	ansStr := fmtRound2(a2)
-	q := fmt.Sprintf("In deep space, an astronaut of mass $m_1 = %d\\text{ kg}$ pushes off a satellite of mass $m_2 = %d\\text{ kg}$ and accelerates away at $a_1 = %d\\text{ m/s}^2$. Find the magnitude of the satellite's recoil acceleration $a_2$ in $\\text{m/s}^2$. Round to 2 decimal places.", m1, m2, a1)
-	ex := fmt.Sprintf("By Newton's third law both bodies experience equal force magnitude $F = m_1 a_1 = %d\\text{ N}$, so $a_2 = F/m_2 = %d/%d = %s\\text{ m/s}^2$.", m1*a1, m1*a1, m2, ansStr)
+	q := fmt.Sprintf("No espaço profundo, um astronauta de massa $m_1 = %d\\text{ kg}$ se empurra a partir de um satélite de massa $m_2 = %d\\text{ kg}$ e acelera para longe a $a_1 = %d\\text{ m/s}^2$. Encontre o módulo da aceleração de recuo do satélite $a_2$ em $\\text{m/s}^2$. Arredonde para 2 casas decimais.", m1, m2, a1)
+	ex := fmt.Sprintf("Pela terceira lei de Newton, ambos os corpos experimentam força de mesmo módulo $F = m_1 a_1 = %d\\text{ N}$, então $a_2 = F/m_2 = %d/%d = %s\\text{ m/s}^2$.", m1*a1, m1*a1, m2, ansStr)
 	return mkProblem(cid, kp, "newt_third_recoil", q, ansStr, ex,
 		map[string]string{"m1": strconv.Itoa(m1), "m2": strconv.Itoa(m2), "a1": strconv.Itoa(a1)},
 		physicsMeta{
-			unit: "m/s^2", dimension: "L*T^-2", signConvention: "magnitude opposite to astronaut acceleration",
-			coordinates: "1D inertial separation axis", modelValidity: "isolated two-body mutual contact interaction",
-			limitingCase: "m2 >> m1 gives a2 -> 0",
+			unit: "m/s^2", dimension: "L*T^-2", signConvention: "módulo oposto à aceleração do astronauta",
+			coordinates: "Eixo inercial de separação 1D", modelValidity: "interação mútua de contato entre dois corpos isolados",
+			limitingCase: "m2 >> m1 resulta em a2 -> 0",
 		})
 }
 
@@ -182,14 +182,14 @@ func newtThirdStackedNormal(cid string, kp int) generator.Problem {
 	ay := rInt(1, 10)
 	g := 10
 	ans := (mTop + mBot) * (g + ay)
-	q := fmt.Sprintf("A crate of mass $m_1 = %d\\text{ kg}$ sits atop a lower crate of mass $m_2 = %d\\text{ kg}$ on the floor of a hoist accelerating upward at $a_y = %d\\text{ m/s}^2$ ($g = 10\\text{ m/s}^2$). What downward normal force in newtons does the lower crate exert on the hoist floor? (enter a number)", mTop, mBot, ay)
-	ex := fmt.Sprintf("The hoist floor pushes upward on the two-crate stack with $N = (m_1 + m_2)(g + a_y) = (%d + %d)(10 + %d) = %d\\text{ N}$. By Newton's third law, the lower crate pushes downward on the floor with %d N.", mTop, mBot, ay, ans, ans)
+	q := fmt.Sprintf("Um engradado de massa $m_1 = %d\\text{ kg}$ está sobre um engradado inferior de massa $m_2 = %d\\text{ kg}$ no piso de um elevador de carga que acelera para cima a $a_y = %d\\text{ m/s}^2$ ($g = 10\\text{ m/s}^2$). Qual força normal para baixo em newtons o engradado inferior exerce sobre o piso do elevador? (insira um número)", mTop, mBot, ay)
+	ex := fmt.Sprintf("O piso do elevador empurra para cima a pilha de dois engradados com $N = (m_1 + m_2)(g + a_y) = (%d + %d)(10 + %d) = %d\\text{ N}$. Pela terceira lei de Newton, o engradado inferior empurra para baixo o piso com %d N.", mTop, mBot, ay, ans, ans)
 	return mkProblem(cid, kp, "newt_third_stacked", q, strconv.Itoa(ans), ex,
 		map[string]string{"m1": strconv.Itoa(mTop), "m2": strconv.Itoa(mBot), "ay": strconv.Itoa(ay), "g": "10"},
 		physicsMeta{
-			unit: "N", dimension: "M*L*T^-2", signConvention: "magnitude of downward normal force on floor",
-			coordinates: "1D vertical inertial axis (y)", modelValidity: "rigid stacked crates, uniform gravity",
-			limitingCase: "ay = 0 recovers static total weight (m1 + m2)*g",
+			unit: "N", dimension: "M*L*T^-2", signConvention: "módulo da força normal para baixo no piso",
+			coordinates: "Eixo inercial vertical 1D (y)", modelValidity: "caixotes empilhados rígidos, gravidade uniforme",
+			limitingCase: "ay = 0 recupera o peso total estático (m1 + m2)*g",
 		})
 }
 
@@ -203,14 +203,14 @@ func newtFBDIncline(cid string, kp int) generator.Problem {
 	rad := float64(deg) * math.Pi / 180.0
 	aUp := (float64(T) - float64(m)*g*math.Sin(rad)) / float64(m)
 	ansStr := fmtRound2(aUp)
-	q := fmt.Sprintf("A crate of mass $m = %d\\text{ kg}$ rests on a frictionless ramp inclined at $\\theta = %d^\\circ$ above horizontal ($g = 10\\text{ m/s}^2$). A winch pulls straight up the ramp with tension $T = %d\\text{ N}$. Find the crate's acceleration up the ramp in $\\text{m/s}^2$ (negative if accelerating down-ramp). Round to 2 decimal places.", m, deg, T)
-	ex := fmt.Sprintf("Resolving weight parallel to the ramp gives $W_\\parallel = mg\\sin(%d^\\circ)$. Thus $a = (%d - %d(10)\\sin(%d^\\circ))/%d = %s\\text{ m/s}^2$.", deg, T, m, deg, m, ansStr)
+	q := fmt.Sprintf("Um caixote de massa $m = %d\\text{ kg}$ repousa sobre uma rampa sem atrito inclinada de $\\theta = %d^\\circ$ acima da horizontal ($g = 10\\text{ m/s}^2$). Um guincho puxa reto para cima ao longo da rampa com tração $T = %d\\text{ N}$. Encontre a aceleração do caixote rampa acima em $\\text{m/s}^2$ (negativa se acelerar rampa abaixo). Arredonde para 2 casas decimais.", m, deg, T)
+	ex := fmt.Sprintf("Decompondo o peso paralelamente à rampa, obtém-se $W_\\parallel = mg\\sin(%d^\\circ)$. Assim, $a = (%d - %d(10)\\sin(%d^\\circ))/%d = %s\\text{ m/s}^2$.", deg, T, m, deg, m, ansStr)
 	return mkProblem(cid, kp, "newt_fbd_incline", q, ansStr, ex,
 		map[string]string{"m": strconv.Itoa(m), "deg": strconv.Itoa(deg), "T": strconv.Itoa(T), "g": "10"},
 		physicsMeta{
-			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+x up the ramp",
-			coordinates: "rotated ramp axes (parallel, perpendicular)", modelValidity: "frictionless rigid incline, uniform gravity",
-			limitingCase: "T = 0 gives a = -g*sin(theta); theta -> 0 gives a = T/m",
+			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+x rampa acima",
+			coordinates: "eixos da rampa rotacionados (paralelo, perpendicular)", modelValidity: "plano inclinado rígido sem atrito, gravidade uniforme",
+			limitingCase: "T = 0 dá a = -g*sin(theta); theta -> 0 dá a = T/m",
 		})
 }
 
@@ -227,14 +227,14 @@ func newtFBDAngledPull(cid string, kp int) generator.Problem {
 	rad := float64(deg) * math.Pi / 180.0
 	N := float64(m)*g - float64(F)*math.Sin(rad)
 	ansStr := fmtRound2(N)
-	q := fmt.Sprintf("A sled of mass $m = %d\\text{ kg}$ slides along a level floor ($g = 10\\text{ m/s}^2$) while pulled by a rope with tension $F = %d\\text{ N}$ angled at $\\phi = %d^\\circ$ above the horizontal. Find the normal force $N$ in newtons exerted by the floor. Round to 2 decimal places.", m, F, deg)
-	ex := fmt.Sprintf("Vertical equilibrium gives $N + F\\sin\\phi = mg$, so $N = %d(10) - %d\\sin(%d^\\circ) = %s\\text{ N}$.", m, F, deg, ansStr)
+	q := fmt.Sprintf("Um trenó de massa $m = %d\\text{ kg}$ desliza ao longo de um piso nivelado ($g = 10\\text{ m/s}^2$) enquanto é puxado por uma corda com tração $F = %d\\text{ N}$ inclinada de $\\phi = %d^\\circ$ acima da horizontal. Encontre a força normal $N$ em newtons exercida pelo piso. Arredonde para 2 casas decimais.", m, F, deg)
+	ex := fmt.Sprintf("O equilíbrio vertical dá $N + F\\sin\\phi = mg$, então $N = %d(10) - %d\\sin(%d^\\circ) = %s\\text{ N}$.", m, F, deg, ansStr)
 	return mkProblem(cid, kp, "newt_fbd_angled_n", q, ansStr, ex,
 		map[string]string{"m": strconv.Itoa(m), "F": strconv.Itoa(F), "deg": strconv.Itoa(deg), "g": "10"},
 		physicsMeta{
-			unit: "N", dimension: "M*L*T^-2", signConvention: "+y vertically upward",
-			coordinates: "2D Cartesian (x horizontal, y vertical)", modelValidity: "F sin(phi) <= mg so sled stays in floor contact",
-			limitingCase: "phi = 0 recovers N = mg",
+			unit: "N", dimension: "M*L*T^-2", signConvention: "+y verticalmente para cima",
+			coordinates: "2D cartesiano (x horizontal, y vertical)", modelValidity: "F sin(phi) <= mg, então o trenó permanece em contato com o piso",
+			limitingCase: "phi = 0 recupera N = mg",
 		})
 }
 
@@ -246,14 +246,14 @@ func newtFBDTwoCable(cid string, kp int) generator.Problem {
 	rad := float64(deg) * math.Pi / 180.0
 	T := float64(m) * g / (2.0 * math.Sin(rad))
 	ansStr := fmtRound2(T)
-	q := fmt.Sprintf("A traffic signal of mass $m = %d\\text{ kg}$ hangs at rest from two symmetric cables each inclined at $\\theta = %d^\\circ$ above the horizontal ($g = 10\\text{ m/s}^2$). Find the tension $T$ in each cable in newtons. Round to 2 decimal places.", m, deg)
-	ex := fmt.Sprintf("By symmetry both cables carry equal tension $T$, and vertical balance $2 T\\sin(%d^\\circ) = mg$ gives $T = %d/(2\\sin(%d^\\circ)) = %s\\text{ N}$.", deg, m*10, deg, ansStr)
+	q := fmt.Sprintf("Um semáforo de massa $m = %d\\text{ kg}$ pende em repouso de dois cabos simétricos, cada um inclinado de $\\theta = %d^\\circ$ acima da horizontal ($g = 10\\text{ m/s}^2$). Encontre a tração $T$ em cada cabo em newtons. Arredonde para 2 casas decimais.", m, deg)
+	ex := fmt.Sprintf("Por simetria, ambos os cabos suportam tração igual $T$, e o equilíbrio vertical $2 T\\sin(%d^\\circ) = mg$ dá $T = %d/(2\\sin(%d^\\circ)) = %s\\text{ N}$.", deg, m*10, deg, ansStr)
 	return mkProblem(cid, kp, "newt_fbd_two_cable", q, ansStr, ex,
 		map[string]string{"m": strconv.Itoa(m), "deg": strconv.Itoa(deg), "g": "10"},
 		physicsMeta{
-			unit: "N", dimension: "M*L*T^-2", signConvention: "positive cable tension magnitude",
-			coordinates: "2D Cartesian (x horizontal, y vertical)", modelValidity: "static equilibrium, massless cables, 0 < theta <= 90 deg",
-			limitingCase: "theta = 90 deg gives T = mg/2; theta -> 0 causes T -> infinity",
+			unit: "N", dimension: "M*L*T^-2", signConvention: "módulo da tração positiva no cabo",
+			coordinates: "2D cartesiano (x horizontal, y vertical)", modelValidity: "equilíbrio estático, cabos sem massa, 0 < theta <= 90 graus",
+			limitingCase: "theta = 90 graus dá T = mg/2; theta -> 0 faz T -> infinito",
 		})
 }
 
@@ -270,14 +270,14 @@ func newtFricStaticThresh(cid string, kp int) generator.Problem {
 	rad := float64(deg) * math.Pi / 180.0
 	fsMax := mus * float64(m) * g * math.Cos(rad)
 	ansStr := fmtRound2(fsMax)
-	q := fmt.Sprintf("A wooden crate of mass $m = %d\\text{ kg}$ sits on a rough ramp tilted at $\\theta = %d^\\circ$ above horizontal with static friction coefficient $\\mu_s = %.2f$ ($g = 10\\text{ m/s}^2$). Find the maximum static friction force $f_{s,\\max}$ in newtons that the ramp can exert. Round to 2 decimal places.", m, deg, mus)
-	ex := fmt.Sprintf("The normal force is $N = mg\\cos(%d^\\circ)$, so $f_{s,\\max} = \\mu_s N = %.2f(%d)(10)\\cos(%d^\\circ) = %s\\text{ N}$.", deg, mus, m, deg, ansStr)
+	q := fmt.Sprintf("Um caixote de madeira de massa $m = %d\\text{ kg}$ está sobre uma rampa rugosa inclinada de $\\theta = %d^\\circ$ acima da horizontal com coeficiente de atrito estático $\\mu_s = %.2f$ ($g = 10\\text{ m/s}^2$). Encontre a força de atrito estático máxima $f_{s,\\max}$ em newtons que a rampa pode exercer. Arredonde para 2 casas decimais.", m, deg, mus)
+	ex := fmt.Sprintf("A força normal é $N = mg\\cos(%d^\\circ)$, então $f_{s,\\max} = \\mu_s N = %.2f(%d)(10)\\cos(%d^\\circ) = %s\\text{ N}$.", deg, mus, m, deg, ansStr)
 	return mkProblem(cid, kp, "newt_fric_static_max", q, ansStr, ex,
 		map[string]string{"m": strconv.Itoa(m), "deg": strconv.Itoa(deg), "mu_s": fmt.Sprintf("%.2f", mus), "g": "10"},
 		physicsMeta{
-			unit: "N", dimension: "M*L*T^-2", signConvention: "magnitude along ramp surface",
-			coordinates: "rotated ramp axes (parallel, perpendicular)", modelValidity: "Coulomb dry static friction model, uniform gravity",
-			limitingCase: "theta = 0 recovers f_{s,max} = mu_s*m*g; theta -> 90 deg gives 0",
+			unit: "N", dimension: "M*L*T^-2", signConvention: "módulo ao longo da superfície da rampa",
+			coordinates: "eixos da rampa rotacionados (paralelo, perpendicular)", modelValidity: "modelo de atrito seco estático de Coulomb, gravidade uniforme",
+			limitingCase: "theta = 0 recupera f_{s,max} = mu_s*m*g; theta -> 90 graus dá 0",
 		})
 }
 
@@ -298,14 +298,14 @@ func newtFricKineticSlide(cid string, kp int) generator.Problem {
 	g := 10.0
 	acc := g * (math.Sin(rad) - muk*math.Cos(rad))
 	ansStr := fmtRound2(acc)
-	q := fmt.Sprintf("A block of mass $m = %d\\text{ kg}$ slides downward along a rough ramp inclined at $\\theta = %d^\\circ$ with kinetic friction coefficient $\\mu_k = %.2f$ ($g = 10\\text{ m/s}^2$). Find its downward acceleration along the ramp in $\\text{m/s}^2$. Round to 2 decimal places.", m, deg, muk)
-	ex := fmt.Sprintf("Along the ramp, $ma = mg\\sin\\theta - \\mu_k mg\\cos\\theta$, so mass cancels and $a = 10(\\sin(%d^\\circ) - %.2f\\cos(%d^\\circ)) = %s\\text{ m/s}^2$.", deg, muk, deg, ansStr)
+	q := fmt.Sprintf("Um bloco de massa $m = %d\\text{ kg}$ desliza para baixo ao longo de uma rampa rugosa inclinada de $\\theta = %d^\\circ$ com coeficiente de atrito cinético $\\mu_k = %.2f$ ($g = 10\\text{ m/s}^2$). Encontre sua aceleração para baixo ao longo da rampa em $\\text{m/s}^2$. Arredonde para 2 casas decimais.", m, deg, muk)
+	ex := fmt.Sprintf("Ao longo da rampa, $ma = mg\\sin\\theta - \\mu_k mg\\cos\\theta$, então a massa se cancela e $a = 10(\\sin(%d^\\circ) - %.2f\\cos(%d^\\circ)) = %s\\text{ m/s}^2$.", deg, muk, deg, ansStr)
 	return mkProblem(cid, kp, "newt_fric_incline_a", q, ansStr, ex,
 		map[string]string{"m": strconv.Itoa(m), "deg": strconv.Itoa(deg), "mu_k": fmt.Sprintf("%.2f", muk), "g": "10"},
 		physicsMeta{
-			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+x down the ramp",
-			coordinates: "rotated ramp axes (parallel, perpendicular)", modelValidity: "kinetic sliding (tan theta > mu_k), dry Coulomb friction",
-			limitingCase: "mu_k = 0 recovers frictionless a = g*sin(theta)",
+			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+x rampa abaixo",
+			coordinates: "eixos da rampa rotacionados (paralelo, perpendicular)", modelValidity: "deslizamento cinético (tan theta > mu_k), atrito seco de Coulomb",
+			limitingCase: "mu_k = 0 recupera sem atrito a = g*sin(theta)",
 		})
 }
 
@@ -317,14 +317,14 @@ func newtFricBrakingStack(cid string, kp int) generator.Problem {
 	g := 10.0
 	d := float64(v0*v0) / (2.0 * muk * g)
 	ansStr := fmtRound2(d)
-	q := fmt.Sprintf("A vehicle traveling at $v_0 = %d\\text{ m/s}$ on a level asphalt road locks its wheels and skids to a stop with kinetic friction coefficient $\\mu_k = %.2f$ ($g = 10\\text{ m/s}^2$). Find the stopping distance in meters. Round to 2 decimal places.", v0, muk)
-	ex := fmt.Sprintf("Kinetic friction causes deceleration $a = -\\mu_k g = -%.2f\\text{ m/s}^2$. From $0 = v_0^2 + 2 a d$, $d = %d^2 / (2(%.2f)(10)) = %s\\text{ m}$.", muk*g, v0, muk, ansStr)
+	q := fmt.Sprintf("Um veículo viajando a $v_0 = %d\\text{ m/s}$ em uma estrada de asfalto nivelada trava as rodas e derrapa até parar com coeficiente de atrito cinético $\\mu_k = %.2f$ ($g = 10\\text{ m/s}^2$). Encontre a distância de parada em metros. Arredonde para 2 casas decimais.", v0, muk)
+	ex := fmt.Sprintf("O atrito cinético causa desaceleração $a = -\\mu_k g = -%.2f\\text{ m/s}^2$. De $0 = v_0^2 + 2 a d$, $d = %d^2 / (2(%.2f)(10)) = %s\\text{ m}$.", muk*g, v0, muk, ansStr)
 	return mkProblem(cid, kp, "newt_fric_brake_d", q, ansStr, ex,
 		map[string]string{"v0": strconv.Itoa(v0), "mu_k": fmt.Sprintf("%.2f", muk), "g": "10"},
 		physicsMeta{
-			unit: "m", dimension: "L", signConvention: "positive stopping distance",
-			coordinates: "1D horizontal road (x)", modelValidity: "constant dry kinetic friction, flat road, zero air drag",
-			limitingCase: "v0 = 0 gives d = 0; doubling v0 quadruples d",
+			unit: "m", dimension: "L", signConvention: "distância de parada positiva",
+			coordinates: "estrada horizontal 1D (x)", modelValidity: "atrito cinético seco constante, estrada plana, sem resistência do ar",
+			limitingCase: "v0 = 0 dá d = 0; dobrar v0 quadruplica d",
 		})
 }
 
@@ -338,14 +338,14 @@ func newtDragLinear(cid string, kp int) generator.Problem {
 	vt := float64(m) * g / float64(b)
 	v := vt * (1.0 - math.Exp(-float64(b*t)/float64(m)))
 	ansStr := fmtRound2(v)
-	q := fmt.Sprintf("A sphere of mass $m = %d\\text{ kg}$ is released from rest in a viscous fluid ($g = 10\\text{ m/s}^2$) with linear drag $F_d = b v$ where $b = %d\\text{ kg/s}$. Find its downward speed in m/s at $t = %d\\text{ s}$. Round to 2 decimal places.", m, b, t)
-	ex := fmt.Sprintf("Terminal speed is $v_t = mg/b = %.4f\\text{ m/s}$ and relaxation time is $\\tau = m/b = %.4f\\text{ s}$. Thus $v(%d) = v_t(1 - e^{-%d/\\tau}) = %s\\text{ m/s}$.", vt, float64(m)/float64(b), t, t, ansStr)
+	q := fmt.Sprintf("Uma esfera de massa $m = %d\\text{ kg}$ é solta do repouso em um fluido viscoso ($g = 10\\text{ m/s}^2$) com arrasto linear $F_d = b v$, onde $b = %d\\text{ kg/s}$. Encontre sua velocidade descendente em m/s em $t = %d\\text{ s}$. Arredonde para 2 casas decimais.", m, b, t)
+	ex := fmt.Sprintf("A velocidade terminal é $v_t = mg/b = %.4f\\text{ m/s}$ e o tempo de relaxação é $\\tau = m/b = %.4f\\text{ s}$. Assim, $v(%d) = v_t(1 - e^{-%d/\\tau}) = %s\\text{ m/s}$.", vt, float64(m)/float64(b), t, t, ansStr)
 	return mkProblem(cid, kp, "newt_drag_linear_v", q, ansStr, ex,
 		map[string]string{"m": strconv.Itoa(m), "b": strconv.Itoa(b), "t": strconv.Itoa(t), "g": "10"},
 		physicsMeta{
-			unit: "m/s", dimension: "L*T^-1", signConvention: "+y downward",
-			coordinates: "1D vertical axis (y)", modelValidity: "low-Reynolds-number linear Stokes drag, uniform fluid",
-			limitingCase: "t -> infinity approaches v_t = mg/b; t << tau gives v approx g*t",
+			unit: "m/s", dimension: "L*T^-1", signConvention: "+y para baixo",
+			coordinates: "Eixo vertical 1D (y)", modelValidity: "arrasto de Stokes linear de baixo número de Reynolds, fluido uniforme",
+			limitingCase: "t -> infinito tende a v_t = mg/b; t << tau dá v aprox g*t",
 		})
 }
 
@@ -357,14 +357,14 @@ func newtDragQuadratic(cid string, kp int) generator.Problem {
 	g := 10.0
 	vt := math.Sqrt(float64(m) * g / cVal)
 	ansStr := fmtRound2(vt)
-	q := fmt.Sprintf("A weather instrument of mass $m = %d\\text{ kg}$ falls through air ($g = 10\\text{ m/s}^2$) under quadratic drag $F_d = c v^2$ with $c = %.2f\\text{ kg/m}$. Find its terminal speed $v_t$ in m/s. Round to 2 decimal places.", m, cVal)
-	ex := fmt.Sprintf("At terminal speed, $c v_t^2 = mg$, so $v_t = \\sqrt{(%d)(10)/%.2f} = %s\\text{ m/s}$.", m, cVal, ansStr)
+	q := fmt.Sprintf("Um instrumento meteorológico de massa $m = %d\\text{ kg}$ cai pelo ar ($g = 10\\text{ m/s}^2$) sob arrasto quadrático $F_d = c v^2$ com $c = %.2f\\text{ kg/m}$. Encontre sua velocidade terminal $v_t$ em m/s. Arredonde para 2 casas decimais.", m, cVal)
+	ex := fmt.Sprintf("Na velocidade terminal, $c v_t^2 = mg$, então $v_t = \\sqrt{(%d)(10)/%.2f} = %s\\text{ m/s}$.", m, cVal, ansStr)
 	return mkProblem(cid, kp, "newt_drag_quad_vt", q, ansStr, ex,
 		map[string]string{"m": strconv.Itoa(m), "c": fmt.Sprintf("%.2f", cVal), "g": "10"},
 		physicsMeta{
-			unit: "m/s", dimension: "L*T^-1", signConvention: "+y downward",
-			coordinates: "1D vertical axis (y)", modelValidity: "high-Reynolds-number quadratic drag, uniform air density",
-			limitingCase: "c -> 0 gives v_t -> infinity (vacuum free fall)",
+			unit: "m/s", dimension: "L*T^-1", signConvention: "+y para baixo",
+			coordinates: "Eixo vertical 1D (y)", modelValidity: "arrasto quadrático de alto número de Reynolds, densidade do ar uniforme",
+			limitingCase: "c -> 0 dá v_t -> infinito (queda livre no vácuo)",
 		})
 }
 
@@ -377,14 +377,14 @@ func newtDragInstantAcc(cid string, kp int) generator.Problem {
 	g := 10.0
 	a := g - (cVal/float64(m))*float64(v*v)
 	ansStr := fmtRound2(a)
-	q := fmt.Sprintf("A falling payload of mass $m = %d\\text{ kg}$ experiences quadratic air drag $F_d = c v^2$ with $c = %.2f\\text{ kg/m}$ ($g = 10\\text{ m/s}^2$). At the instant its downward speed is $v = %d\\text{ m/s}$, find its downward acceleration $a_y$ in $\\text{m/s}^2$. Round to 2 decimal places.", m, cVal, v)
-	ex := fmt.Sprintf("By Newton's second law, $a_y = g - (c/m)v^2 = 10 - (%.2f/%d)(%d)^2 = %s\\text{ m/s}^2$.", cVal, m, v, ansStr)
+	q := fmt.Sprintf("Uma carga em queda de massa $m = %d\\text{ kg}$ sofre arrasto quadrático do ar $F_d = c v^2$ com $c = %.2f\\text{ kg/m}$ ($g = 10\\text{ m/s}^2$). No instante em que sua velocidade descendente é $v = %d\\text{ m/s}$, encontre sua aceleração descendente $a_y$ em $\\text{m/s}^2$. Arredonde para 2 casas decimais.", m, cVal, v)
+	ex := fmt.Sprintf("Pela segunda lei de Newton, $a_y = g - (c/m)v^2 = 10 - (%.2f/%d)(%d)^2 = %s\\text{ m/s}^2$.", cVal, m, v, ansStr)
 	return mkProblem(cid, kp, "newt_drag_inst_a", q, ansStr, ex,
 		map[string]string{"m": strconv.Itoa(m), "c": fmt.Sprintf("%.2f", cVal), "v": strconv.Itoa(v), "g": "10"},
 		physicsMeta{
-			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+y downward",
-			coordinates: "1D vertical axis (y)", modelValidity: "downward motion under quadratic drag, uniform g",
-			limitingCase: "v = 0 gives a_y = g; v = v_t gives a_y = 0",
+			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+y para baixo",
+			coordinates: "Eixo vertical 1D (y)", modelValidity: "movimento descendente sob arrasto quadrático, g uniforme",
+			limitingCase: "v = 0 dá a_y = g; v = v_t dá a_y = 0",
 		})
 }
 
@@ -399,14 +399,14 @@ func newtAtwoodStandard(cid string, kp int) generator.Problem {
 	g := 10.0
 	T := 2.0 * float64(m1*m2) * g / float64(m1+m2)
 	ansStr := fmtRound2(T)
-	q := fmt.Sprintf("An ideal Atwood machine suspends masses $m_1 = %d\\text{ kg}$ and $m_2 = %d\\text{ kg}$ over a massless frictionless pulley ($g = 10\\text{ m/s}^2$). Find the uniform tension $T$ in the cord in newtons. Round to 2 decimal places.", m1, m2)
-	ex := fmt.Sprintf("Solving $T - m_1 g = m_1 a$ and $m_2 g - T = m_2 a$ gives $T = 2 m_1 m_2 g / (m_1 + m_2) = 2(%d)(%d)(10)/(%d + %d) = %s\\text{ N}$.", m1, m2, m1, m2, ansStr)
+	q := fmt.Sprintf("Uma máquina de Atwood ideal suspende massas $m_1 = %d\\text{ kg}$ e $m_2 = %d\\text{ kg}$ sobre uma polia sem massa e sem atrito ($g = 10\\text{ m/s}^2$). Encontre a tração uniforme $T$ no fio em newtons. Arredonde para 2 casas decimais.", m1, m2)
+	ex := fmt.Sprintf("Resolvendo $T - m_1 g = m_1 a$ e $m_2 g - T = m_2 a$ obtém-se $T = 2 m_1 m_2 g / (m_1 + m_2) = 2(%d)(%d)(10)/(%d + %d) = %s\\text{ N}$.", m1, m2, m1, m2, ansStr)
 	return mkProblem(cid, kp, "newt_atwood_tension", q, ansStr, ex,
 		map[string]string{"m1": strconv.Itoa(m1), "m2": strconv.Itoa(m2), "g": "10"},
 		physicsMeta{
-			unit: "N", dimension: "M*L*T^-2", signConvention: "positive cord tension",
-			coordinates: "1D vertical coupled coordinates (y1, y2)", modelValidity: "massless inextensible rope, massless frictionless pulley",
-			limitingCase: "m1 = m2 recovers static T = m1*g",
+			unit: "N", dimension: "M*L*T^-2", signConvention: "tração positiva no fio",
+			coordinates: "coordenadas verticais acopladas 1D (y1, y2)", modelValidity: "corda inextensível sem massa, polia sem massa e sem atrito",
+			limitingCase: "m1 = m2 recupera o equilíbrio estático T = m1*g",
 		})
 }
 
@@ -420,14 +420,14 @@ func newtAtwoodModified(cid string, kp int) generator.Problem {
 	g := 10.0
 	acc := (float64(m2) - muk*float64(m1)) * g / float64(m1+m2)
 	ansStr := fmtRound2(acc)
-	q := fmt.Sprintf("A block of mass $m_1 = %d\\text{ kg}$ slides on a rough horizontal table ($\\mu_k = %.2f$) and is tied by an ideal cord over a frictionless corner pulley to a hanging block of mass $m_2 = %d\\text{ kg}$ ($g = 10\\text{ m/s}^2$). Find the acceleration magnitude of the blocks in $\\text{m/s}^2$. Round to 2 decimal places.", m1, muk, m2)
-	ex := fmt.Sprintf("Combining $T - \\mu_k m_1 g = m_1 a$ and $m_2 g - T = m_2 a$ gives $a = (m_2 - \\mu_k m_1)g/(m_1 + m_2) = (%d - %.2f(%d))(10)/(%d + %d) = %s\\text{ m/s}^2$.", m2, muk, m1, m1, m2, ansStr)
+	q := fmt.Sprintf("Um bloco de massa $m_1 = %d\\text{ kg}$ desliza sobre uma mesa horizontal rugosa ($\\mu_k = %.2f$) e está preso por um fio ideal que passa por uma polia de canto sem atrito a um bloco suspenso de massa $m_2 = %d\\text{ kg}$ ($g = 10\\text{ m/s}^2$). Encontre o módulo da aceleração dos blocos em $\\text{m/s}^2$. Arredonde para 2 casas decimais.", m1, muk, m2)
+	ex := fmt.Sprintf("Combinando $T - \\mu_k m_1 g = m_1 a$ e $m_2 g - T = m_2 a$ obtém-se $a = (m_2 - \\mu_k m_1)g/(m_1 + m_2) = (%d - %.2f(%d))(10)/(%d + %d) = %s\\text{ m/s}^2$.", m2, muk, m1, m1, m2, ansStr)
 	return mkProblem(cid, kp, "newt_atwood_modified", q, ansStr, ex,
 		map[string]string{"m1": strconv.Itoa(m1), "mu_k": fmt.Sprintf("%.2f", muk), "m2": strconv.Itoa(m2), "g": "10"},
 		physicsMeta{
-			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+a for m2 descending and m1 sliding toward pulley",
-			coordinates: "1D coupled table-and-drop coordinates", modelValidity: "m2 > mu_s*m1 (sliding), massless pulley and cord",
-			limitingCase: "mu_k = 0 gives a = m2*g/(m1 + m2)",
+			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+a para m2 descendo e m1 deslizando em direção à polia",
+			coordinates: "coordenadas acopladas 1D de mesa e queda", modelValidity: "m2 > mu_s*m1 (deslizamento), polia e fio sem massa",
+			limitingCase: "mu_k = 0 dá a = m2*g/(m1 + m2)",
 		})
 }
 
@@ -443,14 +443,14 @@ func newtAtwoodMovable(cid string, kp int) generator.Problem {
 	g := 10.0
 	a2 := float64(m2-2*m1) * g / float64(m2+4*m1)
 	ansStr := fmtRound2(a2)
-	q := fmt.Sprintf("In an ideal movable-pulley rig, mass $m_2 = %d\\text{ kg}$ hangs from a massless movable pulley supported by two vertical rope strands ($2T$ upward), while the single free end runs over a fixed ceiling pulley to mass $m_1 = %d\\text{ kg}$ ($g = 10\\text{ m/s}^2$). Find the downward acceleration $a_2$ of $m_2$ in $\\text{m/s}^2$ (negative if upward). Round to 2 decimal places.", m2, m1)
-	ex := fmt.Sprintf("The 2:1 rope constraint gives $a_{1,\\text{up}} = 2 a_2$. Eliminating $T$ between $m_2 g - 2T = m_2 a_2$ and $T - m_1 g = 2 m_1 a_2$ yields $a_2 = (m_2 - 2 m_1)g/(m_2 + 4 m_1) = (%d - %d)(10)/(%d + %d) = %s\\text{ m/s}^2$.", m2, 2*m1, m2, 4*m1, ansStr)
+	q := fmt.Sprintf("Em um sistema ideal de polia móvel, a massa $m_2 = %d\\text{ kg}$ pende de uma polia móvel sem massa sustentada por dois segmentos verticais de corda ($2T$ para cima), enquanto a única extremidade livre passa por uma polia fixa no teto até a massa $m_1 = %d\\text{ kg}$ ($g = 10\\text{ m/s}^2$). Encontre a aceleração descendente $a_2$ de $m_2$ em $\\text{m/s}^2$ (negativa se para cima). Arredonde para 2 casas decimais.", m2, m1)
+	ex := fmt.Sprintf("A restrição de corda 2:1 dá $a_{1,\\text{up}} = 2 a_2$. Eliminando $T$ entre $m_2 g - 2T = m_2 a_2$ e $T - m_1 g = 2 m_1 a_2$ obtém-se $a_2 = (m_2 - 2 m_1)g/(m_2 + 4 m_1) = (%d - %d)(10)/(%d + %d) = %s\\text{ m/s}^2$.", m2, 2*m1, m2, 4*m1, ansStr)
 	return mkProblem(cid, kp, "newt_atwood_movable", q, ansStr, ex,
 		map[string]string{"m1": strconv.Itoa(m1), "m2": strconv.Itoa(m2), "g": "10"},
 		physicsMeta{
-			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+a2 downward for m2",
-			coordinates: "1D coupled vertical depths with y1 + 2*y2 = const", modelValidity: "massless frictionless pulleys, taut inextensible cord",
-			limitingCase: "m2 = 2*m1 gives equilibrium a2 = 0",
+			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+a2 para baixo para m2",
+			coordinates: "profundidades verticais acopladas 1D com y1 + 2*y2 = const", modelValidity: "polias sem massa e sem atrito, corda esticada inextensível",
+			limitingCase: "m2 = 2*m1 dá equilíbrio a2 = 0",
 		})
 }
 
@@ -465,14 +465,14 @@ func newtCMDiscrete(cid string, kp int) generator.Problem {
 	x3 := rInt(-10, 18)
 	xcm := float64(m1*x1+m2*x2+m3*x3) / float64(m1+m2+m3)
 	ansStr := fmtRound2(xcm)
-	q := fmt.Sprintf("Three particles lie along the x-axis: $m_1 = %d\\text{ kg}$ at $x_1 = %d\\text{ m}$, $m_2 = %d\\text{ kg}$ at $x_2 = %d\\text{ m}$ and $m_3 = %d\\text{ kg}$ at $x_3 = %d\\text{ m}$. Find the center-of-mass coordinate $X_{\\text{cm}}$ in meters. Round to 2 decimal places.", m1, x1, m2, x2, m3, x3)
-	ex := fmt.Sprintf("Total mass is $M = %d\\text{ kg}$ and mass moment is $\\sum m_i x_i = %d\\text{ kg}\\cdot\\text{m}$, giving $X_{\\text{cm}} = %d/%d = %s\\text{ m}$.", m1+m2+m3, m1*x1+m2*x2+m3*x3, m1*x1+m2*x2+m3*x3, m1+m2+m3, ansStr)
+	q := fmt.Sprintf("Três partículas estão ao longo do eixo x: $m_1 = %d\\text{ kg}$ em $x_1 = %d\\text{ m}$, $m_2 = %d\\text{ kg}$ em $x_2 = %d\\text{ m}$ e $m_3 = %d\\text{ kg}$ em $x_3 = %d\\text{ m}$. Encontre a coordenada do centro de massa $X_{\\text{cm}}$ em metros. Arredonde para 2 casas decimais.", m1, x1, m2, x2, m3, x3)
+	ex := fmt.Sprintf("A massa total é $M = %d\\text{ kg}$ e o momento de massa é $\\sum m_i x_i = %d\\text{ kg}\\cdot\\text{m}$, dando $X_{\\text{cm}} = %d/%d = %s\\text{ m}$.", m1+m2+m3, m1*x1+m2*x2+m3*x3, m1*x1+m2*x2+m3*x3, m1+m2+m3, ansStr)
 	return mkProblem(cid, kp, "newt_cm_discrete", q, ansStr, ex,
 		map[string]string{"m1": strconv.Itoa(m1), "x1": strconv.Itoa(x1), "m2": strconv.Itoa(m2), "x2": strconv.Itoa(x2), "m3": strconv.Itoa(m3), "x3": strconv.Itoa(x3)},
 		physicsMeta{
-			unit: "m", dimension: "L", signConvention: "+x rightward",
-			coordinates: "1D Cartesian (x)", modelValidity: "discrete point masses with positive mass",
-			limitingCase: "equal positions x1 = x2 = x3 = x0 recovers X_cm = x0",
+			unit: "m", dimension: "L", signConvention: "+x para a direita",
+			coordinates: "Cartesiano 1D (x)", modelValidity: "massas pontuais discretas com massa positiva",
+			limitingCase: "posições iguais x1 = x2 = x3 = x0 recuperam X_cm = x0",
 		})
 }
 
@@ -485,14 +485,14 @@ func newtCMRodCutout(cid string, kp int) generator.Problem {
 	den := float64(a*L) + float64(b*L*L)/2.0
 	xcm := num / den
 	ansStr := fmtRound2(xcm)
-	q := fmt.Sprintf("A thin rod lies along $0 \\le x \\le %d\\text{ m}$ with linear mass density $\\lambda(x) = %d + %d x$ (in kg/m). Find its center-of-mass position $X_{\\text{cm}}$ in meters. Round to 2 decimal places.", L, a, b)
-	ex := fmt.Sprintf("Integrate $M = \\int_0^{%d}(%d + %d x)\\,dx = %.2f\\text{ kg}$ and $\\int_0^{%d} x(%d + %d x)\\,dx = %.2f\\text{ kg}\\cdot\\text{m}$. Dividing gives $X_{\\text{cm}} = %s\\text{ m}$.", L, a, b, den, L, a, b, num, ansStr)
+	q := fmt.Sprintf("Uma haste fina está ao longo de $0 \\le x \\le %d\\text{ m}$ com densidade linear de massa $\\lambda(x) = %d + %d x$ (em kg/m). Encontre a posição do centro de massa $X_{\\text{cm}}$ em metros. Arredonde para 2 casas decimais.", L, a, b)
+	ex := fmt.Sprintf("Integre $M = \\int_0^{%d}(%d + %d x)\\,dx = %.2f\\text{ kg}$ e $\\int_0^{%d} x(%d + %d x)\\,dx = %.2f\\text{ kg}\\cdot\\text{m}$. Dividindo, obtém-se $X_{\\text{cm}} = %s\\text{ m}$.", L, a, b, den, L, a, b, num, ansStr)
 	return mkProblem(cid, kp, "newt_cm_rod", q, ansStr, ex,
 		map[string]string{"L": strconv.Itoa(L), "a": strconv.Itoa(a), "b": strconv.Itoa(b)},
 		physicsMeta{
-			unit: "m", dimension: "L", signConvention: "+x from left end of rod",
-			coordinates: "1D rod coordinate x in [0, L]", modelValidity: "continuous 1D mass distribution, lambda(x) > 0",
-			limitingCase: "b = 0 gives uniform rod X_cm = L/2; a = 0 gives X_cm = 2L/3",
+			unit: "m", dimension: "L", signConvention: "+x a partir da extremidade esquerda da haste",
+			coordinates: "coordenada x da haste 1D em [0, L]", modelValidity: "distribuição contínua de massa 1D, lambda(x) > 0",
+			limitingCase: "b = 0 dá haste uniforme X_cm = L/2; a = 0 dá X_cm = 2L/3",
 		})
 }
 
@@ -503,14 +503,14 @@ func newtCMVelocityShift(cid string, kp int) generator.Problem {
 	d := rInt(2, 14)
 	recoil := float64(m1*d) / float64(m1+m2)
 	ansStr := fmtRound2(recoil)
-	q := fmt.Sprintf("A rower of mass $m_1 = %d\\text{ kg}$ stands at the stern of a stationary boat of mass $m_2 = %d\\text{ kg}$ on frictionless still water, then walks $d = %d\\text{ m}$ forward along the deck toward the bow. By how many meters does the boat shift backward relative to the water? Round to 2 decimal places.", m1, m2, d)
-	ex := fmt.Sprintf("With zero external horizontal force, the system center of mass stays fixed: $m_1(d - s) - m_2 s = 0 \\implies s = m_1 d/(m_1 + m_2) = (%d)(%d)/(%d + %d) = %s\\text{ m}$.", m1, d, m1, m2, ansStr)
+	q := fmt.Sprintf("Um remador de massa $m_1 = %d\\text{ kg}$ está na popa de um barco estacionário de massa $m_2 = %d\\text{ kg}$ em água parada sem atrito, e então caminha $d = %d\\text{ m}$ para frente ao longo do convés em direção à proa. Em quantos metros o barco se desloca para trás em relação à água? Arredonde para 2 casas decimais.", m1, m2, d)
+	ex := fmt.Sprintf("Com força horizontal externa nula, o centro de massa do sistema permanece fixo: $m_1(d - s) - m_2 s = 0 \\implies s = m_1 d/(m_1 + m_2) = (%d)(%d)/(%d + %d) = %s\\text{ m}$.", m1, d, m1, m2, ansStr)
 	return mkProblem(cid, kp, "newt_cm_boat_shift", q, ansStr, ex,
 		map[string]string{"m1": strconv.Itoa(m1), "m2": strconv.Itoa(m2), "d": strconv.Itoa(d)},
 		physicsMeta{
-			unit: "m", dimension: "L", signConvention: "positive backward shift magnitude",
-			coordinates: "1D horizontal water frame (x)", modelValidity: "zero horizontal water drag, initially at rest",
-			limitingCase: "m2 >> m1 gives s -> 0",
+			unit: "m", dimension: "L", signConvention: "magnitude positiva do deslocamento para trás",
+			coordinates: "referencial horizontal 1D da água (x)", modelValidity: "arrasto horizontal nulo na água, inicialmente em repouso",
+			limitingCase: "m2 >> m1 dá s -> 0",
 		})
 }
 
@@ -527,14 +527,14 @@ func newtSysCMAccel(cid string, kp int) generator.Problem {
 	fInt := rInt(5, 40) // internal spring tension cancels!
 	acm := float64(f1+f2) / float64(m1+m2)
 	ansStr := fmtRound2(acm)
-	q := fmt.Sprintf("Two carts of masses $m_1 = %d\\text{ kg}$ and $m_2 = %d\\text{ kg}$ are joined by a stretched internal spring exerting $%d\\text{ N}$ on each cart. External horizontal forces $F_{1x} = %d\\text{ N}$ and $F_{2x} = %d\\text{ N}$ act on the two carts respectively. Find the center-of-mass acceleration $A_{\\text{cm},x}$ in $\\text{m/s}^2$. Round to 2 decimal places.", m1, m2, fInt, f1, f2)
-	ex := fmt.Sprintf("Internal spring forces cancel in pairs by Newton's third law, leaving $A_{\\text{cm},x} = (F_{1x} + F_{2x})/(m_1 + m_2) = (%d + (%d))/(%d + %d) = %s\\text{ m/s}^2$.", f1, f2, m1, m2, ansStr)
+	q := fmt.Sprintf("Dois carrinhos de massas $m_1 = %d\\text{ kg}$ e $m_2 = %d\\text{ kg}$ estão unidos por uma mola interna esticada exercendo $%d\\text{ N}$ em cada carrinho. Forças horizontais externas $F_{1x} = %d\\text{ N}$ e $F_{2x} = %d\\text{ N}$ atuam nos dois carrinhos, respectivamente. Encontre a aceleração do centro de massa $A_{\\text{cm},x}$ em $\\text{m/s}^2$. Arredonde para 2 casas decimais.", m1, m2, fInt, f1, f2)
+	ex := fmt.Sprintf("As forças internas da mola se cancelam em pares pela terceira lei de Newton, restando $A_{\\text{cm},x} = (F_{1x} + F_{2x})/(m_1 + m_2) = (%d + (%d))/(%d + %d) = %s\\text{ m/s}^2$.", f1, f2, m1, m2, ansStr)
 	return mkProblem(cid, kp, "newt_sys_acm", q, ansStr, ex,
 		map[string]string{"m1": strconv.Itoa(m1), "m2": strconv.Itoa(m2), "f_int": strconv.Itoa(fInt), "f1": strconv.Itoa(f1), "f2": strconv.Itoa(f2)},
 		physicsMeta{
-			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+x rightward",
-			coordinates: "1D inertial Cartesian (x)", modelValidity: "Newton's third law for internal forces, constant masses",
-			limitingCase: "F1 + F2 = 0 gives A_cm = 0 regardless of internal spring force",
+			unit: "m/s^2", dimension: "L*T^-2", signConvention: "+x para a direita",
+			coordinates: "cartesiano inercial 1D (x)", modelValidity: "Terceira lei de Newton para forças internas, massas constantes",
+			limitingCase: "F1 + F2 = 0 dá A_cm = 0 independentemente da força interna da mola",
 		})
 }
 
@@ -546,14 +546,14 @@ func newtSysFragmentLand(cid string, kp int) generator.Problem {
 	x1 := rInt(15, R-10)
 	x2 := float64((m1+m2)*R-m1*x1) / float64(m2)
 	ansStr := fmtRound2(x2)
-	q := fmt.Sprintf("A test shell flying over level ground would land intact at horizontal range $R = %d\\text{ m}$. At its apex, an internal charge splits it horizontally into two pieces of masses $m_1 = %d\\text{ kg}$ and $m_2 = %d\\text{ kg}$ (neglect air drag). If $m_1$ lands at $x_1 = %d\\text{ m}$, at what horizontal coordinate $x_2$ in meters does $m_2$ land? Round to 2 decimal places.", R, m1, m2, x1)
-	ex := fmt.Sprintf("Gravity is the sole external force and both pieces share the same fall time, so $m_1 x_1 + m_2 x_2 = (m_1 + m_2)R$. Solving gives $x_2 = ((%d + %d)(%d) - %d(%d))/%d = %s\\text{ m}$.", m1, m2, R, m1, x1, m2, ansStr)
+	q := fmt.Sprintf("Um projétil de teste voando sobre solo plano pousaria intacto a uma distância horizontal $R = %d\\text{ m}$. Em seu ápice, uma carga interna o divide horizontalmente em dois fragmentos de massas $m_1 = %d\\text{ kg}$ e $m_2 = %d\\text{ kg}$ (despreze o arrasto do ar). Se $m_1$ pousa em $x_1 = %d\\text{ m}$, em que coordenada horizontal $x_2$ em metros $m_2$ pousa? Arredonde para 2 casas decimais.", R, m1, m2, x1)
+	ex := fmt.Sprintf("A gravidade é a única força externa e ambos os fragmentos têm o mesmo tempo de queda, então $m_1 x_1 + m_2 x_2 = (m_1 + m_2)R$. Resolvendo, obtém-se $x_2 = ((%d + %d)(%d) - %d(%d))/%d = %s\\text{ m}$.", m1, m2, R, m1, x1, m2, ansStr)
 	return mkProblem(cid, kp, "newt_sys_fragment", q, ansStr, ex,
 		map[string]string{"R": strconv.Itoa(R), "m1": strconv.Itoa(m1), "m2": strconv.Itoa(m2), "x1": strconv.Itoa(x1)},
 		physicsMeta{
-			unit: "m", dimension: "L", signConvention: "+x downrange from launch point",
-			coordinates: "2D projectile plane (x, y)", modelValidity: "horizontal breakup at apex (equal fall times), zero drag",
-			limitingCase: "x1 = R forces x2 = R",
+			unit: "m", dimension: "L", signConvention: "+x ao longo do alcance a partir do ponto de lançamento",
+			coordinates: "plano 2D do projétil (x, y)", modelValidity: "separação horizontal no ápice (tempos de queda iguais), arrasto nulo",
+			limitingCase: "x1 = R força x2 = R",
 		})
 }
 
@@ -570,14 +570,14 @@ func newtSysKoenigKE(cid string, kp int) generator.Problem {
 	vrel := float64(v1 - v2)
 	krel := 0.5 * mu * vrel * vrel
 	ansStr := fmtRound2(krel)
-	q := fmt.Sprintf("Two gliders of masses $m_1 = %d\\text{ kg}$ and $m_2 = %d\\text{ kg}$ move along a straight air track with velocities $v_1 = %d\\text{ m/s}$ and $v_2 = %d\\text{ m/s}$. Find the internal relative kinetic energy $K_{\\text{rel}}$ (measured in the center-of-mass frame) in joules. Round to 2 decimal places.", m1, m2, v1, v2)
-	ex := fmt.Sprintf("By Koenig's theorem, $K_{\\text{rel}} = \\frac{1}{2}\\mu(v_1 - v_2)^2$ where $\\mu = m_1 m_2/(m_1 + m_2) = %.4f\\text{ kg}$. Thus $K_{\\text{rel}} = \\frac{1}{2}(%.4f)(%d - (%d))^2 = %s\\text{ J}$.", mu, mu, v1, v2, ansStr)
+	q := fmt.Sprintf("Dois planadores de massas $m_1 = %d\\text{ kg}$ e $m_2 = %d\\text{ kg}$ se movem ao longo de um trilho de ar reto com velocidades $v_1 = %d\\text{ m/s}$ e $v_2 = %d\\text{ m/s}$. Encontre a energia cinética relativa interna $K_{\\text{rel}}$ (medida no referencial do centro de massa) em joules. Arredonde para 2 casas decimais.", m1, m2, v1, v2)
+	ex := fmt.Sprintf("Pelo teorema de Koenig, $K_{\\text{rel}} = \\frac{1}{2}\\mu(v_1 - v_2)^2$ onde $\\mu = m_1 m_2/(m_1 + m_2) = %.4f\\text{ kg}$. Assim, $K_{\\text{rel}} = \\frac{1}{2}(%.4f)(%d - (%d))^2 = %s\\text{ J}$.", mu, mu, v1, v2, ansStr)
 	return mkProblem(cid, kp, "newt_sys_krel", q, ansStr, ex,
 		map[string]string{"m1": strconv.Itoa(m1), "m2": strconv.Itoa(m2), "v1": strconv.Itoa(v1), "v2": strconv.Itoa(v2)},
 		physicsMeta{
-			unit: "J", dimension: "M*L^2*T^-2", signConvention: "nonnegative kinetic energy",
-			coordinates: "1D inertial lab and CM frames", modelValidity: "two-body Newtonian system, v << c",
-			limitingCase: "v1 = v2 gives K_rel = 0 (rigid co-moving pair)",
+			unit: "J", dimension: "M*L^2*T^-2", signConvention: "energia cinética não negativa",
+			coordinates: "referenciais inerciais 1D do laboratório e do CM", modelValidity: "sistema newtoniano de dois corpos, v << c",
+			limitingCase: "v1 = v2 dá K_rel = 0 (par rígido comovente)",
 		})
 }
 
@@ -591,14 +591,14 @@ func newtStatBeamSupport(cid string, kp int) generator.Problem {
 	g := 10.0
 	nb := (float64(mb)*float64(L)/2.0 + float64(mh*d)) * g / float64(L)
 	ansStr := fmtRound2(nb)
-	q := fmt.Sprintf("A uniform horizontal beam of length $L = %d\\text{ m}$ and mass $m_b = %d\\text{ kg}$ rests on supports A at $x = 0$ and B at $x = %d\\text{ m}$. A load of mass $m_L = %d\\text{ kg}$ sits at $x = %d\\text{ m}$ ($g = 10\\text{ m/s}^2$). Find the upward normal force $N_B$ at support B in newtons. Round to 2 decimal places.", L, mb, L, mh, d)
-	ex := fmt.Sprintf("Taking torques about support A ($x = 0$): $N_B(%d) = m_b g(%d/2) + m_L g(%d)$, giving $N_B = %s\\text{ N}$.", L, L, d, ansStr)
+	q := fmt.Sprintf("Uma viga horizontal uniforme de comprimento $L = %d\\text{ m}$ e massa $m_b = %d\\text{ kg}$ repousa sobre apoios A em $x = 0$ e B em $x = %d\\text{ m}$. Uma carga de massa $m_L = %d\\text{ kg}$ está em $x = %d\\text{ m}$ ($g = 10\\text{ m/s}^2$). Encontre a força normal para cima $N_B$ no apoio B em newtons. Arredonde para 2 casas decimais.", L, mb, L, mh, d)
+	ex := fmt.Sprintf("Tomando torques em relação ao apoio A ($x = 0$): $N_B(%d) = m_b g(%d/2) + m_L g(%d)$, obtendo $N_B = %s\\text{ N}$.", L, L, d, ansStr)
 	return mkProblem(cid, kp, "newt_stat_beam_nb", q, ansStr, ex,
 		map[string]string{"L": strconv.Itoa(L), "mb": strconv.Itoa(mb), "ml": strconv.Itoa(mh), "d": strconv.Itoa(d), "g": "10"},
 		physicsMeta{
-			unit: "N", dimension: "M*L*T^-2", signConvention: "+y upward, counterclockwise torque positive",
-			coordinates: "1D beam span x in [0, L]", modelValidity: "rigid uniform beam in static equilibrium",
-			limitingCase: "d = L/2 gives symmetric N_B = (mb + mL)*g/2",
+			unit: "N", dimension: "M*L*T^-2", signConvention: "+y para cima, torque anti-horário positivo",
+			coordinates: "vão da viga 1D x em [0, L]", modelValidity: "viga rígida uniforme em equilíbrio estático",
+			limitingCase: "d = L/2 dá N_B simétrico = (mb + mL)*g/2",
 		})
 }
 
@@ -611,14 +611,14 @@ func newtStatOverhangTip(cid string, kp int) generator.Problem {
 	mb := rInt(12, 80)
 	mMax := float64(mb*(s-halfL)) / float64(L-s)
 	ansStr := fmtRound2(mMax)
-	q := fmt.Sprintf("A uniform plank of length $L = %d\\text{ m}$ and mass $m_b = %d\\text{ kg}$ rests on a rear support at $x = 0$ and a front fulcrum at $x = %d\\text{ m}$, overhanging to $x = %d\\text{ m}$. What maximum mass $m_{\\max}$ in kilograms can be placed at the overhanging tip $x = %d\\text{ m}$ before the plank lifts off the rear support? Round to 2 decimal places.", L, mb, s, L, L)
-	ex := fmt.Sprintf("At the tipping threshold $N_0 = 0$. Balancing torques about the fulcrum $x = %d\\text{ m}$ gives $m_b(%d - %d) = m_{\\max}(%d - %d)$, so $m_{\\max} = %s\\text{ kg}$.", s, s, halfL, L, s, ansStr)
+	q := fmt.Sprintf("Uma prancha uniforme de comprimento $L = %d\\text{ m}$ e massa $m_b = %d\\text{ kg}$ apoia-se em um suporte traseiro em $x = 0$ e um fulcro dianteiro em $x = %d\\text{ m}$, com balanço até $x = %d\\text{ m}$. Qual massa máxima $m_{\\max}$ em quilogramas pode ser colocada na extremidade em balanço $x = %d\\text{ m}$ antes que a prancha levante do suporte traseiro? Arredonde para 2 casas decimais.", L, mb, s, L, L)
+	ex := fmt.Sprintf("No limiar de tombamento $N_0 = 0$. O equilíbrio de torques em relação ao fulcro $x = %d\\text{ m}$ dá $m_b(%d - %d) = m_{\\max}(%d - %d)$, logo $m_{\\max} = %s\\text{ kg}$.", s, s, halfL, L, s, ansStr)
 	return mkProblem(cid, kp, "newt_stat_overhang", q, ansStr, ex,
 		map[string]string{"L": strconv.Itoa(L), "mb": strconv.Itoa(mb), "s": strconv.Itoa(s)},
 		physicsMeta{
-			unit: "kg", dimension: "M", signConvention: "clockwise tipping torque balanced by beam weight",
-			coordinates: "1D plank span x in [0, L]", modelValidity: "rigid uniform plank, tipping onset N_0 = 0",
-			limitingCase: "s -> L/2 gives m_max -> 0; s -> L gives m_max -> infinity",
+			unit: "kg", dimension: "M", signConvention: "torque de tombamento no sentido horário equilibrado pelo peso da viga",
+			coordinates: "extensão da prancha 1D x em [0, L]", modelValidity: "prancha rígida uniforme, início de tombamento N_0 = 0",
+			limitingCase: "s -> L/2 dá m_max -> 0; s -> L dá m_max -> infinito",
 		})
 }
 
@@ -630,13 +630,13 @@ func newtStatLadderFriction(cid string, kp int) generator.Problem {
 	rad := float64(deg) * math.Pi / 180.0
 	fs := 0.5 * float64(m) * g / math.Tan(rad)
 	ansStr := fmtRound2(fs)
-	q := fmt.Sprintf("A uniform ladder of mass $m = %d\\text{ kg}$ leans at $\\theta = %d^\\circ$ above a rough horizontal floor against a frictionless vertical wall ($g = 10\\text{ m/s}^2$). Find the horizontal static friction force $f_s$ in newtons exerted by the floor to hold the ladder in static equilibrium. Round to 2 decimal places.", m, deg)
-	ex := fmt.Sprintf("Torque balance about the ladder base gives $N_w L\\sin\\theta = mg(L/2)\\cos\\theta$, and horizontal force balance gives $f_s = N_w = \\frac{1}{2} mg\\cot(%d^\\circ) = %s\\text{ N}$.", deg, ansStr)
+	q := fmt.Sprintf("Uma escada uniforme de massa $m = %d\\text{ kg}$ apoia-se a $\\theta = %d^\\circ$ acima de um piso horizontal rugoso contra uma parede vertical sem atrito ($g = 10\\text{ m/s}^2$). Encontre a força de atrito estático horizontal $f_s$ em newtons exercida pelo piso para manter a escada em equilíbrio estático. Arredonde para 2 casas decimais.", m, deg)
+	ex := fmt.Sprintf("O equilíbrio de torques em relação à base da escada dá $N_w L\\sin\\theta = mg(L/2)\\cos\\theta$, e o equilíbrio de forças horizontais dá $f_s = N_w = \\frac{1}{2} mg\\cot(%d^\\circ) = %s\\text{ N}$.", deg, ansStr)
 	return mkProblem(cid, kp, "newt_stat_ladder", q, ansStr, ex,
 		map[string]string{"m": strconv.Itoa(m), "deg": strconv.Itoa(deg), "g": "10"},
 		physicsMeta{
-			unit: "N", dimension: "M*L*T^-2", signConvention: "horizontal force toward wall",
-			coordinates: "2D vertical wall-floor plane (x, y)", modelValidity: "uniform rigid ladder, frictionless wall, static equilibrium",
-			limitingCase: "theta -> 90 deg gives f_s -> 0",
+			unit: "N", dimension: "M*L*T^-2", signConvention: "força horizontal em direção à parede",
+			coordinates: "plano vertical parede-piso 2D (x, y)", modelValidity: "escada rígida uniforme, parede sem atrito, equilíbrio estático",
+			limitingCase: "theta -> 90 graus dá f_s -> 0",
 		})
 }

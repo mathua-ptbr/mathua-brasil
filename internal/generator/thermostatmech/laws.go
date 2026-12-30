@@ -21,20 +21,20 @@ func genZerothKP1(cid string, kp int) generator.Problem {
 	ans := strconv.Itoa(tC)
 	rStr := fmtClean(rVal)
 	q := fmt.Sprintf(
-		"A resistance thermometer reads %d ohms at 0 °C and %d ohms at 100 °C. Assuming a linear empirical scale, what temperature in °C corresponds to a reading of %s ohms?",
+		"Um termômetro de resistência lê %d ohms a 0 °C e %d ohms a 100 °C. Supondo uma escala empírica linear, qual temperatura em °C corresponde a uma leitura de %s ohms?",
 		r0, r100, rStr,
 	)
 	ex := fmt.Sprintf(
-		"Interpolating linearly gives $t = 100 \\times \\frac{%s - %d}{%d - %d} = %s$ °C.",
+		"Interpolando linearmente obtém-se $t = 100 \\times \\frac{%s - %d}{%d - %d} = %s$ °C.",
 		rStr, r0, r100, r0, ans,
 	)
 	return mkProblem(cid, "zeroth_linear_interp", kp, q, ans, ex, physMeta{
-		unit:           "degC",
+		unit:           "°C",
 		dimension:      "Theta",
-		signConvention: "empirical Celsius scale anchored at 0 and 100",
+		signConvention: "escala Celsius empírica ancorada em 0 e 100",
 		coordinates:    "(X, t)",
-		modelValidity:  "monotonic linear thermometric response in thermal equilibrium",
-		limitingCase:   "X -> X0 gives t -> 0 degC; X -> X100 gives t -> 100 degC",
+		modelValidity:  "resposta termométrica linear monotônica em equilíbrio térmico",
+		limitingCase:   "X -> X0 dá t -> 0 °C; X -> X100 dá t -> 100 °C",
 	}, map[string]string{
 		"r0":   strconv.Itoa(r0),
 		"r100": strconv.Itoa(r100),
@@ -49,20 +49,20 @@ func genZerothKP2(cid string, kp int) generator.Problem {
 	tK := tC + 273.15
 	ans := fmtFloat2(tK)
 	q := fmt.Sprintf(
-		"Two bodies reach thermal equilibrium at %d °F. What is their common absolute temperature in K? Use $T = \\frac{5}{9}(t_F - 32) + 273.15$ and round to 2 decimal places.",
+		"Dois corpos atingem o equilíbrio térmico a %d °F. Qual é a temperatura absoluta comum deles em K? Use $T = \\frac{5}{9}(t_F - 32) + 273.15$ e arredonde para 2 casas decimais.",
 		tF,
 	)
 	ex := fmt.Sprintf(
-		"Converting to Celsius gives $t_C = \\frac{5}{9}(%d - 32) = %s$ °C. Adding 273.15 yields $T = %s$ K.",
+		"Convertendo para Celsius, obtém-se $t_C = \\frac{5}{9}(%d - 32) = %s$ °C. Somando 273,15, obtém-se $T = %s$ K.",
 		tF, fmtFloat2(tC), ans,
 	)
 	return mkProblem(cid, "zeroth_f_to_k", kp, q, ans, ex, physMeta{
 		unit:           "K",
 		dimension:      "Theta",
-		signConvention: "absolute Kelvin scale T > 0",
+		signConvention: "escala Kelvin absoluta T > 0",
 		coordinates:    "(t_F, T)",
-		modelValidity:  "exact scale conversion for equilibrium temperatures above 0 K",
-		limitingCase:   "t_F = 32 degF gives T = 273.15 K",
+		modelValidity:  "conversão exata de escala para temperaturas de equilíbrio acima de 0 K",
+		limitingCase:   "t_F = 32 °F dá T = 273,15 K",
 	}, map[string]string{
 		"tF": strconv.Itoa(tF),
 	})
@@ -78,20 +78,20 @@ func genZerothKP3(cid string, kp int) generator.Problem {
 	tK := 273.16 * float64(p) / float64(pTr)
 	ans := fmtFloat2(tK)
 	q := fmt.Sprintf(
-		"A constant-volume ideal-gas thermometer registers %d kPa at the triple point of water (273.16 K) and %d kPa when equilibrated with a thermal bath. Find the bath temperature in K. Round to 2 decimal places.",
+		"Um termômetro de gás ideal a volume constante registra %d kPa no ponto triplo da água (273,16 K) e %d kPa quando equilibrado com um banho térmico. Encontre a temperatura do banho em K. Arredonde para 2 casas decimais.",
 		pTr, p,
 	)
 	ex := fmt.Sprintf(
-		"Using $T = 273.16 \\times \\frac{P}{P_{\\text{tr}}} = 273.16 \\times \\frac{%d}{%d} = %s$ K.",
+		"Usando $T = 273.16 \\times \\frac{P}{P_{\\text{tr}}} = 273.16 \\times \\frac{%d}{%d} = %s$ K.",
 		p, pTr, ans,
 	)
 	return mkProblem(cid, "zeroth_gas_thermometer", kp, q, ans, ex, physMeta{
 		unit:           "K",
 		dimension:      "Theta",
-		signConvention: "absolute gas thermometry T > 0",
-		coordinates:    "(P, T) at fixed V",
-		modelValidity:  "low-density ideal-gas limit P_tr -> 0",
-		limitingCase:   "P -> P_tr recovers T = 273.16 K",
+		signConvention: "termometria absoluta de gás T > 0",
+		coordinates:    "(P, T) com V fixo",
+		modelValidity:  "limite de gás ideal de baixa densidade P_tr -> 0",
+		limitingCase:   "P -> P_tr recupera T = 273,16 K",
 	}, map[string]string{
 		"p_tr": strconv.Itoa(pTr),
 		"p":    strconv.Itoa(p),
@@ -108,20 +108,20 @@ func genIdealGasKP1(cid string, kp int) generator.Problem {
 	pKPa := float64(n) * gasR * float64(tK) / float64(vL)
 	ans := fmtFloat2(pKPa)
 	q := fmt.Sprintf(
-		"A rigid tank of volume %d L holds %d mol of an ideal gas at %d K. Using $R = 8.314$ J/(mol·K), find the gas pressure in kPa. Round to 2 decimal places.",
+		"Um tanque rígido de volume %d L contém %d mol de um gás ideal a %d K. Usando $R = 8.314$ J/(mol·K), encontre a pressão do gás em kPa. Arredonde para 2 casas decimais.",
 		vL, n, tK,
 	)
 	ex := fmt.Sprintf(
-		"With $V = %d\\text{ L} = %s\\text{ m}^3$, $P = \\frac{nRT}{V} = \\frac{%d \\times 8.314 \\times %d}{%d} = %s$ kPa.",
+		"Com $V = %d\\text{ L} = %s\\text{ m}^3$, $P = \\frac{nRT}{V} = \\frac{%d \\times 8.314 \\times %d}{%d} = %s$ kPa.",
 		vL, fmtClean(float64(vL)/1000.0), n, tK, vL, ans,
 	)
 	return mkProblem(cid, "ideal_gas_pressure", kp, q, ans, ex, physMeta{
 		unit:           "kPa",
 		dimension:      "M L^-1 T^-2",
-		signConvention: "positive absolute pressure P > 0",
+		signConvention: "pressão absoluta positiva P > 0",
 		coordinates:    "(P, V, T, n)",
-		modelValidity:  "dilute classical gas with negligible molecular volume and attractions",
-		limitingCase:   "V -> infinity gives P -> 0",
+		modelValidity:  "gás clássico diluído com volume molecular e atrações desprezíveis",
+		limitingCase:   "V -> infinito dá P -> 0",
 	}, map[string]string{
 		"n":  strconv.Itoa(n),
 		"T":  strconv.Itoa(tK),
@@ -142,20 +142,20 @@ func genIdealGasKP2(cid string, kp int) generator.Problem {
 	p2 := float64(p1) * float64(v1) * float64(t2) / (float64(v2) * float64(t1))
 	ans := fmtFloat2(p2)
 	q := fmt.Sprintf(
-		"A fixed sample of ideal gas starts at %d kPa, %d L and %d K. It transitions to a new equilibrium state at %d L and %d K. What is the final pressure in kPa? Round to 2 decimal places.",
+		"Uma amostra fixa de gás ideal começa a %d kPa, %d L e %d K. Ela transita para um novo estado de equilíbrio a %d L e %d K. Qual é a pressão final em kPa? Arredonde para 2 casas decimais.",
 		p1, v1, t1, v2, t2,
 	)
 	ex := fmt.Sprintf(
-		"From $\\frac{P_1 V_1}{T_1} = \\frac{P_2 V_2}{T_2}$, $P_2 = %d \\times \\frac{%d}{%d} \\times \\frac{%d}{%d} = %s$ kPa.",
+		"De $\\frac{P_1 V_1}{T_1} = \\frac{P_2 V_2}{T_2}$, $P_2 = %d \\times \\frac{%d}{%d} \\times \\frac{%d}{%d} = %s$ kPa.",
 		p1, v1, v2, t2, t1, ans,
 	)
 	return mkProblem(cid, "ideal_gas_combined", kp, q, ans, ex, physMeta{
 		unit:           "kPa",
 		dimension:      "M L^-1 T^-2",
-		signConvention: "positive absolute pressure and Kelvin temperature",
-		coordinates:    "(P, V, T) at fixed n",
-		modelValidity:  "closed ideal gas sample transitioning between equilibrium states",
-		limitingCase:   "T2 = T1 recovers Boyle's law P1 V1 = P2 V2",
+		signConvention: "pressão absoluta positiva e temperatura em Kelvin",
+		coordinates:    "(P, V, T) com n fixo",
+		modelValidity:  "amostra fechada de gás ideal transitando entre estados de equilíbrio",
+		limitingCase:   "T2 = T1 recupera a lei de Boyle P1 V1 = P2 V2",
 	}, map[string]string{
 		"P1": strconv.Itoa(p1),
 		"V1": strconv.Itoa(v1),
@@ -173,20 +173,20 @@ func genIdealGasKP3(cid string, kp int) generator.Problem {
 	p1 := float64(pTot) * float64(n1) / float64(n1+n2)
 	ans := fmtFloat2(p1)
 	q := fmt.Sprintf(
-		"A vessel holds a non-reacting ideal gas mixture of %d mol of helium and %d mol of argon at a total pressure of %d kPa. What is the partial pressure of helium in kPa? Round to 2 decimal places.",
+		"Um recipiente contém uma mistura de gás ideal não reativa de %d mol de hélio e %d mol de argônio a uma pressão total de %d kPa. Qual é a pressão parcial do hélio em kPa? Arredonde para 2 casas decimais.",
 		n1, n2, pTot,
 	)
 	ex := fmt.Sprintf(
-		"The mole fraction of helium is $x_1 = \\frac{%d}{%d + %d}$, so $P_1 = x_1 P_{\\text{tot}} = \\frac{%d}{%d} \\times %d = %s$ kPa.",
+		"A fração molar do hélio é $x_1 = \\frac{%d}{%d + %d}$, então $P_1 = x_1 P_{\\text{tot}} = \\frac{%d}{%d} \\times %d = %s$ kPa.",
 		n1, n1, n2, n1, n1+n2, pTot, ans,
 	)
 	return mkProblem(cid, "ideal_gas_dalton", kp, q, ans, ex, physMeta{
 		unit:           "kPa",
 		dimension:      "M L^-1 T^-2",
-		signConvention: "positive partial pressures summing to total pressure",
+		signConvention: "pressões parciais positivas somando à pressão total",
 		coordinates:    "(n_1, n_2, P_tot)",
-		modelValidity:  "non-interacting ideal gas mixture in thermal equilibrium",
-		limitingCase:   "n2 -> 0 gives P1 -> P_tot",
+		modelValidity:  "mistura de gás ideal não interagente em equilíbrio térmico",
+		limitingCase:   "n2 -> 0 dá P1 -> P_tot",
 	}, map[string]string{
 		"n1":   strconv.Itoa(n1),
 		"n2":   strconv.Itoa(n2),
@@ -213,20 +213,20 @@ func genVDWKP1(cid string, kp int) generator.Problem {
 	pMPa := pPa / 1e6
 	ans := fmtFloat2(pMPa)
 	q := fmt.Sprintf(
-		"One mole of a van der Waals gas with $a = %s$ Pa·m⁶/mol² and $b = %s$ L/mol occupies molar volume $v = %s$ L/mol at %d K. Using $R = 8.314$ J/(mol·K), find the pressure in MPa. Round to 2 decimal places.",
+		"Um mol de um gás de van der Waals com $a = %s$ Pa·m⁶/mol² e $b = %s$ L/mol ocupa volume molar $v = %s$ L/mol a %d K. Usando $R = 8.314$ J/(mol·K), encontre a pressão em MPa. Arredonde para 2 casas decimais.",
 		fmtFloat2(aVal), fmtFloat2(bL), fmtClean(vL), tK,
 	)
 	ex := fmt.Sprintf(
-		"Converting $v = %s \\times 10^{-3}\\text{ m}^3/\\text{mol}$ and $b = %s \\times 10^{-3}\\text{ m}^3/\\text{mol}$, $P = \\frac{RT}{v - b} - \\frac{a}{v^2} = %s$ MPa.",
+		"Convertendo $v = %s \\times 10^{-3}\\text{ m}^3/\\text{mol}$ e $b = %s \\times 10^{-3}\\text{ m}^3/\\text{mol}$, $P = \\frac{RT}{v - b} - \\frac{a}{v^2} = %s$ MPa.",
 		fmtClean(vL), fmtFloat2(bL), ans,
 	)
 	return mkProblem(cid, "vdw_pressure", kp, q, ans, ex, physMeta{
 		unit:           "MPa",
 		dimension:      "M L^-1 T^-2",
-		signConvention: "positive fluid pressure P > 0 with v > b",
+		signConvention: "pressão positiva do fluido P > 0 com v > b",
 		coordinates:    "(P, v, T)",
-		modelValidity:  "mean-field real gas above the two-phase dome",
-		limitingCase:   "a -> 0 and b -> 0 recovers ideal gas P = RT/v",
+		modelValidity:  "gás real de campo médio acima da cúpula bifásica",
+		limitingCase:   "a -> 0 e b -> 0 recupera o gás ideal P = RT/v",
 	}, map[string]string{
 		"a":  fmtFloat2(aVal),
 		"bL": fmtFloat2(bL),
@@ -249,20 +249,20 @@ func genVDWKP2(cid string, kp int) generator.Problem {
 	zVal := vM3/(vM3-bM3) - aVal/(gasR*float64(tK)*vM3)
 	ans := fmtFloat2(zVal)
 	q := fmt.Sprintf(
-		"Calculate the compressibility factor $Z = \\frac{Pv}{RT}$ of a van der Waals gas with $a = %s$ Pa·m⁶/mol² and $b = %s$ L/mol at $v = %s$ L/mol and %d K. Use $R = 8.314$ J/(mol·K) and round to 2 decimal places.",
+		"Calcule o fator de compressibilidade $Z = \\frac{Pv}{RT}$ de um gás de van der Waals com $a = %s$ Pa·m⁶/mol² e $b = %s$ L/mol a $v = %s$ L/mol e %d K. Use $R = 8.314$ J/(mol·K) e arredonde para 2 casas decimais.",
 		fmtFloat2(aVal), fmtFloat2(bL), fmtClean(vL), tK,
 	)
 	ex := fmt.Sprintf(
-		"Evaluate $Z = \\frac{v}{v - b} - \\frac{a}{RTv}$ with $v = %s \\times 10^{-3}\\text{ m}^3/\\text{mol}$ and $b = %s \\times 10^{-3}\\text{ m}^3/\\text{mol}$, giving $Z = %s$.",
+		"Calcule $Z = \\frac{v}{v - b} - \\frac{a}{RTv}$ com $v = %s \\times 10^{-3}\\text{ m}^3/\\text{mol}$ e $b = %s \\times 10^{-3}\\text{ m}^3/\\text{mol}$, obtendo $Z = %s$.",
 		fmtClean(vL), fmtFloat2(bL), ans,
 	)
 	return mkProblem(cid, "vdw_compressibility", kp, q, ans, ex, physMeta{
 		unit:           "1",
 		dimension:      "1",
-		signConvention: "Z = 1 ideal, Z < 1 attraction-dominated, Z > 1 repulsion-dominated",
+		signConvention: "Z = 1 ideal, Z < 1 domínio de atração, Z > 1 domínio de repulsão",
 		coordinates:    "(v, T)",
-		modelValidity:  "single-phase van der Waals fluid with v > b",
-		limitingCase:   "v -> infinity gives Z -> 1",
+		modelValidity:  "fluido de van der Waals monofásico com v > b",
+		limitingCase:   "v -> infinito resulta em Z -> 1",
 	}, map[string]string{
 		"a":  fmtFloat2(aVal),
 		"bL": fmtFloat2(bL),
@@ -281,20 +281,20 @@ func genVDWKP3(cid string, kp int) generator.Problem {
 	tB := aVal / (gasR * bM3)
 	ans := fmtFloat2(tB)
 	q := fmt.Sprintf(
-		"A real gas has van der Waals constants $a = %s$ Pa·m⁶/mol² and $b = %s$ L/mol. Using $R = 8.314$ J/(mol·K), find its Boyle temperature $T_B = \\frac{a}{Rb}$ in K. Round to 2 decimal places.",
+		"Um gás real tem constantes de van der Waals $a = %s$ Pa·m⁶/mol² e $b = %s$ L/mol. Usando $R = 8.314$ J/(mol·K), encontre sua temperatura de Boyle $T_B = \\frac{a}{Rb}$ em K. Arredonde para 2 casas decimais.",
 		fmtFloat2(aVal), fmtClean(bL),
 	)
 	ex := fmt.Sprintf(
-		"With $b = %s \\times 10^{-3}\\text{ m}^3/\\text{mol}$, $T_B = \\frac{%s}{8.314 \\times %s \\times 10^{-3}} = %s$ K.",
+		"Com $b = %s \\times 10^{-3}\\text{ m}^3/\\text{mol}$, $T_B = \\frac{%s}{8.314 \\times %s \\times 10^{-3}} = %s$ K.",
 		fmtClean(bL), fmtFloat2(aVal), fmtClean(bL), ans,
 	)
 	return mkProblem(cid, "vdw_boyle_temp", kp, q, ans, ex, physMeta{
 		unit:           "K",
 		dimension:      "Theta",
-		signConvention: "positive Kelvin temperature where second virial coefficient B_2(T_B) = 0",
+		signConvention: "temperatura Kelvin positiva em que o segundo coeficiente do virial B_2(T_B) = 0",
 		coordinates:    "(a, b)",
-		modelValidity:  "low-density virial expansion of van der Waals fluid",
-		limitingCase:   "T > T_B gives B_2 > 0; T < T_B gives B_2 < 0",
+		modelValidity:  "expansão do virial a baixa densidade do fluido de van der Waals",
+		limitingCase:   "T > T_B resulta em B_2 > 0; T < T_B resulta em B_2 < 0",
 	}, map[string]string{
 		"a":  fmtFloat2(aVal),
 		"bL": fmtClean(bL),
@@ -314,20 +314,20 @@ func genQuasistaticWorkKP1(cid string, kp int) generator.Problem {
 	wJ := pKPa * (v2 - v1)
 	ans := strconv.Itoa(wJ)
 	q := fmt.Sprintf(
-		"A gas undergoes a quasistatic isobaric process at constant pressure %d kPa as its volume changes from %d L to %d L. Find the work $W = P\\Delta V$ done by the gas in J.",
+		"Um gás passa por um processo isobárico quase-estático a pressão constante de %d kPa enquanto seu volume varia de %d L para %d L. Encontre o trabalho $W = P\\Delta V$ realizado pelo gás em J.",
 		pKPa, v1, v2,
 	)
 	ex := fmt.Sprintf(
-		"Since $1\\text{ kPa}\\cdot\\text{L} = 1\\text{ J}$, $W = %d \\times (%d - %d) = %s$ J.",
+		"Como $1\\text{ kPa}\\cdot\\text{L} = 1\\text{ J}$, $W = %d \\times (%d - %d) = %s$ J.",
 		pKPa, v2, v1, ans,
 	)
 	return mkProblem(cid, "work_isobaric", kp, q, ans, ex, physMeta{
 		unit:           "J",
 		dimension:      "M L^2 T^-2",
-		signConvention: "W = int P dV > 0 for expansion, W < 0 for compression",
+		signConvention: "W = int P dV > 0 para expansão, W < 0 para compressão",
 		coordinates:    "(P, V)",
-		modelValidity:  "quasistatic mechanical equilibrium at constant pressure",
-		limitingCase:   "V2 -> V1 gives W -> 0",
+		modelValidity:  "equilíbrio mecânico quase-estático a pressão constante",
+		limitingCase:   "V2 -> V1 resulta em W -> 0",
 	}, map[string]string{
 		"P":  strconv.Itoa(pKPa),
 		"V1": strconv.Itoa(v1),
@@ -347,20 +347,20 @@ func genQuasistaticWorkKP2(cid string, kp int) generator.Problem {
 	wJ := (p1 + p2) * (v2 - v1) / 2
 	ans := strconv.Itoa(wJ)
 	q := fmt.Sprintf(
-		"Along a straight line on a $P$-$V$ indicator diagram, a gas expands quasistatically from (%d L, %d kPa) to (%d L, %d kPa). Compute the work done by the gas in J.",
+		"Ao longo de uma reta em um diagrama indicador $P$-$V$, um gás se expande quase-estaticamente de (%d L, %d kPa) para (%d L, %d kPa). Calcule o trabalho realizado pelo gás em J.",
 		v1, p1, v2, p2,
 	)
 	ex := fmt.Sprintf(
-		"The trapezoidal area gives $W = \\frac{1}{2}(%d + %d)(%d - %d) = %s$ J.",
+		"A área do trapézio dá $W = \\frac{1}{2}(%d + %d)(%d - %d) = %s$ J.",
 		p1, p2, v2, v1, ans,
 	)
 	return mkProblem(cid, "work_linear_pv", kp, q, ans, ex, physMeta{
 		unit:           "J",
 		dimension:      "M L^2 T^-2",
-		signConvention: "W = int P dV > 0 for expansion",
+		signConvention: "W = int P dV > 0 para expansão",
 		coordinates:    "(P, V)",
-		modelValidity:  "quasistatic linear path between equilibrium states",
-		limitingCase:   "P1 = P2 reduces to isobaric work P Delta V",
+		modelValidity:  "caminho linear quase-estático entre estados de equilíbrio",
+		limitingCase:   "P1 = P2 reduz ao trabalho isobárico P Delta V",
 	}, map[string]string{
 		"P1": strconv.Itoa(p1),
 		"P2": strconv.Itoa(p2),
@@ -385,20 +385,20 @@ func genQuasistaticWorkKP3(cid string, kp int) generator.Problem {
 	}
 	ans := strconv.Itoa(wNet)
 	q := fmt.Sprintf(
-		"A gas executes a %s rectangular cycle on a $P$-$V$ diagram bounded by pressures %d kPa and %d kPa and volumes %d L and %d L. Find the net work $W_{\\text{cycle}}$ done by the gas per cycle in J.",
+		"Um gás executa um ciclo retangular %s em um diagrama $P$-$V$ limitado pelas pressões %d kPa e %d kPa e pelos volumes %d L e %d L. Encontre o trabalho líquido $W_{\\text{cycle}}$ realizado pelo gás por ciclo em J.",
 		dir, pLo, pHi, vLo, vHi,
 	)
 	ex := fmt.Sprintf(
-		"The enclosed area is $(%d - %d)(%d - %d) = %d$ J. Because the loop runs %s, $W_{\\text{cycle}} = %s$ J.",
+		"A área delimitada é $(%d - %d)(%d - %d) = %d$ J. Como o ciclo percorre %s, $W_{\\text{cycle}} = %s$ J.",
 		pHi, pLo, vHi, vLo, area, dir, ans,
 	)
 	return mkProblem(cid, "work_cycle_rect", kp, q, ans, ex, physMeta{
 		unit:           "J",
 		dimension:      "M L^2 T^-2",
-		signConvention: "W_cycle = oint P dV > 0 clockwise, < 0 counterclockwise",
+		signConvention: "W_cycle = oint P dV > 0 no sentido horário, < 0 no sentido anti-horário",
 		coordinates:    "(P, V)",
-		modelValidity:  "closed quasistatic cycle on an indicator diagram",
-		limitingCase:   "zero enclosed area yields W_cycle = 0",
+		modelValidity:  "ciclo quase-estático fechado em um diagrama indicador",
+		limitingCase:   "área delimitada nula resulta em W_cycle = 0",
 	}, map[string]string{
 		"Plo": strconv.Itoa(pLo),
 		"Phi": strconv.Itoa(pHi),
@@ -423,20 +423,20 @@ func genFirstLawKP1(cid string, kp int) generator.Problem {
 	dU := qVal - wVal
 	ans := strconv.Itoa(dU)
 	q := fmt.Sprintf(
-		"During a thermodynamic process, a closed system has heat transfer $Q = %d$ J (positive into the system) and performs work $W = %d$ J (positive by the system). Using $\\Delta U = Q - W$, find $\\Delta U$ in J.",
+		"Durante um processo termodinâmico, um sistema fechado tem transferência de calor $Q = %d$ J (positivo para dentro do sistema) e realiza trabalho $W = %d$ J (positivo pelo sistema). Usando $\\Delta U = Q - W$, encontre $\\Delta U$ em J.",
 		qVal, wVal,
 	)
 	ex := fmt.Sprintf(
-		"Substituting into the first law gives $\\Delta U = Q - W = %d - (%d) = %s$ J.",
+		"Substituindo na primeira lei, obtém-se $\\Delta U = Q - W = %d - (%d) = %s$ J.",
 		qVal, wVal, ans,
 	)
 	return mkProblem(cid, "first_law_balance", kp, q, ans, ex, physMeta{
 		unit:           "J",
 		dimension:      "M L^2 T^-2",
-		signConvention: "Delta U = Q - W (Q in, W by system)",
+		signConvention: "Delta U = Q - W (Q entra, W sai do sistema)",
 		coordinates:    "(U, Q, W)",
-		modelValidity:  "closed macroscopic system (reversible or irreversible)",
-		limitingCase:   "Q = 0 gives Delta U = -W; W = 0 gives Delta U = Q",
+		modelValidity:  "sistema macroscópico fechado (reversível ou irreversível)",
+		limitingCase:   "Q = 0 resulta em Delta U = -W; W = 0 resulta em Delta U = Q",
 	}, map[string]string{
 		"Q": strconv.Itoa(qVal),
 		"W": strconv.Itoa(wVal),
@@ -454,20 +454,20 @@ func genFirstLawKP2(cid string, kp int) generator.Problem {
 	qB := qA - wA + wB
 	ans := strconv.Itoa(qB)
 	q := fmt.Sprintf(
-		"Along path A from state 1 to state 2, a gas absorbs %d J of heat and does %d J of work. Along path B between the same two states, the gas does %d J of work. How much heat $Q_B$ in J does the gas absorb along path B?",
+		"Ao longo do caminho A do estado 1 ao estado 2, um gás absorve %d J de calor e realiza %d J de trabalho. Ao longo do caminho B entre os mesmos dois estados, o gás realiza %d J de trabalho. Quanto calor $Q_B$ em J o gás absorve ao longo do caminho B?",
 		qA, wA, wB,
 	)
 	ex := fmt.Sprintf(
-		"Internal energy is path independent, so $\\Delta U = %d - %d = %d$ J. Then $Q_B = \\Delta U + W_B = %d + %d = %s$ J.",
+		"A energia interna é independente do caminho, então $\\Delta U = %d - %d = %d$ J. Logo $Q_B = \\Delta U + W_B = %d + %d = %s$ J.",
 		qA, wA, qA-wA, qA-wA, wB, ans,
 	)
 	return mkProblem(cid, "first_law_path_indep", kp, q, ans, ex, physMeta{
 		unit:           "J",
 		dimension:      "M L^2 T^-2",
-		signConvention: "Delta U = Q - W with state-function U",
+		signConvention: "Delta U = Q - W com U função de estado",
 		coordinates:    "(Q_A, W_A, W_B)",
-		modelValidity:  "any two paths sharing identical initial and final equilibrium states",
-		limitingCase:   "W_B = W_A implies Q_B = Q_A",
+		modelValidity:  "quaisquer dois caminhos que compartilham estados de equilíbrio inicial e final idênticos",
+		limitingCase:   "W_B = W_A implica Q_B = Q_A",
 	}, map[string]string{
 		"QA": strconv.Itoa(qA),
 		"WA": strconv.Itoa(wA),
@@ -486,20 +486,20 @@ func genFirstLawKP3(cid string, kp int) generator.Problem {
 	q3 := wNet - q1 - q2
 	ans := strconv.Itoa(q3)
 	q := fmt.Sprintf(
-		"A closed three-step thermodynamic cycle produces net work $W_{\\text{net}} = %d$ J. The heat transfers during the first two steps are $Q_1 = %d$ J and $Q_2 = %d$ J. Find the third-step heat transfer $Q_3$ in J.",
+		"Um ciclo termodinâmico fechado de três etapas produz trabalho líquido $W_{\\text{net}} = %d$ J. As transferências de calor durante as duas primeiras etapas são $Q_1 = %d$ J e $Q_2 = %d$ J. Encontre a transferência de calor da terceira etapa $Q_3$ em J.",
 		wNet, q1, q2,
 	)
 	ex := fmt.Sprintf(
-		"Over a closed cycle $\\Delta U_{\\text{cycle}} = 0$, so $Q_1 + Q_2 + Q_3 = W_{\\text{net}}$. Hence $Q_3 = %d - %d - (%d) = %s$ J.",
+		"Em um ciclo fechado $\\Delta U_{\\text{cycle}} = 0$, então $Q_1 + Q_2 + Q_3 = W_{\\text{net}}$. Portanto $Q_3 = %d - %d - (%d) = %s$ J.",
 		wNet, q1, q2, ans,
 	)
 	return mkProblem(cid, "first_law_cycle", kp, q, ans, ex, physMeta{
 		unit:           "J",
 		dimension:      "M L^2 T^-2",
-		signConvention: "sum Q_i = W_net over a closed cycle",
+		signConvention: "soma Q_i = W_net em um ciclo fechado",
 		coordinates:    "(Q_1, Q_2, W_net)",
-		modelValidity:  "any closed cycle returning to its initial equilibrium state",
-		limitingCase:   "W_net = 0 requires sum Q_i = 0",
+		modelValidity:  "qualquer ciclo fechado que retorna ao seu estado de equilíbrio inicial",
+		limitingCase:   "W_net = 0 exige soma Q_i = 0",
 	}, map[string]string{
 		"Q1":   strconv.Itoa(q1),
 		"Q2":   strconv.Itoa(q2),
@@ -516,25 +516,25 @@ func genHeatCapKP1(cid string, kp int) generator.Problem {
 	mode := pickInt([]int{5, 7})
 	gasName := "monatomic"
 	if mode == 7 {
-		gasName = "rigid diatomic"
+		gasName = "diatômico rígido"
 	}
 	qP := float64(n) * (float64(mode) / 2.0) * gasR * float64(dT)
 	ans := fmtFloat2(qP)
 	q := fmt.Sprintf(
-		"A sample of %d mol of a %s ideal gas ($C_P = \\frac{%d}{2}R$) is heated at constant pressure by $\\Delta T = %d$ K. Using $R = 8.314$ J/(mol·K), find the heat absorbed $Q_P$ in J. Round to 2 decimal places.",
+		"Uma amostra de %d mol de um gás ideal %s ($C_P = \\frac{%d}{2}R$) é aquecida a pressão constante por $\\Delta T = %d$ K. Usando $R = 8.314$ J/(mol·K), encontre o calor absorvido $Q_P$ em J. Arredonde para 2 casas decimais.",
 		n, gasName, mode, dT,
 	)
 	ex := fmt.Sprintf(
-		"At constant pressure, $Q_P = n C_P \\Delta T = %d \\times \\frac{%d}{2}(8.314) \\times %d = %s$ J.",
+		"A pressão constante, $Q_P = n C_P \\Delta T = %d \\times \\frac{%d}{2}(8.314) \\times %d = %s$ J.",
 		n, mode, dT, ans,
 	)
 	return mkProblem(cid, "heat_cap_isobaric", kp, q, ans, ex, physMeta{
 		unit:           "J",
 		dimension:      "M L^2 T^-2",
-		signConvention: "Q_P > 0 for heating (Delta T > 0)",
+		signConvention: "Q_P > 0 para aquecimento (Delta T > 0)",
 		coordinates:    "(n, C_P, Delta T)",
-		modelValidity:  "ideal gas with constant molar heat capacity over Delta T",
-		limitingCase:   "Delta T -> 0 gives Q_P -> 0",
+		modelValidity:  "gás ideal com capacidade térmica molar constante ao longo de Delta T",
+		limitingCase:   "Delta T -> 0 dá Q_P -> 0",
 	}, map[string]string{
 		"n":    strconv.Itoa(n),
 		"mode": strconv.Itoa(mode),
@@ -549,20 +549,20 @@ func genHeatCapKP2(cid string, kp int) generator.Problem {
 	ans := fmtFloat2(gamma)
 	cvStr := fmtClean(cvVal)
 	q := fmt.Sprintf(
-		"An ideal gas has molar heat capacity at constant volume $C_V = %s$ J/(mol·K). Using Mayer's relation $C_P - C_V = R$ with $R = 8.314$ J/(mol·K), calculate its adiabatic index $\\gamma = C_P / C_V$. Round to 2 decimal places.",
+		"Um gás ideal tem capacidade térmica molar a volume constante $C_V = %s$ J/(mol·K). Usando a relação de Mayer $C_P - C_V = R$ com $R = 8.314$ J/(mol·K), calcule seu índice adiabático $\\gamma = C_P / C_V$. Arredonde para 2 casas decimais.",
 		cvStr,
 	)
 	ex := fmt.Sprintf(
-		"First $C_P = C_V + R = %s + 8.314 = %s$ J/(mol·K). Then $\\gamma = \\frac{C_P}{C_V} = \\frac{%s}{%s} = %s$.",
+		"Primeiro $C_P = C_V + R = %s + 8.314 = %s$ J/(mol·K). Então $\\gamma = \\frac{C_P}{C_V} = \\frac{%s}{%s} = %s$.",
 		cvStr, fmtFloat2(cvVal+gasR), fmtFloat2(cvVal+gasR), cvStr, ans,
 	)
 	return mkProblem(cid, "heat_cap_mayer_gamma", kp, q, ans, ex, physMeta{
 		unit:           "1",
 		dimension:      "1",
-		signConvention: "gamma = C_P / C_V > 1 for every ideal gas",
+		signConvention: "gamma = C_P / C_V > 1 para todo gás ideal",
 		coordinates:    "(C_V, C_P)",
-		modelValidity:  "ideal gas obeying PV = nRT and U = U(T)",
-		limitingCase:   "C_V -> infinity gives gamma -> 1",
+		modelValidity:  "gás ideal obedecendo PV = nRT e U = U(T)",
+		limitingCase:   "C_V -> infinito dá gamma -> 1",
 	}, map[string]string{
 		"CV": cvStr,
 	})
@@ -577,20 +577,20 @@ func genHeatCapKP3(cid string, kp int) generator.Problem {
 	tF := float64(c1*t1+c2*t2) / float64(c1+c2)
 	ans := fmtFloat2(tF)
 	q := fmt.Sprintf(
-		"Inside an adiabatic calorimeter, body 1 (heat capacity %d J/K at %d K) is placed in thermal contact with body 2 (heat capacity %d J/K at %d K). Find their final equilibrium temperature in K. Round to 2 decimal places.",
+		"Dentro de um calorímetro adiabático, o corpo 1 (capacidade térmica %d J/K a %d K) é colocado em contato térmico com o corpo 2 (capacidade térmica %d J/K a %d K). Encontre a temperatura de equilíbrio final em K. Arredonde para 2 casas decimais.",
 		c1, t1, c2, t2,
 	)
 	ex := fmt.Sprintf(
-		"Energy conservation $C_1(T_f - T_1) + C_2(T_f - T_2) = 0$ gives $T_f = \\frac{%d(%d) + %d(%d)}{%d + %d} = %s$ K.",
+		"A conservação de energia $C_1(T_f - T_1) + C_2(T_f - T_2) = 0$ dá $T_f = \\frac{%d(%d) + %d(%d)}{%d + %d} = %s$ K.",
 		c1, t1, c2, t2, c1, c2, ans,
 	)
 	return mkProblem(cid, "heat_cap_calorimetry", kp, q, ans, ex, physMeta{
 		unit:           "K",
 		dimension:      "Theta",
-		signConvention: "isolated calorimeter Q_ext = 0, W = 0",
+		signConvention: "calorímetro isolado Q_ext = 0, W = 0",
 		coordinates:    "(C_1, T_1, C_2, T_2)",
-		modelValidity:  "constant heat capacities with no phase change or heat leak",
-		limitingCase:   "C_2 >> C_1 yields T_f -> T_2 (heat bath limit)",
+		modelValidity:  "capacidades térmicas constantes sem mudança de fase ou vazamento de calor",
+		limitingCase:   "C_2 >> C_1 resulta em T_f -> T_2 (limite de banho térmico)",
 	}, map[string]string{
 		"C1": strconv.Itoa(c1),
 		"T1": strconv.Itoa(t1),
@@ -612,20 +612,20 @@ func genIsothermalKP1(cid string, kp int) generator.Problem {
 	p2 := float64(p1*v1) / float64(v2)
 	ans := fmtFloat2(p2)
 	q := fmt.Sprintf(
-		"An ideal gas initially at %d kPa and %d L undergoes a reversible isothermal change to volume %d L. Find the final pressure in kPa. Round to 2 decimal places.",
+		"Um gás ideal inicialmente a %d kPa e %d L sofre uma mudança isotérmica reversível para volume %d L. Encontre a pressão final em kPa. Arredonde para 2 casas decimais.",
 		p1, v1, v2,
 	)
 	ex := fmt.Sprintf(
-		"Along an isotherm $P_1 V_1 = P_2 V_2$, so $P_2 = \\frac{%d \\times %d}{%d} = %s$ kPa.",
+		"Ao longo de uma isoterma $P_1 V_1 = P_2 V_2$, então $P_2 = \\frac{%d \\times %d}{%d} = %s$ kPa.",
 		p1, v1, v2, ans,
 	)
 	return mkProblem(cid, "isothermal_boyle", kp, q, ans, ex, physMeta{
 		unit:           "kPa",
 		dimension:      "M L^-1 T^-2",
-		signConvention: "positive absolute pressure and volume",
-		coordinates:    "(P, V) at fixed T",
-		modelValidity:  "ideal gas at constant temperature and mole number",
-		limitingCase:   "V2 -> V1 gives P2 -> P1",
+		signConvention: "pressão absoluta e volume positivos",
+		coordinates:    "(P, V) a T fixo",
+		modelValidity:  "gás ideal a temperatura e número de mols constantes",
+		limitingCase:   "V2 -> V1 dá P2 -> P1",
 	}, map[string]string{
 		"P1": strconv.Itoa(p1),
 		"V1": strconv.Itoa(v1),
@@ -643,20 +643,20 @@ func genIsothermalKP2(cid string, kp int) generator.Problem {
 	wJ := float64(n) * gasR * float64(tK) * math.Log(float64(v2)/float64(v1))
 	ans := fmtFloat2(wJ)
 	q := fmt.Sprintf(
-		"A sample of %d mol of ideal gas expands reversibly and isothermally at %d K from %d L to %d L. Using $R = 8.314$ J/(mol·K), find the work done by the gas in J. Round to 2 decimal places.",
+		"Uma amostra de %d mol de gás ideal se expande reversível e isotermicamente a %d K de %d L para %d L. Usando $R = 8.314$ J/(mol·K), encontre o trabalho realizado pelo gás em J. Arredonde para 2 casas decimais.",
 		n, tK, v1, v2,
 	)
 	ex := fmt.Sprintf(
-		"Reversible isothermal work is $W = nRT\\ln(V_2/V_1) = %d(8.314)(%d)\\ln(%d/%d) = %s$ J.",
+		"O trabalho isotérmico reversível é $W = nRT\\ln(V_2/V_1) = %d(8.314)(%d)\\ln(%d/%d) = %s$ J.",
 		n, tK, v2, v1, ans,
 	)
 	return mkProblem(cid, "isothermal_work", kp, q, ans, ex, physMeta{
 		unit:           "J",
 		dimension:      "M L^2 T^-2",
-		signConvention: "W = Q = n R T ln(V2/V1) > 0 for expansion",
+		signConvention: "W = Q = n R T ln(V2/V1) > 0 para expansão",
 		coordinates:    "(n, T, V_1, V_2)",
-		modelValidity:  "reversible isothermal process of an ideal gas (Delta U = 0)",
-		limitingCase:   "V2 -> V1 gives W -> 0",
+		modelValidity:  "processo isotérmico reversível de um gás ideal (Delta U = 0)",
+		limitingCase:   "V2 -> V1 resulta em W -> 0",
 	}, map[string]string{
 		"n":  strconv.Itoa(n),
 		"T":  strconv.Itoa(tK),
@@ -674,20 +674,20 @@ func genIsothermalKP3(cid string, kp int) generator.Problem {
 	dVL := -float64(vL) * float64(dPKPa) / float64(pKPa)
 	ans := fmtFloat2(dVL)
 	q := fmt.Sprintf(
-		"An ideal gas at %d kPa occupies %d L. Using its isothermal compressibility $\\kappa_T = 1/P$, estimate the linear volume change $\\Delta V \\approx -\\kappa_T V \\Delta P$ in L when pressure increases isothermally by %d kPa. Round to 2 decimal places.",
+		"Um gás ideal a %d kPa ocupa %d L. Usando sua compressibilidade isotérmica $\\kappa_T = 1/P$, estime a variação linear de volume $\\Delta V \\approx -\\kappa_T V \\Delta P$ em L quando a pressão aumenta isotermicamente em %d kPa. Arredonde para 2 casas decimais.",
 		pKPa, vL, dPKPa,
 	)
 	ex := fmt.Sprintf(
-		"With $\\kappa_T = 1/%d\\text{ kPa}^{-1}$, $\\Delta V \\approx -\\frac{%d}{%d}(%d) = %s$ L.",
+		"Com $\\kappa_T = 1/%d\\text{ kPa}^{-1}$, $\\Delta V \\approx -\\frac{%d}{%d}(%d) = %s$ L.",
 		pKPa, vL, pKPa, dPKPa, ans,
 	)
 	return mkProblem(cid, "isothermal_compressibility", kp, q, ans, ex, physMeta{
 		unit:           "L",
 		dimension:      "L^3",
-		signConvention: "kappa_T = -(1/V)(dV/dP)_T > 0 so dP > 0 gives dV < 0",
-		coordinates:    "(P, V) at fixed T",
-		modelValidity:  "small isothermal perturbation dP << P of an ideal gas",
-		limitingCase:   "dP -> 0 gives dV -> 0",
+		signConvention: "kappa_T = -(1/V)(dV/dP)_T > 0, então dP > 0 implica dV < 0",
+		coordinates:    "(P, V) a T fixo",
+		modelValidity:  "pequena perturbação isotérmica dP << P de um gás ideal",
+		limitingCase:   "dP -> 0 implica dV -> 0",
 	}, map[string]string{
 		"P":  strconv.Itoa(pKPa),
 		"V":  strconv.Itoa(vL),
@@ -710,20 +710,20 @@ func genAdiabaticKP1(cid string, kp int) generator.Problem {
 	ans := fmtFloat2(t2)
 	gStr := fmtClean(gamma)
 	q := fmt.Sprintf(
-		"An ideal gas with $\\gamma = %s$ initially at %d K and %d L undergoes a reversible adiabatic process to volume %d L. Find the final temperature in K. Round to 2 decimal places.",
+		"Um gás ideal com $\\gamma = %s$ inicialmente a %d K e %d L sofre um processo adiabático reversível até o volume de %d L. Encontre a temperatura final em K. Arredonde para 2 casas decimais.",
 		gStr, t1, v1, v2,
 	)
 	ex := fmt.Sprintf(
-		"Using $T_2 = T_1 (V_1/V_2)^{\\gamma - 1} = %d(%d/%d)^{%s - 1} = %s$ K.",
+		"Usando $T_2 = T_1 (V_1/V_2)^{\\gamma - 1} = %d(%d/%d)^{%s - 1} = %s$ K.",
 		t1, v1, v2, gStr, ans,
 	)
 	return mkProblem(cid, "adiabatic_temp_scale", kp, q, ans, ex, physMeta{
 		unit:           "K",
 		dimension:      "Theta",
-		signConvention: "reversible adiabatic (Q = 0, Delta S = 0)",
+		signConvention: "adiabático reversível (Q = 0, Delta S = 0)",
 		coordinates:    "(T, V)",
-		modelValidity:  "reversible adiabatic ideal gas with constant gamma",
-		limitingCase:   "gamma -> 1 recovers isothermal T2 = T1",
+		modelValidity:  "gás ideal adiabático reversível com gama constante",
+		limitingCase:   "gama -> 1 recupera o caso isotérmico T2 = T1",
 	}, map[string]string{
 		"T1":    strconv.Itoa(t1),
 		"V1":    strconv.Itoa(v1),
@@ -747,20 +747,20 @@ func genAdiabaticKP2(cid string, kp int) generator.Problem {
 	ans := fmtFloat2(wJ)
 	gStr := fmtClean(gamma)
 	q := fmt.Sprintf(
-		"An ideal gas with $\\gamma = %s$ undergoes a reversible adiabatic transition from (%d kPa, %d L) to (%d kPa, %d L). Compute the work done by the gas in J. Round to 2 decimal places.",
+		"Um gás ideal com $\\gamma = %s$ sofre uma transição adiabática reversível de (%d kPa, %d L) para (%d kPa, %d L). Calcule o trabalho realizado pelo gás em J. Arredonde para 2 casas decimais.",
 		gStr, p1, v1, p2, v2,
 	)
 	ex := fmt.Sprintf(
-		"For a reversible adiabat, $W = \\frac{P_1 V_1 - P_2 V_2}{\\gamma - 1} = \\frac{%d(%d) - %d(%d)}{%s - 1} = %s$ J.",
+		"Para uma adiabática reversível, $W = \\frac{P_1 V_1 - P_2 V_2}{\\gamma - 1} = \\frac{%d(%d) - %d(%d)}{%s - 1} = %s$ J.",
 		p1, v1, p2, v2, gStr, ans,
 	)
 	return mkProblem(cid, "adiabatic_work", kp, q, ans, ex, physMeta{
 		unit:           "J",
 		dimension:      "M L^2 T^-2",
-		signConvention: "W = -Delta U > 0 during adiabatic expansion cooling",
+		signConvention: "W = -Delta U > 0 durante o resfriamento por expansão adiabática",
 		coordinates:    "(P, V)",
-		modelValidity:  "adiabatic ideal gas with constant adiabatic index gamma",
-		limitingCase:   "P1 V1 = P2 V2 implies Delta T = 0 and W = 0",
+		modelValidity:  "gás ideal adiabático com índice adiabático gama constante",
+		limitingCase:   "P1 V1 = P2 V2 implica Delta T = 0 e W = 0",
 	}, map[string]string{
 		"P1":    strconv.Itoa(p1),
 		"V1":    strconv.Itoa(v1),
@@ -778,20 +778,20 @@ func genAdiabaticKP3(cid string, kp int) generator.Problem {
 	ans := fmtFloat2(cN)
 	nStr := fmtClean(nPoly)
 	q := fmt.Sprintf(
-		"An ideal gas with molar heat capacity $C_V = %d$ J/(mol·K) follows a polytropic process $P V^n = \\text{const}$ with exponent $n = %s$. Using $R = 8.314$ J/(mol·K), find its polytropic molar heat capacity $C_n = C_V + \\frac{R}{1 - n}$ in J/(mol·K). Round to 2 decimal places.",
+		"Um gás ideal com capacidade térmica molar $C_V = %d$ J/(mol·K) segue um processo politrópico $P V^n = \\text{const}$ com expoente $n = %s$. Usando $R = 8.314$ J/(mol·K), encontre sua capacidade térmica molar politrópica $C_n = C_V + \\frac{R}{1 - n}$ em J/(mol·K). Arredonde para 2 casas decimais.",
 		cvInt, nStr,
 	)
 	ex := fmt.Sprintf(
-		"Substituting gives $C_n = %d + \\frac{8.314}{1 - %s} = %s$ J/(mol·K).",
+		"Substituindo, obtém-se $C_n = %d + \\frac{8.314}{1 - %s} = %s$ J/(mol·K).",
 		cvInt, nStr, ans,
 	)
 	return mkProblem(cid, "adiabatic_polytropic_cn", kp, q, ans, ex, physMeta{
 		unit:           "J/(mol*K)",
 		dimension:      "M L^2 T^-2 N^-1 Theta^-1",
-		signConvention: "C_n can be negative when 1 < n < gamma",
+		signConvention: "C_n pode ser negativo quando 1 < n < gama",
 		coordinates:    "(C_V, n)",
-		modelValidity:  "ideal gas undergoing reversible polytropic path PV^n = const with n != 1",
-		limitingCase:   "n = 0 gives C_P; n = gamma gives C_n = 0",
+		modelValidity:  "gás ideal sofrendo caminho politrópico reversível PV^n = const com n != 1",
+		limitingCase:   "n = 0 dá C_P; n = gama dá C_n = 0",
 	}, map[string]string{
 		"CV": strconv.Itoa(cvInt),
 		"n":  nStr,
@@ -810,20 +810,20 @@ func genEnthalpyKP1(cid string, kp int) generator.Problem {
 	dH := dU + p2*v2 - p1*v1
 	ans := strconv.Itoa(dH)
 	q := fmt.Sprintf(
-		"A thermodynamic system transitions from (%d kPa, %d L) to (%d kPa, %d L) with an internal energy change $\\Delta U = %d$ J. Compute its enthalpy change $\\Delta H = \\Delta U + \\Delta(PV)$ in J.",
+		"Um sistema termodinâmico transita de (%d kPa, %d L) para (%d kPa, %d L) com uma variação de energia interna $\\Delta U = %d$ J. Calcule sua variação de entalpia $\\Delta H = \\Delta U + \\Delta(PV)$ em J.",
 		p1, v1, p2, v2, dU,
 	)
 	ex := fmt.Sprintf(
-		"Since $1\\text{ kPa}\\cdot\\text{L} = 1\\text{ J}$, $\\Delta(PV) = %d(%d) - %d(%d) = %d$ J. Thus $\\Delta H = %d + (%d) = %s$ J.",
+		"Como $1\\text{ kPa}\\cdot\\text{L} = 1\\text{ J}$, $\\Delta(PV) = %d(%d) - %d(%d) = %d$ J. Assim, $\\Delta H = %d + (%d) = %s$ J.",
 		p2, v2, p1, v1, p2*v2-p1*v1, dU, p2*v2-p1*v1, ans,
 	)
 	return mkProblem(cid, "enthalpy_delta_h", kp, q, ans, ex, physMeta{
 		unit:           "J",
 		dimension:      "M L^2 T^-2",
-		signConvention: "H = U + PV with positive pressure and volume",
+		signConvention: "H = U + PV com pressão e volume positivos",
 		coordinates:    "(U, P, V)",
-		modelValidity:  "any equilibrium state transition of a hydrostatic fluid",
-		limitingCase:   "constant volume and pressure gives Delta H = Delta U",
+		modelValidity:  "qualquer transição de estado de equilíbrio de um fluido hidrostático",
+		limitingCase:   "volume e pressão constantes dão Delta H = Delta U",
 	}, map[string]string{
 		"dU": strconv.Itoa(dU),
 		"P1": strconv.Itoa(p1),
@@ -848,20 +848,20 @@ func genEnthalpyKP2(cid string, kp int) generator.Problem {
 	ans := fmtFloat2(t2)
 	muStr := fmtClean(mu)
 	q := fmt.Sprintf(
-		"A real gas at %d K and %d MPa is throttled adiabatically through a porous plug to %d MPa. Its Joule-Thomson coefficient is $\\mu_{\\text{JT}} = %s$ K/MPa. Estimate the final temperature in K using $\\Delta T \\approx \\mu_{\\text{JT}}\\Delta P$. Round to 2 decimal places.",
+		"Um gás real a %d K e %d MPa é estrangulado adiabaticamente através de um tampão poroso até %d MPa. Seu coeficiente de Joule-Thomson é $\\mu_{\\text{JT}} = %s$ K/MPa. Estime a temperatura final em K usando $\\Delta T \\approx \\mu_{\\text{JT}}\\Delta P$. Arredonde para 2 casas decimais.",
 		t1, p1, p2, muStr,
 	)
 	ex := fmt.Sprintf(
-		"With $\\Delta P = %d - %d = %d$ MPa, $\\Delta T = (%s)(%d) = %s$ K, so $T_2 = %d + (%s) = %s$ K.",
+		"Com $\\Delta P = %d - %d = %d$ MPa, $\\Delta T = (%s)(%d) = %s$ K, então $T_2 = %d + (%s) = %s$ K.",
 		p2, p1, p2-p1, muStr, p2-p1, fmtFloat2(mu*float64(p2-p1)), t1, fmtFloat2(mu*float64(p2-p1)), ans,
 	)
 	return mkProblem(cid, "enthalpy_jt_temp", kp, q, ans, ex, physMeta{
 		unit:           "K",
 		dimension:      "Theta",
-		signConvention: "Delta P = P2 - P1 < 0 for throttling; mu_JT > 0 cools",
-		coordinates:    "(T, P) at constant H",
-		modelValidity:  "steady adiabatic throttling over a moderate pressure drop",
-		limitingCase:   "ideal gas has mu_JT = 0 so T2 = T1",
+		signConvention: "Delta P = P2 - P1 < 0 para estrangulamento; mu_JT > 0 resfria",
+		coordinates:    "(T, P) a H constante",
+		modelValidity:  "estrangulamento adiabático em regime estacionário com queda de pressão moderada",
+		limitingCase:   "gás ideal tem mu_JT = 0, então T2 = T1",
 	}, map[string]string{
 		"T1": strconv.Itoa(t1),
 		"P1": strconv.Itoa(p1),
@@ -879,20 +879,20 @@ func genEnthalpyKP3(cid string, kp int) generator.Problem {
 	tInv := 2.0 * aVal / (gasR * bL * 1e-3)
 	ans := fmtFloat2(tInv)
 	q := fmt.Sprintf(
-		"A van der Waals gas has parameters $a = %s$ Pa·m⁶/mol² and $b = %s$ L/mol. Using $R = 8.314$ J/(mol·K), calculate its maximum Joule-Thomson inversion temperature $T_{\\text{inv}} = \\frac{2a}{Rb}$ in K. Round to 2 decimal places.",
+		"Um gás de van der Waals tem parâmetros $a = %s$ Pa·m⁶/mol² e $b = %s$ L/mol. Usando $R = 8.314$ J/(mol·K), calcule sua temperatura máxima de inversão de Joule-Thomson $T_{\\text{inv}} = \\frac{2a}{Rb}$ em K. Arredonde para 2 casas decimais.",
 		fmtFloat2(aVal), fmtClean(bL),
 	)
 	ex := fmt.Sprintf(
-		"Converting $b = %s \\times 10^{-3}\\text{ m}^3/\\text{mol}$ gives $T_{\\text{inv}} = \\frac{2(%s)}{8.314 \\times %s \\times 10^{-3}} = %s$ K.",
+		"Convertendo $b = %s \\times 10^{-3}\\text{ m}^3/\\text{mol}$, obtém-se $T_{\\text{inv}} = \\frac{2(%s)}{8.314 \\times %s \\times 10^{-3}} = %s$ K.",
 		fmtClean(bL), fmtFloat2(aVal), fmtClean(bL), ans,
 	)
 	return mkProblem(cid, "enthalpy_jt_inversion", kp, q, ans, ex, physMeta{
 		unit:           "K",
 		dimension:      "Theta",
-		signConvention: "T < T_inv cools upon throttling, T > T_inv warms",
+		signConvention: "T < T_inv resfria ao ser estrangulado, T > T_inv aquece",
 		coordinates:    "(a, b)",
-		modelValidity:  "low-pressure van der Waals inversion limit",
-		limitingCase:   "T_inv = 2 T_B = (27/4) T_c for van der Waals gas",
+		modelValidity:  "limite de inversão de van der Waals a baixa pressão",
+		limitingCase:   "T_inv = 2 T_B = (27/4) T_c para gás de van der Waals",
 	}, map[string]string{
 		"a":  fmtFloat2(aVal),
 		"bL": fmtClean(bL),
@@ -912,20 +912,20 @@ func genHeatTransferKP1(cid string, kp int) generator.Problem {
 	qDot := float64(kVal) * aVal * float64(t1-t2) / (float64(lCm) / 100.0)
 	ans := fmtFloat2(qDot)
 	q := fmt.Sprintf(
-		"A flat solid wall of thickness %d cm, area %s m² and thermal conductivity %d W/(m·K) has faces maintained at %d K and %d K. Compute the steady conductive heat current $\\dot{Q}$ in W. Round to 2 decimal places.",
+		"Uma parede sólida plana de espessura %d cm, área %s m² e condutividade térmica %d W/(m·K) tem faces mantidas a %d K e %d K. Calcule a corrente de calor condutiva em regime estacionário $\\dot{Q}$ em W. Arredonde para 2 casas decimais.",
 		lCm, fmtClean(aVal), kVal, t1, t2,
 	)
 	ex := fmt.Sprintf(
-		"With $L = %s$ m, Fourier's law gives $\\dot{Q} = \\frac{kA(T_1 - T_2)}{L} = \\frac{%d(%s)(%d - %d)}{%s} = %s$ W.",
+		"Com $L = %s$ m, a lei de Fourier dá $\\dot{Q} = \\frac{kA(T_1 - T_2)}{L} = \\frac{%d(%s)(%d - %d)}{%s} = %s$ W.",
 		fmtClean(float64(lCm)/100.0), kVal, fmtClean(aVal), t1, t2, fmtClean(float64(lCm)/100.0), ans,
 	)
 	return mkProblem(cid, "heat_transfer_fourier", kp, q, ans, ex, physMeta{
 		unit:           "W",
 		dimension:      "M L^2 T^-3",
-		signConvention: "positive heat current from higher T1 to lower T2",
+		signConvention: "corrente de calor positiva do T1 mais alto para o T2 mais baixo",
 		coordinates:    "(x, T)",
-		modelValidity:  "1D steady-state conduction with constant k and no internal sources",
-		limitingCase:   "T1 -> T2 gives Qdot -> 0",
+		modelValidity:  "condução unidimensional em regime estacionário com k constante e sem fontes internas",
+		limitingCase:   "T1 -> T2 dá Qdot -> 0",
 	}, map[string]string{
 		"k":   strconv.Itoa(kVal),
 		"A":   fmtClean(aVal),
@@ -949,20 +949,20 @@ func genHeatTransferKP2(cid string, kp int) generator.Problem {
 	qDot := aVal * float64(t1-tInf) / rPerA
 	ans := fmtFloat2(qDot)
 	q := fmt.Sprintf(
-		"A wall of area %s m², thickness %d cm and conductivity %d W/(m·K) has its inner face at %d K while its outer face loses heat by convection ($h = %d$ W/(m²·K)) to air at %d K. Compute the steady heat loss rate in W. Round to 2 decimal places.",
+		"Uma parede de área %s m², espessura %d cm e condutividade %d W/(m·K) tem sua face interna a %d K, enquanto sua face externa perde calor por convecção ($h = %d$ W/(m²·K)) para o ar a %d K. Calcule a taxa de perda de calor em regime estacionário em W. Arredonde para 2 casas decimais.",
 		fmtClean(aVal), lCm, kVal, t1, hVal, tInf,
 	)
 	ex := fmt.Sprintf(
-		"Series resistance per unit area is $\\frac{L}{k} + \\frac{1}{h} = \\frac{%s}{%d} + \\frac{1}{%d}$. Dividing $A(T_1 - T_\\infty)$ by this gives $\\dot{Q} = %s$ W.",
+		"A resistência em série por unidade de área é $\\frac{L}{k} + \\frac{1}{h} = \\frac{%s}{%d} + \\frac{1}{%d}$. Dividindo $A(T_1 - T_\\infty)$ por isso, obtém-se $\\dot{Q} = %s$ W.",
 		fmtClean(lM), kVal, hVal, ans,
 	)
 	return mkProblem(cid, "heat_transfer_convection", kp, q, ans, ex, physMeta{
 		unit:           "W",
 		dimension:      "M L^2 T^-3",
-		signConvention: "positive heat current from wall at T1 to ambient fluid at T_inf",
+		signConvention: "corrente de calor positiva da parede a T1 para o fluido ambiente a T_inf",
 		coordinates:    "(R_cond, R_conv)",
-		modelValidity:  "steady 1D series conduction and Newtonian convection",
-		limitingCase:   "h -> infinity eliminates surface resistance and recovers pure conduction",
+		modelValidity:  "condução e convecção newtoniana em série unidimensional em regime estacionário",
+		limitingCase:   "h -> infinito elimina a resistência superficial e recupera a condução pura",
 	}, map[string]string{
 		"A":    fmtClean(aVal),
 		"Lcm":  strconv.Itoa(lCm),
@@ -984,20 +984,20 @@ func genHeatTransferKP3(cid string, kp int) generator.Problem {
 	tau := lM * lM / alpha
 	ans := fmtFloat2(tau)
 	q := fmt.Sprintf(
-		"A solid plate of thickness %d cm has thermal conductivity %d W/(m·K), density %d kg/m³ and specific heat %d J/(kg·K). Compute the characteristic thermal diffusion time $\\tau = L^2 / \\alpha$ in s, where $\\alpha = k / (\\rho c_p)$. Round to 2 decimal places.",
+		"Uma placa sólida de espessura %d cm tem condutividade térmica %d W/(m·K), densidade %d kg/m³ e calor específico %d J/(kg·K). Calcule o tempo característico de difusão térmica $\\tau = L^2 / \\alpha$ em s, onde $\\alpha = k / (\\rho c_p)$. Arredonde para 2 casas decimais.",
 		lCm, kVal, rho, cp,
 	)
 	ex := fmt.Sprintf(
-		"The diffusivity is $\\alpha = \\frac{%d}{%d \\times %d}$ m²/s, so $\\tau = \\frac{(%s)^2}{\\alpha} = %s$ s.",
+		"A difusividade é $\\alpha = \\frac{%d}{%d \\times %d}$ m²/s, então $\\tau = \\frac{(%s)^2}{\\alpha} = %s$ s.",
 		kVal, rho, cp, fmtClean(lM), ans,
 	)
 	return mkProblem(cid, "heat_transfer_diffusion_tau", kp, q, ans, ex, physMeta{
 		unit:           "s",
 		dimension:      "T",
-		signConvention: "positive equilibration timescale tau = L^2 / alpha",
+		signConvention: "escala de tempo de equilíbrio positiva tau = L^2 / alpha",
 		coordinates:    "(L, alpha)",
-		modelValidity:  "homogeneous diffusive solid obeying the linear heat equation",
-		limitingCase:   "L -> 0 gives tau -> 0 quadratically",
+		modelValidity:  "sólido difusivo homogêneo obedecendo à equação do calor linear",
+		limitingCase:   "L -> 0 dá tau -> 0 quadraticamente",
 	}, map[string]string{
 		"Lcm": strconv.Itoa(lCm),
 		"k":   strconv.Itoa(kVal),

@@ -10,16 +10,16 @@ import (
 
 func sourceConcepts() []infoGen {
 	return []infoGen{
-		{id: "info.src.aep", label: "Asymptotic equipartition property", kps: [3]kpFunc{genAEPSelfInfo, genAEPCount, genAEPEmpirical}},
-		{id: "info.src.typical_sets", label: "Typical sets and volume bounds", kps: [3]kpFunc{genTSSelfInfo, genTSSizeBound, genTSSpaceFraction}},
-		{id: "info.src.prefix_codes", label: "Uniquely decodable and prefix-free codes", kps: [3]kpFunc{genPCKraftScaled, genPCExtension, genPCForbidden}},
-		{id: "info.src.kraft_mcmillan", label: "Kraft and McMillan codeword-length inequalities", kps: [3]kpFunc{genKMKraftScaled, genKMExpectedLength, genKMEntropyLower}},
-		{id: "info.src.shannon_source", label: "Shannon's noiseless source coding theorem", kps: [3]kpFunc{genSSUpperBound, genSSBlockBound, genSSIdealLength}},
-		{id: "info.src.huffman_optimality", label: "Optimality and redundancy of Huffman coding", kps: [3]kpFunc{genHuffThree, genHuffFour, genHuffRedundancy}},
-		{id: "info.src.shannon_fano_elias", label: "Shannon-Fano-Elias and arithmetic coding", kps: [3]kpFunc{genSFELength, genSFEMidpoint, genSFEExpected}},
-		{id: "info.src.lempel_ziv", label: "Dictionary parsing and Lempel-Ziv compression", kps: [3]kpFunc{genLZPhrases, genLZCapacity, genLZPointerBits}},
-		{id: "info.src.universal_redundancy", label: "Universal source coding and minimax redundancy", kps: [3]kpFunc{genUREnumerative, genURKTBound, genURKTProb}},
-		{id: "info.src.shannon_source_markov", label: "Block source coding for Markov sources", kps: [3]kpFunc{genSMRate, genSMBlockEntropy, genSMConditional}},
+		{id: "info.src.aep", label: "Propriedade de equipartição assintótica", kps: [3]kpFunc{genAEPSelfInfo, genAEPCount, genAEPEmpirical}},
+		{id: "info.src.typical_sets", label: "Conjuntos típicos e limites de volume", kps: [3]kpFunc{genTSSelfInfo, genTSSizeBound, genTSSpaceFraction}},
+		{id: "info.src.prefix_codes", label: "Códigos unicamente decodificáveis e de prefixo", kps: [3]kpFunc{genPCKraftScaled, genPCExtension, genPCForbidden}},
+		{id: "info.src.kraft_mcmillan", label: "Desigualdades de Kraft e McMillan para comprimentos de palavras-código", kps: [3]kpFunc{genKMKraftScaled, genKMExpectedLength, genKMEntropyLower}},
+		{id: "info.src.shannon_source", label: "Teorema da codificação de fonte sem ruído de Shannon", kps: [3]kpFunc{genSSUpperBound, genSSBlockBound, genSSIdealLength}},
+		{id: "info.src.huffman_optimality", label: "Otimidade e redundância da codificação de Huffman", kps: [3]kpFunc{genHuffThree, genHuffFour, genHuffRedundancy}},
+		{id: "info.src.shannon_fano_elias", label: "Codificação de Shannon-Fano-Elias e aritmética", kps: [3]kpFunc{genSFELength, genSFEMidpoint, genSFEExpected}},
+		{id: "info.src.lempel_ziv", label: "Análise por dicionário e compressão de Lempel-Ziv", kps: [3]kpFunc{genLZPhrases, genLZCapacity, genLZPointerBits}},
+		{id: "info.src.universal_redundancy", label: "Codificação universal de fonte e redundância minimax", kps: [3]kpFunc{genUREnumerative, genURKTBound, genURKTProb}},
+		{id: "info.src.shannon_source_markov", label: "Codificação de fonte em blocos para fontes de Markov", kps: [3]kpFunc{genSMRate, genSMBlockEntropy, genSMConditional}},
 	}
 }
 
@@ -28,8 +28,8 @@ func genAEPSelfInfo(concept string, kp int) generator.Problem {
 	h := limit(1, 20)
 	val := float64(n * h)
 	ans := f2(val)
-	q := fmt.Sprintf("An iid source has entropy %d bits per symbol. A sequence of length %d is typical, so its self-information is approximately nH bits. Compute this self-information in bits. Round to 2 decimal places.", h, n)
-	ex := fmt.Sprintf("The AEP gives minus log2 of the probability of a typical sequence, approximately %d times %d = %s bits.", n, h, ans)
+	q := fmt.Sprintf("Uma fonte iid tem entropia %d bits por símbolo. Uma sequência de comprimento %d é típica, então sua autoinformação é aproximadamente nH bits. Calcule essa autoinformação em bits. Arredonde para 2 casas decimais.", h, n)
+	ex := fmt.Sprintf("A AEP dá menos log2 da probabilidade de uma sequência típica, aproximadamente %d vezes %d = %s bits.", n, h, ans)
 	return mk(concept, "aep_self_info", kp, q, ans, ex, "bits", map[string]string{"n": i2s(n), "h": i2s(h)})
 }
 
@@ -45,8 +45,8 @@ func genAEPCount(concept string, kp int) generator.Problem {
 	exp := n * h
 	val := math.Pow(2, float64(exp))
 	ans := f2(val)
-	q := fmt.Sprintf("An iid source has entropy %d bits per symbol. Estimate the number of typical sequences of length n = %d as 2 to the power nH. Round to 2 decimal places.", h, n)
-	ex := fmt.Sprintf("With nH = %d times %d = %d bits, the typical set contains about 2 raised to the power %d = %s sequences.", n, h, exp, exp, ans)
+	q := fmt.Sprintf("Uma fonte iid tem entropia %d bits por símbolo. Estime o número de sequências típicas de comprimento n = %d como 2 elevado a nH. Arredonde para 2 casas decimais.", h, n)
+	ex := fmt.Sprintf("Com nH = %d vezes %d = %d bits, o conjunto típico contém cerca de 2 elevado a %d = %s sequências.", n, h, exp, exp, ans)
 	return mk(concept, "aep_typical_count", kp, q, ans, ex, "sequences", map[string]string{"n": i2s(n), "h": i2s(h)})
 }
 
@@ -56,8 +56,8 @@ func genAEPEmpirical(concept string, kp int) generator.Problem {
 	h := h2(float64(k) / float64(n))
 	val := float64(n) * h
 	ans := f3(val)
-	q := fmt.Sprintf("A binary sequence of length n = %d has k = %d ones. Compute its empirical typical-set exponent n h2(k/n) in bits. Round to 3 decimal places.", n, k)
-	ex := fmt.Sprintf("The empirical fraction is %d/%d, so h2(k/n) is %.4f bits and multiplying by %d gives %s bits.", k, n, h, n, ans)
+	q := fmt.Sprintf("Uma sequência binária de comprimento n = %d tem k = %d uns. Calcule seu expoente empírico do conjunto típico n h2(k/n) em bits. Arredonde para 3 casas decimais.", n, k)
+	ex := fmt.Sprintf("A fração empírica é %d/%d, então h2(k/n) é %.4f bits e multiplicando por %d obtém-se %s bits.", k, n, h, n, ans)
 	return mk(concept, "aep_empirical_entropy", kp, q, ans, ex, "bits", map[string]string{"n": i2s(n), "k": i2s(k)})
 }
 
@@ -67,8 +67,8 @@ func genTSSelfInfo(concept string, kp int) generator.Problem {
 	eps := 1
 	val := float64(n * (h - eps))
 	ans := f2(val)
-	q := fmt.Sprintf("For typical sequences of length n = %d from a source with entropy H = %d bits and tolerance epsilon = %d, each sequence has probability at most 2 raised to the power -n(H-epsilon). Compute n(H-epsilon) in bits. Round to 2 decimal places.", n, h, eps)
-	ex := fmt.Sprintf("Subtract epsilon from H and multiply by n: %d times (%d-%d) = %s bits.", n, h, eps, ans)
+	q := fmt.Sprintf("Para sequências típicas de comprimento n = %d de uma fonte com entropia H = %d bits e tolerância epsilon = %d, cada sequência tem probabilidade no máximo 2 elevado a -n(H-epsilon). Calcule n(H-epsilon) em bits. Arredonde para 2 casas decimais.", n, h, eps)
+	ex := fmt.Sprintf("Subtraia epsilon de H e multiplique por n: %d vezes (%d-%d) = %s bits.", n, h, eps, ans)
 	return mk(concept, "ts_selfinfo_min", kp, q, ans, ex, "bits", map[string]string{"n": i2s(n), "h": i2s(h), "eps": i2s(eps)})
 }
 
@@ -88,8 +88,8 @@ func genTSSizeBound(concept string, kp int) generator.Problem {
 	exp := n * (h + eps)
 	val := math.Pow(2, float64(exp))
 	ans := f2(val)
-	q := fmt.Sprintf("For typical sequences of length n = %d with entropy H = %d bits and tolerance epsilon = %d, the typical set has size at most 2 raised to the power n(H+epsilon). Compute this upper bound on the number of typical sequences. Round to 2 decimal places.", n, h, eps)
-	ex := fmt.Sprintf("The exponent is %d times (%d+%d) = %d bits, so the size bound is 2 raised to the power %d = %s sequences.", n, h, eps, exp, exp, ans)
+	q := fmt.Sprintf("Para sequências típicas de comprimento n = %d com entropia H = %d bits e tolerância epsilon = %d, o conjunto típico tem tamanho no máximo 2 elevado a n(H+epsilon). Calcule esse limite superior para o número de sequências típicas. Arredonde para 2 casas decimais.", n, h, eps)
+	ex := fmt.Sprintf("O expoente é %d vezes (%d+%d) = %d bits, então o limite de tamanho é 2 elevado a %d = %s sequências.", n, h, eps, exp, exp, ans)
 	return mk(concept, "ts_size_bound", kp, q, ans, ex, "sequences", map[string]string{"n": i2s(n), "h": i2s(h), "eps": i2s(eps)})
 }
 
@@ -99,8 +99,8 @@ func genTSSpaceFraction(concept string, kp int) generator.Problem {
 	n := limit(2, 100)
 	val := float64(n * (m - h))
 	ans := f2(val)
-	q := fmt.Sprintf("A source with entropy H = %d bits emits symbols from an alphabet of 2 raised to the power %d symbols. The typical set occupies a fraction about 2 raised to the power -n(log2|X|-H) of all length-n strings. Compute n(log2|X|-H) in bits for n = %d. Round to 2 decimal places.", h, m, n)
-	ex := fmt.Sprintf("The alphabet has log2 size %d, so the exponent is %d times (%d-%d) = %s bits.", m, n, m, h, ans)
+	q := fmt.Sprintf("Uma fonte com entropia H = %d bits emite símbolos de um alfabeto de 2 elevado a %d símbolos. O conjunto típico ocupa uma fração de cerca de 2 elevado a -n(log2|X|-H) de todas as cadeias de comprimento n. Calcule n(log2|X|-H) em bits para n = %d. Arredonde para 2 casas decimais.", h, m, n)
+	ex := fmt.Sprintf("O alfabeto tem tamanho log2 %d, então o expoente é %d vezes (%d-%d) = %s bits.", m, n, m, h, ans)
 	return mk(concept, "ts_space_fraction", kp, q, ans, ex, "bits", map[string]string{"m": i2s(m), "h": i2s(h), "n": i2s(n)})
 }
 
@@ -109,9 +109,9 @@ func genPCKraftScaled(concept string, kp int) generator.Problem {
 	L := 8
 	val := (1 << (L - l1)) + (1 << (L - l2)) + (1 << (L - l3))
 	ans := f2(float64(val))
-	q := fmt.Sprintf("A binary prefix code has three codewords of lengths %d, %d and %d. Compute the integer scaled Kraft sum obtained by multiplying the Kraft sum of the three terms by 2 raised to the power %d. Round to 2 decimal places.", l1, l2, l3, L)
-	ex := fmt.Sprintf("Each scaled term is 2 raised to the power %d minus its length, so the sum is %d + %d + %d = %d, which is at most 2 raised to the power %d = 256 by Kraft's inequality.", L, 1<<(L-l1), 1<<(L-l2), 1<<(L-l3), val, L)
-	return mk(concept, "pc_kraft_scaled", kp, q, ans, ex, "scaled units", map[string]string{"l1": i2s(l1), "l2": i2s(l2), "l3": i2s(l3), "L": i2s(L)})
+	q := fmt.Sprintf("Um código de prefixo binário tem três palavras-código de comprimentos %d, %d e %d. Calcule a soma de Kraft escalonada inteira obtida multiplicando a soma de Kraft dos três termos por 2 elevado à potência %d. Arredonde para 2 casas decimais.", l1, l2, l3, L)
+	ex := fmt.Sprintf("Cada termo escalonado é 2 elevado à potência %d menos seu comprimento, então a soma é %d + %d + %d = %d, que é no máximo 2 elevado à potência %d = 256 pela desigualdade de Kraft.", L, 1<<(L-l1), 1<<(L-l2), 1<<(L-l3), val, L)
+	return mk(concept, "pc_kraft_scaled", kp, q, ans, ex, "unidades escalonadas", map[string]string{"l1": i2s(l1), "l2": i2s(l2), "l3": i2s(l3), "L": i2s(L)})
 }
 
 func genPCExtension(concept string, kp int) generator.Problem {
@@ -119,8 +119,8 @@ func genPCExtension(concept string, kp int) generator.Problem {
 	n := limit(l+1, 30)
 	val := 1 << (n - l)
 	ans := f2(float64(val))
-	q := fmt.Sprintf("A prefix-free binary code contains a codeword of length %d. Compute how many binary strings of length n = %d start with this codeword. Round to 2 decimal places.", l, n)
-	ex := fmt.Sprintf("After fixing the first %d bits, the remaining %d - %d = %d bits are free, giving 2 raised to the power %d = %d strings.", l, n, l, n-l, n-l, val)
+	q := fmt.Sprintf("Um código binário livre de prefixo contém uma palavra-código de comprimento %d. Calcule quantas cadeias binárias de comprimento n = %d começam com essa palavra-código. Arredonde para 2 casas decimais.", l, n)
+	ex := fmt.Sprintf("Após fixar os primeiros %d bits, os %d - %d = %d bits restantes são livres, dando 2 elevado à potência %d = %d cadeias.", l, n, l, n-l, n-l, val)
 	return mk(concept, "pc_extension_count", kp, q, ans, ex, "strings", map[string]string{"l": i2s(l), "n": i2s(n)})
 }
 
@@ -130,8 +130,8 @@ func genPCForbidden(concept string, kp int) generator.Problem {
 	n := limit(l2+1, 20)
 	val := (1 << n) - (1 << (n - l1)) - (1 << (n - l2))
 	ans := f2(float64(val))
-	q := fmt.Sprintf("Binary strings of length n = %d are filtered by forbidding two prefix-disjoint prefixes of lengths %d and %d. Compute the number of length-%d strings that avoid both prefixes. Round to 2 decimal places.", n, l1, l2, n)
-	ex := fmt.Sprintf("The prefixes rule out %d + %d strings, leaving %d - %d - %d = %d available strings.", 1<<(n-l1), 1<<(n-l2), 1<<n, 1<<(n-l1), 1<<(n-l2), val)
+	q := fmt.Sprintf("Cadeias binárias de comprimento n = %d são filtradas proibindo dois prefixos disjuntos de comprimentos %d e %d. Calcule o número de cadeias de comprimento %d que evitam ambos os prefixos. Arredonde para 2 casas decimais.", n, l1, l2, n)
+	ex := fmt.Sprintf("Os prefixos eliminam %d + %d cadeias, deixando %d - %d - %d = %d cadeias disponíveis.", 1<<(n-l1), 1<<(n-l2), 1<<n, 1<<(n-l1), 1<<(n-l2), val)
 	return mk(concept, "pc_forbidden_available", kp, q, ans, ex, "strings", map[string]string{"n": i2s(n), "l1": i2s(l1), "l2": i2s(l2)})
 }
 
@@ -148,9 +148,9 @@ func genKMKraftScaled(concept string, kp int) generator.Problem {
 	}
 	val := p(D, L-l1) + p(D, L-l2) + p(D, L-l3)
 	ans := f2(float64(val))
-	q := fmt.Sprintf("A prefix code over a %d-symbol alphabet has codeword lengths %d, %d and %d. Compute the integer scaled Kraft sum obtained by multiplying the Kraft sum of the three terms by %d raised to the power %d. Round to 2 decimal places.", D, l1, l2, l3, D, L)
-	ex := fmt.Sprintf("The three scaled terms are %d, %d and %d, giving %d on the common scale %d raised to the power %d.", p(D, L-l1), p(D, L-l2), p(D, L-l3), val, D, L)
-	return mk(concept, "km_scaled_kraft", kp, q, ans, ex, "scaled units", map[string]string{"D": i2s(D), "l1": i2s(l1), "l2": i2s(l2), "l3": i2s(l3), "L": i2s(L)})
+	q := fmt.Sprintf("Um código de prefixo sobre um alfabeto de %d símbolos tem comprimentos de palavra-código %d, %d e %d. Calcule a soma de Kraft escalonada inteira obtida multiplicando a soma de Kraft dos três termos por %d elevado à potência %d. Arredonde para 2 casas decimais.", D, l1, l2, l3, D, L)
+	ex := fmt.Sprintf("Os três termos escalonados são %d, %d e %d, dando %d na escala comum %d elevado à potência %d.", p(D, L-l1), p(D, L-l2), p(D, L-l3), val, D, L)
+	return mk(concept, "km_scaled_kraft", kp, q, ans, ex, "unidades escalonadas", map[string]string{"D": i2s(D), "l1": i2s(l1), "l2": i2s(l2), "l3": i2s(l3), "L": i2s(L)})
 }
 
 func genKMExpectedLength(concept string, kp int) generator.Problem {
@@ -159,8 +159,8 @@ func genKMExpectedLength(concept string, kp int) generator.Problem {
 	t := c1 + c2 + c3
 	val := float64(c1*l1+c2*l2+c3*l3) / float64(t)
 	ans := f3(val)
-	q := fmt.Sprintf("A code assigns lengths %d, %d and %d to symbols with frequencies %d, %d and %d. Compute the expected codeword length in bits. Round to 3 decimal places.", l1, l2, l3, c1, c2, c3)
-	ex := fmt.Sprintf("Average the lengths by frequency: (%d times %d + %d times %d + %d times %d)/(%d+%d+%d) = %s bits.", c1, l1, c2, l2, c3, l3, c1, c2, c3, ans)
+	q := fmt.Sprintf("Um código atribui comprimentos %d, %d e %d a símbolos com frequências %d, %d e %d. Calcule o comprimento esperado da palavra-código em bits. Arredonde para 3 casas decimais.", l1, l2, l3, c1, c2, c3)
+	ex := fmt.Sprintf("Faça a média dos comprimentos por frequência: (%d vezes %d + %d vezes %d + %d vezes %d)/(%d+%d+%d) = %s bits.", c1, l1, c2, l2, c3, l3, c1, c2, c3, ans)
 	return mk(concept, "km_expected_length", kp, q, ans, ex, "bits", map[string]string{"c1": i2s(c1), "c2": i2s(c2), "c3": i2s(c3), "l1": i2s(l1), "l2": i2s(l2), "l3": i2s(l3)})
 }
 
@@ -169,8 +169,8 @@ func genKMEntropyLower(concept string, kp int) generator.Problem {
 	t := c1 + c2 + c3
 	h := h2Multi([]int{c1, c2, c3}, t)
 	ans := f3(h)
-	q := fmt.Sprintf("A source has three symbols with frequencies %d, %d and %d. Compute the source entropy lower bound in bits for prefix coding. Round to 3 decimal places.", c1, c2, c3)
-	ex := fmt.Sprintf("Normalize the frequencies by %d and sum minus probability times log2(probability) to get %s bits, the McMillan lower bound on any prefix code.", t, ans)
+	q := fmt.Sprintf("Uma fonte tem três símbolos com frequências %d, %d e %d. Calcule o limite inferior da entropia da fonte em bits para codificação de prefixo. Arredonde para 3 casas decimais.", c1, c2, c3)
+	ex := fmt.Sprintf("Normalize as frequências por %d e some menos probabilidade vezes log2(probabilidade) para obter %s bits, o limite inferior de McMillan para qualquer código de prefixo.", t, ans)
 	return mk(concept, "km_entropy_lower", kp, q, ans, ex, "bits", map[string]string{"c1": i2s(c1), "c2": i2s(c2), "c3": i2s(c3)})
 }
 
@@ -178,8 +178,8 @@ func genSSUpperBound(concept string, kp int) generator.Problem {
 	h := limit(1, 200)
 	val := float64(h) + 1
 	ans := f2(val)
-	q := fmt.Sprintf("A zero-error binary prefix code has expected length L satisfying H <= L < H + 1 with H = %d bits. Compute the upper endpoint H + 1 in bits. Round to 2 decimal places.", h)
-	ex := fmt.Sprintf("Adding one bit of overhead gives %d + 1 = %s bits.", h, ans)
+	q := fmt.Sprintf("Um código de prefixo binário sem erro tem comprimento esperado L satisfazendo H <= L < H + 1 com H = %d bits. Calcule o extremo superior H + 1 em bits. Arredonde para 2 casas decimais.", h)
+	ex := fmt.Sprintf("Adicionar um bit de sobrecarga dá %d + 1 = %s bits.", h, ans)
 	return mk(concept, "ss_upper_bound", kp, q, ans, ex, "bits", map[string]string{"h": i2s(h)})
 }
 
@@ -188,17 +188,17 @@ func genSSBlockBound(concept string, kp int) generator.Problem {
 	n := limit(2, 200)
 	val := float64(h) + 1/float64(n)
 	ans := f3(val)
-	q := fmt.Sprintf("A source has entropy %d bits per symbol. Coding blocks of n = %d symbols gives expected length per symbol below H + 1/n. Compute this upper bound in bits per symbol. Round to 3 decimal places.", h, n)
-	ex := fmt.Sprintf("Evaluate %d + 1/%d = %s bits per symbol.", h, n, ans)
-	return mk(concept, "ss_block_bound", kp, q, ans, ex, "bits/symbol", map[string]string{"h": i2s(h), "n": i2s(n)})
+	q := fmt.Sprintf("Uma fonte tem entropia %d bits por símbolo. Codificar blocos de n = %d símbolos dá comprimento esperado por símbolo abaixo de H + 1/n. Calcule esse limite superior em bits por símbolo. Arredonde para 3 casas decimais.", h, n)
+	ex := fmt.Sprintf("Calcule %d + 1/%d = %s bits por símbolo.", h, n, ans)
+	return mk(concept, "ss_block_bound", kp, q, ans, ex, "bits/símbolo", map[string]string{"h": i2s(h), "n": i2s(n)})
 }
 
 func genSSIdealLength(concept string, kp int) generator.Problem {
 	d := limit(2, 500)
 	l := ceilLog2Int(d)
 	ans := f2(float64(l))
-	q := fmt.Sprintf("A symbol has probability 1/%d. Compute the Shannon ideal codeword length ceil(log2(%d)) in bits. Round to 2 decimal places.", d, d)
-	ex := fmt.Sprintf("The smallest integer l with 2 raised to the power l at least %d is %d, so the ideal length is %s bits.", d, l, ans)
+	q := fmt.Sprintf("Um símbolo tem probabilidade 1/%d. Calcule o comprimento ideal de Shannon da palavra-código ceil(log2(%d)) em bits. Arredonde para 2 casas decimais.", d, d)
+	ex := fmt.Sprintf("O menor inteiro l com 2 elevado à potência l pelo menos %d é %d, então o comprimento ideal é %s bits.", d, l, ans)
 	return mk(concept, "ss_ideal_length", kp, q, ans, ex, "bits", map[string]string{"d": i2s(d)})
 }
 
@@ -206,18 +206,18 @@ func genHuffThree(concept string, kp int) generator.Problem {
 	a, b, c := limit(1, 30), limit(1, 30), limit(1, 30)
 	cost := huffCost([]int{a, b, c})
 	ans := f2(float64(cost))
-	q := fmt.Sprintf("A source has three symbols with frequencies %d, %d and %d. Construct a Huffman tree and compute its weighted path length. Round to 2 decimal places.", a, b, c)
-	ex := fmt.Sprintf("Merging the two smallest frequencies first and then the resulting sum gives total merge cost %s for the weighted path length.", ans)
-	return mk(concept, "huff_three_cost", kp, q, ans, ex, "weighted units", map[string]string{"a": i2s(a), "b": i2s(b), "c": i2s(c)})
+	q := fmt.Sprintf("Uma fonte tem três símbolos com frequências %d, %d e %d. Construa uma árvore de Huffman e calcule seu comprimento de caminho ponderado. Arredonde para 2 casas decimais.", a, b, c)
+	ex := fmt.Sprintf("Mesclar primeiro as duas menores frequências e depois a soma resultante dá custo total de mesclagem %s para o comprimento de caminho ponderado.", ans)
+	return mk(concept, "huff_three_cost", kp, q, ans, ex, "unidades ponderadas", map[string]string{"a": i2s(a), "b": i2s(b), "c": i2s(c)})
 }
 
 func genHuffFour(concept string, kp int) generator.Problem {
 	a, b, c, d := limit(1, 20), limit(1, 20), limit(1, 20), limit(1, 20)
 	cost := huffCost([]int{a, b, c, d})
 	ans := f2(float64(cost))
-	q := fmt.Sprintf("A source has four symbols with frequencies %d, %d, %d and %d. Construct a Huffman tree and compute its weighted path length. Round to 2 decimal places.", a, b, c, d)
-	ex := fmt.Sprintf("Repeatedly merge the two smallest weights; the sum of the %d merge weights equals the weighted path length %s.", 3, ans)
-	return mk(concept, "huff_four_cost", kp, q, ans, ex, "weighted units", map[string]string{"a": i2s(a), "b": i2s(b), "c": i2s(c), "d": i2s(d)})
+	q := fmt.Sprintf("Uma fonte tem quatro símbolos com frequências %d, %d, %d e %d. Construa uma árvore de Huffman e calcule seu comprimento de caminho ponderado. Arredonde para 2 casas decimais.", a, b, c, d)
+	ex := fmt.Sprintf("Mescle repetidamente os dois menores pesos; a soma dos %d pesos de mesclagem é igual ao comprimento de caminho ponderado %s.", 3, ans)
+	return mk(concept, "huff_four_cost", kp, q, ans, ex, "unidades ponderadas", map[string]string{"a": i2s(a), "b": i2s(b), "c": i2s(c), "d": i2s(d)})
 }
 
 func genHuffRedundancy(concept string, kp int) generator.Problem {
@@ -227,8 +227,8 @@ func genHuffRedundancy(concept string, kp int) generator.Problem {
 	h := h2Multi([]int{a, b, c}, t)
 	red := float64(cost)/float64(t) - h
 	ans := f3(red)
-	q := fmt.Sprintf("A source has three symbols with frequencies %d, %d and %d. Compute the redundancy L - H in bits between its Huffman code and the source entropy. Round to 3 decimal places.", a, b, c)
-	ex := fmt.Sprintf("Huffman weighted length %d divided by %d minus entropy %.4f gives redundancy %s bits, which is nonnegative.", cost, t, h, ans)
+	q := fmt.Sprintf("Uma fonte tem três símbolos com frequências %d, %d e %d. Calcule a redundância L - H em bits entre seu código de Huffman e a entropia da fonte. Arredonde para 3 casas decimais.", a, b, c)
+	ex := fmt.Sprintf("Comprimento ponderado de Huffman %d dividido por %d menos entropia %.4f dá redundância %s bits, que é não negativa.", cost, t, h, ans)
 	return mk(concept, "huff_redundancy", kp, q, ans, ex, "bits", map[string]string{"a": i2s(a), "b": i2s(b), "c": i2s(c)})
 }
 
@@ -247,8 +247,8 @@ func genSFELength(concept string, kp int) generator.Problem {
 	a := limit(1, d-1)
 	l := ceilLog2Ratio(d, a) + 1
 	ans := f2(float64(l))
-	q := fmt.Sprintf("A symbol has probability %d/%d in a finite source. Compute its Shannon-Fano-Elias codeword length ceil(log2(%d/%d)) + 1 in bits. Round to 2 decimal places.", a, d, d, a)
-	ex := fmt.Sprintf("The smallest k with 2 raised to the power k at least %d/%d is %d, so the SFE length is %d + 1 = %s bits.", d, a, ceilLog2Ratio(d, a), ceilLog2Ratio(d, a), ans)
+	q := fmt.Sprintf("Um símbolo tem probabilidade %d/%d em uma fonte finita. Calcule seu comprimento de palavra-código de Shannon-Fano-Elias ceil(log2(%d/%d)) + 1 em bits. Arredonde para 2 casas decimais.", a, d, d, a)
+	ex := fmt.Sprintf("O menor k com 2 elevado à potência k pelo menos %d/%d é %d, então o comprimento SFE é %d + 1 = %s bits.", d, a, ceilLog2Ratio(d, a), ceilLog2Ratio(d, a), ans)
 	return mk(concept, "sfe_length", kp, q, ans, ex, "bits", map[string]string{"a": i2s(a), "d": i2s(d)})
 }
 
@@ -258,8 +258,8 @@ func genSFEMidpoint(concept string, kp int) generator.Problem {
 	c := limit(0, d-a)
 	mid := (float64(c) + float64(a)/2) / float64(d)
 	ans := f4(mid)
-	q := fmt.Sprintf("In an ordered source with total mass %d, a symbol has probability %d/%d and cumulative prior mass %d/%d. Compute the midpoint of its interval F + p/2 as a decimal. Round to 4 decimal places.", d, a, d, c, d)
-	ex := fmt.Sprintf("The midpoint is (%d + %d/2)/%d = (%d)/%d = %s.", c, a, d, 2*c+a, 2*d, ans)
+	q := fmt.Sprintf("Em uma fonte ordenada com massa total %d, um símbolo tem probabilidade %d/%d e massa acumulada anterior %d/%d. Calcule o ponto médio de seu intervalo F + p/2 como decimal. Arredonde para 4 casas decimais.", d, a, d, c, d)
+	ex := fmt.Sprintf("O ponto médio é (%d + %d/2)/%d = (%d)/%d = %s.", c, a, d, 2*c+a, 2*d, ans)
 	return mk(concept, "sfe_midpoint", kp, q, ans, ex, "probability", map[string]string{"a": i2s(a), "d": i2s(d), "c": i2s(c)})
 }
 
@@ -271,8 +271,8 @@ func genSFEExpected(concept string, kp int) generator.Problem {
 	l3 := ceilLog2Ratio(d, c3) + 1
 	val := (float64(c1*l1) + float64(c2*l2) + float64(c3*l3)) / float64(d)
 	ans := f3(val)
-	q := fmt.Sprintf("A source has three symbols with frequencies %d, %d and %d. Using Shannon-Fano-Elias lengths ceil(log2(D/c))+1 with D = %d, compute the expected codeword length in bits. Round to 3 decimal places.", c1, c2, c3, d)
-	ex := fmt.Sprintf("The SFE lengths are %d, %d and %d; weighting by counts over %d gives %s bits.", l1, l2, l3, d, ans)
+	q := fmt.Sprintf("Uma fonte tem três símbolos com frequências %d, %d e %d. Usando comprimentos de Shannon-Fano-Elias ceil(log2(D/c))+1 com D = %d, calcule o comprimento esperado da palavra-código em bits. Arredonde para 3 casas decimais.", c1, c2, c3, d)
+	ex := fmt.Sprintf("Os comprimentos SFE são %d, %d e %d; ponderar pelas contagens sobre %d dá %s bits.", l1, l2, l3, d, ans)
 	return mk(concept, "sfe_expected_length", kp, q, ans, ex, "bits", map[string]string{"c1": i2s(c1), "c2": i2s(c2), "c3": i2s(c3), "d": i2s(d)})
 }
 
@@ -285,8 +285,8 @@ func genLZPhrases(concept string, kp int) generator.Problem {
 	s := string(b)
 	ph := lz78Phrases(s)
 	ans := f2(float64(ph))
-	q := fmt.Sprintf("Parse the binary string %s greedily with the LZ78 algorithm, building new dictionary phrases from left to right. Compute the number of phrases produced. Round to 2 decimal places.", s)
-	ex := fmt.Sprintf("Reading left to right and starting a new phrase at the first dictionary miss gives %d LZ78 phrases for this string.", ph)
+	q := fmt.Sprintf("Analise a cadeia binária %s de forma gulosa com o algoritmo LZ78, construindo novas frases do dicionário da esquerda para a direita. Calcule o número de frases produzidas. Arredonde para 2 casas decimais.", s)
+	ex := fmt.Sprintf("Lendo da esquerda para a direita e iniciando uma nova frase na primeira falha do dicionário, obtêm-se %d frases LZ78 para esta cadeia.", ph)
 	return mk(concept, "lz78_phrase_count", kp, q, ans, ex, "phrases", map[string]string{"s": s})
 }
 
@@ -294,8 +294,8 @@ func genLZCapacity(concept string, kp int) generator.Problem {
 	l := limit(2, 18)
 	val := (1 << (l + 1)) - 2
 	ans := f2(float64(val))
-	q := fmt.Sprintf("A binary LZ dictionary stores every nonempty binary string of length at most %d. Compute how many entries this dictionary can hold. Round to 2 decimal places.", l)
-	ex := fmt.Sprintf("Summing 2 raised to the power k for k from 1 through %d gives 2 raised to the power %d+1 minus 2 = %s entries.", l, l, ans)
+	q := fmt.Sprintf("Um dicionário LZ binário armazena toda string binária não vazia de comprimento no máximo %d. Calcule quantas entradas esse dicionário pode conter. Arredonde para 2 casas decimais.", l)
+	ex := fmt.Sprintf("Somar 2 elevado à potência k para k de 1 até %d dá 2 elevado à potência %d+1 menos 2 = %s entradas.", l, l, ans)
 	return mk(concept, "lz_dictionary_capacity", kp, q, ans, ex, "entries", map[string]string{"l": i2s(l)})
 }
 
@@ -303,8 +303,8 @@ func genLZPointerBits(concept string, kp int) generator.Problem {
 	d := limit(1, 1000)
 	bits := ceilLog2Int(d + 1)
 	ans := f2(float64(bits))
-	q := fmt.Sprintf("An LZ78 dictionary currently contains %d phrases. A new phrase pointer must select among the empty pointer and all existing phrases. Compute the number of pointer bits ceil(log2(%d+1)) needed. Round to 2 decimal places.", d, d)
-	ex := fmt.Sprintf("There are %d pointer choices, and the smallest fixed bit width covering them is %d bits.", d+1, bits)
+	q := fmt.Sprintf("Um dicionário LZ78 contém atualmente %d frases. Um novo ponteiro de frase deve escolher entre o ponteiro vazio e todas as frases existentes. Calcule o número de bits de ponteiro ceil(log2(%d+1)) necessários. Arredonde para 2 casas decimais.", d, d)
+	ex := fmt.Sprintf("Há %d escolhas de ponteiro, e a menor largura de bits fixa que as cobre é %d bits.", d+1, bits)
 	return mk(concept, "lz_pointer_bits", kp, q, ans, ex, "bits", map[string]string{"d": i2s(d)})
 }
 
@@ -313,8 +313,8 @@ func genUREnumerative(concept string, kp int) generator.Problem {
 	k := limit(1, n-1)
 	val := log2Choose(n, k)
 	ans := f3(val)
-	q := fmt.Sprintf("A binary block of length n = %d has exactly k = %d ones. Compute the enumerative code length log2 of the binomial coefficient C(n,k) in bits. Round to 3 decimal places.", n, k)
-	ex := fmt.Sprintf("There are C(%d,%d) = %d sequences of this type, so the enumerative index needs log2(%d) = %s bits.", n, k, chooseInt(n, k), chooseInt(n, k), ans)
+	q := fmt.Sprintf("Um bloco binário de comprimento n = %d tem exatamente k = %d uns. Calcule o comprimento do código enumerativo log2 do coeficiente binomial C(n,k) em bits. Arredonde para 3 casas decimais.", n, k)
+	ex := fmt.Sprintf("Há C(%d,%d) = %d sequências desse tipo, então o índice enumerativo precisa de log2(%d) = %s bits.", n, k, chooseInt(n, k), chooseInt(n, k), ans)
 	return mk(concept, "ur_enumerative_length", kp, q, ans, ex, "bits", map[string]string{"n": i2s(n), "k": i2s(k)})
 }
 
@@ -322,8 +322,8 @@ func genURKTBound(concept string, kp int) generator.Problem {
 	n := limit(4, 500)
 	val := 0.5*log2(float64(n)) + 1
 	ans := f3(val)
-	q := fmt.Sprintf("For a binary Krichevsky-Trofimov universal code on blocks of length n = %d, the redundancy is at most (1/2) log2(n) + 1 bits. Compute this bound in bits. Round to 3 decimal places.", n)
-	ex := fmt.Sprintf("Evaluate 0.5 log2(%d) + 1 = %s bits.", n, ans)
+	q := fmt.Sprintf("Para um código universal binário de Krichevsky-Trofimov em blocos de comprimento n = %d, a redundância é no máximo (1/2) log2(n) + 1 bits. Calcule esse limite em bits. Arredonde para 3 casas decimais.", n)
+	ex := fmt.Sprintf("Calcule 0.5 log2(%d) + 1 = %s bits.", n, ans)
 	return mk(concept, "ur_kt_redundancy_bound", kp, q, ans, ex, "bits", map[string]string{"n": i2s(n)})
 }
 
@@ -344,8 +344,8 @@ func genURKTProb(concept string, kp int) generator.Problem {
 	prob := num / den
 	val := -math.Log2(prob)
 	ans := f3(val)
-	q := fmt.Sprintf("Under the binary Krichevsky-Trofimov mixture with parameter 1/2, a sequence of length n = %d contains k = %d ones. Compute its ideal code length minus log2 of the KT probability of the sequence in bits. Round to 3 decimal places.", n, k)
-	ex := fmt.Sprintf("The KT probability is the product of (i+1/2) factors divided by n!, so the code length is %s bits.", ans)
+	q := fmt.Sprintf("Sob a mistura binária de Krichevsky-Trofimov com parâmetro 1/2, uma sequência de comprimento n = %d contém k = %d uns. Calcule seu comprimento de código ideal menos o log2 da probabilidade KT da sequência em bits. Arredonde para 3 casas decimais.", n, k)
+	ex := fmt.Sprintf("A probabilidade KT é o produto dos fatores (i+1/2) dividido por n!, então o comprimento do código é %s bits.", ans)
 	return mk(concept, "ur_kt_code_length", kp, q, ans, ex, "bits", map[string]string{"n": i2s(n), "k": i2s(k)})
 }
 
@@ -357,8 +357,8 @@ func genSMRate(concept string, kp int) generator.Problem {
 	a := float64(an) / float64(den)
 	val := float64(n) * h2(a)
 	ans := f3(val)
-	q := fmt.Sprintf("A stationary binary Markov source flips its current bit with probability %d/%d at each step. For a block of n = %d symbols, compute n times the entropy rate h2(%d/%d) in bits. Round to 3 decimal places.", an, den, n, an, den)
-	ex := fmt.Sprintf("The stationary distribution is uniform, so the entropy rate is h2(%d/%d) = %.4f bits per symbol; multiplying by %d gives %s bits.", an, den, h2(a), n, ans)
+	q := fmt.Sprintf("Uma fonte de Markov binária estacionária inverte seu bit atual com probabilidade %d/%d a cada passo. Para um bloco de n = %d símbolos, calcule n vezes a taxa de entropia h2(%d/%d) em bits. Arredonde para 3 casas decimais.", an, den, n, an, den)
+	ex := fmt.Sprintf("A distribuição estacionária é uniforme, então a taxa de entropia é h2(%d/%d) = %.4f bits por símbolo; multiplicando por %d obtém-se %s bits.", an, den, h2(a), n, ans)
 	return mk(concept, "sm_block_rate", kp, q, ans, ex, "bits", map[string]string{"an": i2s(an), "n": i2s(n), "den": i2s(den)})
 }
 
@@ -368,8 +368,8 @@ func genSMBlockEntropy(concept string, kp int) generator.Problem {
 	n := limit(2, 100)
 	val := float64(h1 + (n-1)*h)
 	ans := f2(val)
-	q := fmt.Sprintf("A first-order Markov source has H(X1) = %d bits and each later symbol has conditional entropy h = %d bits. Compute the block entropy H(X1,...,Xn) for n = %d using the chain rule. Round to 2 decimal places.", h1, h, n)
-	ex := fmt.Sprintf("The block entropy is %d + (%d-1) times %d = %s bits.", h1, n, h, ans)
+	q := fmt.Sprintf("Uma fonte de Markov de primeira ordem tem H(X1) = %d bits e cada símbolo posterior tem entropia condicional h = %d bits. Calcule a entropia do bloco H(X1,...,Xn) para n = %d usando a regra da cadeia. Arredonde para 2 casas decimais.", h1, h, n)
+	ex := fmt.Sprintf("A entropia do bloco é %d + (%d-1) vezes %d = %s bits.", h1, n, h, ans)
 	return mk(concept, "sm_block_entropy", kp, q, ans, ex, "bits", map[string]string{"h1": i2s(h1), "h": i2s(h), "n": i2s(n)})
 }
 
@@ -380,7 +380,7 @@ func genSMConditional(concept string, kp int) generator.Problem {
 	hxy := log2(float64(t)) - (float64(a)*log2(float64(a))+float64(b)*log2(float64(b))+float64(c)*log2(float64(c))+float64(d)*log2(float64(d)))/float64(t)
 	hx := log2(float64(t)) - (float64(row0)*log2(float64(row0))+float64(row1)*log2(float64(row1)))/float64(t)
 	ans := f3(hxy - hx)
-	q := fmt.Sprintf("A stationary Markov pair distribution has counts %d, %d, %d and %d for transitions out of a total of %d observations. Compute the conditional entropy H(X2|X1) in bits. Round to 3 decimal places.", a, b, c, d, t)
-	ex := fmt.Sprintf("Subtract H(X1) = %.4f bits from H(X1,X2) = %.4f bits to get H(X2|X1) = %s bits.", hx, hxy, ans)
+	q := fmt.Sprintf("Uma distribuição de pares de Markov estacionária tem contagens %d, %d, %d e %d para transições de um total de %d observações. Calcule a entropia condicional H(X2|X1) em bits. Arredonde para 3 casas decimais.", a, b, c, d, t)
+	ex := fmt.Sprintf("Subtraia H(X1) = %.4f bits de H(X1,X2) = %.4f bits para obter H(X2|X1) = %s bits.", hx, hxy, ans)
 	return mk(concept, "sm_transition_conditional", kp, q, ans, ex, "bits", map[string]string{"a": i2s(a), "b": i2s(b), "c": i2s(c), "d": i2s(d)})
 }

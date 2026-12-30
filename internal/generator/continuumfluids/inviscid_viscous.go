@@ -19,9 +19,9 @@ func genEulerKP1(cid string, kp int) generator.Problem {
 	L := float64(lTenth) / 10.0
 	a := float64(p1-p2) * 1000.0 / (float64(rho) * L)
 	ans := fmt2(a)
-	q := fmt.Sprintf("An inviscid liquid of density %d kg/m³ accelerates horizontally from pressure %d kPa to %d kPa over a length of %s m. Using the Euler equation, compute the acceleration in m/s².", rho, p1, p2, fmt2(L))
-	ex := fmt.Sprintf("The one-dimensional Euler equation gives $a = (p_1 - p_2)/(\\rho L) = %s$ m/s².", ans)
-	return mkProblem(cid, "iv_euler_pressure_accel", kp, q, ans, ex, meta("m s^-2", "L T^-2", "positive along pressure drop", "one-dimensional horizontal streamline", "steady inviscid flow with uniform density", "p1 = p2 gives zero acceleration"), map[string]string{
+	q := fmt.Sprintf("Um líquido invíscido de densidade %d kg/m³ acelera horizontalmente de pressão %d kPa para %d kPa ao longo de um comprimento de %s m. Usando a equação de Euler, calcule a aceleração em m/s².", rho, p1, p2, fmt2(L))
+	ex := fmt.Sprintf("A equação de Euler unidimensional fornece $a = (p_1 - p_2)/(\\rho L) = %s$ m/s².", ans)
+	return mkProblem(cid, "iv_euler_pressure_accel", kp, q, ans, ex, meta("m s^-2", "L T^-2", "positiva ao longo da queda de pressão", "linha de corrente horizontal unidimensional", "escoamento estacionário invíscido com densidade uniforme", "p1 = p2 resulta em aceleração nula"), map[string]string{
 		"p1_kPa":   strconv.Itoa(p1),
 		"p2_kPa":   strconv.Itoa(p2),
 		"rho_kgm3": strconv.Itoa(rho),
@@ -35,9 +35,9 @@ func genEulerKP2(cid string, kp int) generator.Problem {
 	dpdz := limit(-50000, 50000)
 	a := -float64(dpdz)/float64(rho) - gravity
 	ans := fmt2(a)
-	q := fmt.Sprintf("A fluid of density %d kg/m³ has a vertical pressure gradient $dp/dz = %d$ Pa/m, where z points upward. Using the Euler equation with $g = 9.81$ m/s², compute the vertical acceleration in m/s².", rho, dpdz)
-	ex := fmt.Sprintf("For inviscid vertical motion $a_z = -(1/\\rho)dp/dz - g = %s$ m/s².", ans)
-	return mkProblem(cid, "iv_euler_vertical_gravity", kp, q, ans, ex, meta("m s^-2", "L T^-2", "positive upward", "vertical z coordinate", "steady inviscid flow with constant density", "hydrostatic dp/dz = -rho g gives zero acceleration"), map[string]string{
+	q := fmt.Sprintf("Um fluido de densidade %d kg/m³ tem um gradiente de pressão vertical $dp/dz = %d$ Pa/m, em que z aponta para cima. Usando a equação de Euler com $g = 9.81$ m/s², calcule a aceleração vertical em m/s².", rho, dpdz)
+	ex := fmt.Sprintf("Para movimento vertical invíscido $a_z = -(1/\\rho)dp/dz - g = %s$ m/s².", ans)
+	return mkProblem(cid, "iv_euler_vertical_gravity", kp, q, ans, ex, meta("m s^-2", "L T^-2", "positivo para cima", "coordenada vertical z", "escoamento estacionário invíscido com densidade constante", "hidrostática dp/dz = -rho g resulta em aceleração nula"), map[string]string{
 		"rho_kgm3": strconv.Itoa(rho),
 		"dpdz_Pam": strconv.Itoa(dpdz),
 	})
@@ -52,9 +52,9 @@ func genEulerKP3(cid string, kp int) generator.Problem {
 	R := float64(rTenth) / 10.0
 	dpdn := float64(rho) * v * v / R
 	ans := fmt2(dpdn)
-	q := fmt.Sprintf("A steady inviscid stream of density %d kg/m³ follows a curved streamline of radius %s m at speed %s m/s. Compute the normal pressure gradient magnitude $|\\partial p/\\partial n|$ in Pa/m from the Euler equation in streamline coordinates.", rho, fmt2(R), fmt2(v))
-	ex := fmt.Sprintf("Balancing centripetal acceleration gives $|\\partial p/\\partial n| = \\rho v^2/R = %s$ Pa/m.", ans)
-	return mkProblem(cid, "iv_euler_curved_pressure", kp, q, ans, ex, meta("Pa/m", "M L^-2 T^-2", "positive pressure increases toward center of curvature", "streamline coordinates with normal n", "steady inviscid flow along a circular streamline", "R -> infinity gives zero normal gradient"), map[string]string{
+	q := fmt.Sprintf("Um escoamento estacionário invíscido de densidade %d kg/m³ segue uma linha de corrente curva de raio %s m com velocidade %s m/s. Calcule o módulo do gradiente de pressão normal $|\\partial p/\\partial n|$ em Pa/m a partir da equação de Euler em coordenadas de linha de corrente.", rho, fmt2(R), fmt2(v))
+	ex := fmt.Sprintf("O equilíbrio da aceleração centrípeta fornece $|\\partial p/\\partial n| = \\rho v^2/R = %s$ Pa/m.", ans)
+	return mkProblem(cid, "iv_euler_curved_pressure", kp, q, ans, ex, meta("Pa/m", "M L^-2 T^-2", "a pressão positiva aumenta em direção ao centro de curvatura", "coordenadas de linha de corrente com normal n", "escoamento estacionário invíscido ao longo de uma linha de corrente circular", "R -> infinito resulta em gradiente normal nulo"), map[string]string{
 		"rho_kgm3": strconv.Itoa(rho),
 		"v_ms":     fmt2(v),
 		"R_m":      fmt2(R),
@@ -75,9 +75,9 @@ func genBernoulliKP1(cid string, kp int) generator.Problem {
 	dz := float64(dzTenth) / 10.0
 	p2 := float64(p1) + (0.5*float64(rho)*(v1*v1-v2*v2)-float64(rho)*gravity*dz)/1000.0
 	ans := fmt2(p2)
-	q := fmt.Sprintf("Water with density %d kg/m³ flows along a streamline from station 1 at %d kPa and %s m/s to station 2 at %s m/s and elevation %s m higher. Using Bernoulli's equation with $g = 9.81$ m/s², compute the pressure at station 2 in kPa.", rho, p1, fmt2(v1), fmt2(v2), fmt2(dz))
-	ex := fmt.Sprintf("Bernoulli's equation gives $p_2 = p_1 + \\frac{1}{2}\\rho(v_1^2 - v_2^2) - \\rho g \\Delta z = %s$ kPa.", ans)
-	return mkProblem(cid, "iv_bernoulli_pressure", kp, q, ans, ex, meta("kPa", "M L^-1 T^-2", "positive absolute pressure", "streamline coordinate with elevation z", "steady incompressible inviscid flow along a streamline", "v1 = v2 and dz = 0 give p2 = p1"), map[string]string{
+	q := fmt.Sprintf("Água com densidade %d kg/m³ escoa ao longo de uma linha de corrente da estação 1 a %d kPa e %s m/s até a estação 2 a %s m/s e elevação %s m mais alta. Usando a equação de Bernoulli com $g = 9.81$ m/s², calcule a pressão na estação 2 em kPa.", rho, p1, fmt2(v1), fmt2(v2), fmt2(dz))
+	ex := fmt.Sprintf("A equação de Bernoulli fornece $p_2 = p_1 + \\frac{1}{2}\\rho(v_1^2 - v_2^2) - \\rho g \\Delta z = %s$ kPa.", ans)
+	return mkProblem(cid, "iv_bernoulli_pressure", kp, q, ans, ex, meta("kPa", "M L^-1 T^-2", "pressão absoluta positiva", "coordenada ao longo da linha de corrente com elevação z", "escoamento estacionário, incompressível e não viscoso ao longo de uma linha de corrente", "v1 = v2 e dz = 0 dão p2 = p1"), map[string]string{
 		"p1_kPa":   strconv.Itoa(p1),
 		"v1_ms":    fmt2(v1),
 		"v2_ms":    fmt2(v2),
@@ -97,9 +97,9 @@ func genBernoulliKP2(cid string, kp int) generator.Problem {
 	area := math.Pi * d * d / 4.0
 	Q := cd * area * math.Sqrt(2.0*gravity*h) * 1000.0
 	ans := fmt2(Q)
-	q := fmt.Sprintf("A tank with liquid depth %s m discharges through a circular orifice of diameter %d cm with discharge coefficient %s. Using Torricelli's law and $g = 9.81$ m/s², compute the flow rate in L/s.", fmt2(h), dCm, fmt2(cd))
-	ex := fmt.Sprintf("The efflux speed is $\\sqrt{2gh}$ and $Q = C_d A\\sqrt{2gh} = %s$ L/s.", ans)
-	return mkProblem(cid, "iv_bernoulli_torricelli_efflux", kp, q, ans, ex, meta("L/s", "L³ T^-1", "positive outflow rate", "vertical tank with bottom orifice", "quasi-steady inviscid efflux corrected by discharge coefficient", "h -> 0 gives zero flow rate"), map[string]string{
+	q := fmt.Sprintf("Um tanque com profundidade de líquido %s m descarrega através de um orifício circular de diâmetro %d cm com coeficiente de descarga %s. Usando a lei de Torricelli e $g = 9.81$ m/s², calcule a vazão em L/s.", fmt2(h), dCm, fmt2(cd))
+	ex := fmt.Sprintf("A velocidade de efusão é $\\sqrt{2gh}$ e $Q = C_d A\\sqrt{2gh} = %s$ L/s.", ans)
+	return mkProblem(cid, "iv_bernoulli_torricelli_efflux", kp, q, ans, ex, meta("L/s", "L³ T^-1", "vazão de saída positiva", "tanque vertical com orifício no fundo", "efusão quase estacionária e não viscosa corrigida pelo coeficiente de descarga", "h -> 0 dá vazão nula"), map[string]string{
 		"d_cm": strconv.Itoa(dCm),
 		"h_m":  fmt2(h),
 		"Cd":   fmt2(cd),
@@ -118,9 +118,9 @@ func genBernoulliKP3(cid string, kp int) generator.Problem {
 	beta := (d2 * d2) / (d1 * d1)
 	Q := A2 * math.Sqrt(2.0*float64(dpKPa)*1000.0/(float64(rho)*(1.0-beta*beta))) * 1000.0
 	ans := fmt2(Q)
-	q := fmt.Sprintf("A Venturi meter with inlet diameter %d mm and throat diameter %d mm carries liquid of density %d kg/m³. The pressure drop between inlet and throat is %d kPa. Compute the ideal volumetric flow rate in L/s.", d1Mm, d2Mm, rho, dpKPa)
-	ex := fmt.Sprintf("Bernoulli plus continuity gives $Q = A_2\\sqrt{2\\Delta p/[\\rho(1-(A_2/A_1)^2)]} = %s$ L/s.", ans)
-	return mkProblem(cid, "iv_bernoulli_venturi_flow", kp, q, ans, ex, meta("L/s", "L³ T^-1", "positive flow from inlet to throat", "axisymmetric Venturi tube", "steady incompressible inviscid flow with uniform profiles", "delta p = 0 gives zero flow"), map[string]string{
+	q := fmt.Sprintf("Um medidor de Venturi com diâmetro de entrada %d mm e diâmetro da garganta %d mm transporta líquido de densidade %d kg/m³. A queda de pressão entre a entrada e a garganta é %d kPa. Calcule a vazão volumétrica ideal em L/s.", d1Mm, d2Mm, rho, dpKPa)
+	ex := fmt.Sprintf("Bernoulli mais continuidade fornecem $Q = A_2\\sqrt{2\\Delta p/[\\rho(1-(A_2/A_1)^2)]} = %s$ L/s.", ans)
+	return mkProblem(cid, "iv_bernoulli_venturi_flow", kp, q, ans, ex, meta("L/s", "L³ T^-1", "fluxo positivo da entrada para a garganta", "tubo de Venturi axissimétrico", "escoamento estacionário, incompressível e não viscoso com perfis uniformes", "delta p = 0 dá vazão nula"), map[string]string{
 		"d1_mm":    strconv.Itoa(d1Mm),
 		"d2_mm":    strconv.Itoa(d2Mm),
 		"dp_kPa":   strconv.Itoa(dpKPa),
@@ -138,9 +138,9 @@ func genKelvinKP1(cid string, kp int) generator.Problem {
 	omega1 := float64(omega1Hund) / 100.0
 	omega2 := omega1 * float64(a1) / float64(a2)
 	ans := fmt2(omega2)
-	q := fmt.Sprintf("A material loop in inviscid barotropic flow encloses an area of %d cm² with uniform vorticity %s 1/s. Under incompressible deformation the loop area becomes %d cm². By Kelvin's theorem compute the new vorticity in 1/s.", a1, fmt2(omega1), a2)
-	ex := fmt.Sprintf("Kelvin's theorem keeps $\\Gamma = \\omega A$ constant, so $\\omega_2 = \\omega_1 A_1/A_2 = %s$ 1/s.", ans)
-	return mkProblem(cid, "iv_kelvin_circulation_area", kp, q, ans, ex, meta("s^-1", "T^-1", "signed vorticity", "material loop in two-dimensional flow", "inviscid barotropic flow with conservative body forces", "A2 = A1 preserves vorticity"), map[string]string{
+	q := fmt.Sprintf("Um contorno material em escoamento barotrópico não viscoso encerra uma área de %d cm² com vorticidade uniforme %s 1/s. Sob deformação incompressível, a área do contorno torna-se %d cm². Pelo teorema de Kelvin, calcule a nova vorticidade em 1/s.", a1, fmt2(omega1), a2)
+	ex := fmt.Sprintf("O teorema de Kelvin mantém $\\Gamma = \\omega A$ constante, então $\\omega_2 = \\omega_1 A_1/A_2 = %s$ 1/s.", ans)
+	return mkProblem(cid, "iv_kelvin_circulation_area", kp, q, ans, ex, meta("s^-1", "T^-1", "vorticidade com sinal", "contorno material em escoamento bidimensional", "escoamento barotrópico não viscoso com forças de corpo conservativas", "A2 = A1 preserva a vorticidade"), map[string]string{
 		"omega1_invs": fmt2(omega1),
 		"A1_cm2":      strconv.Itoa(a1),
 		"A2_cm2":      strconv.Itoa(a2),
@@ -155,9 +155,9 @@ func genKelvinKP2(cid string, kp int) generator.Problem {
 	omega1 := float64(omega1Hund) / 100.0
 	omega2 := omega1 * float64(l2) / float64(l1)
 	ans := fmt2(omega2)
-	q := fmt.Sprintf("An incompressible vortex tube has vorticity %s 1/s when its length is %d cm. It is stretched to a length of %d cm along its axis. Using Helmholtz vortex stretching, compute the new axial vorticity in 1/s.", fmt2(omega1), l1, l2)
-	ex := fmt.Sprintf("Helmholtz's theorems with incompressibility give $\\omega_2 = \\omega_1 L_2/L_1 = %s$ 1/s.", ans)
-	return mkProblem(cid, "iv_kelvin_helmholtz_stretching", kp, q, ans, ex, meta("s^-1", "T^-1", "signed axial vorticity", "material vortex tube axis", "incompressible inviscid flow with frozen vortex lines", "L2 = L1 preserves vorticity"), map[string]string{
+	q := fmt.Sprintf("Um tubo de vórtice incompressível tem vorticidade %s 1/s quando seu comprimento é %d cm. Ele é esticado até um comprimento de %d cm ao longo de seu eixo. Usando o estiramento de vórtice de Helmholtz, calcule a nova vorticidade axial em 1/s.", fmt2(omega1), l1, l2)
+	ex := fmt.Sprintf("Os teoremas de Helmholtz com incompressibilidade fornecem $\\omega_2 = \\omega_1 L_2/L_1 = %s$ 1/s.", ans)
+	return mkProblem(cid, "iv_kelvin_helmholtz_stretching", kp, q, ans, ex, meta("s^-1", "T^-1", "vorticidade axial com sinal", "eixo do tubo de vórtice material", "escoamento incompressível e não viscoso com linhas de vórtice congeladas", "L2 = L1 preserva a vorticidade"), map[string]string{
 		"omega1_invs": fmt2(omega1),
 		"L1_cm":       strconv.Itoa(l1),
 		"L2_cm":       strconv.Itoa(l2),
@@ -176,9 +176,9 @@ func genKelvinKP3(cid string, kp int) generator.Problem {
 	th := float64(thetaDeg) * math.Pi / 180.0
 	gen := A * float64(gradRho) * gradP * math.Sin(th) / (float64(rho) * float64(rho))
 	ans := fmt2(gen)
-	q := fmt.Sprintf("A material loop of area %s m² lies in a fluid of density %d kg/m³. The density gradient magnitude is %d kg/m⁴ and the pressure gradient magnitude is %s Pa/m, with angle %d degrees between them. Compute the magnitude of the baroclinic circulation-generation rate in m²/s².", fmt2(A), rho, gradRho, fmt2(gradP), thetaDeg)
-	ex := fmt.Sprintf("Kelvin's theorem sources circulation through $d\\Gamma/dt = A|\\nabla\\rho\\times\\nabla p|/\\rho^2 = %s$ m²/s².", ans)
-	return mkProblem(cid, "iv_kelvin_baroclinic_source", kp, q, ans, ex, meta("m²/s²", "L² T^-2", "positive generation magnitude", "material loop with gradient vectors", "inviscid flow with misaligned density and pressure gradients", "parallel gradients give zero baroclinic source"), map[string]string{
+	q := fmt.Sprintf("Um contorno material de área %s m² está em um fluido de densidade %d kg/m³. O módulo do gradiente de densidade é %d kg/m⁴ e o módulo do gradiente de pressão é %s Pa/m, com ângulo de %d graus entre eles. Calcule o módulo da taxa de geração de circulação baroclínica em m²/s².", fmt2(A), rho, gradRho, fmt2(gradP), thetaDeg)
+	ex := fmt.Sprintf("O teorema de Kelvin gera circulação através de $d\\Gamma/dt = A|\\nabla\\rho\\times\\nabla p|/\\rho^2 = %s$ m²/s².", ans)
+	return mkProblem(cid, "iv_kelvin_baroclinic_source", kp, q, ans, ex, meta("m²/s²", "L² T^-2", "módulo de geração positivo", "contorno material com vetores gradiente", "escoamento não viscoso com gradientes de densidade e pressão desalinhados", "gradientes paralelos dão fonte baroclínica nula"), map[string]string{
 		"grad_rho":   strconv.Itoa(gradRho),
 		"grad_p_Pam": fmt2(gradP),
 		"theta_deg":  strconv.Itoa(thetaDeg),
@@ -201,9 +201,9 @@ func genPotentialKP1(cid string, kp int) generator.Problem {
 	y := float64(yTenth) / 10.0
 	u := 2.0*a*x + b*y
 	ans := fmt3(u)
-	q := fmt.Sprintf("An incompressible irrotational planar flow has velocity potential $\\phi = %s(x^2 - y^2) + %s x y$ with x and y in m and phi in m²/s. Compute the horizontal velocity component u at x = %s m and y = %s m.", fmt2(a), fmt2(b), fmt2(x), fmt2(y))
-	ex := fmt.Sprintf("For a potential flow $u = \\partial\\phi/\\partial x = 2A x + B y = 2(%s)(%s) + (%s)(%s) = %s$ m/s.", fmt2(a), fmt2(x), fmt2(b), fmt2(y), ans)
-	return mkProblem(cid, "iv_potential_laplace_velocity", kp, q, ans, ex, meta("m/s", "L T^-1", "signed horizontal velocity", "two-dimensional Cartesian potential plane", "incompressible irrotational flow satisfying Laplace's equation", "A = B = 0 gives zero velocity"), map[string]string{
+	q := fmt.Sprintf("Um escoamento plano incompressível e irrotacional tem potencial de velocidades $\\phi = %s(x^2 - y^2) + %s x y$ com x e y em m e phi em m²/s. Calcule a componente horizontal da velocidade u em x = %s m e y = %s m.", fmt2(a), fmt2(b), fmt2(x), fmt2(y))
+	ex := fmt.Sprintf("Para um escoamento potencial $u = \\partial\\phi/\\partial x = 2A x + B y = 2(%s)(%s) + (%s)(%s) = %s$ m/s.", fmt2(a), fmt2(x), fmt2(b), fmt2(y), ans)
+	return mkProblem(cid, "iv_potential_laplace_velocity", kp, q, ans, ex, meta("m/s", "L T^-1", "componente horizontal da velocidade com sinal", "plano potencial cartesiano bidimensional", "escoamento incompressível e irrotacional que satisfaz a equação de Laplace", "A = B = 0 resulta em velocidade nula"), map[string]string{
 		"A":   fmt2(a),
 		"B":   fmt2(b),
 		"x_m": fmt2(x),
@@ -225,9 +225,9 @@ func genPotentialKP2(cid string, kp int) generator.Problem {
 	r2 := x*x + y*y
 	ux := float64(u) + float64(m)/(2.0*math.Pi)*x/r2
 	ans := fmt2(ux)
-	q := fmt.Sprintf("A potential flow superposes a uniform stream of %d m/s along x with a point source of strength %d m²/s at the origin. Compute the horizontal velocity component at x = %s m and y = %s m in m/s.", u, m, fmt2(x), fmt2(y))
-	ex := fmt.Sprintf("The source adds velocity $m x/(2\\pi r^2)$, so $u = U + m x/(2\\pi r^2) = %s$ m/s.", ans)
-	return mkProblem(cid, "iv_potential_source_superposition", kp, q, ans, ex, meta("m/s", "L T^-1", "signed horizontal velocity", "two-dimensional Cartesian potential plane excluding source origin", "superposition of uniform flow and irrotational source", "r -> infinity recovers u -> U"), map[string]string{
+	q := fmt.Sprintf("Um escoamento potencial superpõe uma corrente uniforme de %d m/s ao longo de x com uma fonte pontual de intensidade %d m²/s na origem. Calcule a componente horizontal da velocidade em x = %s m e y = %s m em m/s.", u, m, fmt2(x), fmt2(y))
+	ex := fmt.Sprintf("A fonte adiciona velocidade $m x/(2\\pi r^2)$, então $u = U + m x/(2\\pi r^2) = %s$ m/s.", ans)
+	return mkProblem(cid, "iv_potential_source_superposition", kp, q, ans, ex, meta("m/s", "L T^-1", "componente horizontal da velocidade com sinal", "plano potencial cartesiano bidimensional excluindo a origem da fonte", "superposição de escoamento uniforme e fonte irrotacional", "r -> infinito recupera u -> U"), map[string]string{
 		"U_ms":  strconv.Itoa(u),
 		"m_m2s": strconv.Itoa(m),
 		"x_m":   fmt2(x),
@@ -250,9 +250,9 @@ func genPotentialKP3(cid string, kp int) generator.Problem {
 	vt := -U * (1.0 + ratio) * math.Sin(th)
 	speed := math.Hypot(vr, vt)
 	ans := fmt2(speed)
-	q := fmt.Sprintf("Potential flow of uniform speed %d m/s passes a cylinder of radius %d cm. Compute the flow speed in m/s at radius %d cm and polar angle %d degrees.", u, rCm, rrCm, thetaDeg)
-	ex := fmt.Sprintf("The radial and tangential components are $v_r = U(1-R^2/r^2)\\cos\\theta$ and $v_\\theta = -U(1+R^2/r^2)\\sin\\theta$, giving speed %s m/s.", ans)
-	return mkProblem(cid, "iv_potential_cylinder_speed", kp, q, ans, ex, meta("m/s", "L T^-1", "positive speed magnitude", "polar coordinates outside cylinder", "incompressible irrotational flow past a circular cylinder", "r -> infinity gives speed U"), map[string]string{
+	q := fmt.Sprintf("Um escoamento potencial de velocidade uniforme %d m/s passa por um cilindro de raio %d cm. Calcule a velocidade do escoamento em m/s no raio %d cm e ângulo polar %d graus.", u, rCm, rrCm, thetaDeg)
+	ex := fmt.Sprintf("As componentes radial e tangencial são $v_r = U(1-R^2/r^2)\\cos\\theta$ e $v_\\theta = -U(1+R^2/r^2)\\sin\\theta$, resultando em velocidade %s m/s.", ans)
+	return mkProblem(cid, "iv_potential_cylinder_speed", kp, q, ans, ex, meta("m/s", "L T^-1", "módulo da velocidade positivo", "coordenadas polares fora do cilindro", "escoamento incompressível e irrotacional em torno de um cilindro circular", "r -> infinito resulta em velocidade U"), map[string]string{
 		"U_ms":      strconv.Itoa(u),
 		"R_cm":      strconv.Itoa(rCm),
 		"r_cm":      strconv.Itoa(rrCm),
@@ -278,9 +278,9 @@ func genComplexPotentialKP1(cid string, kp int) generator.Problem {
 	uy := float64(m) / (2.0 * math.Pi) * y / r2
 	speed := math.Hypot(ux, uy)
 	ans := fmt2(speed)
-	q := fmt.Sprintf("A complex potential is $W(z) = %d z + (%d/(2\\pi))\\ln z$ with z in m and W in m²/s. Compute the flow speed in m/s at z = %s + i(%s) m.", u, m, fmt2(x), fmt2(y))
-	ex := fmt.Sprintf("The complex velocity is $dW/dz = U + m/(2\\pi z)$; taking its modulus at the stated point gives %s m/s.", ans)
-	return mkProblem(cid, "iv_complex_uniform_source_speed", kp, q, ans, ex, meta("m/s", "L T^-1", "positive speed magnitude", "complex plane excluding logarithmic branch point", "analytic complex potential for uniform flow plus source", "r -> infinity gives speed U"), map[string]string{
+	q := fmt.Sprintf("Um potencial complexo é $W(z) = %d z + (%d/(2\\pi))\\ln z$ com z em m e W em m²/s. Calcule a velocidade do escoamento em m/s em z = %s + i(%s) m.", u, m, fmt2(x), fmt2(y))
+	ex := fmt.Sprintf("A velocidade complexa é $dW/dz = U + m/(2\\pi z)$; tomando seu módulo no ponto indicado obtém-se %s m/s.", ans)
+	return mkProblem(cid, "iv_complex_uniform_source_speed", kp, q, ans, ex, meta("m/s", "L T^-1", "módulo da velocidade positivo", "plano complexo excluindo o ponto de ramificação do logaritmo", "potencial complexo analítico para escoamento uniforme mais fonte", "r -> infinito resulta em velocidade U"), map[string]string{
 		"U_ms":  strconv.Itoa(u),
 		"m_m2s": strconv.Itoa(m),
 		"x_m":   fmt2(x),
@@ -305,9 +305,9 @@ func genComplexPotentialKP2(cid string, kp int) generator.Problem {
 	uy := -2.0 * a * y
 	speed := math.Hypot(ux, uy)
 	ans := fmt2(speed)
-	q := fmt.Sprintf("A complex potential is $W(z) = %s z^2 + %s z$ with z in m and W in m²/s. Compute the flow speed in m/s at z = %s + i(%s) m.", fmt2(a), fmt2(b), fmt2(x), fmt2(y))
-	ex := fmt.Sprintf("Differentiating gives complex velocity $2Az + B$, so $u = 2Ax + B$ and $v = -2Ay$; the speed is %s m/s.", ans)
-	return mkProblem(cid, "iv_complex_quadratic_speed", kp, q, ans, ex, meta("m/s", "L T^-1", "positive speed magnitude", "complex plane with Cartesian z", "analytic polynomial complex potential", "A = 0 gives uniform speed |B|"), map[string]string{
+	q := fmt.Sprintf("Um potencial complexo é $W(z) = %s z^2 + %s z$ com z em m e W em m²/s. Calcule a velocidade do escoamento em m/s em z = %s + i(%s) m.", fmt2(a), fmt2(b), fmt2(x), fmt2(y))
+	ex := fmt.Sprintf("A diferenciação fornece a velocidade complexa $2Az + B$, então $u = 2Ax + B$ e $v = -2Ay$; a velocidade é %s m/s.", ans)
+	return mkProblem(cid, "iv_complex_quadratic_speed", kp, q, ans, ex, meta("m/s", "L T^-1", "módulo da velocidade positivo", "plano complexo com z cartesiano", "potencial complexo polinomial analítico", "A = 0 resulta em velocidade uniforme |B|"), map[string]string{
 		"A":   fmt2(a),
 		"B":   fmt2(b),
 		"x_m": fmt2(x),
@@ -325,9 +325,9 @@ func genComplexPotentialKP3(cid string, kp int) generator.Problem {
 	th := float64(thetaDeg) * math.Pi / 180.0
 	y := (R - a*a/R) * math.Sin(th)
 	ans := fmt2(y)
-	q := fmt.Sprintf("The Joukowski map $z = \\zeta + a^2/\\zeta$ sends the circle $|\\zeta| = R$ to an ellipse. For $R = %d$ cm, $a = %d$ cm and $\\theta = %d$ degrees, compute the mapped y coordinate in m.", rCm, aCm, thetaDeg)
-	ex := fmt.Sprintf("On $\\zeta = R e^{i\\theta}$ the imaginary part is $(R - a^2/R)\\sin\\theta = %s$ m.", ans)
-	return mkProblem(cid, "iv_complex_joukowski_y", kp, q, ans, ex, meta("m", "L", "signed transverse coordinate", "complex zeta plane mapped to physical z plane", "conformal Joukowski map with circle |zeta| = R", "a = R collapses the circle to a flat plate"), map[string]string{
+	q := fmt.Sprintf("A transformação de Joukowski $z = \\zeta + a^2/\\zeta$ leva o círculo $|\\zeta| = R$ a uma elipse. Para $R = %d$ cm, $a = %d$ cm e $\\theta = %d$ graus, calcule a coordenada y transformada em m.", rCm, aCm, thetaDeg)
+	ex := fmt.Sprintf("Em $\\zeta = R e^{i\\theta}$ a parte imaginária é $(R - a^2/R)\\sin\\theta = %s$ m.", ans)
+	return mkProblem(cid, "iv_complex_joukowski_y", kp, q, ans, ex, meta("m", "L", "coordenada transversal com sinal", "plano complexo zeta transformado no plano físico z", "transformação conforme de Joukowski com círculo |zeta| = R", "a = R colapsa o círculo em uma placa plana"), map[string]string{
 		"R_cm":      strconv.Itoa(rCm),
 		"a_cm":      strconv.Itoa(aCm),
 		"theta_deg": strconv.Itoa(thetaDeg),
@@ -344,9 +344,9 @@ func genKuttaKP1(cid string, kp int) generator.Problem {
 	gamma := float64(gammaHund) / 100.0
 	lift := float64(rho) * float64(u) * gamma
 	ans := fmt2(lift)
-	q := fmt.Sprintf("Air of density %d kg/m³ flows at %d m/s past a two-dimensional wing with circulation %s m²/s. Compute the Kutta-Joukowski lift per unit span in N/m.", rho, u, fmt2(gamma))
-	ex := fmt.Sprintf("The Kutta-Joukowski theorem gives $L' = \\rho U \\Gamma = %s$ N/m.", ans)
-	return mkProblem(cid, "iv_kutta_lift_per_span", kp, q, ans, ex, meta("N/m", "M T^-2", "positive lift for positive circulation", "two-dimensional airfoil section", "steady incompressible inviscid flow with attached circulation", "gamma = 0 gives zero lift"), map[string]string{
+	q := fmt.Sprintf("Ar de densidade %d kg/m³ escoa a %d m/s em torno de uma asa bidimensional com circulação %s m²/s. Calcule a sustentação de Kutta-Joukowski por unidade de envergadura em N/m.", rho, u, fmt2(gamma))
+	ex := fmt.Sprintf("O teorema de Kutta-Joukowski fornece $L' = \\rho U \\Gamma = %s$ N/m.", ans)
+	return mkProblem(cid, "iv_kutta_lift_per_span", kp, q, ans, ex, meta("N/m", "M T^-2", "sustentação positiva para circulação positiva", "seção de aerofólio bidimensional", "escoamento estacionário incompressível não viscoso com circulação não nula", "gama = 0 resulta em sustentação nula"), map[string]string{
 		"rho_kgm3":  strconv.Itoa(rho),
 		"U_ms":      strconv.Itoa(u),
 		"Gamma_m2s": fmt2(gamma),
@@ -363,9 +363,9 @@ func genKuttaKP2(cid string, kp int) generator.Problem {
 	alpha := float64(alphaDeg) * math.Pi / 180.0
 	gamma := 4.0 * math.Pi * U * R * math.Sin(alpha)
 	ans := fmt2(gamma)
-	q := fmt.Sprintf("A circular cylinder of radius %d cm sits in a uniform stream of %d m/s at angle of attack %d degrees. The circulation is set so the rear stagnation point satisfies the Kutta condition. Using $\\Gamma = 4\\pi U R\\sin\\alpha$, compute the circulation in m²/s.", rCm, u, alphaDeg)
-	ex := fmt.Sprintf("The Kutta condition on a rotating cylinder gives $\\Gamma = 4\\pi U R\\sin\\alpha = %s$ m²/s.", ans)
-	return mkProblem(cid, "iv_kutta_cylinder_circulation", kp, q, ans, ex, meta("m²/s", "L² T^-1", "positive circulation for positive angle of attack", "polar cylinder surface with freestream angle alpha", "inviscid potential flow past a circular cylinder", "alpha = 0 gives zero circulation"), map[string]string{
+	q := fmt.Sprintf("Um cilindro circular de raio %d cm está imerso em um escoamento uniforme de %d m/s com ângulo de ataque de %d graus. A circulação é ajustada de modo que o ponto de estagnação traseiro satisfaça a condição de Kutta. Usando $\\Gamma = 4\\pi U R\\sin\\alpha$, calcule a circulação em m²/s.", rCm, u, alphaDeg)
+	ex := fmt.Sprintf("A condição de Kutta em um cilindro em rotação fornece $\\Gamma = 4\\pi U R\\sin\\alpha = %s$ m²/s.", ans)
+	return mkProblem(cid, "iv_kutta_cylinder_circulation", kp, q, ans, ex, meta("m²/s", "L² T^-1", "circulação positiva para ângulo de ataque positivo", "superfície cilíndrica polar com ângulo de corrente livre alfa", "escoamento potencial não viscoso em torno de um cilindro circular", "alfa = 0 resulta em circulação nula"), map[string]string{
 		"U_ms":      strconv.Itoa(u),
 		"R_cm":      strconv.Itoa(rCm),
 		"alpha_deg": strconv.Itoa(alphaDeg),
@@ -382,9 +382,9 @@ func genKuttaKP3(cid string, kp int) generator.Problem {
 	alpha := float64(alphaDeg) * math.Pi / 180.0
 	lift := math.Pi * float64(rho) * float64(u) * float64(u) * c * math.Sin(alpha)
 	ans := fmt2(lift)
-	q := fmt.Sprintf("A thin airfoil of chord %s m is at %d degrees angle of attack in air of density %d kg/m³ flowing at %d m/s. Using the thin-airfoil lift coefficient $C_L = 2\\pi\\sin\\alpha$, compute the lift per unit span in N/m.", fmt2(c), alphaDeg, rho, u)
-	ex := fmt.Sprintf("Lift per span is $L' = \\frac{1}{2}\\rho U^2 c C_L = \\pi\\rho U^2 c\\sin\\alpha = %s$ N/m.", ans)
-	return mkProblem(cid, "iv_kutta_thin_airfoil_lift", kp, q, ans, ex, meta("N/m", "M T^-2", "positive lift for positive angle of attack", "two-dimensional thin airfoil section", "attached inviscid thin-airfoil flow at small incidence", "alpha = 0 gives zero lift"), map[string]string{
+	q := fmt.Sprintf("Um aerofólio fino de corda %s m está a %d graus de ângulo de ataque em ar de densidade %d kg/m³ escoando a %d m/s. Usando o coeficiente de sustentação do aerofólio fino $C_L = 2\\pi\\sin\\alpha$, calcule a sustentação por unidade de envergadura em N/m.", fmt2(c), alphaDeg, rho, u)
+	ex := fmt.Sprintf("A sustentação por envergadura é $L' = \\frac{1}{2}\\rho U^2 c C_L = \\pi\\rho U^2 c\\sin\\alpha = %s$ N/m.", ans)
+	return mkProblem(cid, "iv_kutta_thin_airfoil_lift", kp, q, ans, ex, meta("N/m", "M T^-2", "sustentação positiva para ângulo de ataque positivo", "seção de aerofólio fino bidimensional", "escoamento não viscoso de aerofólio fino com incidência pequena", "alfa = 0 resulta em sustentação nula"), map[string]string{
 		"rho_kgm3":  strconv.Itoa(rho),
 		"U_ms":      strconv.Itoa(u),
 		"chord_m":   fmt2(c),
@@ -404,9 +404,9 @@ func genNavierStokesKP1(cid string, kp int) generator.Problem {
 	mu := float64(muMPas) * 1e-3
 	a := -float64(dpdx)/float64(rho) + mu/float64(rho)*d2u
 	ans := fmt2(a)
-	q := fmt.Sprintf("A Newtonian fluid of density %d kg/m³ and viscosity %d mPa s has pressure gradient $dp/dx = %d$ Pa/m and velocity curvature $d^2u/dy^2 = %s$ 1/(m s). Compute the x acceleration in m/s² from the Navier-Stokes equation.", rho, muMPas, dpdx, fmt2(d2u))
-	ex := fmt.Sprintf("The x-momentum equation gives $a_x = -(1/\\rho)dp/dx + (\\mu/\\rho)d^2u/dy^2 = %s$ m/s².", ans)
-	return mkProblem(cid, "iv_navier_stokes_accel", kp, q, ans, ex, meta("m s^-2", "L T^-2", "positive along increasing x", "two-dimensional Cartesian shear flow", "incompressible Newtonian fluid with constant viscosity", "zero pressure gradient and curvature give zero acceleration"), map[string]string{
+	q := fmt.Sprintf("Um fluido newtoniano de densidade %d kg/m³ e viscosidade %d mPa s tem gradiente de pressão $dp/dx = %d$ Pa/m e curvatura de velocidade $d^2u/dy^2 = %s$ 1/(m s). Calcule a aceleração em x em m/s² a partir da equação de Navier-Stokes.", rho, muMPas, dpdx, fmt2(d2u))
+	ex := fmt.Sprintf("A equação de quantidade de movimento em x fornece $a_x = -(1/\\rho)dp/dx + (\\mu/\\rho)d^2u/dy^2 = %s$ m/s².", ans)
+	return mkProblem(cid, "iv_navier_stokes_accel", kp, q, ans, ex, meta("m s^-2", "L T^-2", "positiva ao longo do x crescente", "escoamento cisalhante cartesiano bidimensional", "fluido newtoniano incompressível com viscosidade constante", "gradiente de pressão nulo e curvatura nula resultam em aceleração nula"), map[string]string{
 		"rho_kgm3":  strconv.Itoa(rho),
 		"dpdx_Pam":  strconv.Itoa(dpdx),
 		"mu_mPas":   strconv.Itoa(muMPas),
@@ -420,9 +420,9 @@ func genNavierStokesKP2(cid string, kp int) generator.Problem {
 	rho := limit(500, 2000)
 	nuMm2 := float64(muMPas) / float64(rho)
 	ans := fmt3(nuMm2)
-	q := fmt.Sprintf("A Newtonian fluid has dynamic viscosity %d mPa s and density %d kg/m³. Compute its kinematic viscosity in mm²/s.", muMPas, rho)
-	ex := fmt.Sprintf("Kinematic viscosity is $\\nu = \\mu/\\rho = (%d\\times 10^{-3})/%d = %s$ mm²/s.", muMPas, rho, ans)
-	return mkProblem(cid, "iv_navier_stokes_kinematic_viscosity", kp, q, ans, ex, meta("mm²/s", "L² T^-1", "positive kinematic viscosity", "material property at a point", "Newtonian fluid with constant density and viscosity", "mu -> 0 gives zero kinematic viscosity"), map[string]string{
+	q := fmt.Sprintf("Um fluido newtoniano tem viscosidade dinâmica %d mPa s e densidade %d kg/m³. Calcule sua viscosidade cinemática em mm²/s.", muMPas, rho)
+	ex := fmt.Sprintf("A viscosidade cinemática é $\\nu = \\mu/\\rho = (%d\\times 10^{-3})/%d = %s$ mm²/s.", muMPas, rho, ans)
+	return mkProblem(cid, "iv_navier_stokes_kinematic_viscosity", kp, q, ans, ex, meta("mm²/s", "L² T^-1", "viscosidade cinemática positiva", "propriedade do material em um ponto", "fluido newtoniano com densidade e viscosidade constantes", "mu -> 0 resulta em viscosidade cinemática nula"), map[string]string{
 		"mu_mPas":  strconv.Itoa(muMPas),
 		"rho_kgm3": strconv.Itoa(rho),
 	})
@@ -435,9 +435,9 @@ func genNavierStokesKP3(cid string, kp int) generator.Problem {
 	rho := limit(500, 2000)
 	nuMm2 := float64(tau) / float64(gamma) / float64(rho) * 1e6
 	ans := fmt2(nuMm2)
-	q := fmt.Sprintf("In simple shear a Newtonian fluid of density %d kg/m³ carries shear stress %d Pa at shear rate %d 1/s. Using $\\mu = \\tau/\\dot\\gamma$ and $\\nu = \\mu/\\rho$, compute the kinematic viscosity in mm²/s.", rho, tau, gamma)
-	ex := fmt.Sprintf("The dynamic viscosity is $%s$ Pa s and $\\nu = \\mu/\\rho = %s$ mm²/s.", fmt4(float64(tau)/float64(gamma)), ans)
-	return mkProblem(cid, "iv_navier_stokes_viscosity_from_shear", kp, q, ans, ex, meta("mm²/s", "L² T^-1", "positive kinematic viscosity", "simple shear material point", "Newtonian fluid in steady simple shear", "tau -> 0 gives zero viscosity"), map[string]string{
+	q := fmt.Sprintf("Em cisalhamento simples, um fluido newtoniano de densidade %d kg/m³ suporta tensão de cisalhamento %d Pa a uma taxa de cisalhamento %d 1/s. Usando $\\mu = \\tau/\\dot\\gamma$ e $\\nu = \\mu/\\rho$, calcule a viscosidade cinemática em mm²/s.", rho, tau, gamma)
+	ex := fmt.Sprintf("A viscosidade dinâmica é $%s$ Pa s e $\\nu = \\mu/\\rho = %s$ mm²/s.", fmt4(float64(tau)/float64(gamma)), ans)
+	return mkProblem(cid, "iv_navier_stokes_viscosity_from_shear", kp, q, ans, ex, meta("mm²/s", "L² T^-1", "viscosidade cinemática positiva", "ponto material em cisalhamento simples", "fluido newtoniano em cisalhamento simples estacionário", "tau -> 0 resulta em viscosidade nula"), map[string]string{
 		"tau_Pa":     strconv.Itoa(tau),
 		"gamma_invs": strconv.Itoa(gamma),
 		"rho_kgm3":   strconv.Itoa(rho),
@@ -454,9 +454,9 @@ func genCouettePoiseuilleKP1(cid string, kp int) generator.Problem {
 	U := float64(uHund) / 100.0
 	u := U * float64(yMm) / float64(hMm)
 	ans := fmt3(u)
-	q := fmt.Sprintf("Plane Couette flow of speed %s m/s occupies a gap of %d mm between parallel plates. Compute the fluid velocity in m/s at %d mm from the stationary plate.", fmt2(U), hMm, yMm)
-	ex := fmt.Sprintf("The linear profile is $u(y) = U y/h = %s \\times %d/%d = %s$ m/s.", fmt2(U), yMm, hMm, ans)
-	return mkProblem(cid, "iv_couette_plane_velocity", kp, q, ans, ex, meta("m/s", "L T^-1", "positive along moving plate", "one-dimensional transverse gap coordinate y", "steady laminar plane Couette flow with no pressure gradient", "y = h gives u = U"), map[string]string{
+	q := fmt.Sprintf("O escoamento de Couette plano de velocidade %s m/s ocupa uma folga de %d mm entre placas paralelas. Calcule a velocidade do fluido em m/s a %d mm da placa estacionária.", fmt2(U), hMm, yMm)
+	ex := fmt.Sprintf("O perfil linear é $u(y) = U y/h = %s \\times %d/%d = %s$ m/s.", fmt2(U), yMm, hMm, ans)
+	return mkProblem(cid, "iv_couette_plane_velocity", kp, q, ans, ex, meta("m/s", "L T^-1", "positivo ao longo da placa móvel", "coordenada transversal unidimensional da folga y", "escoamento de Couette plano laminar estacionário sem gradiente de pressão", "y = h dá u = U"), map[string]string{
 		"U_ms": fmt2(U),
 		"h_mm": strconv.Itoa(hMm),
 		"y_mm": strconv.Itoa(yMm),
@@ -475,9 +475,9 @@ func genCouettePoiseuilleKP2(cid string, kp int) generator.Problem {
 	L := float64(lTenth) / 10.0
 	umax := h * h * dp / (8.0 * mu * L)
 	ans := fmt3(umax)
-	q := fmt.Sprintf("A Newtonian liquid of viscosity %d mPa s is driven between parallel plates separated by %d mm by a pressure drop of %d kPa over %s m. Compute the maximum velocity in m/s for plane Poiseuille flow.", muMPas, hMm, dpKPa, fmt2(L))
-	ex := fmt.Sprintf("The centreline velocity is $u_{max} = h^2\\Delta p/(8\\mu L) = %s$ m/s.", ans)
-	return mkProblem(cid, "iv_poiseuille_plane_max_velocity", kp, q, ans, ex, meta("m/s", "L T^-1", "positive along pressure drop", "transverse coordinate between parallel plates", "fully developed laminar plane Poiseuille flow", "delta p = 0 gives zero velocity"), map[string]string{
+	q := fmt.Sprintf("Um líquido newtoniano de viscosidade %d mPa s é forçado entre placas paralelas separadas por %d mm por uma queda de pressão de %d kPa ao longo de %s m. Calcule a velocidade máxima em m/s para o escoamento de Poiseuille plano.", muMPas, hMm, dpKPa, fmt2(L))
+	ex := fmt.Sprintf("A velocidade na linha central é $u_{max} = h^2\\Delta p/(8\\mu L) = %s$ m/s.", ans)
+	return mkProblem(cid, "iv_poiseuille_plane_max_velocity", kp, q, ans, ex, meta("m/s", "L T^-1", "positiva ao longo da queda de pressão", "coordenada transversal entre placas paralelas", "escoamento de Poiseuille plano laminar completamente desenvolvido", "delta p = 0 dá velocidade nula"), map[string]string{
 		"h_mm":    strconv.Itoa(hMm),
 		"dp_kPa":  strconv.Itoa(dpKPa),
 		"mu_mPas": strconv.Itoa(muMPas),
@@ -497,9 +497,9 @@ func genCouettePoiseuilleKP3(cid string, kp int) generator.Problem {
 	L := float64(lTenth) / 10.0
 	QmLs := math.Pi * math.Pow(R, 4) * dp / (8.0 * mu * L) * 1e6
 	ans := fmt2(QmLs)
-	q := fmt.Sprintf("A circular pipe of diameter %d mm carries a Newtonian liquid of viscosity %d mPa s over a length of %s m under a pressure drop of %d kPa. Compute the Hagen-Poiseuille flow rate in mL/s.", dMm, muMPas, fmt2(L), dpKPa)
-	ex := fmt.Sprintf("Hagen-Poiseuille flow gives $Q = \\pi R^4\\Delta p/(8\\mu L) = %s$ mL/s.", ans)
-	return mkProblem(cid, "iv_poiseuille_pipe_flow_rate", kp, q, ans, ex, meta("mL/s", "L³ T^-1", "positive along pressure drop", "axisymmetric pipe coordinate r", "fully developed laminar Newtonian pipe flow", "diameter -> 0 gives vanishing flow rate"), map[string]string{
+	q := fmt.Sprintf("Um tubo circular de diâmetro %d mm transporta um líquido newtoniano de viscosidade %d mPa s ao longo de um comprimento de %s m sob uma queda de pressão de %d kPa. Calcule a vazão de Hagen-Poiseuille em mL/s.", dMm, muMPas, fmt2(L), dpKPa)
+	ex := fmt.Sprintf("O escoamento de Hagen-Poiseuille dá $Q = \\pi R^4\\Delta p/(8\\mu L) = %s$ mL/s.", ans)
+	return mkProblem(cid, "iv_poiseuille_pipe_flow_rate", kp, q, ans, ex, meta("mL/s", "L³ T^-1", "positiva ao longo da queda de pressão", "coordenada radial r do tubo com simetria axial", "escoamento laminar newtoniano em tubo completamente desenvolvido", "diâmetro -> 0 dá vazão nula"), map[string]string{
 		"d_mm":    strconv.Itoa(dMm),
 		"dp_kPa":  strconv.Itoa(dpKPa),
 		"mu_mPas": strconv.Itoa(muMPas),
@@ -516,9 +516,9 @@ func genVorticityTransportKP1(cid string, kp int) generator.Problem {
 	a := float64(gradHund) / 100.0
 	stretch := float64(omega) * a
 	ans := fmt2(stretch)
-	q := fmt.Sprintf("A vortex tube aligned with the z axis has vorticity %d 1/s and sits in a velocity field with axial gradient $\\partial w/\\partial z = %s$ 1/s. Compute the vortex-stretching contribution $(\\omega\\cdot\\nabla)u$ in 1/s².", omega, fmt2(a))
-	ex := fmt.Sprintf("For axial vorticity the stretching term is $\\omega_z\\,\\partial w/\\partial z = %s$ 1/s².", ans)
-	return mkProblem(cid, "iv_vorticity_stretching", kp, q, ans, ex, meta("s^-2", "T^-2", "positive stretching amplifies vorticity", "vortex tube aligned with z axis", "inviscid or viscous incompressible flow with axial strain", "zero axial gradient gives zero stretching"), map[string]string{
+	q := fmt.Sprintf("Um tubo de vórtice alinhado com o eixo z tem vorticidade %d 1/s e está em um campo de velocidade com gradiente axial $\\partial w/\\partial z = %s$ 1/s. Calcule a contribuição do estiramento de vórtice $(\\omega\\cdot\\nabla)u$ em 1/s².", omega, fmt2(a))
+	ex := fmt.Sprintf("Para vorticidade axial o termo de estiramento é $\\omega_z\\,\\partial w/\\partial z = %s$ 1/s².", ans)
+	return mkProblem(cid, "iv_vorticity_stretching", kp, q, ans, ex, meta("s^-2", "T^-2", "estiramento positivo amplifica a vorticidade", "tubo de vórtice alinhado com o eixo z", "escoamento incompressível invíscido ou viscoso com deformação axial", "gradiente axial nulo dá estiramento nulo"), map[string]string{
 		"omega_invs": strconv.Itoa(omega),
 		"dw_dz_invs": fmt2(a),
 	})
@@ -533,9 +533,9 @@ func genVorticityTransportKP2(cid string, kp int) generator.Problem {
 	exponent := nu * float64(k*k) * (float64(tMs) * 1e-3)
 	frac := 100.0 * math.Exp(-exponent)
 	ans := fmt2(frac)
-	q := fmt.Sprintf("A vorticity mode $\\omega = \\omega_0\\sin(k y)$ decays by viscous diffusion in a fluid with kinematic viscosity %d mm²/s. For wavenumber %d 1/m, compute the percentage of initial vorticity remaining after %d ms.", nuMm2, k, tMs)
-	ex := fmt.Sprintf("The decay factor is $\\exp(-\\nu k^2 t) = \\exp(-%s)$, leaving %s percent.", fmt3(exponent), ans)
-	return mkProblem(cid, "iv_vorticity_viscous_decay", kp, q, ans, ex, meta("%", "1", "nonnegative remaining fraction", "one-dimensional Fourier mode in y", "linear vorticity diffusion with constant viscosity", "t -> infinity gives zero remaining vorticity"), map[string]string{
+	q := fmt.Sprintf("Um modo de vorticidade $\\omega = \\omega_0\\sin(k y)$ decai por difusão viscosa em um fluido com viscosidade cinemática %d mm²/s. Para número de onda %d 1/m, calcule a porcentagem da vorticidade inicial restante após %d ms.", nuMm2, k, tMs)
+	ex := fmt.Sprintf("O fator de decaimento é $\\exp(-\\nu k^2 t) = \\exp(-%s)$, restando %s por cento.", fmt3(exponent), ans)
+	return mkProblem(cid, "iv_vorticity_viscous_decay", kp, q, ans, ex, meta("%", "1", "fração restante não negativa", "modo de Fourier unidimensional em y", "difusão de vorticidade linear com viscosidade constante", "t -> infinito dá vorticidade restante nula"), map[string]string{
 		"nu_mm2s": strconv.Itoa(nuMm2),
 		"k_invm":  strconv.Itoa(k),
 		"t_ms":    strconv.Itoa(tMs),
@@ -548,9 +548,9 @@ func genVorticityTransportKP3(cid string, kp int) generator.Problem {
 	nuMm2 := limit(1, 1000)
 	timeS := float64(lMm*lMm) / float64(nuMm2)
 	ans := fmt3(timeS)
-	q := fmt.Sprintf("A shear layer of thickness %d mm diffuses in a fluid with kinematic viscosity %d mm²/s. Estimate the viscous vorticity diffusion time $t = L^2/\\nu$ in s.", lMm, nuMm2)
-	ex := fmt.Sprintf("Using consistent mm units, $t = L^2/\\nu = %d^2/%d = %s$ s.", lMm, nuMm2, ans)
-	return mkProblem(cid, "iv_vorticity_diffusion_time", kp, q, ans, ex, meta("s", "T", "positive diffusion time", "one-dimensional shear layer thickness L", "viscous diffusion dominated by kinematic viscosity", "nu -> infinity gives zero diffusion time"), map[string]string{
+	q := fmt.Sprintf("Uma camada de cisalhamento de espessura %d mm difunde em um fluido com viscosidade cinemática %d mm²/s. Estime o tempo de difusão viscosa de vorticidade $t = L^2/\\nu$ em s.", lMm, nuMm2)
+	ex := fmt.Sprintf("Usando unidades mm consistentes, $t = L^2/\\nu = %d^2/%d = %s$ s.", lMm, nuMm2, ans)
+	return mkProblem(cid, "iv_vorticity_diffusion_time", kp, q, ans, ex, meta("s", "T", "tempo de difusão positivo", "espessura L de camada de cisalhamento unidimensional", "difusão viscosa dominada pela viscosidade cinemática", "nu -> infinito dá tempo de difusão nulo"), map[string]string{
 		"L_mm":    strconv.Itoa(lMm),
 		"nu_mm2s": strconv.Itoa(nuMm2),
 	})
@@ -565,9 +565,9 @@ func genStokesKP1(cid string, kp int) generator.Problem {
 	uMms := limit(1, 500)
 	F := 6.0 * math.Pi * float64(muMPas) * float64(rMm) * float64(uMms)
 	ans := fmt2(F)
-	q := fmt.Sprintf("A sphere of radius %d mm moves at %d mm/s through a Newtonian liquid of viscosity %d mPa s. Compute the Stokes drag force in nN.", rMm, uMms, muMPas)
-	ex := fmt.Sprintf("Stokes drag is $F = 6\\pi\\mu R U = %s$ nN using mm- and mPa s-consistent units.", ans)
-	return mkProblem(cid, "iv_stokes_drag_sphere", kp, q, ans, ex, meta("nN", "M L T^-2", "positive drag opposite motion", "sphere in unbounded quiescent fluid", "Stokes creeping flow with Re << 1", "U = 0 gives zero drag"), map[string]string{
+	q := fmt.Sprintf("Uma esfera de raio %d mm se move a %d mm/s através de um líquido newtoniano de viscosidade %d mPa s. Calcule a força de arrasto de Stokes em nN.", rMm, uMms, muMPas)
+	ex := fmt.Sprintf("O arrasto de Stokes é $F = 6\\pi\\mu R U = %s$ nN usando unidades consistentes de mm e mPa s.", ans)
+	return mkProblem(cid, "iv_stokes_drag_sphere", kp, q, ans, ex, meta("nN", "M L T^-2", "arrasto positivo oposto ao movimento", "esfera em fluido quiescente ilimitado", "escoamento rasteiro de Stokes com Re << 1", "U = 0 dá arrasto nulo"), map[string]string{
 		"mu_mPas": strconv.Itoa(muMPas),
 		"R_mm":    strconv.Itoa(rMm),
 		"U_mms":   strconv.Itoa(uMms),
@@ -582,9 +582,9 @@ func genStokesKP2(cid string, kp int) generator.Problem {
 	Rmm := float64(rHund) / 100.0
 	Umm := 2.0 * Rmm * Rmm * float64(deltaRho) * gravity / (9.0 * float64(muMPas))
 	ans := fmt2(Umm)
-	q := fmt.Sprintf("A small sphere of radius %s mm has density excess %d kg/m³ relative to a liquid of viscosity %d mPa s. Using Stokes settling with $g = 9.81$ m/s², compute the terminal speed in mm/s.", fmt2(Rmm), deltaRho, muMPas)
-	ex := fmt.Sprintf("Balancing weight minus buoyancy against Stokes drag gives $U = 2R^2(\\Delta\\rho)g/(9\\mu) = %s$ mm/s.", ans)
-	return mkProblem(cid, "iv_stokes_terminal_settling", kp, q, ans, ex, meta("mm/s", "L T^-1", "positive downward settling", "vertical settling of a small sphere", "creeping flow around a rigid sphere at low Reynolds number", "zero density excess gives zero settling speed"), map[string]string{
+	q := fmt.Sprintf("Uma pequena esfera de raio %s mm tem excesso de densidade %d kg/m³ em relação a um líquido de viscosidade %d mPa s. Usando sedimentação de Stokes com $g = 9.81$ m/s², calcule a velocidade terminal em mm/s.", fmt2(Rmm), deltaRho, muMPas)
+	ex := fmt.Sprintf("Equilibrando peso menos empuxo contra o arrasto de Stokes obtém-se $U = 2R^2(\\Delta\\rho)g/(9\\mu) = %s$ mm/s.", ans)
+	return mkProblem(cid, "iv_stokes_terminal_settling", kp, q, ans, ex, meta("mm/s", "L T^-1", "sedimentação descendente positiva", "sedimentação vertical de uma pequena esfera", "escoamento rasteiro ao redor de uma esfera rígida em baixo número de Reynolds", "excesso de densidade nulo resulta em velocidade de sedimentação nula"), map[string]string{
 		"R_mm":      fmt2(Rmm),
 		"drho_kgm3": strconv.Itoa(deltaRho),
 		"mu_mPas":   strconv.Itoa(muMPas),
@@ -604,9 +604,9 @@ func genStokesKP3(cid string, kp int) generator.Problem {
 	ratio := R / r
 	ur := U * math.Cos(th) * (1.0 - 1.5*ratio + 0.5*ratio*ratio*ratio)
 	ans := fmt2(ur)
-	q := fmt.Sprintf("Stokes flow of speed %d mm/s passes a sphere of radius %d mm. Compute the radial velocity component in mm/s at r = %d mm and polar angle %d degrees from the upstream axis.", uMms, rMm, rrMm, thetaDeg)
-	ex := fmt.Sprintf("The Stokes radial velocity is $u_r = U\\cos\\theta[1 - \\frac{3R}{2r} + \\frac{R^3}{2r^3}] = %s$ mm/s.", ans)
-	return mkProblem(cid, "iv_stokes_sphere_radial", kp, q, ans, ex, meta("mm/s", "L T^-1", "positive radially outward", "spherical polar coordinates around sphere", "axisymmetric Stokes flow past a rigid sphere", "r -> infinity makes radial velocity approach U cos theta"), map[string]string{
+	q := fmt.Sprintf("O escoamento de Stokes com velocidade %d mm/s passa por uma esfera de raio %d mm. Calcule a componente radial da velocidade em mm/s em r = %d mm e ângulo polar %d graus a partir do eixo a montante.", uMms, rMm, rrMm, thetaDeg)
+	ex := fmt.Sprintf("A velocidade radial de Stokes é $u_r = U\\cos\\theta[1 - \\frac{3R}{2r} + \\frac{R^3}{2r^3}] = %s$ mm/s.", ans)
+	return mkProblem(cid, "iv_stokes_sphere_radial", kp, q, ans, ex, meta("mm/s", "L T^-1", "positiva radialmente para fora", "coordenadas polares esféricas ao redor da esfera", "escoamento de Stokes axissimétrico em torno de uma esfera rígida", "r -> infinito faz a velocidade radial tender a U cos theta"), map[string]string{
 		"U_mms":     strconv.Itoa(uMms),
 		"R_mm":      strconv.Itoa(rMm),
 		"r_mm":      strconv.Itoa(rrMm),

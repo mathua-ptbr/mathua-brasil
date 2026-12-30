@@ -10,16 +10,16 @@ import (
 
 func electrostaticsConcepts() []emGen {
 	return []emGen{
-		{id: "em.estat.coulomb_law", label: "Coulomb's law and superposition of point charges", gen: genCoulombLaw},
-		{id: "em.estat.electric_field", label: "Electric field and field lines", gen: genElectricField},
-		{id: "em.estat.gauss_law", label: "Gauss's law for electric flux", gen: genGaussLaw},
-		{id: "em.estat.electric_potential", label: "Electric potential and conservative electrostatic fields", gen: genElectricPotential},
-		{id: "em.estat.poisson_laplace", label: "Poisson and Laplace equations in electrostatics", gen: genPoissonLaplace},
-		{id: "em.estat.energy_electrostatic", label: "Electrostatic potential energy and field energy density", gen: genEnergyElectrostatic},
-		{id: "em.estat.conductors_shielding", label: "Electrostatic equilibrium in conductors and shielding", gen: genConductorsShielding},
-		{id: "em.estat.uniqueness_boundary", label: "Uniqueness theorems for electrostatic potentials", gen: genUniquenessBoundary},
-		{id: "em.estat.method_of_images", label: "Method of images in electrostatics", gen: genMethodOfImages},
-		{id: "em.estat.multipole_expansion", label: "Multipole expansion and electric dipoles", gen: genMultipoleExpansion},
+		{id: "em.estat.coulomb_law", label: "lei de Coulomb e superposição de cargas puntiformes", gen: genCoulombLaw},
+		{id: "em.estat.electric_field", label: "Campo elétrico e linhas de campo", gen: genElectricField},
+		{id: "em.estat.gauss_law", label: "Lei de Gauss para o fluxo elétrico", gen: genGaussLaw},
+		{id: "em.estat.electric_potential", label: "Potencial elétrico e campos eletrostáticos conservativos", gen: genElectricPotential},
+		{id: "em.estat.poisson_laplace", label: "Equações de Poisson e Laplace na eletrostática", gen: genPoissonLaplace},
+		{id: "em.estat.energy_electrostatic", label: "Energia potencial eletrostática e densidade de energia do campo", gen: genEnergyElectrostatic},
+		{id: "em.estat.conductors_shielding", label: "Equilíbrio eletrostático em condutores e blindagem", gen: genConductorsShielding},
+		{id: "em.estat.uniqueness_boundary", label: "Teoremas de unicidade para potenciais eletrostáticos", gen: genUniquenessBoundary},
+		{id: "em.estat.method_of_images", label: "Método das imagens na eletrostática", gen: genMethodOfImages},
+		{id: "em.estat.multipole_expansion", label: "Expansão multipolar e dipolos elétricos", gen: genMultipoleExpansion},
 	}
 }
 
@@ -33,15 +33,15 @@ func genCoulombLaw(kp int) generator.Problem {
 		ans := constKe * (float64(q1) * 1e-6) * (float64(q2) * 1e-6) / (rM * rM)
 		ansStr := fmt2(ans)
 		return makeProblem("estat_coulomb_pair", kp,
-			fmt.Sprintf(`Two stationary point charges $q_1 = %d\,\mu\text{C}$ and $q_2 = %d\,\mu\text{C}$ sit in vacuum separated by %d cm. Using $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$, compute the magnitude of the electrostatic force between them in newtons. Round to 2 decimal places.`, q1, q2, rCm),
+			fmt.Sprintf(`Duas cargas puntiformes estacionárias $q_1 = %d\,\mu\text{C}$ e $q_2 = %d\,\mu\text{C}$ estão no vácuo separadas por %d cm. Usando $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$, calcule o módulo da força eletrostática entre elas em newtons. Arredonde para 2 casas decimais.`, q1, q2, rCm),
 			ansStr,
-			fmt.Sprintf(`Convert separation to %s m and apply Coulomb's law $F = k_e |q_1 q_2| / r^2 = (9 \times 10^9)(%d \times 10^{-6})(%d \times 10^{-6}) / (%s)^2 = %s$ N.`, fmt2(rM), q1, q2, fmt2(rM), ansStr),
+			fmt.Sprintf(`Converta a separação para %s m e aplique a lei de Coulomb $F = k_e |q_1 q_2| / r^2 = (9 \times 10^9)(%d \times 10^{-6})(%d \times 10^{-6}) / (%s)^2 = %s$ N.`, fmt2(rM), q1, q2, fmt2(rM), ansStr),
 			physicsMeta{
 				unit: "N", dimension: "M L T^-2",
-				signConvention: "magnitude of central repulsive force along line joining charges",
-				coordinates:    "1D radial separation r > 0 in vacuum",
-				modelValidity:  "point charges at rest in vacuum (electrostatic limit v << c)",
-				limitingCase:   "F -> 0 as r -> infinity; F scales as 1/r^2",
+				signConvention: "módulo da força repulsiva central ao longo da linha que une as cargas",
+				coordinates:    "separação radial 1D r > 0 no vácuo",
+				modelValidity:  "cargas puntiformes em repouso no vácuo (limite eletrostático v << c)",
+				limitingCase:   "F -> 0 quando r -> infinito; F escala como 1/r^2",
 			},
 			map[string]string{"q1_uC": strconv.Itoa(q1), "q2_uC": strconv.Itoa(q2), "r_cm": strconv.Itoa(rCm)},
 		)
@@ -58,15 +58,15 @@ func genCoulombLaw(kp int) generator.Problem {
 		fx := 9.0 * float64(q0) * (float64(q1)/float64(d1*d1) - float64(q2)/float64(d2*d2))
 		ansStr := fmt2(fx)
 		return makeProblem("estat_coulomb_collinear", kp,
-			fmt.Sprintf(`A test charge $q_0 = %d\,\mu\text{C}$ sits at the origin on the $x$-axis between $q_1 = %d\,\mu\text{C}$ at $x = -%d\text{ m}$ and $q_2 = %d\,\mu\text{C}$ at $x = +%d\text{ m}$. Taking $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$ and $+x$ to the right, find the net force component $F_x$ on $q_0$ in millinewtons (mN). Round to 2 decimal places.`, q0, q1, d1, q2, d2),
+			fmt.Sprintf(`Uma carga de prova $q_0 = %d\,\mu\text{C}$ está na origem do eixo $x$ entre $q_1 = %d\,\mu\text{C}$ em $x = -%d\text{ m}$ e $q_2 = %d\,\mu\text{C}$ em $x = +%d\text{ m}$. Tomando $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$ e $+x$ para a direita, encontre a componente da força resultante $F_x$ sobre $q_0$ em milinewtons (mN). Arredonde para 2 casas decimais.`, q0, q1, d1, q2, d2),
 			ansStr,
-			fmt.Sprintf(`Charge $q_1$ repels $q_0$ toward $+x$ with $F_{1x} = 9 q_0 q_1 / d_1^2$ mN, while $q_2$ repels $q_0$ toward $-x$ with $F_{2x} = -9 q_0 q_2 / d_2^2$ mN. Superposing gives $F_x = 9(%d)(%d/%d - %d/%d) = %s$ mN.`, q0, q1, d1*d1, q2, d2*d2, ansStr),
+			fmt.Sprintf(`A carga $q_1$ repele $q_0$ no sentido $+x$ com $F_{1x} = 9 q_0 q_1 / d_1^2$ mN, enquanto $q_2$ repele $q_0$ no sentido $-x$ com $F_{2x} = -9 q_0 q_2 / d_2^2$ mN. A superposição dá $F_x = 9(%d)(%d/%d - %d/%d) = %s$ mN.`, q0, q1, d1*d1, q2, d2*d2, ansStr),
 			physicsMeta{
 				unit: "mN", dimension: "M L T^-2",
-				signConvention: "+x points right; repulsive force from left charge is positive and from right charge is negative",
-				coordinates:    "1D Cartesian x-axis with test charge at origin",
-				modelValidity:  "linear superposition of static point charges in vacuum",
-				limitingCase:   "F_x = 0 when q_1/d_1^2 = q_2/d_2^2",
+				signConvention: "+x aponta para a direita; a força repulsiva da carga à esquerda é positiva e da carga à direita é negativa",
+				coordinates:    "eixo cartesiano x unidimensional com carga de prova na origem",
+				modelValidity:  "superposição linear de cargas puntiformes estáticas no vácuo",
+				limitingCase:   "F_x = 0 quando q_1/d_1^2 = q_2/d_2^2",
 			},
 			map[string]string{"q0_uC": strconv.Itoa(q0), "q1_uC": strconv.Itoa(q1), "q2_uC": strconv.Itoa(q2), "d1_m": strconv.Itoa(d1), "d2_m": strconv.Itoa(d2)},
 		)
@@ -81,15 +81,15 @@ func genCoulombLaw(kp int) generator.Problem {
 		fnet := math.Hypot(fx, fy)
 		ansStr := fmt2(fnet)
 		return makeProblem("estat_coulomb_2d", kp,
-			fmt.Sprintf(`A test charge $q_0 = %d\,\mu\text{C}$ sits at the origin $(0, 0)$ in vacuum. Source charge $q_1 = %d\,\mu\text{C}$ lies at $(-%d\text{ m}, 0)$ and source charge $q_2 = %d\,\mu\text{C}$ lies at $(0, -%d\text{ m})$. Using $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$, compute the magnitude of the net electrostatic force on $q_0$ in millinewtons (mN). Round to 2 decimal places.`, q0, q1, d1, q2, d2),
+			fmt.Sprintf(`Uma carga de prova $q_0 = %d\,\mu\text{C}$ está na origem $(0, 0)$ no vácuo. A carga fonte $q_1 = %d\,\mu\text{C}$ está em $(-%d\text{ m}, 0)$ e a carga fonte $q_2 = %d\,\mu\text{C}$ está em $(0, -%d\text{ m})$. Usando $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$, calcule o módulo da força eletrostática resultante sobre $q_0$ em milinewtons (mN). Arredonde para 2 casas decimais.`, q0, q1, d1, q2, d2),
 			ansStr,
-			fmt.Sprintf(`Orthogonal force components are $F_x = 9(%d)(%d)/%d^2 = %s$ mN and $F_y = 9(%d)(%d)/%d^2 = %s$ mN. Combining via Pythagoras gives $F_{\text{net}} = \sqrt{F_x^2 + F_y^2} = %s$ mN.`, q0, q1, d1, fmt2(fx), q0, q2, d2, fmt2(fy), ansStr),
+			fmt.Sprintf(`As componentes ortogonais da força são $F_x = 9(%d)(%d)/%d^2 = %s$ mN e $F_y = 9(%d)(%d)/%d^2 = %s$ mN. Combinando por Pitágoras, obtém-se $F_{\text{net}} = \sqrt{F_x^2 + F_y^2} = %s$ mN.`, q0, q1, d1, fmt2(fx), q0, q2, d2, fmt2(fy), ansStr),
 			physicsMeta{
 				unit: "mN", dimension: "M L T^-2",
-				signConvention: "positive resultant magnitude from orthogonal Cartesian components",
-				coordinates:    "2D Cartesian xy-plane with test charge at origin",
-				modelValidity:  "vector superposition of static point charges in vacuum",
-				limitingCase:   "reduces to single-charge force along +x when q_2 -> 0",
+				signConvention: "módulo resultante positivo a partir de componentes cartesianas ortogonais",
+				coordinates:    "plano cartesiano xy bidimensional com carga de prova na origem",
+				modelValidity:  "superposição vetorial de cargas puntiformes estáticas no vácuo",
+				limitingCase:   "reduz-se à força de uma única carga ao longo de +x quando q_2 -> 0",
 			},
 			map[string]string{"q0_uC": strconv.Itoa(q0), "q1_uC": strconv.Itoa(q1), "q2_uC": strconv.Itoa(q2), "d1_m": strconv.Itoa(d1), "d2_m": strconv.Itoa(d2)},
 		)
@@ -105,15 +105,15 @@ func genElectricField(kp int) generator.Problem {
 		eVal := constKe * (float64(qNc) * 1e-9) / (rM * rM)
 		ansStr := fmt2(eVal)
 		return makeProblem("estat_efield_point", kp,
-			fmt.Sprintf(`A stationary point charge $q = %d\text{ nC}$ sits in vacuum. Using $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$, compute the electric field magnitude at distance %d cm from the charge in N/C. Round to 2 decimal places.`, qNc, rCm),
+			fmt.Sprintf(`Uma carga puntiforme estacionária $q = %d\text{ nC}$ está no vácuo. Usando $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$, calcule o módulo do campo elétrico a uma distância de %d cm da carga em N/C. Arredonde para 2 casas decimais.`, qNc, rCm),
 			ansStr,
-			fmt.Sprintf(`Apply $E = k_e |q| / r^2$ with $r = %s$ m and $q = %d \times 10^{-9}$ C, giving $E = (9 \times 10^9)(%d \times 10^{-9}) / (%s)^2 = %s$ N/C.`, fmt2(rM), qNc, qNc, fmt2(rM), ansStr),
+			fmt.Sprintf(`Aplique $E = k_e |q| / r^2$ com $r = %s$ m e $q = %d \times 10^{-9}$ C, obtendo $E = (9 \times 10^9)(%d \times 10^{-9}) / (%s)^2 = %s$ N/C.`, fmt2(rM), qNc, qNc, fmt2(rM), ansStr),
 			physicsMeta{
 				unit: "N/C", dimension: "M L T^-3 I^-1",
-				signConvention: "radial outward field magnitude for positive source charge",
-				coordinates:    "spherical radial distance r from source point",
-				modelValidity:  "isolated static point charge in vacuum",
-				limitingCase:   "E -> 0 as r -> infinity",
+				signConvention: "módulo do campo radial para fora para carga fonte positiva",
+				coordinates:    "distância radial esférica r a partir do ponto fonte",
+				modelValidity:  "carga puntiforme estática isolada no vácuo",
+				limitingCase:   "E -> 0 quando r -> infinito",
 			},
 			map[string]string{"q_nC": strconv.Itoa(qNc), "r_cm": strconv.Itoa(rCm)},
 		)
@@ -124,15 +124,15 @@ func genElectricField(kp int) generator.Problem {
 		acc := float64(qUc*eVm) / float64(mMg)
 		ansStr := fmt2(acc)
 		return makeProblem("estat_efield_accel", kp,
-			fmt.Sprintf(`A small charged bead of mass %d mg and charge $q = %d\,\mu\text{C}$ is released from rest in a uniform horizontal electric field of magnitude %d V/m (neglecting gravity and drag). Find the magnitude of its acceleration in $\text{m/s}^2$. Round to 2 decimal places.`, mMg, qUc, eVm),
+			fmt.Sprintf(`Uma pequena conta carregada de massa %d mg e carga $q = %d\,\mu\text{C}$ é liberada do repouso em um campo elétrico horizontal uniforme de módulo %d V/m (desprezando gravidade e resistência do ar). Encontre o módulo de sua aceleração em $\text{m/s}^2$. Arredonde para 2 casas decimais.`, mMg, qUc, eVm),
 			ansStr,
-			fmt.Sprintf(`From $F = qE = ma$, the acceleration is $a = qE/m = (%d \times 10^{-6}\text{ C})(%d\text{ V/m}) / (%d \times 10^{-6}\text{ kg}) = %s$ $\text{m/s}^2$.`, qUc, eVm, mMg, ansStr),
+			fmt.Sprintf(`De $F = qE = ma$, a aceleração é $a = qE/m = (%d \times 10^{-6}\text{ C})(%d\text{ V/m}) / (%d \times 10^{-6}\text{ kg}) = %s$ $\text{m/s}^2$.`, qUc, eVm, mMg, ansStr),
 			physicsMeta{
 				unit: "m/s^2", dimension: "L T^-2",
-				signConvention: "positive charge accelerates in the direction of E",
-				coordinates:    "1D axis aligned with uniform field E",
-				modelValidity:  "non-relativistic particle in uniform electric field without drag",
-				limitingCase:   "a -> 0 when E -> 0 or q -> 0",
+				signConvention: "carga positiva acelera no sentido de E",
+				coordinates:    "eixo unidimensional alinhado com o campo uniforme E",
+				modelValidity:  "partícula não relativística em campo elétrico uniforme sem resistência do ar",
+				limitingCase:   "a -> 0 quando E -> 0 ou q -> 0",
 			},
 			map[string]string{"m_mg": strconv.Itoa(mMg), "q_uC": strconv.Itoa(qUc), "E_Vm": strconv.Itoa(eVm)},
 		)
@@ -145,15 +145,15 @@ func genElectricField(kp int) generator.Problem {
 		eKn := (constKe * (float64(qUc) * 1e-6) * zM / math.Pow(zM*zM+rM*rM, 1.5)) / 1000.0
 		ansStr := fmt2(eKn)
 		return makeProblem("estat_efield_ring", kp,
-			fmt.Sprintf(`A thin circular ring of radius %d cm carries uniform charge $Q = %d\,\mu\text{C}$ in vacuum. Using $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$, compute the axial electric field magnitude at distance $z = %d\text{ cm}$ along the symmetry axis in kN/C. Round to 2 decimal places.`, rCm, qUc, zCm),
+			fmt.Sprintf(`Um anel circular fino de raio %d cm carrega uniformemente uma carga $Q = %d\,\mu\text{C}$ no vácuo. Usando $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$, calcule o módulo do campo elétrico axial a uma distância $z = %d\text{ cm}$ ao longo do eixo de simetria em kN/C. Arredonde para 2 casas decimais.`, rCm, qUc, zCm),
 			ansStr,
-			fmt.Sprintf(`Use the on-axis ring formula $E_z = k_e Q z / (z^2 + R^2)^{3/2}$ with $R = %s$ m and $z = %s$ m, giving $E_z = %s$ kN/C.`, fmt2(rM), fmt2(zM), ansStr),
+			fmt.Sprintf(`Use a fórmula do anel no eixo $E_z = k_e Q z / (z^2 + R^2)^{3/2}$ com $R = %s$ m e $z = %s$ m, obtendo $E_z = %s$ kN/C.`, fmt2(rM), fmt2(zM), ansStr),
 			physicsMeta{
 				unit: "kN/C", dimension: "M L T^-3 I^-1",
-				signConvention: "axial field points along +z away from a positive ring",
-				coordinates:    "cylindrical symmetry axis z perpendicular to ring plane",
-				modelValidity:  "thin uniformly charged circular ring in vacuum",
-				limitingCase:   "E_z -> 0 at z = 0; E_z -> k_e Q / z^2 for z >> R",
+				signConvention: "o campo axial aponta ao longo de +z, afastando-se de um anel positivo",
+				coordinates:    "eixo de simetria cilíndrica z perpendicular ao plano do anel",
+				modelValidity:  "anel circular fino uniformemente carregado no vácuo",
+				limitingCase:   "E_z -> 0 em z = 0; E_z -> k_e Q / z^2 para z >> R",
 			},
 			map[string]string{"R_cm": strconv.Itoa(rCm), "Q_uC": strconv.Itoa(qUc), "z_cm": strconv.Itoa(zCm)},
 		)
@@ -169,15 +169,15 @@ func genGaussLaw(kp int) generator.Problem {
 		flux := float64(eField*area) * math.Cos(deg2rad(float64(theta)))
 		ansStr := fmt2(flux)
 		return makeProblem("estat_gauss_tilted_flux", kp,
-			fmt.Sprintf(`A uniform electric field of magnitude %d N/C passes through a flat surface of area %d $\text{m}^2$ whose outward unit normal makes an angle of %d degrees with the field. Compute the electric flux through the surface in $\text{N}\cdot\text{m}^2/\text{C}$. Round to 2 decimal places.`, eField, area, theta),
+			fmt.Sprintf(`Um campo elétrico uniforme de módulo %d N/C atravessa uma superfície plana de área %d $\text{m}^2$ cujo vetor unitário normal para fora faz um ângulo de %d graus com o campo. Calcule o fluxo elétrico através da superfície em $\text{N}\cdot\text{m}^2/\text{C}$. Arredonde para 2 casas decimais.`, eField, area, theta),
 			ansStr,
-			fmt.Sprintf(`Electric flux is $\Phi_E = E A \cos\theta = (%d)(%d)\cos(%d^\circ) = %s$ $\text{N}\cdot\text{m}^2/\text{C}$.`, eField, area, theta, ansStr),
+			fmt.Sprintf(`O fluxo elétrico é $\Phi_E = E A \cos\theta = (%d)(%d)\cos(%d^\circ) = %s$ $\text{N}\cdot\text{m}^2/\text{C}$.`, eField, area, theta, ansStr),
 			physicsMeta{
 				unit: "N m^2/C", dimension: "M L^3 T^-3 I^-1",
-				signConvention: "positive flux when E has a component along outward normal n-hat",
-				coordinates:    "flat planar surface with angle theta between E and surface normal",
-				modelValidity:  "uniform electric field across a planar area",
-				limitingCase:   "Phi_E = E A at theta = 0; Phi_E = 0 at theta = 90 degrees",
+				signConvention: "fluxo positivo quando E tem componente ao longo da normal externa n-chapéu",
+				coordinates:    "superfície plana com ângulo teta entre E e a normal à superfície",
+				modelValidity:  "campo elétrico uniforme através de uma área plana",
+				limitingCase:   "Phi_E = E A em theta = 0; Phi_E = 0 em theta = 90 graus",
 			},
 			map[string]string{"E_NC": strconv.Itoa(eField), "A_m2": strconv.Itoa(area), "theta_deg": strconv.Itoa(theta)},
 		)
@@ -191,15 +191,15 @@ func genGaussLaw(kp int) generator.Problem {
 		flux := float64(q1+q2) * 1e-9 / constEps0
 		ansStr := fmt2(flux)
 		return makeProblem("estat_gauss_enclosed_flux", kp,
-			fmt.Sprintf(`A closed Gaussian surface in vacuum encloses two point charges $q_1 = %d\text{ nC}$ and $q_2 = %d\text{ nC}$, while a third charge $q_{\text{ext}} = %d\text{ nC}$ lies outside the surface. Using $\varepsilon_0 = 8.854 \times 10^{-12}\text{ C}^2/(\text{N}\cdot\text{m}^2)$, find the net outward electric flux through the closed surface in $\text{N}\cdot\text{m}^2/\text{C}$. Round to 2 decimal places.`, q1, q2, qExt),
+			fmt.Sprintf(`Uma superfície gaussiana fechada no vácuo envolve duas cargas puntiformes $q_1 = %d\text{ nC}$ e $q_2 = %d\text{ nC}$, enquanto uma terceira carga $q_{\text{ext}} = %d\text{ nC}$ está fora da superfície. Usando $\varepsilon_0 = 8.854 \times 10^{-12}\text{ C}^2/(\text{N}\cdot\text{m}^2)$, encontre o fluxo elétrico líquido para fora através da superfície fechada em $\text{N}\cdot\text{m}^2/\text{C}$. Arredonde para 2 casas decimais.`, q1, q2, qExt),
 			ansStr,
-			fmt.Sprintf(`Only enclosed charges contribute to total Gaussian flux: $Q_{\text{enc}} = %d + (%d) = %d$ nC. Dividing by $\varepsilon_0 = 8.854 \times 10^{-12}$ gives $\Phi_E = Q_{\text{enc}} / \varepsilon_0 = %s$ $\text{N}\cdot\text{m}^2/\text{C}$.`, q1, q2, q1+q2, ansStr),
+			fmt.Sprintf(`Apenas as cargas envolvidas contribuem para o fluxo gaussiano total: $Q_{\text{enc}} = %d + (%d) = %d$ nC. Dividindo por $\varepsilon_0 = 8.854 \times 10^{-12}$ obtém-se $\Phi_E = Q_{\text{enc}} / \varepsilon_0 = %s$ $\text{N}\cdot\text{m}^2/\text{C}$.`, q1, q2, q1+q2, ansStr),
 			physicsMeta{
 				unit: "N m^2/C", dimension: "M L^3 T^-3 I^-1",
-				signConvention: "outward normal is positive; net positive enclosed charge yields outward flux",
-				coordinates:    "closed orientable 3D surface enclosing discrete charges",
-				modelValidity:  "exact Gauss law in vacuum regardless of surface geometry",
-				limitingCase:   "external charges contribute zero net flux; Phi_E = 0 if Q_enc = 0",
+				signConvention: "a normal para fora é positiva; carga líquida envolvida positiva produz fluxo para fora",
+				coordinates:    "superfície 3D fechada orientável envolvendo cargas discretas",
+				modelValidity:  "lei de Gauss exata no vácuo independentemente da geometria da superfície",
+				limitingCase:   "cargas externas contribuem com fluxo líquido zero; Phi_E = 0 se Q_enc = 0",
 			},
 			map[string]string{"q1_nC": strconv.Itoa(q1), "q2_nC": strconv.Itoa(q2), "qext_nC": strconv.Itoa(qExt)},
 		)
@@ -210,15 +210,15 @@ func genGaussLaw(kp int) generator.Problem {
 		eKv := (float64(rhoUc) * 1e-6 * (float64(rSmall) / 100.0) / (3.0 * constEps0)) / 1000.0
 		ansStr := fmt2(eKv)
 		return makeProblem("estat_gauss_sphere_inside", kp,
-			fmt.Sprintf(`A solid insulating sphere of radius %d cm carries uniform volume charge density $\rho = %d\,\mu\text{C/m}^3$. Using $\varepsilon_0 = 8.854 \times 10^{-12}\text{ F/m}$, compute the electric field magnitude at interior radius $r = %d\text{ cm}$ in kV/m. Round to 2 decimal places.`, rBig, rhoUc, rSmall),
+			fmt.Sprintf(`Uma esfera isolante sólida de raio %d cm possui densidade volumétrica de carga uniforme $\rho = %d\,\mu\text{C/m}^3$. Usando $\varepsilon_0 = 8.854 \times 10^{-12}\text{ F/m}$, calcule o módulo do campo elétrico no raio interno $r = %d\text{ cm}$ em kV/m. Arredonde para 2 casas decimais.`, rBig, rhoUc, rSmall),
 			ansStr,
-			fmt.Sprintf(`Inside a uniformly charged sphere, Gauss's law gives $E(r) = \rho r / (3\varepsilon_0)$. Substituting $\rho = %d \times 10^{-6}$ $\text{C/m}^3$ and $r = %s$ m yields $E = %s$ kV/m.`, rhoUc, fmt2(float64(rSmall)/100.0), ansStr),
+			fmt.Sprintf(`Dentro de uma esfera uniformemente carregada, a lei de Gauss fornece $E(r) = \rho r / (3\varepsilon_0)$. Substituindo $\rho = %d \times 10^{-6}$ $\text{C/m}^3$ e $r = %s$ m obtém-se $E = %s$ kV/m.`, rhoUc, fmt2(float64(rSmall)/100.0), ansStr),
 			physicsMeta{
 				unit: "kV/m", dimension: "M L T^-3 I^-1",
-				signConvention: "radially outward electric field for positive charge density",
-				coordinates:    "spherical radius r < R measured from sphere center",
-				modelValidity:  "uniformly charged non-conducting sphere in vacuum",
-				limitingCase:   "E(0) = 0 at the center; matches exterior point-charge field at r = R",
+				signConvention: "campo elétrico radial para fora para densidade de carga positiva",
+				coordinates:    "raio esférico r < R medido a partir do centro da esfera",
+				modelValidity:  "esfera não condutora uniformemente carregada no vácuo",
+				limitingCase:   "E(0) = 0 no centro; coincide com o campo de carga puntiforme externo em r = R",
 			},
 			map[string]string{"R_cm": strconv.Itoa(rBig), "rho_uCm3": strconv.Itoa(rhoUc), "r_cm": strconv.Itoa(rSmall)},
 		)
@@ -235,15 +235,15 @@ func genElectricPotential(kp int) generator.Problem {
 		v := 900.0 * (float64(q1)/float64(r1) + float64(q2)/float64(r2))
 		ansStr := fmt2(v)
 		return makeProblem("estat_pot_superposition", kp,
-			fmt.Sprintf(`With $V(\infty) = 0$ and $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$, point charge $q_1 = %d\text{ nC}$ sits %d cm from point $P$ and point charge $q_2 = %d\text{ nC}$ sits %d cm from point $P$. Compute the net electric potential at $P$ in volts. Round to 2 decimal places.`, q1, r1, q2, r2),
+			fmt.Sprintf(`Com $V(\infty) = 0$ e $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$, a carga puntiforme $q_1 = %d\text{ nC}$ está a %d cm do ponto $P$ e a carga puntiforme $q_2 = %d\text{ nC}$ está a %d cm do ponto $P$. Calcule o potencial elétrico líquido em $P$ em volts. Arredonde para 2 casas decimais.`, q1, r1, q2, r2),
 			ansStr,
-			fmt.Sprintf(`Scalar potentials add algebraically: $V = k_e(q_1/r_1 + q_2/r_2) = 900(%d/%d + (%d)/%d) = %s$ V.`, q1, r1, q2, r2, ansStr),
+			fmt.Sprintf(`Potenciais escalares somam-se algebricamente: $V = k_e(q_1/r_1 + q_2/r_2) = 900(%d/%d + (%d)/%d) = %s$ V.`, q1, r1, q2, r2, ansStr),
 			physicsMeta{
 				unit: "V", dimension: "M L^2 T^-3 I^-1",
-				signConvention: "V(infinity) = 0; positive charges contribute positive potential",
-				coordinates:    "radial distances r_1 and r_2 to observation point P",
-				modelValidity:  "static point charges in vacuum",
-				limitingCase:   "V -> 0 as distances approach infinity",
+				signConvention: "V(infinito) = 0; cargas positivas contribuem com potencial positivo",
+				coordinates:    "distâncias radiais r_1 e r_2 até o ponto de observação P",
+				modelValidity:  "cargas puntiformes estáticas no vácuo",
+				limitingCase:   "V -> 0 quando as distâncias tendem ao infinito",
 			},
 			map[string]string{"q1_nC": strconv.Itoa(q1), "r1_cm": strconv.Itoa(r1), "q2_nC": strconv.Itoa(q2), "r2_cm": strconv.Itoa(r2)},
 		)
@@ -255,15 +255,15 @@ func genElectricPotential(kp int) generator.Problem {
 		work := qUc * (vB - vA)
 		ansStr := strconv.Itoa(work)
 		return makeProblem("estat_pot_work", kp,
-			fmt.Sprintf(`An external agent quasi-statically moves a charge $q = %d\,\mu\text{C}$ from point $A$ at potential %d V to point $B$ at potential %d V. Compute the work done by the external agent in microjoules ($\mu\text{J}$). (enter an exact number)`, qUc, vA, vB),
+			fmt.Sprintf(`Um agente externo move quase estaticamente uma carga $q = %d\,\mu\text{C}$ do ponto $A$ a potencial %d V para o ponto $B$ a potencial %d V. Calcule o trabalho realizado pelo agente externo em microjoules ($\mu\text{J}$). (insira um número exato)`, qUc, vA, vB),
 			ansStr,
-			fmt.Sprintf(`External work equals $W_{\text{ext}} = q(V_B - V_A) = (%d\,\mu\text{C})(%d - (%d)\text{ V}) = %s$ $\mu\text{J}$.`, qUc, vB, vA, ansStr),
+			fmt.Sprintf(`O trabalho externo é $W_{\text{ext}} = q(V_B - V_A) = (%d\,\mu\text{C})(%d - (%d)\text{ V}) = %s$ $\mu\text{J}$.`, qUc, vB, vA, ansStr),
 			physicsMeta{
 				unit: "uJ", dimension: "M L^2 T^-2",
-				signConvention: "W_ext = +q(V_B - V_A); positive when moving positive charge to higher potential",
-				coordinates:    "path-independent endpoints A and B in a conservative electrostatic field",
-				modelValidity:  "quasi-static transport with zero change in kinetic energy",
-				limitingCase:   "W_ext = 0 along any equipotential surface where V_B = V_A",
+				signConvention: "W_ext = +q(V_B - V_A); positivo ao mover carga positiva para potencial mais alto",
+				coordinates:    "extremos A e B independentes do caminho em um campo eletrostático conservativo",
+				modelValidity:  "transporte quase estático com variação nula de energia cinética",
+				limitingCase:   "W_ext = 0 ao longo de qualquer superfície equipotencial onde V_B = V_A",
 			},
 			map[string]string{"q_uC": strconv.Itoa(qUc), "VA_V": strconv.Itoa(vA), "VB_V": strconv.Itoa(vB)},
 		)
@@ -276,15 +276,15 @@ func genElectricPotential(kp int) generator.Problem {
 		ex := -(2*a*x0 + b*y0)
 		ansStr := strconv.Itoa(ex)
 		return makeProblem("estat_pot_gradient", kp,
-			fmt.Sprintf(`An electrostatic potential in the $xy$-plane is given in volts by $V(x, y) = %d x^2 + (%d) x y + %d y^2$, with $x$ and $y$ in meters. Compute the electric field component $E_x$ at $(%d\text{ m}, %d\text{ m})$ in V/m. (enter an exact number)`, a, b, c, x0, y0),
+			fmt.Sprintf(`Um potencial eletrostático no plano $xy$ é dado em volts por $V(x, y) = %d x^2 + (%d) x y + %d y^2$, com $x$ e $y$ em metros. Calcule a componente do campo elétrico $E_x$ em $(%d\text{ m}, %d\text{ m})$ em V/m. (insira um número exato)`, a, b, c, x0, y0),
 			ansStr,
-			fmt.Sprintf(`Differentiating via $E_x = -\partial V / \partial x = -(2(%d)x + (%d)y)$ and substituting $x = %d$ m and $y = %d$ m gives $E_x = %s$ V/m.`, a, b, x0, y0, ansStr),
+			fmt.Sprintf(`Derivando por $E_x = -\partial V / \partial x = -(2(%d)x + (%d)y)$ e substituindo $x = %d$ m e $y = %d$ m obtém-se $E_x = %s$ V/m.`, a, b, x0, y0, ansStr),
 			physicsMeta{
 				unit: "V/m", dimension: "M L T^-3 I^-1",
-				signConvention: "E = -grad V points toward decreasing electric potential",
-				coordinates:    "2D Cartesian xy-plane in meters",
-				modelValidity:  "conservative electrostatic field with curl E = 0",
-				limitingCase:   "uniform field when quadratic terms vanish",
+				signConvention: "E = -grad V aponta para o potencial elétrico decrescente",
+				coordinates:    "plano cartesiano xy 2D em metros",
+				modelValidity:  "campo eletrostático conservativo com rot E = 0",
+				limitingCase:   "campo uniforme quando os termos quadráticos se anulam",
 			},
 			map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "x0": strconv.Itoa(x0), "y0": strconv.Itoa(y0)},
 		)
@@ -303,15 +303,15 @@ func genPoissonLaplace(kp int) generator.Problem {
 		ratio := -2 * (a + b + c)
 		ansStr := strconv.Itoa(ratio)
 		return makeProblem("estat_poisson_rho", kp,
-			fmt.Sprintf(`In a space-charge region, the electrostatic potential is $V(x, y, z) = (%d) x^2 + (%d) y^2 + (%d) z^2$ (volts, coordinates in meters). Using Poisson's equation $\nabla^2 V = -\rho/\varepsilon_0$, find the constant value of $\rho/\varepsilon_0$ in $\text{V/m}^2$. (enter an exact number)`, a, b, c),
+			fmt.Sprintf(`Em uma região de carga espacial, o potencial eletrostático é $V(x, y, z) = (%d) x^2 + (%d) y^2 + (%d) z^2$ (volts, coordenadas em metros). Usando a equação de Poisson $\nabla^2 V = -\rho/\varepsilon_0$, encontre o valor constante de $\rho/\varepsilon_0$ em $\text{V/m}^2$. (insira um número exato)`, a, b, c),
 			ansStr,
-			fmt.Sprintf(`The Cartesian Laplacian is $\nabla^2 V = 2(%d) + 2(%d) + 2(%d) = %d$ $\text{V/m}^2$, so $\rho/\varepsilon_0 = -\nabla^2 V = %s$ $\text{V/m}^2$.`, a, b, c, 2*(a+b+c), ansStr),
+			fmt.Sprintf(`O laplaciano cartesiano é $\nabla^2 V = 2(%d) + 2(%d) + 2(%d) = %d$ $\text{V/m}^2$, então $\rho/\varepsilon_0 = -\nabla^2 V = %s$ $\text{V/m}^2$.`, a, b, c, 2*(a+b+c), ansStr),
 			physicsMeta{
 				unit: "V/m^2", dimension: "M L T^-3 I^-1 L^-1",
-				signConvention: "rho/eps_0 = -laplacian(V); positive charge corresponds to negative Laplacian",
-				coordinates:    "3D Cartesian (x, y, z) in meters",
-				modelValidity:  "static Poisson equation in vacuum",
-				limitingCase:   "reduces to Laplace equation when a + b + c = 0",
+				signConvention: "rho/eps_0 = -laplaciano(V); carga positiva corresponde a laplaciano negativo",
+				coordinates:    "Cartesiano 3D (x, y, z) em metros",
+				modelValidity:  "equação de Poisson estática no vácuo",
+				limitingCase:   "reduz-se à equação de Laplace quando a + b + c = 0",
 			},
 			map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c)},
 		)
@@ -324,15 +324,15 @@ func genPoissonLaplace(kp int) generator.Problem {
 		vx := float64(v1) + float64(v2-v1)*float64(xCm)/float64(dCm)
 		ansStr := fmt2(vx)
 		return makeProblem("estat_laplace_plates", kp,
-			fmt.Sprintf(`Two large parallel conducting plates separated by a charge-free gap sit at $x = 0$ (held at %d V) and $x = %d\text{ cm}$ (held at %d V). Solving the one-dimensional Laplace equation, compute the electric potential at $x = %d\text{ cm}$ in volts. Round to 2 decimal places.`, v1, dCm, v2, xCm),
+			fmt.Sprintf(`Duas grandes placas condutoras paralelas separadas por uma região sem carga estão em $x = 0$ (mantida a %d V) e $x = %d\text{ cm}$ (mantida a %d V). Resolvendo a equação de Laplace unidimensional, calcule o potencial elétrico em $x = %d\text{ cm}$ em volts. Arredonde para 2 casas decimais.`, v1, dCm, v2, xCm),
 			ansStr,
-			fmt.Sprintf(`In 1D charge-free space, $d^2 V/dx^2 = 0$ yields linear interpolation $V(x) = %d + (%d - (%d))(%d/%d) = %s$ V.`, v1, v2, v1, xCm, dCm, ansStr),
+			fmt.Sprintf(`No espaço unidimensional sem carga, $d^2 V/dx^2 = 0$ fornece a interpolação linear $V(x) = %d + (%d - (%d))(%d/%d) = %s$ V.`, v1, v2, v1, xCm, dCm, ansStr),
 			physicsMeta{
 				unit: "V", dimension: "M L^2 T^-3 I^-1",
-				signConvention: "potential increases linearly from plate 1 to plate 2",
-				coordinates:    "1D Cartesian coordinate x perpendicular to parallel plates",
-				modelValidity:  "charge-free gap with negligible edge fringing",
-				limitingCase:   "V(0) = V_1 and V(d) = V_2 at the boundaries",
+				signConvention: "o potencial aumenta linearmente da placa 1 para a placa 2",
+				coordinates:    "coordenada cartesiana 1D x perpendicular às placas paralelas",
+				modelValidity:  "região sem carga com efeito de borda desprezível",
+				limitingCase:   "V(0) = V_1 e V(d) = V_2 nas fronteiras",
 			},
 			map[string]string{"V1_V": strconv.Itoa(v1), "V2_V": strconv.Itoa(v2), "d_cm": strconv.Itoa(dCm), "x_cm": strconv.Itoa(xCm)},
 		)
@@ -343,15 +343,15 @@ func genPoissonLaplace(kp int) generator.Problem {
 		c := -(a + b)
 		ansStr := strconv.Itoa(c)
 		return makeProblem("estat_laplace_harmonic", kp,
-			fmt.Sprintf(`A quadrupole trap potential in charge-free space has the form $V(x, y, z) = %d x^2 + (%d) y^2 + c z^2 + %d x y$ (volts, coordinates in meters). What value of the coefficient $c$ (in $\text{V/m}^2$) makes $V$ satisfy Laplace's equation $\nabla^2 V = 0$? (enter an exact number)`, a, b, d),
+			fmt.Sprintf(`Um potencial de armadilha quadrupolar no espaço sem carga tem a forma $V(x, y, z) = %d x^2 + (%d) y^2 + c z^2 + %d x y$ (volts, coordenadas em metros). Qual valor do coeficiente $c$ (em $\text{V/m}^2$) faz $V$ satisfazer a equação de Laplace $\nabla^2 V = 0$? (insira um número exato)`, a, b, d),
 			ansStr,
-			fmt.Sprintf(`The mixed $xy$ term has zero second pure partial derivatives, so $\nabla^2 V = 2(%d) + 2(%d) + 2c = 0$, giving $c = -(%d + (%d)) = %s$ $\text{V/m}^2$.`, a, b, a, b, ansStr),
+			fmt.Sprintf(`O termo misto $xy$ tem derivadas parciais segundas puras nulas, então $\nabla^2 V = 2(%d) + 2(%d) + 2c = 0$, resultando em $c = -(%d + (%d)) = %s$ $\text{V/m}^2$.`, a, b, a, b, ansStr),
 			physicsMeta{
 				unit: "V/m^2", dimension: "M T^-3 I^-1",
-				signConvention: "harmonic balance requires sum of quadratic pure coefficients to vanish",
-				coordinates:    "3D Cartesian (x, y, z)",
-				modelValidity:  "source-free region governed by Laplace's equation",
-				limitingCase:   "2D saddle trap recovered when c = 0 and b = -a",
+				signConvention: "o equilíbrio harmônico exige que a soma dos coeficientes quadráticos puros se anule",
+				coordinates:    "Cartesiano 3D (x, y, z)",
+				modelValidity:  "região sem fontes regida pela equação de Laplace",
+				limitingCase:   "armadilha de sela 2D recuperada quando c = 0 e b = -a",
 			},
 			map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "d": strconv.Itoa(d)},
 		)
@@ -368,15 +368,15 @@ func genEnergyElectrostatic(kp int) generator.Problem {
 		uMj := 900.0 * float64(q1*q2+q1*q3+q2*q3) / float64(aCm)
 		ansStr := fmt2(uMj)
 		return makeProblem("estat_energy_assembly", kp,
-			fmt.Sprintf(`Three point charges $q_1 = %d\,\mu\text{C}$, $q_2 = %d\,\mu\text{C}$ and $q_3 = %d\,\mu\text{C}$ sit at the vertices of an equilateral triangle of side %d cm in vacuum. Using $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$, compute the total electrostatic assembly energy $U$ in millijoules (mJ). Round to 2 decimal places.`, q1, q2, q3, aCm),
+			fmt.Sprintf(`Três cargas puntiformes $q_1 = %d\,\mu\text{C}$, $q_2 = %d\,\mu\text{C}$ e $q_3 = %d\,\mu\text{C}$ estão nos vértices de um triângulo equilátero de lado %d cm no vácuo. Usando $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$, calcule a energia eletrostática total de montagem $U$ em milijoules (mJ). Arredonde para 2 casas decimais.`, q1, q2, q3, aCm),
 			ansStr,
-			fmt.Sprintf(`Sum the three unordered pairs: $q_1 q_2 + q_1 q_3 + q_2 q_3 = %d$ $\mu\text{C}^2$. With $a = %s$ m, $U = k_e(q_1 q_2 + q_1 q_3 + q_2 q_3)/a = %s$ mJ.`, q1*q2+q1*q3+q2*q3, fmt2(float64(aCm)/100.0), ansStr),
+			fmt.Sprintf(`Some os três pares não ordenados: $q_1 q_2 + q_1 q_3 + q_2 q_3 = %d$ $\mu\text{C}^2$. Com $a = %s$ m, $U = k_e(q_1 q_2 + q_1 q_3 + q_2 q_3)/a = %s$ mJ.`, q1*q2+q1*q3+q2*q3, fmt2(float64(aCm)/100.0), ansStr),
 			physicsMeta{
 				unit: "mJ", dimension: "M L^2 T^-2",
-				signConvention: "U = 0 at infinite mutual separation; negative U denotes a bound configuration",
-				coordinates:    "equilateral triangle of side a in vacuum",
-				modelValidity:  "point-charge interaction energy excluding self-energy",
-				limitingCase:   "U -> 0 as side length a -> infinity",
+				signConvention: "U = 0 na separação mútua infinita; U negativo indica uma configuração ligada",
+				coordinates:    "triângulo equilátero de lado a no vácuo",
+				modelValidity:  "energia de interação entre cargas puntiformes, excluindo a autoenergia",
+				limitingCase:   "U -> 0 quando o comprimento do lado a -> infinito",
 			},
 			map[string]string{"q1_uC": strconv.Itoa(q1), "q2_uC": strconv.Itoa(q2), "q3_uC": strconv.Itoa(q3), "a_cm": strconv.Itoa(aCm)},
 		)
@@ -387,15 +387,15 @@ func genEnergyElectrostatic(kp int) generator.Problem {
 		uMjM3 := 0.5 * constEps0 * eSq * 1e3
 		ansStr := fmt2(uMjM3)
 		return makeProblem("estat_energy_density", kp,
-			fmt.Sprintf(`At a point in vacuum, the electric field has orthogonal components $E_x = %d\text{ kV/m}$ and $E_y = %d\text{ kV/m}$. Using $\varepsilon_0 = 8.854 \times 10^{-12}\text{ F/m}$, compute the electrostatic field energy density $u_E$ in $\text{mJ/m}^3$. Round to 2 decimal places.`, exKv, eyKv),
+			fmt.Sprintf(`Em um ponto no vácuo, o campo elétrico tem componentes ortogonais $E_x = %d\text{ kV/m}$ e $E_y = %d\text{ kV/m}$. Usando $\varepsilon_0 = 8.854 \times 10^{-12}\text{ F/m}$, calcule a densidade de energia do campo eletrostático $u_E$ em $\text{mJ/m}^3$. Arredonde para 2 casas decimais.`, exKv, eyKv),
 			ansStr,
-			fmt.Sprintf(`Squared field magnitude is $E^2 = (%d^2 + %d^2) \times 10^6$ $\text{V}^2/\text{m}^2$. Substituting into $u_E = \frac{1}{2}\varepsilon_0 E^2$ gives %s $\text{mJ/m}^3$.`, exKv, eyKv, ansStr),
+			fmt.Sprintf(`O quadrado do módulo do campo é $E^2 = (%d^2 + %d^2) \times 10^6$ $\text{V}^2/\text{m}^2$. Substituindo em $u_E = \frac{1}{2}\varepsilon_0 E^2$ obtém-se %s $\text{mJ/m}^3$.`, exKv, eyKv, ansStr),
 			physicsMeta{
 				unit: "mJ/m^3", dimension: "M L^-1 T^-2",
-				signConvention: "field energy density is strictly nonnegative",
-				coordinates:    "2D Cartesian field components at a point in vacuum",
-				modelValidity:  "linear vacuum electrostatics",
-				limitingCase:   "u_E -> 0 quadratically as E -> 0",
+				signConvention: "a densidade de energia do campo é estritamente não negativa",
+				coordinates:    "componentes do campo cartesiano 2D em um ponto no vácuo",
+				modelValidity:  "eletrostática linear no vácuo",
+				limitingCase:   "u_E -> 0 quadraticamente quando E -> 0",
 			},
 			map[string]string{"Ex_kVm": strconv.Itoa(exKv), "Ey_kVm": strconv.Itoa(eyKv)},
 		)
@@ -405,15 +405,15 @@ func genEnergyElectrostatic(kp int) generator.Problem {
 		uMj := 450.0 * float64(qUc*qUc) / float64(rCm)
 		ansStr := fmt2(uMj)
 		return makeProblem("estat_energy_shell", kp,
-			fmt.Sprintf(`An isolated spherical conducting shell of radius %d cm carries total charge $Q = %d\,\mu\text{C}$ in vacuum. Using $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$, compute the total electrostatic energy stored in its electric field in millijoules (mJ). Round to 2 decimal places.`, rCm, qUc),
+			fmt.Sprintf(`Uma casca condutora esférica isolada de raio %d cm carrega carga total $Q = %d\,\mu\text{C}$ no vácuo. Usando $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$, calcule a energia eletrostática total armazenada em seu campo elétrico em milijoules (mJ). Arredonde para 2 casas decimais.`, rCm, qUc),
 			ansStr,
-			fmt.Sprintf(`Integrating $\frac{1}{2}\varepsilon_0 E^2$ from $r = R$ to infinity gives $U = k_e Q^2 / (2R)$. With $R = %s$ m and $Q = %d \times 10^{-6}$ C, $U = %s$ mJ.`, fmt2(float64(rCm)/100.0), qUc, ansStr),
+			fmt.Sprintf(`Integrando $\frac{1}{2}\varepsilon_0 E^2$ de $r = R$ até o infinito obtém-se $U = k_e Q^2 / (2R)$. Com $R = %s$ m e $Q = %d \times 10^{-6}$ C, $U = %s$ mJ.`, fmt2(float64(rCm)/100.0), qUc, ansStr),
 			physicsMeta{
 				unit: "mJ", dimension: "M L^2 T^-2",
-				signConvention: "positive self-energy stored in exterior radial field",
-				coordinates:    "spherical symmetry around shell center",
-				modelValidity:  "isolated conducting sphere in vacuum",
-				limitingCase:   "U -> infinity as R -> 0 (classical point-charge self-energy divergence)",
+				signConvention: "autoenergia positiva armazenada no campo radial exterior",
+				coordinates:    "simetria esférica em torno do centro da casca",
+				modelValidity:  "esfera condutora isolada no vácuo",
+				limitingCase:   "U -> infinito quando R -> 0 (divergência clássica da autoenergia de carga puntiforme)",
 			},
 			map[string]string{"R_cm": strconv.Itoa(rCm), "Q_uC": strconv.Itoa(qUc)},
 		)
@@ -429,15 +429,15 @@ func genConductorsShielding(kp int) generator.Problem {
 		eKv := (sigma / constEps0) / 1000.0
 		ansStr := fmt2(eKv)
 		return makeProblem("estat_cond_surface_field", kp,
-			fmt.Sprintf(`A flat metal conductor surface carries uniform charge $Q = %d\text{ nC}$ distributed over area %d $\text{cm}^2$ in electrostatic equilibrium. Using $\varepsilon_0 = 8.854 \times 10^{-12}\text{ F/m}$, compute the electric field magnitude just outside the conductor in kV/m. Round to 2 decimal places.`, qNc, aCm2),
+			fmt.Sprintf(`Uma superfície condutora metálica plana carrega carga uniforme $Q = %d\text{ nC}$ distribuída sobre uma área de %d $\text{cm}^2$ em equilíbrio eletrostático. Usando $\varepsilon_0 = 8.854 \times 10^{-12}\text{ F/m}$, calcule o módulo do campo elétrico logo fora do condutor em kV/m. Arredonde para 2 casas decimais.`, qNc, aCm2),
 			ansStr,
-			fmt.Sprintf(`Surface charge density is $\sigma = Q/A = (%d \times 10^{-9}\text{ C})/(%d \times 10^{-4}\text{ m}^2)$. Just outside a conductor, $E = \sigma/\varepsilon_0 = %s$ kV/m.`, qNc, aCm2, ansStr),
+			fmt.Sprintf(`A densidade superficial de carga é $\sigma = Q/A = (%d \times 10^{-9}\text{ C})/(%d \times 10^{-4}\text{ m}^2)$. Logo fora de um condutor, $E = \sigma/\varepsilon_0 = %s$ kV/m.`, qNc, aCm2, ansStr),
 			physicsMeta{
 				unit: "kV/m", dimension: "M L T^-3 I^-1",
-				signConvention: "field points strictly along outward surface normal for positive sigma",
-				coordinates:    "local outward normal coordinate at conductor surface",
-				modelValidity:  "ideal conductor in electrostatic equilibrium (E = 0 inside)",
-				limitingCase:   "twice the field sigma/(2 eps_0) of an isolated insulating sheet",
+				signConvention: "o campo aponta estritamente ao longo da normal externa à superfície para sigma positivo",
+				coordinates:    "coordenada normal externa local na superfície do condutor",
+				modelValidity:  "condutor ideal em equilíbrio eletrostático (E = 0 no interior)",
+				limitingCase:   "o dobro do campo sigma/(2 eps_0) de uma folha isolante isolada",
 			},
 			map[string]string{"Q_nC": strconv.Itoa(qNc), "A_cm2": strconv.Itoa(aCm2)},
 		)
@@ -451,15 +451,15 @@ func genConductorsShielding(kp int) generator.Problem {
 		qOuter := qShell + qa + qb
 		ansStr := strconv.Itoa(qOuter)
 		return makeProblem("estat_cond_cavity", kp,
-			fmt.Sprintf(`A hollow conducting shell carrying net charge $Q_{\text{shell}} = %d\,\mu\text{C}$ encloses an interior cavity containing two point charges $q_a = %d\,\mu\text{C}$ and $q_b = %d\,\mu\text{C}$. In electrostatic equilibrium, what is the induced charge on the outer surface of the conducting shell in $\mu\text{C}$? (enter an exact number)`, qShell, qa, qb),
+			fmt.Sprintf(`Uma casca condutora oca com carga líquida $Q_{\text{shell}} = %d\,\mu\text{C}$ envolve uma cavidade interior contendo duas cargas puntiformes $q_a = %d\,\mu\text{C}$ e $q_b = %d\,\mu\text{C}$. Em equilíbrio eletrostático, qual é a carga induzida na superfície externa da casca condutora em $\mu\text{C}$? (insira um número exato)`, qShell, qa, qb),
 			ansStr,
-			fmt.Sprintf(`Zero interior field inside the conducting wall forces $q_{\text{inner}} = -(q_a + q_b) = %d$ $\mu\text{C}$. Charge conservation gives $q_{\text{outer}} = Q_{\text{shell}} - q_{\text{inner}} = %d + (%d) + (%d) = %s$ $\mu\text{C}$.`, -(qa+qb), qShell, qa, qb, ansStr),
+			fmt.Sprintf(`O campo nulo no interior da parede condutora força $q_{\text{inner}} = -(q_a + q_b) = %d$ $\mu\text{C}$. A conservação de carga dá $q_{\text{outer}} = Q_{\text{shell}} - q_{\text{inner}} = %d + (%d) + (%d) = %s$ $\mu\text{C}$.`, -(qa+qb), qShell, qa, qb, ansStr),
 			physicsMeta{
 				unit: "uC", dimension: "I T",
-				signConvention: "signed algebraic charge conserved across inner and outer surfaces",
-				coordinates:    "Gaussian surface embedded inside conducting wall",
-				modelValidity:  "closed conducting shell in electrostatic equilibrium",
-				limitingCase:   "q_outer = Q_shell when cavity is empty (q_a + q_b = 0)",
+				signConvention: "carga algébrica com sinal conservada entre as superfícies interna e externa",
+				coordinates:    "superfície gaussiana embutida na parede condutora",
+				modelValidity:  "casca condutora fechada em equilíbrio eletrostático",
+				limitingCase:   "q_outer = Q_shell quando a cavidade está vazia (q_a + q_b = 0)",
 			},
 			map[string]string{"Qshell_uC": strconv.Itoa(qShell), "qa_uC": strconv.Itoa(qa), "qb_uC": strconv.Itoa(qb)},
 		)
@@ -477,15 +477,15 @@ func genConductorsShielding(kp int) generator.Problem {
 		q1Final := float64(q1+q2) * float64(r1) / float64(r1+r2)
 		ansStr := fmt2(q1Final)
 		return makeProblem("estat_cond_sharing", kp,
-			fmt.Sprintf(`Two widely separated conducting spheres of radii $R_1 = %d\text{ cm}$ and $R_2 = %d\text{ cm}$ initially hold charges $Q_1 = %d\,\mu\text{C}$ and $Q_2 = %d\,\mu\text{C}$. They are connected by a thin conducting wire until electrostatic equilibrium is reached. Find the final charge on sphere 1 in $\mu\text{C}$. Round to 2 decimal places.`, r1, r2, q1, q2),
+			fmt.Sprintf(`Duas esferas condutoras muito afastadas, de raios $R_1 = %d\text{ cm}$ e $R_2 = %d\text{ cm}$, possuem inicialmente cargas $Q_1 = %d\,\mu\text{C}$ e $Q_2 = %d\,\mu\text{C}$. Elas são conectadas por um fio condutor fino até que o equilíbrio eletrostático seja atingido. Encontre a carga final na esfera 1 em $\mu\text{C}$. Arredonde para 2 casas decimais.`, r1, r2, q1, q2),
 			ansStr,
-			fmt.Sprintf(`Equating potentials $k_e q_1'/R_1 = k_e q_2'/R_2$ with total charge $Q_{\text{tot}} = %d$ $\mu\text{C}$ yields $q_1' = Q_{\text{tot}} R_1 / (R_1 + R_2) = (%d)(%d)/(%d + %d) = %s$ $\mu\text{C}$.`, q1+q2, q1+q2, r1, r1, r2, ansStr),
+			fmt.Sprintf(`Igualando os potenciais $k_e q_1'/R_1 = k_e q_2'/R_2$ com carga total $Q_{\text{tot}} = %d$ $\mu\text{C}$ obtém-se $q_1' = Q_{\text{tot}} R_1 / (R_1 + R_2) = (%d)(%d)/(%d + %d) = %s$ $\mu\text{C}$.`, q1+q2, q1+q2, r1, r1, r2, ansStr),
 			physicsMeta{
 				unit: "uC", dimension: "I T",
-				signConvention: "signed final charge sharing the sign of total charge",
-				coordinates:    "isolated spherical radii R_1, R_2 with separation >> R_1 + R_2",
-				modelValidity:  "negligible mutual capacitance between distant spheres",
-				limitingCase:   "equal split Q_tot/2 when R_1 = R_2",
+				signConvention: "carga final com sinal compartilhando o sinal da carga total",
+				coordinates:    "raios esféricos isolados R_1, R_2 com separação >> R_1 + R_2",
+				modelValidity:  "capacitância mútua desprezível entre esferas distantes",
+				limitingCase:   "divisão igual Q_tot/2 quando R_1 = R_2",
 			},
 			map[string]string{"R1_cm": strconv.Itoa(r1), "R2_cm": strconv.Itoa(r2), "Q1_uC": strconv.Itoa(q1), "Q2_uC": strconv.Itoa(q2)},
 		)
@@ -505,15 +505,15 @@ func genUniquenessBoundary(kp int) generator.Problem {
 		vCenter := a*(x0*x0-y0*y0) + b*x0 + c*y0 + v0
 		ansStr := strconv.Itoa(vCenter)
 		return makeProblem("estat_uniq_mean_value", kp,
-			fmt.Sprintf(`In a charge-free region, the harmonic potential is $V(x, y) = %d(x^2 - y^2) + (%d)x + (%d)y + %d$ (volts, coordinates in meters). By the harmonic mean-value theorem, what is the exact average value of $V$ over a sphere of radius %d m centered at $(%d\text{ m}, %d\text{ m}, 0)$ in volts? (enter an exact number)`, a, b, c, v0, r, x0, y0),
+			fmt.Sprintf(`Em uma região livre de cargas, o potencial harmônico é $V(x, y) = %d(x^2 - y^2) + (%d)x + (%d)y + %d$ (volts, coordenadas em metros). Pelo teorema do valor médio para funções harmônicas, qual é o valor médio exato de $V$ sobre uma esfera de raio %d m centrada em $(%d\text{ m}, %d\text{ m}, 0)$ em volts? (insira um número exato)`, a, b, c, v0, r, x0, y0),
 			ansStr,
-			fmt.Sprintf(`Because $\nabla^2 V = 2(%d) - 2(%d) = 0$, the spherical mean-value theorem guarantees the surface average equals the center value $V(%d, %d) = %s$ V, independent of the radius %d m.`, a, a, x0, y0, ansStr, r),
+			fmt.Sprintf(`Como $\nabla^2 V = 2(%d) - 2(%d) = 0$, o teorema do valor médio esférico garante que a média na superfície é igual ao valor no centro $V(%d, %d) = %s$ V, independente do raio %d m.`, a, a, x0, y0, ansStr, r),
 			physicsMeta{
 				unit: "V", dimension: "M L^2 T^-3 I^-1",
-				signConvention: "signed electrostatic potential",
-				coordinates:    "3D Cartesian coordinates centered at (x_0, y_0, 0)",
-				modelValidity:  "harmonic potential in charge-free sphere",
-				limitingCase:   "independent of sphere radius R as long as sphere stays charge-free",
+				signConvention: "potencial eletrostático com sinal",
+				coordinates:    "coordenadas cartesianas 3D centradas em (x_0, y_0, 0)",
+				modelValidity:  "potencial harmônico em esfera livre de cargas",
+				limitingCase:   "independente do raio R da esfera desde que a esfera permaneça livre de cargas",
 			},
 			map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "V0": strconv.Itoa(v0), "R_m": strconv.Itoa(r), "x0": strconv.Itoa(x0), "y0": strconv.Itoa(y0)},
 		)
@@ -527,15 +527,15 @@ func genUniquenessBoundary(kp int) generator.Problem {
 		vr := (b*float64(vB)-a*float64(vA))/(b-a) + (a*b*float64(vA-vB))/((b-a)*r)
 		ansStr := fmt2(vr)
 		return makeProblem("estat_uniq_concentric", kp,
-			fmt.Sprintf(`Two concentric spherical conducting shells of radii $a = %d\text{ cm}$ (at %d V) and $b = %d\text{ cm}$ (at %d V) enclose a charge-free vacuum gap. By Dirichlet uniqueness, compute the exact potential at radius $r = %d\text{ cm}$ in volts. Round to 2 decimal places.`, aCm, vA, bCm, vB, rCm),
+			fmt.Sprintf(`Duas cascas esféricas condutoras concêntricas de raios $a = %d\text{ cm}$ (a %d V) e $b = %d\text{ cm}$ (a %d V) envolvem uma lacuna de vácuo livre de cargas. Pela unicidade de Dirichlet, calcule o potencial exato no raio $r = %d\text{ cm}$ em volts. Arredonde para 2 casas decimais.`, aCm, vA, bCm, vB, rCm),
 			ansStr,
-			fmt.Sprintf(`Matching the unique spherical harmonic form $V(r) = A + B/r$ to $V(%d) = %d$ V and $V(%d) = %d$ V yields $V(%d) = %s$ V.`, aCm, vA, bCm, vB, rCm, ansStr),
+			fmt.Sprintf(`Ajustando a forma harmônica esférica única $V(r) = A + B/r$ a $V(%d) = %d$ V e $V(%d) = %d$ V obtém-se $V(%d) = %s$ V.`, aCm, vA, bCm, vB, rCm, ansStr),
 			physicsMeta{
 				unit: "V", dimension: "M L^2 T^-3 I^-1",
-				signConvention: "Dirichlet boundary voltages fixed on inner and outer shells",
-				coordinates:    "spherical radial coordinate r in (a, b)",
-				modelValidity:  "charge-free spherical annular cavity (first uniqueness theorem)",
-				limitingCase:   "V(r) -> V_a as r -> a; V(r) -> V_b as r -> b",
+				signConvention: "tensões de contorno de Dirichlet fixadas nas cascas interna e externa",
+				coordinates:    "coordenada radial esférica r em (a, b)",
+				modelValidity:  "cavidade anular esférica livre de cargas (primeiro teorema de unicidade)",
+				limitingCase:   "V(r) -> V_a quando r -> a; V(r) -> V_b quando r -> b",
 			},
 			map[string]string{"a_cm": strconv.Itoa(aCm), "VA_V": strconv.Itoa(vA), "b_cm": strconv.Itoa(bCm), "VB_V": strconv.Itoa(vB), "r_cm": strconv.Itoa(rCm)},
 		)
@@ -549,15 +549,15 @@ func genUniquenessBoundary(kp int) generator.Problem {
 		avgDn := -(float64(q1+q2) * 1e-9) / (constEps0 * float64(area))
 		ansStr := fmt2(avgDn)
 		return makeProblem("estat_uniq_neumann_flux", kp,
-			fmt.Sprintf(`A closed boundary of total surface area %d $\text{m}^2$ in vacuum encloses two conductors carrying charges $Q_1 = %d\text{ nC}$ and $Q_2 = %d\text{ nC}$. Using $\varepsilon_0 = 8.854 \times 10^{-12}\text{ F/m}$ and Neumann flux consistency $\oint (\partial V/\partial n)\,dA = -Q_{\text{enc}}/\varepsilon_0$, find the surface-averaged outward normal derivative $\langle \partial V/\partial n \rangle$ in V/m. Round to 2 decimal places.`, area, q1, q2),
+			fmt.Sprintf(`Uma fronteira fechada de área superficial total %d $\text{m}^2$ no vácuo envolve dois condutores com cargas $Q_1 = %d\text{ nC}$ e $Q_2 = %d\text{ nC}$. Usando $\varepsilon_0 = 8.854 \times 10^{-12}\text{ F/m}$ e a consistência de fluxo de Neumann $\oint (\partial V/\partial n)\,dA = -Q_{\text{enc}}/\varepsilon_0$, encontre a derivada normal externa média na superfície $\langle \partial V/\partial n \rangle$ em V/m. Arredonde para 2 casas decimais.`, area, q1, q2),
 			ansStr,
-			fmt.Sprintf(`Total enclosed charge is $Q_{\text{enc}} = %d$ nC. Dividing $-Q_{\text{enc}}/(\varepsilon_0 A)$ gives $\langle \partial V/\partial n \rangle = %s$ V/m.`, q1+q2, ansStr),
+			fmt.Sprintf(`A carga total envolvida é $Q_{\text{enc}} = %d$ nC. Dividindo $-Q_{\text{enc}}/(\varepsilon_0 A)$ obtém-se $\langle \partial V/\partial n \rangle = %s$ V/m.`, q1+q2, ansStr),
 			physicsMeta{
 				unit: "V/m", dimension: "M L T^-3 I^-1",
-				signConvention: "outward normal derivative dV/dn = -E_n is negative for positive enclosed charge",
-				coordinates:    "closed boundary surface with outward unit normal",
-				modelValidity:  "Neumann boundary consistency condition (second uniqueness theorem)",
-				limitingCase:   "average normal derivative vanishes when Q_enc = 0",
+				signConvention: "a derivada normal externa dV/dn = -E_n é negativa para carga envolvida positiva",
+				coordinates:    "superfície de fronteira fechada com vetor unitário normal externo",
+				modelValidity:  "condição de consistência de contorno de Neumann (segundo teorema de unicidade)",
+				limitingCase:   "a derivada normal média se anula quando Q_enc = 0",
 			},
 			map[string]string{"A_m2": strconv.Itoa(area), "Q1_nC": strconv.Itoa(q1), "Q2_nC": strconv.Itoa(q2)},
 		)
@@ -572,15 +572,15 @@ func genMethodOfImages(kp int) generator.Problem {
 		fN := 22.5 * float64(qUc*qUc) / float64(dCm*dCm)
 		ansStr := fmt2(fN)
 		return makeProblem("estat_img_plane_force", kp,
-			fmt.Sprintf(`A point charge $q = %d\,\mu\text{C}$ is held %d cm above an infinite grounded conducting plane in vacuum. Using $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$, compute the magnitude of the attractive electrostatic force pulling the charge toward the plane in newtons. Round to 2 decimal places.`, qUc, dCm),
+			fmt.Sprintf(`Uma carga puntiforme $q = %d\,\mu\text{C}$ é mantida %d cm acima de um plano condutor infinito aterrado no vácuo. Usando $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$, calcule o módulo da força eletrostática atrativa que puxa a carga em direção ao plano, em newtons. Arredonde para 2 casas decimais.`, qUc, dCm),
 			ansStr,
-			fmt.Sprintf(`An image charge $q' = -%d$ $\mu\text{C}$ at depth %d cm below the plane sits at distance $2d = %s$ m from $q$, giving $F = k_e q^2 / (4d^2) = %s$ N.`, qUc, dCm, fmt2(2.0*float64(dCm)/100.0), ansStr),
+			fmt.Sprintf(`Uma carga imagem $q' = -%d$ $\mu\text{C}$ a uma profundidade de %d cm abaixo do plano fica a uma distância $2d = %s$ m de $q$, resultando em $F = k_e q^2 / (4d^2) = %s$ N.`, qUc, dCm, fmt2(2.0*float64(dCm)/100.0), ansStr),
 			physicsMeta{
 				unit: "N", dimension: "M L T^-2",
-				signConvention: "attractive force magnitude directed toward grounded plane",
-				coordinates:    "half-space z > 0 above grounded plane z = 0",
-				modelValidity:  "infinite flat ideal grounded conductor in electrostatics",
-				limitingCase:   "F -> 0 as d -> infinity; always attractive regardless of sign of q",
+				signConvention: "módulo da força atrativa dirigida em direção ao plano aterrado",
+				coordinates:    "semiespaço z > 0 acima do plano aterrado z = 0",
+				modelValidity:  "condutor aterrado ideal plano e infinito em eletrostática",
+				limitingCase:   "F -> 0 quando d -> infinito; sempre atrativa independentemente do sinal de q",
 			},
 			map[string]string{"q_uC": strconv.Itoa(qUc), "d_cm": strconv.Itoa(dCm)},
 		)
@@ -593,15 +593,15 @@ func genMethodOfImages(kp int) generator.Problem {
 		sigmaMag := float64(qUc) * dM / (2.0 * math.Pi * math.Pow(rM*rM+dM*dM, 1.5))
 		ansStr := fmt2(sigmaMag)
 		return makeProblem("estat_img_surface_sigma", kp,
-			fmt.Sprintf(`A point charge $q = %d\,\mu\text{C}$ sits %d cm directly above an infinite grounded conducting plane. Compute the magnitude of the induced surface charge density $|\sigma(r)|$ on the plane at radial distance $r = %d\text{ cm}$ from the foot of the perpendicular in $\mu\text{C/m}^2$. Round to 2 decimal places.`, qUc, dCm, rCm),
+			fmt.Sprintf(`Uma carga puntiforme $q = %d\,\mu\text{C}$ está %d cm diretamente acima de um plano condutor infinito aterrado. Calcule o módulo da densidade superficial de carga induzida $|\sigma(r)|$ no plano a uma distância radial $r = %d\text{ cm}$ do pé da perpendicular, em $\mu\text{C/m}^2$. Arredonde para 2 casas decimais.`, qUc, dCm, rCm),
 			ansStr,
-			fmt.Sprintf(`By the method of images, $|\sigma(r)| = q d / (2\pi (r^2 + d^2)^{3/2})$. Substituting $q = %d$ $\mu\text{C}$, $d = %s$ m and $r = %s$ m yields %s $\mu\text{C/m}^2$.`, qUc, fmt2(dM), fmt2(rM), ansStr),
+			fmt.Sprintf(`Pelo método das imagens, $|\sigma(r)| = q d / (2\pi (r^2 + d^2)^{3/2})$. Substituindo $q = %d$ $\mu\text{C}$, $d = %s$ m e $r = %s$ m, obtém-se %s $\mu\text{C/m}^2$.`, qUc, fmt2(dM), fmt2(rM), ansStr),
 			physicsMeta{
 				unit: "uC/m^2", dimension: "I T L^-2",
-				signConvention: "magnitude of induced surface charge density (actual sign is opposite to q)",
-				coordinates:    "cylindrical radius r on plane z = 0 beneath charge at (0, 0, d)",
-				modelValidity:  "grounded infinite conducting plane in vacuum",
-				limitingCase:   "peaks at r = 0 as q/(2 pi d^2); decays as 1/r^3 for r >> d",
+				signConvention: "módulo da densidade superficial de carga induzida (o sinal real é oposto ao de q)",
+				coordinates:    "raio cilíndrico r no plano z = 0 sob a carga em (0, 0, d)",
+				modelValidity:  "plano condutor infinito aterrado no vácuo",
+				limitingCase:   "atinge o máximo em r = 0 como q/(2 pi d^2); decai como 1/r^3 para r >> d",
 			},
 			map[string]string{"q_uC": strconv.Itoa(qUc), "d_cm": strconv.Itoa(dCm), "r_cm": strconv.Itoa(rCm)},
 		)
@@ -612,15 +612,15 @@ func genMethodOfImages(kp int) generator.Problem {
 		qPrime := -float64(qUc*rCm) / float64(aCm)
 		ansStr := fmt2(qPrime)
 		return makeProblem("estat_img_sphere", kp,
-			fmt.Sprintf(`A point charge $q = %d\,\mu\text{C}$ sits at distance $a = %d\text{ cm}$ from the center of a grounded conducting sphere of radius $R = %d\text{ cm}$. Compute the signed image charge $q'$ placed inside the sphere in $\mu\text{C}$. Round to 2 decimal places.`, qUc, aCm, rCm),
+			fmt.Sprintf(`Uma carga puntiforme $q = %d\,\mu\text{C}$ está a uma distância $a = %d\text{ cm}$ do centro de uma esfera condutora aterrada de raio $R = %d\text{ cm}$. Calcule a carga imagem com sinal $q'$ colocada dentro da esfera, em $\mu\text{C}$. Arredonde para 2 casas decimais.`, qUc, aCm, rCm),
 			ansStr,
-			fmt.Sprintf(`To hold $V = 0$ on the spherical surface, the image charge is $q' = -(R/a)q = -(%d/%d)(%d) = %s$ $\mu\text{C}$ at radius $b = R^2/a$.`, rCm, aCm, qUc, ansStr),
+			fmt.Sprintf(`Para manter $V = 0$ na superfície esférica, a carga imagem é $q' = -(R/a)q = -(%d/%d)(%d) = %s$ $\mu\text{C}$ no raio $b = R^2/a$.`, rCm, aCm, qUc, ansStr),
 			physicsMeta{
 				unit: "uC", dimension: "I T",
-				signConvention: "image charge carries opposite sign to external charge q",
-				coordinates:    "radial line from sphere center toward external charge (a > R)",
-				modelValidity:  "grounded conducting sphere in vacuum (valid only for r >= R)",
-				limitingCase:   "q' -> -q as R -> infinity with d = a - R fixed (plane limit)",
+				signConvention: "a carga imagem tem sinal oposto ao da carga externa q",
+				coordinates:    "linha radial do centro da esfera em direção à carga externa (a > R)",
+				modelValidity:  "esfera condutora aterrada no vácuo (válido apenas para r >= R)",
+				limitingCase:   "q' -> -q quando R -> infinito com d = a - R fixo (limite do plano)",
 			},
 			map[string]string{"q_uC": strconv.Itoa(qUc), "a_cm": strconv.Itoa(aCm), "R_cm": strconv.Itoa(rCm)},
 		)
@@ -637,15 +637,15 @@ func genMultipoleExpansion(kp int) generator.Problem {
 		v := 90.0 * float64(qNc*dMm) * math.Cos(deg2rad(float64(theta))) / float64(rCm*rCm)
 		ansStr := fmt2(v)
 		return makeProblem("estat_dipole_potential", kp,
-			fmt.Sprintf(`An electric dipole consists of charges $\pm %d\text{ nC}$ separated by %d mm. Using $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$ and the far-field dipole approximation, compute the electric potential at distance %d cm and polar angle %d degrees from the dipole axis in volts. Round to 2 decimal places.`, qNc, dMm, rCm, theta),
+			fmt.Sprintf(`Um dipolo elétrico é formado por cargas $\pm %d\text{ nC}$ separadas por %d mm. Usando $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$ e a aproximação de dipolo de campo distante, calcule o potencial elétrico a uma distância de %d cm e ângulo polar de %d graus em relação ao eixo do dipolo, em volts. Arredonde para 2 casas decimais.`, qNc, dMm, rCm, theta),
 			ansStr,
-			fmt.Sprintf(`Dipole moment is $p = q d = (%d \times 10^{-9}\text{ C})(%d \times 10^{-3}\text{ m})$. Evaluating $V = k_e p \cos\theta / r^2$ at $r = %s$ m and $\theta = %d^\circ$ gives %s V.`, qNc, dMm, fmt2(float64(rCm)/100.0), theta, ansStr),
+			fmt.Sprintf(`O momento de dipolo é $p = q d = (%d \times 10^{-9}\text{ C})(%d \times 10^{-3}\text{ m})$. Calculando $V = k_e p \cos\theta / r^2$ em $r = %s$ m e $\theta = %d^\circ$, obtém-se %s V.`, qNc, dMm, fmt2(float64(rCm)/100.0), theta, ansStr),
 			physicsMeta{
 				unit: "V", dimension: "M L^2 T^-3 I^-1",
-				signConvention: "p points from -q to +q; potential is positive for 0 <= theta < 90 degrees",
-				coordinates:    "spherical coordinates (r, theta) measured from dipole vector p",
-				modelValidity:  "far-field multipole regime r >> d",
-				limitingCase:   "V = 0 on equatorial plane theta = 90 degrees; decays as 1/r^2",
+				signConvention: "p aponta de -q para +q; o potencial é positivo para 0 <= theta < 90 graus",
+				coordinates:    "coordenadas esféricas (r, theta) medidas a partir do vetor de dipolo p",
+				modelValidity:  "regime de multipolo de campo distante r >> d",
+				limitingCase:   "V = 0 no plano equatorial theta = 90 graus; decai como 1/r^2",
 			},
 			map[string]string{"q_nC": strconv.Itoa(qNc), "d_mm": strconv.Itoa(dMm), "r_cm": strconv.Itoa(rCm), "theta_deg": strconv.Itoa(theta)},
 		)
@@ -656,15 +656,15 @@ func genMultipoleExpansion(kp int) generator.Problem {
 		eAx := 2.0 * constKe * (float64(pNcm) * 1e-9) / (rM * rM * rM)
 		ansStr := fmt2(eAx)
 		return makeProblem("estat_dipole_field", kp,
-			fmt.Sprintf(`An ideal electric dipole of moment $p = %d\text{ nC}\cdot\text{m}$ sits at the origin in vacuum. Using $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$, compute the electric field magnitude on the dipole axis at distance %d cm in V/m. Round to 2 decimal places.`, pNcm, rCm),
+			fmt.Sprintf(`Um dipolo elétrico ideal de momento $p = %d\text{ nC}\cdot\text{m}$ está na origem no vácuo. Usando $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$, calcule o módulo do campo elétrico no eixo do dipolo a uma distância de %d cm, em V/m. Arredonde para 2 casas decimais.`, pNcm, rCm),
 			ansStr,
-			fmt.Sprintf(`On the dipole axis ($\theta = 0$), $E_{\text{axial}} = 2 k_e p / r^3 = 2(9 \times 10^9)(%d \times 10^{-9}) / (%s)^3 = %s$ V/m.`, pNcm, fmt2(rM), ansStr),
+			fmt.Sprintf(`No eixo do dipolo ($\theta = 0$), $E_{\text{axial}} = 2 k_e p / r^3 = 2(9 \times 10^9)(%d \times 10^{-9}) / (%s)^3 = %s$ V/m.`, pNcm, fmt2(rM), ansStr),
 			physicsMeta{
 				unit: "V/m", dimension: "M L T^-3 I^-1",
-				signConvention: "axial dipole field points parallel to p",
-				coordinates:    "axial distance r along dipole axis (theta = 0)",
-				modelValidity:  "ideal point dipole in vacuum (r >> d)",
-				limitingCase:   "twice the equatorial field at equal distance; decays as 1/r^3",
+				signConvention: "o campo axial do dipolo aponta paralelamente a p",
+				coordinates:    "distância axial r ao longo do eixo do dipolo (theta = 0)",
+				modelValidity:  "dipolo puntiforme ideal no vácuo (r >> d)",
+				limitingCase:   "o dobro do campo equatorial a igual distância; decai como 1/r^3",
 			},
 			map[string]string{"p_nCm": strconv.Itoa(pNcm), "r_cm": strconv.Itoa(rCm)},
 		)
@@ -675,15 +675,15 @@ func genMultipoleExpansion(kp int) generator.Problem {
 		tau := float64(pNcm*eKvm) * math.Sin(deg2rad(float64(theta)))
 		ansStr := fmt2(tau)
 		return makeProblem("estat_dipole_torque", kp,
-			fmt.Sprintf(`An electric dipole with moment $p = %d\text{ nC}\cdot\text{m}$ is placed in a uniform electric field of magnitude %d kV/m at angle %d degrees to the field. Compute the magnitude of the torque acting on the dipole in $\mu\text{N}\cdot\text{m}$. Round to 2 decimal places.`, pNcm, eKvm, theta),
+			fmt.Sprintf(`Um dipolo elétrico de momento $p = %d\text{ nC}\cdot\text{m}$ é colocado em um campo elétrico uniforme de módulo %d kV/m formando um ângulo de %d graus com o campo. Calcule o módulo do torque que atua sobre o dipolo, em $\mu\text{N}\cdot\text{m}$. Arredonde para 2 casas decimais.`, pNcm, eKvm, theta),
 			ansStr,
-			fmt.Sprintf(`Applying $\tau = p E \sin\theta = (%d \times 10^{-9}\text{ C}\cdot\text{m})(%d \times 10^3\text{ V/m})\sin(%d^\circ)$ gives %s $\mu\text{N}\cdot\text{m}$.`, pNcm, eKvm, theta, ansStr),
+			fmt.Sprintf(`Aplicando $\tau = p E \sin\theta = (%d \times 10^{-9}\text{ C}\cdot\text{m})(%d \times 10^3\text{ V/m})\sin(%d^\circ)$, obtém-se %s $\mu\text{N}\cdot\text{m}$.`, pNcm, eKvm, theta, ansStr),
 			physicsMeta{
 				unit: "uN m", dimension: "M L^2 T^-2",
-				signConvention: "restoring torque tau = p x E aligns p toward E",
-				coordinates:    "angle theta between dipole moment p and uniform field E",
-				modelValidity:  "rigid dipole in uniform external electric field (zero net force)",
-				limitingCase:   "tau = 0 at theta = 0 or 180 degrees; maximum at theta = 90 degrees",
+				signConvention: "o torque restaurador tau = p x E alinha p com E",
+				coordinates:    "ângulo teta entre o momento de dipolo p e o campo uniforme E",
+				modelValidity:  "dipolo rígido em campo elétrico externo uniforme (força resultante nula)",
+				limitingCase:   "tau = 0 em teta = 0 ou 180 graus; máximo em teta = 90 graus",
 			},
 			map[string]string{"p_nCm": strconv.Itoa(pNcm), "E_kVm": strconv.Itoa(eKvm), "theta_deg": strconv.Itoa(theta)},
 		)
