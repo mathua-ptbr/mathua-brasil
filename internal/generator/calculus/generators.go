@@ -1876,19 +1876,19 @@ func (g *numericalIntegralGen) Generate(ctx generator.GeneratorContext) generato
 	case 0:
 		return generator.Problem{
 			Question:    "Qual método aproxima a integral usando retângulos? (digite trapézios, parábolas ou retângulos)",
-			Answer:      "rectangles",
+			Answer:      "retângulos",
 			Explanation: "As somas de Riemann particionam [a,b] em subintervalos e usam retângulos para aproximar a área.",
 		}
 	case 1:
 		return generator.Problem{
 			Question:    "Qual método aproxima a integral usando trapézios? (digite trapézios, parábolas ou retângulos)",
-			Answer:      "trapezoids",
+			Answer:      "trapézios",
 			Explanation: "A regra do trapézio aproxima a integral com (Δx/2)(f(x₀)+2f(x₁)+...+2f(xₙ₋₁)+f(xₙ)).",
 		}
 	case 2:
 		return generator.Problem{
 			Question:    "Qual método aproxima a integral usando parábolas? (digite trapézios, parábolas ou retângulos)",
-			Answer:      "parabolas",
+			Answer:      "parábolas",
 			Explanation: "A regra de Simpson usa polinômios quadráticos e é mais precisa que a do trapézio para funções suaves.",
 		}
 	case 3:
@@ -3772,7 +3772,7 @@ func (g *telescopingSeriesGen) Generate(ctx generator.GeneratorContext) generato
 	default:
 		return generator.Problem{
 			Question:    "Os termos internos se cancelam em uma soma parcial telescópica? (sim/não)",
-			Answer:      "yes",
+			Answer:      "sim",
 			Explanation: "Escrever cada termo como uma diferença faz os termos consecutivos se cancelarem, então apenas o primeiro e o último sobrevivem.",
 		}
 	}
@@ -3892,7 +3892,7 @@ func (g *convergenceRadiusGen) Generate(ctx generator.GeneratorContext) generato
 	case 3:
 		return generator.Problem{
 			Question:    "Qual é o raio de convergência de \\(\\sum x^{n}/n!\\)?",
-			Answer:      "infinity",
+			Answer:      "infinito",
 			Explanation: "O teste da razão fornece \\(L=0\\) para todo \\(x\\), então \\(R=\\infty\\).",
 		}
 	case 4:
@@ -3904,7 +3904,7 @@ func (g *convergenceRadiusGen) Generate(ctx generator.GeneratorContext) generato
 	default:
 		return generator.Problem{
 			Question:    "O que o intervalo de convergência acrescenta ao raio?",
-			Answer:      "endpoint checks",
+			Answer:      "verificação dos extremos",
 			Explanation: "O raio fornece o intervalo aberto; cada extremidade deve ser testada separadamente.",
 		}
 	}
@@ -3925,7 +3925,7 @@ func (g *epsilonDeltaGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	case 1:
 		return generator.Problem{
 			Question:    "A definição épsilon-delta exige um delta para cada épsilon? (sim/não)",
-			Answer:      "yes",
+			Answer:      "sim",
 			Explanation: "Para toda tolerância existe uma distância que mantém a saída dentro dela: dado \\(\\varepsilon>0\\) existe \\(\\delta>0\\) com \\(0<|x-x_0|<\\delta\\) implicando \\(|f(x)-L|<\\varepsilon\\).",
 		}
 	default:
@@ -3978,13 +3978,13 @@ func (g *infiniteLimitGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	case 0:
 		return generator.Problem{
 			Question:    fmt.Sprintf("Calcule \\(\\lim_{x\\to %d}\\frac{%d}{(x-%d)^{2}}\\).", a, c, a),
-			Answer:      "infinity",
+			Answer:      "infinito",
 			Explanation: fmt.Sprintf("\\(%d/(x-%d)^{2}\\) cresce sem limite de ambos os lados, então o limite é \\(+\\infty\\).", c, a),
 		}
 	case 1:
 		return generator.Problem{
 			Question:    fmt.Sprintf("Calcule \\(\\lim_{x\\to %d^{+}}\\frac{%d}{x-%d}\\).", a, c, a),
-			Answer:      "infinity",
+			Answer:      "infinito",
 			Explanation: fmt.Sprintf("Para \\(x>%d\\) o denominador é positivo e muito pequeno, então o quociente tende a \\(+\\infty\\).", a),
 		}
 	case 2:
@@ -4002,7 +4002,7 @@ func (g *infiniteLimitGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	default:
 		return generator.Problem{
 			Question:    "Calcule \\(\\lim_{x\\to 0}\\frac{1}{x^{2}}\\).",
-			Answer:      "infinity",
+			Answer:      "infinito",
 			Explanation: "\\(1/x^{2}\\) tende a \\(+\\infty\\) pelos dois lados.",
 		}
 	}

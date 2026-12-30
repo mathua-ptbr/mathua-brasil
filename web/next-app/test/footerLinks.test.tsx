@@ -13,7 +13,7 @@ describe('the footer fork and attribution links', () => {
 
     const upstream = screen.getByRole('link', { name: 'Mathua' })
     expect(upstream).toHaveAttribute('href', 'https://github.com/chuma-beep/mathua')
-    expect(screen.getByText(/Ensino Fundamental, Ensino Médio e ENEM/)).toBeInTheDocument()
+    expect(screen.getByText(/do Ensino Fundamental ao Ensino Superior/)).toBeInTheDocument()
 
     expect(container.innerHTML).not.toContain('selar.com')
     expect(container.innerHTML).not.toContain('/note')

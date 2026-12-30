@@ -55,8 +55,8 @@ export default function DocsIndexPage() {
       </h1>
 
       <p style={{ ...textStyle, marginBottom: '1rem' }}>
-        O <strong>Mathua Brasil</strong> é uma edição estática em português (Ensino Fundamental,
-        Ensino Médio e ENEM) e não recebe desenvolvimento contínuo de recursos aqui. Se você
+        O <strong>Mathua Brasil</strong> é uma edição estática em português (do Ensino Fundamental
+        ao Ensino Superior) e não recebe desenvolvimento contínuo de recursos aqui. Se você
         deseja contribuir com código, novas funcionalidades ou correções no motor, participe do
         projeto original{' '}
         <a href="https://github.com/chuma-beep/mathua" target="_blank" rel="noreferrer" className="link-underline" style={{ color: 'var(--accent-blue)' }}>

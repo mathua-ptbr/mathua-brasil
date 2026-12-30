@@ -48,9 +48,8 @@ export function ConceptGraphSection() {
         precisa ser dominado antes que B seja apresentado ao estudante.
       </p>
       <p style={bodyStyle}>
-        Nesta edição em português, o grafo ativo reúne os conteúdos de Ensino Fundamental, Ensino
-        Médio e preparação para o ENEM (no currículo completo do projeto base há{' '}
-        {CONCEPT_COUNT} conceitos distribuídos em {DOMAIN_COUNT} domínios).
+        Nesta edição universitária em português, o grafo ativo reúne {CONCEPT_COUNT} conceitos
+        distribuídos em {DOMAIN_COUNT} domínios, do Ensino Fundamental ao Ensino Superior.
       </p>
       <pre style={codeBlockStyle}>
 {`{
