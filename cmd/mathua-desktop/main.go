@@ -36,7 +36,7 @@ func userDataDir() (string, error) {
 			return "", err
 		}
 	}
-	dir := filepath.Join(base, "MathuaPTBR")
+	dir := filepath.Join(base, "MathuaBrasil")
 	if err := os.MkdirAll(dir, 0o755); err != nil {
 		return "", err
 	}
@@ -192,7 +192,7 @@ func main() {
 
 	app := application.New(application.Options{
 		Name:        "Mathua Brasil (pt-BR)",
-		Description: "Matemática para Ensino Fundamental, Ensino Médio e ENEM",
+		Description: "Matemática do Ensino Fundamental à Universidade",
 		OnShutdown:  shutdown,
 	})
 	app.Window.NewWithOptions(application.WebviewWindowOptions{
