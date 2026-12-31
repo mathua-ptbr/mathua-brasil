@@ -38,10 +38,10 @@ export interface PhaseTrajectory {
 }
 
 const LINE_MODELS: Record<PhaseLineModel, Omit<PhaseLine, 'equilibria'>> = {
-  decay: { model: 'decay', label: 'Exponential decay', equation: "x' = −x" },
-  logistic: { model: 'logistic', label: 'Logistic growth', equation: "x' = x(1 − x)" },
-  bistable: { model: 'bistable', label: 'Bistable switch', equation: "x' = x(1 − x)(x − 0.5)" },
-  threshold: { model: 'threshold', label: 'Threshold', equation: "x' = x² − 1" },
+  decay: { model: 'decay', label: 'Decaimento exponencial', equation: "x' = −x" },
+  logistic: { model: 'logistic', label: 'Crescimento logístico', equation: "x' = x(1 − x)" },
+  bistable: { model: 'bistable', label: 'Interruptor bistável', equation: "x' = x(1 − x)(x − 0.5)" },
+  threshold: { model: 'threshold', label: 'Limiar', equation: "x' = x² − 1" },
 }
 
 export function phaseLineSlope(model: PhaseLineModel, x: number): number {
@@ -84,7 +84,7 @@ export function phaseLine(model: PhaseLineModel): PhaseLine {
 const SYSTEMS: Record<PhaseSystemId, PhaseSystem> = {
   saddle: {
     id: 'saddle',
-    label: 'Saddle',
+    label: 'Sela',
     matrix: [2, 0, 0, -3],
     trace: -1,
     determinant: -6,
@@ -94,7 +94,7 @@ const SYSTEMS: Record<PhaseSystemId, PhaseSystem> = {
   },
   'stable-node': {
     id: 'stable-node',
-    label: 'Stable node',
+    label: 'Nó estável',
     matrix: [-1, 0, 0, -2],
     trace: -3,
     determinant: 2,
@@ -104,7 +104,7 @@ const SYSTEMS: Record<PhaseSystemId, PhaseSystem> = {
   },
   spiral: {
     id: 'spiral',
-    label: 'Stable spiral',
+    label: 'Espiral estável',
     matrix: [-0.5, 1, -1, -0.5],
     trace: -1,
     determinant: 1.25,
@@ -114,7 +114,7 @@ const SYSTEMS: Record<PhaseSystemId, PhaseSystem> = {
   },
   center: {
     id: 'center',
-    label: 'Centre',
+    label: 'Centro',
     matrix: [0, 1, -1, 0],
     trace: 0,
     determinant: 1,

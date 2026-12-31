@@ -108,30 +108,30 @@ export default function EigenDirections({ params, title, caption }: TemplateProp
 
   return (
     <FigureFrame
-      title={title ?? 'Eigenvectors are directions that do not turn'}
-      hint="Drag the point around the circle, or type the matrix entries."
+      title={title ?? 'Autovetores são direções que não giram'}
+      hint="Arraste o ponto ao redor do círculo, ou digite as entradas da matriz."
       caption={
         caption ??
-        'A v is where the matrix sends the unit vector v. When A v stays on the same line as v, the direction is an eigenvector and the length scales by the eigenvalue. The angle between them is the test.'
+        'A v é para onde a matriz envia o vetor unitário v. Quando A v permanece na mesma reta que v, a direção é um autovetor e o comprimento escala pelo autovalor. O ângulo entre eles é o teste.'
       }
       onReset={reset}
       readout={[
         { label: 'A', value: `[[${fmt(matrix[0], 1)}, ${fmt(matrix[1], 1)}], [${fmt(matrix[2], 1)}, ${fmt(matrix[3], 1)}]]` },
         { label: 'Av', value: `(${fmt(image[0])}, ${fmt(image[1])})` },
         { label: 'v·Av', value: fmt(quotient) },
-        { label: 'turn', value: `${fmt(deviation, 1)}°` },
-        { label: 'state', value: isEigen ? 'eigenvector' : 'not an eigenvector' },
+        { label: 'giro', value: `${fmt(deviation, 1)}°` },
+        { label: 'estado', value: isEigen ? 'autovetor' : 'não é autovetor' },
         {
-          label: 'eigenvalues',
+          label: 'autovalores',
           value:
             spectrum.kind === 'complex'
               ? `${fmt(spectrum.re)} ± ${fmt(spectrum.im)}i`
               : spectrum.repeated
-                ? `${fmt(spectrum.values[0])} (twice)`
+                ? `${fmt(spectrum.values[0])} (duas vezes)`
                 : `${fmt(spectrum.values[0])}, ${fmt(spectrum.values[1])}`,
         },
         { label: 'det A', value: fmt(det(m)) },
-        { label: 'trace', value: fmt(trace(m)) },
+        { label: 'traço', value: fmt(trace(m)) },
       ]}
     >
       <svg
@@ -140,12 +140,12 @@ export default function EigenDirections({ params, title, caption }: TemplateProp
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         style={{ touchAction: 'none' }}
         role="img"
-        aria-label="A unit vector, its image under a matrix, and the angle between them"
+        aria-label="Um vetor unitário, sua imagem sob uma matriz, e o ângulo entre eles"
       >
         <defs>
           {[
-            ['blue', 'var(--accent-blue)'],
-            ['teal', 'var(--accent-teal)'],
+            ['azul', 'var(--accent-blue)'],
+            ['verde-azulado', 'var(--accent-teal)'],
           ].map(([name, color]) => (
             <marker key={name} id={`eigen-arrow-${name}`} markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
               <path d="M0,0 L6,3 L0,6 Z" fill={color} />
@@ -185,17 +185,17 @@ export default function EigenDirections({ params, title, caption }: TemplateProp
 
         {spectrum.kind === 'complex' && (
           <text x={PAD} y={SIZE - PAD - 18} fontSize="9" fill="var(--text-muted)">
-            no real eigen-direction: λ = {fmt(spectrum.re)} ± {fmt(spectrum.im)}i
+            sem autodireção real: λ = {fmt(spectrum.re)} ± {fmt(spectrum.im)}i
           </text>
         )}
         {spectrum.kind === 'real' && spectrum.repeated && (
           <text x={PAD} y={SIZE - PAD - 18} fontSize="9" fill="var(--text-muted)">
-            repeated eigenvalue: one direction
+            autovalor repetido: uma direção
           </text>
         )}
         {isEigen && (
           <text x={PAD} y={PAD + 10} fontSize="10" fill="var(--accent-green)">
-            eigenvector, λ ≈ {fmt(quotient)}
+            autovetor, λ ≈ {fmt(quotient)}
           </text>
         )}
       </svg>
@@ -207,8 +207,8 @@ export default function EigenDirections({ params, title, caption }: TemplateProp
           <NumberField label="c" value={matrix[2]} onChange={(v) => setEntry(2, v)} />
           <NumberField label="d" value={matrix[3]} onChange={(v) => setEntry(3, v)} />
         </div>
-        <Slider label="angle" value={angle} min={0} max={360} step={1} onChange={setAngle} suffix="°" />
-        <Toggle label="Show the unit circle" checked={showCircle} onChange={setShowCircle} />
+        <Slider label="ângulo" value={angle} min={0} max={360} step={1} onChange={setAngle} suffix="°" />
+        <Toggle label="Mostrar o círculo unitário" checked={showCircle} onChange={setShowCircle} />
       </div>
     </FigureFrame>
   )

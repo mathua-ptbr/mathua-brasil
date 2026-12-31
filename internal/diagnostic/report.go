@@ -130,12 +130,20 @@ func domainToCourse(c *concepts.Concept) string {
 		return "5"
 	case strings.HasPrefix(d, "prealgebra"):
 		return "pa"
+	case strings.HasPrefix(d, "algebraic_geometry"):
+		return "ag"
 	case strings.HasPrefix(d, "algebra"):
 		return "a1"
 	case strings.HasPrefix(d, "trigonometry"):
 		return "a2"
 	case strings.HasPrefix(d, "precalculus"):
 		return "pc"
+	case d == "calc1":
+		return "calc1"
+	case d == "calc2":
+		return "calc2"
+	case d == "calc3":
+		return "calc3"
 	case strings.HasPrefix(d, "calculus"):
 		switch c.Subdomain {
 		case "calculus.series", "calculus.sequences":
@@ -178,6 +186,48 @@ func domainToCourse(c *concepts.Concept) string {
 		return "numa"
 	case strings.HasPrefix(d, "probability_theory"):
 		return "prob"
+	case strings.HasPrefix(d, "optimization"):
+		return "optim"
+	case strings.HasPrefix(d, "data_structures_algorithms"):
+		switch c.Subdomain {
+		case "data_structures_algorithms.data_structures", "data_structures_algorithms.geometry_advanced", "data_structures_algorithms.graph_flow", "data_structures_algorithms.hashing_probabilistic", "data_structures_algorithms.range_spatial", "data_structures_algorithms.strings":
+			return "dsa2"
+		}
+		return "dsa1"
+	case strings.HasPrefix(d, "logic"):
+		return "logic"
+	case strings.HasPrefix(d, "category_theory"):
+		return "cat"
+	case strings.HasPrefix(d, "functional_analysis"):
+		return "fa"
+	case strings.HasPrefix(d, "differential_geometry"):
+		return "diffgeo"
+	case strings.HasPrefix(d, "classical_mechanics"):
+		return "mech"
+	case strings.HasPrefix(d, "electromagnetism"):
+		return "em"
+	case strings.HasPrefix(d, "thermodynamics_statmech"):
+		return "thermo"
+	case strings.HasPrefix(d, "quantum_mechanics"):
+		return "qm"
+	case strings.HasPrefix(d, "game_theory"):
+		return "games"
+	case strings.HasPrefix(d, "information_theory"):
+		return "infotheory"
+	case strings.HasPrefix(d, "continuum_fluid_mechanics"):
+		return "fluids"
+	case strings.HasPrefix(d, "financial_math"):
+		return "finmath"
+	case strings.HasPrefix(d, "actuarial_math"):
+		return "actuarial"
+	case strings.HasPrefix(d, "math_biology"):
+		return "mathbio"
+	case strings.HasPrefix(d, "signal_control"):
+		return "sigctrl"
+	case strings.HasPrefix(d, "operations_research"):
+		return "or"
+	case strings.HasPrefix(d, "mathematical_physics"):
+		return "mathphys"
 	}
 	return ""
 }

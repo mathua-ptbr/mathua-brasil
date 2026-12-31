@@ -36,7 +36,7 @@ export function gradientDescent(
   steps: number,
 ): DescentRun {
   if (![startX, startY, rate, steps].every(Number.isFinite) || rate <= 0 || steps < 1) {
-    return { points: [], status: 'diverged', note: 'enter a positive rate and at least one step' }
+    return { points: [], status: 'diverged', note: 'insira uma taxa positiva e pelo menos um passo' }
   }
   const points: DescentPoint[] = []
   let x = startX
@@ -59,7 +59,7 @@ export function gradientDescent(
   return {
     points,
     status,
-    note: status === 'diverged' ? 'the iteration left the finite range' : undefined,
+    note: status === 'diverged' ? 'a iteração saiu do intervalo finito' : undefined,
   }
 }
 
@@ -241,9 +241,9 @@ function kktCheck(
   const dualFeasible = multipliers.every((item) => item.value >= -1e-8)
   const kkt = feasible && stationary && dualFeasible
   let note: string | undefined
-  if (!feasible) note = 'candidate is not primal feasible'
-  else if (!stationary) note = 'gradient is not a combination of the active normals'
-  else if (!dualFeasible) note = 'an active multiplier is negative'
+  if (!feasible) note = 'o candidato não é primal viável'
+  else if (!stationary) note = 'o gradiente não é combinação das normais ativas'
+  else if (!dualFeasible) note = 'um multiplicador ativo é negativo'
   return {
     active: activeConstraints.map((item) => item.label),
     multipliers,
@@ -420,7 +420,7 @@ export function newtonSecond(x: number): number {
 /** Newton's method for a stationary point of the one-dimensional objective. */
 export function newtonMinimise(start: number, steps: number): NewtonRun {
   if (!Number.isFinite(start) || !Number.isFinite(steps) || steps < 1) {
-    return { points: [], status: 'invalid', note: 'enter a finite start and at least one step' }
+    return { points: [], status: 'invalid', note: 'insira um início finito e pelo menos um passo' }
   }
   const points: NewtonPoint[] = []
   let x = start
@@ -457,9 +457,9 @@ export function newtonMinimise(start: number, steps: number): NewtonRun {
     status,
     note:
       status === 'stationary'
-        ? 'the curvature is not positive, so the Newton step is not a descent step'
+        ? 'a curvatura não é positiva, então o passo de Newton não é um passo de descida'
         : status === 'invalid'
-          ? 'the iteration left the finite range'
+          ? 'a iteração saiu do intervalo finito'
           : undefined,
   }
 }

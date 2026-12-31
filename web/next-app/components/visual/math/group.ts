@@ -19,7 +19,7 @@ const Z = (n: number): Group => {
   return {
     id: n === 4 ? 'z4' : 'z5',
     label: `Z${n}`,
-    description: `Addition modulo ${n}`,
+    description: `Adição módulo ${n}`,
     elements,
     table,
     abelian: true,
@@ -45,7 +45,7 @@ function s3(): Group {
   return {
     id: 's3',
     label: 'S3',
-    description: 'Permutations of three symbols, the symmetries of a triangle',
+    description: 'Permutações de três símbolos, as simetrias de um triângulo',
     elements: PERM_LABELS,
     table,
     abelian: false,

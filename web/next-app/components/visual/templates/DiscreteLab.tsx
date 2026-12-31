@@ -37,33 +37,33 @@ export default function DiscreteLab({ params, title, caption }: TemplateProps) {
 
   return (
     <FigureFrame
-      title={title ?? 'A finite structure you can enumerate'}
-      hint="Change the connective, the two sets or the subset size. Every row and element is listed exhaustively."
-      caption={caption ?? 'A truth table enumerates every assignment. A set operation is computed from membership. A combination lists the actual k-subsets, so the binomial count can be checked by counting them.'}
+      title={title ?? 'Uma estrutura finita que você pode enumerar'}
+      hint="Mude o conectivo, os dois conjuntos ou o tamanho do subconjunto. Cada linha e elemento é listado exaustivamente."
+      caption={caption ?? 'Uma tabela verdade enumera cada atribuição. Uma operação de conjunto é calculada a partir da pertinência. Uma combinação lista os k-subconjuntos reais, então a contagem binomial pode ser verificada contando-os.'}
       onReset={reset}
       readout={[
-        { label: 'model', value: mode },
-        { label: 'truth rows', value: mode === 'truth' ? String(table.rows.length) : '—' },
-        { label: 'true rows', value: mode === 'truth' ? String(table.trueCount) : '—' },
-        { label: 'left set', value: sets.left.join(', ') || 'empty' },
-        { label: 'right set', value: sets.right.join(', ') || 'empty' },
-        { label: 'result set', value: sets.result.join(', ') || 'empty' },
-        { label: 'cardinality', value: String(sets.count) },
-        { label: 'C(n, k)', value: mode === 'combinations' ? `${binomial(n, k)} = ${combos.length} listed` : '—' },
+        { label: 'modelo', value: mode },
+        { label: 'linhas de verdade', value: mode === 'truth' ? String(table.rows.length) : '—' },
+        { label: 'linhas verdadeiras', value: mode === 'truth' ? String(table.trueCount) : '—' },
+        { label: 'conjunto à esquerda', value: sets.left.join(', ') || 'vazio' },
+        { label: 'conjunto à direita', value: sets.right.join(', ') || 'vazio' },
+        { label: 'conjunto resultado', value: sets.result.join(', ') || 'vazio' },
+        { label: 'cardinalidade', value: String(sets.count) },
+        { label: 'C(n, k)', value: mode === 'combinations' ? `${binomial(n, k)} = ${combos.length} listado` : '—' },
       ]}
     >
       <svg
         viewBox={`0 0 ${W} ${H}`}
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         role="img"
-        aria-label={`${mode} discrete structure`}
+        aria-label={`${mode} estrutura discreta`}
       >
         {mode === 'truth' && (
           <>
             <text x={30} y={28} fontSize="10" fill="var(--accent-blue)">
               {table.expression}
             </text>
-            {['P', 'Q', 'result'].map((label, col) => (
+            {['P', 'Q', 'resultado'].map((label, col) => (
               <text key={label} x={60 + col * 100} y={54} textAnchor="middle" fontSize="10" fill="var(--text-muted)">
                 {label}
               </text>
@@ -108,10 +108,10 @@ export default function DiscreteLab({ params, title, caption }: TemplateProps) {
               )
             })}
             <text x={30} y={252} fontSize="10" fill="var(--text-secondary)">
-              {sets.op}: A {sets.left.join(', ') || 'empty'} | B {sets.right.join(', ') || 'empty'}
+              {sets.op}: A {sets.left.join(', ') || 'vazio'} | B {sets.right.join(', ') || 'vazio'}
             </text>
             <text x={30} y={270} fontSize="10" fill="var(--accent-blue)">
-              result {sets.result.join(', ') || 'empty'}
+              resultado {sets.result.join(', ') || 'vazio'}
             </text>
           </>
         )}
@@ -132,55 +132,55 @@ export default function DiscreteLab({ params, title, caption }: TemplateProps) {
 
       <div className="mt-3 space-y-2">
         <label className="flex items-center justify-between gap-2 font-mono text-[10px] text-mathua-muted">
-          <span>Model</span>
+          <span>Modelo</span>
           <select
-            aria-label="Model"
+            aria-label="Modelo"
             value={mode}
             onChange={(event) => setMode(event.target.value as typeof mode)}
             className="h-7 border border-mathua-border bg-transparent px-1 text-[10px] text-mathua-secondary"
           >
-            <option value="truth">Truth table</option>
-            <option value="sets">Set operation</option>
-            <option value="combinations">Combinations</option>
+            <option value="truth">Tabela-verdade</option>
+            <option value="sets">Operação de conjunto</option>
+            <option value="combinations">Combinações</option>
           </select>
         </label>
         {mode === 'truth' && (
           <label className="flex items-center justify-between gap-2 font-mono text-[10px] text-mathua-muted">
-            <span>Connective</span>
+            <span>Conectivo</span>
             <select
-              aria-label="Connective"
+              aria-label="Conectivo"
               value={op}
               onChange={(event) => setOp(event.target.value as typeof op)}
               className="h-7 border border-mathua-border bg-transparent px-1 text-[10px] text-mathua-secondary"
             >
-              <option value="and">P and Q</option>
+              <option value="and">P e Q</option>
               <option value="or">P or Q</option>
-              <option value="implies">P implies Q</option>
+              <option value="implies">P implica Q</option>
               <option value="xor">P xor Q</option>
             </select>
           </label>
         )}
         {mode === 'sets' && (
           <label className="flex items-center justify-between gap-2 font-mono text-[10px] text-mathua-muted">
-            <span>Operation</span>
+            <span>Operação</span>
             <select
-              aria-label="Set operation"
+              aria-label="Operação de conjunto"
               value={sets.op}
               onChange={(event) => setSetOpValue(event.target.value as SetOp)}
               className="h-7 border border-mathua-border bg-transparent px-1 text-[10px] text-mathua-secondary"
             >
-              <option value="union">Union</option>
-              <option value="intersection">Intersection</option>
-              <option value="difference">Difference</option>
-              <option value="symmetric">Symmetric difference</option>
+              <option value="union">União</option>
+              <option value="intersection">Interseção</option>
+              <option value="difference">Diferença</option>
+              <option value="symmetric">Diferença simétrica</option>
             </select>
           </label>
         )}
         <div className="grid grid-cols-1 gap-2">
           {mode === 'sets' && (
             <>
-              <Slider label="Left mask" value={leftMask} min={0} max={63} step={1} onChange={setLeftMask} />
-              <Slider label="Right mask" value={rightMask} min={0} max={63} step={1} onChange={setRightMask} />
+              <Slider label="Máscara esquerda" value={leftMask} min={0} max={63} step={1} onChange={setLeftMask} />
+              <Slider label="Máscara direita" value={rightMask} min={0} max={63} step={1} onChange={setRightMask} />
             </>
           )}
           {mode === 'combinations' && (

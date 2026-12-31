@@ -30,8 +30,8 @@ export default function ConditionalArea({ params, title, caption }: TemplateProp
 
   if (!model) {
     return (
-      <FigureFrame title={title ?? 'Conditioning shrinks the sample space'} readout={[]}>
-        <p className="font-mono text-[10px] text-mathua-muted">Enter finite probabilities.</p>
+      <FigureFrame title={title ?? 'O condicionamento encolhe o espaço amostral'} readout={[]}>
+        <p className="font-mono text-[10px] text-mathua-muted">Insira probabilidades finitas.</p>
       </FigureFrame>
     )
   }
@@ -43,11 +43,11 @@ export default function ConditionalArea({ params, title, caption }: TemplateProp
 
   return (
     <FigureFrame
-      title={title ?? 'Conditioning shrinks the sample space'}
-      hint="Move the three sliders. The left square is the whole sample space split at P(B); the right square is the column for B stretched to full width, which is what conditioning on B does."
+      title={title ?? 'O condicionamento encolhe o espaço amostral'}
+      hint="Mova os três controles. O quadrado da esquerda é todo o espaço amostral dividido em P(B); o quadrado da direita é a coluna de B esticada à largura total, que é o que o condicionamento em B faz."
       caption={
         caption ??
-        'Area is probability. In the left square the B column has width P(B) and the event A is a band inside each column at height P(A|B) or P(A|B^c). The band inside the B column has area P(A ∩ B). Conditioning on B rescales that column to the full square, so the band height becomes P(A|B). Equal heights in the two columns means independence.'
+        'Área é probabilidade. No quadrado da esquerda, a coluna B tem largura P(B) e o evento A é uma faixa dentro de cada coluna com altura P(A|B) ou P(A|B^c). A faixa dentro da coluna B tem área P(A ∩ B). Condicionar em B reescala essa coluna para o quadrado inteiro, então a altura da faixa se torna P(A|B). Alturas iguais nas duas colunas significam independência.'
       }
       onReset={reset}
       readout={[
@@ -59,8 +59,8 @@ export default function ConditionalArea({ params, title, caption }: TemplateProp
         { label: 'P(A ∩ Bᶜ)', value: fmt(model.pAandBc, 4) },
         { label: 'P(A)', value: fmt(model.pA, 4) },
         {
-          label: 'independence',
-          value: model.independent ? 'holds: the bands are level' : 'fails: the bands differ',
+          label: 'independência',
+          value: model.independent ? 'vale: as faixas são niveladas' : 'falha: as faixas diferem',
         },
       ]}
     >
@@ -68,13 +68,13 @@ export default function ConditionalArea({ params, title, caption }: TemplateProp
         viewBox={`0 0 360 300`}
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         role="img"
-        aria-label={`Unit square split at P(B) = ${fmt(model.pB, 2)} with the event A as a band of height P(A|B) = ${fmt(model.pAgivenB, 2)}`}
+        aria-label={`Quadrado unitário dividido em P(B) = ${fmt(model.pB, 2)} com o evento A como uma faixa de altura P(A|B) = ${fmt(model.pAgivenB, 2)}`}
       >
         <text x={LEFT_X} y={TOP - 30} fontSize="9" fill="var(--text-muted)">
-          sample space
+          espaço amostral
         </text>
         <text x={RIGHT_X} y={TOP - 30} fontSize="9" fill="var(--text-muted)">
-          conditioned on B
+          condicionado a B
         </text>
 
         <rect x={LEFT_X} y={TOP} width={SIZE} height={SIZE} fill="var(--bg)" stroke="var(--text-muted)" strokeWidth="1" />
@@ -128,10 +128,10 @@ export default function ConditionalArea({ params, title, caption }: TemplateProp
           P(A | B) = {fmt(model.pAgivenB, 2)}
         </text>
         <text x={RIGHT_X + SIZE / 2} y={BOTTOM + 14} textAnchor="middle" fontSize="8" fill="var(--text-muted)">
-          area P(B) × P(A | B)
+          área P(B) × P(A | B)
         </text>
         <text x={LEFT_X + SIZE / 2} y={BOTTOM + 14} textAnchor="middle" fontSize="8" fill="var(--text-muted)">
-          area 1
+          área 1
         </text>
       </svg>
 

@@ -9,9 +9,9 @@ export type RegionKind = 'rect' | 'between' | 'polar'
 export type Density = 'one' | 'x' | 'y'
 
 export const REGION_LABELS: Record<RegionKind, string> = {
-  rect: 'Rectangle [0, 2] × [0, 1]',
-  between: 'Between y = x² and y = x',
-  polar: 'Quarter disk of radius 1',
+  rect: 'Retângulo [0, 2] × [0, 1]',
+  between: 'Entre y = x² e y = x',
+  polar: 'Quarto de disco de raio 1',
 }
 
 export const REGION_EQUATIONS: Record<RegionKind, string> = {
@@ -21,7 +21,7 @@ export const REGION_EQUATIONS: Record<RegionKind, string> = {
 }
 
 export const DENSITY_LABELS: Record<Density, string> = {
-  one: 'f = 1 (area)',
+  one: 'f = 1 (área)',
   x: 'f = x',
   y: 'f = y',
 }

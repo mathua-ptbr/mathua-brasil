@@ -75,31 +75,31 @@ export default function RegionIntegral({ params, title, caption }: TemplateProps
 
   return (
     <FigureFrame
-      title={title ?? 'The integral is a sum of small cells'}
-      hint="Increase the grid and watch the estimate approach the exact value. Only centres inside the region contribute, so a coarse grid misses the boundary cells."
+      title={title ?? 'A integral é uma soma de pequenas células'}
+      hint="Aumente a grade e observe a estimativa se aproximar do valor exato. Apenas os centros dentro da região contribuem, então uma grade grossa perde as células da borda."
       caption={
         caption ??
         'The region is partitioned into equal cells. A cell counts when its centre lies inside, and its contribution is the density there times the cell area. The exact value comes from the bounds below, not from the grid, so the error column is a real measurement.'
       }
       onReset={reset}
       readout={[
-        { label: 'region', value: REGION_LABELS[kind] },
-        { label: 'bounds', value: REGION_EQUATIONS[kind] },
-        { label: 'density', value: DENSITY_LABELS[density] },
-        { label: 'cells inside', value: String(stats.count) },
-        { label: 'cell area', value: fmt(stats.area, 5) },
-        { label: 'estimate', value: fmt(estimate, 4) },
-        { label: 'exact', value: fmt(exact, 4) },
-        { label: 'error', value: fmt(error, 4) },
-        { label: 'reversed', value: reversedBounds(kind) },
-        { label: 'area element', value: areaElement(kind) },
+        { label: 'região', value: REGION_LABELS[kind] },
+        { label: 'limites', value: REGION_EQUATIONS[kind] },
+        { label: 'densidade', value: DENSITY_LABELS[density] },
+        { label: 'células internas', value: String(stats.count) },
+        { label: 'área da célula', value: fmt(stats.area, 5) },
+        { label: 'estimativa', value: fmt(estimate, 4) },
+        { label: 'exato', value: fmt(exact, 4) },
+        { label: 'erro', value: fmt(error, 4) },
+        { label: 'invertido', value: reversedBounds(kind) },
+        { label: 'elemento de área', value: areaElement(kind) },
       ]}
     >
       <svg
         viewBox={`0 0 ${W} ${H}`}
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         role="img"
-        aria-label={`${REGION_LABELS[kind]} partitioned into ${n} by ${n} cells, shaded where the centre is inside`}
+        aria-label={`${REGION_LABELS[kind]} particionado em ${n} por ${n} células, sombreadas onde o centro está dentro`}
       >
         <line x1={PAD} x2={W - PAD} y1={Y(bounds.y0)} y2={Y(bounds.y0)} stroke="var(--text-muted)" strokeWidth="0.8" />
         <line x1={X(bounds.x0)} x2={X(bounds.x0)} y1={PAD} y2={H - PAD} stroke="var(--text-muted)" strokeWidth="0.8" />
@@ -138,18 +138,18 @@ export default function RegionIntegral({ params, title, caption }: TemplateProps
         ) : null}
 
         <text x={PAD} y={PAD - 8} fontSize="9" fill="var(--text-muted)">
-          {n} × {n} cells · {stats.count} inside
+          {n} × {n} células · {stats.count} dentro
         </text>
       </svg>
 
       <div className="mt-3 grid grid-cols-1 gap-2">
         <div className="flex items-center gap-2">
           <label htmlFor="region-kind" className="w-20 shrink-0 font-mono text-[10px] text-mathua-muted">
-            Region
+            Região
           </label>
           <select
             id="region-kind"
-            aria-label="Region"
+            aria-label="Região"
             value={kind}
             onChange={(event) => setKind(event.target.value as RegionKind)}
             className="h-7 min-w-0 flex-1 border border-mathua-border bg-transparent px-1 font-mono text-[10px] text-mathua-secondary"
@@ -163,11 +163,11 @@ export default function RegionIntegral({ params, title, caption }: TemplateProps
         </div>
         <div className="flex items-center gap-2">
           <label htmlFor="region-density" className="w-20 shrink-0 font-mono text-[10px] text-mathua-muted">
-            Density
+            Densidade
           </label>
           <select
             id="region-density"
-            aria-label="Density"
+            aria-label="Densidade"
             value={density}
             onChange={(event) => setDensity(event.target.value as Density)}
             className="h-7 min-w-0 flex-1 border border-mathua-border bg-transparent px-1 font-mono text-[10px] text-mathua-secondary"
@@ -179,7 +179,7 @@ export default function RegionIntegral({ params, title, caption }: TemplateProps
             ))}
           </select>
         </div>
-        <Slider label="Cells per side" value={n} min={4} max={40} step={2} onChange={setN} />
+        <Slider label="Células por lado" value={n} min={4} max={40} step={2} onChange={setN} />
       </div>
     </FigureFrame>
   )

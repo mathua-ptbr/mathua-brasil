@@ -74,13 +74,13 @@ export default function NormalCurve({ params, title, caption }: TemplateProps) {
 
   return (
     <FigureFrame
-      title={title ?? 'The normal curve'}
+      title={title ?? 'A curva normal'}
       caption={
         caption ??
-        'The shaded tail is P(X ≤ x). Moving μ slides the curve, σ widens it, and x moves the cut. The band probability stays the same after a change of μ or σ.'
+        'A cauda sombreada é P(X ≤ x). Mover μ desloca a curva, σ a alarga, e x move o corte. A probabilidade da faixa permanece a mesma após uma mudança de μ ou σ.'
       }
       onReset={reset}
-      hint="Drag the plot to move x, or use the sliders."
+      hint="Arraste o gráfico para mover x, ou use os controles deslizantes."
       readout={[
         { label: 'z', value: fmt(z) },
         { label: 'P(X ≤ x)', value: fmt(p, 4) },
@@ -88,7 +88,7 @@ export default function NormalCurve({ params, title, caption }: TemplateProps) {
         { label: 'μ ± σ', value: fmt(band, 4) },
         { label: 'μ', value: fmt(mu) },
         { label: 'σ', value: fmt(sigma) },
-        { label: 'peak', value: fmt(peak, 3) },
+        { label: 'pico', value: fmt(peak, 3) },
       ]}
     >
       <svg
@@ -97,7 +97,7 @@ export default function NormalCurve({ params, title, caption }: TemplateProps) {
         className="mx-auto block h-auto w-full max-w-[420px] cursor-grab font-mono active:cursor-grabbing"
         style={{ touchAction: 'pan-y' }}
         role="img"
-        aria-label="A normal density with a shaded left tail"
+        aria-label="Uma densidade normal com uma cauda esquerda sombreada"
       >
         {bands &&
           [-3, -2, -1, 1, 2, 3]
@@ -137,7 +137,7 @@ export default function NormalCurve({ params, title, caption }: TemplateProps) {
         <Slider label="μ" value={mu} min={-4} max={4} step={0.05} onChange={setMu} />
         <Slider label="σ" value={sigma} min={0.1} max={4} step={0.05} onChange={setSigma} />
         <Slider label="x" value={x} min={-10} max={10} step={0.05} onChange={setX} />
-        <Toggle label="Show σ bands" checked={bands} onChange={setBands} />
+        <Toggle label="Mostrar faixas σ" checked={bands} onChange={setBands} />
       </div>
     </FigureFrame>
   )

@@ -52,7 +52,7 @@ export default function SolidWireframe({ theta, phi, cut, showCut, onOrbit }: So
       viewBox={`0 0 ${SIZE} ${SIZE}`}
       className="mx-auto block h-auto w-full max-w-[420px] cursor-grab font-mono active:cursor-grabbing"
       role="img"
-      aria-label="A solid of revolution drawn as a wireframe"
+      aria-label="Um sólido de revolução desenhado como estrutura de arame"
       onPointerDown={(event) => {
         dragging.current = true
         event.currentTarget.setPointerCapture(event.pointerId)
@@ -79,7 +79,7 @@ export default function SolidWireframe({ theta, phi, cut, showCut, onOrbit }: So
       <path d={linePath([project({ x: X_MIN - CENTER_X, y: 0, z: 0 }, camera), project({ x: X_MAX - CENTER_X, y: 0, z: 0 }, camera)])} stroke="var(--text-muted)" strokeWidth="0.8" strokeDasharray="4 4" />
       {cutRing && <path d={cutRing} fill="var(--accent-teal)" fillOpacity="0.16" stroke="var(--accent-teal)" strokeWidth="1.6" />}
       <text x={SIZE - 8} y={14} textAnchor="end" fontSize="9" fill="var(--text-muted)">
-        wireframe fallback
+        fallback de wireframe
       </text>
     </svg>
   )

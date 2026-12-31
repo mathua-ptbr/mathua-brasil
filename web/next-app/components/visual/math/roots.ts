@@ -85,22 +85,22 @@ export function bisection(
   tolerance = 1e-9,
 ): BisectionResult {
   if (!Number.isFinite(a) || !Number.isFinite(b) || !Number.isFinite(tolerance) || tolerance <= 0) {
-    return { steps: [], root: null, status: 'invalid', note: 'The bracket or tolerance is invalid.' }
+    return { steps: [], root: null, status: 'invalid', note: 'O intervalo ou a tolerância é inválido.' }
   }
   if (a >= b) {
-    return { steps: [], root: null, status: 'invalid', note: 'The left endpoint must be smaller than the right endpoint.' }
+    return { steps: [], root: null, status: 'invalid', note: 'O extremo esquerdo deve ser menor que o extremo direito.' }
   }
   let left = a
   let right = b
   let fLeft = f(left)
   let fRight = f(right)
   if (!Number.isFinite(fLeft) || !Number.isFinite(fRight)) {
-    return { steps: [], root: null, status: 'invalid', note: 'The function is not finite at an endpoint.' }
+    return { steps: [], root: null, status: 'invalid', note: 'A função não é finita em um extremo.' }
   }
-  if (fLeft === 0) return { steps: [], root: left, status: 'ok', note: 'The left endpoint is already a root.' }
-  if (fRight === 0) return { steps: [], root: right, status: 'ok', note: 'The right endpoint is already a root.' }
+  if (fLeft === 0) return { steps: [], root: left, status: 'ok', note: 'O extremo esquerdo já é uma raiz.' }
+  if (fRight === 0) return { steps: [], root: right, status: 'ok', note: 'O extremo direito já é uma raiz.' }
   if (fLeft * fRight > 0) {
-    return { steps: [], root: null, status: 'no-sign-change', note: 'The endpoints have the same sign, so bisection cannot start.' }
+    return { steps: [], root: null, status: 'no-sign-change', note: 'Os extremos têm o mesmo sinal, então a bisseção não pode começar.' }
   }
 
   const steps: BisectionStep[] = []
@@ -110,7 +110,7 @@ export function bisection(
     const fMidpoint = f(midpoint)
     const width = right - left
     if (!Number.isFinite(fMidpoint)) {
-      return { steps, root: null, status: 'invalid', note: 'The midpoint value is not finite.' }
+      return { steps, root: null, status: 'invalid', note: 'O valor do ponto médio não é finito.' }
     }
     const atRoot = Math.abs(fMidpoint) <= tolerance
     const keep = atRoot ? 'stop' : fLeft * fMidpoint < 0 ? 'left' : 'right'
@@ -154,7 +154,7 @@ export function newton(
   iterations = 5,
 ): NewtonResult {
   if (!Number.isFinite(start)) {
-    return { steps: [], root: null, status: 'invalid', note: 'The starting guess is not finite.' }
+    return { steps: [], root: null, status: 'invalid', note: 'O palpite inicial não é finito.' }
   }
   let x = start
   const steps: NewtonStep[] = []
@@ -163,18 +163,18 @@ export function newton(
     const fx = f(x)
     const slope = df(x)
     if (!Number.isFinite(fx) || !Number.isFinite(slope)) {
-      return { steps, root: null, status: 'invalid', note: 'The function or derivative is not finite.' }
+      return { steps, root: null, status: 'invalid', note: 'A função ou a derivada não é finita.' }
     }
     if (Math.abs(slope) <= 1e-14) {
-      return { steps, root: null, status: 'stationary', note: 'The tangent is horizontal, so the next intercept is undefined.' }
+      return { steps, root: null, status: 'stationary', note: 'A tangente é horizontal, então o próximo intercepto é indefinido.' }
     }
     const next = x - fx / slope
     steps.push({ index, x, fx, slope, next })
     if (!Number.isFinite(next)) {
-      return { steps, root: null, status: 'invalid', note: 'The next iterate is not finite.' }
+      return { steps, root: null, status: 'invalid', note: 'A próxima iterada não é finita.' }
     }
     if (Math.abs(next - x) <= 1e-12) {
-      return { steps, root: next, status: 'ok', note: 'The iterates stopped changing at display precision.' }
+      return { steps, root: next, status: 'ok', note: 'As iteradas pararam de mudar na precisão de exibição.' }
     }
     x = next
   }

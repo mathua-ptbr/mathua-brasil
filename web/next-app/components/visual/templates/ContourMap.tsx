@@ -92,11 +92,11 @@ export default function ContourMap({ params, title, caption }: TemplateProps) {
 
   return (
     <FigureFrame
-      title={title ?? 'Level curves and the gradient'}
-      hint="Drag the probe. The gradient points across the level curve, never along it."
+      title={title ?? 'Curvas de nível e o gradiente'}
+      hint="Arraste a sonda. O gradiente aponta transversalmente à curva de nível, nunca ao longo dela."
       caption={
         caption ??
-        'Each curve is one value of the function. The arrow is the gradient there: it is perpendicular to the curve through the probe, points uphill and its length grows where the curves crowd together.'
+        'Cada curva é um valor da função. A seta é o gradiente ali: é perpendicular à curva que passa pela sonda, aponta para cima e seu comprimento cresce onde as curvas se aglomeram.'
       }
       onReset={reset}
       readout={[
@@ -104,8 +104,8 @@ export default function ContourMap({ params, title, caption }: TemplateProps) {
         { label: '∂f/∂x', value: fmt(gradient[0], 3) },
         { label: '∂f/∂y', value: fmt(gradient[1], 3) },
         { label: '|∇f|', value: fmt(magnitude, 3) },
-        { label: 'gradient angle', value: angle === null ? 'undefined' : `${fmt(angle, 0)}°` },
-        { label: 'levels', value: String(levels) },
+        { label: 'ângulo do gradiente', value: angle === null ? 'indefinido' : `${fmt(angle, 0)}°` },
+        { label: 'níveis', value: String(levels) },
       ]}
     >
       <svg
@@ -114,7 +114,7 @@ export default function ContourMap({ params, title, caption }: TemplateProps) {
         className="mx-auto block h-auto w-full max-w-[420px] cursor-grab font-mono active:cursor-grabbing"
         style={{ touchAction: 'none' }}
         role="img"
-        aria-label="Contour lines of a two-variable function with the gradient at a probe point"
+        aria-label="Curvas de nível de uma função de duas variáveis com o gradiente em um ponto de sondagem"
       >
         <defs>
           <marker id="contour-arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
@@ -167,7 +167,7 @@ export default function ContourMap({ params, title, caption }: TemplateProps) {
 
         {atCritical && (
           <text x={SIZE - PAD} y={PAD + 10} textAnchor="end" fontSize="9" fill="var(--text-muted)">
-            critical point: no gradient
+            ponto crítico: sem gradiente
           </text>
         )}
 
@@ -178,8 +178,8 @@ export default function ContourMap({ params, title, caption }: TemplateProps) {
       </svg>
 
       <div className="mt-3 space-y-2">
-        <Select label="Field" value={field} options={FIELD_OPTIONS} onChange={(v) => setField(v as Field)} />
-        <Slider label="levels" value={levels} min={3} max={12} step={1} onChange={(v) => setLevels(Math.round(v))} />
+        <Select label="Campo" value={field} options={FIELD_OPTIONS} onChange={(v) => setField(v as Field)} />
+        <Slider label="níveis" value={levels} min={3} max={12} step={1} onChange={(v) => setLevels(Math.round(v))} />
         <div className="grid grid-cols-2 gap-2">
           <NumberField label="x" value={probe[0]} min={-EXTENT} max={EXTENT} onChange={(v) => setProbe([v, probe[1]])} />
           <NumberField label="y" value={probe[1]} min={-EXTENT} max={EXTENT} onChange={(v) => setProbe([probe[0], v])} />

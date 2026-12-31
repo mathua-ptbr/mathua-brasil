@@ -237,7 +237,7 @@ export function classifyGeneralConic(
 ): ConicGeometry {
   const coefficients = [A, B, C, D, E, F]
   if (coefficients.some((value) => !Number.isFinite(value))) {
-    return invalid('coefficients must be finite')
+    return invalid('os coeficientes devem ser finitos')
   }
 
   const qScale = Math.max(Math.abs(A), Math.abs(B), Math.abs(C))
@@ -259,7 +259,7 @@ export function classifyGeneralConic(
         lines: emptyLines(),
         intercepts,
         certainty: 'exact',
-        note: 'every point satisfies the equation',
+        note: 'todo ponto satisfaz a equação',
       }
     }
     if (linearPart <= tau) {
@@ -269,7 +269,7 @@ export function classifyGeneralConic(
         lines: emptyLines(),
         intercepts,
         certainty: 'exact',
-        note: 'no real points',
+        note: 'sem pontos reais',
       }
     }
     const point: Vec2 = [(-F * D) / (length * length), (-F * E) / (length * length)]
@@ -299,7 +299,7 @@ export function classifyGeneralConic(
   if (rank2) {
     const determinant = Ah * Ch - (Bh / 2) * (Bh / 2)
     // Rank 2 guarantees this is away from zero, but guard it anyway.
-    if (Math.abs(determinant) <= EPS) return invalid('quadratic form is numerically singular')
+    if (Math.abs(determinant) <= EPS) return invalid('forma quadrática é numericamente singular')
 
     const cx = (-Ch * D + (Bh / 2) * E) / (2 * qScale * determinant)
     const cy = ((Bh / 2) * D - Ah * E) / (2 * qScale * determinant)
@@ -308,7 +308,7 @@ export function classifyGeneralConic(
     const nearRank = Math.min(Math.abs(lowHat), Math.abs(highHat)) <= NEAR
     const nearK = Math.abs(K) <= NEAR * qScale * L0 * L0
     const certainty: Certainty = nearRank || (nearK && K !== 0) ? 'near-degenerate' : 'exact'
-    const note = certainty === 'near-degenerate' ? 'near a degenerate case; the classification is kept' : undefined
+    const note = certainty === 'near-degenerate' ? 'próximo de um caso degenerado; a classificação foi mantida' : undefined
 
     const highVector = eigenvector(Ah, Bh, Ch, highHat)
     const lowVector = eigenvector(Ah, Bh, Ch, lowHat)
@@ -323,7 +323,7 @@ export function classifyGeneralConic(
           lines: emptyLines(),
           intercepts,
           certainty,
-          note: note ?? 'the curve is a single point',
+          note: note ?? 'a curva é um único ponto',
         }
       }
       const m = Math.sqrt(Math.max(0, -lowHat / highHat))
@@ -385,7 +385,7 @@ export function classifyGeneralConic(
         lines: emptyLines(),
         intercepts,
         certainty,
-        note: note ?? 'no real points',
+        note: note ?? 'sem pontos reais',
       }
     }
 
@@ -415,7 +415,7 @@ export function classifyGeneralConic(
   if (rank1) {
     const lambdaHat = Math.abs(lowHat) > Math.abs(highHat) ? lowHat : highHat
     const lambda = lambdaHat * qScale
-    if (lambda === 0) return invalid('the quadratic part is too small to resolve')
+    if (lambda === 0) return invalid('a parte quadrática é pequena demais para resolver')
     const squared = eigenvector(Ah, Bh, Ch, lambdaHat)
     const nullDirection = perpendicular(squared)
     const Dp = dot([D, E], squared)
@@ -442,7 +442,7 @@ export function classifyGeneralConic(
         lines: emptyLines(),
         intercepts,
         certainty: nearE ? 'near-degenerate' : 'exact',
-        note: nearE ? 'a very shallow parabola is near numerical resolution' : undefined,
+        note: nearE ? 'uma parábola muito rasa está próxima da resolução numérica' : undefined,
       }
     }
 
@@ -462,7 +462,7 @@ export function classifyGeneralConic(
         eccentricity: null,
         intercepts,
         certainty: nearR ? 'near-degenerate' : 'exact',
-        note: nearR ? 'close to a degenerate case; the classification is kept' : undefined,
+        note: nearR ? 'próximo de um caso degenerado; a classificação é mantida' : undefined,
       }
     }
     if (Math.abs(R) <= tauR) {
@@ -480,11 +480,11 @@ export function classifyGeneralConic(
       lines: emptyLines(),
       intercepts,
       certainty: nearR ? 'near-degenerate' : 'exact',
-      note: nearR ? 'close to a degenerate case; the classification is kept' : undefined,
+      note: nearR ? 'próximo de um caso degenerado; a classificação é mantida' : undefined,
     }
   }
 
-  return invalid('the equation has no quadratic or linear part')
+  return invalid('a equação não tem parte quadrática nem linear')
 }
 
 export function generalConic(

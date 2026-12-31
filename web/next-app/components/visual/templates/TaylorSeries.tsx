@@ -80,26 +80,26 @@ export default function TaylorSeries({ params, title, caption }: TemplateProps) 
 
   return (
     <FigureFrame
-      title={title ?? 'Taylor polynomials of increasing degree'}
-      hint="Raise the degree and move the centre: the polynomial matches the curve at the centre."
+      title={title ?? 'Polinômios de Taylor de grau crescente'}
+      hint="Aumente o grau e mova o centro: o polinômio coincide com a curva no centro."
       caption={
         caption ??
-        'Each extra term adds one derivative of agreement at the centre. The polynomial is exact there and drifts away from the curve as x moves, and the drift is what the error readout measures.'
+        'Cada termo extra adiciona uma derivada de concordância no centro. O polinômio é exato ali e se afasta da curva à medida que x se move, e esse afastamento é o que a leitura de erro mede.'
       }
       onReset={reset}
       readout={[
-        { label: 'degree', value: String(degree) },
-        { label: 'centre', value: fmt(center) },
-        { label: 'max error', value: singular || Number.isNaN(error) ? 'undefined' : fmt(error, 4) },
-        { label: 'error at right', value: fmt(Math.abs(fnValue(fn, window[1]) - taylorValue(coeffs, center, window[1])), 4) },
-        { label: 'leading coeff', value: fmt(leading, 4) },
+        { label: 'grau', value: String(degree) },
+        { label: 'centro', value: fmt(center) },
+        { label: 'erro máximo', value: singular || Number.isNaN(error) ? 'indefinido' : fmt(error, 4) },
+        { label: 'erro à direita', value: fmt(Math.abs(fnValue(fn, window[1]) - taylorValue(coeffs, center, window[1])), 4) },
+        { label: 'coef. líder', value: fmt(leading, 4) },
       ]}
     >
       <svg
         viewBox={`0 0 ${W} ${H}`}
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         role="img"
-        aria-label="A curve and its Taylor polynomial at increasing degree"
+        aria-label="Uma curva e seu polinômio de Taylor em grau crescente"
       >
         <line x1={PAD} y1={Y(0)} x2={W - PAD} y2={Y(0)} stroke="var(--text-muted)" strokeWidth="0.8" />
         {window[0] < 0 && window[1] > 0 && (
@@ -142,7 +142,7 @@ export default function TaylorSeries({ params, title, caption }: TemplateProps) 
         {!singular && <circle cx={X(center)} cy={Y(fnValue(fn, center))} r="4" fill="var(--accent-green)" />}
         {singular && (
           <text x={PAD + 34} y={PAD + 10} fontSize="9" fill="var(--accent-red)">
-            pole at the centre
+            polo no centro
           </text>
         )}
 
@@ -155,9 +155,9 @@ export default function TaylorSeries({ params, title, caption }: TemplateProps) 
       </svg>
 
       <div className="mt-3 space-y-2">
-        <Select label="Function" value={fn} options={FN_OPTIONS} onChange={(v) => setFn(v as SeriesFn)} />
-        <Slider label="degree" value={degree} min={0} max={14} step={1} onChange={(v) => setDegree(Math.round(v))} />
-        <Slider label="centre" value={center} min={-2} max={2} step={0.1} onChange={setCenter} />
+        <Select label="Função" value={fn} options={FN_OPTIONS} onChange={(v) => setFn(v as SeriesFn)} />
+        <Slider label="grau" value={degree} min={0} max={14} step={1} onChange={(v) => setDegree(Math.round(v))} />
+        <Slider label="centro" value={center} min={-2} max={2} step={0.1} onChange={setCenter} />
       </div>
     </FigureFrame>
   )

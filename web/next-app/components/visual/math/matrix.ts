@@ -180,13 +180,13 @@ export function collapseState(m: Mat2, pxPerUnit: number): CollapseState {
 export function describeCollapse(state: CollapseState, area: number): string {
   switch (state) {
     case 'singular':
-      return 'collapses to a line (det = 0)'
+      return 'colapsa em uma reta (det = 0)'
     case 'near':
-      return `nearly collapsed, det = ${area.toExponential(1)}`
+      return `quase colapsado, det = ${area.toExponential(1)}`
     case 'pixel':
-      return `thinner than a pixel here, det = ${area.toExponential(1)}`
+      return `mais fino que um pixel aqui, det = ${area.toExponential(1)}`
     case 'none':
-      return 'full parallelogram'
+      return 'paralelogramo completo'
   }
 }
 
@@ -276,10 +276,10 @@ export type Preset = 'identity' | 'rotate' | 'scale' | 'reflect' | 'shear' | 'pr
 
 /** Flats are row-major `[a, b, c, d]`, the shape a shard stores. */
 export const PRESETS: Record<Preset, { label: string; matrix: [number, number, number, number] }> = {
-  identity: { label: 'Identity', matrix: [1, 0, 0, 1] },
-  rotate: { label: 'Quarter turn', matrix: [0, -1, 1, 0] },
-  scale: { label: 'Scale', matrix: [1.5, 0, 0, 0.6] },
-  reflect: { label: 'Reflection', matrix: [1, 0, 0, -1] },
-  shear: { label: 'Shear', matrix: [1, 1, 0, 1] },
-  project: { label: 'Projection (singular)', matrix: [1, 0, 0, 0] },
+  identity: { label: 'Identidade', matrix: [1, 0, 0, 1] },
+  rotate: { label: 'Quarto de volta', matrix: [0, -1, 1, 0] },
+  scale: { label: 'Escala', matrix: [1.5, 0, 0, 0.6] },
+  reflect: { label: 'Reflexão', matrix: [1, 0, 0, -1] },
+  shear: { label: 'Cisalhamento', matrix: [1, 1, 0, 1] },
+  project: { label: 'Projeção (singular)', matrix: [1, 0, 0, 0] },
 }

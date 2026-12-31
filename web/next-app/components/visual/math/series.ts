@@ -76,10 +76,10 @@ export const SUM_LABELS: Record<SumKind, string> = {
 }
 
 export const SUM_NAMES: Record<SumKind, string> = {
-  geometric: 'Geometric',
-  harmonic: 'Harmonic',
-  p2: 'p-series, p = 2',
-  alternating: 'Alternating',
+  geometric: 'Geométrico',
+  harmonic: 'Harmônico',
+  p2: 'série-p, p = 2',
+  alternating: 'Alternado',
 }
 
 /** The kth term, with k counted from 1. */

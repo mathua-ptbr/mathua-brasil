@@ -16,10 +16,10 @@ export const VF_LABELS: Record<VectorFieldPreset, string> = {
 }
 
 export const VF_NAMES: Record<VectorFieldPreset, string> = {
-  source: 'Source',
-  vortex: 'Vortex',
-  saddle: 'Saddle',
-  shear: 'Shear',
+  source: 'Fonte',
+  vortex: 'Vórtice',
+  saddle: 'Sela',
+  shear: 'Cisalhamento',
 }
 
 export function vfValue(preset: VectorFieldPreset, x: number, y: number): [number, number] {

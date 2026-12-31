@@ -24,14 +24,14 @@ const H = 300
 const PAD = 28
 
 const ALGORITHMS: Array<{ value: GraphAlgorithm; label: string }> = [
-  { value: 'bfs', label: 'Breadth-first' },
-  { value: 'dfs', label: 'Depth-first' },
+  { value: 'bfs', label: 'Em largura' },
+  { value: 'dfs', label: 'Em profundidade' },
   { value: 'dijkstra', label: 'Dijkstra' },
   { value: 'kruskal', label: 'Kruskal' },
-  { value: 'topological', label: 'Topological sort' },
-  { value: 'maxflow', label: 'Maximum flow' },
-  { value: 'bipartite', label: 'Bipartition' },
-  { value: 'colouring', label: 'Colouring' },
+  { value: 'topological', label: 'Ordenação topológica' },
+  { value: 'maxflow', label: 'Fluxo máximo' },
+  { value: 'bipartite', label: 'Bipartição' },
+  { value: 'colouring', label: 'Coloração' },
 ]
 
 const COLOUR_FILL = ['var(--accent-blue)', 'var(--accent-green)', 'var(--accent-red)'] as const
@@ -103,18 +103,18 @@ export default function GraphNetwork({ params, title, caption }: TemplateProps) 
 
   return (
     <FigureFrame
-      title={title ?? 'The algorithm decides the path through the graph'}
-      hint="Change the algorithm and the start node. The highlighted edges are the ones the algorithm actually keeps, and the labels are its own order, distance or flow values."
+      title={title ?? 'O algoritmo decide o caminho pelo grafo'}
+      hint="Mude o algoritmo e o nó inicial. As arestas destacadas são as que o algoritmo realmente mantém, e os rótulos são sua própria ordem, distância ou valores de fluxo."
       caption={
         caption ??
-        'A graph is a set of vertices and weighted edges. Traversal grows in layers or follows one branch, Dijkstra keeps the cheapest distance, Kruskal adds the lightest edge that does not make a cycle, a topological sort removes zero-indegree vertices, maximum flow saturates a cut, a bipartition separates the two sides of an even cycle, and a greedy colouring never gives adjacent vertices the same colour.'
+        'Um grafo é um conjunto de vértices e arestas ponderadas. A travessia cresce em camadas ou segue um ramo, Dijkstra mantém a distância mais barata, Kruskal adiciona a aresta mais leve que não forma ciclo, uma ordenação topológica remove vértices de grau de entrada zero, o fluxo máximo satura um corte, uma bipartição separa os dois lados de um ciclo par, e uma coloração gulosa nunca dá a vértices adjacentes a mesma cor.'
       }
       onReset={reset}
       readout={[
-        { label: 'algorithm', value: ALGORITHMS.find((item) => item.value === algorithm)?.label ?? algorithm },
-        { label: 'start', value: startText },
+        { label: 'algoritmo', value: ALGORITHMS.find((item) => item.value === algorithm)?.label ?? algorithm },
+        { label: 'início', value: startText },
         {
-          label: 'order',
+          label: 'ordem',
           value:
             algorithm === 'maxflow'
               ? '—'
@@ -123,35 +123,35 @@ export default function GraphNetwork({ params, title, caption }: TemplateProps) 
                 : '—',
         },
         {
-          label: 'tree edges',
+          label: 'arestas da árvore',
           value: result.tree.length > 0 ? result.tree.map((edge) => `${edge.from}–${edge.to}`).join(', ') : '—',
         },
         {
-          label: 'distances',
+          label: 'distâncias',
           value:
             algorithm === 'dijkstra'
               ? NODE_IDS.map((id) => `${id}: ${fmt(result.distances?.[id] ?? Number.NaN, 2)}`).join(', ')
               : '—',
         },
         {
-          label: 'flow',
+          label: 'fluxo',
           value: algorithm === 'maxflow' ? fmt(result.flow ?? 0, 2) : '—',
         },
         {
-          label: 'minimum cut',
+          label: 'corte mínimo',
           value:
             algorithm === 'maxflow' && result.cut
               ? `${result.cut.source.join(', ')} | ${result.cut.sink.join(', ')}`
               : '—',
         },
         {
-          label: 'bipartition',
+          label: 'bipartição',
           value: result.sides
             ? `${result.sides.left.join(', ')} | ${result.sides.right.join(', ')}`
             : '—',
         },
         {
-          label: 'colours',
+          label: 'cores',
           value: result.colours
             ? Object.entries(result.colours)
                 .sort(([a], [b]) => a.localeCompare(b))
@@ -160,18 +160,18 @@ export default function GraphNetwork({ params, title, caption }: TemplateProps) 
             : '—',
         },
         {
-          label: 'colour count',
+          label: 'contagem de cores',
           value: result.colourCount === undefined ? '—' : String(result.colourCount),
         },
         { label: 'status', value: result.status },
-        ...(result.note ? [{ label: 'note', value: result.note }] : []),
+        ...(result.note ? [{ label: 'nota', value: result.note }] : []),
       ]}
     >
       <svg
         viewBox={`0 0 ${W} ${H}`}
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         role="img"
-        aria-label={`${algorithm} on ${algorithm === 'maxflow' ? 'the flow network' : algorithm === 'topological' ? 'the directed acyclic graph' : 'the sample graph'} from ${startText}`}
+        aria-label={`${algorithm} em ${algorithm === 'maxflow' ? 'a rede de fluxo' : algorithm === 'topological' ? 'o grafo acíclico dirigido' : 'o grafo de exemplo'} de ${startText}`}
       >
         <defs>
           <marker id={markerId} viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
@@ -263,26 +263,26 @@ export default function GraphNetwork({ params, title, caption }: TemplateProps) 
 
         <text x={PAD} y={PAD + 8} fontSize="9" fill="var(--text-muted)">
           {algorithm === 'maxflow'
-            ? `flow ${fmt(result.flow ?? 0, 0)} · cut ${result.cut?.source.join(',') ?? '—'} | ${result.cut?.sink.join(',') ?? '—'}`
+            ? `fluxo ${fmt(result.flow ?? 0, 0)} · corte ${result.cut?.source.join(',') ?? '—'} | ${result.cut?.sink.join(',') ?? '—'}`
             : algorithm === 'topological'
-              ? 'source-free order'
+              ? 'ordem sem fontes'
               : algorithm === 'bipartite'
                 ? result.status === 'ok'
-                  ? 'two sides, no edge inside a side'
-                  : 'an odd cycle blocks the split'
+                  ? 'dois lados, nenhuma aresta dentro de um lado'
+                  : 'um ciclo ímpar impede a divisão'
                 : algorithm === 'colouring'
-                  ? `${result.colourCount ?? 0} colours from the greedy order`
+                  ? `${result.colourCount ?? 0} cores a partir da ordem gulosa`
                   : algorithm === 'kruskal'
-                    ? 'the selected forest'
-                    : `order from ${start}`}
+                    ? 'a floresta selecionada'
+                    : `ordem a partir de ${start}`}
         </text>
       </svg>
 
       <div className="mt-3 space-y-2">
         <label className="flex items-center gap-2 font-mono text-[10px] text-mathua-muted">
-          Algorithm
+          Algoritmo
           <select
-            aria-label="Algorithm"
+            aria-label="Algoritmo"
             value={algorithm}
             onChange={(event) => setAlgorithm(event.target.value as GraphAlgorithm)}
             className="h-7 border border-mathua-border bg-transparent px-1 font-mono text-[10px] text-mathua-secondary"
@@ -295,9 +295,9 @@ export default function GraphNetwork({ params, title, caption }: TemplateProps) 
           </select>
         </label>
         <label className="flex items-center gap-2 font-mono text-[10px] text-mathua-muted">
-          Start
+          Iniciar
           <select
-            aria-label="Start node"
+            aria-label="Nó inicial"
             value={start}
             onChange={(event) => setStart(event.target.value as GraphNodeId)}
             disabled={disabledStart}
@@ -310,7 +310,7 @@ export default function GraphNetwork({ params, title, caption }: TemplateProps) 
             ))}
           </select>
         </label>
-        <Toggle label="Show tree" checked={showTree} onChange={setShowTree} />
+        <Toggle label="Mostrar árvore" checked={showTree} onChange={setShowTree} />
       </div>
     </FigureFrame>
   )

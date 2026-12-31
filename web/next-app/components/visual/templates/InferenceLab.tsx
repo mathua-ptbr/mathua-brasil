@@ -78,39 +78,39 @@ export default function InferenceLab({ params, title, caption }: TemplateProps) 
     setObserved(defaults.observed)
   }
 
-  const decision = model.reject ? 'reject the null' : 'fail to reject'
+  const decision = model.reject ? 'rejeita a nula' : 'não rejeita'
   const intervalText = Number.isFinite(model.interval[0])
     ? `[${fmt(model.interval[0], 2)}, ${fmt(model.interval[1], 2)}]`
     : '—'
 
   return (
     <FigureFrame
-      title={title ?? 'A test is one distribution and two tails'}
-      hint="Move the observed statistic and the true effect. The shaded tails are alpha, the vertical line is the observation, and the interval below uses the same critical value."
+      title={title ?? 'Um teste é uma distribuição e duas caudas'}
+      hint="Mova a estatística observada e o efeito verdadeiro. As caudas sombreadas são alfa, a linha vertical é a observação, e o intervalo abaixo usa o mesmo valor crítico."
       caption={
         caption ??
-        'Under the null the statistic follows the blue distribution. The rejection region is the two tails whose total area is alpha. The observed statistic fixes the p-value, the decision and the interval. The orange curve is the alternative, so its mass inside the rejection region is the power.'
+        'Sob a hipótese nula a estatística segue a distribuição azul. A região de rejeição são as duas caudas cuja área total é alfa. A estatística observada fixa o valor-p, a decisão e o intervalo. A curva laranja é a alternativa, então sua massa dentro da região de rejeição é o poder.'
       }
       onReset={reset}
       readout={[
-        { label: 'null distribution', value: dist === 'z' ? 'standard normal' : `t with ${df} df` },
-        { label: 'alpha', value: fmt(alpha, 3) },
-        { label: 'critical value', value: fmt(critical, 3) },
-        { label: 'true effect', value: fmt(effect, 2) },
-        { label: 'observed statistic', value: fmt(model.statistic, 3) },
-        { label: 'p-value', value: fmt(model.pValue, 4) },
-        { label: 'decision', value: decision },
-        { label: 'power', value: fmt(model.power, 3) },
-        { label: 'Type II error', value: fmt(model.typeTwo, 3) },
-        { label: 'interval', value: intervalText },
-        ...(model.note ? [{ label: 'note', value: model.note }] : []),
+        { label: 'distribuição nula', value: dist === 'z' ? 'normal padrão' : `t com ${df} gl` },
+        { label: 'alfa', value: fmt(alpha, 3) },
+        { label: 'valor crítico', value: fmt(critical, 3) },
+        { label: 'efeito verdadeiro', value: fmt(effect, 2) },
+        { label: 'estatística observada', value: fmt(model.statistic, 3) },
+        { label: 'valor-p', value: fmt(model.pValue, 4) },
+        { label: 'decisão', value: decision },
+        { label: 'potência', value: fmt(model.power, 3) },
+        { label: 'Erro tipo II', value: fmt(model.typeTwo, 3) },
+        { label: 'intervalo', value: intervalText },
+        ...(model.note ? [{ label: 'nota', value: model.note }] : []),
       ]}
     >
       <svg
         viewBox={`0 0 ${W} ${H}`}
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         role="img"
-        aria-label={`Two-sided ${dist} test with alpha ${fmt(alpha, 2)} and observed statistic ${fmt(observed, 2)}`}
+        aria-label={`Bilateral ${dist} teste com alfa ${fmt(alpha, 2)} e estatística observada ${fmt(observed, 2)}`}
       >
         <line x1={PAD} x2={W - PAD} y1={PLOT_BOTTOM} y2={PLOT_BOTTOM} stroke="var(--text-muted)" strokeWidth="0.8" />
 
@@ -142,14 +142,14 @@ export default function InferenceLab({ params, title, caption }: TemplateProps) 
           {dist} = {fmt(observed, 2)}
         </text>
         <text x={PAD} y={PLOT_TOP + 10} fontSize="9" fill="var(--text-muted)">
-          null
+          nulo
         </text>
         <text x={PAD + 38} y={PLOT_TOP + 10} fontSize="9" fill="var(--chart-3)">
-          alternative
+          alternativa
         </text>
 
         <text x={PAD} y={250} fontSize="9" fill="var(--text-muted)">
-          interval from the same critical value
+          intervalo a partir do mesmo valor crítico
         </text>
         <line x1={X(model.interval[0])} x2={X(model.interval[1])} y1={274} y2={274} stroke="var(--accent-teal)" strokeWidth="4" strokeLinecap="round" />
         <line x1={X(model.interval[0])} x2={X(model.interval[0])} y1={268} y2={280} stroke="var(--accent-teal)" strokeWidth="1.5" />
@@ -165,23 +165,23 @@ export default function InferenceLab({ params, title, caption }: TemplateProps) 
       <div className="mt-3 grid grid-cols-1 gap-2">
         <div className="flex items-center gap-2">
           <label htmlFor="inference-distribution" className="w-24 shrink-0 font-mono text-[10px] text-mathua-muted">
-            Distribution
+            Distribuição
           </label>
           <select
             id="inference-distribution"
-            aria-label="Distribution"
+            aria-label="Distribuição"
             value={dist}
             onChange={(event) => setDist(event.target.value as InferenceDistribution)}
             className="h-7 min-w-0 flex-1 border border-mathua-border bg-transparent px-1 font-mono text-[10px] text-mathua-secondary"
           >
-            <option value="z">standard normal</option>
-            <option value="t">Student t</option>
+            <option value="z">normal padrão</option>
+            <option value="t">t de Student</option>
           </select>
         </div>
-        {dist === 't' ? <Slider label="Degrees of freedom" value={df} min={1} max={60} step={1} onChange={setDf} /> : null}
-        <Slider label="Alpha" value={alpha} min={0.01} max={0.2} step={0.01} onChange={setAlpha} />
-        <Slider label="True effect" value={effect} min={-1} max={3} step={0.1} onChange={setEffect} />
-        <Slider label="Observed statistic" value={observed} min={-4} max={6} step={0.1} onChange={setObserved} />
+        {dist === 't' ? <Slider label="Graus de liberdade" value={df} min={1} max={60} step={1} onChange={setDf} /> : null}
+        <Slider label="Alfa" value={alpha} min={0.01} max={0.2} step={0.01} onChange={setAlpha} />
+        <Slider label="Efeito verdadeiro" value={effect} min={-1} max={3} step={0.1} onChange={setEffect} />
+        <Slider label="Estatística observada" value={observed} min={-4} max={6} step={0.1} onChange={setObserved} />
       </div>
     </FigureFrame>
   )

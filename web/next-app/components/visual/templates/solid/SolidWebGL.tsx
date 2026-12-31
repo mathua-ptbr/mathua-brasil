@@ -138,7 +138,7 @@ export default function SolidWebGL({ theta, phi, cut, showCut, onOrbit }: SolidV
       ref={host}
       className="mx-auto w-full max-w-[420px] cursor-grab touch-none active:cursor-grabbing [&>canvas]:block [&>canvas]:rounded-none"
       role="img"
-      aria-label="A solid of revolution rendered in three dimensions"
+      aria-label="Um sólido de revolução renderizado em três dimensões"
       onPointerDown={(event) => {
         dragging.current = true
         event.currentTarget.setPointerCapture(event.pointerId)

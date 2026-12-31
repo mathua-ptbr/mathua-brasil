@@ -43,24 +43,24 @@ export default function ModularLab({ params, title, caption }: TemplateProps) {
 
   return (
     <FigureFrame
-      title={title ?? 'Exact integer arithmetic'}
-      hint="Choose a model, then change the integers. Every residue, quotient and remainder is computed, not sketched."
-      caption={caption ?? 'Modular arithmetic keeps the remainder. Repeated squaring reduces the base at every step. Euclid replaces the pair by the divisor and the remainder, and prime factorization stops when the quotient is prime.'}
+      title={title ?? 'Aritmética inteira exata'}
+      hint="Escolha um modelo, depois mude os inteiros. Cada resíduo, quociente e resto é calculado, não esboçado."
+      caption={caption ?? 'A aritmética modular mantém o resto. A exponenciação por quadrados reduz a base a cada passo. Euclides substitui o par pelo divisor e o resto, e a fatoração em primos para quando o quociente é primo.'}
       onReset={reset}
       readout={[
-        { label: 'model', value: mode },
+        { label: 'modelo', value: mode },
         { label: 'a', value: String(a) },
-        { label: 'modulus n', value: String(n) },
+        { label: 'módulo n', value: String(n) },
         {
           label: 'a = qn + r',
           value: cong ? `${a} = ${cong.quotient}·${n} + ${cong.residue}` : '—',
         },
         {
-          label: 'remainder',
+          label: 'resto',
           value: cong ? String(cong.residue) : '—',
         },
         {
-          label: 'modular power',
+          label: 'potência modular',
           value: power ? `${base}^${exponent} ≡ ${power.value} (mod ${n})` : '—',
         },
         {
@@ -68,7 +68,7 @@ export default function ModularLab({ params, title, caption }: TemplateProps) {
           value: gcd ? `gcd(${Math.abs(a)}, ${Math.abs(b)}) = ${gcd.gcd}` : '—',
         },
         {
-          label: 'factorization',
+          label: 'fatoração',
           value: fact ? `${a} = ${fact.factors.join(' × ')}` : '—',
         },
       ]}
@@ -77,7 +77,7 @@ export default function ModularLab({ params, title, caption }: TemplateProps) {
         viewBox={`0 0 ${W} ${H}`}
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         role="img"
-        aria-label={`${mode} model for ${a} modulo ${n}`}
+        aria-label={`${mode} modelo para ${a} módulo ${n}`}
       >
         {mode === 'residue' && (
           <>
@@ -96,10 +96,10 @@ export default function ModularLab({ params, title, caption }: TemplateProps) {
               </g>
             ))}
             <text x="90" y="238" fontSize="10" fill="var(--text-secondary)">
-              residues mod {n}
+              resíduos mod {n}
             </text>
             <text x="90" y="254" fontSize="10" fill="var(--accent-blue)">
-              {a} lands on {selected}
+              {a} cai em {selected}
             </text>
           </>
         )}
@@ -107,7 +107,7 @@ export default function ModularLab({ params, title, caption }: TemplateProps) {
         {(mode === 'euclid' || mode === 'factor') && (
           <>
             <text x={PAD} y={PAD + 8} fontSize="10" fill="var(--accent-blue)">
-              {mode === 'euclid' ? `gcd(${Math.abs(a)}, ${Math.abs(b)})` : `factor ${a}`}
+              {mode === 'euclid' ? `gcd(${Math.abs(a)}, ${Math.abs(b)})` : `fator ${a}`}
             </text>
             {mode === 'euclid'
               ? (gcd?.steps ?? []).slice(0, 11).map((step, index) => (
@@ -136,7 +136,7 @@ export default function ModularLab({ params, title, caption }: TemplateProps) {
         {mode === 'power' && power && (
           <>
             <text x={PAD} y={PAD + 8} fontSize="10" fill="var(--accent-blue)">
-              repeated squaring mod {n}
+              quadrado repetido mod {n}
             </text>
             <text x={PAD} y={PAD + 30} fontSize="9" fill="var(--text-muted)">
               e
@@ -145,7 +145,7 @@ export default function ModularLab({ params, title, caption }: TemplateProps) {
               base
             </text>
             <text x={PAD + 190} y={PAD + 30} fontSize="9" fill="var(--text-muted)">
-              result
+              resultado
             </text>
             {power.steps.slice(0, 8).map((step, index) => (
               <g key={index}>
@@ -174,24 +174,24 @@ export default function ModularLab({ params, title, caption }: TemplateProps) {
 
       <div className="mt-3 space-y-2">
         <label className="flex items-center justify-between gap-2 font-mono text-[10px] text-mathua-muted">
-          <span>Model</span>
+          <span>Modelo</span>
           <select
-            aria-label="Model"
+            aria-label="Modelo"
             value={mode}
             onChange={(event) => setMode(event.target.value as typeof mode)}
             className="h-7 border border-mathua-border bg-transparent px-1 text-[10px] text-mathua-secondary"
           >
-            <option value="residue">Residue</option>
-            <option value="power">Repeated squaring</option>
-            <option value="euclid">Euclid</option>
-            <option value="factor">Factorization</option>
+            <option value="residue">Resíduo</option>
+            <option value="power">Quadrado repetido</option>
+            <option value="euclid">Euclides</option>
+            <option value="factor">Fatoração</option>
           </select>
         </label>
         <div className="grid grid-cols-1 gap-2">
           <Slider label="a" value={a} min={-50} max={100} step={1} onChange={setA} />
-          <Slider label="modulus n" value={n} min={2} max={12} step={1} onChange={setN} />
+          <Slider label="módulo n" value={n} min={2} max={12} step={1} onChange={setN} />
           <Slider label="base" value={base} min={1} max={12} step={1} onChange={setBase} />
-          <Slider label="exponent" value={exponent} min={1} max={30} step={1} onChange={setExponent} />
+          <Slider label="expoente" value={exponent} min={1} max={30} step={1} onChange={setExponent} />
           <Slider label="b" value={b} min={1} max={100} step={1} onChange={setB} />
         </div>
       </div>

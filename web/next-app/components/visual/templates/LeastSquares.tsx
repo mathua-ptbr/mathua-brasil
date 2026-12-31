@@ -105,20 +105,20 @@ export default function LeastSquares({ params, title, caption }: TemplateProps) 
 
   return (
     <FigureFrame
-      title={title ?? 'The least-squares line'}
-      hint="Drag a point. The line follows, and the sum of squares falls to the minimum for these points."
+      title={title ?? 'A reta de mínimos quadrados'}
+      hint="Arraste um ponto. A reta acompanha, e a soma dos quadrados cai ao mínimo para esses pontos."
       caption={
         caption ??
-        'The line minimizes the sum of the squared vertical gaps, so a single far point pulls harder than a near one. The line always passes through the mean point of the data.'
+        'A reta minimiza a soma dos quadrados das diferenças verticais, então um único ponto distante puxa mais que um próximo. A reta sempre passa pelo ponto médio dos dados.'
       }
       onReset={reset}
       readout={[
-        { label: 'slope', value: defined ? fmt(m, 3) : 'undefined' },
-        { label: 'intercept', value: defined ? fmt(b, 3) : 'undefined' },
-        { label: 'r', value: defined ? fmt(r, 3) : 'undefined' },
-        { label: 'sum of squares', value: defined ? fmt(sse(points), 3) : 'undefined' },
-        { label: 'mean point', value: `(${fmt(mx)}, ${fmt(my)})` },
-        { label: 'at x = 6', value: defined ? fmt(predict(points, 6)) : 'undefined' },
+        { label: 'inclinação', value: defined ? fmt(m, 3) : 'indefinido' },
+        { label: 'interseção com o eixo', value: defined ? fmt(b, 3) : 'indefinido' },
+        { label: 'r', value: defined ? fmt(r, 3) : 'indefinido' },
+        { label: 'soma dos quadrados', value: defined ? fmt(sse(points), 3) : 'indefinido' },
+        { label: 'ponto médio', value: `(${fmt(mx)}, ${fmt(my)})` },
+        { label: 'at x = 6', value: defined ? fmt(predict(points, 6)) : 'indefinido' },
       ]}
     >
       <svg
@@ -127,7 +127,7 @@ export default function LeastSquares({ params, title, caption }: TemplateProps) 
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         style={{ touchAction: 'none' }}
         role="img"
-        aria-label="A scatter plot with its least-squares line and residuals"
+        aria-label="Um diagrama de dispersão com sua reta de mínimos quadrados e resíduos"
       >
         <line x1={PAD} y1={Y(0)} x2={W - PAD} y2={Y(0)} stroke="var(--text-muted)" strokeWidth="0.8" />
         <line x1={X(0)} y1={PAD} x2={X(0)} y2={H - PAD} stroke="var(--text-muted)" strokeWidth="0.8" />
@@ -159,7 +159,7 @@ export default function LeastSquares({ params, title, caption }: TemplateProps) 
         )}
         {!defined && (
           <text x={PAD + 2} y={PAD + 10} fontSize="9" fill="var(--accent-red)">
-            x does not vary: no unique line
+            x não varia: nenhuma reta única
           </text>
         )}
 
@@ -170,7 +170,7 @@ export default function LeastSquares({ params, title, caption }: TemplateProps) 
 
         <XAxisTicks ticks={[0, 2, 4, 6]} scale={X} at={Y(0)} />
         <text x={PAD + 2} y={PAD + 10} fontSize="9" fill="var(--text-muted)">
-          mean point
+          ponto médio
         </text>
       </svg>
 
@@ -182,7 +182,7 @@ export default function LeastSquares({ params, title, caption }: TemplateProps) 
             disabled={points.length >= 12}
             className="border border-mathua-border px-2 py-0.5 font-mono text-[10px] text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue disabled:opacity-40"
           >
-            Add point
+            Adicionar ponto
           </button>
           <button
             type="button"
@@ -190,15 +190,15 @@ export default function LeastSquares({ params, title, caption }: TemplateProps) 
             disabled={points.length <= 2}
             className="border border-mathua-border px-2 py-0.5 font-mono text-[10px] text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue disabled:opacity-40"
           >
-            Remove point
+            Remover ponto
           </button>
-          <span className="font-mono text-[10px] text-mathua-muted">{points.length} points</span>
+          <span className="font-mono text-[10px] text-mathua-muted">{points.length} pontos</span>
         </div>
         {/* The keyboard path for the drag: choose a point, then type its two
             coordinates. The select sits on its own row so neither field has to
             shrink to a sliver at 320px. */}
         <Select
-          label="Point"
+          label="Ponto"
           value={String(Math.min(selected, points.length - 1))}
           options={points.map((_, i) => ({ value: String(i), label: `P${i + 1}` }))}
           onChange={(v) => setSelected(Number(v))}
@@ -207,7 +207,7 @@ export default function LeastSquares({ params, title, caption }: TemplateProps) 
           <NumberField label="x" value={points[Math.min(selected, points.length - 1)][0]} min={X_MIN} max={X_MAX} onChange={(v) => editPoint(0, v)} />
           <NumberField label="y" value={points[Math.min(selected, points.length - 1)][1]} min={Y_MIN} max={Y_MAX} onChange={(v) => editPoint(1, v)} />
         </div>
-        <Toggle label="Show residuals" checked={showResiduals} onChange={setShowResiduals} />
+        <Toggle label="Mostrar resíduos" checked={showResiduals} onChange={setShowResiduals} />
       </div>
     </FigureFrame>
   )

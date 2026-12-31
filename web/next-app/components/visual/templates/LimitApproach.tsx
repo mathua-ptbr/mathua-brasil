@@ -16,9 +16,9 @@ const PAD = 28
 const CAP = 8
 
 const KIND_OPTIONS: Array<{ value: LimitKind; label: string }> = [
-  { value: 'removable', label: 'Hole' },
-  { value: 'jump', label: 'Jump' },
-  { value: 'vertical_asymptote', label: 'Asymptote' },
+  { value: 'removable', label: 'Buraco' },
+  { value: 'jump', label: 'Salto' },
+  { value: 'vertical_asymptote', label: 'Assíntota' },
 ]
 
 function limitText(value: number): string {
@@ -74,19 +74,19 @@ export default function LimitApproach({ params, title, caption }: TemplateProps)
 
   return (
     <FigureFrame
-      title={title ?? 'Two sides, one limit'}
-      hint="Narrow δ and watch the two sides. Whether they meet is the question."
+      title={title ?? 'Dois lados, um limite'}
+      hint="Estreite δ e observe os dois lados. Se eles se encontram é a questão."
       caption={
         caption ??
-        'The shaded band is |x - a| < δ. A limit exists when both sides approach the same value as the band narrows, which a hole allows and a jump prevents.'
+        'A faixa sombreada é |x - a| < δ. Um limite existe quando ambos os lados se aproximam do mesmo valor à medida que a faixa estreita, o que um buraco permite e um salto impede.'
       }
       onReset={reset}
       readout={[
-        { label: 'left limit', value: limitText(sides.left) },
-        { label: 'right limit', value: limitText(sides.right) },
+        { label: 'limite à esquerda', value: limitText(sides.left) },
+        { label: 'limite à direita', value: limitText(sides.right) },
         { label: 'f(a)', value: limitText(valueAtPoint(kind, a)) },
-        { label: 'two-sided', value: exists ? 'exists' : 'does not exist' },
-        { label: 'continuous', value: continuous ? 'yes' : 'no' },
+        { label: 'bilateral', value: exists ? 'existe' : 'não existe' },
+        { label: 'contínuo', value: continuous ? 'sim' : 'não' },
         { label: 'δ', value: fmt(delta) },
       ]}
     >
@@ -94,7 +94,7 @@ export default function LimitApproach({ params, title, caption }: TemplateProps)
         viewBox={`0 0 ${W} ${H}`}
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         role="img"
-        aria-label="A function near a point, with a moving band around that point"
+        aria-label="Uma função perto de um ponto, com uma faixa móvel em torno desse ponto"
       >
         <rect x={X(a - delta)} y={PAD} width={Math.max(0, X(a + delta) - X(a - delta))} height={H - PAD * 2} fill="var(--accent-blue)" fillOpacity="0.09" />
         <line x1={PAD} y1={Y(0)} x2={W - PAD} y2={Y(0)} stroke="var(--text-muted)" strokeWidth="0.8" />
@@ -127,12 +127,12 @@ export default function LimitApproach({ params, title, caption }: TemplateProps)
         )}
 
         <text x={PAD + 2} y={PAD + 10} fontSize="10" fill={exists ? 'var(--accent-green)' : 'var(--accent-teal)'} stroke="var(--bg)" strokeWidth="3" paintOrder="stroke">
-          {exists ? 'both sides converge' : kind === 'jump' ? 'jump: no limit' : 'unbounded'}
+          {exists ? 'ambos os lados convergem' : kind === 'jump' ? 'salto: sem limite' : 'ilimitado'}
         </text>
       </svg>
 
       <div className="mt-3 space-y-2">
-        <Select label="Shape" value={kind} options={KIND_OPTIONS} onChange={(v) => setKind(v as LimitKind)} />
+        <Select label="Forma" value={kind} options={KIND_OPTIONS} onChange={(v) => setKind(v as LimitKind)} />
         <Slider label="a" value={a} min={-2} max={2} step={0.1} onChange={setA} />
         <Slider label="δ" value={delta} min={0.05} max={1.5} step={0.01} onChange={setDelta} />
       </div>

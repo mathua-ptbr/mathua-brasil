@@ -19,8 +19,8 @@ const HI = 3.4
 const BINS = 34
 
 const POP_OPTIONS: Array<{ value: Population; label: string }> = [
-  { value: 'skewed', label: 'Skewed' },
-  { value: 'uniform', label: 'Uniform' },
+  { value: 'skewed', label: 'Assimétrico' },
+  { value: 'uniform', label: 'Uniforme' },
   { value: 'normal', label: 'Normal' },
 ]
 
@@ -71,31 +71,31 @@ export default function SamplingDistribution({ params, title, caption }: Templat
 
   return (
     <FigureFrame
-      title={title ?? 'The sampling distribution of the mean'}
+      title={title ?? 'A distribuição amostral da média'}
       hint={
         n === 1
-          ? 'n = 1: the bars are the population itself, not a sampling distribution yet.'
-          : 'Change n: the bars narrow even though the population does not. Off-plot counts any sample mean outside this window.'
+          ? 'n = 1: as barras são a própria população, ainda não uma distribuição amostral.'
+          : 'Mude n: as barras estreitam mesmo que a população não mude. Fora do gráfico conta qualquer média amostral fora desta janela.'
       }
       caption={
         caption ??
-        'Each bar counts the mean of one sample of size n. The grey curve is the population, drawn to its own scale; the dashed curve is the normal approximation with spread 1/√n, which improves as n grows.'
+        'Cada barra conta a média de uma amostra de tamanho n. A curva cinza é a população, desenhada em sua própria escala; a curva tracejada é a aproximação normal com dispersão 1/√n, que melhora à medida que n cresce.'
       }
       onReset={reset}
       readout={[
         { label: 'n', value: String(n) },
-        { label: 'standard error', value: fmt(standardError, 3) },
-        { label: 'observed sd', value: fmt(sd(values), 3) },
-        { label: 'mean of means', value: fmt(mean(values), 3) },
-        { label: 'samples', value: String(draws) },
-        { label: 'off-plot', value: String(offPlot) },
+        { label: 'erro padrão', value: fmt(standardError, 3) },
+        { label: 'desvio padrão observado', value: fmt(sd(values), 3) },
+        { label: 'média das médias', value: fmt(mean(values), 3) },
+        { label: 'amostras', value: String(draws) },
+        { label: 'fora do gráfico', value: String(offPlot) },
       ]}
     >
       <svg
         viewBox={`0 0 ${W} ${H}`}
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         role="img"
-        aria-label="A histogram of sample means beside the population density"
+        aria-label="Um histograma de médias amostrais ao lado da densidade populacional"
       >
         <line x1={PAD} y1={Y(0)} x2={W - PAD} y2={Y(0)} stroke="var(--text-muted)" strokeWidth="0.8" />
 
@@ -135,7 +135,7 @@ export default function SamplingDistribution({ params, title, caption }: Templat
 
         <XAxisTicks ticks={[-3, -2, -1, 0, 1, 2, 3]} scale={X} at={Y(0)} />
         <text x={PAD + 2} y={PAD + 10} fontSize="9" fill="var(--text-muted)">
-          population (shape only)
+          população (apenas forma)
         </text>
         <text x={W - PAD} y={PAD + 10} textAnchor="end" fontSize="9" fill="var(--accent-teal)">
           1/√n
@@ -144,9 +144,9 @@ export default function SamplingDistribution({ params, title, caption }: Templat
       </svg>
 
       <div className="mt-3 space-y-2">
-        <Select label="Population" value={population} options={POP_OPTIONS} onChange={(v) => setPopulation(v as Population)} />
+        <Select label="População" value={population} options={POP_OPTIONS} onChange={(v) => setPopulation(v as Population)} />
         <Slider label="n" value={n} min={1} max={64} step={1} onChange={(v) => setN(Math.round(v))} />
-        <Slider label="draws" value={draws} min={100} max={2000} step={100} onChange={(v) => setDraws(Math.round(v))} />
+        <Slider label="desenha" value={draws} min={100} max={2000} step={100} onChange={(v) => setDraws(Math.round(v))} />
       </div>
     </FigureFrame>
   )

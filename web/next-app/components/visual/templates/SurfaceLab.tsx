@@ -115,31 +115,31 @@ export default function SurfaceLab({ params, title, caption }: TemplateProps) {
 
   return (
     <FigureFrame
-      title={title ?? 'The tangent plane matches the value and both slopes'}
-      hint="Move the probe. The plane touches the surface at the probe and tilts with the two partial derivatives. At a critical point the tilt vanishes and the Hessian decides the shape."
+      title={title ?? 'O plano tangente coincide com o valor e ambas as inclinações'}
+      hint="Mova a sonda. O plano toca a superfície na sonda e se inclina com as duas derivadas parciais. Em um ponto crítico a inclinação se anula e a Hessiana decide a forma."
       caption={
         caption ??
-        'The surface is z = f(x, y). The shaded patch is the tangent plane, whose coefficients are the two partial derivatives at the probe. The arrow is the gradient, which points uphill in the base plane. The discriminant D = f_xx f_yy − f_xy² classifies a critical point.'
+        'A superfície é z = f(x, y). A região sombreada é o plano tangente, cujos coeficientes são as duas derivadas parciais na sonda. A seta é o gradiente, que aponta para cima no plano base. O discriminante D = f_xx f_yy − f_xy² classifica um ponto crítico.'
       }
       onReset={reset}
       readout={[
-        { label: 'surface', value: FIELD_LABELS[field] },
-        { label: 'probe', value: `(${fmt(x0, 2)}, ${fmt(y0, 2)})` },
-        { label: 'z at probe', value: fmt(plane.z0, 3) },
-        { label: 'gradient', value: `(${fmt(fx, 2)}, ${fmt(fy, 2)})` },
-        { label: 'tangent plane', value: plane.equation },
+        { label: 'superfície', value: FIELD_LABELS[field] },
+        { label: 'sonda', value: `(${fmt(x0, 2)}, ${fmt(y0, 2)})` },
+        { label: 'z na sonda', value: fmt(plane.z0, 3) },
+        { label: 'gradiente', value: `(${fmt(fx, 2)}, ${fmt(fy, 2)})` },
+        { label: 'plano tangente', value: plane.equation },
         { label: 'D = f_xx f_yy − f_xy²', value: fmt(test.discriminant, 3) },
         { label: 'f_xx', value: fmt(hessian.xx, 2) },
-        { label: 'classification', value: test.classification },
-        { label: 'directional at 45°', value: fmt(directional(field, x0, y0, Math.PI / 4), 3) },
-        { label: 'stationary point', value: fieldCritical(field).map(([x, y]) => `(${fmt(x)}, ${fmt(y)})`).join(', ') },
+        { label: 'classificação', value: test.classification },
+        { label: 'direcional a 45°', value: fmt(directional(field, x0, y0, Math.PI / 4), 3) },
+        { label: 'ponto estacionário', value: fieldCritical(field).map(([x, y]) => `(${fmt(x)}, ${fmt(y)})`).join(', ') },
       ]}
     >
       <svg
         viewBox={`0 0 ${W} ${H}`}
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         role="img"
-        aria-label={`Surface ${FIELD_LABELS[field]} with the tangent plane at (${fmt(x0, 2)}, ${fmt(y0, 2)})`}
+        aria-label={`Superfície ${FIELD_LABELS[field]} com o plano tangente em (${fmt(x0, 2)}, ${fmt(y0, 2)})`}
       >
         {mesh.lines.map((line, index) => {
           const t = mesh.maxDepth > mesh.minDepth ? (line.depth - mesh.minDepth) / (mesh.maxDepth - mesh.minDepth) : 1
@@ -172,18 +172,18 @@ export default function SurfaceLab({ params, title, caption }: TemplateProps) {
         </defs>
         <circle cx={mesh.SX(probe.x)} cy={mesh.SY(probe.y)} r="4" fill="var(--text-primary)" />
         <text x={PAD} y={16} fontSize="8" fill="var(--text-muted)" stroke="var(--bg)" strokeWidth="3" paintOrder="stroke">
-          gradient ({fmt(fx, 2)}, {fmt(fy, 2)})
+          gradiente ({fmt(fx, 2)}, {fmt(fy, 2)})
         </text>
       </svg>
 
       <div className="mt-3 grid grid-cols-1 gap-2">
         <div className="flex items-center gap-2">
           <label htmlFor="surface-field" className="w-20 shrink-0 font-mono text-[10px] text-mathua-muted">
-            Surface
+            Superfície
           </label>
           <select
             id="surface-field"
-            aria-label="Surface"
+            aria-label="Superfície"
             value={field}
             onChange={(event) => setField(event.target.value as Field)}
             className="h-7 min-w-0 flex-1 border border-mathua-border bg-transparent px-1 font-mono text-[10px] text-mathua-secondary"
@@ -195,8 +195,8 @@ export default function SurfaceLab({ params, title, caption }: TemplateProps) {
             ))}
           </select>
         </div>
-        <Slider label="Probe x" value={x0} min={-2} max={2} step={0.1} onChange={setX0} />
-        <Slider label="Probe y" value={y0} min={-2} max={2} step={0.1} onChange={setY0} />
+        <Slider label="Sonda x" value={x0} min={-2} max={2} step={0.1} onChange={setX0} />
+        <Slider label="Sonda y" value={y0} min={-2} max={2} step={0.1} onChange={setY0} />
       </div>
     </FigureFrame>
   )

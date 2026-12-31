@@ -136,22 +136,22 @@ export default function SolidRevolution({ params, title, caption }: TemplateProp
 
   return (
     <FigureFrame
-      title={title ?? 'One body, three ways to slice it'}
-      hint="Move the slice and change the method. The volume is the sum of the slices, so the formula and the picture are the same statement."
+      title={title ?? 'Um corpo, três formas de fatiá-lo'}
+      hint="Mova a fatia e mude o método. O volume é a soma das fatias, então a fórmula e a figura são a mesma afirmação."
       caption={
         caption ??
-        'The body is swept from the drawn profile. A disk slice is a thin cylinder, a washer slice is a thin annulus and a shell slice is a thin tube. Each readout is the integral of that slice over the interval. Disks and washers share one body about the horizontal axis; the shell body is a second solid about the vertical axis, so its volume is not meant to match theirs.'
+        'O corpo é varrido a partir do perfil desenhado. Uma fatia de disco é um cilindro fino, uma fatia de arruela é um anel fino e uma fatia de casca cilíndrica é um tubo fino. Cada leitura é a integral dessa fatia ao longo do intervalo. Discos e arruelas compartilham um corpo em torno do eixo horizontal; o corpo de casca é um segundo sólido em torno do eixo vertical, então seu volume não deve coincidir com o deles.'
       }
       onReset={reset}
       controls={
         <>
           <div className="flex items-center gap-2">
             <label htmlFor="solid-method" className="w-20 shrink-0 font-mono text-xs text-mathua-muted">
-              Method
+              Método
             </label>
             <select
               id="solid-method"
-              aria-label="Method"
+              aria-label="Método"
               value={mode}
               onChange={(event) => setMode(event.target.value as SolidMode)}
               className="h-10 min-w-0 flex-1 border border-mathua-border bg-transparent px-2 font-mono text-xs text-mathua-secondary"
@@ -163,26 +163,26 @@ export default function SolidRevolution({ params, title, caption }: TemplateProp
               ))}
             </select>
           </div>
-          <Slider label="Slice position" value={slice} min={0.1} max={2} step={0.05} onChange={setSlice} />
+          <Slider label="Posição do corte" value={slice} min={0.1} max={2} step={0.05} onChange={setSlice} />
         </>
       }
       readout={[
-        { label: 'method', value: SOLID_LABELS[mode] },
-        { label: 'formula', value: SOLID_FORMULAS[mode] },
-        { label: 'slice at x', value: fmt(slice, 2) },
-        { label: 'radius there', value: fmt(outer, 3) },
-        { label: 'slice area', value: fmt(area, 4) },
-        { label: 'slice volume', value: fmt(sliceVolume(mode, slice, DX), 4) },
-        { label: 'thickness used', value: fmt(DX, 2) },
-        { label: 'total volume', value: fmt(volume, 4) },
-        { label: 'interval', value: `${fmt(SOLID_X0)} ≤ x ≤ ${fmt(SOLID_X1)}` },
+        { label: 'método', value: SOLID_LABELS[mode] },
+        { label: 'fórmula', value: SOLID_FORMULAS[mode] },
+        { label: 'fatia em x', value: fmt(slice, 2) },
+        { label: 'raio nesse ponto', value: fmt(outer, 3) },
+        { label: 'área da fatia', value: fmt(area, 4) },
+        { label: 'volume da fatia', value: fmt(sliceVolume(mode, slice, DX), 4) },
+        { label: 'espessura usada', value: fmt(DX, 2) },
+        { label: 'volume total', value: fmt(volume, 4) },
+        { label: 'intervalo', value: `${fmt(SOLID_X0)} ≤ x ≤ ${fmt(SOLID_X1)}` },
       ]}
     >
       <svg
         viewBox={`0 0 ${W} ${H}`}
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         role="img"
-        aria-label={`${SOLID_LABELS[mode]} body with the slice at x = ${fmt(slice, 2)} highlighted`}
+        aria-label={`${SOLID_LABELS[mode]} corpo com a fatia em x = ${fmt(slice, 2)} destacado`}
       >
         {geometry.quads.map((quad, index) => (
           <polygon
@@ -206,7 +206,7 @@ export default function SolidRevolution({ params, title, caption }: TemplateProp
           {SOLID_FORMULAS[mode]}
         </text>
         <text x={PAD} y={30} fontSize="8" fill="var(--accent-red)" stroke="var(--bg)" strokeWidth="3" paintOrder="stroke">
-          slice at x = {fmt(slice, 2)}
+          fatia em x = {fmt(slice, 2)}
         </text>
       </svg>
     </FigureFrame>

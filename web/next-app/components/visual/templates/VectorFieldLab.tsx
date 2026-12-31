@@ -78,22 +78,22 @@ export default function VectorFieldLab({ params, title, caption }: TemplateProps
 
   return (
     <FigureFrame
-      title={title ?? 'Divergence and curl are two readings of one field'}
-      hint="Change the field and the loop. Arrows are the field at each point, the circle is the loop the integrals run around, and the streamlines follow the same arrows."
+      title={title ?? 'Divergência e rotacional são duas leituras de um mesmo campo'}
+      hint="Mude o campo e o laço. As setas são o campo em cada ponto, o círculo é o laço em torno do qual as integrais são calculadas, e as linhas de fluxo seguem as mesmas setas."
       caption={
         caption ??
-        'Each arrow is the vector at its base. The circulation is the line integral around the red loop and the flux is the flow through it. Green\'s theorem says the circulation equals the enclosed area times the curl, and the divergence theorem says the flux equals the area times the divergence.'
+        'Cada seta é o vetor em sua base. A circulação é a integral de linha ao redor do laço vermelho e o fluxo é o escoamento através dele. O teorema de Green diz que a circulação é igual à área envolvida vezes o rotacional, e o teorema da divergência diz que o fluxo é igual à área vezes o divergente.'
       }
       onReset={reset}
       controls={
         <div className="grid grid-cols-1 gap-2">
           <div className="flex items-center gap-2">
             <label htmlFor="vector-field" className="w-20 shrink-0 font-mono text-xs text-mathua-muted">
-              Field
+              Campo
             </label>
             <select
               id="vector-field"
-              aria-label="Field"
+              aria-label="Campo"
               value={preset}
               onChange={(event) => setPreset(event.target.value as VectorFieldPreset)}
               className="h-10 min-w-0 flex-1 border border-mathua-border bg-transparent px-2 font-mono text-xs text-mathua-secondary"
@@ -105,28 +105,28 @@ export default function VectorFieldLab({ params, title, caption }: TemplateProps
               ))}
             </select>
           </div>
-          <Slider label="Loop radius" value={radius} min={0.4} max={2} step={0.1} onChange={setRadius} />
-          <Toggle label="Show streamlines" checked={showLines} onChange={setShowLines} />
+          <Slider label="Raio do laço" value={radius} min={0.4} max={2} step={0.1} onChange={setRadius} />
+          <Toggle label="Mostrar linhas de fluxo" checked={showLines} onChange={setShowLines} />
         </div>
       }
       readout={[
-        { label: 'field', value: `${VF_NAMES[preset]} · ${VF_LABELS[preset]}` },
-        { label: 'divergence', value: fmt(div, 2) },
-        { label: 'curl', value: fmt(curl, 2) },
-        { label: 'loop radius', value: fmt(radius, 2) },
-        { label: 'enclosed area', value: fmt(area, 3) },
-        { label: 'circulation', value: fmt(circ, 3) },
-        { label: 'curl × area', value: fmt(curl * area, 3) },
-        { label: 'flux', value: fmt(out, 3) },
-        { label: 'divergence × area', value: fmt(div * area, 3) },
-        { label: 'Green check', value: green ? 'holds' : 'fails' },
+        { label: 'campo', value: `${VF_NAMES[preset]} · ${VF_LABELS[preset]}` },
+        { label: 'divergência', value: fmt(div, 2) },
+        { label: 'rotacional', value: fmt(curl, 2) },
+        { label: 'raio do laço', value: fmt(radius, 2) },
+        { label: 'área delimitada', value: fmt(area, 3) },
+        { label: 'circulação', value: fmt(circ, 3) },
+        { label: 'rotacional × área', value: fmt(curl * area, 3) },
+        { label: 'fluxo', value: fmt(out, 3) },
+        { label: 'divergência × área', value: fmt(div * area, 3) },
+        { label: 'Marca verde', value: green ? 'vale' : 'falha' },
       ]}
     >
       <svg
         viewBox={`0 0 ${W} ${H}`}
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         role="img"
-        aria-label={`Vector field ${VF_LABELS[preset]} with a loop of radius ${fmt(radius, 2)}`}
+        aria-label={`Campo vetorial ${VF_LABELS[preset]} com um laço de raio ${fmt(radius, 2)}`}
       >
         <defs>
           <marker
@@ -184,7 +184,7 @@ export default function VectorFieldLab({ params, title, caption }: TemplateProps
         </text>
 
         <text x={PAD} y={PAD - 10} fontSize="9" fill="var(--text-muted)" stroke="var(--bg)" strokeWidth="3" paintOrder="stroke">
-          div {fmt(div, 2)} · curl {fmt(curl, 2)}
+          div {fmt(div, 2)} · rotacional {fmt(curl, 2)}
         </text>
       </svg>
     </FigureFrame>

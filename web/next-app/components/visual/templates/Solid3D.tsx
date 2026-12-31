@@ -71,20 +71,20 @@ export default function Solid3D({ params, title, caption }: TemplateProps) {
 
   return (
     <FigureFrame
-      title={title ?? 'A solid of revolution, cut anywhere'}
-      hint="Drag to turn the solid, or use the angle sliders. Move the cut to read the disk it makes."
+      title={title ?? 'Um sólido de revolução, cortado em qualquer lugar'}
+      hint="Arraste para girar o sólido, ou use os controles deslizantes de ângulo. Mova o corte para ler o disco que ele forma."
       caption={
         caption ??
-        'The body is the surface of revolution of r(x) = 1 + 0.35 sin(1.6x) about the x axis. The teal disk is the cross-section at the cut, and the volume is the integral of its area.'
+        'O corpo é a superfície de revolução de r(x) = 1 + 0.35 sen(1.6x) em torno do eixo x. O disco verde-azulado é a seção transversal no corte, e o volume é a integral de sua área.'
       }
       onReset={reset}
       readout={[
-        { label: 'r(cut)', value: fmt(radius(cut), 3) },
-        { label: 'cross-section', value: fmt(Math.PI * radius(cut) ** 2, 3) },
+        { label: 'r(corte)', value: fmt(radius(cut), 3) },
+        { label: 'seção transversal', value: fmt(Math.PI * radius(cut) ** 2, 3) },
         { label: 'volume', value: fmt(volume(), 3) },
-        { label: 'lateral area', value: fmt(lateralArea(), 3) },
-        { label: 'cut', value: fmt(cut, 2) },
-        { label: 'renderer', value: choice ?? 'checking' },
+        { label: 'área lateral', value: fmt(lateralArea(), 3) },
+        { label: 'corte', value: fmt(cut, 2) },
+        { label: 'renderizador', value: choice ?? 'verificando' },
       ]}
     >
       <div className="rounded-none border border-mathua-border bg-mathua-bg" style={{ minHeight: 320 }}>
@@ -100,10 +100,10 @@ export default function Solid3D({ params, title, caption }: TemplateProps) {
       </div>
 
       <div className="mt-3 space-y-2">
-        <Slider label="turn" value={Math.round((theta * 180) / Math.PI)} min={-180} max={180} step={1} onChange={(v) => setTheta((v * Math.PI) / 180)} suffix="°" />
-        <Slider label="tilt" value={Math.round((phi * 180) / Math.PI)} min={-60} max={60} step={1} onChange={(v) => setPhi((v * Math.PI) / 180)} suffix="°" />
-        <Slider label="cut" value={cut} min={0} max={4} step={0.05} onChange={setCut} />
-        <Toggle label="Show the cross-section" checked={showCut} onChange={setShowCut} />
+        <Slider label="giro" value={Math.round((theta * 180) / Math.PI)} min={-180} max={180} step={1} onChange={(v) => setTheta((v * Math.PI) / 180)} suffix="°" />
+        <Slider label="inclinação" value={Math.round((phi * 180) / Math.PI)} min={-60} max={60} step={1} onChange={(v) => setPhi((v * Math.PI) / 180)} suffix="°" />
+        <Slider label="corte" value={cut} min={0} max={4} step={0.05} onChange={setCut} />
+        <Toggle label="Mostrar a seção transversal" checked={showCut} onChange={setShowCut} />
       </div>
     </FigureFrame>
   )

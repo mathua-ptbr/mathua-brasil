@@ -45,7 +45,7 @@ export default function FunctionGraph({ params, title, caption }: TemplateProps)
   const formula = functionFormula(family, a, h, k)
   const ends = endBehavior(family, a)
   const inverse = inverseIsFunction(family, a)
-  const inverseText = inverseFormula(family, a, h, k) ?? 'not a function on this domain'
+  const inverseText = inverseFormula(family, a, h, k) ?? 'não é função neste domínio'
 
   const curve = useMemo(() => {
     let d = ''
@@ -92,29 +92,29 @@ export default function FunctionGraph({ params, title, caption }: TemplateProps)
 
   return (
     <FigureFrame
-      title={title ?? 'The function and its inverse share a graph'}
-      hint="Change the family, the scale a, the shift h and the lift k. The dashed curve is the reflection in y = x."
+      title={title ?? 'A função e sua inversa compartilham um gráfico'}
+      hint="Mude a família, a escala a, o deslocamento h e a elevação k. A curva tracejada é a reflexão em y = x."
       caption={
         caption ??
-        'A function and its inverse swap x and y, so their graphs are reflections in the line y = x. A quadratic is not one-to-one on all real x, so its reflection is not a function unless the domain is restricted.'
+        'Uma função e sua inversa trocam x e y, então seus gráficos são reflexões na reta y = x. Uma quadrática não é injetora em todos os x reais, então sua reflexão não é uma função a menos que o domínio seja restrito.'
       }
       onReset={reset}
       readout={[
-        { label: 'family', value: FUNCTION_FAMILIES.find((item) => item.id === family)?.label ?? family },
-        { label: 'formula', value: formula },
-        { label: 'end behavior', value: `left ${ends.left}, right ${ends.right}` },
-        { label: 'domain', value: domainOf(family) },
-        { label: 'range', value: rangeOf(family, a, k) },
-        { label: 'vertex', value: vertex },
-        { label: 'inverse', value: inverse ? 'a function' : 'not a function on this domain' },
-        { label: 'inverse formula', value: inverseText },
+        { label: 'família', value: FUNCTION_FAMILIES.find((item) => item.id === family)?.label ?? family },
+        { label: 'fórmula', value: formula },
+        { label: 'comportamento final', value: `esquerda ${ends.left}, direita ${ends.right}` },
+        { label: 'domínio', value: domainOf(family) },
+        { label: 'intervalo', value: rangeOf(family, a, k) },
+        { label: 'vértice', value: vertex },
+        { label: 'inversa', value: inverse ? 'uma função' : 'não é uma função neste domínio' },
+        { label: 'fórmula da inversa', value: inverseText },
       ]}
     >
       <svg
         viewBox={`0 0 ${W} ${H}`}
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         role="img"
-        aria-label={`Graph of ${formula} with its inverse reflection`}
+        aria-label={`Gráfico de ${formula} com sua reflexão inversa`}
       >
         <defs>
           <clipPath id={clipId}>
@@ -152,7 +152,7 @@ export default function FunctionGraph({ params, title, caption }: TemplateProps)
         </text>
         {showInverse ? (
           <text x={W - PAD - 2} y={H - PAD - 4} fontSize="9" fill="var(--accent-green)" textAnchor="end">
-            inverse
+            inversa
           </text>
         ) : null}
       </svg>
@@ -160,11 +160,11 @@ export default function FunctionGraph({ params, title, caption }: TemplateProps)
       <div className="mt-3 space-y-2">
         <div className="flex items-center gap-2">
           <label htmlFor="function-family" className="w-14 shrink-0 font-mono text-[10px] text-mathua-muted">
-            Family
+            Família
           </label>
           <select
             id="function-family"
-            aria-label="Family"
+            aria-label="Família"
             value={family}
             onChange={(event) => setFamily(event.target.value as FunctionFamily)}
             className="h-7 min-w-0 border border-mathua-border bg-transparent px-1 font-mono text-[10px] text-mathua-secondary"
@@ -176,10 +176,10 @@ export default function FunctionGraph({ params, title, caption }: TemplateProps)
             ))}
           </select>
         </div>
-        <Slider label="Scale a" value={a} min={-2} max={2} step={0.1} onChange={setA} />
-        <Slider label="Shift h" value={h} min={-2} max={2} step={0.1} onChange={setH} />
-        <Slider label="Lift k" value={k} min={-2} max={2} step={0.1} onChange={setK} />
-        <Toggle label="Show inverse" checked={showInverse} onChange={setShowInverse} />
+        <Slider label="Escala a" value={a} min={-2} max={2} step={0.1} onChange={setA} />
+        <Slider label="Deslocamento h" value={h} min={-2} max={2} step={0.1} onChange={setH} />
+        <Slider label="Elevação k" value={k} min={-2} max={2} step={0.1} onChange={setK} />
+        <Toggle label="Mostrar inversa" checked={showInverse} onChange={setShowInverse} />
       </div>
     </FigureFrame>
   )

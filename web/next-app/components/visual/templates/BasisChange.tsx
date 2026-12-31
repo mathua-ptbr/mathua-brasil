@@ -81,18 +81,18 @@ export default function BasisChange({ params, title, caption }: TemplateProps) {
 
   return (
     <FigureFrame
-      title={title ?? 'The same point, different coordinates'}
-      hint="Drag the point. Then change u and v and watch its coordinates change while it stays put."
+      title={title ?? 'O mesmo ponto, coordenadas diferentes'}
+      hint="Arraste o ponto. Depois altere u e v e observe suas coordenadas mudarem enquanto ele permanece fixo."
       caption={
         caption ??
-        'The grid is the basis. The coordinates (α, β) say how far to go along u and along v, so the pair depends on the arrows even though the point does not.'
+        'A grade é a base. As coordenadas (α, β) dizem o quanto avançar ao longo de u e de v, então o par depende das setas mesmo quando o ponto não muda.'
       }
       onReset={reset}
       readout={[
         { label: 'det P', value: detText },
-        { label: 'coords', value: coords ? `(α, β) = (${fmt(coords[0])}, ${fmt(coords[1])})` : 'undefined' },
-        { label: 'αu + βv', value: rebuilt ? `(${fmt(rebuilt[0])}, ${fmt(rebuilt[1])})` : 'no basis' },
-        { label: 'point', value: `(${fmt(point[0])}, ${fmt(point[1])})` },
+        { label: 'coords', value: coords ? `(α, β) = (${fmt(coords[0])}, ${fmt(coords[1])})` : 'indefinido' },
+        { label: 'αu + βv', value: rebuilt ? `(${fmt(rebuilt[0])}, ${fmt(rebuilt[1])})` : 'sem base' },
+        { label: 'ponto', value: `(${fmt(point[0])}, ${fmt(point[1])})` },
       ]}
     >
       <svg
@@ -101,7 +101,7 @@ export default function BasisChange({ params, title, caption }: TemplateProps) {
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         style={{ touchAction: 'none' }}
         role="img"
-        aria-label="A point and the grid drawn by two basis vectors"
+        aria-label="Um ponto e a grade desenhada por dois vetores da base"
       >
         <defs>
           {[
@@ -142,8 +142,8 @@ export default function BasisChange({ params, title, caption }: TemplateProps) {
         <XAxisTicks ticks={[-3, -2, -1, 1, 2, 3]} scale={X} at={cy} />
         <YAxisTicks ticks={[-3, -2, -1, 1, 2, 3]} scale={Y} at={cx} />
 
-        {arrow(u, 'var(--accent-teal)', 'basis-u')}
-        {arrow(v, 'var(--accent-green)', 'basis-v')}
+        {arrow(u, 'var(--accent-teal)', 'base-u')}
+        {arrow(v, 'var(--accent-green)', 'base-v')}
 
         {coordsVisible && (
           <path
@@ -174,12 +174,12 @@ export default function BasisChange({ params, title, caption }: TemplateProps) {
 
         {!coords && (
           <text x={PAD + 2} y={PAD + 12} fontSize="10" fill="var(--accent-teal)">
-            u and v are dependent: no coordinates
+            u e v são dependentes: sem coordenadas
           </text>
         )}
         {fragile && (
           <text x={PAD + 2} y={PAD + 12} fontSize="10" fill="var(--accent-teal)">
-            nearly dependent: coordinates are huge
+            quase dependente: coordenadas são enormes
           </text>
         )}
       </svg>

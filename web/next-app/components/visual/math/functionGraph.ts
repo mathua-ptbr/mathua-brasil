@@ -13,9 +13,9 @@ export interface FamilySpec {
 }
 
 export const FUNCTION_FAMILIES: FamilySpec[] = [
-  { id: 'quadratic', label: 'Quadratic', expression: 'x²' },
-  { id: 'cubic', label: 'Cubic', expression: 'x³' },
-  { id: 'exponential', label: 'Exponential', expression: '2ˣ' },
+  { id: 'quadratic', label: 'Quadrática', expression: 'x²' },
+  { id: 'cubic', label: 'Cúbica', expression: 'x³' },
+  { id: 'exponential', label: 'Exponencial', expression: '2ˣ' },
 ]
 
 const BASE = {
@@ -72,13 +72,13 @@ export function endBehavior(
 }
 
 export function domainOf(family: FunctionFamily): string {
-  return family === 'exponential' ? 'all real x' : 'all real x'
+  return family === 'exponential' ? 'todos os x reais' : 'todos os x reais'
 }
 
 export function rangeOf(family: FunctionFamily, a: number, k: number): string {
   if (family === 'quadratic') {
     return a > 0 ? `[${k}, ∞)` : a < 0 ? `(−∞, ${k}]` : `{${k}}`
   }
-  if (family === 'cubic') return 'all real y'
+  if (family === 'cubic') return 'todos os y reais'
   return a > 0 ? `(${k}, ∞)` : a < 0 ? `(−∞, ${k})` : `{${k}}`
 }

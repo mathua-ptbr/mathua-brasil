@@ -20,11 +20,11 @@ const DEG = Math.PI / 180
 type Kind = 'rotation' | 'reflection' | 'translation' | 'dilation' | 'composition'
 
 const KIND_OPTIONS: Array<{ value: Kind; label: string }> = [
-  { value: 'rotation', label: 'Rotation' },
-  { value: 'reflection', label: 'Reflection' },
-  { value: 'translation', label: 'Translation' },
-  { value: 'dilation', label: 'Dilation' },
-  { value: 'composition', label: 'Rotation then reflection' },
+  { value: 'rotation', label: 'Rotação' },
+  { value: 'reflection', label: 'Reflexão' },
+  { value: 'translation', label: 'Translação' },
+  { value: 'dilation', label: 'Dilatação' },
+  { value: 'composition', label: 'Rotação e depois reflexão' },
 ]
 
 export default function Transform2D({ params, title, caption }: TemplateProps) {
@@ -191,20 +191,20 @@ export default function Transform2D({ params, title, caption }: TemplateProps) {
 
   return (
     <FigureFrame
-      title={title ?? 'A geometric transformation'}
+      title={title ?? 'Uma transformação geométrica'}
       caption={
         caption ??
-        'The dashed outline is the polygon you build, the filled outline is its image. Add or drag a vertex to make a shape, then transform it: an isometry keeps every side length, a dilation does not.'
+        'O contorno tracejado é o polígono que você constrói, o contorno preenchido é sua imagem. Adicione ou arraste um vértice para formar uma figura, depois transforme-a: uma isometria mantém todo comprimento de lado, uma dilatação não.'
       }
       onReset={reset}
-      hint="Drag a vertex to reshape the polygon, drag empty space to change the transformation, or use the controls."
+      hint="Arraste um vértice para remodelar o polígono, arraste o espaço vazio para mudar a transformação, ou use os controles."
       readout={[
-        { label: 'matrix', value: matrixText },
-        ...(kind === 'translation' ? [{ label: 'offset', value: fmtVec(offset) }] : []),
-        { label: 'image', value: image.slice(0, 3).map((point) => fmtVec(point)).join('  ') },
-        { label: 'vertices', value: String(shape.length) },
-        { label: 'max side change', value: fmt(delta, 3) },
-        { label: 'area scale', value: fmt(Math.abs(matrix[0][0] * matrix[1][1] - matrix[0][1] * matrix[1][0])) },
+        { label: 'matriz', value: matrixText },
+        ...(kind === 'translation' ? [{ label: 'deslocamento', value: fmtVec(offset) }] : []),
+        { label: 'imagem', value: image.slice(0, 3).map((point) => fmtVec(point)).join('  ') },
+        { label: 'vértices', value: String(shape.length) },
+        { label: 'variação máxima do lado', value: fmt(delta, 3) },
+        { label: 'escala de área', value: fmt(Math.abs(matrix[0][0] * matrix[1][1] - matrix[0][1] * matrix[1][0])) },
       ]}
     >
       <svg
@@ -213,7 +213,7 @@ export default function Transform2D({ params, title, caption }: TemplateProps) {
         className="mx-auto block h-auto w-full max-w-[420px] cursor-grab font-mono active:cursor-grabbing"
         style={{ touchAction: 'none' }}
         role="img"
-        aria-label="A polygon and its transformed image"
+        aria-label="Um polígono e sua imagem transformada"
       >
         {gridLines.map((l, i) => (
           <line key={i} x1={l.x1} y1={l.y1} x2={l.x2} y2={l.y2} stroke="var(--border)" strokeWidth="0.5" />
@@ -269,12 +269,12 @@ export default function Transform2D({ params, title, caption }: TemplateProps) {
       </svg>
 
       <div className="mt-3 space-y-2">
-        <Select label="Transformation" value={kind} options={KIND_OPTIONS} onChange={(v) => setKind(v as Kind)} />
+        <Select label="Transformação" value={kind} options={KIND_OPTIONS} onChange={(v) => setKind(v as Kind)} />
         {(kind === 'rotation' || kind === 'composition') && (
-          <Slider label="angle" value={angle} min={0} max={360} step={1} onChange={setAngle} suffix="°" />
+          <Slider label="ângulo" value={angle} min={0} max={360} step={1} onChange={setAngle} suffix="°" />
         )}
         {kind === 'dilation' && (
-          <Slider label="scale" value={scale} min={0.25} max={2.5} step={0.05} onChange={setScale} />
+          <Slider label="escala" value={scale} min={0.25} max={2.5} step={0.05} onChange={setScale} />
         )}
         {kind === 'translation' && (
           <>
@@ -282,7 +282,7 @@ export default function Transform2D({ params, title, caption }: TemplateProps) {
             <Slider label="dy" value={dy} min={-4} max={4} step={0.1} onChange={setDy} />
           </>
         )}
-        <Toggle label="Show orbits" checked={showOrbit} onChange={setShowOrbit} />
+        <Toggle label="Mostrar órbitas" checked={showOrbit} onChange={setShowOrbit} />
         <div className="flex flex-wrap items-center gap-2">
           <button
             type="button"
@@ -290,7 +290,7 @@ export default function Transform2D({ params, title, caption }: TemplateProps) {
             disabled={shape.length >= 8}
             className="border border-mathua-border px-2 py-0.5 font-mono text-[10px] text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue disabled:opacity-40"
           >
-            Add vertex
+            Adicionar vértice
           </button>
           <button
             type="button"
@@ -298,12 +298,12 @@ export default function Transform2D({ params, title, caption }: TemplateProps) {
             disabled={shape.length <= 3}
             className="border border-mathua-border px-2 py-0.5 font-mono text-[10px] text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue disabled:opacity-40"
           >
-            Remove vertex
+            Remover vértice
           </button>
-          <span className="font-mono text-[10px] text-mathua-muted">{shape.length} vertices</span>
+          <span className="font-mono text-[10px] text-mathua-muted">{shape.length} vértices</span>
         </div>
         <Select
-          label="Vertex"
+          label="Vértice"
           value={String(Math.min(selected, shape.length - 1))}
           options={shape.map((_, index) => ({ value: String(index), label: `V${index + 1}` }))}
           onChange={(value) => setSelected(Number(value))}

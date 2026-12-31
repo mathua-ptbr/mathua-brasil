@@ -86,11 +86,11 @@ export default function VectorCombination({ params, title, caption }: TemplatePr
 
   return (
     <FigureFrame
-      title={title ?? 'Adding vectors, and scaling one'}
-      hint="Drag either arrowhead, or type the components. k scales b."
+      title={title ?? 'Somar vetores e escalar um deles'}
+      hint="Arraste qualquer uma das pontas das setas, ou digite as componentes. k escala b."
       caption={
         caption ??
-        'The sum is the diagonal of the parallelogram spanned by a and b, and a − b is the other diagonal. Multiplying by k scales the length by |k| and reverses the direction when k is negative.'
+        'A soma é a diagonal do paralelogramo gerado por a e b, e a − b é a outra diagonal. Multiplicar por k escala o comprimento por |k| e inverte a direção quando k é negativo.'
       }
       onReset={reset}
       readout={[
@@ -102,7 +102,7 @@ export default function VectorCombination({ params, title, caption }: TemplatePr
         { label: '|a|', value: fmt(length(a)) },
         // A zero vector has no direction, so there is no angle to report. The
         // helper returns 0 as a guard, which would read as "they are parallel".
-        { label: 'angle a,b', value: angleText },
+        { label: 'ângulo a,b', value: angleText },
       ]}
     >
       <svg
@@ -111,13 +111,13 @@ export default function VectorCombination({ params, title, caption }: TemplatePr
         className="mx-auto block h-auto w-full max-w-[420px] cursor-grab font-mono active:cursor-grabbing"
         style={{ touchAction: 'none' }}
         role="img"
-        aria-label="Two vectors, their sum and a scaled copy"
+        aria-label="Dois vetores, sua soma e uma cópia escalonada"
       >
         <defs>
           {[
-            ['blue', 'var(--accent-blue)'],
-            ['teal', 'var(--accent-teal)'],
-            ['green', 'var(--accent-green)'],
+            ['azul', 'var(--accent-blue)'],
+            ['verde-azulado', 'var(--accent-teal)'],
+            ['verde', 'var(--accent-green)'],
           ].map(([name, color]) => (
             <marker key={name} id={`vec-${name}`} markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
               <path d="M0,0 L6,3 L0,6 Z" fill={color} />
@@ -142,12 +142,12 @@ export default function VectorCombination({ params, title, caption }: TemplatePr
               strokeDasharray="3 3"
               opacity="0.55"
             />
-            {arrow(sum, 'var(--accent-green)', 'green')}
+            {arrow(sum, 'var(--accent-green)', 'verde')}
           </>
         )}
 
-        {arrow(a, 'var(--accent-blue)', 'blue')}
-        {arrow(b, 'var(--accent-teal)', 'teal')}
+        {arrow(a, 'var(--accent-blue)', 'azul')}
+        {arrow(b, 'var(--accent-teal)', 'verde-azulado')}
         {scaledVisible && (
           <line x1={cx} y1={cy} x2={X(scaled[0])} y2={Y(scaled[1])} stroke="var(--accent-green)" strokeWidth="1.2" strokeDasharray="5 3" opacity="0.8" />
         )}
@@ -198,7 +198,7 @@ export default function VectorCombination({ params, title, caption }: TemplatePr
           <NumberField label="b y" value={b[1]} min={-4} max={4} onChange={(v) => setB([b[0], v])} />
         </div>
         <Slider label="k" value={k} min={-3} max={3} step={0.1} onChange={setK} />
-        <Toggle label="Show the parallelogram" checked={showSum} onChange={setShowSum} />
+        <Toggle label="Mostrar o paralelogramo" checked={showSum} onChange={setShowSum} />
       </div>
     </FigureFrame>
   )

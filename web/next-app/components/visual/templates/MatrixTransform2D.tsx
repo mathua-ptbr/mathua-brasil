@@ -79,12 +79,12 @@ interface Challenge {
 }
 
 const CHALLENGES: Challenge[] = [
-  { id: 'area', label: 'Double the area', passed: (m) => det(m) > 1.9 },
-  { id: 'flip', label: 'Flip orientation', passed: (m) => det(m) < -0.05 },
-  { id: 'collapse', label: 'Collapse to a line', passed: (m) => Math.abs(det(m)) < 0.02 },
+  { id: 'area', label: 'Dobrar a área', passed: (m) => det(m) > 1.9 },
+  { id: 'flip', label: 'Inverter orientação', passed: (m) => det(m) < -0.05 },
+  { id: 'collapse', label: 'Colapsar para uma reta', passed: (m) => Math.abs(det(m)) < 0.02 },
   {
     id: 'square',
-    label: 'Columns at 90°',
+    label: 'Colunas a 90°',
     passed: (m) => {
       // A zero column has no direction, so the dot product is zero for the wrong
       // reason. The same defect the VectorCombination review caught.
@@ -97,12 +97,12 @@ const CHALLENGES: Challenge[] = [
 ]
 
 const PRESETS: Array<{ label: string; matrix: Flat2 }> = [
-  { label: 'Identity', matrix: [1, 0, 0, 1] },
-  { label: 'Quarter turn', matrix: [0, -1, 1, 0] },
-  { label: 'Stretch', matrix: [1.8, 0, 0, 0.6] },
-  { label: 'Reflect', matrix: [1, 0, 0, -1] },
-  { label: 'Shear', matrix: [1, 1, 0, 1] },
-  { label: 'Project', matrix: [1, 0, 0, 0] },
+  { label: 'Identidade', matrix: [1, 0, 0, 1] },
+  { label: 'Quarto de volta', matrix: [0, -1, 1, 0] },
+  { label: 'Esticar', matrix: [1.8, 0, 0, 0.6] },
+  { label: 'Refletir', matrix: [1, 0, 0, -1] },
+  { label: 'Cisalhamento', matrix: [1, 1, 0, 1] },
+  { label: 'Projetar', matrix: [1, 0, 0, 0] },
 ]
 
 /** Shared chip shape, so a display toggle, a preset and the step control look
@@ -396,20 +396,20 @@ export default function MatrixTransform2D({ params, title, caption }: TemplatePr
   }
 
   const note = (() => {
-    if (t >= 1 && shape === 'singular') return 'det A = 0: the plane collapses to a line'
-    if (t < 1 && movingShape === 'singular') return 'M(t) is singular: the plane is a line here'
+    if (t >= 1 && shape === 'singular') return 'det A = 0: o plano colapsa em uma reta'
+    if (t < 1 && movingShape === 'singular') return 'M(t) é singular: o plano é uma reta aqui'
     if (t >= 1 && shape === 'pixel') return `det A = ${fmt(determinant, 4)}: too thin to fill, still invertible`
-    if (offscreen) return 'an arrow leaves the window'
+    if (offscreen) return 'uma seta sai da janela'
     return ''
   })()
 
   return (
     <FigureFrame
-      title={title ?? 'Matrix as a transformation'}
-      hint="Drag a knob to rewrite a column, or type A below. The green knob moves v."
+      title={title ?? 'Matriz como transformação'}
+      hint="Arraste um controle para reescrever uma coluna, ou digite A abaixo. O controle verde move v."
       caption={
         caption ??
-          'The columns are the arrows, so the matrix and the picture are the same fact. The area of the shaded square is |det A|. A⁻¹ exists exactly when det A ≠ 0, even when the image is too thin to see.'
+          'As colunas são as setas, então a matriz e a figura são o mesmo fato. A área do quadrado sombreado é |det A|. A⁻¹ existe exatamente quando det A ≠ 0, mesmo quando a imagem é fina demais para ver.'
       }
       onReset={reset}
       readout={[
@@ -419,17 +419,17 @@ export default function MatrixTransform2D({ params, title, caption }: TemplatePr
           label: 'A⁻¹',
           value: inv
             ? `[[${fmt(inv[0][0])},${fmt(inv[0][1])}],[${fmt(inv[1][0])},${fmt(inv[1][1])}]]`
-            : 'no inverse (singular)',
+            : 'sem inversa (singular)',
         },
-        { label: 'area', value: detText(area) },
-        { label: 'orientation', value: orientation },
-        { label: 'unit square', value: describeCollapse(shape, area) },
+        { label: 'área', value: detText(area) },
+        { label: 'orientação', value: orientation },
+        { label: 'quadrado unitário', value: describeCollapse(shape, area) },
         { label: 'v', value: fmtVec(vector) },
         { label: 'Av', value: fmtVec(mid) },
         // The same product written as a combination of A's columns. The arrows
         // show the two scaled columns and their sum; this states the equation, so
         // a reader does not have to infer it from the picture.
-        { label: 'columns', value: `Av = ${fmt(vector[0])}·(${fmt(a1[0])}, ${fmt(a1[1])}) + ${fmt(vector[1])}·(${fmt(a2[0])}, ${fmt(a2[1])})` },
+        { label: 'colunas', value: `Av = ${fmt(vector[0])}·(${fmt(a1[0])}, ${fmt(a1[1])}) + ${fmt(vector[1])}·(${fmt(a2[0])}, ${fmt(a2[1])})` },
         ...(composed
           ? [
               { label: 'BA', value: `[[${fmt(composed[0][0])}, ${fmt(composed[0][1])}], [${fmt(composed[1][0])}, ${fmt(composed[1][1])}]]` },
@@ -455,7 +455,7 @@ export default function MatrixTransform2D({ params, title, caption }: TemplatePr
 
       {then && (
         <div className="mt-2 space-y-1">
-          <p className="font-mono text-[10px] text-mathua-muted">then B, applied after A</p>
+          <p className="font-mono text-[10px] text-mathua-muted">então B, aplicada após A</p>
           <div className="grid grid-cols-2 gap-2">
             <NumberField label="a₂" value={then[0]} onChange={(v) => setEntry('b', 0, v)} />
             <NumberField label="b₂" value={then[1]} onChange={(v) => setEntry('b', 1, v)} />
@@ -470,7 +470,7 @@ export default function MatrixTransform2D({ params, title, caption }: TemplatePr
         className="mx-auto mt-2 block h-auto w-full max-w-[420px] touch-none font-mono"
         style={{ touchAction: 'none', cursor: hovered ? 'grab' : 'default' }}
         role="img"
-        aria-label="A matrix acting on the plane, its two columns draggable"
+        aria-label="Uma matriz agindo no plano, suas duas colunas arrastáveis"
         onPointerDown={(event) => {
           const [px, py] = local(event)
           const target = pick(px, py)
@@ -636,15 +636,15 @@ export default function MatrixTransform2D({ params, title, caption }: TemplatePr
       </svg>
 
       <div className="mt-2 flex flex-wrap items-center gap-1.5">
-        <button type="button" aria-pressed={showGrid} aria-label="Show the reference grid" onClick={() => setShowGrid(!showGrid)} className={chip(showGrid)}>
-          Grid
+        <button type="button" aria-pressed={showGrid} aria-label="Mostrar a grade de referência" onClick={() => setShowGrid(!showGrid)} className={chip(showGrid)}>
+          Grade
         </button>
-        <button type="button" aria-pressed={showWarp} aria-label="Show the plane that A produces" onClick={() => setShowWarp(!showWarp)} className={chip(showWarp)}>
-          Warp
+        <button type="button" aria-pressed={showWarp} aria-label="Mostrar o plano que A produz" onClick={() => setShowWarp(!showWarp)} className={chip(showWarp)}>
+          Deformar
         </button>
         <button
           type="button"
-          aria-label={playing ? 'Pause' : 'Play'}
+          aria-label={playing ? 'Pausar' : 'Reproduzir'}
           onClick={() => {
             if (playing) {
               setPlaying(false)
@@ -655,21 +655,21 @@ export default function MatrixTransform2D({ params, title, caption }: TemplatePr
           }}
           className={chip(playing)}
         >
-          {playing ? 'Pause' : 'Play'}
+          {playing ? 'Pausar' : 'Reproduzir'}
         </button>
-        <button type="button" aria-label="Show A" onClick={() => { setPlaying(false); setTime(1) }} className={chip(t >= 1)}>
-          Show A
+        <button type="button" aria-label="Mostrar A" onClick={() => { setPlaying(false); setTime(1) }} className={chip(t >= 1)}>
+          Mostrar A
         </button>
         <button
           type="button"
           onClick={() => setStep((current) => (current + 1) % 4)}
           className={chip(step < 3)}
-          aria-label="Step through the combination that builds Av"
+          aria-label="Percorra a combinação que constrói Av"
         >
-          {step === 3 ? 'Rebuild Av' : 'Next term'}
+          {step === 3 ? 'Recalcular Av' : 'Próximo termo'}
         </button>
         <span className="font-mono text-[10px] text-mathua-muted">
-          {t < 1 ? `M(t), t = ${fmt(t)}` : step === 0 ? 'v only' : step === 1 ? 'x·A e₁' : step === 2 ? '+ y·A e₂' : 'Av'}
+          {t < 1 ? `M(t), t = ${fmt(t)}` : step === 0 ? 'apenas v' : step === 1 ? 'x·A e₁' : step === 2 ? '+ y·A e₂' : 'Av'}
         </span>
       </div>
 
@@ -701,9 +701,9 @@ export default function MatrixTransform2D({ params, title, caption }: TemplatePr
           not a control a learner uses mid-drag, and the select states which preset,
           if any, is current. */}
       <div className="mt-2 flex items-center gap-1.5">
-        <span className="font-mono text-[10px] text-mathua-muted">Preset</span>
+        <span className="font-mono text-[10px] text-mathua-muted">Predefinição</span>
         <select
-          aria-label="Preset matrix"
+          aria-label="Matriz predefinida"
           value={PRESETS.find((preset) => preset.matrix.every((value, index) => Math.abs(value - matrix[index]) < 1e-9))?.label ?? ''}
           onChange={(event) => {
             const preset = PRESETS.find((item) => item.label === event.target.value)
@@ -712,7 +712,7 @@ export default function MatrixTransform2D({ params, title, caption }: TemplatePr
           }}
           className="h-7 border border-mathua-border bg-transparent px-1 font-mono text-[10px] text-mathua-secondary"
         >
-          {!PRESETS.some((preset) => preset.matrix.every((value, index) => Math.abs(value - matrix[index]) < 1e-9)) && <option value="">Custom</option>}
+          {!PRESETS.some((preset) => preset.matrix.every((value, index) => Math.abs(value - matrix[index]) < 1e-9)) && <option value="">Personalizado</option>}
           {PRESETS.map((preset) => (
             <option key={preset.label} value={preset.label}>
               {preset.label}

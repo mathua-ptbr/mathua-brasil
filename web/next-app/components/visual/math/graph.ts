@@ -148,7 +148,7 @@ function treeEdge(edge: GraphEdge): GraphEdge {
 }
 
 export function breadthFirst(graph: Graph, start: GraphNodeId): TraversalResult {
-  if (!findNode(graph, start)) return { order: [], tree: [], status: 'invalid', note: 'The start node is not in the graph.' }
+  if (!findNode(graph, start)) return { order: [], tree: [], status: 'invalid', note: 'O nó inicial não está no grafo.' }
   const seen = new Set<GraphNodeId>([start])
   const queue: Array<{ node: GraphNodeId; layer: number }> = [{ node: start, layer: 0 }]
   const order: TraversalStep[] = []
@@ -168,12 +168,12 @@ export function breadthFirst(graph: Graph, start: GraphNodeId): TraversalResult 
     order,
     tree,
     status: disconnected ? 'disconnected' : 'ok',
-    note: disconnected ? 'The graph is not connected from this start node.' : undefined,
+    note: disconnected ? 'O grafo não é conexo a partir deste nó inicial.' : undefined,
   }
 }
 
 export function depthFirst(graph: Graph, start: GraphNodeId): TraversalResult {
-  if (!findNode(graph, start)) return { order: [], tree: [], status: 'invalid', note: 'The start node is not in the graph.' }
+  if (!findNode(graph, start)) return { order: [], tree: [], status: 'invalid', note: 'O nó inicial não está no grafo.' }
   const seen = new Set<GraphNodeId>()
   const order: TraversalStep[] = []
   const tree: GraphEdge[] = []
@@ -192,12 +192,12 @@ export function depthFirst(graph: Graph, start: GraphNodeId): TraversalResult {
     order,
     tree,
     status: disconnected ? 'disconnected' : 'ok',
-    note: disconnected ? 'The graph is not connected from this start node.' : undefined,
+    note: disconnected ? 'O grafo não é conexo a partir deste nó inicial.' : undefined,
   }
 }
 
 export function dijkstra(graph: Graph, start: GraphNodeId): TraversalResult {
-  if (!findNode(graph, start)) return { order: [], tree: [], status: 'invalid', note: 'The start node is not in the graph.' }
+  if (!findNode(graph, start)) return { order: [], tree: [], status: 'invalid', note: 'O nó inicial não está no grafo.' }
   const distances: Record<GraphNodeId, number> = {}
   for (const node of graph.nodes) distances[node.id] = Infinity
   distances[start] = 0
@@ -229,7 +229,7 @@ export function dijkstra(graph: Graph, start: GraphNodeId): TraversalResult {
     tree,
     distances,
     status: disconnected ? 'disconnected' : 'ok',
-    note: disconnected ? 'Some nodes are unreachable from this start node.' : undefined,
+    note: disconnected ? 'Alguns nós são inalcançáveis a partir deste nó inicial.' : undefined,
   }
 }
 
@@ -262,7 +262,7 @@ export function kruskal(graph: Graph): TraversalResult {
     order: tree.map((edge, index) => ({ node: edge.to, order: index, via: edge.from })),
     tree,
     status: connected ? 'ok' : 'disconnected',
-    note: connected ? undefined : 'No spanning tree covers every node.',
+    note: connected ? undefined : 'Nenhuma árvore geradora cobre todos os nós.',
   }
 }
 
@@ -290,7 +290,7 @@ export function topologicalSort(graph: Graph): TraversalResult {
     }
   }
   if (order.length !== graph.nodes.length) {
-    return { order, tree: [], status: 'invalid', note: 'The graph contains a directed cycle, so no topological order exists.' }
+    return { order, tree: [], status: 'invalid', note: 'O grafo contém um ciclo orientado, então não existe ordem topológica.' }
   }
   return { order, tree: [], status: 'ok' }
 }
@@ -298,7 +298,7 @@ export function topologicalSort(graph: Graph): TraversalResult {
 /** Edmonds–Karp maximum flow. Edge weights are capacities. */
 export function maxFlow(graph: Graph, source: GraphNodeId, sink: GraphNodeId): TraversalResult {
   if (!findNode(graph, source) || !findNode(graph, sink) || source === sink) {
-    return { order: [], tree: [], status: 'invalid', note: 'Choose two distinct vertices in the graph.' }
+    return { order: [], tree: [], status: 'invalid', note: 'Escolha dois vértices distintos no grafo.' }
   }
   const ids = graph.nodes.map((node) => node.id)
   const indexOf = new Map(ids.map((id, index) => [id, index]))
@@ -439,7 +439,7 @@ export function bipartiteCheck(graph: Graph): TraversalResult {
             order: graph.nodes.map((item, index) => ({ node: item.id, order: index })),
             tree: [],
             status: 'invalid',
-            note: 'Two neighbours received the same colour, so no bipartition exists.',
+            note: 'Dois vizinhos receberam a mesma cor, então não existe bipartição.',
           }
         }
       }

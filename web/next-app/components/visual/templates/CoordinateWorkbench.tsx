@@ -19,8 +19,8 @@ const EXTENT = 5
 type Mode = 'measure' | 'intersect'
 
 const MODE_OPTIONS: Array<{ value: Mode; label: string }> = [
-  { value: 'measure', label: 'Distance and midpoint' },
-  { value: 'intersect', label: 'Two lines meet' },
+  { value: 'measure', label: 'Distância e ponto médio' },
+  { value: 'intersect', label: 'Duas retas se encontram' },
 ]
 
 /** A minus sign for display, because the ASCII hyphen reads as a dash in prose. */
@@ -137,20 +137,20 @@ export default function CoordinateWorkbench({ params, title, caption }: Template
     }
     if (!line1 || !meet) {
       return [
-        'A and B are the same point, so they do not determine a line.',
-        `line 2: ${lineText(line2)} (through C with slope ${num(slope)})`,
-        'Move A or B apart to get a line through two points.',
+        'A e B são o mesmo ponto, então não determinam uma reta.',
+        `reta 2: ${lineText(line2)} (passando por C com inclinação ${num(slope)})`,
+        'Afaste A e B para obter uma reta por dois pontos.',
       ]
     }
-    const second = `line 2: ${lineText(line2)} (through C with slope ${num(slope)})`
-    const first = `line 1: ${lineText(line1)} (through A and B)`
+    const second = `reta 2: ${lineText(line2)} (passando por C com inclinação ${num(slope)})`
+    const first = `reta 1: ${lineText(line1)} (passando por A e B)`
     if (meet.kind === 'parallel') {
-      return [first, second, 'Same slope, different intercept: no point is shared.']
+      return [first, second, 'Mesma inclinação, coeficientes lineares diferentes: não há ponto em comum.']
     }
     if (meet.kind === 'coincident') {
-      return [first, second, 'The equations describe one line, so every point on it is shared.']
+      return [first, second, 'As equações descrevem a mesma reta, então todos os seus pontos são compartilhados.']
     }
-    return [first, second, `Shared point: (${num(meet.x)}, ${num(meet.y)})`]
+    return [first, second, `Ponto em comum: (${num(meet.x)}; ${num(meet.y)})`]
   }, [mode, a, b, slope, d, m, line1, line2, meet])
 
   const readout =
@@ -160,25 +160,25 @@ export default function CoordinateWorkbench({ params, title, caption }: Template
           { label: 'B', value: `(${fmt(b[0])}, ${fmt(b[1])})` },
           { label: 'Δx', value: fmt(b[0] - a[0]) },
           { label: 'Δy', value: fmt(b[1] - a[1]) },
-          { label: 'distance', value: fmt(d, 3) },
-          { label: 'midpoint', value: `(${fmt(m[0])}, ${fmt(m[1])})` },
+          { label: 'distância', value: fmt(d, 3) },
+          { label: 'ponto médio', value: `(${fmt(m[0])}, ${fmt(m[1])})` },
         ]
       : [
-          { label: 'line 1', value: line1 ? lineText(line1) : 'undefined' },
-          { label: 'line 2', value: lineText(line2) },
+          { label: 'reta 1', value: line1 ? lineText(line1) : 'indefinido' },
+          { label: 'reta 2', value: lineText(line2) },
           {
-            label: 'intersection',
+            label: 'interseção',
             value: !meet
-              ? 'undefined'
+              ? 'indefinido'
               : meet.kind === 'point'
                 ? `(${fmt(meet.x)}, ${fmt(meet.y)})`
                 : meet.kind === 'parallel'
-                  ? 'none'
-                  : 'all shared',
+                  ? 'nenhum'
+                  : 'todos compartilhados',
           },
           {
             label: 'status',
-            value: !meet ? 'undefined' : meet.kind === 'point' ? 'meets' : meet.kind === 'parallel' ? 'parallel' : 'coincident',
+            value: !meet ? 'indefinido' : meet.kind === 'point' ? 'encontra' : meet.kind === 'parallel' ? 'paralela' : 'coincidentes',
           },
         ]
 
@@ -197,11 +197,11 @@ export default function CoordinateWorkbench({ params, title, caption }: Template
 
   return (
     <FigureFrame
-      title={title ?? 'Points, distances and lines on the plane'}
-      hint="Drag a point, or choose one and type its coordinates. The working below follows the drawing."
+      title={title ?? 'Pontos, distâncias e retas no plano'}
+      hint="Arraste um ponto, ou escolha um e digite suas coordenadas. O cálculo abaixo acompanha o desenho."
       caption={
         caption ??
-        'The distance is the hypotenuse of the horizontal and vertical gaps, and the midpoint is their average. Two lines meet unless their slopes agree, in which case they are parallel or the same line.'
+        'A distância é a hipotenusa das diferenças horizontal e vertical, e o ponto médio é a média delas. Duas retas se encontram a menos que suas inclinações coincidam, caso em que são paralelas ou a mesma reta.'
       }
       onReset={reset}
       readout={readout}
@@ -212,7 +212,7 @@ export default function CoordinateWorkbench({ params, title, caption }: Template
         className="mx-auto block h-auto w-full max-w-[420px] cursor-grab font-mono active:cursor-grabbing"
         style={{ touchAction: 'none' }}
         role="img"
-        aria-label="Points, segments and lines on a coordinate plane"
+        aria-label="Pontos, segmentos e retas em um plano cartesiano"
       >
         <defs>
           <clipPath id={`${uid}-plot`}>
@@ -267,17 +267,17 @@ export default function CoordinateWorkbench({ params, title, caption }: Template
               {meet?.kind === 'point' && meetVisible && <circle cx={X(meet.x)} cy={Y(meet.y)} r="5" fill="var(--accent-green)" />}
               {meet?.kind === 'point' && !meetVisible && (
                 <text x={cx} y={PAD + 12} textAnchor="middle" fontSize="10" fill="var(--accent-teal)" stroke="var(--bg)" strokeWidth="3" paintOrder="stroke">
-                  meets outside this window
+                  encontra fora desta janela
                 </text>
               )}
               {!meet && (
                 <text x={cx} y={PAD + 12} textAnchor="middle" fontSize="10" fill="var(--accent-red)" stroke="var(--bg)" strokeWidth="3" paintOrder="stroke">
-                  A and B coincide: no line
+                  A e B coincidem: nenhuma reta
                 </text>
               )}
               {meet && meet.kind !== 'point' && (
                 <text x={cx} y={PAD + 12} textAnchor="middle" fontSize="10" fill="var(--accent-red)" stroke="var(--bg)" strokeWidth="3" paintOrder="stroke">
-                  {meet.kind === 'parallel' ? 'parallel: no shared point' : 'coincident: every point shared'}
+                  {meet.kind === 'parallel' ? 'paralela: nenhum ponto em comum' : 'coincidentes: todos os pontos compartilhados'}
                 </text>
               )}
             </>
@@ -303,9 +303,9 @@ export default function CoordinateWorkbench({ params, title, caption }: Template
       </div>
 
       <div className="mt-3 space-y-2">
-        <Select label="Mode" value={mode} options={MODE_OPTIONS} onChange={(v) => setMode(v as Mode)} />
+        <Select label="Moda" value={mode} options={MODE_OPTIONS} onChange={(v) => setMode(v as Mode)} />
         <Select
-          label="Point"
+          label="Ponto"
           value={String(selected)}
           options={labels.map((label, i) => ({ value: String(i), label }))}
           onChange={(v) => setSelected(Number(v))}
@@ -314,7 +314,7 @@ export default function CoordinateWorkbench({ params, title, caption }: Template
           <NumberField label="x" value={points[selected][0]} min={-4.5} max={4.5} onChange={(v) => editCoordinate(0, v)} />
           <NumberField label="y" value={points[selected][1]} min={-4.5} max={4.5} onChange={(v) => editCoordinate(1, v)} />
         </div>
-        {mode === 'intersect' && <Slider label="slope" value={slope} min={-3} max={3} step={0.1} onChange={setSlope} />}
+        {mode === 'intersect' && <Slider label="inclinação" value={slope} min={-3} max={3} step={0.1} onChange={setSlope} />}
       </div>
     </FigureFrame>
   )

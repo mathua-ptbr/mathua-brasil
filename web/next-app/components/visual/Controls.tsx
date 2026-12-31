@@ -65,7 +65,7 @@ function Stepper({ id, label, value, min, max, step, onChange, className }: Step
   }
   return (
     <div className={`flex items-stretch ${className ?? ''}`}>
-      <StepButton label={`Decrease ${label}`} onClick={() => commit(value - step)} disabled={value <= min}>
+      <StepButton label={`Decréscimo ${label}`} onClick={() => commit(value - step)} disabled={value <= min}>
         −
       </StepButton>
       <Input
@@ -75,11 +75,11 @@ function Stepper({ id, label, value, min, max, step, onChange, className }: Step
         min={min}
         max={max}
         step={step}
-        aria-label={id ? undefined : `${label} value`}
+        aria-label={id ? undefined : `${label} valor`}
         onChange={(e) => commit(Number(e.target.value))}
         className={`${numeral} ${noSpinner} w-14 rounded-none border-x-0`}
       />
-      <StepButton label={`Increase ${label}`} onClick={() => commit(value + step)} disabled={value >= max}>
+      <StepButton label={`Aumentar ${label}`} onClick={() => commit(value + step)} disabled={value >= max}>
         +
       </StepButton>
     </div>

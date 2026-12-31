@@ -40,33 +40,33 @@ export default function ModelFit({ params, title, caption }: TemplateProps) {
 
   return (
     <FigureFrame
-      title={title ?? 'Fit a line by decreasing its loss'}
-      hint="Each step uses the exact gradient of the mean squared error. The line and the loss are the values after the chosen number of steps."
+      title={title ?? 'Ajuste uma reta diminuindo sua perda'}
+      hint="Cada passo usa o gradiente exato do erro quadrático médio. A linha e a perda são os valores após o número escolhido de passos."
       caption={
         caption ??
-        'The regression mode starts at slope 0 and intercept 0 and records every gradient step. The logistic mode applies the sigmoid to w x + b, so its output is a probability rather than a class label.'
+        'O modo de regressão começa com inclinação 0 e intercepto 0 e registra cada passo do gradiente. O modo logístico aplica a sigmoide a w x + b, então sua saída é uma probabilidade em vez de um rótulo de classe.'
       }
       onReset={reset}
       readout={[
-        { label: 'model', value: mode === 'regression' ? 'linear regression' : 'logistic regression' },
+        { label: 'modelo', value: mode === 'regression' ? 'regressão linear' : 'regressão logística' },
         {
-          label: mode === 'regression' ? 'line' : 'score',
+          label: mode === 'regression' ? 'reta' : 'escore',
           value: mode === 'regression' && last ? `y = ${fmt(last.slope, 3)}x + ${fmt(last.intercept, 3)}` : `2x + ${fmt(threshold, 2)}`,
         },
         {
-          label: mode === 'regression' ? 'MSE' : 'probability at x = 1',
+          label: mode === 'regression' ? 'MSE' : 'probabilidade em x = 1',
           value: mode === 'regression' && last ? fmt(last.loss, 4) : fmt(probability, 4),
         },
-        { label: 'steps', value: mode === 'regression' ? String(fit.steps.length) : '—' },
-        { label: 'gradient', value: mode === 'regression' && last ? `(${fmt(last.gradSlope, 3)}, ${fmt(last.gradIntercept, 3)})` : '—' },
-        { label: 'status', value: mode === 'regression' ? fit.status : probability > 0.5 ? 'positive class' : 'negative class' },
+        { label: 'passos', value: mode === 'regression' ? String(fit.steps.length) : '—' },
+        { label: 'gradiente', value: mode === 'regression' && last ? `(${fmt(last.gradSlope, 3)}, ${fmt(last.gradIntercept, 3)})` : '—' },
+        { label: 'status', value: mode === 'regression' ? fit.status : probability > 0.5 ? 'classe positiva' : 'classe negativa' },
       ]}
     >
       <svg
         viewBox={`0 0 ${W} ${H}`}
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         role="img"
-        aria-label={mode === 'regression' ? 'Least squares regression line and data' : 'Logistic probability curve'}
+        aria-label={mode === 'regression' ? 'Reta de regressão por mínimos quadrados e dados' : 'Curva de probabilidade logística'}
       >
         {mode === 'regression' ? (
           <>
@@ -109,21 +109,21 @@ export default function ModelFit({ params, title, caption }: TemplateProps) {
 
       <div className="mt-3 space-y-2">
         <select
-          aria-label="Model"
+          aria-label="Modelo"
           value={mode}
           onChange={(event) => setMode(event.target.value as typeof mode)}
           className="h-8 w-full border border-mathua-border bg-transparent px-2 font-mono text-[11px]"
         >
-          <option value="regression">Linear regression</option>
-          <option value="logistic">Logistic regression</option>
+          <option value="regression">Regressão linear</option>
+          <option value="logistic">Regressão logística</option>
         </select>
         {mode === 'regression' ? (
           <div className="grid grid-cols-1 gap-2">
-            <Slider label="Learning rate" value={rate} min={0.01} max={0.5} step={0.01} onChange={setRate} />
-            <Slider label="Steps" value={steps} min={1} max={20} step={1} onChange={setSteps} />
+            <Slider label="Taxa de aprendizado" value={rate} min={0.01} max={0.5} step={0.01} onChange={setRate} />
+            <Slider label="Passos" value={steps} min={1} max={20} step={1} onChange={setSteps} />
           </div>
         ) : (
-          <Slider label="Bias b" value={threshold} min={-2} max={2} step={0.1} onChange={setThreshold} />
+          <Slider label="Viés b" value={threshold} min={-2} max={2} step={0.1} onChange={setThreshold} />
         )}
       </div>
     </FigureFrame>

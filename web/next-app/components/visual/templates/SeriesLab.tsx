@@ -59,35 +59,35 @@ export default function SeriesLab({ params, title, caption }: TemplateProps) {
 
   return (
     <FigureFrame
-      title={title ?? 'The terms decide, the partial sums show'}
-      hint="Add terms. A convergent series settles near its dashed limit. A divergent one can look flat for a while and then keep climbing, so read the ratio beside the curve."
+      title={title ?? 'Os termos decidem, as somas parciais mostram'}
+      hint="Adicione termos. Uma série convergente se estabiliza perto de seu limite tracejado. Uma divergente pode parecer plana por um tempo e depois continuar subindo, então leia a razão ao lado da curva."
       caption={
         caption ??
-        'The upper bars are the terms, with the sign carried by direction. The lower curve is the running sum after each term. A convergent series heads for the dashed line. The harmonic sums look flat over a short window and still grow without bound, so the test decides, not the eye.'
+        'As barras superiores são os termos, com o sinal indicado pela direção. A curva inferior é a soma acumulada após cada termo. Uma série convergente se aproxima da linha tracejada. As somas harmônicas parecem planas em uma janela curta e ainda crescem sem limite, então o teste decide, não o olho.'
       }
       onReset={reset}
       readout={[
-        { label: 'series', value: SUM_LABELS[kind] },
+        { label: 'série', value: SUM_LABELS[kind] },
         { label: 'status', value: status },
-        { label: 'limit', value: Number.isFinite(limit) ? fmt(limit, 5) : 'no finite limit' },
-        { label: 'terms shown', value: String(count) },
-        { label: 'last term', value: fmt(terms[terms.length - 1], 5) },
-        { label: 'partial sum', value: fmt(total, 5) },
+        { label: 'limite', value: Number.isFinite(limit) ? fmt(limit, 5) : 'sem limite finito' },
+        { label: 'termos exibidos', value: String(count) },
+        { label: 'último termo', value: fmt(terms[terms.length - 1], 5) },
+        { label: 'soma parcial', value: fmt(total, 5) },
         {
-          label: 'gap to limit',
+          label: 'distância até o limite',
           value: Number.isFinite(limit) ? fmt(Math.abs(limit - total), 5) : '—',
         },
-        { label: 'ratio |aₙ₊₁/aₙ|', value: fmt(ratio, 4) },
+        { label: 'razão |aₙ₊₁/aₙ|', value: fmt(ratio, 4) },
       ]}
     >
       <svg
         viewBox={`0 0 ${W} ${H}`}
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         role="img"
-        aria-label={`Terms and partial sums of the ${SUM_NAMES[kind]} series over ${count} terms`}
+        aria-label={`Termos e somas parciais da ${SUM_NAMES[kind]} série sobre ${count} termos`}
       >
         <text x={PAD} y={TERM_TOP - 8} fontSize="9" fill="var(--text-muted)">
-          terms aₖ
+          termos aₖ
         </text>
         <line x1={PAD} x2={W - PAD} y1={TY(0)} y2={TY(0)} stroke="var(--text-muted)" strokeWidth="0.8" />
         <XAxisTicks ticks={[1, Math.round(count / 2), count]} scale={X} at={SUM_BOTTOM} />
@@ -110,7 +110,7 @@ export default function SeriesLab({ params, title, caption }: TemplateProps) {
         })}
 
         <text x={PAD} y={SUM_TOP - 8} fontSize="9" fill="var(--text-muted)">
-          partial sums Sₙ
+          somas parciais Sₙ
         </text>
         <line x1={PAD} x2={W - PAD} y1={SY(0)} y2={SY(0)} stroke="var(--text-muted)" strokeWidth="0.8" />
         {Number.isFinite(limit) && limit <= upper ? (
@@ -125,7 +125,7 @@ export default function SeriesLab({ params, title, caption }: TemplateProps) {
               strokeDasharray="4 3"
             />
             <text x={W - PAD} y={SY(limit) - 4} textAnchor="end" fontSize="8" fill="var(--accent-teal)">
-              limit {fmt(limit, 4)}
+              limite {fmt(limit, 4)}
             </text>
           </>
         ) : null}
@@ -143,11 +143,11 @@ export default function SeriesLab({ params, title, caption }: TemplateProps) {
       <div className="mt-3 grid grid-cols-1 gap-2">
         <div className="flex items-center gap-2">
           <label htmlFor="series-kind" className="w-20 shrink-0 font-mono text-[10px] text-mathua-muted">
-            Series
+            Série
           </label>
           <select
             id="series-kind"
-            aria-label="Series"
+            aria-label="Série"
             value={kind}
             onChange={(event) => setKind(event.target.value as SumKind)}
             className="h-7 min-w-0 flex-1 border border-mathua-border bg-transparent px-1 font-mono text-[10px] text-mathua-secondary"
@@ -159,7 +159,7 @@ export default function SeriesLab({ params, title, caption }: TemplateProps) {
             ))}
           </select>
         </div>
-        <Slider label="Terms" value={count} min={2} max={40} step={1} onChange={setCount} />
+        <Slider label="Termos" value={count} min={2} max={40} step={1} onChange={setCount} />
       </div>
     </FigureFrame>
   )

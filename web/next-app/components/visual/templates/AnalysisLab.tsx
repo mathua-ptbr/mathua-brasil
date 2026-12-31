@@ -52,38 +52,38 @@ export default function AnalysisLab({ params, title, caption }: TemplateProps) {
 
   return (
     <FigureFrame
-      title={title ?? 'Make the epsilon explicit'}
-      hint="The band is the actual epsilon-neighbourhood of the limit. The threshold is the first index after which every later term stays inside it."
+      title={title ?? 'Torne o epsilon explícito'}
+      hint="A faixa é a vizinhança épsilon real do limite. O limiar é o primeiro índice após o qual todo termo seguinte permanece dentro dela."
       caption={
         caption ??
-        'A sequence converges when every epsilon band eventually contains the whole tail. The metric mode changes the distance formula itself, so the ball is an L1, L2 or L∞ ball rather than the same picture relabelled.'
+        'Uma sequência converge quando toda faixa épsilon eventualmente contém toda a cauda. O modo métrico muda a própria fórmula de distância, então a bola é uma bola L1, L2 ou L∞ em vez da mesma figura renomeada.'
       }
       onReset={reset}
       readout={[
-        { label: 'mode', value: mode },
-        { label: 'object', value: mode === 'metric' ? `${metric} ball` : `${spec.formula}` },
-        { label: 'limit', value: mode === 'metric' ? '—' : fmt(spec.limit, 4) },
-        { label: 'epsilon', value: mode === 'metric' ? fmt(radius, 2) : fmt(epsilon, 2) },
+        { label: 'moda', value: mode },
+        { label: 'objeto', value: mode === 'metric' ? `${metric} bola` : `${spec.formula}` },
+        { label: 'limite', value: mode === 'metric' ? '—' : fmt(spec.limit, 4) },
+        { label: 'épsilon', value: mode === 'metric' ? fmt(radius, 2) : fmt(epsilon, 2) },
         {
-          label: 'threshold',
-          value: mode === 'metric' ? String(ball.pointsInside) : view.threshold === null ? 'not reached in 30 terms' : String(view.threshold),
+          label: 'limiar',
+          value: mode === 'metric' ? String(ball.pointsInside) : view.threshold === null ? 'não alcançado em 30 termos' : String(view.threshold),
         },
         {
-          label: 'tail distance',
+          label: 'distância da cauda',
           value: mode === 'metric' ? '—' : view.tailDistance === null ? '—' : fmt(view.tailDistance, 4),
         },
         {
-          label: 'inside',
-          value: mode === 'metric' ? `${ball.pointsInside} lattice points` : view.within ? 'the last term is inside' : 'the last term is outside',
+          label: 'dentro',
+          value: mode === 'metric' ? `${ball.pointsInside} pontos da rede` : view.within ? 'o último termo está dentro' : 'o último termo está fora',
         },
-        { label: 'series tail', value: mode === 'sequence' ? fmt(sums[sums.length - 1], 4) : '—' },
+        { label: 'cauda da série', value: mode === 'sequence' ? fmt(sums[sums.length - 1], 4) : '—' },
       ]}
     >
       <svg
         viewBox={`0 0 ${W} ${H}`}
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         role="img"
-        aria-label={mode === 'metric' ? `${metric} ball of radius ${fmt(radius, 2)}` : `${spec.label} with an epsilon band`}
+        aria-label={mode === 'metric' ? `${metric} bola de raio ${fmt(radius, 2)}` : `${spec.label} com uma faixa épsilon`}
       >
         {mode === 'metric' ? (
           <>
@@ -129,33 +129,33 @@ export default function AnalysisLab({ params, title, caption }: TemplateProps) {
 
       <div className="mt-3 space-y-2">
         <select
-          aria-label="Model"
+          aria-label="Modelo"
           value={mode}
           onChange={(event) => setMode(event.target.value as typeof mode)}
           className="h-8 w-full border border-mathua-border bg-transparent px-2 font-mono text-[11px]"
         >
-          <option value="sequence">Sequence</option>
-          <option value="series">Partial sums</option>
-          <option value="metric">Metric ball</option>
+          <option value="sequence">Sequência</option>
+          <option value="series">Somas parciais</option>
+          <option value="metric">Bola métrica</option>
         </select>
         {mode === 'metric' ? (
           <div className="grid grid-cols-1 gap-2">
             <select
-              aria-label="Metric"
+              aria-label="Métrica"
               value={metric}
               onChange={(event) => setMetric(event.target.value as MetricId)}
               className="h-8 w-full border border-mathua-border bg-transparent px-2 font-mono text-[11px]"
             >
-              <option value="euclidean">Euclidean L2</option>
+              <option value="euclidean">Euclidiana L2</option>
               <option value="manhattan">Manhattan L1</option>
               <option value="chebyshev">Chebyshev L∞</option>
             </select>
-            <Slider label="Radius" value={radius} min={0.5} max={3} step={0.1} onChange={setRadius} />
+            <Slider label="Raio" value={radius} min={0.5} max={3} step={0.1} onChange={setRadius} />
           </div>
         ) : (
           <div className="grid grid-cols-1 gap-2">
             <select
-              aria-label="Sequence"
+              aria-label="Sequência"
               value={sequence}
               onChange={(event) => setSequence(event.target.value as SequenceId)}
               className="h-8 w-full border border-mathua-border bg-transparent px-2 font-mono text-[11px]"
@@ -166,7 +166,7 @@ export default function AnalysisLab({ params, title, caption }: TemplateProps) {
                 </option>
               ))}
             </select>
-            <Slider label="Epsilon" value={epsilon} min={0.01} max={1} step={0.01} onChange={setEpsilon} />
+            <Slider label="Épsilon" value={epsilon} min={0.01} max={1} step={0.01} onChange={setEpsilon} />
           </div>
         )}
       </div>

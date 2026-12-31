@@ -19,10 +19,10 @@ export interface TruthTable {
 }
 
 const TRUTH_EXPRESSION: Record<TruthOp, string> = {
-  and: 'P and Q',
-  or: 'P or Q',
-  implies: 'P implies Q',
-  xor: 'P xor Q',
+  and: 'P e Q',
+  or: 'P ou Q',
+  implies: 'P implica Q',
+  xor: 'P ou exclusivo Q',
 }
 
 export function truthTable(op: TruthOp): TruthTable {

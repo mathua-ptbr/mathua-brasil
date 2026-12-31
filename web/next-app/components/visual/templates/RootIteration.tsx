@@ -96,39 +96,39 @@ export default function RootIteration({ params, title, caption }: TemplateProps)
 
   return (
     <FigureFrame
-      title={title ?? 'Iteration converges to the root'}
-      hint="Change the method, the bracket or the starting guess. Bisection keeps the sign change; Newton follows the tangent to the axis."
+      title={title ?? 'A iteração converge para a raiz'}
+      hint="Mude o método, o intervalo ou o palpite inicial. A bisseção mantém a mudança de sinal; Newton segue a tangente até o eixo."
       caption={
         caption ??
-        'A numerical root is the limit of an iteration, not a guess read off the graph. Bisection halves a bracket with a sign change. Newton follows the tangent at the current guess to its x-intercept. The plotted curve is the function; the markers and lines are the actual iterations.'
+        'Uma raiz numérica é o limite de uma iteração, não um palpite lido do gráfico. A bisseção divide ao meio um intervalo com mudança de sinal. Newton segue a tangente no palpite atual até sua interseção com o eixo x. A curva traçada é a função; os marcadores e linhas são as iterações reais.'
       }
       onReset={reset}
       readout={[
-        { label: 'function', value: spec.expression },
-        { label: 'method', value: method === 'bisection' ? 'Bisection' : 'Newton' },
-        { label: 'iterations', value: String(iterations) },
-        { label: 'root estimate', value: Number.isFinite(root) ? fmt(root, 8) : '—' },
-        { label: 'exact root', value: spec.exact },
-        { label: 'error', value: Number.isFinite(error) ? fmt(error, 3) : '—' },
-        { label: 'status', value: result?.status ?? 'invalid' },
+        { label: 'função', value: spec.expression },
+        { label: 'método', value: method === 'bisection' ? 'Bisseção' : 'Newton' },
+        { label: 'iterações', value: String(iterations) },
+        { label: 'estimativa da raiz', value: Number.isFinite(root) ? fmt(root, 8) : '—' },
+        { label: 'raiz exata', value: spec.exact },
+        { label: 'erro', value: Number.isFinite(error) ? fmt(error, 3) : '—' },
+        { label: 'status', value: result?.status ?? 'inválido' },
         ...(method === 'bisection'
           ? [
-              { label: 'initial bracket', value: `[${fmt(a, 4)}, ${fmt(b, 4)}]` },
-              { label: 'bracket', value: currentBracket ? `[${fmt(currentBracket.a, 4)}, ${fmt(currentBracket.b, 4)}]` : '—' },
+              { label: 'intervalo inicial', value: `[${fmt(a, 4)}, ${fmt(b, 4)}]` },
+              { label: 'colchete', value: currentBracket ? `[${fmt(currentBracket.a, 4)}, ${fmt(currentBracket.b, 4)}]` : '—' },
               { label: 'f(a), f(b)', value: currentBracket ? `${fmt(spec.f(currentBracket.a), 3)}, ${fmt(spec.f(currentBracket.b), 3)}` : '—' },
             ]
           : [
-              { label: 'last guess', value: lastNewton ? fmt(lastNewton.x, 5) : '—' },
-              { label: 'slope', value: lastNewton ? fmt(lastNewton.slope, 3) : '—' },
+              { label: 'último palpite', value: lastNewton ? fmt(lastNewton.x, 5) : '—' },
+              { label: 'inclinação', value: lastNewton ? fmt(lastNewton.slope, 3) : '—' },
             ]),
-        ...(result?.note ? [{ label: 'note', value: result.note }] : []),
+        ...(result?.note ? [{ label: 'nota', value: result.note }] : []),
       ]}
     >
       <svg
         viewBox={`0 0 ${W} ${H}`}
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         role="img"
-        aria-label={`${method} iteration for ${spec.expression}`}
+        aria-label={`${method} iteração para ${spec.expression}`}
       >
         <defs>
           <clipPath id="root-plot">
@@ -183,7 +183,7 @@ export default function RootIteration({ params, title, caption }: TemplateProps)
                 return (
                   <g key={step.index}>
                     {Number.isFinite(tangent.slope)
-                      ? plotLine([step.x, tangent.y], [1, tangent.slope], `tangent-${step.index}`, true)
+                      ? plotLine([step.x, tangent.y], [1, tangent.slope], `tangente-${step.index}`, true)
                       : null}
                     <circle cx={X(step.x)} cy={Y(tangent.y)} r="3" fill="var(--accent-blue)" />
                     <line
@@ -231,11 +231,11 @@ export default function RootIteration({ params, title, caption }: TemplateProps)
       <div className="mt-3 space-y-2">
         <div className="flex flex-wrap items-center gap-2">
           <label className="font-mono text-[10px] text-mathua-muted" htmlFor="root-function">
-            Function
+            Função
           </label>
           <select
             id="root-function"
-            aria-label="Function"
+            aria-label="Função"
             value={fn}
             onChange={(event) => setFn(event.target.value as typeof fn)}
             className="h-7 border border-mathua-border bg-transparent px-1 font-mono text-[10px] text-mathua-secondary"
@@ -247,28 +247,28 @@ export default function RootIteration({ params, title, caption }: TemplateProps)
             ))}
           </select>
           <label className="font-mono text-[10px] text-mathua-muted" htmlFor="root-method">
-            Method
+            Método
           </label>
           <select
             id="root-method"
-            aria-label="Method"
+            aria-label="Método"
             value={method}
             onChange={(event) => setMethod(event.target.value as RootMethod)}
             className="h-7 border border-mathua-border bg-transparent px-1 font-mono text-[10px] text-mathua-secondary"
           >
-            <option value="bisection">bisection</option>
+            <option value="bisection">bisseção</option>
             <option value="newton">Newton</option>
           </select>
         </div>
 
-        <Slider label="Iterations" value={iterations} min={1} max={12} step={1} onChange={setIterations} />
+        <Slider label="Iterações" value={iterations} min={1} max={12} step={1} onChange={setIterations} />
         {method === 'bisection' ? (
           <>
             <Slider label="a" value={a} min={-3} max={3} step={0.1} onChange={setA} />
             <Slider label="b" value={b} min={-3} max={3} step={0.1} onChange={setB} />
           </>
         ) : (
-          <Slider label="start" value={start} min={-3} max={3} step={0.1} onChange={setStart} />
+          <Slider label="início" value={start} min={-3} max={3} step={0.1} onChange={setStart} />
         )}
       </div>
     </FigureFrame>

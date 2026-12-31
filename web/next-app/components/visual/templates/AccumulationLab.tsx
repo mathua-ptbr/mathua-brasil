@@ -71,29 +71,29 @@ export default function AccumulationLab({ params, title, caption }: TemplateProp
 
   return (
     <FigureFrame
-      title={title ?? 'The area function, and its derivative underneath'}
-      hint="Move x. The lower curve is the area accumulated so far, and its slope at x is the height of the upper curve there. That equality is the fundamental theorem."
+      title={title ?? 'A função área, e sua derivada abaixo'}
+      hint="Mova x. A curva inferior é a área acumulada até agora, e sua inclinação em x é a altura da curva superior ali. Essa igualdade é o teorema fundamental."
       caption={
         caption ??
-        'The shaded area is A(x), the integral of f from a to x. The lower panel plots A against x. A tangent at x has slope f(x), so differentiating the area returns the integrand.'
+        'A área sombreada é A(x), a integral de f de a até x. O painel inferior plota A em função de x. A tangente em x tem inclinação f(x), então derivar a área retorna o integrando.'
       }
       onReset={reset}
       readout={[
-        { label: 'function', value: ACC_LABELS[fn] },
-        { label: 'left end a', value: fmt(a, 2) },
-        { label: 'right end x', value: fmt(x, 2) },
-        { label: 'area A(x)', value: fmt(model.area, 4) },
+        { label: 'função', value: ACC_LABELS[fn] },
+        { label: 'extremo esquerdo a', value: fmt(a, 2) },
+        { label: 'extremo direito x', value: fmt(x, 2) },
+        { label: 'área A(x)', value: fmt(model.area, 4) },
         { label: 'f(x)', value: fmt(model.value, 4) },
-        { label: 'measured A′(x)', value: fmt(model.measured, 4) },
-        { label: 'difference', value: fmt(model.error, 8) },
-        { label: 'status', value: model.status === 'ok' ? 'theorem holds' : 'invalid input' },
+        { label: 'A′(x) medido', value: fmt(model.measured, 4) },
+        { label: 'diferença', value: fmt(model.error, 8) },
+        { label: 'status', value: model.status === 'ok' ? 'o teorema vale' : 'entrada inválida' },
       ]}
     >
       <svg
         viewBox={`0 0 ${W} ${H}`}
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         role="img"
-        aria-label={`Area under ${ACC_LABELS[fn]} from ${fmt(a, 2)} to ${fmt(x, 2)} and the area function below it`}
+        aria-label={`Área sob ${ACC_LABELS[fn]} de ${fmt(a, 2)} para ${fmt(x, 2)} e a função área abaixo dela`}
       >
         <text x={PAD} y={F_TOP - 10} fontSize="9" fill="var(--text-muted)">
           f(x)
@@ -115,7 +115,7 @@ export default function AccumulationLab({ params, title, caption }: TemplateProp
         <circle cx={X(x)} cy={FY(model.value)} r="3" fill="var(--text-primary)" />
 
         <text x={PAD} y={A_TOP - 10} fontSize="9" fill="var(--text-muted)">
-          A(x) and its tangent
+          A(x) e sua tangente
         </text>
         <line x1={PAD} x2={W - PAD} y1={AY(0)} y2={AY(0)} stroke="var(--text-muted)" strokeWidth="0.8" />
         <polyline
@@ -141,11 +141,11 @@ export default function AccumulationLab({ params, title, caption }: TemplateProp
       <div className="mt-3 grid grid-cols-1 gap-2">
         <div className="flex items-center gap-2">
           <label htmlFor="accumulation-fn" className="w-20 shrink-0 font-mono text-[10px] text-mathua-muted">
-            Function
+            Função
           </label>
           <select
             id="accumulation-fn"
-            aria-label="Function"
+            aria-label="Função"
             value={fn}
             onChange={(event) => setFn(event.target.value as AccumulationFn)}
             className="h-7 min-w-0 flex-1 border border-mathua-border bg-transparent px-1 font-mono text-[10px] text-mathua-secondary"
@@ -157,8 +157,8 @@ export default function AccumulationLab({ params, title, caption }: TemplateProp
             ))}
           </select>
         </div>
-        <Slider label="Left end a" value={a} min={0} max={2} step={0.1} onChange={setA} />
-        <Slider label="Right end x" value={x} min={0} max={3} step={0.1} onChange={setX} />
+        <Slider label="Extremo esquerdo a" value={a} min={0} max={2} step={0.1} onChange={setA} />
+        <Slider label="Extremo direito x" value={x} min={0} max={3} step={0.1} onChange={setX} />
       </div>
     </FigureFrame>
   )

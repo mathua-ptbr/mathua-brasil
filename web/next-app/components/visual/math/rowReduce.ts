@@ -66,14 +66,14 @@ export function eliminate(input: Row[]): Outcome {
       const swap = rows[col]
       rows[col] = rows[pivot]
       rows[pivot] = swap
-      steps.push({ matrix: clone(rows), description: `Swap ${label(col)} and ${label(pivot)} to put a nonzero entry in the pivot position.` })
+      steps.push({ matrix: clone(rows), description: `Trocar ${label(col)} e ${label(pivot)} para colocar uma entrada não nula na posição do pivô.` })
     }
 
     pivotColumn[col] = col
     const p = rows[col][col]
     if (Math.abs(p - 1) > EPS) {
       rows[col] = [round(rows[col][0] / p), round(rows[col][1] / p), round(rows[col][2] / p)]
-      steps.push({ matrix: clone(rows), description: `Divide ${label(col)} by ${round(p)} so the pivot becomes 1.` })
+      steps.push({ matrix: clone(rows), description: `Dividir ${label(col)} por ${round(p)} então o pivô se torna 1.` })
     }
 
     for (let r = 0; r < 2; r++) {
@@ -87,7 +87,7 @@ export function eliminate(input: Row[]): Outcome {
         ]
         steps.push({
           matrix: clone(rows),
-          description: `Replace ${label(r)} by ${label(r)} − ${round(factor)}${label(col)}. This subtracts a multiple of one equation from another, so every solution of the old pair still satisfies the new one.`,
+          description: `Substituir ${label(r)} por ${label(r)} − ${round(factor)}${label(col)}. Isso subtrai um múltiplo de uma equação de outra, então toda solução do par antigo ainda satisfaz a nova.`,
         })
       }
     }
@@ -99,7 +99,7 @@ export function eliminate(input: Row[]): Outcome {
       if (Math.abs(row[2]) > EPS) {
         return {
           kind: 'none',
-          reason: `Row ${label(rows.indexOf(row))} says 0 = ${round(row[2])}, which is false, so no pair of values satisfies both equations.`,
+          reason: `Row ${label(rows.indexOf(row))} diz 0 = ${round(row[2])}, o que é falso, então nenhum par de valores satisfaz ambas as equações.`,
           steps,
         }
       }
@@ -126,8 +126,8 @@ export function outcomeText(outcome: Outcome): string {
     case 'unique':
       return `x = ${outcome.values[0]}, y = ${outcome.values[1]}`
     case 'infinite':
-      return `infinitely many solutions: ${outcome.free.map((c) => (c === 0 ? 'x' : 'y')).join(' and ')} is free`
+      return `infinitas soluções: ${outcome.free.map((c) => (c === 0 ? 'x' : 'y')).join(' and ')} é livre`
     case 'none':
-      return 'no solution'
+      return 'sem solução'
   }
 }

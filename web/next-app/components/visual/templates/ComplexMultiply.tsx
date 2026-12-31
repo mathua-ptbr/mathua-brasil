@@ -84,13 +84,13 @@ export default function ComplexMultiply({ params, title, caption }: TemplateProp
 
   return (
     <FigureFrame
-      title={title ?? 'Complex multiplication'}
+      title={title ?? 'Multiplicação complexa'}
       caption={
         caption ??
-        'Drag either point, or edit its parts. Multiplying adds the arguments and multiplies the moduli, so the product is a rotation and a scaling of the plane.'
+        'Arraste qualquer um dos pontos, ou edite suas partes. Multiplicar soma os argumentos e multiplica os módulos, então o produto é uma rotação e uma escala do plano.'
       }
       onReset={reset}
-      hint="Drag the nearer of z and w, or type its parts."
+      hint="Arraste o mais próximo entre z e w, ou digite suas partes."
       readout={[
         { label: '|z|', value: fmt(cmod(z)) },
         { label: 'arg z', value: angleText(argZ) },
@@ -98,7 +98,7 @@ export default function ComplexMultiply({ params, title, caption }: TemplateProp
         { label: 'arg w', value: angleText(argW) },
         { label: '|zw|', value: fmt(cmod(product)) },
         { label: 'arg zw', value: angleText(argProduct) },
-        { label: 'arg sum', value: angleText(argSum) },
+        { label: 'soma dos argumentos', value: angleText(argSum) },
       ]}
     >
       <svg
@@ -107,13 +107,13 @@ export default function ComplexMultiply({ params, title, caption }: TemplateProp
         className="mx-auto block h-auto w-full max-w-[420px] cursor-grab touch-none font-mono active:cursor-grabbing"
         style={{ touchAction: 'none' }}
         role="img"
-        aria-label="Two complex numbers, their arguments and their product"
+        aria-label="Dois números complexos, seus argumentos e seu produto"
       >
         <defs>
           {[
-            ['blue', 'var(--accent-blue)'],
-            ['green', 'var(--accent-green)'],
-            ['teal', 'var(--accent-teal)'],
+            ['azul', 'var(--accent-blue)'],
+            ['verde', 'var(--accent-green)'],
+            ['verde-azulado', 'var(--accent-teal)'],
           ].map(([name, color]) => (
             <marker key={name} id={`${uid}-${name}`} markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
               <path d="M0,0 L6,3 L0,6 Z" fill={color} />
@@ -129,9 +129,9 @@ export default function ComplexMultiply({ params, title, caption }: TemplateProp
         {argW !== null && <path d={arcPath(cx, cy, radius + 10, argW)} fill="none" stroke="var(--accent-green)" strokeWidth="1" opacity="0.6" />}
         {argProduct !== null && <path d={arcPath(cx, cy, radius + 20, argProduct)} fill="none" stroke="var(--accent-teal)" strokeWidth="1" opacity="0.6" />}
 
-        {arrow([0, 0], z, 'var(--accent-blue)', 'blue')}
-        {arrow([0, 0], w, 'var(--accent-green)', 'green')}
-        {arrow([0, 0], product, 'var(--accent-teal)', 'teal')}
+        {arrow([0, 0], z, 'var(--accent-blue)', 'azul')}
+        {arrow([0, 0], w, 'var(--accent-green)', 'verde')}
+        {arrow([0, 0], product, 'var(--accent-teal)', 'verde-azulado')}
 
         <circle cx={X(z[0])} cy={Y(z[1])} r="4" fill="var(--accent-blue)" />
         <circle cx={X(w[0])} cy={Y(w[1])} r="4" fill="var(--accent-green)" />
@@ -149,7 +149,7 @@ export default function ComplexMultiply({ params, title, caption }: TemplateProp
         <NumberField label="w im" value={w[1]} onChange={(v) => setW([w[0], v])} />
       </div>
       <div className="mt-2">
-        <Toggle label="Show unit circle" checked={showUnitCircle} onChange={setShowUnitCircle} />
+        <Toggle label="Mostrar círculo unitário" checked={showUnitCircle} onChange={setShowUnitCircle} />
       </div>
     </FigureFrame>
   )

@@ -16,11 +16,11 @@ export interface OdeField {
 }
 
 export const ODE_FIELDS: OdeField[] = [
-  { id: 'exponential', label: 'Growth', equation: "y' = y" },
-  { id: 'linear', label: 'Relaxation', equation: "y' = x − y" },
-  { id: 'logistic', label: 'Logistic', equation: "y' = y(1 − y)" },
-  { id: 'oscillating', label: 'Driven decay', equation: "y' = sin(x) − y/2" },
-  { id: 'sum', label: 'Coupled growth', equation: "y' = x + y" },
+  { id: 'exponential', label: 'Crescimento', equation: "y' = y" },
+  { id: 'linear', label: 'Relaxação', equation: "y' = x − y" },
+  { id: 'logistic', label: 'Logística', equation: "y' = y(1 − y)" },
+  { id: 'oscillating', label: 'Decaimento forçado', equation: "y' = sin(x) − y/2" },
+  { id: 'sum', label: 'Crescimento acoplado', equation: "y' = x + y" },
 ]
 
 export function odeField(id: OdeFieldId): OdeField {
@@ -119,9 +119,9 @@ function march(
     steps,
     note:
       status === 'boundary'
-        ? 'The curve leaves the plotted window.'
+        ? 'A curva sai da janela plotada.'
         : status === 'diverged'
-          ? 'The numerical step stopped at a non-finite value.'
+          ? 'O passo numérico parou em um valor não finito.'
           : undefined,
   }
 }
@@ -137,10 +137,10 @@ export function integrateSlopeField(
   options: OdeIntegrationOptions,
 ): OdeTrajectory {
   if (!Number.isFinite(x0) || !Number.isFinite(y0) || !Number.isFinite(options.step) || options.step <= 0) {
-    return { points: [], status: 'invalid', steps: 0, note: 'The initial condition or step size is invalid.' }
+    return { points: [], status: 'invalid', steps: 0, note: 'A condição inicial ou o passo é inválido.' }
   }
   if (x0 < options.xMin || x0 > options.xMax || y0 < options.yMin || y0 > options.yMax) {
-    return { points: [], status: 'invalid', steps: 0, note: 'The initial condition is outside the plotted window.' }
+    return { points: [], status: 'invalid', steps: 0, note: 'A condição inicial está fora da janela plotada.' }
   }
 
   const forward = march(id, { x: x0, y: y0 }, 1, options)

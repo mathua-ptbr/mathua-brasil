@@ -148,9 +148,9 @@ export function inferenceModel(input: InferenceInput): InferenceModel {
     note,
   })
   const values = [input.df, input.alpha, input.effect, input.observed]
-  if (!values.every(Number.isFinite)) return invalid('enter finite numbers')
-  if (input.alpha <= 0 || input.alpha >= 1) return invalid('alpha must lie between 0 and 1')
-  if (input.dist === 't' && input.df < 1) return invalid('the t distribution needs at least one degree of freedom')
+  if (!values.every(Number.isFinite)) return invalid('insira números finitos')
+  if (input.alpha <= 0 || input.alpha >= 1) return invalid('alfa deve estar entre 0 e 1')
+  if (input.dist === 't' && input.df < 1) return invalid('a distribuição t precisa de pelo menos um grau de liberdade')
 
   const critical = criticalValue(input.dist, input.df, input.alpha)
   const statistic = input.observed

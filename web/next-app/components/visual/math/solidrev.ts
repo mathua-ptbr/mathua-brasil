@@ -8,9 +8,9 @@
 export type SolidMode = 'disk' | 'washer' | 'shell'
 
 export const SOLID_LABELS: Record<SolidMode, string> = {
-  disk: 'Disk',
-  washer: 'Washer',
-  shell: 'Cylindrical shell',
+  disk: 'Disco',
+  washer: 'Arruela',
+  shell: 'Casca cilíndrica',
 }
 
 export const SOLID_FORMULAS: Record<SolidMode, string> = {

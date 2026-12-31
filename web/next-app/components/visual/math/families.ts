@@ -13,8 +13,8 @@ export type Family = 'normal' | 'uniform' | 'exponential'
 
 export const FAMILY_LABELS: Record<Family, string> = {
   normal: 'Normal (0, 1)',
-  uniform: 'Uniform, width 2√3',
-  exponential: 'Exponential, rate 1',
+  uniform: 'Uniforme, largura 2√3',
+  exponential: 'Exponencial, taxa 1',
 }
 
 /** The half-width of the uniform family. √3 gives it standard deviation 1. */

@@ -23,10 +23,10 @@ const PANEL_H = 220
 const PAD = 24
 
 const PATH_OPTIONS = [
-  { value: 'circle' as const, label: 'Circle' },
-  { value: 'ellipse' as const, label: 'Ellipse' },
-  { value: 'wavy' as const, label: 'Wavy closed curve' },
-  { value: 'line' as const, label: 'Line segment' },
+  { value: 'círculo' as const, label: 'Círculo' },
+  { value: 'elipse' as const, label: 'Elipse' },
+  { value: 'ondulado' as const, label: 'Curva fechada ondulada' },
+  { value: 'reta' as const, label: 'Segmento de reta' },
 ]
 
 const FN_OPTIONS = (Object.keys(FnLabels) as ContourFn[]).map((key) => ({ value: key, label: FnLabels[key] }))
@@ -124,27 +124,27 @@ export default function ContourIntegral({ params, title, caption }: TemplateProp
 
   return (
     <FigureFrame
-      title={title ?? 'A contour integral accumulates in the plane'}
-      hint="Sweep t. The vector in the right-hand plane is the integral so far, not an area."
+      title={title ?? 'Uma integral de contorno acumula no plano'}
+      hint="Varra t. O vetor no plano à direita é a integral até agora, não uma área."
       caption={
         caption ??
-        'The left plane holds the path and its direction; the right holds the image of the path and the running value of the integral. A pole on the path makes the integral diverge. A segment and a circle are solved exactly; an ellipse and a wavy curve are minimised numerically, and the detection row says which.'
+        'O plano esquerdo contém o caminho e sua direção; o direito contém a imagem do caminho e o valor corrente da integral. Um polo sobre o caminho faz a integral divergir. Um segmento e um círculo são resolvidos exatamente; uma elipse e uma curva ondulada são minimizadas numericamente, e a linha de detecção diz qual.'
       }
       onReset={reset}
       readout={[
         { label: 'I(t)', value: formatComplex(running) },
-        { label: '|I(t)|', value: running ? fmt(Math.hypot(running[0], running[1])) : 'undefined' },
+        { label: '|I(t)|', value: running ? fmt(Math.hypot(running[0], running[1])) : 'indefinido' },
         { label: 'total', value: formatComplex(total) },
         { label: 't', value: fmt(progress, 2) },
-        { label: 'pole', value: pole.crosses ? 'on the path' : pole.certainty === 'uncertain' ? 'not found (unverified)' : 'clear' },
+        { label: 'polo', value: pole.crosses ? 'no caminho' : pole.certainty === 'uncertain' ? 'não encontrado (não verificado)' : 'limpar' },
         // A near miss of 1e-4 must not print as 0 beside a "clear" verdict, which
         // is the same mistake the basis figure made with a rounded determinant.
-        { label: 'closest', value: pole.closest >= 1e-3 ? fmt(pole.closest, 3) : pole.closest.toExponential(1) },
-        { label: 'detection', value: pole.certainty },
+        { label: 'mais próximo', value: pole.closest >= 1e-3 ? fmt(pole.closest, 3) : pole.closest.toExponential(1) },
+        { label: 'detecção', value: pole.certainty },
       ]}
     >
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-        <svg viewBox={`0 0 ${PANEL} ${PANEL_H}`} className="block h-auto w-full font-mono" role="img" aria-label="The path and its direction in the z plane">
+        <svg viewBox={`0 0 ${PANEL} ${PANEL_H}`} className="block h-auto w-full font-mono" role="img" aria-label="O caminho e sua direção no plano z">
           <line x1={PAD} y1={zY(0)} x2={PANEL - PAD} y2={zY(0)} stroke="var(--text-muted)" strokeWidth="0.8" />
           <line x1={zX(0)} y1={PAD} x2={zX(0)} y2={PANEL_H - PAD} stroke="var(--text-muted)" strokeWidth="0.8" />
 
@@ -166,11 +166,11 @@ export default function ContourIntegral({ params, title, caption }: TemplateProp
           />
           <text x={tip.x + 7} y={tip.y + 12} fontSize="9" fill="var(--accent-green)">z(t)</text>
           <text x={PAD + 2} y={PAD + 10} fontSize="9" fill="var(--text-muted)" stroke="var(--bg)" strokeWidth="3" paintOrder="stroke">
-            path, direction {direction === 1 ? '→' : '←'}
+            caminho, direção {direction === 1 ? '→' : '←'}
           </text>
         </svg>
 
-        <svg viewBox={`0 0 ${PANEL} ${PANEL_H}`} className="block h-auto w-full font-mono" role="img" aria-label="The image of the path and the accumulated integral in the w plane">
+        <svg viewBox={`0 0 ${PANEL} ${PANEL_H}`} className="block h-auto w-full font-mono" role="img" aria-label="A imagem do caminho e a integral acumulada no plano w">
           <line x1={PAD} y1={wY(0)} x2={PANEL - PAD} y2={wY(0)} stroke="var(--text-muted)" strokeWidth="0.8" />
           <line x1={wX(0)} y1={PAD} x2={wX(0)} y2={PANEL_H - PAD} stroke="var(--text-muted)" strokeWidth="0.8" />
 
@@ -216,7 +216,7 @@ export default function ContourIntegral({ params, title, caption }: TemplateProp
 
           {divergent && (
             <text x={PANEL / 2} y={PANEL_H / 2} textAnchor="middle" fontSize="10" fill="var(--accent-red)">
-              path passes through 0: no value
+              caminho passa por 0: sem valor
             </text>
           )}
 
@@ -230,13 +230,13 @@ export default function ContourIntegral({ params, title, caption }: TemplateProp
 
       <div className="mt-3 space-y-2">
         <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-          <Select label="Path" value={kind} options={PATH_OPTIONS} onChange={(value) => setKind(value as PathKind)} />
-          <Select label="Function" value={fn} options={FN_OPTIONS} onChange={(value) => setFn(value as ContourFn)} />
+          <Select label="Caminho" value={kind} options={PATH_OPTIONS} onChange={(value) => setKind(value as PathKind)} />
+          <Select label="Função" value={fn} options={FN_OPTIONS} onChange={(value) => setFn(value as ContourFn)} />
         </div>
         <Slider label="t" value={progress} min={0} max={1} step={0.005} onChange={setT} />
-        <Slider label="size" value={radius} min={0.3} max={2.5} step={0.05} onChange={setRadius} />
-        <Slider label="centre" value={centerX} min={-2} max={2} step={0.05} onChange={setCenterX} />
-        <Toggle label="Traverse backwards" checked={reverse} onChange={setReverse} />
+        <Slider label="tamanho" value={radius} min={0.3} max={2.5} step={0.05} onChange={setRadius} />
+        <Slider label="centro" value={centerX} min={-2} max={2} step={0.05} onChange={setCenterX} />
+        <Toggle label="Percorrer de trás para frente" checked={reverse} onChange={setReverse} />
       </div>
     </FigureFrame>
   )

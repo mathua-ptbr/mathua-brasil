@@ -189,54 +189,54 @@ export default function OptimizationLab({ params, title, caption }: TemplateProp
 
   return (
     <FigureFrame
-      title={title ?? 'Follow the gradient, or test a constraint'}
+      title={title ?? 'Siga o gradiente, ou teste uma restrição'}
       hint={
         mode === 'descent'
-          ? 'Change the step size and count. The path is the sequence of points the iteration computes.'
+          ? 'Mude o tamanho do passo e a contagem. O caminho é a sequência de pontos que a iteração calcula.'
           : mode === 'lagrange'
-            ? 'Slide the candidate along x + y = 2. The gradient points away from the level curves, and the derivative along the line vanishes at the optimum.'
+            ? 'Deslize o candidato ao longo de x + y = 2. O gradiente aponta para longe das curvas de nível, e a derivada ao longo da reta se anula no ótimo.'
             : mode === 'newton'
-              ? 'Each dashed line is the tangent at the current guess. Its zero is the next guess, so a flat tangent stops the iteration.'
-              : 'Drag the candidate or use its sliders. The active constraints, KKT multipliers and dual value all come from the same drawn polygon.'
+              ? 'Cada linha tracejada é a tangente na estimativa atual. Seu zero é a próxima estimativa, então uma tangente horizontal interrompe a iteração.'
+              : 'Arraste o candidato ou use seus controles deslizantes. As restrições ativas, os multiplicadores KKT e o valor dual vêm todos do mesmo polígono desenhado.'
       }
       caption={
         caption ??
-        'The contour plot is the actual objective. Each dot is one gradient step. In the feasible-region mode the shaded polygon is the intersection of the half-planes. Lagrange mode moves along x + y = 2, and Newton mode uses the tangent of f(x) = x⁴ − 3x² + x.'
+        'O gráfico de contorno é o objetivo real. Cada ponto é um passo de gradiente. No modo de região viável, o polígono sombreado é a interseção dos semiplanos. O modo Lagrange se move ao longo de x + y = 2, e o modo Newton usa a tangente de f(x) = x⁴ − 3x² + x.'
       }
       onReset={reset}
       readout={
         mode === 'descent'
           ? [
-              { label: 'objective', value: 'x² + 2y²' },
-              { label: 'start', value: `(${fmt(startX)}, ${fmt(startY)})` },
+              { label: 'objetivo', value: 'x² + 2y²' },
+              { label: 'início', value: `(${fmt(startX)}, ${fmt(startY)})` },
               {
-                label: 'gradient',
+                label: 'gradiente',
                 value: last ? `(${fmt(last.gradX)}, ${fmt(last.gradY)})` : '—',
               },
-              { label: 'value', value: last ? fmt(last.value, 3) : '—' },
-              { label: 'steps', value: String(run.points.length) },
+              { label: 'valor', value: last ? fmt(last.value, 3) : '—' },
+              { label: 'passos', value: String(run.points.length) },
               { label: 'status', value: run.status },
-              ...(run.note ? [{ label: 'note', value: run.note }] : []),
+              ...(run.note ? [{ label: 'nota', value: run.note }] : []),
             ]
           : mode === 'lagrange'
             ? [
-                { label: 'objective', value: 'minimise x² + y²' },
-                { label: 'constraint', value: 'x + y = 2' },
-                { label: 'candidate', value: `(${fmt(lagrange.x)}, ${fmt(lagrange.y)})` },
-                { label: 'value', value: fmt(lagrange.objectiveValue, 3) },
+                { label: 'objetivo', value: 'minimizar x² + y²' },
+                { label: 'restrição', value: 'x + y = 2' },
+                { label: 'candidato', value: `(${fmt(lagrange.x)}, ${fmt(lagrange.y)})` },
+                { label: 'valor', value: fmt(lagrange.objectiveValue, 3) },
                 { label: 'lambda', value: fmt(lagrange.lambda, 3) },
-                { label: 'gradient', value: `(${fmt(lagrange.gradient[0])}, ${fmt(lagrange.gradient[1])})` },
-                { label: 'along constraint', value: fmt(lagrange.along, 3) },
-                { label: 'status', value: lagrange.optimal ? 'stationary on the constraint' : 'not stationary' },
-                { label: 'optimum', value: `(${lagrange.optimum.x}, ${lagrange.optimum.y}) = ${fmt(lagrange.optimum.value, 3)}` },
+                { label: 'gradiente', value: `(${fmt(lagrange.gradient[0])}, ${fmt(lagrange.gradient[1])})` },
+                { label: 'ao longo da restrição', value: fmt(lagrange.along, 3) },
+                { label: 'status', value: lagrange.optimal ? 'estacionário sob a restrição' : 'não estacionário' },
+                { label: 'ótimo', value: `(${lagrange.optimum.x}, ${lagrange.optimum.y}) = ${fmt(lagrange.optimum.value, 3)}` },
               ]
             : mode === 'newton'
               ? [
-                  { label: 'objective', value: 'x⁴ − 3x² + x' },
-                  { label: 'start', value: fmt(startX, 3) },
-                  { label: 'iterations', value: String(newton.points.length) },
+                  { label: 'objetivo', value: 'x⁴ − 3x² + x' },
+                  { label: 'início', value: fmt(startX, 3) },
+                  { label: 'iterações', value: String(newton.points.length) },
                   {
-                    label: 'last x',
+                    label: 'último x',
                     value: newton.points.length ? fmt(newton.points[newton.points.length - 1].x, 4) : '—',
                   },
                   {
@@ -252,32 +252,32 @@ export default function OptimizationLab({ params, title, caption }: TemplateProp
                     value: newton.points.length ? fmt(newton.points[newton.points.length - 1].d2f, 4) : '—',
                   },
                   {
-                    label: 'next x',
+                    label: 'próximo x',
                     value: newton.points.length ? fmt(newton.points[newton.points.length - 1].next, 4) : '—',
                   },
                   { label: 'status', value: newton.status },
-                  ...(newton.note ? [{ label: 'note', value: newton.note }] : []),
+                  ...(newton.note ? [{ label: 'nota', value: newton.note }] : []),
                 ]
               : [
-                  { label: 'objective', value: 'maximise 3x + 2y' },
-                  { label: 'candidate', value: `(${fmt(candidateX)}, ${fmt(candidateY)})` },
-                  { label: 'value', value: fmt(lp.objectiveValue, 3) },
+                  { label: 'objetivo', value: 'maximizar 3x + 2y' },
+                  { label: 'candidato', value: `(${fmt(candidateX)}, ${fmt(candidateY)})` },
+                  { label: 'valor', value: fmt(lp.objectiveValue, 3) },
                   {
                     label: 'status',
-                    value: lp.status === 'infeasible' ? 'no feasible polygon' : lp.feasible ? 'feasible' : 'violates a constraint',
+                    value: lp.status === 'infeasible' ? 'sem polígono viável' : lp.feasible ? 'viável' : 'viola uma restrição',
                   },
-                  { label: 'active at candidate', value: activeText },
-                  { label: 'KKT at candidate', value: lp.kkt.kkt ? 'holds' : 'fails' },
-                  { label: 'candidate multipliers', value: multiplierText },
-                  { label: 'KKT residual', value: fmt(lp.kkt.residual, 4) },
-                  { label: 'optimum', value: `(${fmt(optimum.x)}, ${fmt(optimum.y)}) = ${fmt(optimum.value, 3)}` },
-                  { label: 'optimum multipliers', value: optimumMultiplierText },
-                  { label: 'dual value', value: fmt(lp.dualValue, 3) },
-                  { label: 'primal-dual gap', value: fmt(lp.gap, 3) },
-                  { label: 'shadow price', value: shadowText },
-                  { label: 'allowable range', value: rangeText },
+                  { label: 'ativo no candidato', value: activeText },
+                  { label: 'KKT no candidato', value: lp.kkt.kkt ? 'vale' : 'falha' },
+                  { label: 'multiplicadores candidatos', value: multiplierText },
+                  { label: 'Resíduo KKT', value: fmt(lp.kkt.residual, 4) },
+                  { label: 'ótimo', value: `(${fmt(optimum.x)}, ${fmt(optimum.y)}) = ${fmt(optimum.value, 3)}` },
+                  { label: 'multiplicadores do ótimo', value: optimumMultiplierText },
+                  { label: 'valor dual', value: fmt(lp.dualValue, 3) },
+                  { label: 'lacuna primal-dual', value: fmt(lp.gap, 3) },
+                  { label: 'preço sombra', value: shadowText },
+                  { label: 'intervalo admissível', value: rangeText },
                   {
-                    label: 'constraints',
+                    label: 'restrições',
                     value: lp.candidate.map((item) => `${item.label}: ${fmt(item.value, 2)}`).join('; '),
                   },
                 ]
@@ -291,12 +291,12 @@ export default function OptimizationLab({ params, title, caption }: TemplateProp
         role="img"
         aria-label={
           mode === 'descent'
-            ? 'Gradient descent path on contour lines'
+            ? 'Caminho da descida do gradiente sobre curvas de nível'
             : mode === 'lagrange'
-              ? `Lagrange candidate at (${fmt(lagrange.x)}, ${fmt(lagrange.y)}) on the constraint line`
+              ? `Candidato de Lagrange em (${fmt(lagrange.x)}, ${fmt(lagrange.y)}) na reta de restrição`
               : mode === 'newton'
-                ? `Newton iteration for f(x) = x⁴ − 3x² + x from ${fmt(startX)}`
-                : `Feasible region with the candidate at (${fmt(candidateX)}, ${fmt(candidateY)})`
+                ? `Iteração de Newton para f(x) = x⁴ − 3x² + x a partir de ${fmt(startX)}`
+                : `Região viável com o candidato em (${fmt(candidateX)}, ${fmt(candidateY)})`
         }
       >
         <defs>
@@ -373,7 +373,7 @@ export default function OptimizationLab({ params, title, caption }: TemplateProp
               <circle cx={X(lagrange.x)} cy={Y(lagrange.y)} r="5" fill={lagrange.optimal ? 'var(--accent-green)' : 'var(--accent-teal)'} />
               <circle cx={X(1)} cy={Y(1)} r="3.5" fill="var(--accent-blue)" />
               <text x={X(1) + 6} y={Y(1) - 5} fontSize="8" fill="var(--accent-blue)">
-                optimum
+                ótimo
               </text>
             </>
           ) : mode === 'newton' ? (
@@ -478,54 +478,54 @@ export default function OptimizationLab({ params, title, caption }: TemplateProp
 
       <div className="mt-3 space-y-2">
         <select
-          aria-label="Model"
+          aria-label="Modelo"
           value={mode}
           onChange={(event) => setMode(event.target.value as typeof mode)}
           className="h-8 w-full border border-mathua-border bg-transparent px-2 font-mono text-[11px]"
         >
-          <option value="descent">Gradient descent</option>
-          <option value="feasible">Feasible region</option>
-          <option value="lagrange">Lagrange on a line</option>
-          <option value="newton">Newton step</option>
+          <option value="descent">Descida do gradiente</option>
+          <option value="feasible">Região viável</option>
+          <option value="lagrange">Lagrange em uma reta</option>
+          <option value="newton">Passo de Newton</option>
         </select>
         {mode === 'descent' ? (
           <div className="grid grid-cols-1 gap-2">
-            <Slider label="Start x" value={startX} min={-3} max={3} step={0.1} onChange={setStartX} />
-            <Slider label="Start y" value={startY} min={-3} max={3} step={0.1} onChange={setStartY} />
-            <Slider label="Learning rate" value={rate} min={0.01} max={0.5} step={0.01} onChange={setRate} />
-            <Slider label="Steps" value={steps} min={1} max={20} step={1} onChange={setSteps} />
+            <Slider label="x inicial" value={startX} min={-3} max={3} step={0.1} onChange={setStartX} />
+            <Slider label="y inicial" value={startY} min={-3} max={3} step={0.1} onChange={setStartY} />
+            <Slider label="Taxa de aprendizado" value={rate} min={0.01} max={0.5} step={0.01} onChange={setRate} />
+            <Slider label="Passos" value={steps} min={1} max={20} step={1} onChange={setSteps} />
           </div>
         ) : mode === 'lagrange' ? (
           <div className="grid grid-cols-1 gap-2">
-            <Slider label="Candidate x" value={candidateX} min={0} max={2} step={0.05} onChange={setCandidateX} />
-            <p className="font-mono text-[10px] text-mathua-muted">candidate is (x, 2 − x) on the constraint line</p>
+            <Slider label="Candidato x" value={candidateX} min={0} max={2} step={0.05} onChange={setCandidateX} />
+            <p className="font-mono text-[10px] text-mathua-muted">o candidato é (x, 2 − x) na reta de restrição</p>
           </div>
         ) : mode === 'newton' ? (
           <div className="grid grid-cols-1 gap-2">
-            <Slider label="Start x" value={startX} min={-3} max={3} step={0.1} onChange={setStartX} />
-            <Slider label="Steps" value={steps} min={1} max={20} step={1} onChange={setSteps} />
+            <Slider label="x inicial" value={startX} min={-3} max={3} step={0.1} onChange={setStartX} />
+            <Slider label="Passos" value={steps} min={1} max={20} step={1} onChange={setSteps} />
           </div>
         ) : (
           <div className="grid grid-cols-1 gap-2">
-            <Slider label="Candidate x" value={candidateX} min={0} max={3} step={0.1} onChange={setCandidateX} />
-            <Slider label="Candidate y" value={candidateY} min={0} max={3} step={0.1} onChange={setCandidateY} />
+            <Slider label="Candidato x" value={candidateX} min={0} max={3} step={0.1} onChange={setCandidateX} />
+            <Slider label="Candidato y" value={candidateY} min={0} max={3} step={0.1} onChange={setCandidateY} />
             <div className="flex items-center gap-2">
               <label htmlFor={`${clipId}-rhs`} className="w-24 shrink-0 font-mono text-[10px] text-mathua-muted">
-                Shift bound
+                Limite do deslocamento
               </label>
               <select
                 id={`${clipId}-rhs`}
-                aria-label="Shift bound"
+                aria-label="Limite do deslocamento"
                 value={rhs}
                 onChange={(event) => setRhs(event.target.value as LpShiftWhich)}
                 className="h-7 min-w-0 flex-1 border border-mathua-border bg-transparent px-1 font-mono text-[10px] text-mathua-secondary"
               >
-                <option value="none">none</option>
+                <option value="none">nenhum</option>
                 <option value="first">x + 2y ≤ 4</option>
                 <option value="second">2x + y ≤ 5</option>
               </select>
             </div>
-            <Slider label="Change δ" value={delta} min={-1} max={1} step={0.05} onChange={setDelta} />
+            <Slider label="Mude δ" value={delta} min={-1} max={1} step={0.05} onChange={setDelta} />
           </div>
         )}
       </div>

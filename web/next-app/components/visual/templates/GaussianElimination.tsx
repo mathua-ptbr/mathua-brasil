@@ -31,7 +31,7 @@ export default function GaussianElimination({ params, title, caption }: Template
   const shown = step === 0 ? rows : outcome.steps[step - 1].matrix
   const description =
     step === 0
-      ? 'The system as it was written: two equations in x and y.'
+      ? 'O sistema como foi escrito: duas equações em x e y.'
       : outcome.steps[step - 1].description
 
   const setCell = (r: number, c: number, value: number) => {
@@ -48,19 +48,19 @@ export default function GaussianElimination({ params, title, caption }: Template
 
   return (
     <FigureFrame
-      title={title ?? 'Elimination, one row operation at a time'}
-      hint="Step forward and read the sentence: each operation rewrites an equation without changing the solution."
+      title={title ?? 'Eliminação, uma operação elementar por vez'}
+      hint="Avance e leia a frase: cada operação reescreve uma equação sem alterar a solução."
       caption={
         caption ??
-        'A row operation replaces one equation by a combination of the two, so any pair (x, y) that satisfied the old system still satisfies the new one. Elimination stops at a form the answer can be read from, and the last column is that answer.'
+        'Uma operação elementar substitui uma equação por uma combinação das duas, então qualquer par (x, y) que satisfazia o sistema antigo ainda satisfaz o novo. A eliminação para em uma forma da qual a resposta pode ser lida, e a última coluna é essa resposta.'
       }
       onReset={reset}
       readout={[
-        { label: 'step', value: `${step} of ${total}` },
-        { label: 'operation', value: step === 0 ? 'as written' : `row ${step}` },
-        { label: 'outcome', value: outcomeText(outcome) },
+        { label: 'passo', value: `${step} de ${total}` },
+        { label: 'operação', value: step === 0 ? 'como escrito' : `row ${step}` },
+        { label: 'resultado', value: outcomeText(outcome) },
         {
-          label: 'matrix',
+          label: 'matriz',
           value: shown.map((row) => `[${row.map((v) => fmt(v)).join('  ')}]`).join('  '),
         },
       ]}
@@ -93,7 +93,7 @@ export default function GaussianElimination({ params, title, caption }: Template
             disabled={step === 0}
             className="border border-mathua-border px-2 py-0.5 font-mono text-[10px] text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue disabled:opacity-40"
           >
-            Back
+            Voltar
           </button>
           <button
             type="button"
@@ -101,9 +101,9 @@ export default function GaussianElimination({ params, title, caption }: Template
             disabled={step >= total}
             className="border border-mathua-border px-2 py-0.5 font-mono text-[10px] text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue disabled:opacity-40"
           >
-            Step
+            Passo
           </button>
-          <span className="font-mono text-[10px] text-mathua-muted">{`${step} of ${total} operations`}</span>
+          <span className="font-mono text-[10px] text-mathua-muted">{`${step} de ${total} operações`}</span>
         </div>
 
         <div className="grid grid-cols-3 gap-2 border-t border-mathua-border pt-3">

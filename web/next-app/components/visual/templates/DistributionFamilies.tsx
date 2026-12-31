@@ -74,11 +74,11 @@ export default function DistributionFamilies({ params, title, caption }: Templat
 
   return (
     <FigureFrame
-      title={title ?? 'One spread, three shapes'}
-      hint="Drag the line or move x. Every family here has standard deviation 1."
+      title={title ?? 'Uma dispersão, três formas'}
+      hint="Arraste a reta ou mova x. Toda família aqui tem desvio padrão 1."
       caption={
         caption ??
-        'Three densities with the same spread and different shapes. The shaded tail is the probability the emphasised family puts below x, and it is not the same number for the others: a mean and a standard deviation do not name a distribution. The exponential starts at zero, so its mean is 1 rather than 0, which the mean row reports for whichever family is emphasised.'
+        'Três densidades com a mesma dispersão e formas diferentes. A cauda sombreada é a probabilidade que a família destacada atribui abaixo de x, e não é o mesmo número para as outras: uma média e um desvio padrão não nomeiam uma distribuição. A exponencial começa em zero, então sua média é 1 em vez de 0, que a linha da média reporta para qualquer família destacada.'
       }
       onReset={reset}
       readout={[
@@ -86,10 +86,10 @@ export default function DistributionFamilies({ params, title, caption }: Templat
         { label: 'f(x)', value: fmt(familyPdf(emphasis, x), 3) },
         { label: 'P(X ≤ x)', value: fmt(familyCdf(emphasis, x), 4) },
         { label: 'P normal', value: fmt(familyCdf('normal', x), 4) },
-        { label: 'P uniform', value: fmt(familyCdf('uniform', x), 4) },
+        { label: 'P uniforme', value: fmt(familyCdf('uniform', x), 4) },
         { label: 'P exp', value: fmt(familyCdf('exponential', x), 4) },
-        { label: 'mean', value: fmt(familyMean(emphasis), 2) },
-        { label: 'sd', value: fmt(familySd(emphasis), 2) },
+        { label: 'média', value: fmt(familyMean(emphasis), 2) },
+        { label: 'dp', value: fmt(familySd(emphasis), 2) },
         // Named, not "tail": the shaded region is the left tail, so an unqualified
         // "tail" beside it read as the shaded area while printing its complement.
         { label: 'P(X > x)', value: fmt(familyTail(emphasis, x), 4) },
@@ -101,7 +101,7 @@ export default function DistributionFamilies({ params, title, caption }: Templat
         className="mx-auto block h-auto w-full max-w-[420px] cursor-grab font-mono active:cursor-grabbing"
         style={{ touchAction: 'pan-y' }}
         role="img"
-        aria-label="Three continuous densities drawn on one axis with a shaded tail"
+        aria-label="Três densidades contínuas desenhadas em um eixo com uma cauda sombreada"
       >
         <line x1={PAD} y1={Y(0)} x2={W - PAD} y2={Y(0)} stroke="var(--text-muted)" strokeWidth="0.8" />
 
@@ -146,7 +146,7 @@ export default function DistributionFamilies({ params, title, caption }: Templat
       </svg>
 
       <div className="mt-3 space-y-2">
-        <Select label="Emphasise" value={emphasis} options={OPTIONS} onChange={(v) => setEmphasis(v as Family)} />
+        <Select label="Enfatizar" value={emphasis} options={OPTIONS} onChange={(v) => setEmphasis(v as Family)} />
         <Slider label="x" value={x} min={X_MIN} max={X_MAX} step={0.01} onChange={setX} />
       </div>
     </FigureFrame>

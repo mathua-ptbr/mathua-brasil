@@ -65,21 +65,21 @@ export default function RiemannSum({ params, title, caption }: TemplateProps) {
 
   return (
     <FigureFrame
-      title={title ?? 'Riemann sum'}
+      title={title ?? 'Soma de Riemann'}
       caption={
         caption ??
-        'Each rectangle samples the function once. Increasing n narrows every rectangle, and the sum approaches the exact area.'
+        'Cada retângulo amostra a função uma vez. Aumentar n estreita cada retângulo, e a soma se aproxima da área exata.'
       }
       onReset={reset}
       readout={[
-        { label: 'sum', value: fmt(sum, 4) },
-        { label: 'exact', value: fmt(exact, 4) },
-        { label: 'error', value: fmt(Math.abs(sum - exact), 4) },
+        { label: 'soma', value: fmt(sum, 4) },
+        { label: 'exato', value: fmt(exact, 4) },
+        { label: 'erro', value: fmt(Math.abs(sum - exact), 4) },
         { label: 'n', value: String(n) },
         { label: 'Δx', value: fmt(dx, 3) },
       ]}
     >
-      <svg viewBox={`0 0 ${W} ${H}`} className="mx-auto block h-auto w-full max-w-[420px] font-mono" role="img" aria-label="Rectangles approximating the area under a curve">
+      <svg viewBox={`0 0 ${W} ${H}`} className="mx-auto block h-auto w-full max-w-[420px] font-mono" role="img" aria-label="Retângulos aproximando a área sob uma curva">
         {yMin < 0 && yMax > 0 && (
           <line x1={PAD} y1={Y(0)} x2={W - PAD} y2={Y(0)} stroke="var(--text-muted)" strokeWidth="0.8" />
         )}
@@ -103,7 +103,7 @@ export default function RiemannSum({ params, title, caption }: TemplateProps) {
         <path d={pathFromPoints(samples.map(([xv, yv]) => [X(xv), Y(yv)]))} fill="none" stroke="var(--text-primary)" strokeWidth="1.8" />
         <text x={PAD + 12} y={PAD + 10} fontSize="10" fill="var(--accent-blue)">n = {n}</text>
         <text x={W - PAD} y={PAD + 10} textAnchor="end" fontSize="10" fill="var(--accent-teal)">
-          {rule} sum {fmt(sum, 3)}
+          {rule} soma {fmt(sum, 3)}
         </text>
       </svg>
 
@@ -117,12 +117,12 @@ export default function RiemannSum({ params, title, caption }: TemplateProps) {
           onChange={(value) => setN(clamp(Math.round(value), 1, 256))}
         />
         <Select
-          label="sample"
+          label="amostra"
           value={rule}
           options={[
-            { value: 'left', label: 'left' },
-            { value: 'right', label: 'right' },
-            { value: 'mid', label: 'midpoint' },
+            { value: 'esquerda', label: 'esquerda' },
+            { value: 'direita', label: 'direita' },
+            { value: 'meio', label: 'ponto médio' },
           ]}
           onChange={(v) => setRule(v as RiemannRule)}
         />

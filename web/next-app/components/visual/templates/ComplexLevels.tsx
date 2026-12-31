@@ -118,20 +118,20 @@ export default function ComplexLevels({ params, title, caption }: TemplateProps)
 
   return (
     <FigureFrame
-      title={title ?? 'Level curves of a complex function'}
-      hint="Drag the probe. The blue and teal families cross at a right angle wherever the derivative is not zero."
+      title={title ?? 'Curvas de nível de uma função complexa'}
+      hint="Arraste a sonda. As famílias azul e verde-azulada se cruzam em ângulo reto onde a derivada não é zero."
       caption={
         caption ??
-        'The blue curves are where Re f is constant and the teal where Im f is. Cauchy-Riemann makes the two families perpendicular, except at a critical point, where neither has a tangent.'
+        'As curvas azuis são onde Re f é constante e as verdes-azuladas onde Im f é. As equações de Cauchy-Riemann tornam as duas famílias perpendiculares, exceto em um ponto crítico, onde nenhuma tem tangente.'
       }
       onReset={reset}
       readout={[
         { label: 'f(z)', value: fmtComplex(value) },
         { label: '|f|', value: value ? fmt(Math.hypot(value[0], value[1])) : '—' },
-        { label: 'arg f', value: value && !atZero ? fmt(Math.atan2(value[1], value[0])) : 'undefined' },
+        { label: 'arg f', value: value && !atZero ? fmt(Math.atan2(value[1], value[0])) : 'indefinido' },
         { label: "|f′|", value: derivative ? fmt(Math.hypot(derivative[0], derivative[1])) : '—' },
         { label: 'Cauchy-Riemann', value: cauchyRiemann },
-        { label: 'angle', value: angle === null ? 'undefined' : `${fmt(angle, 1)}°` },
+        { label: 'ângulo', value: angle === null ? 'indefinido' : `${fmt(angle, 1)}°` },
       ]}
     >
       <svg
@@ -140,7 +140,7 @@ export default function ComplexLevels({ params, title, caption }: TemplateProps)
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         style={{ touchAction: 'none' }}
         role="img"
-        aria-label="Level curves of the real and imaginary parts of a complex function"
+        aria-label="Curvas de nível das partes real e imaginária de uma função complexa"
       >
         <line x1={PAD} y1={Y(0)} x2={SIZE - PAD} y2={Y(0)} stroke="var(--text-muted)" strokeWidth="0.8" />
         <line x1={X(0)} y1={PAD} x2={X(0)} y2={SIZE - PAD} stroke="var(--text-muted)" strokeWidth="0.8" />
@@ -215,11 +215,11 @@ export default function ComplexLevels({ params, title, caption }: TemplateProps)
         )}
         {atPole ? (
           <text x={SIZE - PAD} y={PAD + 2} textAnchor="end" fontSize="9" fill="var(--accent-red)">
-            pole: no value here
+            polo: sem valor aqui
           </text>
         ) : atCritical ? (
           <text x={SIZE - PAD} y={PAD + 2} textAnchor="end" fontSize="9" fill="var(--text-muted)">
-            critical point: no tangent
+            ponto crítico: sem tangente
           </text>
         ) : null}
 
@@ -228,12 +228,12 @@ export default function ComplexLevels({ params, title, caption }: TemplateProps)
       </svg>
 
       <div className="mt-3 space-y-2">
-        <Select label="Function" value={fn} options={FN_OPTIONS} onChange={(value) => setFn(value as ComplexFn)} />
+        <Select label="Função" value={fn} options={FN_OPTIONS} onChange={(value) => setFn(value as ComplexFn)} />
         <div className="grid grid-cols-2 gap-2">
           <NumberField label="x" value={probe[0]} min={-EXTENT} max={EXTENT} onChange={(v) => setProbe([v, probe[1]])} />
           <NumberField label="y" value={probe[1]} min={-EXTENT} max={EXTENT} onChange={(v) => setProbe([probe[0], v])} />
         </div>
-        <Toggle label="Show Im f" checked={showImag} onChange={setShowImag} />
+        <Toggle label="Mostrar Im f" checked={showImag} onChange={setShowImag} />
       </div>
     </FigureFrame>
   )

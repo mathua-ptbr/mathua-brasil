@@ -26,17 +26,17 @@ import { useDrag } from '../useDrag'
 import type { TemplateProps } from '../types'
 
 const TYPE_LABELS: Record<ConicKind, string> = {
-  circle: 'circle',
-  ellipse: 'ellipse',
-  hyperbola: 'hyperbola',
-  parabola: 'parabola',
-  point: 'a single point',
-  intersecting: 'two intersecting lines',
-  parallel: 'two parallel lines',
-  line: 'one line',
-  empty: 'no real points',
-  'all-plane': 'every point',
-  invalid: 'invalid coefficients',
+  circle: 'círculo',
+  ellipse: 'elipse',
+  hyperbola: 'hipérbole',
+  parabola: 'parábola',
+  point: 'um único ponto',
+  intersecting: 'duas retas concorrentes',
+  parallel: 'duas retas paralelas',
+  line: 'uma reta',
+  empty: 'sem pontos reais',
+  'all-plane': 'todo ponto',
+  invalid: 'coeficientes inválidos',
 }
 
 const W = 340
@@ -46,12 +46,12 @@ const PAD = 30
 type Coefficients = [number, number, number, number, number, number]
 
 const PRESETS: Array<{ label: string; coefficients: Coefficients }> = [
-  { label: 'Circle', coefficients: [1, 0, 1, 0, 0, -1] },
-  { label: 'Ellipse', coefficients: [1, 0, 0.5, 0, 0, -1] },
-  { label: 'Parabola', coefficients: [1, 0, 0, 0, -1, 0] },
-  { label: 'Hyperbola', coefficients: [1, 0, -1, 0, 0, -1] },
-  { label: 'Translated ellipse', coefficients: [1, 0, 4, -2, 16, 13] },
-  { label: 'Degenerate', coefficients: [1, 0, -1, 0, 0, 0] },
+  { label: 'Círculo', coefficients: [1, 0, 1, 0, 0, -1] },
+  { label: 'Elipse', coefficients: [1, 0, 0.5, 0, 0, -1] },
+  { label: 'Parábola', coefficients: [1, 0, 0, 0, -1, 0] },
+  { label: 'Hipérbole', coefficients: [1, 0, -1, 0, 0, -1] },
+  { label: 'Elipse transladada', coefficients: [1, 0, 4, -2, 16, 13] },
+  { label: 'Degenerado', coefficients: [1, 0, -1, 0, 0, 0] },
 ]
 
 const sameCoefficients = (a: Coefficients, b: Coefficients) =>
@@ -64,11 +64,11 @@ function describeIntercepts(intercepts: Intercepts, axis: 'x' | 'y'): string {
     case 'one':
       return `${axis} = ${fmt(intercepts.values[0])}`
     case 'double':
-      return `${axis} = ${fmt(intercepts.values[0])} (double)`
+      return `${axis} = ${fmt(intercepts.values[0])} (dupla)`
     case 'coincident':
-      return `every ${axis}`
+      return `todo ${axis}`
     case 'none':
-      return 'none'
+      return 'nenhuma'
   }
 }
 
@@ -284,40 +284,40 @@ export default function ConicSection({ params, title, caption }: TemplateProps) 
 
   return (
     <FigureFrame
-      title={title ?? 'The general equation covers every conic'}
-      hint="Change A to F. B turns the axes, D and E move the centre, and a linear term is what makes a parabola. Drag the probe or use its slider to move a point along the curve."
+      title={title ?? 'A equação geral cobre toda cônica'}
+      hint="Mude A para F. B gira os eixos, D e E movem o centro, e um termo linear é o que forma uma parábola. Arraste o probe ou use seu controle deslizante para mover um ponto ao longo da curva."
       caption={
         caption ??
-        'The general equation covers every conic. A and C set the quadratic shape, B turns the axes, and D and E move the centre. Past the balance point |B| = 2√(AC) an ellipse becomes a hyperbola; a parabola needs a linear term.'
+        'A equação geral cobre toda cônica. A e C definem a forma quadrática, B gira os eixos, e D e E deslocam o centro. Além do ponto de equilíbrio |B| = 2√(AC) uma elipse se torna uma hipérbole; uma parábola precisa de um termo linear.'
       }
       onReset={reset}
       readout={[
         { label: 'A, B, C', value: `${fmt(A)}, ${fmt(B)}, ${fmt(C)}` },
         { label: 'D, E, F', value: `${fmt(D)}, ${fmt(E)}, ${fmt(F)}` },
-        { label: 'discriminant', value: fmt(discriminant(A, B, C), 3) },
+        { label: 'discriminante', value: fmt(discriminant(A, B, C), 3) },
         {
-          label: 'squared terms',
-          value: `${(Math.abs(A) > 1e-9 ? 1 : 0) + (Math.abs(C) > 1e-9 ? 1 : 0)} written`,
+          label: 'termos ao quadrado',
+          value: `${(Math.abs(A) > 1e-9 ? 1 : 0) + (Math.abs(C) > 1e-9 ? 1 : 0)} escrito`,
         },
-        { label: 'type', value: TYPE_LABELS[geometry.kind] },
-        { label: 'centre', value: centreValue },
-        { label: 'vertex', value: vertexValue },
-        { label: 'opening', value: openingValue },
-        { label: 'axes', value: axesValue },
-        { label: 'latus rectum', value: latusRectumValue },
+        { label: 'tipo', value: TYPE_LABELS[geometry.kind] },
+        { label: 'centro', value: centreValue },
+        { label: 'vértice', value: vertexValue },
+        { label: 'abertura', value: openingValue },
+        { label: 'eixos', value: axesValue },
+        { label: 'lado reto', value: latusRectumValue },
         { label: angleLabel, value: angleValue },
-        { label: 'foci', value: fociValue },
-        { label: 'probe', value: probeValue },
-        { label: 'focal property', value: focalValue },
-        { label: 'directrix', value: directrixValue },
-        { label: 'distance to directrix', value: directrixDistanceValue },
+        { label: 'focos', value: fociValue },
+        { label: 'sonda', value: probeValue },
+        { label: 'propriedade focal', value: focalValue },
+        { label: 'diretriz', value: directrixValue },
+        { label: 'distância à diretriz', value: directrixDistanceValue },
         {
-          label: 'eccentricity',
-          value: geometry.eccentricity === null ? '—' : `${fmt(geometry.eccentricity, 3)} (constant)`,
+          label: 'excentricidade',
+          value: geometry.eccentricity === null ? '—' : `${fmt(geometry.eccentricity, 3)} (constante)`,
         },
-        { label: 'intercepts', value: interceptsValue },
-        { label: 'certainty', value: geometry.certainty },
-        ...(geometry.note ? [{ label: 'note', value: geometry.note }] : []),
+        { label: 'interseções com os eixos', value: interceptsValue },
+        { label: 'certeza', value: geometry.certainty },
+        ...(geometry.note ? [{ label: 'nota', value: geometry.note }] : []),
       ]}
     >
       <svg
@@ -325,7 +325,7 @@ export default function ConicSection({ params, title, caption }: TemplateProps) 
         viewBox={`0 0 ${W} ${H}`}
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         role="img"
-        aria-label={`${TYPE_LABELS[geometry.kind]} from its general equation`}
+        aria-label={`${TYPE_LABELS[geometry.kind]} a partir de sua equação geral`}
       >
         <defs>
           <clipPath id={clipId}>
@@ -358,8 +358,8 @@ export default function ConicSection({ params, title, caption }: TemplateProps) 
               geometry.a !== undefined &&
               geometry.b !== undefined && (
                 <>
-                  {axis(geometry.center, geometry.major, geometry.a, 'major')}
-                  {axis(geometry.center, geometry.minor, geometry.b, 'minor', true)}
+                  {axis(geometry.center, geometry.major, geometry.a, 'maior')}
+                  {axis(geometry.center, geometry.minor, geometry.b, 'menor', true)}
                   <circle cx={X(geometry.center[0])} cy={Y(geometry.center[1])} r="2.5" fill="var(--chart-2)" />
                 </>
               )
@@ -372,8 +372,8 @@ export default function ConicSection({ params, title, caption }: TemplateProps) 
           geometry.a !== undefined &&
           geometry.b !== undefined ? (
             <>
-              {axis(geometry.center, geometry.transverse, geometry.a, 'transverse')}
-              {axis(geometry.center, geometry.conjugate, geometry.b, 'conjugate', true)}
+              {axis(geometry.center, geometry.transverse, geometry.a, 'transversal')}
+              {axis(geometry.center, geometry.conjugate, geometry.b, 'conjugado', true)}
               {line(
                 geometry.center,
                 [
@@ -398,13 +398,13 @@ export default function ConicSection({ params, title, caption }: TemplateProps) 
 
           {geometry.kind === 'parabola' && geometry.vertex && geometry.opening ? (
             <>
-              {line(geometry.vertex, geometry.opening, 'parabola-axis', true)}
+              {line(geometry.vertex, geometry.opening, 'eixo da parábola', true)}
               <circle cx={X(geometry.vertex[0])} cy={Y(geometry.vertex[1])} r="2.5" fill="var(--chart-2)" />
             </>
           ) : null}
 
           {geometry.directrix
-            ? line(geometry.directrix.point, geometry.directrix.direction, 'directrix', true, 'var(--chart-3)')
+            ? line(geometry.directrix.point, geometry.directrix.direction, 'diretriz', true, 'var(--chart-3)')
             : null}
 
           {latusRectum ? (
@@ -419,7 +419,7 @@ export default function ConicSection({ params, title, caption }: TemplateProps) 
             />
           ) : null}
 
-          {geometry.lines.map((item, index) => line(item.point, item.direction, `line-${index}`))}
+          {geometry.lines.map((item, index) => line(item.point, item.direction, `reta-${index}`))}
 
           {probePoint ? (
             <>
@@ -479,7 +479,7 @@ export default function ConicSection({ params, title, caption }: TemplateProps) 
         </text>
         {geometry.kind === 'empty' || geometry.kind === 'all-plane' || geometry.kind === 'invalid' ? (
           <text x={W / 2} y={H / 2} textAnchor="middle" fontSize="10" fill="var(--text-muted)">
-            {geometry.kind === 'all-plane' ? 'every point satisfies the equation' : geometry.kind === 'invalid' ? 'coefficients must be finite' : 'no real points'}
+            {geometry.kind === 'all-plane' ? 'todo ponto satisfaz a equação' : geometry.kind === 'invalid' ? 'os coeficientes devem ser finitos' : 'sem pontos reais'}
           </text>
         ) : null}
       </svg>
@@ -488,16 +488,16 @@ export default function ConicSection({ params, title, caption }: TemplateProps) 
         <div className="mt-3 space-y-2">
           <div className="flex items-center justify-between gap-2">
             <label htmlFor={`${clipId}-probe`} className="font-mono text-[10px] text-mathua-muted">
-              Probe position
+              Posição da sonda
             </label>
             {geometry.kind === 'hyperbola' ? (
-              <span className="font-mono text-[10px] text-mathua-muted">branch {branch === 1 ? '1' : '2'}</span>
+              <span className="font-mono text-[10px] text-mathua-muted">ramo {branch === 1 ? '1' : '2'}</span>
             ) : null}
           </div>
           <input
             id={`${clipId}-probe`}
             type="range"
-            aria-label="Probe position"
+            aria-label="Posição da sonda"
             min={probeRange.min}
             max={probeRange.max}
             step={probeRange.step}
@@ -507,15 +507,15 @@ export default function ConicSection({ params, title, caption }: TemplateProps) 
             style={{ accentColor: 'var(--chart-2)' }}
           />
           {geometry.kind === 'hyperbola' ? (
-            <div role="group" aria-label="Hyperbola branch" className="flex items-center gap-2">
-              <span className="font-mono text-[10px] text-mathua-muted">branch</span>
+            <div role="group" aria-label="Ramo da hipérbole" className="flex items-center gap-2">
+              <span className="font-mono text-[10px] text-mathua-muted">ramo</span>
               <button
                 type="button"
                 aria-pressed={branch === 1}
                 onClick={() => setBranch(1)}
                 className="border border-mathua-border px-2 py-1 font-mono text-[10px] text-mathua-secondary aria-pressed:border-mathua-blue aria-pressed:text-mathua-blue"
               >
-                First branch
+                Primeiro ramo
               </button>
               <button
                 type="button"
@@ -523,14 +523,14 @@ export default function ConicSection({ params, title, caption }: TemplateProps) 
                 onClick={() => setBranch(-1)}
                 className="border border-mathua-border px-2 py-1 font-mono text-[10px] text-mathua-secondary aria-pressed:border-mathua-blue aria-pressed:text-mathua-blue"
               >
-                Second branch
+                Segundo ramo
               </button>
             </div>
           ) : null}
         </div>
       ) : (
         <p className="mt-3 font-mono text-[10px] text-mathua-muted">
-          Focal probe unavailable for this equation.
+          Sonda focal indisponível para esta equação.
         </p>
       )}
 
@@ -549,14 +549,14 @@ export default function ConicSection({ params, title, caption }: TemplateProps) 
       </div>
 
       <div className="mt-2 flex items-center gap-1.5">
-        <span className="font-mono text-[10px] text-mathua-muted">Preset</span>
+        <span className="font-mono text-[10px] text-mathua-muted">Predefinição</span>
         <select
-          aria-label="Preset equation"
+          aria-label="Equação predefinida"
           value={selected?.label ?? ''}
           onChange={(event) => selectPreset(event.target.value)}
           className="h-7 border border-mathua-border bg-transparent px-1 font-mono text-[10px] text-mathua-secondary"
         >
-          {!selected && <option value="">Custom</option>}
+          {!selected && <option value="">Personalizado</option>}
           {PRESETS.map((preset) => (
             <option key={preset.label} value={preset.label}>
               {preset.label}

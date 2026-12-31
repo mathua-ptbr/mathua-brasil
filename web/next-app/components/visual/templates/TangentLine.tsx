@@ -79,18 +79,18 @@ export default function TangentLine({ params, title, caption }: TemplateProps) {
 
   return (
     <FigureFrame
-      title={title ?? 'Tangent and secant through a curve'}
+      title={title ?? 'Tangente e secante por uma curva'}
       caption={
         caption ??
-        'Drag the point or move the x slider. As h shrinks, the secant slope approaches the derivative at the point.'
+        'Arraste o ponto ou mova o controle deslizante x. À medida que h diminui, a inclinação da secante se aproxima da derivada no ponto.'
       }
       onReset={reset}
-      hint="Drag the plot, or move x and h with the sliders."
+      hint="Arraste o gráfico, ou mova x e h com os controles deslizantes."
       readout={[
         { label: 'f(x)', value: fmt(f) },
         { label: "f'(x)", value: fmt(tangent) },
-        { label: 'secant', value: fmt(secant) },
-        { label: 'difference', value: fmt(Math.abs(secant - tangent), 3) },
+        { label: 'secante', value: fmt(secant) },
+        { label: 'diferença', value: fmt(Math.abs(secant - tangent), 3) },
         { label: 'h', value: fmt(h) },
       ]}
     >
@@ -100,7 +100,7 @@ export default function TangentLine({ params, title, caption }: TemplateProps) {
         className="mx-auto block h-auto w-full max-w-[420px] cursor-grab font-mono active:cursor-grabbing"
         style={{ touchAction: 'pan-y' }}
         role="img"
-        aria-label="A curve with a movable point, its tangent and a secant"
+        aria-label="Uma curva com um ponto móvel, sua tangente e uma secante"
       >
         <defs>
           <marker id="tangent-dot" markerWidth="6" markerHeight="6" refX="3" refY="3">
@@ -138,8 +138,8 @@ export default function TangentLine({ params, title, caption }: TemplateProps) {
         >
           x + h
         </text>
-        <text x={PAD + 2} y={PAD + 10} fontSize="10" fill="var(--accent-blue)">tangent</text>
-        <text x={PAD + 2} y={PAD + 22} fontSize="10" fill="var(--accent-teal)">secant</text>
+        <text x={PAD + 2} y={PAD + 10} fontSize="10" fill="var(--accent-blue)">tangente</text>
+        <text x={PAD + 2} y={PAD + 22} fontSize="10" fill="var(--accent-teal)">secante</text>
       </svg>
 
       <div className="mt-3 space-y-2">

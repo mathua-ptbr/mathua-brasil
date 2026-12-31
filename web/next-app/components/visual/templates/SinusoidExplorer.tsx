@@ -24,8 +24,8 @@ const X_MIN = -TAU
 const X_MAX = TAU
 
 const FORM_LABELS: Record<SinusoidForm, string> = {
-  sin: 'sine',
-  cos: 'cosine',
+  sin: 'seno',
+  cos: 'cosseno',
 }
 
 export default function SinusoidExplorer({ params, title, caption }: TemplateProps) {
@@ -93,31 +93,31 @@ export default function SinusoidExplorer({ params, title, caption }: TemplatePro
 
   return (
     <FigureFrame
-      title={title ?? 'One wave, four parameters'}
-      hint="Change A, B, C and D. A sets the height, B the period, C the horizontal shift and D the midline."
+      title={title ?? 'Uma onda, quatro parâmetros'}
+      hint="Mude A, B, C e D. A define a altura, B o período, C o deslocamento horizontal e D a linha média."
       caption={
         caption ??
-        'For y = A f(B(x − C)) + D, the amplitude is |A|, the period is 2π/|B|, C is the phase shift and D is the midline. The dashed curve is y = sin x for comparison.'
+        'Para y = A f(B(x − C)) + D, a amplitude é |A|, o período é 2π/|B|, C é o deslocamento de fase e D é a linha média. A curva tracejada é y = sen x para comparação.'
       }
       onReset={reset}
       readout={[
-        { label: 'form', value: FORM_LABELS[form] },
-        { label: 'equation', value: equation },
+        { label: 'forma', value: FORM_LABELS[form] },
+        { label: 'equação', value: equation },
         { label: 'amplitude', value: fmt(wave.peak) },
-        { label: 'period', value: formatPi(wave.period) },
-        { label: 'frequency', value: `${fmt(Math.abs(wave.frequency) / TAU, 3)} cycles/unit` },
-        { label: 'phase shift', value: phaseValue },
-        { label: 'vertical shift', value: fmt(wave.vertical) },
-        { label: 'maximum', value: fmt(wave.max) },
-        { label: 'minimum', value: fmt(wave.min) },
-        { label: 'midline', value: fmt(wave.midline) },
+        { label: 'período', value: formatPi(wave.period) },
+        { label: 'frequência', value: `${fmt(Math.abs(wave.frequency) / TAU, 3)} cycles/unit` },
+        { label: 'deslocamento de fase', value: phaseValue },
+        { label: 'deslocamento vertical', value: fmt(wave.vertical) },
+        { label: 'máximo', value: fmt(wave.max) },
+        { label: 'mínimo', value: fmt(wave.min) },
+        { label: 'linha média', value: fmt(wave.midline) },
       ]}
     >
       <svg
         viewBox={`0 0 ${W} ${H}`}
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         role="img"
-        aria-label={`Graph of ${equation}`}
+        aria-label={`Gráfico de ${equation}`}
       >
         <defs>
           <clipPath id={clipId}>
@@ -171,7 +171,7 @@ export default function SinusoidExplorer({ params, title, caption }: TemplatePro
         </text>
         {showReference ? (
           <text x={W - PAD - 2} y={H - PAD - 4} fontSize="9" fill="var(--text-muted)" textAnchor="end">
-            dashed: sin x
+            tracejado: sen x
           </text>
         ) : null}
         <text x={X(phase)} y={PAD + 20} fontSize="8" fill="var(--chart-3)" textAnchor="middle">
@@ -182,24 +182,24 @@ export default function SinusoidExplorer({ params, title, caption }: TemplatePro
       <div className="mt-3 space-y-2">
         <div className="flex items-center gap-2">
           <label htmlFor={`${clipId}-form`} className="w-14 shrink-0 font-mono text-[10px] text-mathua-muted">
-            Form
+            Forma
           </label>
           <select
             id={`${clipId}-form`}
-            aria-label="Form"
+            aria-label="Forma"
             value={form}
             onChange={(event) => setForm(event.target.value as SinusoidForm)}
             className="h-7 min-w-0 border border-mathua-border bg-transparent px-1 font-mono text-[10px] text-mathua-secondary"
           >
-            <option value="sin">Sine</option>
-            <option value="cos">Cosine</option>
+            <option value="sin">Seno</option>
+            <option value="cos">Cosseno</option>
           </select>
         </div>
         <Slider label="Amplitude A" value={amplitude} min={-3} max={3} step={0.1} onChange={setAmplitude} />
-        <Slider label="Coefficient B" value={frequency} min={0.25} max={4} step={0.05} onChange={setFrequency} />
-        <Slider label="Phase C" value={phase} min={-3.14} max={3.14} step={0.05} onChange={setPhase} />
-        <Slider label="Vertical D" value={vertical} min={-8} max={8} step={0.1} onChange={setVertical} />
-        <Toggle label="Show reference" checked={showReference} onChange={setShowReference} />
+        <Slider label="Coeficiente B" value={frequency} min={0.25} max={4} step={0.05} onChange={setFrequency} />
+        <Slider label="Fase C" value={phase} min={-3.14} max={3.14} step={0.05} onChange={setPhase} />
+        <Slider label="D vertical" value={vertical} min={-8} max={8} step={0.1} onChange={setVertical} />
+        <Toggle label="Mostrar referência" checked={showReference} onChange={setShowReference} />
       </div>
     </FigureFrame>
   )

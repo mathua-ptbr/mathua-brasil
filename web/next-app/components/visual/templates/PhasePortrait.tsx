@@ -27,17 +27,17 @@ const LINE_MAX = 1.9
 const PLANE = 3
 
 const LINE_LABELS: Record<PhaseLineModel, string> = {
-  decay: 'Exponential decay',
-  logistic: 'Logistic growth',
-  bistable: 'Bistable switch',
-  threshold: 'Threshold',
+  decay: 'Decaimento exponencial',
+  logistic: 'Crescimento logístico',
+  bistable: 'Interruptor bistável',
+  threshold: 'Limiar',
 }
 
 const SYSTEM_LABELS: Record<PhaseSystemId, string> = {
-  saddle: 'Saddle',
-  'stable-node': 'Stable node',
-  spiral: 'Stable spiral',
-  center: 'Centre',
+  saddle: 'Sela',
+  'stable-node': 'Nó estável',
+  spiral: 'Espiral estável',
+  center: 'Centro',
 }
 
 const SEEDS: Array<[number, number]> = [
@@ -110,31 +110,31 @@ export default function PhasePortrait({ params, title, caption }: TemplateProps)
 
   return (
     <FigureFrame
-      title={title ?? 'Stability is read from the field, not from one trajectory'}
-      hint="Switch between a phase line and a phase plane. Arrows follow the sign of the derivative or the vector field, and the trajectories are integrated from that same field."
+      title={title ?? 'A estabilidade é lida do campo, não de uma trajetória'}
+      hint="Alterne entre uma reta de fase e um plano de fase. As setas seguem o sinal da derivada ou do campo vetorial, e as trajetórias são integradas a partir desse mesmo campo."
       caption={
         caption ??
-        'On a phase line an equilibrium is stable when nearby arrows point toward it. In the plane the vector field is the right-hand side of the system. The eigenvalues decide whether the origin is a saddle, a node, a spiral or a centre.'
+        'Em uma reta de fase um equilíbrio é estável quando as setas próximas apontam para ele. No plano o campo vetorial é o lado direito do sistema. Os autovalores decidem se a origem é uma sela, um nó, uma espiral ou um centro.'
       }
       onReset={reset}
       readout={
         mode === 'line'
           ? [
-              { label: 'model', value: line.label },
-              { label: 'equation', value: line.equation },
-              { label: 'equilibria', value: lineReadout },
-              { label: 'flow', value: 'left where x′ < 0, right where x′ > 0' },
-              { label: 'status', value: line.equilibria.length > 0 ? 'equilibria found' : 'no equilibrium' },
+              { label: 'modelo', value: line.label },
+              { label: 'equação', value: line.equation },
+              { label: 'equilíbrios', value: lineReadout },
+              { label: 'fluxo', value: 'à esquerda onde x′ < 0, à direita onde x′ > 0' },
+              { label: 'status', value: line.equilibria.length > 0 ? 'equilíbrios encontrados' : 'sem equilíbrio' },
             ]
           : [
-              { label: 'system', value: SYSTEM_LABELS[systemId] },
-              { label: 'matrix', value: `[[${system.matrix.join(', ')}]]` },
-              { label: 'trace', value: fmt(system.trace) },
-              { label: 'determinant', value: fmt(system.determinant) },
-              { label: 'eigenvalues', value: eigenText },
-              { label: 'classification', value: system.classification },
-              { label: 'stability', value: system.stability },
-              { label: 'trajectories', value: showTrajectories ? String(trajectories.length) : 'hidden' },
+              { label: 'sistema', value: SYSTEM_LABELS[systemId] },
+              { label: 'matriz', value: `[[${system.matrix.join(', ')}]]` },
+              { label: 'traço', value: fmt(system.trace) },
+              { label: 'determinante', value: fmt(system.determinant) },
+              { label: 'autovalores', value: eigenText },
+              { label: 'classificação', value: system.classification },
+              { label: 'estabilidade', value: system.stability },
+              { label: 'trajetórias', value: showTrajectories ? String(trajectories.length) : 'oculto' },
             ]
       }
     >
@@ -144,8 +144,8 @@ export default function PhasePortrait({ params, title, caption }: TemplateProps)
         role="img"
         aria-label={
           mode === 'line'
-            ? `Phase line for ${line.equation} with its equilibria`
-            : `Phase plane for the ${SYSTEM_LABELS[systemId]} with vector field and trajectories`
+            ? `Linha de fase para ${line.equation} com seus equilíbrios`
+            : `Plano de fase para o ${SYSTEM_LABELS[systemId]} com campo vetorial e trajetórias`
         }
       >
         {mode === 'line' ? (
@@ -159,7 +159,7 @@ export default function PhasePortrait({ params, title, caption }: TemplateProps)
               strokeWidth="1.4"
             />
             <text x={PAD} y={40} fontSize="9" fill="var(--text-muted)">
-              x′ as a function of x
+              x′ como função de x
             </text>
             {line.equilibria.map((equilibrium) => {
               const x = lineX(equilibrium.x)
@@ -170,7 +170,7 @@ export default function PhasePortrait({ params, title, caption }: TemplateProps)
                     {fmt(equilibrium.x)}
                   </text>
                   <text x={x} y={250} textAnchor="middle" fontSize="8" fill={equilibrium.stable ? 'var(--accent-green)' : 'var(--accent-red)'}>
-                    {equilibrium.stable ? 'stable' : 'unstable'}
+                    {equilibrium.stable ? 'estável' : 'instável'}
                   </text>
                   <circle cx={x} cy={lineY(0)} r="3" fill="var(--text-primary)" />
                 </g>
@@ -181,7 +181,7 @@ export default function PhasePortrait({ params, title, caption }: TemplateProps)
               return arrow(lineX(x), 272, Math.sign(slope) || 1, 'var(--accent-blue)')
             })}
             <text x={PAD} y={290} fontSize="8" fill="var(--text-muted)">
-              flow direction on the line
+              direção do fluxo na reta
             </text>
           </>
         ) : (
@@ -262,27 +262,27 @@ export default function PhasePortrait({ params, title, caption }: TemplateProps)
       <div className="mt-3 grid grid-cols-1 gap-2">
         <div className="flex items-center gap-2">
           <label htmlFor="phase-mode" className="w-24 shrink-0 font-mono text-[10px] text-mathua-muted">
-            View
+            Visualizar
           </label>
           <select
             id="phase-mode"
-            aria-label="View"
+            aria-label="Visualizar"
             value={mode}
             onChange={(event) => setMode(event.target.value as typeof mode)}
             className="h-7 min-w-0 flex-1 border border-mathua-border bg-transparent px-1 font-mono text-[10px] text-mathua-secondary"
           >
-            <option value="line">Phase line</option>
-            <option value="plane">Phase plane</option>
+            <option value="line">Linha de fase</option>
+            <option value="plane">Plano de fase</option>
           </select>
         </div>
         {mode === 'line' ? (
           <div className="flex items-center gap-2">
             <label htmlFor="phase-line-model" className="w-24 shrink-0 font-mono text-[10px] text-mathua-muted">
-              Equation
+              Equação
             </label>
             <select
               id="phase-line-model"
-              aria-label="Equation"
+              aria-label="Equação"
               value={lineModel}
               onChange={(event) => setLineModel(event.target.value as PhaseLineModel)}
               className="h-7 min-w-0 flex-1 border border-mathua-border bg-transparent px-1 font-mono text-[10px] text-mathua-secondary"
@@ -298,11 +298,11 @@ export default function PhasePortrait({ params, title, caption }: TemplateProps)
           <>
             <div className="flex items-center gap-2">
               <label htmlFor="phase-system" className="w-24 shrink-0 font-mono text-[10px] text-mathua-muted">
-                System
+                Sistema
               </label>
               <select
                 id="phase-system"
-                aria-label="System"
+                aria-label="Sistema"
                 value={systemId}
                 onChange={(event) => setSystemId(event.target.value as PhaseSystemId)}
                 className="h-7 min-w-0 flex-1 border border-mathua-border bg-transparent px-1 font-mono text-[10px] text-mathua-secondary"
@@ -314,7 +314,7 @@ export default function PhasePortrait({ params, title, caption }: TemplateProps)
                 ))}
               </select>
             </div>
-            <Toggle label="Show trajectories" checked={showTrajectories} onChange={setShowTrajectories} />
+            <Toggle label="Mostrar trajetórias" checked={showTrajectories} onChange={setShowTrajectories} />
           </>
         )}
       </div>

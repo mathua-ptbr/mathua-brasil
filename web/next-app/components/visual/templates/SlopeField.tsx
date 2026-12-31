@@ -94,23 +94,23 @@ export default function SlopeField({ params, title, caption }: TemplateProps) {
 
   return (
     <FigureFrame
-      title={title ?? 'The slope field is the differential equation'}
-      hint="Drag the starting point. Every short segment is the slope dy/dx at that point, and the curve follows those slopes numerically."
+      title={title ?? 'O campo de direções é a equação diferencial'}
+      hint="Arraste o ponto inicial. Cada segmento curto é a inclinação dy/dx naquele ponto, e a curva segue essas inclinações numericamente."
       caption={
         caption ??
-        'Each segment is drawn with slope f(x, y), so the field is the differential equation itself. The curve is integrated from the starting point in both directions. Change the method or step size to see numerical error, not a different equation.'
+        'Cada segmento é desenhado com inclinação f(x, y), então o campo é a própria equação diferencial. A curva é integrada a partir do ponto inicial em ambas as direções. Altere o método ou o tamanho do passo para ver o erro numérico, não uma equação diferente.'
       }
       onReset={reset}
       readout={[
-        { label: 'equation', value: info.equation },
-        { label: 'start', value: `(${fmt(start.x, 2)}, ${fmt(start.y, 2)})` },
-        { label: 'slope at start', value: Number.isFinite(slope) ? fmt(slope, 3) : 'undefined' },
-        { label: 'method', value: method === 'rk4' ? 'RK4' : 'Euler' },
-        { label: 'step h', value: fmt(step, 2) },
-        { label: 'integrated steps', value: String(trajectory.steps) },
-        { label: 'end', value: `(${fmt(finish.x, 2)}, ${fmt(finish.y, 2)})` },
+        { label: 'equação', value: info.equation },
+        { label: 'início', value: `(${fmt(start.x, 2)}, ${fmt(start.y, 2)})` },
+        { label: 'inclinação no início', value: Number.isFinite(slope) ? fmt(slope, 3) : 'indefinido' },
+        { label: 'método', value: method === 'rk4' ? 'RK4' : 'Euler' },
+        { label: 'passo h', value: fmt(step, 2) },
+        { label: 'passos integrados', value: String(trajectory.steps) },
+        { label: 'fim', value: `(${fmt(finish.x, 2)}, ${fmt(finish.y, 2)})` },
         { label: 'status', value: trajectory.status },
-        ...(trajectory.note ? [{ label: 'note', value: trajectory.note }] : []),
+        ...(trajectory.note ? [{ label: 'nota', value: trajectory.note }] : []),
       ]}
     >
       <svg
@@ -119,7 +119,7 @@ export default function SlopeField({ params, title, caption }: TemplateProps) {
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         style={{ touchAction: 'none' }}
         role="img"
-        aria-label={`Slope field for ${info.equation} with the solution through (${fmt(x0, 2)}, ${fmt(y0, 2)})`}
+        aria-label={`Campo de direções para ${info.equation} com a solução passando por (${fmt(x0, 2)}, ${fmt(y0, 2)})`}
       >
         <line x1={PAD} y1={Y(0)} x2={W - PAD} y2={Y(0)} stroke="var(--text-muted)" strokeWidth="0.8" />
         <line x1={X(0)} y1={PAD} x2={X(0)} y2={H - PAD} stroke="var(--text-muted)" strokeWidth="0.8" />
@@ -153,18 +153,18 @@ export default function SlopeField({ params, title, caption }: TemplateProps) {
           strokeWidth="3"
           paintOrder="stroke"
         >
-          start
+          início
         </text>
       </svg>
 
       <div className="mt-3 space-y-2">
         <div className="flex items-center gap-2">
           <label htmlFor="slope-field" className="w-10 shrink-0 font-mono text-[10px] text-mathua-muted">
-            Field
+            Campo
           </label>
           <select
             id="slope-field"
-            aria-label="Field"
+            aria-label="Campo"
             value={field}
             onChange={(event) => setField(event.target.value as OdeFieldId)}
             className="h-7 min-w-0 border border-mathua-border bg-transparent px-1 font-mono text-[10px] text-mathua-secondary"
@@ -178,11 +178,11 @@ export default function SlopeField({ params, title, caption }: TemplateProps) {
         </div>
         <div className="flex items-center gap-2">
           <label htmlFor="slope-method" className="w-10 shrink-0 font-mono text-[10px] text-mathua-muted">
-            Method
+            Método
           </label>
           <select
             id="slope-method"
-            aria-label="Method"
+            aria-label="Método"
             value={method}
             onChange={(event) => setMethod(event.target.value as OdeMethod)}
             className="h-7 min-w-0 border border-mathua-border bg-transparent px-1 font-mono text-[10px] text-mathua-secondary"
@@ -194,7 +194,7 @@ export default function SlopeField({ params, title, caption }: TemplateProps) {
         <div className="grid grid-cols-1 gap-2">
           <Slider label="x₀" value={x0} min={-3} max={3} step={0.05} onChange={setX0} />
           <Slider label="y₀" value={y0} min={-3} max={3} step={0.05} onChange={setY0} />
-          <Slider label="step h" value={step} min={0.02} max={0.5} step={0.01} onChange={setStep} />
+          <Slider label="passo h" value={step} min={0.02} max={0.5} step={0.01} onChange={setStep} />
         </div>
       </div>
     </FigureFrame>

@@ -21,10 +21,10 @@ const TOP = 28
 const DEG = 180 / Math.PI
 
 const MAP_OPTIONS: Array<{ value: ComplexMap; label: string }> = [
-  { value: 'square', label: 'z squared' },
-  { value: 'exp', label: 'e to the z' },
+  { value: 'square', label: 'z ao quadrado' },
+  { value: 'exp', label: 'e elevado a z' },
   { value: 'inverse', label: '1 / z' },
-  { value: 'conjugate', label: 'the conjugate' },
+  { value: 'conjugate', label: 'o conjugado' },
 ]
 
 export default function ComplexMapping({ params, title, caption }: TemplateProps) {
@@ -102,20 +102,20 @@ export default function ComplexMapping({ params, title, caption }: TemplateProps
 
   return (
     <FigureFrame
-      title={title ?? 'Angles survive an analytic map'}
-      hint="Drag z and change the opening angle. Watch what happens to that angle on the right."
+      title={title ?? 'Ângulos sobrevivem a um mapa analítico'}
+      hint="Arraste z e altere o ângulo de abertura. Observe o que acontece com esse ângulo à direita."
       caption={
         caption ??
-        'An analytic map rotates every direction at a point by the same amount, so the angle between two curves survives. Conjugation reflects instead, so the angle keeps its size and loses its sense.'
+        'Um mapa analítico gira todas as direções em um ponto pela mesma quantidade, então o ângulo entre duas curvas se preserva. A conjugação reflete, em vez disso, então o ângulo mantém seu tamanho e perde seu sentido.'
       }
       onReset={reset}
       readout={[
         { label: 'z', value: `(${fmt(z[0])}, ${fmt(z[1])})` },
-        { label: 'f(z)', value: imageFinite ? `(${fmt(image[0])}, ${fmt(image[1])})` : 'undefined' },
+        { label: 'f(z)', value: imageFinite ? `(${fmt(image[0])}, ${fmt(image[1])})` : 'indefinido' },
         { label: '|f′(z)|', value: derivative ? fmt(Math.hypot(derivative[0], derivative[1])) : '—' },
-        { label: 'angle in', value: `${fmt(angleBefore, 1)}°` },
-        { label: 'angle out', value: angleAfter === null ? 'undefined' : `${fmt(angleAfter, 1)}°` },
-        { label: 'conformal', value: conformal ? 'yes' : 'no' },
+        { label: 'ângulo de entrada', value: `${fmt(angleBefore, 1)}°` },
+        { label: 'ângulo de saída', value: angleAfter === null ? 'indefinido' : `${fmt(angleAfter, 1)}°` },
+        { label: 'conforme', value: conformal ? 'sim' : 'não' },
       ]}
     >
       <svg
@@ -124,7 +124,7 @@ export default function ComplexMapping({ params, title, caption }: TemplateProps
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         style={{ touchAction: 'none' }}
         role="img"
-        aria-label="A point with two directions, and their images under a complex map"
+        aria-label="Um ponto com duas direções, e suas imagens sob um mapa complexo"
       >
         <defs>
           <marker id="map-arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
@@ -133,7 +133,7 @@ export default function ComplexMapping({ params, title, caption }: TemplateProps
         </defs>
 
         {[
-          { x: zX, y: zY, left: LEFT, title: 'z-plane' },
+          { x: zX, y: zY, left: LEFT, title: 'plano z' },
           { x: wX, y: wY, left: RIGHT, title: 'w = f(z)' },
         ].map((panel) => (
           <g key={panel.title}>
@@ -172,26 +172,26 @@ export default function ComplexMapping({ params, title, caption }: TemplateProps
         )}
         {!imageFinite && (
           <text x={RIGHT + PANEL / 2} y={TOP + PANEL / 2} textAnchor="middle" fontSize="9" fill="var(--accent-teal)">
-            no value here
+            sem valor aqui
           </text>
         )}
         {factor === 2 && (
           <text x={RIGHT} y={TOP - 8} fontSize="9" fill="var(--accent-teal)">
-            critical point: the angle doubles
+            ponto crítico: o ângulo dobra
           </text>
         )}
 
         <text x={LEFT} y={TOP + PANEL + 18} fontSize="9" fill="var(--text-muted)">
-          {`${fmt(angleBefore, 0)}° between the rays`}
+          {`${fmt(angleBefore, 0)}° entre os raios`}
         </text>
         <text x={RIGHT} y={TOP + PANEL + 18} fontSize="9" fill={conformal ? 'var(--accent-blue)' : 'var(--accent-teal)'}>
-          {angleAfter === null ? 'no image angle' : `${fmt(angleAfter, 0)}° after the map`}
+          {angleAfter === null ? 'sem ângulo de imagem' : `${fmt(angleAfter, 0)}° após o mapa`}
         </text>
       </svg>
 
       <div className="mt-3 space-y-2">
-        <Select label="Map" value={map} options={MAP_OPTIONS} onChange={(v) => setMap(v as ComplexMap)} />
-        <Slider label="opening" value={turn} min={10} max={170} step={1} onChange={setTurn} suffix="°" />
+        <Select label="Mapa" value={map} options={MAP_OPTIONS} onChange={(v) => setMap(v as ComplexMap)} />
+        <Slider label="abertura" value={turn} min={10} max={170} step={1} onChange={setTurn} suffix="°" />
         <div className="grid grid-cols-2 gap-2">
           <NumberField label="x" value={z[0]} min={-3} max={3} onChange={(v) => setZ([v, z[1]])} />
           <NumberField label="y" value={z[1]} min={-3} max={3} onChange={(v) => setZ([z[0], v])} />

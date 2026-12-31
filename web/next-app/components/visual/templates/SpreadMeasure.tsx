@@ -98,20 +98,20 @@ export default function SpreadMeasure({ params, title, caption }: TemplateProps)
 
   return (
     <FigureFrame
-      title={title ?? 'Standard deviation is a typical gap'}
-      hint="Drag a point, or pick one and type its value. The bars are the squared gaps."
+      title={title ?? 'O desvio padrão é uma lacuna típica'}
+      hint="Arraste um ponto, ou escolha um e digite seu valor. As barras são os quadrados das diferenças."
       caption={
         caption ??
-        'The mean is the balance point, so the signed gaps add to zero. Variance averages their squares, which is why one distant point moves it more than several near ones, and the standard deviation puts the answer back in the units of the data.'
+        'A média é o ponto de equilíbrio, então as diferenças com sinal somam zero. A variância calcula a média de seus quadrados, por isso um ponto distante a desloca mais que vários próximos, e o desvio padrão devolve a resposta nas unidades dos dados.'
       }
       onReset={reset}
       readout={[
         { label: 'n', value: String(values.length) },
-        { label: 'mean', value: fmt(m, 3) },
-        { label: 'sum of squares', value: fmt(ss, 3) },
-        { label: 'variance', value: fmt(v, 3) },
-        { label: 'std dev', value: fmt(sd, 3) },
-        { label: 'divides by', value: sample ? `n − 1 = ${values.length - 1}` : `n = ${values.length}` },
+        { label: 'média', value: fmt(m, 3) },
+        { label: 'soma dos quadrados', value: fmt(ss, 3) },
+        { label: 'variância', value: fmt(v, 3) },
+        { label: 'desvio padrão', value: fmt(sd, 3) },
+        { label: 'divide por', value: sample ? `n − 1 = ${values.length - 1}` : `n = ${values.length}` },
       ]}
     >
       <svg
@@ -120,7 +120,7 @@ export default function SpreadMeasure({ params, title, caption }: TemplateProps)
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         style={{ touchAction: 'none' }}
         role="img"
-        aria-label="Points on a number line, their gaps from the mean, and the squared gaps as bars"
+        aria-label="Pontos em uma reta numérica, seus desvios da média e os desvios ao quadrado como barras"
       >
         <line x1={PAD} y1={AXIS_Y} x2={W - PAD} y2={AXIS_Y} stroke="var(--text-muted)" strokeWidth="0.9" />
         <XAxisTicks ticks={[0, 2, 4, 6, 8, 10]} scale={X} at={AXIS_Y} />
@@ -128,7 +128,7 @@ export default function SpreadMeasure({ params, title, caption }: TemplateProps)
         {/* The mean, and the signed gaps that cancel against it. */}
         <line x1={X(m)} y1={barTop - 6} x2={X(m)} y2={AXIS_Y + 12} stroke="var(--accent-green)" strokeWidth="1.2" strokeDasharray="4 3" />
         <text x={X(m) + 5} y={barTop - 8} fontSize="9" fill="var(--accent-green)">
-          mean {fmt(m)}
+          média {fmt(m)}
         </text>
 
         {values.map((value, i) => {
@@ -162,12 +162,12 @@ export default function SpreadMeasure({ params, title, caption }: TemplateProps)
 
         {squared && (
           <text x={PAD + 2} y={barTop - 2} fontSize="9" fill="var(--text-muted)">
-            squared gap
+            diferença ao quadrado
           </text>
         )}
         {squared && !hasSpread && (
           <text x={PAD + 2} y={barTop + 12} fontSize="9" fill="var(--text-muted)">
-            no spread: every value equals the mean
+            sem dispersão: todo valor é igual à média
           </text>
         )}
       </svg>
@@ -180,7 +180,7 @@ export default function SpreadMeasure({ params, title, caption }: TemplateProps)
             disabled={values.length >= 8}
             className="border border-mathua-border px-2 py-0.5 font-mono text-[10px] text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue disabled:opacity-40"
           >
-            Add point
+            Adicionar ponto
           </button>
           <button
             type="button"
@@ -188,21 +188,21 @@ export default function SpreadMeasure({ params, title, caption }: TemplateProps)
             disabled={values.length <= 2}
             className="border border-mathua-border px-2 py-0.5 font-mono text-[10px] text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue disabled:opacity-40"
           >
-            Remove point
+            Remover ponto
           </button>
-          <span className="font-mono text-[10px] text-mathua-muted">{values.length} points</span>
+          <span className="font-mono text-[10px] text-mathua-muted">{values.length} pontos</span>
         </div>
 
         <Select
-          label="Point"
+          label="Ponto"
           value={String(safeIndex)}
           options={values.map((_, i) => ({ value: String(i), label: `P${i + 1}` }))}
           onChange={(value) => setSelected(Number(value))}
         />
         <NumberField label="x" value={values[safeIndex]} min={MIN_X} max={MAX_X} onChange={(value) => setPoint(safeIndex, value)} />
         <div className="flex flex-wrap gap-4">
-          <Toggle label="Squared gaps" checked={squared} onChange={setSquared} />
-          <Toggle label="Sample (n − 1)" checked={sample} onChange={setSample} />
+          <Toggle label="Lacunas ao quadrado" checked={squared} onChange={setSquared} />
+          <Toggle label="Amostra (n − 1)" checked={sample} onChange={setSample} />
         </div>
       </div>
     </FigureFrame>
