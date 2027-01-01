@@ -6,7 +6,7 @@ Além dos conteúdos de matemática básica, inclui tópicos de Cálculo (I, II 
 
 ## O que o aplicativo oferece
 
-- **Lições em português brasileiro:** textos estruturados, exemplos resolvidos e visualizações interativas.
+- **Aulas em português brasileiro:** textos estruturados, exemplos resolvidos e visualizações interativas.
 - **Exercícios com verificação simbólica:** permite responder com expressões matemáticas reais (frações, funções, derivadas, matrizes e expressões algébricas), com correção automática local.
 - **Mapa de conhecimentos:** visualize dependências entre disciplinas e pré-requisitos de cada tópico.
 - **Diagnóstico e plano de estudos:** identifique pontos que precisam de reforço antes de avançar para conteúdos mais avançados.
@@ -39,7 +39,9 @@ Para orientações sobre uso em disciplinas, laboratórios, privacidade e licenc
 
 **[Guia para professores e instituições](PARA_PROFESSORES.md)**
 
-> **Sobre contribuições de código:** o Mathua Brasil é uma edição traduzida e finalizada para uso direto em português, baseada no projeto original [`chuma-beep/mathua`](https://github.com/chuma-beep/mathua). Contribuições de código e novos recursos devem ser enviadas em inglês ao repositório original (e atualizações de lá não aparecem automaticamente aqui).
+## Sobre contribuições de código
+
+O **Mathua Brasil** é uma edição traduzida e finalizada para uso direto em português, baseada no projeto original [`chuma-beep/mathua`](https://github.com/chuma-beep/mathua). Contribuições de código, novos recursos e relatos do projeto original devem ser enviados em inglês ao repositório [`chuma-beep/mathua`](https://github.com/chuma-beep/mathua) (e atualizações de lá não aparecem automaticamente aqui).
 
 ## Licença e atribuições
 
@@ -50,5 +52,6 @@ Consulte [`LICENSE`](LICENSE) e [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.m
 
 ---
 
-**Procurando apenas conteúdo de Ensino Fundamental, Ensino Médio ou ENEM?**
+## Procurando apenas conteúdo de Ensino Fundamental, Ensino Médio ou ENEM?
+
 Use o **[Mathua Brasil Básica](https://github.com/mathua-ptbr/mathua-brasil-basica)**, uma edição mais leve e focada exclusivamente na educação básica e no ENEM.
